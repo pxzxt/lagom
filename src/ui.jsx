@@ -39,6 +39,7 @@ export function GlossLayer() {
 
 export function showGloss(el, lemma, en) {
   const r = el.getBoundingClientRect();
+  if (el.textContent) speak(el.textContent, 0.85);
   setPopGlobal && setPopGlobal({ x: r.left + r.width / 2, y: r.top, h: r.height, lemma, en });
 }
 
@@ -64,19 +65,59 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
   });
 }
 
-export function speak(text, rate = 0.9) {
+// Pick the most natural Swedish voice the iPad has: Premium > Enhanced > any sv-SE > any Swedish.
+function bestVoice() {
+  const vs = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
+  const sv = vs.filter((x) => x.lang && x.lang.toLowerCase().replace('_', '-').startsWith('sv'));
+  const score = (v) => (/premium/i.test(v.name) ? 30 : 0) + (/enhanced|förbättrad|förbättrat/i.test(v.name) ? 20 : 0)
+    + (v.lang.toLowerCase().replace('_', '-') === 'sv-se' ? 5 : 0) + (/alva|klara|oskar/i.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
+  return sv.sort((a, b) => score(b) - score(a))[0] || null;
+}
+
+let speakingId = 0;
+const listeners = new Set();
+const notify = () => listeners.forEach((f) => f(speakingId));
+
+export function speak(text, rate = 0.9, id = 0) {
   try {
     const synth = window.speechSynthesis;
-    if (!synth) return false;
+    if (!synth || !text) return false;
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'sv-SE';
     u.rate = rate;
-    const v = synth.getVoices().find((x) => x.lang && x.lang.toLowerCase().startsWith('sv'));
+    const v = bestVoice();
     if (v) u.voice = v;
+    speakingId = id; notify();
+    u.onend = u.onerror = () => { if (speakingId === id) { speakingId = 0; notify(); } };
     synth.speak(u);
     return true;
   } catch (e) { return false; }
+}
+
+let nextId = 1;
+// A small speaker button that reads a Swedish text aloud. Tap again while it plays to hear it slower.
+export function SpeakBtn({ text, size = 44, label = 'Listen' }) {
+  const id = useRef(nextId++).current;
+  const [playing, setPlaying] = useState(false);
+  const slow = useRef(false);
+  useEffect(() => { const f = (cur) => setPlaying(cur === id); listeners.add(f); return () => listeners.delete(f); }, []);
+  if (typeof window === 'undefined' || !window.speechSynthesis) return null;
+  const onClick = (e) => {
+    e.preventDefault(); e.stopPropagation();
+    slow.current = playing ? !slow.current : false;
+    speak(text, slow.current ? 0.6 : 0.9, id);
+  };
+  const s = Math.round(size * 0.45);
+  return (
+    <button type="button" class={'speak-btn' + (playing ? ' playing' : '')} aria-label={`${label}: ${text}`} title="Listen (tap again for slower)"
+      onMouseDown={(e) => e.preventDefault()} onClick={onClick} style={{ width: `${size}px`, height: `${size}px` }}>
+      <svg aria-hidden="true" width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" stroke="none" />
+        <path class="w1" d="M15.5 9a4 4 0 0 1 0 6" /><path class="w2" d="M18 6.5a7.5 7.5 0 0 1 0 11" />
+      </svg>
+    </button>
+  );
 }
 
 export function useSwedishVoice() {

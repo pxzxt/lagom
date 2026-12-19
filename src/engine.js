@@ -11,7 +11,7 @@ const DAY = 86400000;
 export const today = (d = new Date()) => d.toLocaleDateString('sv-SE'); // YYYY-MM-DD
 
 export function emptyState() {
-  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 35, listening: true, name: '' }, created: Date.now() };
+  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 35, listening: true, name: '', autoSpeak: true }, created: Date.now() };
 }
 
 function reviveCard(c) {

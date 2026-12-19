@@ -1,6 +1,6 @@
 import { useState, useMemo, useRef } from 'preact/hooks';
 import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS } from './engine.js';
-import { Sv, Icon } from './ui.jsx';
+import { Sv, Icon, SpeakBtn } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
 export function Rail({ route, go }) {
@@ -55,7 +55,7 @@ export function Today({ state, start, startExtra, practise, go }) {
             : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday Swedish.</>}
         </p>
         <figure class="paper" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
-          <figcaption style="font-size:14px;color:var(--muted)"><span lang="sv" class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
+          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
           <div lang="sv" class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
@@ -179,7 +179,7 @@ export function Words({ state, setState, practise }) {
       <aside style="flex:0 1 300px;min-width:260px;display:flex;flex-direction:column">
         {w ? (
           <div class="rise" style="background:var(--paper);border-radius:16px;padding:22px 24px;margin-bottom:28px">
-            <div style="display:flex;align-items:baseline;gap:10px"><span lang="sv" class="sv" style="font-size:32px;font-weight:600">{w.lemma}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span></div>
+            <div style="display:flex;align-items:center;gap:10px"><span lang="sv" class="sv" style="font-size:32px;font-weight:600">{w.lemma}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:4px 0 0;font-size:16px;line-height:1.45">{w.en}</p>
             <p lang="sv" class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
             <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">{card ? `Next review ${when(card.due)} · reviewed ${card.reps} time${card.reps === 1 ? '' : 's'}` : state.introduced.includes(w.id) ? 'Met, not written yet' : 'Coming in a later session'}</p>
@@ -207,6 +207,9 @@ export function Words({ state, setState, practise }) {
           <select value={state.settings.newPerDay} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, newPerDay: Number(e.currentTarget.value) } }))} style="height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
             {[10, 20, 30, 35, 40, 50].map((n) => <option value={n}>{n}</option>)}
           </select>
+        </label>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
+          <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
           <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />

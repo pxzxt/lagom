@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
 import { words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords } from './engine.js';
-import { Sv, Icon, speak, useSwedishVoice } from './ui.jsx';
+import { Sv, Icon, speak, useSwedishVoice, SpeakBtn } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 const SV_NUM = ['Ett', 'Två', 'Tre', 'Fyra', 'Fem', 'Sex', 'Sju', 'Åtta', 'Nio', 'Tio', 'Elva', 'Tolv'];
@@ -40,13 +40,15 @@ function Bar({ done, total, onExit, label }) {
 const Kbd = ({ k }) => <span aria-hidden="true" class="kbd">{k}</span>;
 
 /* ---------- meet a new word: guess first, then see it ---------- */
-function Intro({ item, known, onDone }) {
+function Intro({ item, known, onDone, autoSpeak }) {
   const w = words[item.w];
   const ex = w.ex[0];
   const right = w.en.split(';')[0];
   const options = useMemo(() => shuffle([right, ...distractors(w.id)]), [item]);
   const [pick, setPick] = useState(null);
   const target = ex.segs.find((s) => s.target).t;
+  const said = sentenceText(ex.segs);
+  useEffect(() => { if (autoSpeak) { const t = setTimeout(() => speak(said), 350); return () => clearTimeout(t); } }, []);
   useChoiceKeys(options.length, (i) => setPick(options[i]), pick === null);
   useEffect(() => {
     if (pick === null) return;
@@ -58,7 +60,10 @@ function Intro({ item, known, onDone }) {
     <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:24px 56px;margin-top:40px">
       <section style="flex:1.5 1 420px;min-width:0;display:flex;flex-direction:column">
         <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">New word · {w.kind.split(' ')[0]}</p>
-        <p lang="sv" class="sv" style="margin:20px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
+        <div style="margin-top:20px;display:flex;align-items:flex-start;gap:18px">
+          <p lang="sv" class="sv" style="margin:0;flex:1;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
+          <span style="margin-top:6px"><SpeakBtn text={said} size={52} label="Listen to the sentence" /></span>
+        </div>
         {pick === null ? (
           <div class="rise" style="margin-top:28px">
             <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang="sv" class="sv" style="font-size:22px">{target}</span> means here?</h1>
@@ -75,7 +80,7 @@ function Intro({ item, known, onDone }) {
             </p>
             {w.ex[1] && (
               <div style="margin-top:28px;padding-top:22px;border-top:1px solid var(--line-2)">
-                <p lang="sv" class="sv" style="margin:0;font-size:26px;line-height:1.3"><Sv segs={w.ex[1].segs} known={known} /></p>
+                <div style="display:flex;align-items:center;gap:14px"><p lang="sv" class="sv" style="margin:0;flex:1;font-size:26px;line-height:1.3"><Sv segs={w.ex[1].segs} known={known} /></p><SpeakBtn text={sentenceText(w.ex[1].segs)} size={40} /></div>
                 <p style="margin:6px 0 0;font-size:16px;color:var(--muted)">{w.ex[1].en}</p>
               </div>
             )}
@@ -85,7 +90,7 @@ function Intro({ item, known, onDone }) {
       <aside style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px">
         {pick !== null && (
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
-            <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:40px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span></div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:40px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
             {w.forms.length > 1 && <p lang="sv" class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.join(' · ')}</p>}
           </div>
@@ -115,7 +120,10 @@ function Meaning({ item, known, onAnswer, onNext }) {
   const target = ex.segs.find((s) => s.target).t;
   return (
     <div class="stage" style="align-items:center;text-align:center;padding-top:7vh">
-      <p lang="sv" class="sv" style="margin:0;font-size:clamp(34px,4.4vw,48px);line-height:1.3;max-width:960px"><Sv segs={ex.segs} known={known} highlight /></p>
+      <div style="display:flex;align-items:center;justify-content:center;gap:18px;max-width:1000px">
+        <p lang="sv" class="sv" style="margin:0;font-size:clamp(34px,4.4vw,48px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
+        <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
+      </div>
       <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang="sv" class="sv" style="font-size:22px">{target}</span> mean here?</h1>
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:640px">
         {options.map((o, i) => (
@@ -150,7 +158,7 @@ function Write({ item, known, onAnswer, onNext }) {
     setRes(r);
     if (r === 'wrong') setShakeN((n) => n + 1);
     onAnswer(r, hint);
-    if (r === 'right') timer.current = setTimeout(go, 700);
+    if (r === 'right') timer.current = setTimeout(go, 900);
   };
   const type = (c) => { setVal((v) => v + c); input.current && input.current.focus({ preventScroll: true }); };
   const color = res === 'right' ? 'var(--sage-deep)' : res === 'close' ? 'var(--saffron-ink)' : res === 'wrong' ? 'var(--wrong)' : 'var(--ink)';
@@ -178,6 +186,7 @@ function Write({ item, known, onAnswer, onNext }) {
         </div>
       )}
       <div style="min-height:90px;margin-top:24px;max-width:640px">
+        {res && <div class="rise" style="margin-bottom:12px;display:flex;justify-content:center"><SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" /></div>}
         {res === 'right' && <p class="rise" role="status" style="margin:0;font-size:18px;color:var(--sage-deep)"><strong lang="sv">Rätt.</strong></p>}
         {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong>. Counted, but it comes back sooner.</p>}
         {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong> — {w.en.split(';')[0]}. {item.retry ? '' : 'Another try in a minute.'}</p>}
@@ -249,8 +258,11 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
           {story.paras.map((p, i) => (
             <div style="margin-bottom:14px">
               <p class="sv" style="margin:0;font-size:23px;line-height:1.66"><Sv segs={p.segs} known={known} /></p>
-              {showEn[i] ? <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>
-                : <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
+              <div style="display:flex;align-items:center;gap:14px;margin-top:2px">
+                <SpeakBtn text={sentenceText(p.segs)} size={36} label="Listen to this paragraph" />
+                {!showEn[i] && <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
+              </div>
+              {showEn[i] && <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>}
             </div>
           ))}
         </div>
@@ -382,7 +394,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
           <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} />
           {phase === 'story' ? (
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
-          ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} />
+          ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
                 : <Listen key={i} item={item} onNext={next} />}

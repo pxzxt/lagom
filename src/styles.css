@@ -87,6 +87,13 @@ a { color: var(--falu); text-underline-offset: 3px; }
 
 .kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--line); font-size: 12px; color: var(--muted); margin-right: 4px; flex-shrink: 0; }
 @media (pointer: coarse) { .kbd { display: none; } }
+.speak-btn { flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--falu); cursor: pointer; transition: transform 160ms var(--ease-out), background-color 160ms ease, color 160ms ease; }
+.speak-btn:active { transform: scale(0.92); }
+.speak-btn.playing { background: var(--falu); color: var(--on-falu); border-color: var(--falu); }
+.speak-btn.playing .w1 { animation: wave 900ms ease-in-out infinite; }
+.speak-btn.playing .w2 { animation: wave 900ms ease-in-out 150ms infinite; }
+@keyframes wave { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .speak-btn.playing .w1, .speak-btn.playing .w2 { animation: none; } }
 .chip { height: 40px; padding: 0 16px; border-radius: 20px; border: 1px solid var(--line); background: transparent; font-size: 14px; font-weight: 500; color: var(--ink-2); }
 .chip[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .paper { background: var(--paper); border-radius: 16px; box-shadow: var(--lift); }
