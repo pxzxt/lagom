@@ -1,5 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords } from './engine.js';
+import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content } from './engine.js';
+import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
+import { grammarFor } from './grammar.js';
 import { Sv, Icon, speak, useSwedishVoice, SpeakBtn } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
@@ -38,6 +40,118 @@ function Bar({ done, total, onExit, label }) {
 }
 
 const Kbd = ({ k }) => <span aria-hidden="true" class="kbd">{k}</span>;
+export const Pic = ({ lemma, style }) => <div class="pic" style={style} dangerouslySetInnerHTML={{ __html: pictureSvg(lemma) }} />;
+
+/* ---------- a short grammar note, shown once when its first word appears ---------- */
+function GrammarNote({ note, onDone }) {
+  useEffect(() => {
+    const h = (e) => { if (e.key === 'Enter') { e.preventDefault(); onDone(); } };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  }, []);
+  return (
+    <div class="stage" style="max-width:860px;margin:40px auto 0;width:100%">
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--sage-deep)">How Swedish works · {note.tag}</p>
+      <h1 style="margin:12px 0 0;font-size:clamp(30px,3.6vw,40px);font-weight:700;letter-spacing:-0.02em;line-height:1.15">{note.title}</h1>
+      <p style="margin:16px 0 0;font-size:19px;line-height:1.55;color:var(--ink-2);max-width:56ch">{note.rule}</p>
+      <div class="paper" style="margin-top:26px;padding:22px 28px;display:flex;flex-direction:column;gap:14px">
+        {note.ex.map(([sv, en]) => (
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="flex:1"><p lang="sv" class="sv" style="margin:0;font-size:25px;line-height:1.35" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><p style="margin:2px 0 0;font-size:15px;color:var(--muted)">{en}</p></div>
+            <SpeakBtn text={sv.replace(/\*/g, '').replace(/→/g, ',')} size={40} />
+          </div>
+        ))}
+      </div>
+      {note.tip && <p style="margin:18px 0 0;font-size:16px;color:var(--muted);line-height:1.5">{note.tip}</p>}
+      <button class="btn btn-primary" style="margin-top:auto;align-self:flex-end;min-width:280px" onClick={() => { keepKeyboard(); onDone(); }}>Got it {Icon.arrow}</button>
+    </div>
+  );
+}
+
+/* ---------- which picture? (Swedish straight to meaning, no English) ---------- */
+function Picture({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const options = useMemo(() => pictureOptions(w.id), [item]);
+  const [pick, setPick] = useState(null);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const choose = (id) => {
+    if (pick !== null) return;
+    setPick(id);
+    onAnswer(id === w.id ? 'right' : 'wrong', false);
+    if (id === w.id) timer.current = setTimeout(onNext, 750);
+  };
+  useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:5vh">
+      <h1 style="margin:0;font-size:16px;font-weight:600;color:var(--muted)">Which picture matches the sentence?</h1>
+      <div style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:18px;max-width:1000px">
+        <p lang="sv" class="sv" style="margin:0;font-size:clamp(32px,4.2vw,46px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
+        <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
+      </div>
+      <div class="pic-grid" style="margin-top:30px">
+        {options.map((id, i) => (
+          <button class={'pic-choice' + (pick !== null && id === w.id ? ' right' : pick === id ? ' wrong' : '')} disabled={pick !== null} aria-label={`Picture ${i + 1}`} onClick={() => choose(id)}>
+            <Kbd k={i + 1} /><Pic lemma={words[id].lemma} />
+            {pick !== null && <span lang="sv" class="sv" style="font-size:18px">{words[id].lemma}</span>}
+          </button>
+        ))}
+      </div>
+      <div style="min-height:60px;margin-top:18px">
+        {pick !== null && <p class="rise" role="status" style={`margin:0;font-size:17px;color:${pick === w.id ? 'var(--sage-deep)' : 'var(--wrong)'}`}><b lang="sv">{ex.answer}</b> — {w.en.split(';')[0]}. {pick === w.id ? '' : ex.en}</p>}
+      </div>
+      {pick !== null && pick !== w.id && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
+    </div>
+  );
+}
+
+/* ---------- write the whole sentence (production) ---------- */
+function Translate({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const said = sentenceText(ex.segs);
+  const [val, setVal] = useState('');
+  const [res, setRes] = useState(null);
+  const input = useFieldFocus();
+  const wordsIn = ex.segs.filter((x) => x.kind === 'word');
+  const submit = () => {
+    if (res) { keepKeyboard(); return onNext(); }
+    if (!val.trim()) return;
+    const out = checkSentence(val, said);
+    setRes(out);
+    onAnswer(out.r, false);
+  };
+  const type = (c) => { setVal((v) => v + c); input.current && input.current.focus({ preventScroll: true }); };
+  return (
+    <form class="stage" style="align-items:center;text-align:center;padding-top:6vh" onSubmit={(e) => { e.preventDefault(); submit(); }}>
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Write it in Swedish</p>
+      <h1 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:600;letter-spacing:-0.01em;max-width:900px">{ex.en}</h1>
+      <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">{wordsIn.length} words · you know every one of them</p>
+      <label for="tr" class="sr">Your Swedish sentence</label>
+      <textarea id="tr" ref={input} lang="sv" rows="2" value={val} readOnly={!!res} autocapitalize="sentences" autocorrect="off" spellcheck={false} enterkeyhint="go"
+        onInput={(e) => setVal(e.currentTarget.value)} onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } }}
+        style={`margin-top:26px;width:100%;max-width:820px;font-family:var(--serif);font-size:clamp(26px,3vw,34px);line-height:1.35;padding:16px 20px;border-radius:14px;border:1px solid ${res ? (res.r === 'right' ? 'var(--sage)' : res.r === 'close' ? 'var(--saffron)' : 'var(--falu)') : 'var(--line)'};background:#fff;resize:none;text-align:center`} />
+      {!res && <div style="margin-top:14px;display:flex;gap:10px">{['å', 'ä', 'ö'].map((c) => <button type="button" class="key" aria-label={`Type ${c}`} onMouseDown={(e) => e.preventDefault()} onClick={() => type(c)}>{c}</button>)}</div>}
+      <div style="min-height:110px;margin-top:18px;max-width:820px">
+        {res && (
+          <div class="rise" role="status">
+            <div style="display:flex;align-items:center;justify-content:center;gap:14px">
+              <p lang="sv" class="sv" style="margin:0;font-size:30px;line-height:1.35">{(() => { let k = -1; return ex.segs.map((x) => { if (x.kind !== 'word') return x.t; k++; return <span style={res.marks[k] ? null : 'background:var(--wrong-soft);color:var(--wrong);border-radius:6px;padding:0 6px'}>{x.t}</span>; }); })()}</p>
+              <SpeakBtn text={said} size={44} />
+            </div>
+            <p style="margin:8px 0 0;font-size:16px;color:var(--muted)">{res.r === 'right' ? 'Perfekt. Writing whole sentences is what makes words usable.' : res.r === 'close' ? (res.order ? 'All the words are right — check the word order.' : 'Nearly — the marked words need another look.') : 'Here is the sentence. The marked words are the ones to look at.'}</p>
+          </div>
+        )}
+      </div>
+      <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
+        {!res && <button type="button" class="btn btn-ghost" style="flex:1" onClick={() => { const out = { r: 'wrong', marks: wordsIn.map(() => false) }; setRes(out); onAnswer('wrong', false); }}>Show me</button>}
+        {!res ? <button type="submit" class="btn btn-primary" style="flex:1.4" disabled={!val.trim()}>Check</button>
+          : <button type="submit" class="btn btn-primary" style="flex:1">Next {Icon.arrow}</button>}
+      </div>
+    </form>
+  );
+}
 
 /* ---------- meet a new word: guess first, then see it ---------- */
 function Intro({ item, known, onDone, autoSpeak }) {
@@ -88,6 +202,12 @@ function Intro({ item, known, onDone, autoSpeak }) {
         )}
       </section>
       <aside style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px">
+        {hasPicture(w.lemma) && (
+          <figure class="pic-card" style="margin:0">
+            <Pic lemma={w.lemma} style="height:clamp(150px,22vh,220px)" />
+            {pick !== null && <figcaption lang="sv" class="sv rise" style="text-align:center;font-size:24px;font-weight:600;margin-top:6px">{w.forms[0] && w.kind.includes('· en') ? `en ${w.lemma}` : w.kind.includes('· ett') ? `ett ${w.lemma}` : w.lemma}</figcaption>}
+          </figure>
+        )}
         {pick !== null && (
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
             <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:40px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
@@ -304,7 +424,8 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
   const knownCount = story.paras.reduce((a, p) => a + p.segs.filter((s) => s.kind === 'word' && (s.name || (s.w !== undefined && known.has(s.w)))).length, 0);
   return (
     <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:32px 48px;margin-top:36px">
-      <article lang="sv" style="flex:1 1 480px;min-width:0">
+ <article lang="sv" style="flex:1 1 480px;min-width:0">
+        {sceneSvg(story.id) && <div class="scene" dangerouslySetInnerHTML={{ __html: sceneSvg(story.id) }} />}
         <h1 class="sv" style="margin:0;font-weight:600;font-size:40px;letter-spacing:-0.01em">{story.title}</h1>
         <p lang="en" style="margin:6px 0 0;font-size:14px;color:var(--muted)">{story.wordCount} words · you know {knownCount} of them · tap any word to see it</p>
         <div style="margin-top:24px;max-width:34em">
@@ -337,6 +458,32 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
 }
 
 /* ---------- end of a round ---------- */
+function CheckEnd({ state, setState, session, stats, onClose, onLearnUnit }) {
+  const pass = stats.total ? stats.right / stats.total : 0;
+  const ok = pass >= 0.8;
+  const left = session.pool.filter((id) => !state.introduced.includes(id));
+  const [done, setDone] = useState(false);
+  const [armed, setArmed] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setArmed(true), 700); return () => clearTimeout(t); }, []);
+  const skip = () => { setState((s) => markKnown(s, session.pool.filter((id) => !s.introduced.includes(id)))); setDone(true); };
+  return (
+    <div class="stage" style="padding-top:28px;max-width:860px">
+      <h1 lang="sv" class="sv" style="margin:0;font-weight:600;font-size:clamp(40px,5vw,54px);letter-spacing:-0.015em;line-height:1.1">{done ? 'Klart.' : ok ? 'Det kan du redan.' : 'Nästan.'}</h1>
+      <p style="margin:12px 0 0;font-size:19px;color:var(--muted);line-height:1.5">
+        {done ? `${session.pool.length} words now count as known. They come back now and then for a quick check, so nothing slips.`
+          : ok ? `${stats.right} of ${stats.total} right. You can skip the ${left.length} words in this part — they'll come back for a light check in a few days.`
+          : `${stats.right} of ${stats.total} right. The words you knew are marked as known; the others are better learned properly — it goes fast when you half know them.`}
+      </p>
+      <div style="margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px">
+        {!done && ok && <button class="btn btn-ghost" style="min-width:220px" disabled={!armed} onClick={() => onLearnUnit(session.units[0])}>Learn them anyway</button>}
+        {!done && ok && <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={skip}>Skip these {left.length} words {Icon.arrow}</button>}
+        {!done && !ok && <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={() => onLearnUnit(session.units[0])}>Learn this part next {Icon.arrow}</button>}
+        {(done || !ok) && <button class="btn btn-ghost" style="min-width:200px" disabled={!armed} onClick={onClose}>Back to the path</button>}
+      </div>
+    </div>
+  );
+}
+
 function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }) {
   const knownNow = new Set(state.introduced);
   const after = coverage(state.introduced);
@@ -375,7 +522,7 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
       </dl>
       <div style="margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px">
         <button class="btn btn-ghost" style="min-width:200px" disabled={!armed} onClick={onClose}>Stop for now</button>
-        {!practice && hasNext ? <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onNext}>Next round · {moreNew ? `${moreNew} new words` : `${Math.min(due, 30)} reviews`} {Icon.arrow}</button>
+        {!practice && hasNext ? <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onNext}>Next round · {moreNew ? `${moreNew} new words` : `${Math.min(due, ROUND_REVIEWS)} reviews`} {Icon.arrow}</button>
           : <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onPractice}>Practise 20 more {Icon.arrow}</button>}
       </div>
     </div>
@@ -383,11 +530,21 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
 }
 
 /* ---------- the session runner ---------- */
-export function Session({ state, setState, session, pickStory, onExit, onNextRound, onPractice }) {
+export function Session({ state, setState, session, pickStory, onExit, onNextRound, onPractice, onLearnUnit }) {
   const [queue, setQueue] = useState(() => {
     const items = session.items;
     const lastIntro = items.map((x) => x.type).lastIndexOf('intro');
-    return items.map((x, k) => (k === lastIntro ? { ...x, last: true } : x));
+    const out = [];
+    const seenNotes = new Set(state.notesSeen || []);
+    items.forEach((x, k) => {
+      // a grammar note comes right before the first word that needs it
+      if (x.type === 'intro') {
+        const note = grammarFor(words[x.w].lemma);
+        if (note && !seenNotes.has(note.id)) { seenNotes.add(note.id); out.push({ type: 'grammar', note, w: x.w }); }
+      }
+      out.push(k === lastIntro ? { ...x, last: true } : x);
+    });
+    return out;
   });
   const [i, setI] = useState(0);
   const [phase, setPhase] = useState(session.items.length ? 'items' : 'end');
@@ -416,6 +573,11 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   const answer = (r, hint) => {
     const key = item.w;
     setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 }));
+    if (item.check) {
+      // a skip test: words you recognise count as known straight away
+      if (r === 'right') setState((s) => markKnown(s, [key]));
+      return;
+    }
     if (item.practice) {
       // practice never pushes a word further away; a miss brings it back for the next real round
       if (r === 'wrong') setState((s) => (s.cards[key] ? { ...s, cards: { ...s.cards, [key]: { ...s.cards[key], due: Date.now() } } } : s));
@@ -432,19 +594,24 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   };
 
   const total = queue.length + (story ? 1 : 0);
-  const label = session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
+  const label = session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'check' ? `Quick check · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
 
   return (
     <div class="session">
       <input id="kb-proxy" aria-hidden="true" tabIndex={-1} style="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;font-size:16px" />
-      {phase === 'end' ? (
+      {phase === 'end' && session.mode === 'check' ? (
+        <CheckEnd state={state} setState={setState} session={session} stats={stats} onClose={onExit} onLearnUnit={onLearnUnit} />
+      ) : phase === 'end' ? (
         <RoundEnd state={state} session={session} before={before} stats={stats} onNext={onNextRound} onClose={onExit} onPractice={onPractice} />
       ) : (
         <>
           <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} />
           {phase === 'story' ? (
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
-          ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
+          ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />
+          : item.type === 'picture' ? <Picture key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+          : item.type === 'translate' ? <Translate key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+          : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'order' ? <Order key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />

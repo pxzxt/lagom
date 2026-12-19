@@ -1,5 +1,6 @@
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
 import content from './content.json';
+import { hasPicture } from './pictures.js';
 
 export { content, Rating };
 export const words = content.words;
@@ -11,7 +12,7 @@ const DAY = 86400000;
 export const today = (d = new Date()) => d.toLocaleDateString('sv-SE'); // YYYY-MM-DD
 
 export function emptyState() {
-  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 35, listening: true, name: '', autoSpeak: true }, created: Date.now() };
+  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 35, listening: true, name: '', autoSpeak: true }, focus: null, skipped: [], created: Date.now() };
 }
 
 function reviveCard(c) {
@@ -41,7 +42,54 @@ export function dueWords(state, now = Date.now()) {
 
 export function nextNewWords(state, n) {
   const seen = new Set(state.introduced);
-  return words.filter((w) => !seen.has(w.id)).slice(0, n).map((w) => w.id);
+  const rest = words.filter((w) => !seen.has(w.id));
+  // a theme picked on the Path screen comes first
+  if (state.focus !== null && state.focus !== undefined) rest.sort((a, b) => (b.unit === state.focus) - (a.unit === state.focus) || a.id - b.id);
+  return rest.slice(0, n).map((w) => w.id);
+}
+
+export function unitProgress(state, u) {
+  const ids = content.units[u].words;
+  const known = ids.filter((id) => state.introduced.includes(id)).length;
+  return { known, total: ids.length };
+}
+
+// Steps of 250 words: A1 has 4 steps, A2 4 more...
+export const STEP = 250;
+export function stepsOf() {
+  const steps = [];
+  let count = 0;
+  content.units.forEach((u, i) => {
+    const s = Math.floor(count / STEP);
+    if (!steps[s]) {
+      const lvl = LEVELS.find((l) => count < l.words) || LEVELS[LEVELS.length - 1];
+      const inLvl = Math.floor((count - (LEVELS[LEVELS.indexOf(lvl) - 1]?.words || 0)) / STEP) + 1;
+      steps[s] = { level: lvl.name, n: inLvl, units: [] };
+    }
+    steps[s].units.push(i);
+    count += u.words.length;
+  });
+  return steps.filter(Boolean);
+}
+
+// Words the learner says they already know: they count as known and come back
+// for a light check later (graded Easy, so first review is in a few days).
+export function markKnown(state, ids, now = new Date()) {
+  let s = state;
+  for (const id of ids) {
+    if (s.introduced.includes(id)) continue;
+    s = grade({ ...s, introduced: [...s.introduced, id] }, id, Rating.Easy, now);
+  }
+  const focusDone = s.focus !== null && s.focus !== undefined && content.units[s.focus].words.every((id) => s.introduced.includes(id));
+  return { ...s, skipped: [...new Set([...(s.skipped || []), ...ids])], focus: focusDone ? null : s.focus };
+}
+
+// A quick check before skipping: recognise a sample of the words.
+export function buildCheck(state, unitIdx, size = 12) {
+  const all = unitIdx.flatMap((u) => content.units[u].words).filter((id) => !state.introduced.includes(id));
+  const sample = shuffle(all).slice(0, size);
+  const items = sample.map((id) => ({ type: hasPicture(words[id].lemma) && Math.random() < 0.4 ? 'picture' : 'meaning', w: id, ex: pickExample(id), check: true }));
+  return { mode: 'check', items, fresh: [], pool: all, units: unitIdx, startedAt: Date.now() };
 }
 
 export function newLeftToday(state) {
@@ -97,6 +145,7 @@ export function distractors(wordId, n = 2) {
 
 export const ROUND_NEW = 10;
 export const ROUND_REVIEWS = 25;
+export const BACKLOG = 120;
 
 export function newToday(state) {
   const d = state.days[today()];
@@ -108,7 +157,27 @@ function reviewType(state, id) {
   const c = state.cards[id];
   if (!c) return 'write';
   const m = c.reps % 3;
-  return m === 1 ? 'meaning' : m === 2 && orderable(id) ? 'order' : 'write';
+  const pic = hasPicture(words[id].lemma);
+  if (m === 1) return pic && c.reps % 2 ? 'picture' : 'meaning';
+  if (m === 2 && orderable(id)) return 'order';
+  // well-known words: write the whole sentence from the English (production)
+  if (m === 0 && c.stability >= 6 && translatable(state, id)) return 'translate';
+  return 'write';
+}
+
+// every word in the sentence is known, and it's short enough to write in one go
+export function translatable(state, id, exi = 0) {
+  const ex = words[id].ex[exi];
+  const ws = ex.segs.filter((s) => s.kind === 'word');
+  return ws.length >= 2 && ws.length <= 7 && ws.every((s) => s.name || (s.w !== undefined && state.introduced.includes(s.w)));
+}
+
+export const hasPic = (id) => hasPicture(words[id].lemma);
+
+// pictures to choose from: the right one + 3 other pictured words
+export function pictureOptions(id) {
+  const pool = words.filter((w) => w.id !== id && hasPicture(w.lemma) && w.en !== words[id].en);
+  return shuffle([id, ...shuffle(pool).slice(0, 3).map((w) => w.id)]);
 }
 
 // a sentence of 3–9 words can be rebuilt from shuffled tiles (trains Swedish word order)
@@ -128,10 +197,13 @@ function otherExample(id, not) {
 
 // One round: up to 10 new words met inside sentences, interleaved with the most overdue reviews.
 export function buildRound(state, { extra = 0, voice = false } = {}) {
-  const due = dueWords(state).slice(0, ROUND_REVIEWS);
-  const want = extra || Math.min(ROUND_NEW, newLeftToday(state));
+  const allDue = dueWords(state);
+  const due = allDue.slice(0, ROUND_REVIEWS);
+  // when reviews pile up, fewer new words until the pile is back under control
+  const cap = allDue.length > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW;
+  const want = extra || Math.min(cap, newLeftToday(state));
   const fresh = nextNewWords(state, want);
-  const reviews = shuffle(due).map((id) => ({ type: reviewType(state, id), w: id, ex: pickExample(id) }));
+  const reviews = shuffle(due).map((id) => { const type = reviewType(state, id); return { type, w: id, ex: type === 'translate' ? 0 : pickExample(id) }; });
   const items = [];
   let r = 0;
   fresh.forEach((id) => {
@@ -160,7 +232,11 @@ export function buildPractice(state, { voice = false, size = 20 } = {}) {
     const stale = (now - (c.last_review || 0)) / 86400000 / 30;
     return { id, s: weak + stale + Math.random() * 0.25 };
   }).sort((a, b) => b.s - a.s).slice(0, size).map((x) => x.id);
-  const items = shuffle(scored).map((id, i) => ({ type: i % 2 ? 'meaning' : 'write', w: id, ex: pickExample(id), practice: true }));
+  const items = shuffle(scored).map((id, i) => {
+    const k = i % 4;
+    const type = k === 0 ? 'write' : k === 1 ? (hasPicture(words[id].lemma) ? 'picture' : 'meaning') : k === 2 && orderable(id) ? 'order' : translatable(state, id) ? 'translate' : 'meaning';
+    return { type, w: id, ex: type === 'translate' ? 0 : pickExample(id), practice: true };
+  });
   if (voice && state.settings.listening && items.length > 4) {
     const id = scored[0];
     items.splice(4, 0, { type: 'listen', w: id, ex: pickExample(id), practice: true });
@@ -205,6 +281,20 @@ export function compareSentence(input, target) {
   const want = target.match(/[A-Za-zÅÄÖåäöÉé]+/g) || [];
   const got = (input.match(/[A-Za-zÅÄÖåäöÉé]+/g) || []).map(strip);
   return want.map((w) => ({ w, ok: got.includes(strip(w)) }));
+}
+
+// whole-sentence answer: 'right' if every word is there in order (accents forgiven as 'close')
+export function checkSentence(input, target) {
+  const tok = (x) => (x.match(/[A-Za-zÅÄÖåäöÉé]+/g) || []).map(strip);
+  const a = tok(input), b = tok(target);
+  if (!a.length) return { r: 'wrong', marks: b.map(() => false) };
+  if (a.join(' ') === b.join(' ')) return { r: 'right', marks: b.map(() => true) };
+  const marks = b.map((w, i) => a[i] === w || noMarks(a[i] || '') === noMarks(w));
+  const sameWords = a.length === b.length && marks.every(Boolean);
+  if (sameWords) return { r: 'close', marks };
+  const hit = b.filter((w) => a.includes(w) || a.some((x) => noMarks(x) === noMarks(w))).length;
+  if (hit === b.length) return { r: 'close', marks, order: true };
+  return { r: hit / b.length >= 0.75 ? 'close' : 'wrong', marks: b.map((w) => a.includes(w) || a.some((x) => noMarks(x) === noMarks(w))) };
 }
 
 export function sentenceText(segs) {

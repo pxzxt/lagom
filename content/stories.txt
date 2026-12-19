@@ -97,3 +97,52 @@ Många reser ut på landet. Vi äter fisk och ^jordgubbar{strawberries}, och vi 
 Sedan dansar alla runt ^midsommarstången{the maypole}. Barnen har blommor i håret. = Then everyone dances around the maypole. The children have flowers in their hair.
 Det är roligt, och ingen vill gå och lägga sig. = It's fun, and nobody wants to go to bed.
 Klockan tre på natten är det fortfarande ljust. = At three in the morning it's still light.
+
+@story mat | Fredag kväll | 69 | What do they have for dessert? | Ice cream | Cake | Fruit
+Det är fredag kväll. Anna och Erik lagar mat tillsammans. Erik lagar kyckling och ris, och Anna gör en soppa. = It's Friday evening. Anna and Erik are cooking together. Erik is making chicken and rice, and Anna is making a soup.
+– Smaka, säger Erik. Behöver den mer salt? = "Taste it," says Erik. "Does it need more salt?"
+– Nej, den är perfekt, säger Anna. Men jag vill ha lite mer potatis. = "No, it's perfect," says Anna. "But I'd like a bit more potato."
+De äter på balkongen. Solen går ner, och det är varmt och skönt. = They eat on the balcony. The sun is going down, and it's warm and nice.
+Efter maten tar Erik fram glass från kylskåpet. Barnen springer ut på balkongen. = After dinner Erik takes ice cream out of the fridge. The children run out onto the balcony.
+– Glass! Toppen! = "Ice cream! Great!"
+
+@story buss | Bussen som inte kom | 67 | How does Sara get to work in the end? | By bike | By bus | By taxi
+Sara står vid bussen varje morgon klockan sju. Men i dag kommer ingen buss. Hon väntar i femton minuter. = Sara stands at the bus every morning at seven. But today no bus comes. She waits for fifteen minutes.
+– Hallå? Är det nån som vet var bussen är? frågar hon. = "Hello? Does anyone know where the bus is?" she asks.
+En gammal man ler. – Ingen aning. Den kommer nog strax. = An old man smiles. "No idea. It'll probably come in a moment."
+Men bussen kommer inte. Sara tittar på klockan. Det är dags att gå. = But the bus doesn't come. Sara looks at the clock. It's time to go.
+Hon går hem igen, tar sin ^cykel{bike} och cyklar till jobbet istället. = She goes home again, takes her bike and cycles to work instead.
+Hon kommer fram i tid. Jag behöver ingen buss, tänker hon och ler. = She arrives on time. I don't need a bus, she thinks, and smiles.
+
+@story halsa | Förkyld | 81 | What does the doctor say Johan needs? | Rest and sleep | Medicine every day | To go to the gym
+Johan vaknar och mår dåligt. Han har ont i halsen och huvudvärk. Han hostar hela tiden. = Johan wakes up and feels bad. He has a sore throat and a headache. He's coughing all the time.
+– Du har feber, säger hans fru. Du ska inte gå till jobbet i dag. = "You have a fever," says his wife. "You shouldn't go to work today."
+Johan ringer vårdcentralen. Han får en tid klockan tio. = Johan calls the health centre. He gets an appointment at ten.
+Läkaren tittar i hans hals och lyssnar när han andas. = The doctor looks in his throat and listens as he breathes.
+– Du är förkyld, säger hon. Du behöver ingen medicin. Du behöver vila och sömn. Drick mycket vatten. = "You have a cold," she says. "You don't need any medicine. You need rest and sleep. Drink lots of water."
+Johan går hem och lägger sig i soffan. Hans fru gör te. – Krya på dig, säger hon. = Johan goes home and lies down on the sofa. His wife makes tea. "Get well soon," she says.
+
+@story skogen | Svamp i skogen | 81 | What do they find in the forest? | Mushrooms and berries | Only stones | A lost cat
+En lördag i september åker familjen till skogen. Det är kallt, men solen lyser. = One Saturday in September the family goes to the forest. It's cold, but the sun is shining.
+Barnen springer före. – Försiktig! säger pappa. Stanna på vägen! = The children run ahead. "Careful!" says Dad. "Stay on the path!"
+Mamma har en karta och en stor påse. Hon vet var det finns svamp. = Mum has a map and a big bag. She knows where there are mushrooms.
+De plockar svamp i en timme. Barnen hittar också bär och äter dem direkt. = They pick mushrooms for an hour. The children also find berries and eat them straight away.
+Vid sjön sätter de sig på en stor sten och fikar. Det är tyst. De hör bara vinden. = By the lake they sit down on a big stone and have fika. It's quiet. They only hear the wind.
+– Det här är det bästa med Sverige, säger mamma. Naturen. = "This is the best thing about Sweden," says Mum. "Nature."
+
+@story intervju | Intervjun | 86 | How does Lars feel after the interview? | Pleased | Disappointed | Angry
+Lars söker ett nytt jobb. I dag har han en intervju klockan nio. Han är lite nervös. = Lars is looking for a new job. Today he has an interview at nine. He's a little nervous.
+Han tar på sig en vit skjorta och hans bästa byxor. Han kollar adressen på telefonen. = He puts on a white shirt and his best trousers. He checks the address on his phone.
+Tåget är försenat, men han kommer fram i tid ändå. = The train is late, but he arrives on time anyway.
+Chefen är snäll. Hon frågar om hans utbildning och erfarenhet. Lars svarar lugnt. = The boss is kind. She asks about his education and experience. Lars answers calmly.
+– Har du några frågor? säger hon. = "Do you have any questions?" she says.
+– Ja. När kan jag börja? säger Lars. Chefen skrattar. = "Yes. When can I start?" says Lars. The boss laughs.
+På vägen hem ringer han sin fru. – Det gick bra, säger han. Jag är nöjd. = On the way home he calls his wife. "It went well," he says. "I'm pleased."
+
+@story overraskning | En överraskning | 86 | Why was Maja's family so quiet? | They were planning a party for her | They were angry with her | They were ill
+Maja har födelsedag i dag, men ingen säger grattis. Erik säger knappt hej. Barnen tittar på tv. = It's Maja's birthday today, but nobody says happy birthday. Erik barely says hi. The children are watching TV.
+Maja är besviken. Har de glömt? tänker hon. Hon går till jobbet och känner sig ensam. = Maja is disappointed. Have they forgotten? she thinks. She goes to work and feels lonely.
+På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In the evening she comes home. The house is dark. She turns on the lamp.
+– Grattis! säger alla. Hennes familj, hennes mamma och alla hennes vänner står i köket. = "Happy birthday!" everyone says. Her family, her mum and all her friends are standing in the kitchen.
+Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
+– Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."

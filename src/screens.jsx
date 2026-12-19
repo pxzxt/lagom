@@ -1,5 +1,7 @@
 import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
-import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS } from './engine.js';
+import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, stepsOf, unitProgress, markKnown } from './engine.js';
+import { hasPicture, pictureSvg } from './pictures.js';
+import { NOTES } from './grammar.js';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
@@ -11,6 +13,7 @@ export function Rail({ route, go }) {
     <nav class="rail" aria-label="Main">
       <div class="wordmark">lagom</div>
       {item('today', 'Today', Icon.home)}
+      {item('path', 'Path', Icon.path)}
       {item('stories', 'Stories', Icon.book)}
       {item('words', 'Words', Icon.words)}
       <div class="rail-foot">Works offline<br />on this iPad</div>
@@ -41,7 +44,7 @@ export function Today({ state, start, startExtra, practise, go }) {
   const lvl = levelInfo(state.introduced.length);
   const first = state.introduced.length === 0;
   const doneToday = !due && !left;
-  const roundNew = Math.min(ROUND_NEW, left), roundRev = Math.min(ROUND_REVIEWS, due);
+  const roundNew = Math.min(due > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW, left), roundRev = Math.min(ROUND_REVIEWS, due);
   const minutes = Math.max(3, Math.round(due * 0.2 + left * 0.9));
   const hour = new Date().getHours();
   const hello = hour < 10 ? 'God morgon' : hour >= 18 ? 'God kväll' : 'Hej';
@@ -83,7 +86,12 @@ export function Today({ state, start, startExtra, practise, go }) {
             {remaining > 0 && <button class="btn btn-ghost" style="margin-top:12px" onClick={startExtra}>Learn 10 more words</button>}
           </>
         )}
-        <button class="link-btn" style="align-self:flex-start;margin-top:10px" onClick={() => go('stories')}>Read a story instead</button>
+        {due > BACKLOG && <p style="margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--saffron-ink)">{due} words are waiting. Rounds now bring 5 new words instead of 10 until the pile is smaller — recalling what you have is worth more right now.</p>}
+        {state.focus !== null && state.focus !== undefined && unitProgress(state, state.focus).known < unitProgress(state, state.focus).total && <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">Next new words come from <strong style="color:var(--ink)">{content.units[state.focus].title}</strong>. <button class="link-btn" style="font-size:14px;padding:0" onClick={() => go('path')}>Change</button></p>}
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
+          <button class="link-btn" onClick={() => go('stories')}>Read a story instead</button>
+          <button class="link-btn" onClick={() => go('path')}>Skip what you know</button>
+        </div>
 
         <div style="margin-top:auto;padding-top:24px">
           <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted)"><span>On the way to <strong style="color:var(--ink);font-weight:600">{lvl.next.name}</strong></span><span class="num">{state.introduced.length} / {lvl.next.words.toLocaleString('en').replace(',', ' ')} words</span></div>
@@ -226,7 +234,7 @@ export function Words({ state, setState, practise }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.6 · word-order practice.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 2.0 · pictures, grammar notes, whole-sentence writing, path & skipping.</p>
         </div>
       </aside>
     </main>
@@ -272,5 +280,107 @@ function VoicePicker({ state, setState }) {
       </label>
       <p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">The Lagom voice is recorded into the app and works offline. Choosing a voice plays a sample.</p>
     </div>
+  );
+}
+
+
+/* ---------- the path: every theme, in order; pick one or skip what you know ---------- */
+export function Path({ state, setState, learnUnit, check }) {
+  const steps = useMemo(() => stepsOf(), []);
+  const [open, setOpen] = useState(() => {
+    const firstOpen = steps.findIndex((st) => st.units.some((u) => unitProgress(state, u).known < unitProgress(state, u).total));
+    return Math.max(0, firstOpen);
+  });
+  const [confirm, setConfirm] = useState(null);
+  return (
+    <main class="page">
+      <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Your path</h1>
+      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:60ch;line-height:1.5">Words come in order of how often Swedes use them, grouped in small themes. Already know some Swedish? Take a quick check and skip a theme or a whole step. Want a theme now? Make it next — words from themes you skipped show pale in its sentences, tap them to see.</p>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:14px">
+        {steps.map((st, si) => {
+          const prog = st.units.reduce((a, u) => { const p = unitProgress(state, u); return { k: a.k + p.known, t: a.t + p.total }; }, { k: 0, t: 0 });
+          const isOpen = open === si;
+          const done = prog.k === prog.t;
+          return (
+            <section class="paper" style="padding:0;overflow:hidden">
+              <button class="step-head" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? -1 : si)}>
+                <span class="step-badge" style={done ? 'background:var(--sage);color:#fff' : ''}>{st.level}<small>{st.n}</small></span>
+                <span style="flex:1;text-align:left"><span style="display:block;font-size:19px;font-weight:600">{st.level} · step {st.n}</span><span class="num" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{st.units.length} themes · {prog.k} of {prog.t} words known</span></span>
+                <span aria-hidden="true" style="width:120px;height:5px;border-radius:3px;background:var(--line);overflow:hidden"><span style={{ display: 'block', height: '100%', width: `${(prog.k / prog.t) * 100}%`, background: 'var(--sage)' }} /></span>
+                <span aria-hidden="true" style={`transition:transform 200ms var(--ease-out);transform:rotate(${isOpen ? 90 : 0}deg);color:var(--muted)`}>›</span>
+              </button>
+              {isOpen && (
+                <div class="rise" style="padding:4px 22px 20px">
+                  {!done && <div style="display:flex;justify-content:flex-end;margin:0 0 6px"><button class="btn btn-ghost btn-small" onClick={() => check(st.units.filter((u) => unitProgress(state, u).known < unitProgress(state, u).total), 20)}>I know this step — quick check</button></div>}
+                  <ul style="list-style:none;margin:0;padding:0">
+                    {st.units.map((u) => {
+                      const p = unitProgress(state, u);
+                      const unit = content.units[u];
+                      const full = p.known === p.total;
+                      const isFocus = state.focus === u;
+                      const pic = unit.words.map((id) => words[id].lemma).find((l) => hasPicture(l));
+                      return (
+                        <li class="unit-row">
+                          <span class="unit-pic" aria-hidden="true" dangerouslySetInnerHTML={{ __html: pic ? pictureSvg(pic) : '' }} />
+                          <span style="flex:1;min-width:0">
+                            <span lang="sv" class="sv" style="display:block;font-size:20px;font-weight:600">{unit.title}{isFocus && <span class="tag-next">next</span>}</span>
+                            <span lang="sv" style="display:block;margin-top:2px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{unit.words.slice(0, 7).map((id) => words[id].lemma).join(' · ')}</span>
+                          </span>
+                          <span class="num" style="font-size:14px;color:var(--muted);min-width:52px;text-align:right">{p.known}/{p.total}</span>
+                          {full ? <span style="color:var(--sage-deep);display:flex;align-items:center;gap:6px;font-size:14px;min-width:150px;justify-content:flex-end">{Icon.check}Known</span> : (
+                            <span style="display:flex;gap:8px;min-width:150px;justify-content:flex-end;flex-wrap:wrap">
+                              {!isFocus && <button class="btn btn-ghost btn-small" onClick={() => learnUnit(u)}>Learn next</button>}
+                              <button class="btn btn-ghost btn-small" onClick={() => check([u], 10)}>Skip</button>
+                            </span>
+                          )}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  {!done && (
+                    <p style="margin:14px 0 0;font-size:13px;color:var(--muted)">
+                      Sure you know it all? <button class="link-btn" style="font-size:13px;padding:0" onClick={() => setConfirm(si)}>Mark the whole step as known without a check</button>
+                    </p>
+                  )}
+                  {confirm === si && (
+                    <div class="rise" style="margin-top:10px;padding:14px 16px;border-radius:12px;background:var(--paper-2);display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+                      <span style="flex:1;min-width:240px;font-size:15px">{prog.t - prog.k} words will count as known and come back for a light check in a few days.</span>
+                      <button class="btn btn-ghost btn-small" onClick={() => setConfirm(null)}>Cancel</button>
+                      <button class="btn btn-primary btn-small" onClick={() => { setState((s) => markKnown(s, st.units.flatMap((u) => content.units[u].words))); setConfirm(null); }}>Mark as known</button>
+                    </div>
+                  )}
+                </div>
+              )}
+            </section>
+          );
+        })}
+      </div>
+      <Grammar state={state} />
+    </main>
+  );
+}
+
+function Grammar({ state }) {
+  const [open, setOpen] = useState(null);
+  const seen = new Set(state.notesSeen || []);
+  return (
+    <section style="margin-top:40px">
+      <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">How Swedish works</h2>
+      <p style="margin:6px 0 0;font-size:15px;color:var(--muted);max-width:60ch;line-height:1.5">{NOTES.length} short notes. Each appears once in a round, just before the first word that needs it. Read them again here any time.</p>
+      <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start">
+        {NOTES.map((n) => (
+          <button class="paper g-card" aria-expanded={open === n.id} onClick={() => setOpen(open === n.id ? null : n.id)}>
+            <span style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.04em">{n.tag}{seen.has(n.id) && <span style="color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500">· seen</span>}</span>
+            <span style="display:block;margin-top:6px;font-size:17px;font-weight:600;line-height:1.3">{n.title}</span>
+            {open === n.id && (
+              <span class="rise" style="display:block;margin-top:10px;text-align:left">
+                <span style="display:block;font-size:15px;line-height:1.5;color:var(--ink-2)">{n.rule}</span>
+                {n.ex.map(([sv, en]) => <span style="display:block;margin-top:8px"><span lang="sv" class="sv" style="display:block;font-size:20px" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><span style="font-size:13px;color:var(--muted)">{en}</span></span>)}
+              </span>
+            )}
+          </button>
+        ))}
+      </div>
+    </section>
   );
 }

@@ -53,11 +53,11 @@ for (const raw of fs.readFileSync(path.join(dir, 'words.txt'), 'utf8').split('\n
 const lemmaIndex = new Map(words.map((w) => [w.lemma.toLowerCase(), w.id]));
 const errors = [];
 
-function resolve(seg, knownMax, where) {
+function resolve(seg, knownMax, where, self) {
   // knownMax: words with id < knownMax are known
   const lw = seg.t.toLowerCase();
   if (NAMES.has(lw)) return { ...seg, name: true };
-  const owner = formOwner.get(lw);
+  const owner = seg.target && self !== undefined ? self : formOwner.get(lw);
   if (seg.pale) {
     if (owner === undefined && !seg.gloss) errors.push(`${where}: pale word "${seg.t}" has no gloss`);
     return { ...seg, w: owner, gloss: seg.gloss || (owner !== undefined ? words[owner].en : undefined) };
@@ -69,7 +69,7 @@ function resolve(seg, knownMax, where) {
 
 for (const w of words) {
   w.ex = w.ex.map((e, i) => {
-    const segs = segment(e.sv).map((s) => (s.kind === 'word' ? resolve(s, w.id, `${w.lemma} ex${i + 1}`) : s));
+    const segs = segment(e.sv).map((s) => (s.kind === 'word' ? resolve(s, w.id, `${w.lemma} ex${i + 1}`, w.id) : s));
     const tgt = segs.find((s) => s.target);
     if (!tgt) errors.push(`${w.lemma} ex${i + 1}: no *target*`);
     else if (!w.forms.includes(tgt.t.toLowerCase())) errors.push(`${w.lemma} ex${i + 1}: target "${tgt.t}" not in forms`);
