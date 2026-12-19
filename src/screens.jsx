@@ -226,7 +226,7 @@ export function Words({ state, setState, practise }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.4 · voice picker.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.5 · natural Swedish voice.</p>
         </div>
       </aside>
     </main>
@@ -261,16 +261,16 @@ function VoicePicker({ state, setState }) {
     return () => { clearTimeout(t); synth.removeEventListener && synth.removeEventListener('voiceschanged', f); };
   }, []);
   const cur = state.settings.voice || '';
-  const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak('Hej! Jag heter Lagom. Hur mår du?'), 50); };
+  const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak('Hej, Anna!'), 50); };
   return (
     <div style="margin-top:12px">
       <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Swedish voice
         <select id="voice" value={cur} onChange={(e) => pick(e.currentTarget.value)} style="max-width:170px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
-          <option value="">Best available</option>
-          {voices.map((v) => <option value={v.voiceURI}>{v.name}</option>)}
+          <option value="">Lagom voice (natural)</option>
+          {voices.map((v) => <option value={v.voiceURI}>iPad: {v.name}</option>)}
         </select>
       </label>
-      <p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">{voices.length ? `${voices.length} Swedish voice${voices.length > 1 ? 's' : ''} found on this iPad. Choosing one plays a sample.` : 'No Swedish voice found yet.'}</p>
+      <p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">The Lagom voice is recorded into the app and works offline. Choosing a voice plays a sample.</p>
     </div>
   );
 }

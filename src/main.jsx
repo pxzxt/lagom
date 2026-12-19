@@ -25,7 +25,7 @@ function App() {
   const [session, setSession] = useState(null);
   const [reading, setReading] = useState(null);
   const ref = useRef(null);
-  const voice = useSwedishVoice();
+  const voice = true; // the built-in voice is always there
   const [round, setRound] = useState(0);
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 

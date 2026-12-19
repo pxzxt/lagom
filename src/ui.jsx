@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { words } from './engine.js';
+import { audioKey } from './audiokey.js';
 
 export const Icon = {
   home: <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20H4z" /><path d="M10 20v-5h4v5" /></svg>,
@@ -84,7 +85,21 @@ let speakingId = 0;
 const listeners = new Set();
 const notify = () => listeners.forEach((f) => f(speakingId));
 
-export function speak(text, rate = 0.9, id = 0) {
+// Built-in natural voice: pre-recorded clips shipped with the app (work offline).
+// Falls back to the iPad's own Swedish voice if a clip is missing.
+const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+let player = null;
+function getPlayer() {
+  if (!player && typeof Audio !== 'undefined') { player = new Audio(); player.preload = 'auto'; }
+  return player;
+}
+if (typeof document !== 'undefined') {
+  // iPad only lets audio play after a first touch: unlock the player on the first tap anywhere
+  const unlock = () => { const p = getPlayer(); if (p && !p.src) { p.src = SILENT; p.play().then(() => p.pause()).catch(() => {}); } };
+  document.addEventListener('pointerdown', unlock, { once: true, capture: true });
+}
+
+function systemSpeak(text, rate, id) {
   try {
     const synth = window.speechSynthesis;
     if (!synth || !text) return false;
@@ -101,6 +116,25 @@ export function speak(text, rate = 0.9, id = 0) {
   } catch (e) { return false; }
 }
 
+export function speak(text, rate = 0.9, id = 0) {
+  if (!text) return false;
+  if (chosenVoice) return systemSpeak(text, rate, id);
+  const p = getPlayer();
+  if (!p) return systemSpeak(text, rate, id);
+  try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {}
+  p.pause();
+  p.onended = p.onerror = null;
+  p.src = `./audio/${audioKey(text)}.mp3`;
+  p.playbackRate = rate < 0.8 ? 0.72 : 1;
+  try { p.preservesPitch = true; p.webkitPreservesPitch = true; } catch (e) {}
+  speakingId = id; notify();
+  const done = () => { if (speakingId === id) { speakingId = 0; notify(); } };
+  p.onended = done;
+  p.onerror = () => { p.onerror = null; systemSpeak(text, rate, id); };
+  p.play().catch((e) => { if (e && e.name !== 'AbortError') systemSpeak(text, rate, id); });
+  return true;
+}
+
 let nextId = 1;
 // A small speaker button that reads a Swedish text aloud. Tap again while it plays to hear it slower.
 export function SpeakBtn({ text, size = 44, label = 'Listen' }) {
@@ -108,7 +142,7 @@ export function SpeakBtn({ text, size = 44, label = 'Listen' }) {
   const [playing, setPlaying] = useState(false);
   const slow = useRef(false);
   useEffect(() => { const f = (cur) => setPlaying(cur === id); listeners.add(f); return () => listeners.delete(f); }, []);
-  if (typeof window === 'undefined' || !window.speechSynthesis) return null;
+  if (typeof window === 'undefined') return null;
   const onClick = (e) => {
     e.preventDefault(); e.stopPropagation();
     slow.current = playing ? !slow.current : false;

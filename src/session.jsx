@@ -331,7 +331,6 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
 
 /* ---------- the session runner ---------- */
 export function Session({ state, setState, session, pickStory, onExit, onNextRound, onPractice }) {
-  const voice = useSwedishVoice();
   const [queue, setQueue] = useState(() => {
     const items = session.items;
     const lastIntro = items.map((x) => x.type).lastIndexOf('intro');
@@ -345,8 +344,6 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const graded = useRef(new Set());
 
-  // drop the listening item when the iPad has no Swedish voice
-  useEffect(() => { if (voice === false) setQueue((q) => q.filter((x, k) => x.type !== 'listen' || k < i)); }, [voice]);
 
   const next = () => {
     if (i + 1 < queue.length) { setI(i + 1); return; }
