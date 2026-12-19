@@ -226,7 +226,7 @@ export function Words({ state, setState, practise }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.5 · natural Swedish voice.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.6 · word-order practice.</p>
         </div>
       </aside>
     </main>
@@ -241,7 +241,7 @@ export function Welcome({ onDone }) {
         <img src="./icon-192.png" alt="" width="64" height="64" style="border-radius:16px;display:block" />
         <h1 lang="sv" class="sv" style="margin:28px 0 0;font-weight:600;font-size:clamp(40px,6vw,54px);letter-spacing:-0.015em;line-height:1.1">Välkommen.</h1>
         <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--ink-2)">Lagom teaches you to read and write Swedish, starting with the words people use most. Every new word arrives inside a sentence you can already understand, and comes back just before you would forget it.</p>
-        <p style="margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--muted)">About 10 minutes a day. Everything stays on this iPad and works offline.</p>
+        <p style="margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--muted)">About 30 minutes a day at full pace, in rounds of 10 words. Everything stays on this iPad and works offline.</p>
         <label for="name" style="display:block;margin-top:34px;font-size:15px;font-weight:600">What should we call you?</label>
         <input id="name" value={name} onInput={(e) => setName(e.currentTarget.value)} maxLength={30} autocomplete="given-name" autocapitalize="words" enterkeyhint="go" placeholder="Your first name"
           style="margin-top:10px;width:100%;height:60px;border-radius:14px;border:1px solid var(--line);background:#fff;padding:0 18px;font-size:20px" />

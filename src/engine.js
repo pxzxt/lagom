@@ -68,10 +68,10 @@ export function coverage(ids) {
 }
 
 export const LEVELS = [
-  { name: 'A1', words: 500 },
-  { name: 'A2', words: 1000 },
-  { name: 'B1', words: 2500 },
-  { name: 'B2', words: 5000 },
+  { name: 'A1', words: 1000 },
+  { name: 'A2', words: 2000 },
+  { name: 'B1', words: 3000 },
+  { name: 'B2', words: 4000 },
 ];
 
 export function levelInfo(known) {
@@ -96,7 +96,7 @@ export function distractors(wordId, n = 2) {
 }
 
 export const ROUND_NEW = 10;
-export const ROUND_REVIEWS = 30;
+export const ROUND_REVIEWS = 25;
 
 export function newToday(state) {
   const d = state.days[today()];
@@ -107,7 +107,15 @@ export function newToday(state) {
 function reviewType(state, id) {
   const c = state.cards[id];
   if (!c) return 'write';
-  return c.reps % 3 === 1 ? 'meaning' : 'write';
+  const m = c.reps % 3;
+  return m === 1 ? 'meaning' : m === 2 && orderable(id) ? 'order' : 'write';
+}
+
+// a sentence of 3–9 words can be rebuilt from shuffled tiles (trains Swedish word order)
+export function orderable(id, exi = 0) {
+  const ex = words[id].ex[exi] || words[id].ex[0];
+  const n = ex.segs.filter((s) => s.kind === 'word').length;
+  return n >= 3 && n <= 9;
 }
 
 function otherExample(id, not) {
@@ -134,6 +142,8 @@ export function buildRound(state, { extra = 0, voice = false } = {}) {
   const writes = fresh.map((id) => ({ type: 'write', w: id, ex: otherExample(id, 0), first: true }));
   writes.forEach((w, i) => { items.push(w); if (r < reviews.length && i % 2) items.push(reviews[r++]); });
   while (r < reviews.length) items.push(reviews[r++]);
+  // second retrieval of each new word at the end of the round (successive relearning)
+  shuffle(fresh).forEach((id) => items.push({ type: 'meaning', w: id, ex: otherExample(id, 0), retry: true }));
   if (voice && state.settings.listening && state.introduced.length >= 8 && items.length) {
     const id = state.introduced[Math.floor(Math.random() * state.introduced.length)];
     items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });

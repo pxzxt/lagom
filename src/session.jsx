@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords } from './engine.js';
+import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords } from './engine.js';
 import { Sv, Icon, speak, useSwedishVoice, SpeakBtn } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
@@ -134,6 +134,59 @@ function Meaning({ item, known, onAnswer, onNext }) {
         {pick !== null && pick !== right && <p class="rise" role="status" style="margin:0;font-size:17px;color:var(--wrong)">{ex.en}</p>}
       </div>
       {pick !== null && pick !== right && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
+    </div>
+  );
+}
+
+
+/* ---------- rebuild the sentence (Swedish word order) ---------- */
+function Order({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  // lower-case every tile except names, so the capital letter doesn't give away the first word
+  const target = ex.segs.filter((s) => s.kind === 'word').map((s) => (s.name ? s.t : s.t.toLowerCase()));
+  const tiles = useMemo(() => {
+    let t = shuffle(target.map((x, k) => ({ x, k })));
+    if (t.every((o, k) => o.k === k)) t = [...t.slice(1), t[0]];
+    return t;
+  }, [item]);
+  const [placed, setPlaced] = useState([]);
+  const [res, setRes] = useState(null);
+  const left = tiles.filter((t) => !placed.includes(t));
+  const check = () => {
+    const ok = placed.map((t) => t.x.toLowerCase()).join(' ') === target.map((x) => x.toLowerCase()).join(' ');
+    setRes(ok ? 'right' : 'wrong');
+    onAnswer(ok ? 'right' : 'close', false);
+  };
+  const said = sentenceText(ex.segs);
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:6vh">
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Put the words in order</p>
+      <h1 style="margin:10px 0 0;font-size:22px;font-weight:500;color:var(--ink-2)">{ex.en}</h1>
+      <div lang="sv" aria-label="Your sentence" style={`margin-top:28px;min-height:76px;width:100%;max-width:820px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;padding:12px;border-bottom:2px solid ${res === 'right' ? 'var(--sage)' : res === 'wrong' ? 'var(--falu)' : 'var(--line)'}`}>
+        {placed.map((t) => <button class="tile" disabled={!!res} onClick={() => setPlaced(placed.filter((p) => p !== t))}>{t.x}</button>)}
+      </div>
+      {!res && (
+        <div lang="sv" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:820px">
+          {left.map((t) => <button class="tile tile-free" onClick={() => setPlaced([...placed, t])}>{t.x}</button>)}
+        </div>
+      )}
+      <div style="min-height:110px;margin-top:20px">
+        {res && (
+          <div class="rise" role="status">
+            <div style="display:flex;align-items:center;justify-content:center;gap:14px">
+              <p lang="sv" class="sv" style={`margin:0;font-size:30px;color:${res === 'right' ? 'var(--sage-deep)' : 'var(--ink)'}`}>{said}</p>
+              <SpeakBtn text={said} size={44} />
+            </div>
+            <p style="margin:8px 0 0;font-size:16px;color:var(--muted)">{res === 'right' ? 'Rätt — that’s Swedish word order.' : 'This is the right order. Note where the verb goes: second in the sentence.'}</p>
+          </div>
+        )}
+      </div>
+      <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
+        {!res && <button class="btn btn-ghost" style="flex:1" disabled={!placed.length} onClick={() => setPlaced([])}>Clear</button>}
+        {!res ? <button class="btn btn-primary" style="flex:1.4" disabled={left.length > 0} onClick={check}>Check</button>
+          : <button class="btn btn-primary" style="flex:1" onClick={onNext}>Next {Icon.arrow}</button>}
+      </div>
     </div>
   );
 }
@@ -393,6 +446,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+              : item.type === 'order' ? <Order key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
                 : <Listen key={i} item={item} onNext={next} />}
         </>
