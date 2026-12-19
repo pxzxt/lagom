@@ -1,6 +1,18 @@
 import { render } from 'preact';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import './styles.css';
+import { registerSW } from 'virtual:pwa-register';
+
+// Check for a new version on every launch and whenever the app comes back to the screen.
+registerSW({
+  immediate: true,
+  onRegisteredSW(_url, r) {
+    if (!r) return;
+    const check = () => r.update().catch(() => {});
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
+    setInterval(check, 30 * 60 * 1000);
+  },
+});
 import { buildRound, buildPractice, nextStory } from './engine.js';
 import { load, save } from './store.js';
 import { Rail, Today, Stories, Words, Welcome } from './screens.jsx';
