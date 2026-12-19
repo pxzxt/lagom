@@ -1,0 +1,50 @@
+# @story id | title | unlocked after unit N (1-based) | question | right answer | wrong | wrong
+# Paragraph lines: Swedish = English. ^word{gloss} = new word shown pale.
+
+@story maja | God morgon, Maja | 10 | Why doesn't Erik eat breakfast? | He doesn't have time | He isn't hungry | There is no food
+Det är morgon. Klockan är sex. Maja vaknar. Det är mörkt och kallt ute, men det är varmt i huset. = It's morning. It's six o'clock. Maja wakes up. It's dark and cold outside, but it's warm in the house.
+Erik sover. Barnen sover också. Maja går till ^köket och dricker en kopp kaffe. Kaffet är varmt och gott. = Erik is asleep. The children are asleep too. Maja goes to the kitchen and drinks a cup of coffee. The coffee is hot and good.
+Sedan kommer Erik. – Hej, säger han. Hur mår du? = Then Erik comes. "Hi," he says. "How are you?"
+– Bra, tack. Vill du ha kaffe? = "Fine, thanks. Would you like some coffee?"
+– Ja tack. Men jag hinner inte äta frukost. Jag ska till jobbet. = "Yes please. But I don't have time to eat breakfast. I have to go to work."
+– Nu? Klockan är bara sex! = "Now? It's only six!"
+– Ja, jag vet. Men jag har inte tid. = "Yes, I know. But I don't have time."
+Erik dricker lite kaffe och går. Det är tyst i huset. Maja ^ler. Bra, tycker hon. = Erik drinks a little coffee and leaves. It's quiet in the house. Maja smiles. Good, she thinks.
+
+@story kall | En kall morgon | 12 | What does Anna have for breakfast? | Only a cup of coffee | Bread and coffee | Nothing at all
+Det är en kall morgon. Anna vaknar klockan sex, men hon vill inte gå ^upp{up}. = It's a cold morning. Anna wakes up at six, but she doesn't want to get up.
+Hon tar på sig en tjock tröja och går till köket. Hon hinner inte äta frukost, så hon dricker bara en kopp kaffe. = She puts on a thick sweater and goes to the kitchen. She doesn't have time to eat breakfast, so she just drinks a cup of coffee.
+Ute är det mörkt och tyst. Snön knarrar under skorna. = Outside it's dark and quiet. The snow crunches under her shoes.
+Anna tar bussen. På bussen sitter en gammal man. Han läser ^tidningen{the newspaper}. = Anna takes the bus. On the bus an old man is sitting. He's reading the newspaper.
+– God morgon, säger han och ler. Anna ler också. = "Good morning," he says, smiling. Anna smiles too.
+Plötsligt känns morgonen lite varmare. = Suddenly the morning feels a little warmer.
+
+@story familj | Min familj | 16 | Where does Johan's family live? | In a small flat in Gothenburg | In a big house in Stockholm | In a small house by the sea
+Jag heter Johan och jag bor i Göteborg med min familj. Vi bor i en liten lägenhet med tre rum. = My name is Johan and I live in Gothenburg with my family. We live in a small flat with three rooms.
+Min ^fru{wife} heter Sara. Hon är glad och hon ler mycket. Vi har två barn, Maja och Lars. = My wife is called Sara. She's cheerful and smiles a lot. We have two children, Maja and Lars.
+På måndag vill barnen inte vakna och jag vill inte gå till jobbet. = On Monday the kids don't want to wake up and I don't want to go to work.
+Men på fredag är vi glada. Vi fikar i köket och vi städar inte. = But on Friday we're happy. We have a fika in the kitchen and we don't clean.
+I helgen vaknar vi sent. Sedan äter vi en stor frukost och går ut. Jag älskar min familj. = At the weekend we wake up late. Then we eat a big breakfast and go out. I love my family.
+
+@story vader | Vädret i Sverige | 18 | What is a Swedish winter like? | Long and dark | Short and warm | Light and rainy
+I Sverige är vintern lång och mörk. Det snöar och det blåser, och det är ofta många ^minusgrader{degrees below zero}. = In Sweden the winter is long and dark. It snows and it's windy, and it's often many degrees below zero.
+Klockan tre är det redan mörkt ute. Alla vill bara sova. = At three o'clock it's already dark outside. Everyone just wants to sleep.
+Men på sommaren är det ljust. Det är ljust klockan tre på morgonen och det är ljust sent på kvällen. = But in summer it's light. It's light at three in the morning and it's light late in the evening.
+Alla är ute och alla är glada. Vi äter ute och vi fikar i solen. = Everyone is outside and everyone is happy. We eat outside and have fika in the sun.
+Sedan kommer regnet, och sedan kommer vintern igen. = Then the rain comes, and then winter comes again.
+
+@story tag | På stationen | 22 | Who has the tickets? | Anna | Erik | No one, they buy new ones
+Anna och Erik ska resa till Göteborg. De ska ta tåget. Klockan är sex och det är mörkt och kallt. = Anna and Erik are travelling to Gothenburg. They're taking the train. It's six o'clock and it's dark and cold.
+Erik har biljetterna. Men på stationen hittar han dem inte. = Erik has the tickets. But at the station he can't find them.
+– Var är biljetterna? säger han. De är inte här! Han är inte glad. = "Where are the tickets?" he says. "They're not here!" He isn't happy.
+– Vänta, säger Anna och ler. Hon har biljetterna i ^fickan{her pocket}. = "Wait," says Anna, smiling. She has the tickets in her pocket.
+– Förlåt, säger Erik. Jag är så trött. = "Sorry," says Erik. "I'm so tired."
+Tåget kommer. De sitter vid fönstret och dricker kaffe. Ute är det snö. Efter tre ^timmar{hours} är de framme. = The train comes. They sit by the window and drink coffee. Outside there's snow. After three hours they've arrived.
+
+@story svenska | Svenska är svårt | 24 | What helps Lars? | Reading a little every day and asking Maja | Watching films all night | Nothing helps him
+Lars lär sig svenska. Han tycker att det är svårt. Det är så många ord! = Lars is learning Swedish. He thinks it's difficult. There are so many words!
+Han glömmer orden och han minns inte meningarna. Men han försöker igen. = He forgets the words and he doesn't remember the sentences. But he tries again.
+Han läser lite på morgonen och han skriver nya ord på kvällen. = He reads a little in the morning and he writes new words in the evening.
+– Kan du hjälpa mig? frågar han Maja. – Ja, säger hon. Fråga mig, så svarar jag. = "Can you help me?" he asks Maja. "Yes," she says. "Ask me and I'll answer."
+Efter en vecka förstår Lars lite ^mer{more}. Det är inte lätt, men det känns bra. = After a week Lars understands a little more. It's not easy, but it feels good.
+Och en dag börjar han läsa en bok på svenska. = And one day he starts reading a book in Swedish.

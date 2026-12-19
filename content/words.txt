@@ -1,0 +1,302 @@
+# Format: lemma | english | kind | forms (comma) | sentence = translation ; sentence = translation
+# *x* marks the target form. ^x marks a later word shown pale with its gloss (tap to see).
+# Names are always allowed: Anna Erik Sara Lars Maja Johan Stockholm Sverige Göteborg
+
+@unit Hej!
+hej | hi, hello | greeting | hej | *Hej*, Anna! = Hi, Anna! ; *Hej*, Erik! = Hi, Erik!
+jag | I | pronoun | jag | *Jag* ^är Anna. = I am Anna.
+är | am, is, are | verb · vara | är | Jag *är* Anna. = I am Anna. ; Jag *är* Erik. = I'm Erik.
+ja | yes | word | ja | *Ja*, jag är Sara. = Yes, I'm Sara.
+nej | no | word | nej | *Nej*, jag är Anna. = No, I'm Anna.
+du | you | pronoun | du | *Du* är Erik. = You are Erik. ; Är *du* Sara? = Are you Sara?
+och | and | word | och | Jag är Anna *och* du är Erik. = I'm Anna and you're Erik.
+han | he | pronoun | han | *Han* är Lars. = He is Lars. ; Är *han* Johan? = Is he Johan?
+hon | she | pronoun | hon | *Hon* är Maja. = She is Maja. ; Nej, *hon* är Sara. = No, she's Sara.
+inte | not | adverb | inte | Jag är *inte* Sara. = I'm not Sara. ; Han är *inte* Erik. = He isn't Erik.
+
+@unit Här och där
+det | it, that | pronoun | det | *Det* är Anna. = It's Anna. ; Är *det* du? = Is that you?
+vi | we | pronoun | vi | *Vi* är Anna och Erik. = We are Anna and Erik.
+ni | you (more than one) | pronoun | ni | Är *ni* Sara och Lars? = Are you Sara and Lars?
+här | here | adverb | här | Jag är *här*. = I'm here. ; Är du *här*? = Are you here?
+där | there | adverb | där | Hon är *där*. = She's there. ; Är Erik *där*? = Is Erik there?
+de | they | pronoun | de | *De* är där. = They are there. ; *De* är inte här. = They aren't here.
+vad | what | pronoun | vad | *Vad* är det? = What is it? ; *Vad* är det där? = What's that over there?
+var | where; (also: was) | adverb | var | *Var* är du? = Where are you? ; *Var* är Anna? = Where is Anna?
+en | a, an (en-word) | article | en | Det är *en* ^man. = It's a man. ; Hon är *en* ^kvinna. = She is a woman.
+ett | a, an (ett-word) | article | ett | Det är *ett* ^hus. = It's a house. ; Det är *ett* ^barn. = It's a child.
+
+@unit Människor
+man | man | noun · en | man, mannen, män, männen | Han är en *man*. = He is a man. ; Var är *mannen*? = Where is the man?
+kvinna | woman | noun · en | kvinna, kvinnan, kvinnor, kvinnorna | Hon är en *kvinna*. = She is a woman. ; *Kvinnan* är här. = The woman is here.
+barn | child, children | noun · ett | barn, barnet, barnen | Det är ett *barn*. = It's a child. ; Var är *barnen*? = Where are the children?
+hus | house | noun · ett | hus, huset, husen | Det är ett *hus*. = It's a house. ; Var är *huset*? = Where is the house?
+har | have, has | verb · ha | har, ha, hade, haft | Jag *har* ett hus. = I have a house. ; Hon *har* ett barn. = She has a child.
+min | my | pronoun | min, mitt, mina | Det är *min* man. = That's my husband. ; Det är *mitt* hus. = That's my house.
+din | your | pronoun | din, ditt, dina | Är det *ditt* barn? = Is that your child? ; Är det *din* man? = Is that your husband?
+hans | his | pronoun | hans | Det är *hans* hus. = It's his house.
+hennes | her (owner) | pronoun | hennes | Det är *hennes* barn. = It's her child.
+vem | who | pronoun | vem | *Vem* är det? = Who is it? ; *Vem* är hon? = Who is she?
+
+@unit Vill du?
+vill | want (to) | verb · vilja | vill, vilja, ville, velat | Jag *vill* ha ett hus. = I want a house. ; Vad *vill* du? = What do you want?
+kan | can | verb · kunna | kan, kunna, kunde, kunnat | Du *kan* ha det. = You can have it. ; *Kan* du? = Can you?
+ska | will, be going to | verb · skola | ska, skulle | Vi *ska* ha ett barn. = We're going to have a child. ; Vad *ska* du ha? = What will you have?
+vet | know (a fact) | verb · veta | vet, veta, visste, vetat | Jag *vet*. = I know. ; Jag *vet* inte. = I don't know.
+nu | now | adverb | nu | Var är du *nu*? = Where are you now? ; Jag vill ha det *nu*. = I want it now.
+men | but | word | men | Jag vill, *men* jag kan inte. = I want to, but I can't.
+eller | or | word | eller | Ja *eller* nej? = Yes or no? ; Är det Anna *eller* Sara? = Is it Anna or Sara?
+bara | just, only | adverb | bara | Det är *bara* jag. = It's just me. ; Han är *bara* ett barn. = He's only a child.
+också | also, too | adverb | också | Jag är *också* här. = I'm here too. ; Hon vill *också* ha ett barn. = She wants a child too.
+så | so, then; like that | adverb | så | *Så* är det. = That's how it is. ; Ja, *så* är det. = Yes, that's right.
+bra | good, well, fine | adjective | bra | Det är *bra*. = That's good. ; *Bra*! = Good!
+
+@unit Mig och dig
+mig | me | pronoun | mig | Han vill ha *mig* här. = He wants me here.
+dig | you (object) | pronoun | dig | Jag vill ha *dig* här. = I want you here.
+honom | him | pronoun | honom | Vi vill ha *honom* här. = We want him here.
+henne | her | pronoun | henne | Vi vill ha *henne* här. = We want her here.
+oss | us | pronoun | oss | Vill du ha *oss* här? = Do you want us here?
+dem | them | pronoun | dem | Jag vill inte ha *dem* här. = I don't want them here.
+med | with | word | med | Hon är här *med* mig. = She's here with me. ; Vill du ha mig *med*? = Do you want me along?
+till | to, for | word | till | Det är *till* dig. = It's for you. ; Vad har du *till* mig? = What do you have for me?
+för | for | word | för | Det är *för* barnen. = It's for the children.
+från | from | word | från | Hon är *från* Sverige. = She's from Sweden. ; Är du *från* Stockholm? = Are you from Stockholm?
+
+@unit Göra och komma
+göra | do, make | verb | gör, göra, gjorde, gjort | Vad *gör* du? = What are you doing? ; Vad ska vi *göra* nu? = What shall we do now?
+komma | come | verb | kommer, komma, kom, kommit | Han *kommer* nu. = He's coming now. ; Var *kommer* du från? = Where are you from?
+gå | go, walk, leave | verb | går, gå, gick, gått | Jag *går* nu. = I'm leaving now. ; Vi *går* till huset. = We're walking to the house.
+se | see | verb | ser, se, såg, sett | Jag *ser* dig. = I see you. ; *Ser* du henne? = Do you see her?
+säga | say | verb | säger, säga, sa, sagt | Vad *säger* du? = What are you saying? ; Han *sa* nej. = He said no.
+att | to, that | word | att | Jag vill *att* du kommer. = I want you to come. ; Jag vet *att* hon är här. = I know that she's here.
+om | about, if | word | om | Jag vet inte *om* han kommer. = I don't know if he's coming.
+tro | think, believe | verb | tror, tro, trodde, trott | Jag *tror* det. = I think so. ; Jag *tror* inte det. = I don't think so.
+tycka | think (opinion), like | verb | tycker, tycka, tyckte, tyckt | Vad *tycker* du? = What do you think? ; Jag *tycker* om dig. = I like you.
+få | get, may | verb | får, få, fick, fått | *Får* jag se? = May I see? ; Du *får* det. = You get it.
+ta | take | verb | tar, ta, tog, tagit | *Ta* det! = Take it! ; Jag *tar* barnen med mig. = I'm taking the kids with me.
+behöva | need | verb | behöver, behöva, behövde, behövt | Jag *behöver* dig. = I need you. ; Vad *behöver* du? = What do you need?
+
+@unit Tid
+i | in | word | i | Hon är *i* Stockholm. = She's in Stockholm. ; Vi är *i* huset. = We're in the house.
+dag | day | noun · en | dag, dagen, dagar, dagarna | Det är en bra *dag*. = It's a good day. ; Vad gör du i *dag*? = What are you doing today?
+på | on, at | word | på | Han är *på* ^jobbet. = He's at work. ; Vi är *på* ^väg. = We're on our way.
+jobb | job, work | noun · ett | jobb, jobbet, jobben | Jag har ett bra *jobb*. = I have a good job. ; Hon är på *jobbet*. = She's at work.
+tid | time | noun · en | tid, tiden, tider | Jag har inte *tid*. = I don't have time. ; Vi har *tid* nu. = We have time now.
+hinna | have time to, manage to | verb | hinner, hinna, hann, hunnit | Jag *hinner* inte. = I won't have time. ; *Hann* du? = Did you make it?
+år | year | noun · ett | år, året, åren | Det är ett bra *år*. = It's a good year.
+morgon | morning; i morgon = tomorrow | noun · en | morgon, morgonen, morgnar | Det är *morgon*. = It's morning. ; Han kommer i *morgon*. = He's coming tomorrow.
+kväll | evening | noun · en | kväll, kvällen, kvällar | Vad gör du i *kväll*? = What are you doing tonight?
+alltid | always | adverb | alltid | Han är *alltid* här. = He's always here.
+aldrig | never | adverb | aldrig | Jag har *aldrig* tid. = I never have time. ; Hon kommer *aldrig*. = She never comes.
+sedan | then, later | adverb | sedan | Vad gör vi *sedan*? = What do we do then?
+väg | way, road | noun · en | väg, vägen, vägar | Jag är på *väg*. = I'm on my way. ; Var är *vägen*? = Where is the road?
+
+@unit Fika
+kaffe | coffee | noun · ett | kaffe, kaffet | Vill du ha *kaffe*? = Would you like coffee?
+dricka | drink | verb | dricker, dricka, drack, druckit | Jag *dricker* kaffe. = I drink coffee. ; Vad vill du *dricka*? = What do you want to drink?
+äta | eat | verb | äter, äta, åt, ätit, ät | Vi *äter* nu. = We're eating now. ; Vad vill du *äta*? = What do you want to eat?
+mat | food | noun · en | mat, maten | *Maten* är bra. = The food is good. ; Har du *mat*? = Do you have food?
+vatten | water | noun · ett | vatten, vattnet | Kan jag få *vatten*? = Can I have some water?
+kopp | cup | noun · en | kopp, koppen, koppar | En *kopp* kaffe? = A cup of coffee? ; Jag dricker en *kopp* kaffe. = I drink a cup of coffee.
+frukost | breakfast | noun · en | frukost, frukosten | Vi äter *frukost*. = We're having breakfast. ; Jag hinner inte äta *frukost*. = I don't have time to eat breakfast.
+tack | thanks; ja tack = yes please | word | tack | *Tack*! = Thanks! ; Ja *tack*. = Yes please. ; Nej *tack*. = No thanks.
+fika | (have a) coffee break | verb | fika, fikar, fikade | Ska vi *fika*? = Shall we have a fika?
+god | good (to eat), nice | adjective | god, gott, goda | Maten är *god*. = The food is good. ; Kaffet är *gott*. = The coffee is good.
+lite | a little, some | adverb | lite | Jag vill ha *lite* vatten. = I'd like a little water. ; Hon dricker *lite* kaffe. = She drinks a little coffee.
+
+@unit Hur mår du?
+hur | how | adverb | hur | *Hur* är det? = How's it going? ; *Hur* gör du det? = How do you do it?
+må | feel (be well) | verb | mår, må, mådde | Hur *mår* du? = How are you? ; Jag *mår* bra. = I'm fine.
+varför | why | adverb | varför | *Varför* kommer du inte? = Why aren't you coming? ; *Varför* det? = Why's that?
+när | when | adverb | när | *När* kommer du? = When are you coming? ; *När* ska vi äta? = When are we eating?
+hem | home | adverb | hem, hemma | Jag går *hem* nu. = I'm going home now. ; Är du *hemma*? = Are you at home?
+som | who, that, like | word | som | Mannen *som* är där är min. = The man who is there is mine. ; Hon är *som* jag. = She's like me.
+ute | outside, out | adverb | ute, ut | Barnen är *ute*. = The kids are outside. ; Vi går *ut*. = We're going out.
+inne | inside, in | adverb | inne, in | Hon är *inne*. = She's inside. ; Kom *in*! = Come in!
+stor | big | adjective | stor, stort, stora | Det är ett *stort* hus. = It's a big house. ; Huset är *stort*. = The house is big.
+liten | small, little | adjective | liten, litet, lilla, små | Det är ett *litet* barn. = It's a small child. ; Barnen är *små*. = The children are small.
+
+@unit Dagen börjar
+vakna | wake up | verb | vaknar, vakna, vaknade, vaknat | Jag *vaknar* på morgonen. = I wake up in the morning.
+sova | sleep | verb | sover, sova, sov, sovit | Barnen *sover*. = The children are sleeping. ; Har du *sovit*? = Have you slept?
+klocka | clock; klockan = (at) … o'clock | noun · en | klocka, klockan, klockor | Vad är *klockan*? = What time is it?
+sex | six | number | sex | Klockan är *sex*. = It's six o'clock. ; Jag vaknar klockan *sex*. = I wake up at six.
+två | two | number | två | Jag har *två* barn. = I have two children.
+tre | three | number | tre | Vi är *tre*. = There are three of us. ; Klockan är *tre*. = It's three o'clock.
+kall | cold | adjective | kall, kallt, kalla, kallare | Det är *kallt* ute. = It's cold outside. ; Vattnet är *kallt*. = The water is cold.
+varm | warm | adjective | varm, varmt, varma, varmare | Kaffet är *varmt*. = The coffee is hot. ; Det är *varmt* i huset. = It's warm in the house.
+mörk | dark | adjective | mörk, mörkt, mörka | Det är *mörkt* ute. = It's dark outside.
+tyst | quiet | adjective | tyst, tysta | Det är *tyst* här. = It's quiet here. ; Var *tyst*! = Be quiet!
+
+@unit Läsa och skriva
+läsa | read; study | verb | läser, läsa, läste, läst | Jag *läser* nu. = I'm reading now. ; Vad *läser* du? = What are you reading?
+skriva | write | verb | skriver, skriva, skrev, skrivit | Hon *skriver* till mig. = She writes to me. ; Kan du *skriva* det? = Can you write it?
+bok | book | noun · en | bok, boken, böcker, böckerna | Det är en bra *bok*. = It's a good book. ; Jag läser en *bok*. = I'm reading a book.
+den | it (en-word), the | pronoun | den | Var är boken? *Den* är här. = Where's the book? It's here.
+ord | word | noun · ett | ord, ordet, orden | Det är ett bra *ord*. = It's a good word. ; Jag vet inte *ordet*. = I don't know the word.
+svenska | Swedish (language) | noun · en | svenska, svenskan | Jag läser *svenska*. = I'm studying Swedish. ; Kan du *svenska*? = Do you speak Swedish?
+engelska | English (language) | noun · en | engelska, engelskan | Hon kan *engelska*. = She speaks English.
+förstå | understand | verb | förstår, förstå, förstod, förstått | Jag *förstår*. = I understand. ; *Förstår* du svenska? = Do you understand Swedish?
+lära | learn, teach | verb | lär, lära, lärde, lärt | Jag vill *lära* mig svenska. = I want to learn Swedish.
+sig | himself, herself, themselves | pronoun | sig | Han lär *sig* svenska. = He's learning Swedish. ; De lär *sig* engelska. = They're learning English.
+
+@unit En kall morgon
+buss | bus | noun · en | buss, bussen, bussar | Jag tar *bussen*. = I take the bus. ; *Bussen* kommer. = The bus is coming.
+snö | snow | noun · en | snö, snön | Det är *snö* ute. = There's snow outside. ; *Snön* är kall. = The snow is cold.
+gammal | old | adjective | gammal, gammalt, gamla | Han är *gammal*. = He's old. ; Det är ett *gammalt* hus. = It's an old house.
+ny | new | adjective | ny, nytt, nya | Jag har en *ny* bok. = I have a new book. ; Det är ett *nytt* år. = It's a new year.
+sitta | sit | verb | sitter, sitta, satt, suttit | Hon *sitter* på bussen. = She's sitting on the bus.
+le | smile | verb | ler, le, log, lett | Hon *ler*. = She smiles. ; Han *ler* och säger hej. = He smiles and says hi.
+kök | kitchen | noun · ett | kök, köket, köken | Hon går till *köket*. = She goes to the kitchen. ; Vi äter i *köket*. = We eat in the kitchen.
+tröja | sweater | noun · en | tröja, tröjan, tröjor | Hon har en varm *tröja*. = She has a warm sweater.
+tjock | thick | adjective | tjock, tjockt, tjocka | Det är en *tjock* tröja. = It's a thick sweater. ; Boken är *tjock*. = The book is thick.
+sko | shoe | noun · en | sko, skon, skor, skorna | Var är mina *skor*? = Where are my shoes?
+under | under | word | under | Snön är *under* skorna. = The snow is under the shoes.
+knarra | creak, crunch | verb | knarrar, knarra, knarrade | Snön *knarrar*. = The snow crunches. ; Huset är gammalt och det *knarrar*. = The house is old and it creaks.
+känna | feel; know (a person) | verb | känns, känner, känna, kände | Det *känns* bra. = It feels good. ; Jag *känner* honom. = I know him.
+plötsligt | suddenly | adverb | plötsligt | *Plötsligt* kommer han. = Suddenly he comes. ; *Plötsligt* är det tyst. = Suddenly it's quiet.
+
+@unit Mycket och lite
+mycket | much, a lot, very | adverb | mycket | Tack så *mycket*! = Thank you very much! ; Jag har *mycket* att göra. = I have a lot to do.
+många | many | word | många | Hon har *många* böcker. = She has many books. ; Vi är *många*. = There are many of us.
+alla | everyone, all | pronoun | alla, allt | *Alla* är här. = Everyone is here. ; Jag vet *allt*. = I know everything.
+någon | someone, anyone, some | pronoun | någon, något, några, nåt | Är det *någon* där? = Is anyone there? ; Vill du ha *något*? = Would you like something?
+ingen | no one, no | pronoun | ingen, inget, inga | Det är *ingen* här. = There's no one here. ; Jag har *inget* kaffe. = I have no coffee.
+vara | be | verb | vara, varit | Jag vill *vara* här. = I want to be here. ; Hon har *varit* hemma. = She has been at home.
+bli | become, get | verb | blir, bli, blev, blivit | Det *blir* kallt. = It's getting cold. ; Det *blev* mörkt. = It got dark.
+måste | must, have to | verb | måste | Jag *måste* gå. = I have to go. ; Du *måste* äta. = You have to eat.
+kanske | maybe | adverb | kanske | *Kanske* i morgon. = Maybe tomorrow. ; Hon kommer *kanske*. = She might come.
+redan | already | adverb | redan | Han är *redan* här. = He's already here. ; Har du *redan* ätit? = Have you already eaten?
+
+@unit Familjen
+familj | family | noun · en | familj, familjen, familjer | Min *familj* är stor. = My family is big.
+mamma | mum, mother | noun · en | mamma, mamman, mammor | Var är *mamma*? = Where is Mum? ; Hon är *mamma* till två barn. = She's the mother of two children.
+pappa | dad, father | noun · en | pappa, pappan, pappor | *Pappa* sover. = Dad is sleeping.
+bror | brother | noun · en | bror, brodern, bröder | Jag har en *bror*. = I have a brother.
+syster | sister | noun · en | syster, systern, systrar | Hon är min *syster*. = She is my sister.
+vän | friend | noun · en | vän, vännen, vänner, vännerna | Han är min *vän*. = He's my friend. ; Vi är *vänner*. = We're friends.
+heta | be called | verb | heter, heta, hette | Vad *heter* du? = What's your name? ; Jag *heter* Anna. = My name is Anna.
+bo | live (somewhere) | verb | bor, bo, bodde, bott | Var *bor* du? = Where do you live? ; Vi *bor* i Göteborg. = We live in Gothenburg.
+älska | love | verb | älskar, älska, älskade | Jag *älskar* dig. = I love you. ; Hon *älskar* kaffe. = She loves coffee.
+glad | happy, glad | adjective | glad, glatt, glada | Jag är *glad*. = I'm happy. ; Barnen är *glada*. = The children are happy.
+
+@unit Hemma
+rum | room | noun · ett | rum, rummet, rummen | Huset har tre *rum*. = The house has three rooms. ; Var är ditt *rum*? = Where is your room?
+dörr | door | noun · en | dörr, dörren, dörrar | Var är *dörren*? = Where is the door? ; Det är en gammal *dörr*. = It's an old door.
+fönster | window | noun · ett | fönster, fönstret, fönstren | *Fönstret* är kallt. = The window is cold. ; Huset har stora *fönster*. = The house has big windows.
+bord | table | noun · ett | bord, bordet, borden | Maten är på *bordet*. = The food is on the table.
+säng | bed | noun · en | säng, sängen, sängar | Barnen är i *sängen*. = The kids are in bed. ; Jag vill sova i min *säng*. = I want to sleep in my bed.
+lägenhet | flat, apartment | noun · en | lägenhet, lägenheten, lägenheter | Vi bor i en liten *lägenhet*. = We live in a small flat.
+öppna | open | verb | öppnar, öppna, öppnade, öppen, öppet | Kan du *öppna* fönstret? = Can you open the window? ; *Öppna* dörren! = Open the door!
+stänga | close, shut | verb | stänger, stänga, stängde, stäng, stängd | *Stäng* dörren! = Shut the door! ; Kan du *stänga* fönstret? = Can you close the window?
+ljus | light; bright | noun · ett | ljus, ljuset, ljust, ljusa | *Ljuset* är på. = The light is on. ; Det är *ljust* ute. = It's light outside.
+städa | clean, tidy | verb | städar, städa, städade | Vi *städar* huset. = We're cleaning the house. ; Jag måste *städa*. = I have to clean.
+
+@unit Veckan
+vecka | week | noun · en | vecka, veckan, veckor | Hon är här en *vecka*. = She's here for a week. ; Hur var *veckan*? = How was the week?
+helg | weekend | noun · en | helg, helgen, helger | Vad gör du i *helgen*? = What are you doing this weekend?
+igår | yesterday | adverb | igår | Var var du *igår*? = Where were you yesterday? ; Hon kom hem *igår*. = She came home yesterday.
+jobba | work | verb | jobbar, jobba, jobbade, jobbat | Jag *jobbar* i Stockholm. = I work in Stockholm.
+måndag | Monday | noun · en | måndag, måndagen | Jag jobbar på *måndag*. = I'm working on Monday.
+fredag | Friday | noun · en | fredag, fredagen | På *fredag* ska vi fika. = On Friday we'll have a fika.
+sent | late | adverb | sent, sen, sena | Det är *sent*. = It's late. ; Bussen är *sen*. = The bus is late.
+tidigt | early | adverb | tidigt, tidig, tidiga | Jag vaknar *tidigt*. = I wake up early.
+ofta | often | adverb | ofta | Vi fikar *ofta*. = We often have fika. ; Hur *ofta*? = How often?
+igen | again | adverb | igen | Kom *igen*! = Come on! ; Kan du säga det *igen*? = Can you say it again?
+
+@unit I stan
+stad | city, town | noun · en | stad, staden, städer, stan | Stockholm är en stor *stad*. = Stockholm is a big city. ; Vi går till *stan*. = We're going into town.
+affär | shop | noun · en | affär, affären, affärer | *Affären* är stängd. = The shop is closed. ; Jag går till *affären*. = I'm going to the shop.
+köpa | buy | verb | köper, köpa, köpte, köpt | Jag *köper* mat. = I'm buying food. ; Vad vill du *köpa*? = What do you want to buy?
+kosta | cost | verb | kostar, kosta, kostade | Vad *kostar* det? = How much does it cost?
+pengar | money | noun · plural | pengar, pengarna | Jag har inga *pengar*. = I have no money.
+krona | krona (Swedish money) | noun · en | krona, kronan, kronor | En *krona* är inte mycket. = One krona isn't much.
+gata | street | noun · en | gata, gatan, gator | Barnen är ute på *gatan*. = The kids are out in the street.
+vänster | left | adverb | vänster | Gå till *vänster*. = Go left.
+höger | right (direction) | adverb | höger | Sedan till *höger*. = Then to the right.
+nära | near, close | adverb | nära | Affären är *nära*. = The shop is close. ; Bor du *nära*? = Do you live nearby?
+lång | long; far | adjective | lång, långt, långa | Det är *långt* till Göteborg. = It's far to Gothenburg. ; Det är en *lång* dag. = It's a long day.
+
+@unit Vädret
+väder | weather | noun · ett | väder, vädret | Hur är *vädret*? = What's the weather like? ; Det är bra *väder*. = It's good weather.
+sol | sun | noun · en | sol, solen | Det är *sol* i dag. = It's sunny today.
+regna | rain | verb | regnar, regna, regnade, regn, regnet | Det *regnar*. = It's raining. ; Jag tycker inte om *regn*. = I don't like rain.
+vinter | winter | noun · en | vinter, vintern, vintrar | Det är kallt på *vintern*. = It's cold in winter.
+sommar | summer | noun · en | sommar, sommaren, somrar | På *sommaren* är det ljust och varmt. = In summer it's light and warm.
+grad | degree | noun · en | grad, graden, grader | Det är tre *grader* ute. = It's three degrees outside.
+blåsa | blow (wind) | verb | blåser, blåsa, blåste | Det *blåser*. = It's windy. ; Det *blåser* mycket i dag. = It's very windy today.
+snöa | snow (it snows) | verb | snöar, snöa, snöade | Det *snöar*! = It's snowing!
+fin | nice, fine, pretty | adjective | fin, fint, fina | Det är *fint* väder i dag. = It's nice weather today. ; Vad *fin* du är! = You look nice!
+
+@unit Känslor
+trött | tired | adjective | trött, trötta | Jag är så *trött*. = I'm so tired.
+ledsen | sad, sorry | adjective | ledsen, ledset, ledsna | Varför är du *ledsen*? = Why are you sad? ; Jag är *ledsen*. = I'm sorry.
+rädd | afraid | adjective | rädd, rädda | Jag är inte *rädd*. = I'm not afraid.
+arg | angry | adjective | arg, argt, arga | Är du *arg* på mig? = Are you angry with me?
+hungrig | hungry | adjective | hungrig, hungriga | Jag är *hungrig*. = I'm hungry. ; Är ni *hungriga*? = Are you hungry?
+törstig | thirsty | adjective | törstig, törstiga | Jag är *törstig*. Kan jag få vatten? = I'm thirsty. Can I have some water?
+skratta | laugh | verb | skrattar, skratta, skrattade | Barnen *skrattar*. = The children are laughing.
+gråta | cry | verb | gråter, gråta, grät, gråtit | Varför *gråter* du? = Why are you crying?
+förlåt | sorry (apology) | word | förlåt | *Förlåt*! = Sorry! ; *Förlåt*, jag hann inte. = Sorry, I didn't make it in time.
+hoppas | hope | verb | hoppas, hoppades | Jag *hoppas* det. = I hope so. ; Vi *hoppas* att du kommer. = We hope you'll come.
+
+@unit Resa
+resa | travel; trip | verb | reser, resa, reste, rest, resan | Vi *reser* till Sverige. = We're travelling to Sweden. ; Hur var *resan*? = How was the trip?
+tåg | train | noun · ett | tåg, tåget, tågen | Vi tar *tåget* till Göteborg. = We're taking the train to Gothenburg.
+bil | car | noun · en | bil, bilen, bilar | Har du *bil*? = Do you have a car? ; *Bilen* är ny. = The car is new.
+flyg | plane, flight | noun · ett | flyg, flyget | Vi tar *flyget*. = We're flying.
+biljett | ticket | noun · en | biljett, biljetten, biljetter, biljetterna | Jag har två *biljetter*. = I have two tickets. ; Var är min *biljett*? = Where is my ticket?
+station | station | noun · en | station, stationen, stationer | Var är *stationen*? = Where is the station?
+vänta | wait | verb | väntar, vänta, väntade | Jag *väntar* på bussen. = I'm waiting for the bus. ; *Vänta*! = Wait!
+hitta | find | verb | hittar, hitta, hittade, hittat | Jag *hittar* inte min biljett. = I can't find my ticket. ; Hon *hittade* vägen. = She found the way.
+framme | there, arrived | adverb | framme | Nu är vi *framme*! = Now we're there!
+semester | holiday, vacation | noun · en | semester, semestern | Vi har *semester*. = We're on holiday. ; Var ska ni på *semester*? = Where are you going on holiday?
+
+@unit Kroppen
+ont | pain; ha ont = it hurts | word | ont | Har du *ont*? = Are you in pain?
+huvud | head | noun · ett | huvud, huvudet | Jag har ont i *huvudet*. = I have a headache.
+hand | hand | noun · en | hand, handen, händer | Ta min *hand*. = Take my hand.
+öga | eye | noun · ett | öga, ögat, ögon, ögonen | Hon har stora *ögon*. = She has big eyes.
+sjuk | ill, sick | adjective | sjuk, sjukt, sjuka | Jag är *sjuk* i dag. = I'm ill today.
+läkare | doctor | noun · en | läkare, läkaren | Hon är *läkare*. = She's a doctor. ; Du måste till *läkaren*. = You have to see the doctor.
+frisk | healthy, well | adjective | frisk, friskt, friska | Nu är jag *frisk* igen. = Now I'm well again.
+vila | rest | verb | vilar, vila, vilade | Du måste *vila*. = You need to rest.
+promenad | walk | noun · en | promenad, promenaden | Ska vi ta en *promenad*? = Shall we go for a walk?
+springa | run | verb | springer, springa, sprang, sprungit | Hon *springer* på morgonen. = She runs in the morning.
+
+@unit Små ord som binder
+efter | after | word | efter | *Efter* frukost går vi ut. = After breakfast we go out.
+innan | before | word | innan | Ät *innan* du går. = Eat before you go.
+eftersom | because, since | word | eftersom | Jag sover *eftersom* jag är trött. = I'm sleeping because I'm tired.
+därför | that's why | word | därför | Jag är trött, *därför* sover jag. = I'm tired, that's why I'm sleeping.
+utan | without | word | utan | Jag kan inte vara *utan* dig. = I can't be without you.
+av | of, by, off | word | av | Vill du ha lite *av* maten? = Would you like some of the food?
+vid | by, at | word | vid | Hon sitter *vid* fönstret. = She's sitting by the window.
+mot | towards, at, against | word | mot | Han ler *mot* henne. = He smiles at her.
+över | over, past | word | över | Klockan är *över* sex. = It's past six.
+själv | myself, yourself, on one's own | pronoun | själv, själva | Jag kan göra det *själv*. = I can do it myself.
+
+@unit Prata och fråga
+fråga | ask; question | verb | frågar, fråga, frågade, frågan, frågor | Kan jag *fråga* dig? = Can I ask you? ; Det är en bra *fråga*. = That's a good question.
+svara | answer | verb | svarar, svara, svarade, svar | Hon *svarar* inte. = She's not answering. ; Vad *svarade* han? = What did he answer?
+prata | talk, speak | verb | pratar, prata, pratade | Vi *pratar* svenska. = We speak Swedish. ; Kan vi *prata*? = Can we talk?
+berätta | tell | verb | berättar, berätta, berättade | *Berätta*! = Tell me! ; Kan du *berätta* om Sverige? = Can you tell me about Sweden?
+höra | hear | verb | hör, höra, hörde, hört | Jag *hör* dig. = I can hear you. ; *Hör* du mig? = Can you hear me?
+lyssna | listen | verb | lyssnar, lyssna, lyssnade | *Lyssna*! = Listen! ; Hon *lyssnar* inte. = She isn't listening.
+ringa | call, phone | verb | ringer, ringa, ringde, ringt | Jag *ringer* dig i kväll. = I'll call you tonight.
+telefon | phone | noun · en | telefon, telefonen | Var är min *telefon*? = Where is my phone?
+sak | thing | noun · en | sak, saken, saker | Det är en bra *sak*. = That's a good thing. ; Får jag fråga en *sak*? = May I ask something?
+mening | sentence; meaning | noun · en | mening, meningen, meningar, meningarna | Det är en lång *mening*. = It's a long sentence.
+
+@unit Tänka och försöka
+tänka | think | verb | tänker, tänka, tänkte, tänkt | Vad *tänker* du på? = What are you thinking about?
+minnas | remember | verb | minns, minnas, mindes | Jag *minns* inte. = I don't remember. ; *Minns* du henne? = Do you remember her?
+glömma | forget | verb | glömmer, glömma, glömde, glömt, glöm | Jag *glömde* min biljett. = I forgot my ticket. ; *Glöm* det! = Forget it!
+börja | begin, start | verb | börjar, börja, började, börjat | Nu *börjar* vi. = Now we begin.
+sluta | stop, end | verb | slutar, sluta, slutade, slutat | *Sluta*! = Stop it! ; Jobbet *slutar* klockan sex. = Work ends at six.
+försöka | try | verb | försöker, försöka, försökte, försökt, försök | Jag *försöker*. = I'm trying. ; *Försök* igen! = Try again!
+hjälpa | help | verb | hjälper, hjälpa, hjälpte, hjälp | Kan du *hjälpa* mig? = Can you help me? ; *Hjälp*! = Help!
+viktig | important | adjective | viktig, viktigt, viktiga | Det är *viktigt*. = It's important.
+lätt | easy | adjective | lätt, lätta | Det är inte *lätt*. = It's not easy. ; Svenska är *lätt*! = Swedish is easy!
+svår | difficult | adjective | svår, svårt, svåra | Det är *svårt*. = It's difficult. ; Ett *svårt* ord. = A difficult word.
