@@ -17,7 +17,7 @@ import { buildRound, buildPractice, nextStory } from './engine.js';
 import { load, save } from './store.js';
 import { Rail, Today, Stories, Words, Welcome } from './screens.jsx';
 import { Session, Story } from './session.jsx';
-import { GlossLayer, Icon, useSwedishVoice } from './ui.jsx';
+import { GlossLayer, Icon, useSwedishVoice, setVoiceName } from './ui.jsx';
 
 function App() {
   const [state, setStateRaw] = useState(null);
@@ -29,7 +29,7 @@ function App() {
   const [round, setRound] = useState(0);
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setStateRaw(s); }); }, []);
+  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStateRaw(s); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;

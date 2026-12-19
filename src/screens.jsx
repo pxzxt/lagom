@@ -1,6 +1,6 @@
-import { useState, useMemo, useRef } from 'preact/hooks';
+import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
 import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS } from './engine.js';
-import { Sv, Icon, SpeakBtn } from './ui.jsx';
+import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
 export function Rail({ route, go }) {
@@ -208,6 +208,7 @@ export function Words({ state, setState, practise }) {
             {[10, 20, 30, 35, 40, 50].map((n) => <option value={n}>{n}</option>)}
           </select>
         </label>
+        <VoicePicker state={state} setState={setState} />
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
           <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
@@ -225,7 +226,7 @@ export function Words({ state, setState, practise }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.3 · listen buttons.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 1.4 · voice picker.</p>
         </div>
       </aside>
     </main>
@@ -247,5 +248,29 @@ export function Welcome({ onDone }) {
         <button type="submit" class="btn btn-primary" style="margin-top:16px;width:100%" disabled={!name.trim()}>Let's begin {Icon.arrow}</button>
       </form>
     </main>
+  );
+}
+
+function VoicePicker({ state, setState }) {
+  const [voices, setVoices] = useState(() => swedishVoices());
+  useEffect(() => {
+    const synth = window.speechSynthesis; if (!synth) return;
+    const f = () => setVoices(swedishVoices());
+    synth.addEventListener && synth.addEventListener('voiceschanged', f);
+    const t = setTimeout(f, 600);
+    return () => { clearTimeout(t); synth.removeEventListener && synth.removeEventListener('voiceschanged', f); };
+  }, []);
+  const cur = state.settings.voice || '';
+  const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak('Hej! Jag heter Lagom. Hur mår du?'), 50); };
+  return (
+    <div style="margin-top:12px">
+      <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Swedish voice
+        <select id="voice" value={cur} onChange={(e) => pick(e.currentTarget.value)} style="max-width:170px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
+          <option value="">Best available</option>
+          {voices.map((v) => <option value={v.voiceURI}>{v.name}</option>)}
+        </select>
+      </label>
+      <p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">{voices.length ? `${voices.length} Swedish voice${voices.length > 1 ? 's' : ''} found on this iPad. Choosing one plays a sample.` : 'No Swedish voice found yet.'}</p>
+    </div>
   );
 }

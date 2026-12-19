@@ -66,9 +66,15 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
 }
 
 // Pick the most natural Swedish voice the iPad has: Premium > Enhanced > any sv-SE > any Swedish.
-function bestVoice() {
+export function swedishVoices() {
   const vs = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
-  const sv = vs.filter((x) => x.lang && x.lang.toLowerCase().replace('_', '-').startsWith('sv'));
+  return vs.filter((x) => x.lang && x.lang.toLowerCase().replace('_', '-').startsWith('sv'));
+}
+let chosenVoice = '';
+export function setVoiceName(n) { chosenVoice = n || ''; }
+function bestVoice() {
+  const sv = swedishVoices();
+  if (chosenVoice) { const c = sv.find((v) => v.voiceURI === chosenVoice || v.name === chosenVoice); if (c) return c; }
   const score = (v) => (/premium/i.test(v.name) ? 30 : 0) + (/enhanced|förbättrad|förbättrat/i.test(v.name) ? 20 : 0)
     + (v.lang.toLowerCase().replace('_', '-') === 'sv-se' ? 5 : 0) + (/alva|klara|oskar/i.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
   return sv.sort((a, b) => score(b) - score(a))[0] || null;
