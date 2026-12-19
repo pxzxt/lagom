@@ -1,5 +1,5 @@
 import { useState, useMemo, useRef } from 'preact/hooks';
-import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today } from './engine.js';
+import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS } from './engine.js';
 import { Sv, Icon } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
@@ -27,31 +27,35 @@ function Legend() {
   );
 }
 
-export function Today({ state, start, startExtra }) {
+export function Today({ state, start, startExtra, practise, go }) {
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const due = dueWords(state).length;
-  const fresh = Math.min(newLeftToday(state), nextNewWords(state, 99).length);
+  const remaining = nextNewWords(state, 99999).length;
+  const left = Math.min(newLeftToday(state), remaining);
+  const goal = state.settings.newPerDay;
+  const learned = newToday(state);
   const cov = coverage(state.introduced);
   const preview = content.stories.find((s) => !state.storiesRead.includes(s.id)) || content.stories[content.stories.length - 1];
   const pWords = preview.paras.flatMap((p) => p.segs.filter((s) => s.kind === 'word'));
   const pKnown = pWords.filter((s) => s.name || (s.w !== undefined && known.has(s.w))).length;
   const lvl = levelInfo(state.introduced.length);
   const first = state.introduced.length === 0;
-  const doneToday = !due && !fresh;
-  const minutes = Math.max(3, Math.round(due * 0.25 + fresh * 1.2));
+  const doneToday = !due && !left;
+  const roundNew = Math.min(ROUND_NEW, left), roundRev = Math.min(ROUND_REVIEWS, due);
+  const minutes = Math.max(3, Math.round(due * 0.2 + left * 0.9));
   const hour = new Date().getHours();
   const hello = hour < 10 ? 'God morgon' : hour >= 18 ? 'God kväll' : 'Hej';
 
   return (
-    <main class="page" style="display:flex;flex-wrap:wrap;gap:40px">
+    <main class="page" style="display:flex;flex-wrap:wrap;gap:32px 40px">
       <div style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
         <h1 lang="sv" style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
         <p style="margin:10px 0 0;font-size:18px;color:var(--muted);line-height:1.45;max-width:46ch">
-          {first ? <>This is your first story. Each session inks in a few more of its words, until you can read all of it.</>
-            : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday Swedish. {fresh ? `Today's session inks in the next ${fresh}.` : ''}</>}
+          {first ? <>This is your first story. Each round inks in more of its words, until you can read all of it.</>
+            : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday Swedish.</>}
         </p>
-        <figure class="paper" style="margin:30px 0 0;flex:1;padding:34px 40px 26px;display:flex;flex-direction:column">
-          <figcaption style="font-size:14px;color:var(--muted)"><span lang="sv" class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown} of {pWords.length}</span> words</figcaption>
+        <figure class="paper" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
+          <figcaption style="font-size:14px;color:var(--muted)"><span lang="sv" class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
           <div lang="sv" class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
@@ -60,19 +64,31 @@ export function Today({ state, start, startExtra }) {
       </div>
 
       <aside style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;padding-top:6px">
-        <h2 style="margin:0;font-size:15px;font-weight:600;color:var(--muted)">{doneToday ? 'All done for today' : `Today, about ${minutes} minutes`}</h2>
-        <ul style="list-style:none;margin:18px 0 0;padding:0;border-bottom:1px solid var(--line)">
-          <li class="list-row"><span class="num" style="width:44px;font-size:30px;font-weight:700;letter-spacing:-0.02em">{due}</span><span style="flex:1"><span style="display:block;font-size:17px;font-weight:600">Words to recall</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{due ? 'Each one right before you would forget it' : 'Nothing is fading right now'}</span></span></li>
-          <li class="list-row"><span class="num" style="width:44px;font-size:30px;font-weight:700;letter-spacing:-0.02em;color:var(--saffron-ink)">{fresh}</span><span style="flex:1"><span style="display:block;font-size:17px;font-weight:600">New words</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{fresh ? 'The next most useful, met inside a sentence' : nextNewWords(state, 1).length ? 'Today\'s new words are in. More tomorrow.' : 'You have every word in this version.'}</span></span></li>
+        <h2 style="margin:0;font-size:15px;font-weight:600;color:var(--muted)">Today</h2>
+        <div style="margin-top:12px;display:flex;align-items:baseline;justify-content:space-between">
+          <span style="font-size:17px;font-weight:600">New words</span>
+          <span class="num" style="font-size:15px;color:var(--ink-2)"><strong style="font-size:22px;color:var(--ink)">{learned}</strong> / {goal}</span>
+        </div>
+        <div aria-hidden="true" style="height:6px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden"><div style={{ width: `${Math.min(100, (learned / goal) * 100)}%`, height: '100%', background: 'var(--saffron)', borderRadius: 3, transition: 'width 400ms var(--ease-out)' }} /></div>
+        <ul style="list-style:none;margin:20px 0 0;padding:0;border-bottom:1px solid var(--line)">
+          <li class="list-row"><span class="num" style="width:52px;font-size:28px;font-weight:700;letter-spacing:-0.02em">{due}</span><span style="flex:1"><span style="display:block;font-size:16px;font-weight:600">Words to recall</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{due ? 'Each one just before you would forget it' : 'Nothing is fading right now'}</span></span></li>
+          <li class="list-row"><span class="num" style="width:52px;font-size:28px;font-weight:700;letter-spacing:-0.02em;color:var(--saffron-ink)">{left}</span><span style="flex:1"><span style="display:block;font-size:16px;font-weight:600">New words left today</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{left ? `In rounds of ${ROUND_NEW}, about ${minutes} min in all` : remaining ? 'Daily goal reached.' : 'You have every word in this version.'}</span></span></li>
         </ul>
-        <button class="btn btn-primary" style="margin-top:26px" disabled={doneToday} onClick={start}>{first ? 'Start my first session' : doneToday ? 'Come back tomorrow' : 'Start today\'s session'} {doneToday ? null : Icon.arrow}</button>
-        {doneToday && <p style="margin:12px 0 0;font-size:14px;color:var(--muted);line-height:1.5">Resting is part of the method: memories settle overnight.</p>}
-        {doneToday && nextNewWords(state, 1).length > 0 && <button class="link-btn" style="align-self:flex-start;margin-top:4px" onClick={startExtra}>Still keen? Learn 4 more words now</button>}
+        {!doneToday ? (
+          <button class="btn btn-primary" style="margin-top:24px" onClick={start}>{first ? 'Start my first round' : `Start a round · ${roundNew ? `${roundNew} new` : ''}${roundNew && roundRev ? ' + ' : ''}${roundRev ? `${roundRev} reviews` : ''}`} {Icon.arrow}</button>
+        ) : (
+          <>
+            <button class="btn btn-primary" style="margin-top:24px" onClick={practise}>Practise what you know {Icon.arrow}</button>
+            <p style="margin:12px 0 0;font-size:14px;color:var(--muted);line-height:1.5">Today's work is done. Practice picks your weakest words and never pushes anything further away.</p>
+            {remaining > 0 && <button class="btn btn-ghost" style="margin-top:12px" onClick={startExtra}>Learn 10 more words</button>}
+          </>
+        )}
+        <button class="link-btn" style="align-self:flex-start;margin-top:10px" onClick={() => go('stories')}>Read a story instead</button>
 
-        <div style="margin-top:auto;padding-top:28px">
+        <div style="margin-top:auto;padding-top:24px">
           <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted)"><span>On the way to <strong style="color:var(--ink);font-weight:600">{lvl.next.name}</strong></span><span class="num">{state.introduced.length} / {lvl.next.words.toLocaleString('en').replace(',', ' ')} words</span></div>
-          <div aria-hidden="true" style="height:4px;border-radius:2px;background:var(--line);margin-top:12px"><div style={{ width: `${Math.max(1.5, lvl.progress * 100)}%`, height: '100%', borderRadius: 2, background: 'var(--sage)' }} /></div>
-          <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">Word counts per level are approximate guides.</p>
+          <div aria-hidden="true" style="height:4px;border-radius:2px;background:var(--line);margin-top:10px"><div style={{ width: `${Math.max(1.5, lvl.progress * 100)}%`, height: '100%', borderRadius: 2, background: 'var(--sage)' }} /></div>
+          <p style="margin:8px 0 0;font-size:13px;color:var(--muted)">{remaining ? `${content.words.length} words in this version · about ${Math.ceil(remaining / goal)} days of new words left at your pace.` : 'More words arrive with the next update.'}</p>
         </div>
       </aside>
     </main>
@@ -121,9 +137,11 @@ function when(ts) {
   return `in about ${Math.round(d / 30)} month${d >= 60 ? 's' : ''}`;
 }
 
-export function Words({ state, setState }) {
+export function Words({ state, setState, practise }) {
   const [sel, setSel] = useState(null);
   const [msg, setMsg] = useState('');
+  const [filter, setFilter] = useState('all');
+  const [q, setQ] = useState('');
   const fileRef = useRef(null);
   const counts = { solid: 0, settling: 0, fragile: 0 };
   const st = words.map((w) => { const s = state.introduced.includes(w.id) ? strength(state.cards[w.id]) : 'unseen'; if (counts[s] !== undefined) counts[s]++; return s; });
@@ -136,9 +154,17 @@ export function Words({ state, setState }) {
     <main class="page" style="display:flex;flex-wrap:wrap;gap:48px">
       <section style="flex:1 1 480px;min-width:0">
         <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Every word you know</h1>
-        <p style="margin:8px 0 0;font-size:16px;color:var(--muted);line-height:1.5;max-width:54ch">All {words.length} words in this version, in the order you meet them. The colour under each word shows how solid it is in your memory. Tap one for details.</p>
-        <div class="paper" style="margin-top:24px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:6px 14px" lang="sv">
-          {words.map((x, i) => (
+        <p style="margin:8px 0 0;font-size:16px;color:var(--muted);line-height:1.5;max-width:54ch">{known} of {words.length} words met so far. The line under each word shows how solid it is in your memory.</p>
+        <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+          {[['all', 'All'], ['fragile', 'Fragile'], ['settling', 'Settling'], ['solid', 'Solid']].map(([k, l]) => (
+            <button class="chip" aria-pressed={filter === k ? 'true' : 'false'} onClick={() => setFilter(k)}>{l}{k !== 'all' && counts[k] !== undefined ? ` · ${counts[k]}` : ''}</button>
+          ))}
+          <label class="sr" for="wsearch">Find a word</label>
+          <input id="wsearch" type="search" placeholder="Find a word…" value={q} onInput={(e) => setQ(e.currentTarget.value)} style="flex:1 1 140px;min-width:140px;height:40px;border-radius:20px;border:1px solid var(--line);background:#fff;padding:0 16px;font-size:15px" />
+        </div>
+        {counts.fragile > 0 && <button class="btn btn-ghost btn-small" style="margin-top:14px" onClick={practise}>Practise my weakest words</button>}
+        <div class="paper" style="margin-top:16px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;max-height:62vh;overflow:auto" lang="sv">
+          {words.map((x, i) => (filter !== 'all' && st[i] !== filter) || (q && !x.lemma.includes(q.toLowerCase()) && !x.en.toLowerCase().includes(q.toLowerCase())) ? null : (
             <button onClick={() => setSel(x.id)} aria-label={`${x.lemma}: ${STRENGTH[st[i]].label}`}
               style={`border:0;background:${sel === x.id ? 'var(--ink)' : 'transparent'};color:${sel === x.id ? 'var(--paper)' : st[i] === 'unseen' ? '#9DA39C' : 'var(--ink)'};font-family:var(--serif);font-size:19px;padding:2px 4px;border-radius:6px;box-shadow:${st[i] === 'unseen' ? 'none' : `inset 0 -3px 0 ${STRENGTH[st[i]].c}`}`}>{x.lemma}</button>
           ))}
@@ -179,7 +205,7 @@ export function Words({ state, setState }) {
         </label>
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">New words a day
           <select value={state.settings.newPerDay} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, newPerDay: Number(e.currentTarget.value) } }))} style="height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
-            {[3, 4, 6, 8, 10, 12].map((n) => <option value={n}>{n}</option>)}
+            {[10, 20, 30, 35, 40, 50].map((n) => <option value={n}>{n}</option>)}
           </select>
         </label>
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
@@ -196,7 +222,7 @@ export function Words({ state, setState }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Your progress lives on this iPad only. Last saved {today()}.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset.</p>
         </div>
       </aside>
     </main>

@@ -1,11 +1,11 @@
 import { render } from 'preact';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import './styles.css';
-import { buildSession, nextStory, content } from './engine.js';
+import { buildRound, buildPractice, nextStory } from './engine.js';
 import { load, save } from './store.js';
 import { Rail, Today, Stories, Words, Welcome } from './screens.jsx';
 import { Session, Story } from './session.jsx';
-import { GlossLayer, Icon } from './ui.jsx';
+import { GlossLayer, Icon, useSwedishVoice } from './ui.jsx';
 
 function App() {
   const [state, setStateRaw] = useState(null);
@@ -13,6 +13,9 @@ function App() {
   const [session, setSession] = useState(null);
   const [reading, setReading] = useState(null);
   const ref = useRef(null);
+  const voice = useSwedishVoice();
+  const [round, setRound] = useState(0);
+  const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
   useEffect(() => { load().then((s) => { ref.current = s; setStateRaw(s); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
@@ -23,7 +26,10 @@ function App() {
     return <Welcome onDone={(name) => setState((s) => ({ ...s, settings: { ...s.settings, name } }))} />;
   }
   if (session) {
-    return <><Session state={state} setState={setState} session={session} pickStory={() => nextStory(ref.current)} onExit={() => { setSession(null); setRoute('today'); }} /><GlossLayer /></>;
+    return <><Session key={round} state={state} setState={setState} session={session} pickStory={() => nextStory(ref.current)}
+      onExit={() => { setSession(null); setRoute('today'); }}
+      onNextRound={() => open(buildRound(ref.current, { voice }))}
+      onPractice={() => open(buildPractice(ref.current, { voice }))} /><GlossLayer /></>;
   }
   if (reading) {
     const known = new Set(state.introduced);
@@ -38,9 +44,9 @@ function App() {
   return (
     <div class="shell">
       <Rail route={route} go={setRoute} />
-      {route === 'today' && <Today state={state} start={() => setSession(buildSession(state))} startExtra={() => setSession(buildSession(state, 4))} />}
+      {route === 'today' && <Today state={state} go={setRoute} start={() => open(buildRound(state, { voice }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
       {route === 'stories' && <Stories state={state} read={setReading} />}
-      {route === 'words' && <Words state={state} setState={setState} />}
+      {route === 'words' && <Words state={state} setState={setState} practise={() => open(buildPractice(state, { voice }))} />}
       <GlossLayer />
     </div>
   );

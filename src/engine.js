@@ -11,7 +11,7 @@ const DAY = 86400000;
 export const today = (d = new Date()) => d.toLocaleDateString('sv-SE'); // YYYY-MM-DD
 
 export function emptyState() {
-  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 6, listening: true, name: '' }, created: Date.now() };
+  return { v: 1, cards: {}, introduced: [], storiesRead: [], days: {}, settings: { newPerDay: 35, listening: true, name: '' }, created: Date.now() };
 }
 
 function reviveCard(c) {
@@ -91,30 +91,77 @@ export function distractors(wordId, n = 2) {
   const w = words[wordId];
   const pool = words.filter((x) => x.id !== wordId && x.en !== w.en && x.kind.split(' ')[0] === w.kind.split(' ')[0]);
   const others = pool.length >= n ? pool : words.filter((x) => x.id !== wordId);
-  return shuffle(others).slice(0, n).map((x) => x.en.split(';')[0]);
+  const right = w.en.split(';')[0];
+  return [...new Set(shuffle(others).map((x) => x.en.split(';')[0]).filter((g) => g !== right))].slice(0, n);
 }
 
-// Build today's session: reviews interleaved with new words; each new word is met, then written.
-export function buildSession(state, extra = 0) {
-  const due = dueWords(state).slice(0, 40);
-  const fresh = nextNewWords(state, extra || newLeftToday(state));
+export const ROUND_NEW = 10;
+export const ROUND_REVIEWS = 30;
+
+export function newToday(state) {
+  const d = state.days[today()];
+  return d ? d.newWords.length : 0;
+}
+
+// Which exercise a review gets: alternate between producing the word and recognising its meaning.
+function reviewType(state, id) {
+  const c = state.cards[id];
+  if (!c) return 'write';
+  return c.reps % 3 === 1 ? 'meaning' : 'write';
+}
+
+function otherExample(id, not) {
+  const n = words[id].ex.length;
+  if (n < 2) return 0;
+  let i = Math.floor(Math.random() * n);
+  if (i === not) i = (i + 1) % n;
+  return i;
+}
+
+// One round: up to 10 new words met inside sentences, interleaved with the most overdue reviews.
+export function buildRound(state, { extra = 0, voice = false } = {}) {
+  const due = dueWords(state).slice(0, ROUND_REVIEWS);
+  const want = extra || Math.min(ROUND_NEW, newLeftToday(state));
+  const fresh = nextNewWords(state, want);
+  const reviews = shuffle(due).map((id) => ({ type: reviewType(state, id), w: id, ex: pickExample(id) }));
   const items = [];
-  const reviews = due.map((id) => ({ type: 'write', w: id, ex: pickExample(id) }));
   let r = 0;
   fresh.forEach((id) => {
     items.push({ type: 'intro', w: id });
-    // two reviews between meeting a word and writing it (spacing within the session)
     for (let k = 0; k < 2 && r < reviews.length; k++) items.push(reviews[r++]);
-    items.push({ type: 'write', w: id, ex: 0, first: true });
   });
+  // each new word is written once, in a different sentence, after the others were met (spacing)
+  const writes = fresh.map((id) => ({ type: 'write', w: id, ex: otherExample(id, 0), first: true }));
+  writes.forEach((w, i) => { items.push(w); if (r < reviews.length && i % 2) items.push(reviews[r++]); });
   while (r < reviews.length) items.push(reviews[r++]);
-  // re-order so new-word writes never come right after their intro when reviews are scarce
-  if (state.settings.listening && state.introduced.length >= 8) {
-    const pool = state.introduced.filter((id) => words[id].ex.length);
-    const id = pool[Math.floor(Math.random() * pool.length)];
-    items.push({ type: 'listen', w: id, ex: pickExample(id) });
+  if (voice && state.settings.listening && state.introduced.length >= 8 && items.length) {
+    const id = state.introduced[Math.floor(Math.random() * state.introduced.length)];
+    items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });
   }
-  return { items, fresh, startedAt: Date.now() };
+  return { mode: 'learn', items, fresh, startedAt: Date.now() };
+}
+
+// Free practice once the day's work is done: weakest and least recently seen words first.
+export function buildPractice(state, { voice = false, size = 20 } = {}) {
+  const now = Date.now();
+  const scored = state.introduced.filter((id) => state.cards[id]).map((id) => {
+    const c = state.cards[id];
+    const weak = 1 / (1 + c.stability) + (c.lapses || 0) * 0.3;
+    const stale = (now - (c.last_review || 0)) / 86400000 / 30;
+    return { id, s: weak + stale + Math.random() * 0.25 };
+  }).sort((a, b) => b.s - a.s).slice(0, size).map((x) => x.id);
+  const items = shuffle(scored).map((id, i) => ({ type: i % 2 ? 'meaning' : 'write', w: id, ex: pickExample(id), practice: true }));
+  if (voice && state.settings.listening && items.length > 4) {
+    const id = scored[0];
+    items.splice(4, 0, { type: 'listen', w: id, ex: pickExample(id), practice: true });
+  }
+  return { mode: 'practice', items, fresh: [], startedAt: Date.now() };
+}
+
+export function meaningOptions(id) {
+  const right = words[id].en.split(';')[0];
+  const opts = [...new Set([right, ...distractors(id, 6)])].slice(0, 4);
+  return shuffle(opts);
 }
 
 export function pickExample(id) {

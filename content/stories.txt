@@ -48,3 +48,52 @@ Han läser lite på morgonen och han skriver nya ord på kvällen. = He reads a 
 – Kan du hjälpa mig? frågar han Maja. – Ja, säger hon. Fråga mig, så svarar jag. = "Can you help me?" he asks Maja. "Yes," she says. "Ask me and I'll answer."
 Efter en vecka förstår Lars lite ^mer{more}. Det är inte lätt, men det känns bra. = After a week Lars understands a little more. It's not easy, but it feels good.
 Och en dag börjar han läsa en bok på svenska. = And one day he starts reading a book in Swedish.
+
+@story middag | Middag hos Anna | 31 | What does Anna cook? | Fish | Meat | Nothing, they go out to eat
+Det är fredag. Erik och Sara kommer till Anna klockan sju. Anna lagar mat i köket. = It's Friday. Erik and Sara come to Anna's at seven. Anna is cooking in the kitchen.
+– Hej! Kom in! säger Anna. Vill ni ha något att dricka? = "Hi! Come in!" says Anna. "Would you like something to drink?"
+– Ja tack, en öl, säger Erik. Sara vill ha te. = "Yes please, a beer," says Erik. Sara wants tea.
+Anna lagar fisk med ägg och bröd. Det är mycket mat på bordet. Alla äter och pratar länge. = Anna makes fish with eggs and bread. There's a lot of food on the table. Everyone eats and talks for a long time.
+– Maten är så god! säger Sara. Hur gör du? – Jag lärde mig av mamma, säger Anna och ler. = "The food is so good!" says Sara. "How do you do it?" "I learned from Mum," says Anna, smiling.
+Sent på kvällen går Erik och Sara hem. Det var en bra kväll. = Late in the evening Erik and Sara go home. It was a good evening.
+
+@story parken | En dag i parken | 39 | How do they get to the park? | By bike | By bus | On foot
+Det är helg och solen är ute. Maja och Lars cyklar till parken med sin pappa. = It's the weekend and the sun is out. Maja and Lars cycle to the park with their dad.
+I parken leker många barn. Några spelar musik och några dansar. = In the park lots of children are playing. Some play music and some dance.
+Lars vill simma i sjön, men vattnet är kallt. = Lars wants to swim in the lake, but the water is cold.
+Pappa köper ^glass{ice cream} till barnen. Maja tar en röd och Lars tar en gul. = Dad buys ice cream for the children. Maja takes a red one and Lars a yellow one.
+– Det här är den bästa dagen, säger Maja. = "This is the best day," says Maja.
+Hemma sover barnen direkt. = At home the children fall asleep straight away.
+
+@story flytta | Vi flyttar | 44 | Why do they move? | They need more space | The flat is too expensive | Johan has a new job
+Johan och Sara ska flytta. De har bott i en liten lägenhet i fem år. Nu behöver de mer plats, för de har två barn och en hund. = Johan and Sara are going to move. They've lived in a small flat for five years. Now they need more space, because they have two children and a dog.
+De hittar ett gammalt hus på landet, nära en sjö. Huset har fyra rum och det finns många träd. = They find an old house in the countryside, near a lake. The house has four rooms and there are lots of trees.
+– Det är dyrt, säger Johan. – Ja, men det är så vackert, säger Sara. = "It's expensive," says Johan. "Yes, but it's so beautiful," says Sara.
+De köper huset. Först är det svårt: allt är gammalt och mycket fungerar inte. = They buy the house. At first it's hard: everything is old and a lot doesn't work.
+Men de lagar det som är fel, och efter en månad känns huset som deras hem. = But they fix what's wrong, and after a month the house feels like their home.
+Barnen simmar i sjön och hunden springer i skogen. Alla är glada. = The children swim in the lake and the dog runs in the forest. Everyone is happy.
+
+@story jobb | Första dagen | 48 | When do they have fika? | At three | At nine | They don't have fika
+I dag börjar Sara på ett nytt jobb. Hon är lite rädd. = Today Sara starts a new job. She's a little scared.
+Hon vaknar tidigt, äter frukost och tar bussen till kontoret. = She wakes up early, eats breakfast and takes the bus to the office.
+Hennes chef heter Lars. Han är snäll och visar henne kontoret. = Her boss is called Lars. He's kind and shows her the office.
+– Här är ditt rum, och här är köket. Vi fikar klockan tre, säger han. = "Here's your room, and here's the kitchen. We have fika at three," he says.
+Sara träffar sina nya kollegor. Alla säger hej och frågar vad hon heter. = Sara meets her new colleagues. Everyone says hi and asks her name.
+Hon har mycket att lära sig, men det känns bra. På kvällen ringer hon sin mamma. = She has a lot to learn, but it feels good. In the evening she calls her mum.
+– Hur var det? frågar mamma. – Riktigt bra, säger Sara. Jag tror att jag kommer att gilla det här. = "How was it?" asks Mum. "Really good," says Sara. "I think I'm going to like it."
+
+@story nycklar | Var är nycklarna? | 55 | Where were the keys? | In the door | In the fridge | Under the bed
+Det är måndag morgon och Erik är sen. Han letar efter sina nycklar. = It's Monday morning and Erik is late. He's looking for his keys.
+De är inte på bordet, inte i jackan och inte i väskan. = They're not on the table, not in his jacket and not in his bag.
+– Har du sett mina nycklar? frågar han Anna. – Nej, säger Anna. Har du kollat i köket? = "Have you seen my keys?" he asks Anna. "No," says Anna. "Have you checked the kitchen?"
+Erik letar överallt: under sängen, bakom dörren, i kylskåpet. = Erik looks everywhere: under the bed, behind the door, in the fridge.
+Klockan är redan åtta. Han måste gå nu, annars kommer han för sent. = It's already eight. He has to go now, or he'll be late.
+Plötsligt skrattar Anna. – Titta, säger hon. De sitter i dörren! = Suddenly Anna laughs. "Look," she says. "They're in the door!"
+Erik skrattar också. – Tack, säger han, och springer till bussen. = Erik laughs too. "Thanks," he says, and runs to the bus.
+
+@story midsommar | Midsommar | 55 | What do people dance around? | The maypole | A tree in the forest | The church
+I Sverige är midsommar en stor fest. Den är på sommaren, när det är ljust hela natten. = In Sweden, Midsummer is a big celebration. It's in summer, when it's light all night.
+Många reser ut på landet. Vi äter fisk och ^jordgubbar{strawberries}, och vi dricker öl. = Many people travel to the countryside. We eat fish and strawberries, and we drink beer.
+Sedan dansar alla runt ^midsommarstången{the maypole}. Barnen har blommor i håret. = Then everyone dances around the maypole. The children have flowers in their hair.
+Det är roligt, och ingen vill gå och lägga sig. = It's fun, and nobody wants to go to bed.
+Klockan tre på natten är det fortfarande ljust. = At three in the morning it's still light.

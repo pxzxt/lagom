@@ -85,6 +85,10 @@ a { color: var(--falu); text-underline-offset: 3px; }
 .choice.right { border-color: var(--sage); background: var(--sage-soft); color: var(--sage-deep); font-weight: 600; }
 .choice.wrong { border-color: var(--falu); background: var(--wrong-soft); color: var(--wrong); }
 
+.kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--line); font-size: 12px; color: var(--muted); margin-right: 4px; flex-shrink: 0; }
+@media (pointer: coarse) { .kbd { display: none; } }
+.chip { height: 40px; padding: 0 16px; border-radius: 20px; border: 1px solid var(--line); background: transparent; font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.chip[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .paper { background: var(--paper); border-radius: 16px; box-shadow: var(--lift); }
 .list-row { display: flex; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
 

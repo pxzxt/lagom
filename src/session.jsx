@@ -1,49 +1,81 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, pickExample, addDay, coverage, today } from './engine.js';
-import { Sv, Icon, speak, useSwedishVoice, useAutoFocus } from './ui.jsx';
+import { words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords } from './engine.js';
+import { Sv, Icon, speak, useSwedishVoice } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
+const SV_NUM = ['Ett', 'Två', 'Tre', 'Fyra', 'Fem', 'Sex', 'Sju', 'Åtta', 'Nio', 'Tio', 'Elva', 'Tolv'];
 
-function Bar({ done, total, onExit }) {
+/* iPad: the on-screen keyboard only opens when an input is focused inside a tap.
+   We focus a hidden input during the tap, then hand focus to the real field once it exists. */
+export function keepKeyboard() {
+  const p = document.getElementById('kb-proxy');
+  if (p) p.focus({ preventScroll: true });
+}
+function useFieldFocus() {
+  const ref = useRef(null);
+  useEffect(() => { const t = setTimeout(() => ref.current && ref.current.focus({ preventScroll: true }), 30); return () => clearTimeout(t); }, []);
+  return ref;
+}
+
+// keys 1–4 pick a choice
+function useChoiceKeys(n, onPick, active) {
+  useEffect(() => {
+    if (!active) return;
+    const h = (e) => { const k = Number(e.key); if (k >= 1 && k <= n) { e.preventDefault(); onPick(k - 1); } };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  }, [n, onPick, active]);
+}
+
+function Bar({ done, total, onExit, label }) {
   return (
     <header class="sbar">
       <button class="icon-btn" aria-label="Pause and go back" onClick={onExit}>{Icon.close}</button>
-      <div class="track" role="progressbar" aria-label="Session progress" aria-valuemin="0" aria-valuemax={total} aria-valuenow={done}><div style={{ width: `${Math.max(2, (done / Math.max(total, 1)) * 100)}%` }} /></div>
-      <span class="num" style="font-size:14px;color:var(--muted)">{Math.min(done + 1, total)} of {total}</span>
+      <div class="track" role="progressbar" aria-label="Round progress" aria-valuemin="0" aria-valuemax={total} aria-valuenow={done}><div style={{ width: `${Math.max(2, (done / Math.max(total, 1)) * 100)}%` }} /></div>
+      <span class="num" style="font-size:14px;color:var(--muted);white-space:nowrap">{label}</span>
     </header>
   );
 }
+
+const Kbd = ({ k }) => <span aria-hidden="true" class="kbd">{k}</span>;
 
 /* ---------- meet a new word: guess first, then see it ---------- */
 function Intro({ item, known, onDone }) {
   const w = words[item.w];
   const ex = w.ex[0];
-  const options = useMemo(() => shuffle([w.en.split(';')[0], ...distractors(w.id)]), [item]);
-  const [pick, setPick] = useState(null);
   const right = w.en.split(';')[0];
+  const options = useMemo(() => shuffle([right, ...distractors(w.id)]), [item]);
+  const [pick, setPick] = useState(null);
   const target = ex.segs.find((s) => s.target).t;
+  useChoiceKeys(options.length, (i) => setPick(options[i]), pick === null);
+  useEffect(() => {
+    if (pick === null) return;
+    const h = (e) => { if (e.key === 'Enter') { e.preventDefault(); onDone(); } };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  }, [pick]);
   return (
-    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:56px;margin-top:44px">
+    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:24px 56px;margin-top:40px">
       <section style="flex:1.5 1 420px;min-width:0;display:flex;flex-direction:column">
-        <h1 style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">New word · number {w.id + 1} of the most useful</h1>
-        <p lang="sv" class="sv" style="margin:22px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
+        <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">New word · {w.kind.split(' ')[0]}</p>
+        <p lang="sv" class="sv" style="margin:20px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
         {pick === null ? (
-          <div class="rise" style="margin-top:30px">
-            <p style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang="sv" class="sv" style="font-size:22px">{target}</span> means here?</p>
-            <div style="display:flex;flex-direction:column;gap:10px;max-width:460px">
-              {options.map((o) => <button class="choice" onClick={() => setPick(o)}>{o}</button>)}
+          <div class="rise" style="margin-top:28px">
+            <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang="sv" class="sv" style="font-size:22px">{target}</span> means here?</h1>
+            <div style="display:flex;flex-direction:column;gap:10px;max-width:480px">
+              {options.map((o, i) => <button class="choice" onClick={() => setPick(o)}><Kbd k={i + 1} />{o}</button>)}
             </div>
-            <p style="margin:14px 0 0;font-size:14px;color:var(--muted)">A guess is fine. Guessing first helps the answer stay.</p>
+            <p style="margin:14px 0 0;font-size:14px;color:var(--muted)">A guess is fine — guessing first helps the answer stay.</p>
           </div>
         ) : (
           <div class="rise">
-            <p style="margin:18px 0 0;font-size:20px;color:var(--muted)">{ex.en}</p>
-            <p style="margin:26px 0 0;display:flex;align-items:center;gap:10px;font-size:16px;color:var(--sage-deep)">
-              {pick === right ? <>{Icon.check}<span>Your guess was right. Guessing first is what makes it stick.</span></> : <span style="color:var(--ink-2)">You guessed “{pick}”. Now you've seen it in use, it will stay better than if you'd just been told.</span>}
+            <p style="margin:16px 0 0;font-size:20px;color:var(--ink-2)">{ex.en}</p>
+            <p style="margin:22px 0 0;display:flex;align-items:center;gap:10px;font-size:16px;color:var(--sage-deep)">
+              {pick === right ? <>{Icon.check}<span>Right guess.</span></> : <span style="color:var(--ink-2)">You guessed “{pick}”. Seeing it in use now makes it stick better than being told.</span>}
             </p>
             {w.ex[1] && (
-              <div style="margin-top:34px;padding-top:24px;border-top:1px solid var(--line-2)">
-                <p lang="sv" class="sv" style="margin:0;font-size:28px;line-height:1.3"><Sv segs={w.ex[1].segs} known={known} /></p>
+              <div style="margin-top:28px;padding-top:22px;border-top:1px solid var(--line-2)">
+                <p lang="sv" class="sv" style="margin:0;font-size:26px;line-height:1.3"><Sv segs={w.ex[1].segs} known={known} /></p>
                 <p style="margin:6px 0 0;font-size:16px;color:var(--muted)">{w.ex[1].en}</p>
               </div>
             )}
@@ -52,16 +84,48 @@ function Intro({ item, known, onDone }) {
       </section>
       <aside style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px">
         {pick !== null && (
-          <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:28px 30px">
-            <div style="display:flex;align-items:baseline;gap:12px"><span lang="sv" class="sv" style="font-size:42px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span></div>
-            <p style="margin:8px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
-            {w.forms.length > 1 && (
-              <p lang="sv" class="sv" style="margin:20px 0 0;font-size:22px;color:var(--ink-2)">{w.forms.join(' · ')}</p>
-            )}
+          <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
+            <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:40px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span></div>
+            <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
+            {w.forms.length > 1 && <p lang="sv" class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.join(' · ')}</p>}
           </div>
         )}
-        <button class="btn btn-primary" style="margin-top:auto" disabled={pick === null} onClick={onDone}>Now write it yourself {Icon.arrow}</button>
+        <button class="btn btn-primary" style="margin-top:auto" disabled={pick === null} onClick={() => { keepKeyboard(); onDone(); }}>{item.last ? 'Now write them' : 'Next'} {Icon.arrow}</button>
       </aside>
+    </div>
+  );
+}
+
+/* ---------- recognise the meaning (fast reviews) ---------- */
+function Meaning({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const right = w.en.split(';')[0];
+  const options = useMemo(() => meaningOptions(w.id), [item]);
+  const [pick, setPick] = useState(null);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const choose = (o) => {
+    if (pick !== null) return;
+    setPick(o);
+    onAnswer(o === right ? 'right' : 'wrong', false);
+    if (o === right) timer.current = setTimeout(onNext, 650);
+  };
+  useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
+  const target = ex.segs.find((s) => s.target).t;
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:7vh">
+      <p lang="sv" class="sv" style="margin:0;font-size:clamp(34px,4.4vw,48px);line-height:1.3;max-width:960px"><Sv segs={ex.segs} known={known} highlight /></p>
+      <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang="sv" class="sv" style="font-size:22px">{target}</span> mean here?</h1>
+      <div style="margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:640px">
+        {options.map((o, i) => (
+          <button class={'choice' + (pick !== null && o === right ? ' right' : pick === o ? ' wrong' : '')} disabled={pick !== null} onClick={() => choose(o)}><Kbd k={i + 1} />{o}</button>
+        ))}
+      </div>
+      <div style="min-height:70px;margin-top:20px">
+        {pick !== null && pick !== right && <p class="rise" role="status" style="margin:0;font-size:17px;color:var(--wrong)">{ex.en}</p>}
+      </div>
+      {pick !== null && pick !== right && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
 }
@@ -74,16 +138,19 @@ function Write({ item, known, onAnswer, onNext }) {
   const [hint, setHint] = useState(false);
   const [res, setRes] = useState(null);
   const [shakeN, setShakeN] = useState(0);
-  const input = useAutoFocus();
-  const nextRef = useRef(null);
-  useEffect(() => { if (res && nextRef.current) nextRef.current.focus({ preventScroll: true }); }, [res]);
+  const input = useFieldFocus();
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
 
+  const go = () => { clearTimeout(timer.current); keepKeyboard(); onNext(); };
   const submit = () => {
-    if (res) return onNext();
+    if (res) return go();
+    if (!val.trim()) { input.current && input.current.focus(); return; }
     const r = checkAnswer(val, ex.answer);
     setRes(r);
     if (r === 'wrong') setShakeN((n) => n + 1);
     onAnswer(r, hint);
+    if (r === 'right') timer.current = setTimeout(go, 700);
   };
   const type = (c) => { setVal((v) => v + c); input.current && input.current.focus({ preventScroll: true }); };
   const color = res === 'right' ? 'var(--sage-deep)' : res === 'close' ? 'var(--saffron-ink)' : res === 'wrong' ? 'var(--wrong)' : 'var(--ink)';
@@ -99,27 +166,26 @@ function Write({ item, known, onAnswer, onNext }) {
   );
 
   return (
-    <form class="stage" style="align-items:center;text-align:center;padding-top:8vh" onSubmit={(e) => { e.preventDefault(); submit(); }}>
+    <form class="stage" style="align-items:center;text-align:center;padding-top:7vh" onSubmit={(e) => { e.preventDefault(); submit(); }}>
       <h1 style="margin:0;font-size:20px;font-weight:500;color:var(--muted)">{ex.en}</h1>
-      <p key={shakeN} lang="sv" class={'sv' + (shakeN ? ' shake' : '')} style="margin:34px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.5;letter-spacing:-0.01em;max-width:960px">
+      <p key={shakeN} lang="sv" class={'sv' + (shakeN ? ' shake' : '')} style="margin:30px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.5;letter-spacing:-0.01em;max-width:960px">
         <Sv segs={ex.segs} known={known} slot={slot} />
       </p>
       {!res && (
-        <div role="group" aria-label="Swedish letters" style="margin-top:26px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
-          {['å', 'ä', 'ö'].map((c) => <button type="button" class="key" aria-label={`Type ${c}`} onClick={() => type(c)}>{c}</button>)}
-          <button type="button" class="link-btn" disabled={hint} onClick={() => { setHint(true); setVal(ex.answer[0]); input.current && input.current.focus(); }}>Show the first letter</button>
+        <div role="group" aria-label="Swedish letters" style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center">
+          {['å', 'ä', 'ö'].map((c) => <button type="button" class="key" aria-label={`Type ${c}`} onMouseDown={(e) => e.preventDefault()} onClick={() => type(c)}>{c}</button>)}
+          <button type="button" class="link-btn" disabled={hint} onMouseDown={(e) => e.preventDefault()} onClick={() => { setHint(true); setVal(ex.answer.slice(0, 1)); input.current && input.current.focus(); }}>First letter</button>
         </div>
       )}
-      <div style="min-height:96px;margin-top:26px;max-width:620px">
-        {!res && <p style="margin:0;font-size:15px;line-height:1.5;color:var(--muted)">Pulling a word out of memory is what makes it stay. Small slips are forgiven.</p>}
-        {res === 'right' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--sage-deep)"><strong lang="sv">Rätt.</strong> {item.first ? 'Your first time writing it — it comes back tomorrow.' : 'It comes back later, just before it would fade.'}</p>}
-        {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong>. Counted, but it comes back a bit sooner.</p>}
-        {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong> — {w.en.split(';')[0]}. {item.retry ? 'It will come back soon.' : "You'll get another try in a minute."}</p>}
+      <div style="min-height:90px;margin-top:24px;max-width:640px">
+        {res === 'right' && <p class="rise" role="status" style="margin:0;font-size:18px;color:var(--sage-deep)"><strong lang="sv">Rätt.</strong></p>}
+        {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong>. Counted, but it comes back sooner.</p>}
+        {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang="sv" class="sv" style="font-size:22px">{ex.answer}</strong> — {w.en.split(';')[0]}. {item.retry ? '' : 'Another try in a minute.'}</p>}
       </div>
       <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
-        {!res && <button type="button" class="btn btn-ghost" style="flex:1" onClick={() => { setRes('wrong'); setShakeN((n) => n + 1); onAnswer('wrong', hint); }}>I don't know it yet</button>}
-        {!res ? <button type="submit" class="btn btn-primary" style="flex:1.4">Check my answer</button>
-          : <button type="submit" ref={nextRef} class="btn btn-primary" style="flex:1">Next {Icon.arrow}</button>}
+        {!res && <button type="button" class="btn btn-ghost" style="flex:1" onClick={() => { setRes('wrong'); setShakeN((n) => n + 1); onAnswer('wrong', hint); }}>I don't know</button>}
+        {!res ? <button type="submit" class="btn btn-primary" style="flex:1.4" disabled={!val.trim()}>Check</button>
+          : <button type="submit" class="btn btn-primary" style="flex:1">Next {Icon.arrow}</button>}
       </div>
     </form>
   );
@@ -130,23 +196,20 @@ function Listen({ item, onNext }) {
   const w = words[item.w];
   const ex = w.ex[item.ex] || w.ex[0];
   const text = sentenceText(ex.segs);
-  const voice = useSwedishVoice();
   const [val, setVal] = useState('');
   const [plays, setPlays] = useState(0);
   const [res, setRes] = useState(null);
   const play = (rate) => { if (speak(text, rate)) setPlays((p) => p + 1); };
   return (
-    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:56px;margin-top:52px">
+    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:32px 56px;margin-top:48px">
       <div style="flex:0 1 300px;display:flex;flex-direction:column">
         <h1 style="margin:0;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Listen, then write what you hear.</h1>
-        <p style="margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">Optional. Uses the Swedish voice built into your iPad.</p>
-        {voice === false && <p style="margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--wrong)">No Swedish voice found. On the iPad: Settings › Accessibility › Spoken Content › Voices › Swedish, then download one.</p>}
-        <div style="margin-top:36px;display:flex;align-items:center;gap:16px">
+        <div style="margin-top:32px;display:flex;align-items:center;gap:16px">
           <button aria-label="Play the sentence" onClick={() => play(0.9)} style="width:96px;height:96px;border-radius:50%;border:0;background:var(--falu);color:var(--on-falu);display:flex;align-items:center;justify-content:center;box-shadow:var(--btn-lift)">{Icon.play}</button>
           <button class="btn btn-ghost btn-small" style="border-radius:24px;background:#fff" onClick={() => play(0.6)}>Slower</button>
         </div>
-        <p style="margin:14px 0 0;font-size:14px;color:var(--muted)">{plays ? `Heard ${plays} time${plays > 1 ? 's' : ''}. Replay as often as you like.` : 'Tap play to hear it.'}</p>
-        <button class="link-btn" style="margin-top:auto;align-self:flex-start" onClick={onNext}>Skip listening for today</button>
+        <p style="margin:14px 0 0;font-size:14px;color:var(--muted)">{plays ? `Heard ${plays}×. Replay as often as you like.` : 'Tap play to hear it.'}</p>
+        <button class="link-btn" style="margin-top:auto;align-self:flex-start" onClick={onNext}>Skip</button>
       </div>
       <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
         {!res ? (
@@ -162,7 +225,7 @@ function Listen({ item, onNext }) {
             <div style="font-size:14px;font-weight:600;color:var(--muted)">What was said</div>
             <p lang="sv" class="sv" style="margin:10px 0 0;font-size:36px;line-height:1.35">{res.map((r, i) => <><span style={r.ok ? null : 'background:var(--wrong-soft);color:var(--wrong);border-radius:6px;padding:0 6px'}>{r.w}</span>{i < res.length - 1 ? ' ' : ''}</>)}</p>
             <p style="margin:10px 0 0;font-size:16px;color:var(--muted)">{ex.en}</p>
-            <p style="margin:28px 0 0;padding-top:22px;border-top:1px solid var(--line-2);font-size:17px">{res.filter((r) => r.ok).length} of {res.length} words right.{res.every((r) => r.ok) ? ' Every word — lovely.' : ' The marked words are the ones to listen for.'}</p>
+            <p style="margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line-2);font-size:17px">{res.filter((r) => r.ok).length} of {res.length} words right.{res.every((r) => r.ok) ? ' Every word.' : ' The marked words are the ones to listen for.'}</p>
             <button class="btn btn-dark" style="margin-top:auto;align-self:flex-end;width:300px" onClick={onNext}>Next {Icon.arrow}</button>
           </div>
         )}
@@ -178,23 +241,22 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
   const options = useMemo(() => shuffle(story.question.options.map((o, i) => ({ o, i }))), [story]);
   const knownCount = story.paras.reduce((a, p) => a + p.segs.filter((s) => s.kind === 'word' && (s.name || (s.w !== undefined && known.has(s.w)))).length, 0);
   return (
-    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:48px;margin-top:36px">
+    <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:32px 48px;margin-top:36px">
       <article lang="sv" style="flex:1 1 480px;min-width:0">
         <h1 class="sv" style="margin:0;font-weight:600;font-size:40px;letter-spacing:-0.01em">{story.title}</h1>
-        <p lang="en" style="margin:6px 0 0;font-size:14px;color:var(--muted)">{story.wordCount} words · about {Math.max(1, Math.round(story.wordCount / 80))} minute{story.wordCount > 120 ? 's' : ''}</p>
-        <div style="margin-top:26px;max-width:34em">
+        <p lang="en" style="margin:6px 0 0;font-size:14px;color:var(--muted)">{story.wordCount} words · you know {knownCount} of them · tap any word to see it</p>
+        <div style="margin-top:24px;max-width:34em">
           {story.paras.map((p, i) => (
             <div style="margin-bottom:14px">
               <p class="sv" style="margin:0;font-size:23px;line-height:1.66"><Sv segs={p.segs} known={known} /></p>
               {showEn[i] ? <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>
-                : <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>English</button>}
+                : <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
             </div>
           ))}
         </div>
       </article>
       <aside style="flex:0 1 300px;display:flex;flex-direction:column;border-left:1px solid var(--line-2);padding-left:32px">
-        <p style="margin:0;font-size:15px;line-height:1.5;color:var(--muted)">You know <strong style="color:var(--ink)">{knownCount} of these {story.wordCount} words</strong>. Dotted words are new: tap any word when you can't guess it.</p>
-        <fieldset style="margin:34px 0 0;padding:0;border:0">
+        <fieldset style="margin:0;padding:0;border:0">
           <legend style="padding:0;font-size:17px;font-weight:600">{story.question.q}</legend>
           <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
             {options.map(({ o, i }) => (
@@ -203,80 +265,99 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
           </div>
           {pick !== null && <p class="rise" style="margin:12px 0 0;font-size:15px;color:var(--muted)">{pick === 0 ? 'Yes — you read it right.' : 'Not quite. Have another look at the story.'}</p>}
         </fieldset>
-        <button class="btn btn-primary" style="margin-top:auto;padding-top:0" onClick={onDone}>{doneLabel}</button>
+        <button class="btn btn-primary" style="margin-top:auto" onClick={onDone}>{doneLabel}</button>
       </aside>
     </div>
   );
 }
 
-/* ---------- end of session ---------- */
-function End({ state, session, before, onClose }) {
-  const day = state.days[today()] || { right: 0, total: 0 };
+/* ---------- end of a round ---------- */
+function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }) {
   const knownNow = new Set(state.introduced);
   const after = coverage(state.introduced);
-  const soon = state.introduced.filter((id) => state.cards[id] && state.cards[id].due <= Date.now() + 86400000).length;
-  const mins = Math.max(1, Math.round((Date.now() - session.startedAt) / 60000));
   const fresh = session.fresh.filter((id) => state.introduced.includes(id));
+  const goal = state.settings.newPerDay;
+  const learned = newToday(state);
+  const due = dueWords(state).length;
+  const moreNew = Math.min(10, Math.max(0, goal - learned), nextNewWords(state, 99).length);
+  const hasNext = moreNew > 0 || due > 0;
+  const mins = Math.max(1, Math.round((Date.now() - session.startedAt) / 60000));
+  const practice = session.mode === 'practice';
+  const title = practice ? 'Bra tränat.' : fresh.length ? `${SV_NUM[fresh.length - 1] || fresh.length} ${fresh.length === 1 ? 'nytt ord' : 'nya ord'} till.` : 'Bra jobbat.';
+  const gain = Math.round(after * 100) - Math.round(before * 100);
+  // ignore taps for a moment so a quick double tap on the last answer can't skip this screen
+  const [armed, setArmed] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setArmed(true), 700); return () => clearTimeout(t); }, []);
   return (
-    <div class="stage" style="background:var(--wall);margin:calc(-1 * max(24px, env(safe-area-inset-top))) calc(-1 * clamp(24px,5vw,64px)) calc(-1 * max(36px, env(safe-area-inset-bottom)));padding:56px clamp(24px,7vw,96px) 48px">
-      <h1 lang="sv" class="sv" style="margin:0;font-weight:600;font-size:clamp(40px,5vw,54px);letter-spacing:-0.015em;line-height:1.1">{fresh.length ? `${['Ett', 'Två', 'Tre', 'Fyra', 'Fem', 'Sex', 'Sju', 'Åtta', 'Nio', 'Tio'][fresh.length - 1] || fresh.length} ${fresh.length === 1 ? 'nytt ord är ditt' : 'nya ord är dina'}.` : 'Bra jobbat.'}</h1>
-      <p style="margin:10px 0 0;font-size:19px;color:var(--muted)">{fresh.length ? `${fresh.length === 1 ? 'One new word is' : `${fresh.length} new words are`} yours. Here they are, inked in.` : 'Reviews done. Every word you recalled now lasts longer.'}</p>
+    <div class="stage" style="padding-top:28px">
+      <h1 lang="sv" class="sv" style="margin:0;font-weight:600;font-size:clamp(40px,5vw,54px);letter-spacing:-0.015em;line-height:1.1">{title}</h1>
+      <p style="margin:10px 0 0;font-size:19px;color:var(--muted)">
+        {practice ? `${stats.right} of ${stats.total} right. Words you missed come back in your next round.`
+          : fresh.length ? `${fresh.length} more word${fresh.length === 1 ? '' : 's'} inked in. Today: ${learned} of ${goal} new words.` : 'Reviews done — every word you recalled now lasts longer.'}
+      </p>
       {fresh.length > 0 && (
-        <div class="paper" style="margin-top:30px;padding:28px 36px">
+        <div class="paper" style="margin-top:26px;padding:24px 32px;columns:2 320px;column-gap:40px">
           {fresh.map((id, i) => (
-            <p lang="sv" class="sv" style="margin:0 0 6px;font-size:24px;line-height:1.55"><Sv segs={words[id].ex[0].segs} known={knownNow} inkTargets={{ delay: i * 200 }} tappable={false} /></p>
+            <p lang="sv" class="sv" style="margin:0 0 6px;font-size:21px;line-height:1.5;break-inside:avoid"><Sv segs={words[id].ex[0].segs} known={knownNow} inkTargets={{ delay: i * 120 }} tappable={false} /></p>
           ))}
         </div>
       )}
-      <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:24px 56px">
-        <dl style="margin:0;display:flex;gap:44px">
-          <div><dt style="font-size:14px;color:var(--muted)">Right answers</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{day.right} of {day.total}</dd></div>
-          <div><dt style="font-size:14px;color:var(--muted)">Words you read</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{Math.round(after * 100)} in 100</dd></div>
-          <div><dt style="font-size:14px;color:var(--muted)">Time</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{mins} min</dd></div>
-        </dl>
-        <p style="margin:0;flex:1 1 280px;padding-left:32px;border-left:1px solid var(--line);font-size:16px;line-height:1.55;color:var(--ink-2)">
-          {Math.round(after * 100) > Math.round(before * 100) ? <>You went from {Math.round(before * 100)} to {Math.round(after * 100)} words in every 100 of everyday Swedish. </> : null}
-          <strong style="color:var(--ink)">Tomorrow:</strong> {soon ? `about ${soon} word${soon === 1 ? '' : 's'} to recall, plus new ones.` : 'new words, and nothing fading yet.'} Sleep does part of the work tonight.
-        </p>
-      </div>
-      <div style="margin-top:auto;padding-top:32px;display:flex;justify-content:flex-end">
-        <button class="btn btn-primary" style="width:240px" onClick={onClose}>Done for today</button>
+      <dl style="margin:26px 0 0;display:flex;flex-wrap:wrap;gap:20px 44px">
+        <div><dt style="font-size:14px;color:var(--muted)">This round</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{stats.right} / {stats.total}</dd></div>
+        <div><dt style="font-size:14px;color:var(--muted)">Words you can read</dt><dd style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em"><span class="num">{Math.round(after * 100)}</span> in 100{gain > 0 ? <span style="font-size:16px;color:var(--sage);font-weight:600"> +{gain}</span> : null}</dd></div>
+        <div><dt style="font-size:14px;color:var(--muted)">Words known</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{state.introduced.length}</dd></div>
+        <div><dt style="font-size:14px;color:var(--muted)">Time</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{mins} min</dd></div>
+      </dl>
+      <div style="margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px">
+        <button class="btn btn-ghost" style="min-width:200px" disabled={!armed} onClick={onClose}>Stop for now</button>
+        {!practice && hasNext ? <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onNext}>Next round · {moreNew ? `${moreNew} new words` : `${Math.min(due, 30)} reviews`} {Icon.arrow}</button>
+          : <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onPractice}>Practise 20 more {Icon.arrow}</button>}
       </div>
     </div>
   );
 }
 
 /* ---------- the session runner ---------- */
-export function Session({ state, setState, session, pickStory, onExit }) {
-  const [story, setStory] = useState(null);
-  const [queue, setQueue] = useState(session.items);
+export function Session({ state, setState, session, pickStory, onExit, onNextRound, onPractice }) {
+  const voice = useSwedishVoice();
+  const [queue, setQueue] = useState(() => {
+    const items = session.items;
+    const lastIntro = items.map((x) => x.type).lastIndexOf('intro');
+    return items.map((x, k) => (k === lastIntro ? { ...x, last: true } : x));
+  });
   const [i, setI] = useState(0);
-  const [phase, setPhase] = useState('items'); // items | story | end
+  const [phase, setPhase] = useState(session.items.length ? 'items' : 'end');
+  const [story, setStory] = useState(null);
+  const [stats, setStats] = useState({ right: 0, total: 0 });
   const before = useRef(coverage(state.introduced)).current;
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const graded = useRef(new Set());
 
-  const total = queue.length + (story ? 1 : 0);
+  // drop the listening item when the iPad has no Swedish voice
+  useEffect(() => { if (voice === false) setQueue((q) => q.filter((x, k) => x.type !== 'listen' || k < i)); }, [voice]);
+
   const next = () => {
     if (i + 1 < queue.length) { setI(i + 1); return; }
-    const s = phase === 'items' ? pickStory() : null;
+    const s = phase === 'items' && session.mode === 'learn' ? pickStory() : null;
     if (s) { setStory(s); setPhase('story'); } else setPhase('end');
   };
-
   const item = queue[i];
 
   const introduce = () => {
     setState((s) => {
       if (s.introduced.includes(item.w)) return s;
-      const s2 = { ...s, introduced: [...s.introduced, item.w] };
-      return addDay(s2, (d) => ({ newWords: [...d.newWords, item.w] }));
+      return addDay({ ...s, introduced: [...s.introduced, item.w] }, (d) => ({ newWords: [...d.newWords, item.w] }));
     });
     next();
   };
 
   const answer = (r, hint) => {
     const key = item.w;
-    if (!item.retry && !graded.current.has(key)) {
+    setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 }));
+    if (item.practice) {
+      // practice never pushes a word further away; a miss brings it back for the next real round
+      if (r === 'wrong') setState((s) => (s.cards[key] ? { ...s, cards: { ...s.cards, [key]: { ...s.cards[key], due: Date.now() } } } : s));
+    } else if (!item.retry && !graded.current.has(key)) {
       graded.current.add(key);
       const rating = r === 'wrong' ? Rating.Again : r === 'close' || hint ? Rating.Hard : Rating.Good;
       setState((s) => addDay(grade(s, key, rating), (d) => ({ right: d.right + (r === 'wrong' ? 0 : 1), total: d.total + 1 })));
@@ -284,22 +365,29 @@ export function Session({ state, setState, session, pickStory, onExit }) {
     if (r === 'wrong' && !item.retry) {
       const w = words[key];
       const exi = w.ex.length > 1 ? (item.ex + 1) % w.ex.length : item.ex;
-      setQueue((q) => { const n = [...q]; n.splice(Math.min(i + 4, n.length), 0, { type: 'write', w: key, ex: exi, retry: true }); return n; });
+      setQueue((q) => { const n = [...q]; n.splice(Math.min(i + 4, n.length), 0, { type: 'write', w: key, ex: exi, retry: true, practice: item.practice }); return n; });
     }
   };
 
-  if (phase === 'end') return <div class="session"><End state={state} session={session} before={before} onClose={onExit} /></div>;
+  const total = queue.length + (story ? 1 : 0);
+  const label = session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
 
   return (
     <div class="session">
-      <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} />
-      {phase === 'story' ? (
-        <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
-      ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} />
-        : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
-          : <Listen key={i} item={item} onNext={next} />}
+      <input id="kb-proxy" aria-hidden="true" tabIndex={-1} style="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;font-size:16px" />
+      {phase === 'end' ? (
+        <RoundEnd state={state} session={session} before={before} stats={stats} onNext={onNextRound} onClose={onExit} onPractice={onPractice} />
+      ) : (
+        <>
+          <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} />
+          {phase === 'story' ? (
+            <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
+          ) : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} />
+            : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+              : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+                : <Listen key={i} item={item} onNext={next} />}
+        </>
+      )}
     </div>
   );
 }
-
-export { pickExample };
