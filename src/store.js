@@ -9,7 +9,10 @@ export async function load() {
   let s;
   try { s = await get(KEY); } catch (e) {}
   if (!s) { try { const m = localStorage.getItem(BACKUP); if (m) s = JSON.parse(m); } catch (e) {} }
-  return s ? { ...emptyState(), ...s, settings: { ...emptyState().settings, ...(s.settings || {}) } } : emptyState();
+  if (!s) return emptyState();
+  const settings = { ...emptyState().settings, ...(s.settings || {}) };
+  if (settings.newPerDay < 10) settings.newPerDay = 35; // older versions started at 6 a day
+  return { ...emptyState(), ...s, settings };
 }
 
 export async function save(state) {
