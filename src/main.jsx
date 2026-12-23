@@ -13,11 +13,12 @@ registerSW({
     setInterval(check, 30 * 60 * 1000);
   },
 });
-import { buildRound, buildPractice, buildCheck, nextStory } from './engine.js';
-import { load, save } from './store.js';
-import { Rail, Today, Stories, Words, Welcome, Path } from './screens.jsx';
+import { buildRound, buildPractice, buildCheck, nextStory, loadContent } from './engine.js';
+import { load, save, progressByLang, hasSwedishProgress } from './store.js';
+import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
+import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
 import { Session, Story } from './session.jsx';
-import { GlossLayer, Icon, useSwedishVoice, setVoiceName } from './ui.jsx';
+import { GlossLayer, Icon, setVoiceName, prefetchAudio } from './ui.jsx';
 
 function App() {
   const [state, setStateRaw] = useState(null);
@@ -64,12 +65,26 @@ function App() {
     <div class="shell">
       <Rail route={route} go={setRoute} />
       {route === 'today' && <Today state={state} go={setRoute} start={() => open(buildRound(state, { voice }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
       {route === 'stories' && <Stories state={state} read={setReading} />}
-      {route === 'words' && <Words state={state} setState={setState} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'words' && <Words state={state} setState={setState} go={setRoute} practise={() => open(buildPractice(state, { voice }))} />}
       <GlossLayer />
     </div>
   );
 }
 
-render(<App />, document.getElementById('app'));
+// Start-up: which language? (older installs had only Swedish)
+async function boot() {
+  const root = document.getElementById('app');
+  let code = savedLang();
+  if (!code && hasSwedishProgress()) { code = 'sv'; saveLang('sv'); }
+  if (!code) { render(<LanguagePicker progress={{}} />, root); return; }
+  useLangMeta(code);
+  document.documentElement.lang = 'en';
+  await loadContent(code);
+  render(<App />, root);
+  // save this language's voice clips for offline use, once the app is on screen
+  setTimeout(() => { if (navigator.onLine !== false) prefetchAudio(); }, 2500);
+}
+boot();

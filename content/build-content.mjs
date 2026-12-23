@@ -3,9 +3,30 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const dir = path.dirname(new URL(import.meta.url).pathname);
-const NAMES = new Set(['anna', 'erik', 'sara', 'lars', 'maja', 'johan', 'stockholm', 'sverige', 'göteborg']);
-const freqFile = process.argv[2];
+import { WORD as WORD_APP } from '../src/tokens.js';
+// in the source files a target can be marked inside an elision: *C'*est
+const WORD = WORD_APP.replace('(?=\\p{L})', '(?=\\*?\\^?\\p{L})');
+import { PICTURE_WORDS } from '../src/pictures.js';
+
+// usage: node content/build-content.mjs <sv|ru|fr>
+const here = path.dirname(new URL(import.meta.url).pathname);
+const lang = process.argv[2] || 'sv';
+const dir = path.join(here, lang);
+const NAMES_BY = {
+  sv: ['anna', 'erik', 'sara', 'lars', 'maja', 'johan', 'stockholm', 'sverige', 'göteborg'],
+  ru: ['анна', 'анны', 'анне', 'анну', 'анной', 'иван', 'ивана', 'ивану', 'иваном', 'иване', 'маша', 'маши', 'маше', 'машу', 'машей', 'саша', 'саши', 'саше', 'сашу', 'сашей', 'олег', 'олега', 'олегу', 'олегом', 'олеге', 'катя', 'кати', 'кате', 'катю', 'катей', 'москва', 'москвы', 'москве', 'москву', 'москвой', 'петербург', 'петербурга', 'петербурге', 'петербургу', 'россия', 'россии', 'россию'],
+  fr: ['anna', 'paul', 'marie', 'léa', 'thomas', 'julie', 'paris', 'lyon', 'france', 'marseille'],
+};
+const NAMES = new Set(NAMES_BY[lang]);
+const freqFile = path.join(here, '..', 'data', `${lang}_50k.txt`);
+const OUT = path.join(here, '..', 'src', lang === 'sv' ? 'content.json' : `content-${lang}.json`);
+// pictures: Swedish words name the drawings; other languages find them through the English meaning
+const PICS = new Set(PICTURE_WORDS);
+const picByEn = new Map();
+if (lang !== 'sv') {
+  const sv = JSON.parse(fs.readFileSync(path.join(here, '..', 'src', 'content.json'), 'utf8'));
+  for (const w of sv.words) if (PICS.has(w.lemma)) picByEn.set(w.en.split(/[;,(]/)[0].trim().toLowerCase(), w.lemma);
+}
 
 const freq = new Map();
 let freqTotal = 0;
@@ -16,14 +37,16 @@ for (const line of fs.readFileSync(freqFile, 'utf8').split('\n')) {
   freqTotal += Number(c);
 }
 
-const TOKEN = /(\^?\*?[A-Za-zÅÄÖåäöÉé]+\*?(?:\{[^}]*\})?)/;
+const TOKEN = new RegExp(`(\\^?\\*(?:${WORD})\\*(?:\\{[^}]*\\})?|\\^?(?:${WORD})(?:\\{[^}]*\\})?)`, 'iu');
+const WORD_ONE = WORD_APP.replace('(?=\\p{L})', '');
+const ONE = new RegExp(`^(\\^?)(\\*?)(${WORD_ONE})\\*?(?:\\{([^}]*)\\})?$`, 'iu');
 
 function segment(text) {
   // returns [{t, kind:'word'|'sep', target, pale, gloss}]
   const out = [];
   for (const part of text.split(TOKEN)) {
     if (!part) continue;
-    const m = part.match(/^(\^?)(\*?)([A-Za-zÅÄÖåäöÉé]+)\*?(?:\{([^}]*)\})?$/);
+    const m = part.match(ONE);
     if (m) out.push({ t: m[3], kind: 'word', pale: m[1] === '^', target: m[2] === '*', gloss: m[4] });
     else out.push({ t: part, kind: 'sep' });
   }
@@ -42,10 +65,11 @@ for (const raw of fs.readFileSync(path.join(dir, 'words.txt'), 'utf8').split('\n
   const [lemma, en, kind, forms, exs] = line.split('|').map((s) => s.trim());
   const w = {
     id: words.length, lemma, en, kind, unit,
-    forms: forms.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean),
+    forms: forms.split(',').map((s) => s.trim().toLowerCase().replace(/’/g, "'")).filter(Boolean),
     ex: exs.split(' ; ').map((e) => { const [sv, tr] = e.split(' = '); return { sv: sv.trim(), en: (tr || '').trim() }; }),
   };
   for (const f of w.forms) if (!formOwner.has(f)) formOwner.set(f, w.id);
+  w.pic = lang === 'sv' ? (PICS.has(lemma) ? lemma : undefined) : picByEn.get(en.split(/[;,(]/)[0].trim().toLowerCase());
   units[unit].words.push(w.id);
   words.push(w);
 }
@@ -55,7 +79,7 @@ const errors = [];
 
 function resolve(seg, knownMax, where, self) {
   // knownMax: words with id < knownMax are known
-  const lw = seg.t.toLowerCase();
+  const lw = seg.t.toLowerCase().replace(/’/g, "'");
   if (NAMES.has(lw)) return { ...seg, name: true };
   const owner = seg.target && self !== undefined ? self : formOwner.get(lw);
   if (seg.pale) {
@@ -63,7 +87,7 @@ function resolve(seg, knownMax, where, self) {
     return { ...seg, w: owner, gloss: seg.gloss || (owner !== undefined ? words[owner].en : undefined) };
   }
   if (owner === undefined) { errors.push(`${where}: unknown word "${seg.t}"`); return seg; }
-  if (!seg.target && owner >= knownMax) errors.push(`${where}: "${seg.t}" (${words[owner].lemma}) is not known yet`);
+  if (!seg.target && owner >= knownMax && owner !== self) errors.push(`${where}: "${seg.t}" (${words[owner].lemma}) is not known yet`);
   return { ...seg, w: owner };
 }
 
@@ -72,8 +96,8 @@ for (const w of words) {
     const segs = segment(e.sv).map((s) => (s.kind === 'word' ? resolve(s, w.id, `${w.lemma} ex${i + 1}`, w.id) : s));
     const tgt = segs.find((s) => s.target);
     if (!tgt) errors.push(`${w.lemma} ex${i + 1}: no *target*`);
-    else if (!w.forms.includes(tgt.t.toLowerCase())) errors.push(`${w.lemma} ex${i + 1}: target "${tgt.t}" not in forms`);
-    return { segs, en: e.en, answer: tgt ? tgt.t.toLowerCase() : '' };
+    else if (!w.forms.includes(tgt.t.toLowerCase().replace(/’/g, "'"))) errors.push(`${w.lemma} ex${i + 1}: target "${tgt.t}" not in forms`);
+    return { segs, en: e.en, answer: tgt ? tgt.t.toLowerCase().replace(/’/g, "'") : '' };
   });
   w.count = w.forms.filter((f) => formOwner.get(f) === w.id).reduce((a, f) => a + (freq.get(f) || 0), 0);
 }
@@ -104,7 +128,7 @@ for (const s of stories) {
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, freqTotal };
-fs.writeFileSync(path.join(dir, '../src/content.json'), JSON.stringify(out));
+fs.writeFileSync(OUT, JSON.stringify(out));
 const cover = words.reduce((a, w) => a + w.count, 0) / freqTotal;
-console.log(`OK: ${words.length} words, ${units.length} units, ${stories.length} stories. All known = ${(cover * 100).toFixed(1)} % of everyday words.`);
+console.log(`OK [${lang}]: ${words.length} words, ${units.length} units, ${stories.length} stories. All known = ${(cover * 100).toFixed(1)} % of everyday words.`);
 for (const s of stories) console.log(`  story ${s.id}: ${s.wordCount} words, ${s.paleCount} new (${((1 - s.paleCount / s.wordCount) * 100).toFixed(1)} % known)`);

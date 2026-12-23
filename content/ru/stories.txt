@@ -1,0 +1,35 @@
+# Format: @story id | title | after unit | question | right answer | wrong | wrong
+# Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
+
+@story familj | Семья Анны | 8 | Where is Masha? | At school | At home | In the shop
+Это Анна. Она живёт в Москве. = This is Anna. She lives in Moscow.
+У Анны есть муж и дочь. Муж – Иван, а дочь – Маша. = Anna has a husband and a daughter. Her husband is Ivan, and her daughter is Masha.
+Иван дома. Маша в школе. А где Анна? Анна в магазине. = Ivan is at home. Masha is at school. And where is Anna? Anna is in the shop.
+– Мама, где ты? – Я в магазине. Я сейчас иду домой! = "Mum, where are you?" "I'm in the shop. I'm coming home now!"
+Дома Анна и Маша пьют чай, а Иван пьёт кофе с молоком. = At home Anna and Masha drink tea, and Ivan drinks coffee with milk.
+Это её семья. Анна очень их любит. = This is her family. Anna loves them very much.
+
+@story maja | Утро | 19 | What does Ivan drink? | Only tea | Coffee with milk | Water
+Утро. Анна уже на кухне. Она пьёт кофе с молоком. = Morning. Anna is already in the kitchen. She's drinking coffee with milk.
+Потом приходит Иван. – Привет! – говорит он. = Then Ivan comes in. "Hi!" he says.
+– Привет! Ты хочешь кофе? – Нет, спасибо. Я пью только чай. = "Hi! Do you want coffee?" "No, thanks. I only drink tea."
+– Почему ты не на работе? – спрашивает Анна. = "Why aren't you at work?" asks Anna.
+– Сегодня я дома. Мне надо много сделать дома. = "Today I'm at home. I have a lot to do at home."
+Анна идёт на работу. – Пока! Я буду дома вечером. = Anna goes to work. "Bye! I'll be home in the evening."
+
+@story tag | В Москву | 21 | How does Oleg travel to Moscow? | By train | By car | By bus
+Олег живёт в Петербурге, а его сестра Катя живёт в Москве. = Oleg lives in Petersburg, and his sister Katya lives in Moscow.
+Сегодня Олег едет в Москву. Он едет на поезде. = Today Oleg is going to Moscow. He's going by train.
+У него есть билет и телефон. = He has a ticket and a phone.
+В поезде много людей. Олег сидит у окна и читает. = There are a lot of people on the train. Oleg sits by the window and reads.
+Через четыре часа он в Москве. Катя ждёт на вокзале. = Four hours later he's in Moscow. Katya is waiting at the station.
+– Привет, Олег! Как дела? – Хорошо, спасибо! Но я очень хочу есть. = "Hi, Oleg! How are you?" "Fine, thanks! But I'm really hungry."
+– Пойдём! Дома есть суп и хлеб. = "Let's go! There's soup and bread at home."
+
+@story vader | В парке | 25 | What does Masha do in the park? | She reads a book | She sleeps | She eats an apple
+Сегодня хорошая погода. Тепло, и на небе солнце. = The weather is nice today. It's warm, and the sun is in the sky.
+Маша и её собака идут в парк. = Masha and her dog are going to the park.
+В парке много людей и много детей. = There are a lot of people and a lot of children in the park.
+Маша сидит около реки и читает книгу. Собака смотрит на птиц. = Masha sits by the river and reads a book. The dog watches the birds.
+Потом идёт дождь. – Пойдём домой! – говорит Маша. = Then it starts raining. "Let's go home!" says Masha.
+Дома тепло. Маша пьёт чай, а собака спит. = It's warm at home. Masha drinks tea, and the dog sleeps.

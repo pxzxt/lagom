@@ -1,0 +1,51 @@
+// Everything that changes with the language being learnt. Base language is English.
+const plural = (n, one, few, many) => {
+  const a = n % 10, b = n % 100;
+  if (a === 1 && b !== 11) return one;
+  if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return few;
+  return many;
+};
+const SV_NUM = ['Ett', 'Två', 'Tre', 'Fyra', 'Fem', 'Sex', 'Sju', 'Åtta', 'Nio', 'Tio', 'Elva', 'Tolv'];
+
+export const LANGS = {
+  sv: {
+    code: 'sv', bcp: 'sv-SE', name: 'Swedish', native: 'Svenska', flag: ['#2E5E8C', '#E2B53B'], speakers: 'Swedes',
+    sample: 'Hej, Anna!', keys: ['å', 'ä', 'ö'], storeKey: 'lagom-progress-v1',
+    hello: (h) => (h < 10 ? 'God morgon' : h >= 18 ? 'God kväll' : 'Hej'),
+    welcome: 'Välkommen.', right: 'Rätt', perfect: 'Perfekt', done: 'Klart.', almost: 'Nästan.', youKnow: 'Det kan du redan.',
+    goodWork: 'Bra jobbat.', goodPractice: 'Bra tränat.',
+    more: (n) => `${SV_NUM[n - 1] || n} ${n === 1 ? 'nytt ord' : 'nya ord'} till.`,
+    orderTip: 'Note where the verb goes: second in the sentence.', orderRight: 'that’s Swedish word order.',
+    voiceMatch: /^sv/, voiceBoost: /alva|klara|oskar/i,
+  },
+  ru: {
+    code: 'ru', bcp: 'ru-RU', name: 'Russian', native: 'Русский', flag: ['#FFFFFF', '#2E5E8C', '#B23A2E'], speakers: 'Russians',
+    sample: 'Привет, Анна!', keys: [], cyrillic: true, storeKey: 'lagom-progress-ru',
+    hello: (h) => (h < 11 ? 'Доброе утро' : h >= 18 ? 'Добрый вечер' : 'Привет'),
+    welcome: 'Добро пожаловать.', right: 'Правильно', perfect: 'Отлично', done: 'Готово.', almost: 'Почти.', youKnow: 'Ты это уже знаешь.',
+    goodWork: 'Молодец.', goodPractice: 'Хорошая тренировка.',
+    more: (n) => `Ещё ${n} ${plural(n, 'новое слово', 'новых слова', 'новых слов')}.`,
+    orderTip: 'Russian word order is flexible, but this is the most natural one: new information goes at the end.', orderRight: 'that’s natural Russian word order.',
+    voiceMatch: /^ru/, voiceBoost: /milena|yuri|katya/i,
+  },
+  fr: {
+    code: 'fr', bcp: 'fr-FR', name: 'French', native: 'Français', flag: ['#2E5E8C', '#FFFFFF', '#B23A2E'], speakers: 'French speakers',
+    sample: 'Bonjour, Anna !', keys: ['é', 'è', 'ê', 'à', 'ç', 'ù', 'â', 'î', 'ô', 'œ'], storeKey: 'lagom-progress-fr',
+    hello: (h) => (h >= 18 ? 'Bonsoir' : 'Bonjour'),
+    welcome: 'Bienvenue.', right: 'Juste', perfect: 'Parfait', done: 'Terminé.', almost: 'Presque.', youKnow: 'Tu le sais déjà.',
+    goodWork: 'Bien joué.', goodPractice: 'Bon entraînement.',
+    more: (n) => (n === 1 ? 'Un nouveau mot de plus.' : `${n} nouveaux mots de plus.`),
+    orderTip: 'Note where ne … pas and the little pronouns go: around the verb.', orderRight: 'that’s French word order.',
+    voiceMatch: /^fr/, voiceBoost: /thomas|amélie|amelie|audrey/i,
+  },
+};
+
+const KEY = 'lagom-lang';
+export function savedLang() {
+  try { const l = localStorage.getItem(KEY); return LANGS[l] ? l : null; } catch (e) { return null; }
+}
+export function saveLang(l) { try { localStorage.setItem(KEY, l); } catch (e) {} }
+
+// the current language, set once at start-up
+export let L = LANGS.sv;
+export function useLangMeta(code) { L = LANGS[code] || LANGS.sv; }

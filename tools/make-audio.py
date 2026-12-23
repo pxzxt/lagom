@@ -1,8 +1,8 @@
-# Generates one small MP3 per text with the Piper Swedish voice (runs on GitHub, which can download the voice).
+# Generates one small MP3 per text with a Piper voice (runs on GitHub, which can download the voice).
 import json, os, subprocess, sys, wave, tempfile
 from piper import PiperVoice, SynthesisConfig
-voice_path, out_dir = sys.argv[1], sys.argv[2]
-texts = json.load(open('audio-texts.json'))
+voice_path, out_dir, list_file = sys.argv[1], sys.argv[2], sys.argv[3]
+texts = json.load(open(list_file))
 os.makedirs(out_dir, exist_ok=True)
 voice = PiperVoice.load(voice_path)
 cfg = SynthesisConfig(length_scale=1.08)  # a touch slower than default, clearer for learners

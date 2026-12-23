@@ -1,0 +1,308 @@
+# Format: lemma | english | kind | forms (comma) | sentence = translation ; sentence = translation
+# *x* marks the target form (also inside elisions: *C'*est). ^x{gloss} marks a later word shown pale.
+# Names are always allowed: Anna Paul Marie Léa Thomas Julie Paris Lyon France Marseille
+# Word ids are their position in this file: only ever add words at the end.
+
+@unit Bonjour !
+bonjour | hello, good morning | greeting | bonjour | *Bonjour*, Anna ! = Hello, Anna! ; *Bonjour*, Paul ! = Hello, Paul!
+je | I | pronoun | je, j' | *Je* ^suis{am} Anna. = I'm Anna.
+être | be | verb | suis, es, est, sommes, êtes, sont, être, été, était, étais, étaient, sera, serai, est-ce | Je *suis* Anna. = I'm Anna. ; Je *suis* Paul. = I'm Paul.
+tu | you (one person, informal) | pronoun | tu, toi, te, t' | *Tu* es Paul ? = Are you Paul? ; Je suis Anna. *Tu* es Paul. = I'm Anna. You're Paul.
+oui | yes | word | oui | *Oui*, je suis Anna. = Yes, I'm Anna.
+non | no | word | non | *Non*, je suis Marie. = No, I'm Marie. ; Tu es Paul ? – *Non*. = Are you Paul? – No.
+et | and | word | et | Anna *et* Paul. = Anna and Paul. ; Je suis Anna, *et* tu es Paul. = I'm Anna, and you're Paul.
+ce | it, this, that (c'est = it is) | pronoun | ce, c' | *C'*est Anna. = It's Anna. ; *C'*est toi ? = Is that you?
+il | he; it | pronoun | il, ils | *Il* est ^là{there}. = He's there.
+elle | she; it | pronoun | elle, elles | *Elle* est ^là{there}. = She's there.
+
+@unit Là
+là | there; here | adverb | là | Je suis *là*. = I'm here. ; Paul est *là* ? = Is Paul there?
+ici | here | adverb | ici | Je suis *ici*. = I'm here. ; Tu es *ici* ? = Are you here?
+ne | not (ne … pas) | word | ne, n' | Je *ne* suis ^pas{not} Marie. = I'm not Marie.
+pas | not (ne … pas) | word | pas | Je ne suis *pas* Marie. = I'm not Marie. ; Ce n'est *pas* Paul. = It isn't Paul.
+qui | who; that, which | pronoun | qui | *Qui* est là ? = Who's there? ; *Qui* est Paul ? = Who is Paul?
+nous | we; us | pronoun | nous | *Nous* sommes Anna et Paul. = We're Anna and Paul. ; *Nous* sommes ici. = We're here.
+vous | you (polite or more than one) | pronoun | vous | *Vous* êtes Paul ? = Are you Paul? ; *Vous* êtes ici ? = Are you here?
+où | where | adverb | où | *Où* est Paul ? = Where's Paul? ; Tu es *où* ? = Where are you?
+mais | but | word | mais | Je suis ici, *mais* Paul n'est pas là. = I'm here, but Paul isn't.
+moi | me | pronoun | moi | C'est *moi* ! = It's me! ; Et *moi* ? = And me?
+
+@unit Un homme, une femme
+un | a, an (masculine); one | article | un | C'est *un* ^homme{man}. = It's a man.
+une | a, an (feminine) | article | une | C'est *une* ^femme{woman}. = It's a woman.
+le | the (masculine) | article | le, l' | *Le* ^café{coffee} est ici. = The coffee is here. ; Où est *l'*^enfant{child} ? = Where's the child?
+la | the (feminine) | article | la | *La* ^femme{woman} est là. = The woman is there. ; Où est *la* ^maison{house} ? = Where's the house?
+les | the (plural) | article | les | *Les* ^enfants{children} sont ici. = The children are here.
+homme | man | noun · un | homme, hommes | C'est un *homme*. = It's a man. ; Où est l'*homme* ? = Where's the man?
+femme | woman; wife | noun · une | femme, femmes | C'est une *femme*. = It's a woman. ; La *femme* est là. = The woman is there.
+enfant | child | noun · un | enfant, enfants | C'est un *enfant*. = It's a child. ; Où sont les *enfants* ? = Where are the children?
+maison | house, home | noun · une | maison, maisons | C'est une *maison*. = It's a house. ; Où est la *maison* ? = Where's the house?
+à | at, in, to | word | à, au, aux | Je suis *à* Paris. = I'm in Paris. ; Paul est *à* la maison. = Paul is at home.
+
+@unit Famille
+mon | my | pronoun | mon, ma, mes | C'est *mon* ^frère{brother}. = It's my brother. ; C'est *ma* maison. = It's my house.
+ton | your (informal) | pronoun | ton, ta, tes | C'est *ta* maison ? = Is that your house? ; Où sont *tes* enfants ? = Where are your children?
+son | his, her, its | pronoun | son, sa, ses | C'est *sa* maison. = It's his house. ; Ce sont *ses* enfants. = They're her children.
+mère | mother | noun · une | mère, mères | C'est ma *mère*. = It's my mother. ; Où est ta *mère* ? = Where's your mother?
+père | father | noun · un | père, pères | C'est mon *père*. = It's my father. ; Mon *père* est à la maison. = My father is at home.
+frère | brother | noun · un | frère, frères | C'est mon *frère*. = It's my brother. ; Où est ton *frère* ? = Where's your brother?
+sœur | sister | noun · une | sœur, sœurs | C'est ma *sœur*. = It's my sister. ; Ta *sœur* est ici ? = Is your sister here?
+fils | son | noun · un | fils | C'est mon *fils*. = It's my son. ; Son *fils* est à Paris. = Her son is in Paris.
+fille | daughter; girl | noun · une | fille, filles | C'est ma *fille*. = It's my daughter. ; La *fille* est ici. = The girl is here.
+famille | family | noun · une | famille, familles | C'est ma *famille*. = It's my family. ; Où est ta *famille* ? = Where's your family?
+ami | friend | noun · un | ami, amie, amis, amies | C'est mon *ami*. = It's my friend. ; Paul est mon *ami*. = Paul is my friend.
+
+@unit Avoir
+avoir | have | verb | ai, as, a, avons, avez, ont, avoir, eu, avait, avais, aura, aie | J'*ai* un frère. = I have a brother. ; Tu *as* un frère ? = Do you have a brother?
+de | of, from; some | word | de, d', du, des | Je suis *de* Paris. = I'm from Paris. ; C'est la maison *de* Paul. = It's Paul's house.
+y | there (il y a = there is) | word | y | Il *y* a un enfant ici. = There's a child here. ; Il *y* a du ^café{coffee} ? = Is there any coffee?
+bien | well, good | adverb | bien | C'est *bien*. = That's good. ; Je suis *bien* ici. = I'm fine here.
+merci | thank you | word | merci | *Merci*, Anna ! = Thank you, Anna! ; *Merci* bien ! = Thanks a lot!
+très | very | adverb | très | C'est *très* bien ! = It's very good! ; Ma mère est *très* bien. = My mother is very well.
+aussi | also, too | adverb | aussi | Moi *aussi* ! = Me too! ; Paul est *aussi* ici. = Paul is here too.
+ça | that, it (spoken) | pronoun | ça | *Ça* ^va{goes} ? = How are you? ; C'est *ça* ! = That's it!
+comment | how | adverb | comment | *Comment* ça ^va{goes} ? = How's it going? ; *Comment* tu t'^appelles{are called} ? = What's your name?
+aller | go; (ça va) be fine | verb | vais, vas, va, allons, allez, vont, aller, allé, allée, allés, va, allait | Ça *va* ? – Ça *va* bien, merci. = How are you? – Fine, thanks. ; Je *vais* à Paris. = I'm going to Paris.
+
+
+
+@unit Je veux, je peux
+que | that; what | pronoun | que, qu' | *Qu'*est-ce que c'est ? = What is it?
+vouloir | want | verb | veux, veut, voulons, voulez, veulent, vouloir, voulu, voudrais, voulais | Je *veux* un ^café{coffee}. = I want a coffee. ; Tu *veux* ? = Do you want to?
+pouvoir | can, be able | verb | peux, peut, pouvons, pouvez, peuvent, pouvoir, pu, pourrais, pouvais | Je ne *peux* pas. = I can't. ; Tu *peux* ? = Can you?
+savoir | know (a fact) | verb | sais, sait, savons, savez, savent, savoir, su, savais | Je ne *sais* pas. = I don't know. ; Tu *sais* où est Paul ? = Do you know where Paul is?
+faire | do, make | verb | fais, fait, faisons, faites, font, faire, faisait | Qu'est-ce que tu *fais* ? = What are you doing? ; Qu'est-ce qu'il *fait* ? = What is he doing?
+parler | speak, talk | verb | parle, parles, parlons, parlez, parlent, parler, parlé, parlait | Je *parle* ^français{French}. = I speak French. ; Tu *parles* ^anglais{English} ? = Do you speak English?
+comprendre | understand | verb | comprends, comprend, comprenons, comprenez, comprennent, comprendre, compris | Je ne *comprends* pas. = I don't understand. ; Tu *comprends* ? = Do you understand?
+habiter | live (somewhere) | verb | habite, habites, habitons, habitez, habitent, habiter, habité | J'*habite* à Paris. = I live in Paris. ; Tu *habites* où ? = Where do you live?
+aimer | love, like | verb | aime, aimes, aimons, aimez, aiment, aimer, aimé, aimerais | Je t'*aime*. = I love you. ; Tu *aimes* Paris ? = Do you like Paris?
+voir | see | verb | vois, voit, voyons, voyez, voient, voir, vu, vue | Je *vois* Paul. = I see Paul. ; Tu *vois* la maison ? = Do you see the house?
+
+@unit Où ?
+dans | in, inside | word | dans | Je suis *dans* la maison. = I'm in the house. ; Paul est *dans* la ^rue{street}. = Paul is in the street.
+travail | work, job | noun · un | travail | Je suis au *travail*. = I'm at work. ; Tu as du *travail* ? = Do you have work?
+maintenant | now | adverb | maintenant | Je suis au travail *maintenant*. = I'm at work now. ; Tu es où *maintenant* ? = Where are you now?
+aujourd'hui | today | adverb | aujourd'hui | *Aujourd'hui*, je suis à Paris. = Today I'm in Paris. ; Qu'est-ce que tu fais *aujourd'hui* ? = What are you doing today?
+demain | tomorrow | adverb | demain | *Demain*, je vais à Lyon. = Tomorrow I'm going to Lyon. ; À *demain* ! = See you tomorrow!
+hier | yesterday | adverb | hier | *Hier*, j'étais à la maison. = Yesterday I was at home. ; Tu étais où *hier* ? = Where were you yesterday?
+ville | town, city | noun · une | ville, villes | J'aime ma *ville*. = I love my town. ; Paris est une *ville*. = Paris is a city.
+rue | street | noun · une | rue, rues | C'est ma *rue*. = It's my street. ; Les enfants sont dans la *rue*. = The children are in the street.
+école | school | noun · une | école, écoles | Les enfants sont à l'*école*. = The children are at school. ; Je vais à l'*école*. = I'm going to school.
+magasin | shop | noun · un | magasin, magasins | Je vais au *magasin*. = I'm going to the shop. ; Ma mère est au *magasin*. = My mother is at the shop.
+
+@unit Manger
+avec | with | word | avec | Je suis *avec* Paul. = I'm with Paul. ; Anna est *avec* son frère. = Anna is with her brother.
+manger | eat | verb | mange, manges, mangeons, mangez, mangent, manger, mangé | Je *mange*. = I'm eating. ; Qu'est-ce que tu *manges* ? = What are you eating?
+boire | drink | verb | bois, boit, buvons, buvez, boivent, boire, bu | Je *bois* de l'^eau{water}. = I'm drinking water. ; Qu'est-ce que tu *bois* ? = What are you drinking?
+eau | water | noun · une | eau | Je bois de l'*eau*. = I'm drinking water. ; L'*eau* est là. = The water is there.
+café | coffee | noun · un | café, cafés | Je bois un *café*. = I'm having a coffee. ; Tu veux un *café* ? = Do you want a coffee?
+thé | tea | noun · un | thé | Je veux du *thé*. = I want some tea. ; Tu bois du *thé* ? = Do you drink tea?
+lait | milk | noun · un | lait | Un café avec du *lait*. = A coffee with milk. ; Les enfants boivent du *lait*. = The children drink milk.
+pain | bread | noun · un | pain | Je mange du *pain*. = I'm eating bread. ; Il y a du *pain* ? = Is there any bread?
+fromage | cheese | noun · un | fromage | J'aime le *fromage*. = I love cheese. ; Du pain avec du *fromage*. = Bread with cheese.
+viande | meat | noun · une | viande | Je ne mange pas de *viande*. = I don't eat meat. ; Tu aimes la *viande* ? = Do you like meat?
+poisson | fish | noun · un | poisson, poissons | J'aime le *poisson*. = I love fish. ; Il y a du *poisson* ? = Is there any fish?
+pomme | apple | noun · une | pomme, pommes | Je mange une *pomme*. = I'm eating an apple. ; Tu veux une *pomme* ? = Do you want an apple?
+
+
+@unit Salut !
+salut | hi; bye (informal) | greeting | salut | *Salut*, Léa ! = Hi, Léa! ; *Salut*, ça va ? = Hi, how are you?
+me | me, myself | pronoun | me, m' | Tu *m'*aimes ? = Do you love me? ; Il *me* voit. = He sees me.
+appeler | call; (s'appeler) be called | verb | appelle, appelles, appelons, appelez, appellent, appeler, appelé | Je m'*appelle* Anna. = My name is Anna. ; Comment tu t'*appelles* ? = What's your name?
+si | if; yes (to a negative) | word | si, s' | *Si* tu veux. = If you want. ; Tu n'es pas là ? – *Si* ! = Aren't you here? – Yes, I am!
+plaire | please (s'il vous plaît = please) | verb | plaît, plaire, plu | Un café, s'il vous *plaît*. = A coffee, please. ; Du thé, s'il te *plaît*. = Some tea, please.
+monsieur | sir, Mr | noun · un | monsieur, messieurs | Bonjour, *monsieur* ! = Good morning, sir! ; Merci, *monsieur*. = Thank you, sir.
+madame | madam, Mrs | noun · une | madame, mesdames | Bonjour, *madame* ! = Good morning, madam! ; Merci, *madame*. = Thank you, madam.
+revoir | see again (au revoir = goodbye) | verb | revoir | Au *revoir* ! = Goodbye! ; Au *revoir*, madame ! = Goodbye, madam!
+accord | agreement (d'accord = OK) | noun · un | accord | D'*accord* ! = OK! ; Tu es d'*accord* ? = Do you agree?
+excuser | excuse (excusez-moi = excuse me) | verb | excuse, excusez, excuser, excusez-moi, excuse-moi | *Excusez-moi*, madame ! = Excuse me, madam! ; *Excuse-moi* ! = Sorry!
+
+@unit Pourquoi ?
+pourquoi | why | adverb | pourquoi | *Pourquoi* tu es là ? = Why are you here? ; *Pourquoi* pas ? = Why not?
+parce | because (parce que) | word | parce | *Parce* que je veux. = Because I want to. ; Je suis là *parce* que j'aime Paris. = I'm here because I love Paris.
+ou | or | word | ou | Du thé *ou* du café ? = Tea or coffee? ; Tu es à la maison *ou* au travail ? = Are you at home or at work?
+quand | when | adverb | quand | Tu vas à Lyon *quand* ? = When are you going to Lyon? ; *Quand* est-ce que tu es là ? = When will you be here?
+on | we, people (spoken: we) | pronoun | on | *On* va à la maison ? = Shall we go home? ; *On* mange ? = Shall we eat?
+tout | all, everything | pronoun | tout, toute, tous, toutes | *Tout* va bien. = Everything's fine. ; C'est *tout* ? = Is that all?
+rien | nothing | pronoun | rien | Je ne sais *rien*. = I don't know anything. ; *Rien* ! = Nothing!
+encore | again, still, more | adverb | encore | Tu es *encore* là ? = Are you still here? ; *Encore* un café ? = Another coffee?
+déjà | already | adverb | déjà | Tu es *déjà* là ? = Are you already here? ; J'ai *déjà* mangé. = I've already eaten.
+toujours | always; still | adverb | toujours | Je bois *toujours* du thé. = I always drink tea. ; Il est *toujours* au travail. = He's still at work.
+jamais | never | adverb | jamais | Je ne bois *jamais* de café. = I never drink coffee. ; Il n'est *jamais* là. = He's never there.
+plus | more; (ne … plus) no longer | adverb | plus | Je n'habite *plus* à Paris. = I don't live in Paris any more. ; Je veux *plus* de pain. = I want more bread.
+
+@unit Le temps
+temps | time; weather | noun · un | temps | Je n'ai pas le *temps*. = I don't have time. ; Tu as le *temps* ? = Do you have time?
+jour | day | noun · un | jour, jours | Tous les *jours*, je bois du café. = Every day I drink coffee.
+matin | morning | noun · un | matin | Le *matin*, je bois du café. = In the morning I drink coffee. ; Je suis au travail le *matin*. = I'm at work in the morning.
+soir | evening | noun · un | soir | Le *soir*, je suis à la maison. = In the evening I'm at home. ; À ce *soir* ! = See you tonight!
+nuit | night | noun · une | nuit, nuits | ^Bonne{good} *nuit* ! = Good night! ; La *nuit*, je suis à la maison. = At night I'm at home.
+heure | hour; o'clock | noun · une | heure, heures | Il est une *heure*. = It's one o'clock. ; Tu as une *heure* ? = Do you have an hour?
+minute | minute | noun · une | minute, minutes | Une *minute*, s'il vous plaît ! = One minute, please! ; Encore une *minute* ! = One more minute!
+semaine | week | noun · une | semaine, semaines | Toute la *semaine*, je suis au travail. = All week I'm at work.
+an | year (with numbers) | noun · un | an, ans | Il a un *an*. = He's one year old.
+fois | time (occasion) | noun · une | fois | Encore une *fois* ! = Once more! ; Une *fois*, j'étais à Lyon. = Once I was in Lyon.
+
+@unit Nombres
+deux | two | number | deux | J'ai *deux* frères. = I have two brothers. ; Il est *deux* heures. = It's two o'clock.
+trois | three | number | trois | J'ai *trois* enfants. = I have three children.
+quatre | four | number | quatre | Il est *quatre* heures. = It's four o'clock.
+cinq | five | number | cinq | Encore *cinq* minutes ! = Five more minutes!
+six | six | number | six | Il est *six* heures. = It's six o'clock.
+sept | seven | number | sept | Mon fils a *sept* ans. = My son is seven.
+huit | eight | number | huit | Il est *huit* heures. = It's eight o'clock.
+neuf | nine | number | neuf | Ma fille a *neuf* ans. = My daughter is nine.
+dix | ten | number | dix | *Dix* minutes, s'il vous plaît. = Ten minutes, please.
+vingt | twenty | number | vingt | J'ai *vingt* ans. = I'm twenty.
+cent | a hundred | number | cent | C'est *cent* ^euros{euros}. = It's a hundred euros.
+quel | which, what | pronoun | quel, quelle, quels, quelles | Il est *quelle* heure ? = What time is it? ; *Quelle* ville ? = Which town?
+
+@unit Dire et venir
+dire | say, tell | verb | dis, dit, disons, dites, disent, dire | Qu'est-ce qu'il *dit* ? = What's he saying? ; Je ne *dis* rien. = I'm not saying anything.
+venir | come | verb | viens, vient, venons, venez, viennent, venir, venu, venue | Tu *viens* ? = Are you coming? ; Je *viens* de Paris. = I'm from Paris.
+prendre | take; have (food, drink) | verb | prends, prend, prenons, prenez, prennent, prendre, pris | Je *prends* un café. = I'll have a coffee. ; Tu *prends* du thé ? = Will you have some tea?
+mettre | put | verb | mets, met, mettons, mettez, mettent, mettre, mis | Je *mets* le pain ici. = I'm putting the bread here. ; Tu *mets* du lait ? = Do you take milk?
+partir | leave | verb | pars, part, partons, partez, partent, partir, parti, partie | Je *pars* demain. = I'm leaving tomorrow. ; Tu *pars* déjà ? = Are you leaving already?
+attendre | wait (for) | verb | attends, attend, attendons, attendez, attendent, attendre, attendu | J'*attends* Paul. = I'm waiting for Paul. ; *Attends* ! = Wait!
+regarder | look at, watch | verb | regarde, regardes, regardons, regardez, regardent, regarder, regardé | *Regarde* ! = Look! ; Je *regarde* les enfants. = I'm watching the children.
+écouter | listen (to) | verb | écoute, écoutes, écoutons, écoutez, écoutent, écouter | *Écoute* ! = Listen! ; Tu m'*écoutes* ? = Are you listening to me?
+dormir | sleep | verb | dors, dort, dormons, dormez, dorment, dormir, dormi | L'enfant *dort*. = The child is sleeping. ; Tu *dors* ? = Are you asleep?
+lire | read | verb | lis, lit, lisons, lisez, lisent, lire, lu | Je *lis*. = I'm reading. ; Qu'est-ce que tu *lis* ? = What are you reading?
+écrire | write | verb | écris, écrit, écrivons, écrivez, écrivent, écrire | J'*écris* à ma mère. = I'm writing to my mother. ; Qu'est-ce que tu *écris* ? = What are you writing?
+travailler | work | verb | travaille, travailles, travaillons, travaillez, travaillent, travailler, travaillé | Je *travaille* à Paris. = I work in Paris. ; Tu *travailles* aujourd'hui ? = Are you working today?
+penser | think | verb | pense, penses, pensons, pensez, pensent, penser, pensé | Je *pense* que oui. = I think so. ; Tu *penses* à moi ? = Are you thinking of me?
+
+
+@unit Comment est-il ?
+grand | big, tall | adjective | grand, grande, grands, grandes | C'est une *grande* maison. = It's a big house. ; Mon frère est *grand*. = My brother is tall.
+petit | small, little | adjective | petit, petite, petits, petites | J'ai une *petite* maison. = I have a small house. ; Les enfants sont *petits*. = The children are small.
+bon | good | adjective | bon, bonne, bons, bonnes | C'est *bon* ! = It's good! ; *Bonne* nuit ! = Good night!
+mauvais | bad | adjective | mauvais, mauvaise | C'est *mauvais*. = It's bad. ; Le café est *mauvais* ici. = The coffee is bad here.
+nouveau | new | adjective | nouveau, nouvelle, nouveaux, nouvel | C'est ma *nouvelle* maison. = It's my new house. ; J'ai un *nouveau* travail. = I have a new job.
+vieux | old | adjective | vieux, vieille, vieil | C'est une *vieille* maison. = It's an old house. ; Mon père est *vieux*. = My father is old.
+beau | beautiful, nice | adjective | beau, belle, beaux, bel, belles | Paris est une *belle* ville. = Paris is a beautiful city. ; Il fait *beau*. = The weather is nice.
+joli | pretty | adjective | joli, jolie, jolis, jolies | C'est *joli* ! = It's pretty! ; Ta maison est très *jolie*. = Your house is very pretty.
+intéressant | interesting | adjective | intéressant, intéressante, intéressants | C'est *intéressant* ! = That's interesting! ; Paris est une ville *intéressante*. = Paris is an interesting city.
+facile | easy | adjective | facile, faciles | C'est *facile* ! = It's easy! ; Ce n'est pas *facile*. = It isn't easy.
+difficile | difficult | adjective | difficile, difficiles | C'est *difficile*. = It's difficult. ; Le ^français{French} est *difficile* ? = Is French difficult?
+
+@unit À la maison
+chambre | bedroom | noun · une | chambre, chambres | C'est ma *chambre*. = It's my bedroom. ; L'enfant dort dans sa *chambre*. = The child is sleeping in his room.
+cuisine | kitchen; cooking | noun · une | cuisine | Ma mère est dans la *cuisine*. = My mother is in the kitchen. ; Où est la *cuisine* ? = Where's the kitchen?
+appartement | flat, apartment | noun · un | appartement, appartements | J'ai un petit *appartement*. = I have a small flat. ; J'habite dans un *appartement*. = I live in a flat.
+porte | door | noun · une | porte, portes | Où est la *porte* ? = Where's the door? ; La *porte* est là. = The door is there.
+fenêtre | window | noun · une | fenêtre, fenêtres | Je suis à la *fenêtre*. = I'm at the window.
+table | table | noun · une | table, tables | À *table* ! = Dinner's ready! ; C'est une grande *table*. = It's a big table.
+chaise | chair | noun · une | chaise, chaises | C'est ma *chaise*. = It's my chair.
+lit | bed | noun · un | lit, lits | L'enfant est dans son *lit*. = The child is in his bed. ; Le *lit* est grand. = The bed is big.
+clé | key | noun · une | clé, clés | Où est ma *clé* ? = Where's my key? ; Tu as les *clés* ? = Do you have the keys?
+téléphone | phone | noun · un | téléphone, téléphones | Où est mon *téléphone* ? = Where's my phone? ; J'ai un nouveau *téléphone*. = I have a new phone.
+
+@unit Transports
+voiture | car | noun · une | voiture, voitures | J'ai une nouvelle *voiture*. = I have a new car. ; La *voiture* est là. = The car is there.
+bus | bus | noun · un | bus | Je prends le *bus*. = I'm taking the bus. ; Le *bus* est là ! = The bus is here!
+train | train | noun · un | train, trains | Je prends le *train*. = I'm taking the train. ; Le *train* part à huit heures. = The train leaves at eight.
+métro | metro, underground | noun · un | métro | Je prends le *métro*. = I'm taking the metro. ; Où est le *métro* ? = Where's the metro?
+billet | ticket; banknote | noun · un | billet, billets | Tu as ton *billet* ? = Do you have your ticket? ; Deux *billets*, s'il vous plaît. = Two tickets, please.
+gare | (railway) station | noun · une | gare, gares | Je suis à la *gare*. = I'm at the station. ; Où est la *gare* ? = Where's the station?
+loin | far | adverb | loin | C'est *loin* ? = Is it far? ; Lyon est *loin* de Paris. = Lyon is far from Paris.
+près | near (près de) | adverb | près | J'habite *près* de la gare. = I live near the station. ; C'est tout *près*. = It's very close.
+vélo | bicycle | noun · un | vélo, vélos | Je vais au travail à *vélo*. = I cycle to work. ; J'ai un nouveau *vélo*. = I have a new bike.
+en | in; by (transport); of it | word | en | Je vais au travail *en* voiture. = I drive to work. ; J'habite *en* France. = I live in France.
+
+@unit Encore à manger
+soupe | soup | noun · une | soupe | Je mange une *soupe*. = I'm having soup. ; La *soupe* est bonne. = The soup is good.
+œuf | egg | noun · un | œuf, œufs | Je mange un *œuf*. = I'm eating an egg. ; Il y a des *œufs* ? = Are there any eggs?
+sucre | sugar | noun · un | sucre | Un café avec du *sucre*. = A coffee with sugar. ; Tu prends du *sucre* ? = Do you take sugar?
+sans | without | word | sans | Un café *sans* sucre. = A coffee without sugar. ; Du thé *sans* lait, s'il vous plaît. = Tea without milk, please.
+bière | beer | noun · une | bière, bières | Une *bière*, s'il vous plaît. = A beer, please. ; Tu bois de la *bière* ? = Do you drink beer?
+vin | wine | noun · un | vin, vins | Tu veux du *vin* ? = Do you want some wine? ; J'aime le *vin*. = I like wine.
+gâteau | cake | noun · un | gâteau, gâteaux | Tu veux du *gâteau* ? = Would you like some cake? ; Le *gâteau* est très bon. = The cake is very good.
+petit-déjeuner | breakfast | noun · un | petit-déjeuner | Je prends le *petit-déjeuner* à huit heures. = I have breakfast at eight.
+déjeuner | lunch | noun · un | déjeuner | Le *déjeuner* est à une heure. = Lunch is at one.
+dîner | dinner | noun · un | dîner | Qu'est-ce qu'on mange au *dîner* ? = What are we having for dinner?
+
+@unit Petits mots
+pour | for; in order to | word | pour | C'est *pour* toi. = It's for you. ; Je suis à Paris *pour* le travail. = I'm in Paris for work.
+sur | on | word | sur | Le pain est *sur* la table. = The bread is on the table. ; Les clés sont *sur* la table. = The keys are on the table.
+sous | under | word | sous | La clé est *sous* la porte. = The key is under the door.
+chez | at (someone's place) | word | chez | Je suis *chez* moi. = I'm at home. ; On va *chez* Paul ? = Shall we go to Paul's?
+après | after | word | après | *Après* le travail, je vais à la maison. = After work I go home. ; À *après* ! = See you later!
+avant | before | word | avant | *Avant* le dîner. = Before dinner. ; Je pars *avant* toi. = I'm leaving before you.
+entre | between | word | entre | J'habite *entre* Paris et Lyon. = I live between Paris and Lyon.
+par | by, through; per | word | par | Je regarde *par* la fenêtre. = I'm looking out of the window. ; Deux fois *par* semaine. = Twice a week.
+vers | towards; around (time) | word | vers | Je viens *vers* huit heures. = I'll come around eight.
+jusque | until, up to (jusqu'à) | word | jusqu', jusque | Je travaille *jusqu'*à six heures. = I work until six.
+
+@unit Ça va ?
+content | happy, pleased | adjective | content, contente, contents | Je suis très *content* ! = I'm very happy! ; Elle est *contente*. = She's pleased.
+fatigué | tired | adjective | fatigué, fatiguée, fatigués | Je suis *fatigué*. = I'm tired. ; Tu es *fatiguée* ? = Are you tired?
+froid | cold | adjective | froid, froide | J'ai *froid*. = I'm cold. ; Il fait *froid*. = It's cold.
+chaud | hot, warm | adjective | chaud, chaude | J'ai *chaud*. = I'm hot. ; Il fait *chaud* aujourd'hui. = It's hot today.
+triste | sad | adjective | triste, tristes | Je suis *triste*. = I'm sad. ; Pourquoi tu es *triste* ? = Why are you sad?
+faim | hunger (avoir faim = be hungry) | noun · une | faim | J'ai *faim* ! = I'm hungry! ; Tu as *faim* ? = Are you hungry?
+soif | thirst (avoir soif = be thirsty) | noun · une | soif | J'ai *soif*. = I'm thirsty. ; Les enfants ont *soif*. = The children are thirsty.
+peur | fear (avoir peur = be afraid) | noun · une | peur | J'ai *peur*. = I'm afraid. ; N'aie pas *peur* ! = Don't be afraid!
+besoin | need (avoir besoin de = need) | noun · un | besoin | J'ai *besoin* de toi. = I need you. ; J'ai *besoin* d'un café. = I need a coffee.
+malade | ill, sick | adjective | malade, malades | Je suis *malade*. = I'm ill. ; Mon fils est *malade*. = My son is ill.
+
+@unit Dehors
+soleil | sun | noun · un | soleil | Il y a du *soleil*. = It's sunny. ; J'aime le *soleil*. = I love the sun.
+pleuvoir | rain (il pleut = it's raining) | verb | pleut, pleuvoir | Il *pleut*. = It's raining. ; Il *pleut* encore ! = It's raining again!
+pluie | rain | noun · une | pluie | Je n'aime pas la *pluie*. = I don't like rain.
+neige | snow | noun · une | neige | Il y a de la *neige*. = There's snow. ; Les enfants aiment la *neige*. = The children love snow.
+ciel | sky | noun · un | ciel | Le *ciel* est beau. = The sky is beautiful.
+mer | sea | noun · une | mer | Je vais à la *mer*. = I'm going to the seaside. ; J'aime la *mer*. = I love the sea.
+rivière | river | noun · une | rivière | La *rivière* est près de la maison. = The river is near the house.
+forêt | forest | noun · une | forêt, forêts | On va dans la *forêt* ? = Shall we go into the forest?
+parc | park | noun · un | parc, parcs | Les enfants sont au *parc*. = The children are in the park.
+arbre | tree | noun · un | arbre, arbres | C'est un très vieil *arbre*. = It's a very old tree. ; Il y a des *arbres* ici. = There are trees here.
+
+@unit Les choses
+chien | dog | noun · un | chien, chiens | J'ai un *chien*. = I have a dog. ; Où est le *chien* ? = Where's the dog?
+chat | cat | noun · un | chat, chats | Le *chat* dort. = The cat is sleeping. ; Tu as un *chat* ? = Do you have a cat?
+oiseau | bird | noun · un | oiseau, oiseaux | Regarde l'*oiseau* ! = Look at the bird!
+fleur | flower | noun · une | fleur, fleurs | C'est une belle *fleur*. = It's a beautiful flower. ; Des *fleurs* pour toi ! = Flowers for you!
+livre | book | noun · un | livre, livres | Je lis un *livre*. = I'm reading a book. ; C'est un bon *livre*. = It's a good book.
+argent | money; silver | noun · un | argent | Je n'ai pas d'*argent*. = I have no money. ; Tu as de l'*argent* ? = Do you have any money?
+lettre | letter | noun · une | lettre, lettres | J'écris une *lettre*. = I'm writing a letter.
+stylo | pen | noun · un | stylo, stylos | Tu as un *stylo* ? = Do you have a pen?
+sac | bag | noun · un | sac, sacs | Où est mon *sac* ? = Where's my bag? ; Les clés sont dans mon *sac*. = The keys are in my bag.
+montre | watch | noun · une | montre, montres | J'ai une nouvelle *montre*. = I have a new watch.
+
+@unit Les gens
+beaucoup | a lot, much, many | adverb | beaucoup | Merci *beaucoup* ! = Thanks a lot! ; J'aime *beaucoup* Paris. = I really like Paris.
+gens | people | noun | gens | Il y a beaucoup de *gens* ici. = There are a lot of people here.
+personne | person; (ne … personne) nobody | noun · une | personne, personnes | C'est une bonne *personne*. = She's a good person. ; Il n'y a *personne*. = There's nobody.
+garçon | boy | noun · un | garçon, garçons | C'est un petit *garçon*. = He's a little boy.
+monde | world; people | noun · un | monde | Il y a du *monde* ! = It's busy! ; Tout le *monde* est là. = Everybody's here.
+voisin | neighbour | noun · un | voisin, voisine, voisins | C'est mon *voisin*. = He's my neighbour.
+médecin | doctor | noun · un | médecin, médecins | Je vais chez le *médecin*. = I'm going to the doctor's.
+professeur | teacher | noun · un | professeur, professeurs | Ma mère est *professeur*. = My mother is a teacher.
+français | French | adjective | français, française, françaises | Je parle *français*. = I speak French. ; Elle est *française*. = She's French.
+anglais | English | adjective | anglais, anglaise | Tu parles *anglais* ? = Do you speak English? ; Je suis *anglais*. = I'm English.
+peu | little (un peu = a bit) | adverb | peu | Je parle un *peu* français. = I speak a little French.
+
+@unit Encore des verbes
+trouver | find | verb | trouve, trouves, trouvons, trouvez, trouvent, trouver, trouvé | Je ne *trouve* pas mes clés. = I can't find my keys. ; Tu as *trouvé* ton sac ? = Did you find your bag?
+chercher | look for | verb | cherche, cherches, cherchons, cherchez, cherchent, chercher, cherché | Je *cherche* mon téléphone. = I'm looking for my phone. ; Qu'est-ce que tu *cherches* ? = What are you looking for?
+donner | give | verb | donne, donnes, donnons, donnez, donnent, donner, donné | Tu me *donnes* la clé ? = Will you give me the key? ; Je te *donne* mon livre. = I'm giving you my book.
+aider | help | verb | aide, aides, aidons, aidez, aident, aider, aidé | Tu peux m'*aider* ? = Can you help me? ; Je t'*aide*. = I'll help you.
+acheter | buy | verb | achète, achètes, achetons, achetez, achètent, acheter, acheté | J'*achète* du pain. = I'm buying bread. ; Qu'est-ce que tu *achètes* ? = What are you buying?
+payer | pay | verb | paie, paies, payons, payez, paient, payer, payé | Je *paie*. = I'll pay. ; On *paie* où ? = Where do we pay?
+ouvrir | open | verb | ouvre, ouvres, ouvrons, ouvrez, ouvrent, ouvrir, ouvert | *Ouvre* la porte, s'il te plaît. = Open the door, please. ; Le magasin est *ouvert* ? = Is the shop open?
+fermer | close | verb | ferme, fermes, fermons, fermez, ferment, fermer, fermé | *Ferme* la fenêtre ! = Close the window! ; Le magasin est *fermé*. = The shop is closed.
+commencer | begin, start | verb | commence, commences, commençons, commencez, commencent, commencer, commencé | Je *commence* à huit heures. = I start at eight.
+finir | finish | verb | finis, finit, finissons, finissez, finissent, finir, fini | Je *finis* à six heures. = I finish at six. ; C'est *fini* ! = It's over!
+connaître | know (a person, a place) | verb | connais, connaît, connaissons, connaissez, connaissent, connaître, connu | Tu *connais* Paul ? = Do you know Paul? ; Je *connais* bien Paris. = I know Paris well.
+croire | believe, think | verb | crois, croit, croyons, croyez, croient, croire, cru | Je *crois* que oui. = I think so. ; Tu me *crois* ? = Do you believe me?
+
+@unit Couleurs
+couleur | colour | noun · une | couleur, couleurs | Quelle *couleur* ? = What colour?
+rouge | red | adjective | rouge, rouges | J'ai une voiture *rouge*. = I have a red car.
+bleu | blue | adjective | bleu, bleue, bleus, bleues | Le ciel est *bleu*. = The sky is blue.
+vert | green | adjective | vert, verte, verts, vertes | Les arbres sont *verts*. = The trees are green.
+blanc | white | adjective | blanc, blanche, blancs, blanches | La neige est *blanche*. = Snow is white.
+noir | black | adjective | noir, noire, noirs, noires | J'ai un chat *noir*. = I have a black cat.
+jaune | yellow | adjective | jaune, jaunes | C'est une fleur *jaune*. = It's a yellow flower.
+gris | grey | adjective | gris, grise | Le ciel est *gris*. = The sky is grey.

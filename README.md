@@ -1,5 +1,7 @@
 # Lagom
 
+Swedish, Russian and French from English — each language kept apart, with its own progress. Content lives in `content/<sv|ru|fr>/`; `node content/build-content.mjs <lang>` checks every sentence.
+
 Learn to read and write Swedish from English, offline on iPad. 947 words (the A1 core), 86 themes, 18 illustrated graded stories, 20 grammar notes; 35 new words a day in rounds of 10, plus free practice.
 
 - Words in frequency order, each met inside a sentence where every other word is known.

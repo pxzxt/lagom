@@ -1,5 +1,5 @@
 node_modules
 dist
 public/audio
-audio-texts.json
+audio-texts*.json
 voices

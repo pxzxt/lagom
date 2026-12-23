@@ -1,6 +1,10 @@
 // Short, explicit grammar notes, each shown once, right before the first word that needs it.
 // Explicit rule + a few examples + immediate practice in the sentences that follow.
 // *x* marks the part to look at.
+import { L } from './lang.js';
+import { NOTES_RU } from './grammar-ru.js';
+import { NOTES_FR } from './grammar-fr.js';
+
 export const NOTES = [
   { id: 'verb-same', at: 'är', tag: 'verbs', title: 'One verb form for everyone',
     rule: 'Swedish verbs don’t change with the person. I am, you are, she is — it’s always är.',
@@ -69,5 +73,6 @@ export const NOTES = [
     ex: [['Erik ringer *sin* mamma.', 'Erik calls his (own) mum.'], ['Erik ringer *hans* mamma.', 'Erik calls his (another man’s) mum.']] },
 ];
 
-const byLemma = new Map(NOTES.map((n) => [n.at, n]));
-export const grammarFor = (lemma) => byLemma.get(lemma) || null;
+export const NOTES_BY = { sv: NOTES, ru: NOTES_RU, fr: NOTES_FR };
+export const notes = () => NOTES_BY[L.code] || [];
+export const grammarFor = (lemma) => notes().find((n) => n.at === lemma) || null;

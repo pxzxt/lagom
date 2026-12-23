@@ -1,8 +1,9 @@
 import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
 import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, stepsOf, unitProgress, markKnown } from './engine.js';
 import { hasPicture, pictureSvg } from './pictures.js';
-import { NOTES } from './grammar.js';
-import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak } from './ui.jsx';
+import { notes } from './grammar.js';
+import { L, LANGS, saveLang } from './lang.js';
+import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
 export function Rail({ route, go }) {
@@ -12,6 +13,7 @@ export function Rail({ route, go }) {
   return (
     <nav class="rail" aria-label="Main">
       <div class="wordmark">lagom</div>
+      <button class="lang-chip" aria-label={`Learning ${L.name}. Change language`} onClick={() => go('lang')}><Flag code={L.code} />{L.native}</button>
       {item('today', 'Today', Icon.home)}
       {item('path', 'Path', Icon.path)}
       {item('stories', 'Stories', Icon.book)}
@@ -47,19 +49,19 @@ export function Today({ state, start, startExtra, practise, go }) {
   const roundNew = Math.min(due > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW, left), roundRev = Math.min(ROUND_REVIEWS, due);
   const minutes = Math.max(3, Math.round(due * 0.2 + left * 0.9));
   const hour = new Date().getHours();
-  const hello = hour < 10 ? 'God morgon' : hour >= 18 ? 'God kväll' : 'Hej';
+  const hello = L.hello(hour);
 
   return (
     <main class="page" style="display:flex;flex-wrap:wrap;gap:32px 40px">
       <div style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
-        <h1 lang="sv" style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
+        <h1 lang={L.code} style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
         <p style="margin:10px 0 0;font-size:18px;color:var(--muted);line-height:1.45;max-width:46ch">
           {first ? <>This is your first story. Each round inks in more of its words, until you can read all of it.</>
-            : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday Swedish.</>}
+            : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday {L.name}.</>}
         </p>
         <figure class="paper" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
-          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang="sv" class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
-          <div lang="sv" class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
+          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
+          <div lang={L.code} class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
           <Legend />
@@ -118,7 +120,7 @@ export function Stories({ state, read }) {
           return (
             <li>
               <button class="paper" disabled={!isOpen} onClick={() => read(s)} style={`width:100%;text-align:left;border:0;padding:24px 26px;opacity:${isOpen ? 1 : 0.7};transition:transform 160ms var(--ease-out)`}>
-                <span lang="sv" class="sv" style="display:block;font-size:26px;font-weight:600">{s.title}</span>
+                <span lang={L.code} class="sv" style="display:block;font-size:26px;font-weight:600">{s.title}</span>
                 <span class="num" style="display:block;margin-top:6px;font-size:14px;color:var(--muted)">{s.wordCount} words · you know {Math.round((k / ws.length) * 100)} %</span>
                 <span style={`display:block;margin-top:14px;font-size:15px;font-weight:600;color:${isOpen ? 'var(--falu)' : 'var(--muted)'}`}>{isOpen ? (state.storiesRead.includes(s.id) ? 'Read again' : 'Read it now') : `Opens after unit ${s.after}: ${content.units[s.after - 1].title}`}</span>
               </button>
@@ -145,7 +147,7 @@ function when(ts) {
   return `in about ${Math.round(d / 30)} month${d >= 60 ? 's' : ''}`;
 }
 
-export function Words({ state, setState, practise }) {
+export function Words({ state, setState, practise, go }) {
   const [sel, setSel] = useState(null);
   const [msg, setMsg] = useState('');
   const [filter, setFilter] = useState('all');
@@ -171,7 +173,7 @@ export function Words({ state, setState, practise }) {
           <input id="wsearch" type="search" placeholder="Find a word…" value={q} onInput={(e) => setQ(e.currentTarget.value)} style="flex:1 1 140px;min-width:140px;height:40px;border-radius:20px;border:1px solid var(--line);background:#fff;padding:0 16px;font-size:15px" />
         </div>
         {counts.fragile > 0 && <button class="btn btn-ghost btn-small" style="margin-top:14px" onClick={practise}>Practise my weakest words</button>}
-        <div class="paper" style="margin-top:16px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;max-height:62vh;overflow:auto" lang="sv">
+        <div class="paper" style="margin-top:16px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;max-height:62vh;overflow:auto" lang={L.code}>
           {words.map((x, i) => (filter !== 'all' && st[i] !== filter) || (q && !x.lemma.includes(q.toLowerCase()) && !x.en.toLowerCase().includes(q.toLowerCase())) ? null : (
             <button onClick={() => setSel(x.id)} aria-label={`${x.lemma}: ${STRENGTH[st[i]].label}`}
               style={`border:0;background:${sel === x.id ? 'var(--ink)' : 'transparent'};color:${sel === x.id ? 'var(--paper)' : st[i] === 'unseen' ? '#9DA39C' : 'var(--ink)'};font-family:var(--serif);font-size:19px;padding:2px 4px;border-radius:6px;box-shadow:${st[i] === 'unseen' ? 'none' : `inset 0 -3px 0 ${STRENGTH[st[i]].c}`}`}>{x.lemma}</button>
@@ -187,9 +189,9 @@ export function Words({ state, setState, practise }) {
       <aside style="flex:0 1 300px;min-width:260px;display:flex;flex-direction:column">
         {w ? (
           <div class="rise" style="background:var(--paper);border-radius:16px;padding:22px 24px;margin-bottom:28px">
-            <div style="display:flex;align-items:center;gap:10px"><span lang="sv" class="sv" style="font-size:32px;font-weight:600">{w.lemma}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
+            <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{w.lemma}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:4px 0 0;font-size:16px;line-height:1.45">{w.en}</p>
-            <p lang="sv" class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
+            <p lang={L.code} class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
             <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">{card ? `Next review ${when(card.due)} · reviewed ${card.reps} time${card.reps === 1 ? '' : 's'}` : state.introduced.includes(w.id) ? 'Met, not written yet' : 'Coming in a later session'}</p>
           </div>
         ) : null}
@@ -208,6 +210,10 @@ export function Words({ state, setState, practise }) {
         </ol>
 
         <h2 style="margin:14px 0 0;font-size:15px;font-weight:600;color:var(--muted)">Settings</h2>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px">
+          <span style="display:flex;align-items:center;gap:8px">Learning <Flag code={L.code} /> <strong>{L.name}</strong></span>
+          <button class="btn btn-ghost btn-small" onClick={() => go && go('lang')}>Change language</button>
+        </div>
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Your name
           <input value={state.settings.name} maxLength={30} autocomplete="given-name" onChange={(e) => { const v = e.currentTarget.value.trim(); setState((s) => ({ ...s, settings: { ...s.settings, name: v } })); }} style="width:150px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px" />
         </label>
@@ -234,7 +240,7 @@ export function Words({ state, setState, practise }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 2.0 · pictures, grammar notes, whole-sentence writing, path & skipping.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 3.0 · Swedish, Russian and French, each with its own progress.</p>
         </div>
       </aside>
     </main>
@@ -247,8 +253,8 @@ export function Welcome({ onDone }) {
     <main style="min-height:100vh;min-height:100dvh;background:var(--wall);display:flex;align-items:center;justify-content:center;padding:40px 28px">
       <form class="rise" style="width:100%;max-width:560px" onSubmit={(e) => { e.preventDefault(); if (name.trim()) onDone(name.trim()); }}>
         <img src="./icon-192.png" alt="" width="64" height="64" style="border-radius:16px;display:block" />
-        <h1 lang="sv" class="sv" style="margin:28px 0 0;font-weight:600;font-size:clamp(40px,6vw,54px);letter-spacing:-0.015em;line-height:1.1">Välkommen.</h1>
-        <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--ink-2)">Lagom teaches you to read and write Swedish, starting with the words people use most. Every new word arrives inside a sentence you can already understand, and comes back just before you would forget it.</p>
+        <h1 lang={L.code} class="sv" style="margin:28px 0 0;font-weight:600;font-size:clamp(40px,6vw,54px);letter-spacing:-0.015em;line-height:1.1">{L.welcome}</h1>
+        <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--ink-2)">Lagom teaches you to read and write {L.name}, starting with the words people use most. Every new word arrives inside a sentence you can already understand, and comes back just before you would forget it.</p>
         <p style="margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--muted)">About 30 minutes a day at full pace, in rounds of 10 words. Everything stays on this iPad and works offline.</p>
         <label for="name" style="display:block;margin-top:34px;font-size:15px;font-weight:600">What should we call you?</label>
         <input id="name" value={name} onInput={(e) => setName(e.currentTarget.value)} maxLength={30} autocomplete="given-name" autocapitalize="words" enterkeyhint="go" placeholder="Your first name"
@@ -269,16 +275,17 @@ function VoicePicker({ state, setState }) {
     return () => { clearTimeout(t); synth.removeEventListener && synth.removeEventListener('voiceschanged', f); };
   }, []);
   const cur = state.settings.voice || '';
-  const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak('Hej, Anna!'), 50); };
+  const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak(L.sample), 50); };
   return (
     <div style="margin-top:12px">
-      <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Swedish voice
+      <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">{L.name} voice
         <select id="voice" value={cur} onChange={(e) => pick(e.currentTarget.value)} style="max-width:170px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
           <option value="">Lagom voice (natural)</option>
           {voices.map((v) => <option value={v.voiceURI}>iPad: {v.name}</option>)}
         </select>
       </label>
       <p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">The Lagom voice is recorded into the app and works offline. Choosing a voice plays a sample.</p>
+      <AudioStatus />
     </div>
   );
 }
@@ -295,7 +302,7 @@ export function Path({ state, setState, learnUnit, check }) {
   return (
     <main class="page">
       <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Your path</h1>
-      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:60ch;line-height:1.5">Words come in order of how often Swedes use them, grouped in small themes. Already know some Swedish? Take a quick check and skip a theme or a whole step. Want a theme now? Make it next — words from themes you skipped show pale in its sentences, tap them to see.</p>
+      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:60ch;line-height:1.5">Words come in order of how often {L.speakers} use them, grouped in small themes. Already know some {L.name}? Take a quick check and skip a theme or a whole step. Want a theme now? Make it next — words from themes you skipped show pale in its sentences, tap them to see.</p>
       <div style="margin-top:26px;display:flex;flex-direction:column;gap:14px">
         {steps.map((st, si) => {
           const prog = st.units.reduce((a, u) => { const p = unitProgress(state, u); return { k: a.k + p.known, t: a.t + p.total }; }, { k: 0, t: 0 });
@@ -318,13 +325,13 @@ export function Path({ state, setState, learnUnit, check }) {
                       const unit = content.units[u];
                       const full = p.known === p.total;
                       const isFocus = state.focus === u;
-                      const pic = unit.words.map((id) => words[id].lemma).find((l) => hasPicture(l));
+                      const pic = unit.words.map((id) => words[id].pic).find((l) => hasPicture(l));
                       return (
                         <li class="unit-row">
                           <span class="unit-pic" aria-hidden="true" dangerouslySetInnerHTML={{ __html: pic ? pictureSvg(pic) : '' }} />
                           <span style="flex:1;min-width:0">
-                            <span lang="sv" class="sv" style="display:block;font-size:20px;font-weight:600">{unit.title}{isFocus && <span class="tag-next">next</span>}</span>
-                            <span lang="sv" style="display:block;margin-top:2px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{unit.words.slice(0, 7).map((id) => words[id].lemma).join(' · ')}</span>
+                            <span lang={L.code} class="sv" style="display:block;font-size:20px;font-weight:600">{unit.title}{isFocus && <span class="tag-next">next</span>}</span>
+                            <span lang={L.code} style="display:block;margin-top:2px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{unit.words.slice(0, 7).map((id) => words[id].lemma).join(' · ')}</span>
                           </span>
                           <span class="num" style="font-size:14px;color:var(--muted);min-width:52px;text-align:right">{p.known}/{p.total}</span>
                           {full ? <span style="color:var(--sage-deep);display:flex;align-items:center;gap:6px;font-size:14px;min-width:150px;justify-content:flex-end">{Icon.check}Known</span> : (
@@ -365,22 +372,70 @@ function Grammar({ state }) {
   const seen = new Set(state.notesSeen || []);
   return (
     <section style="margin-top:40px">
-      <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">How Swedish works</h2>
-      <p style="margin:6px 0 0;font-size:15px;color:var(--muted);max-width:60ch;line-height:1.5">{NOTES.length} short notes. Each appears once in a round, just before the first word that needs it. Read them again here any time.</p>
+      <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">How {L.name} works</h2>
+      <p style="margin:6px 0 0;font-size:15px;color:var(--muted);max-width:60ch;line-height:1.5">{notes().length} short notes. Each appears once in a round, just before the first word that needs it. Read them again here any time.</p>
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start">
-        {NOTES.map((n) => (
+        {notes().map((n) => (
           <button class="paper g-card" aria-expanded={open === n.id} onClick={() => setOpen(open === n.id ? null : n.id)}>
             <span style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.04em">{n.tag}{seen.has(n.id) && <span style="color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500">· seen</span>}</span>
             <span style="display:block;margin-top:6px;font-size:17px;font-weight:600;line-height:1.3">{n.title}</span>
             {open === n.id && (
               <span class="rise" style="display:block;margin-top:10px;text-align:left">
                 <span style="display:block;font-size:15px;line-height:1.5;color:var(--ink-2)">{n.rule}</span>
-                {n.ex.map(([sv, en]) => <span style="display:block;margin-top:8px"><span lang="sv" class="sv" style="display:block;font-size:20px" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><span style="font-size:13px;color:var(--muted)">{en}</span></span>)}
+                {n.ex.map(([sv, en]) => <span style="display:block;margin-top:8px"><span lang={L.code} class="sv" style="display:block;font-size:20px" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><span style="font-size:13px;color:var(--muted)">{en}</span></span>)}
               </span>
             )}
           </button>
         ))}
       </div>
     </section>
+  );
+}
+
+
+export function Flag({ code, size = 18 }) {
+  const c = LANGS[code].flag;
+  const h = Math.round(size * 0.7);
+  if (code === 'sv') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 16 10" style="border-radius:2px;flex-shrink:0"><rect width="16" height="10" fill={c[0]} /><path d="M5 0v10M0 5h16" stroke={c[1]} stroke-width="2" /></svg>;
+  if (code === 'ru') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="15" height="10" fill={c[0]} /><rect y="3.33" width="15" height="3.34" fill={c[1]} /><rect y="6.66" width="15" height="3.34" fill={c[2]} /></svg>;
+  return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="5" height="10" fill={c[0]} /><rect x="5" width="5" height="10" fill={c[1]} /><rect x="10" width="5" height="10" fill={c[2]} /></svg>;
+}
+
+/* ---------- choose the language to learn; each has its own progress ---------- */
+export function LanguagePicker({ current, onClose, progress = {} }) {
+  const pick = (code) => { if (code === current) return onClose && onClose(); saveLang(code); location.reload(); };
+  return (
+    <main class={current ? 'page' : ''} style={current ? '' : 'min-height:100vh;min-height:100dvh;background:var(--wall);display:flex;align-items:center;justify-content:center;padding:40px 28px'}>
+      <div class="rise" style="width:100%;max-width:720px">
+        {!current && <img src="./icon-192.png" alt="" width="64" height="64" style="border-radius:16px;display:block" />}
+        <h1 style="margin:28px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{current ? 'Your languages' : 'What do you want to learn?'}</h1>
+        <p style="margin:12px 0 0;font-size:17px;line-height:1.55;color:var(--ink-2);max-width:56ch">Each language is kept apart, with its own words, stories and progress. Switch any time — nothing is lost.</p>
+        <div style="margin-top:28px;display:flex;flex-direction:column;gap:12px">
+          {Object.values(LANGS).map((l) => (
+            <button class={'paper lang-card' + (l.code === current ? ' on' : '')} onClick={() => pick(l.code)}>
+              <Flag code={l.code} size={34} />
+              <span style="flex:1;text-align:left">
+                <span lang={l.code} style="display:block;font-family:var(--serif);font-size:26px;font-weight:600">{l.native}</span>
+                <span style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{l.name} from English{progress[l.code] ? ` · ${progress[l.code]} words learnt` : ''}</span>
+              </span>
+              <span style="font-size:14px;font-weight:600;color:var(--sage-deep)">{l.code === current ? 'Learning now' : progress[l.code] ? 'Continue' : 'Start'}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </main>
+  );
+}
+
+function AudioStatus() {
+  const p = useAudioProgress();
+  if (!p.total) return null;
+  const done = !p.running && p.done >= p.total;
+  return (
+    <p class="num" style="margin:6px 0 0;font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      {done ? <>{Icon.check} All {p.total} sentences saved for offline listening.</>
+        : p.running ? <>Saving the voice for offline use… {p.done} of {p.total}</>
+        : <>{p.done} of {p.total} sentences saved offline. <button class="link-btn" style="font-size:13px;padding:0" onClick={() => prefetchAudio()}>Finish now</button></>}
+    </p>
   );
 }

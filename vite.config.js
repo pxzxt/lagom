@@ -11,9 +11,9 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['apple-touch-icon.png', 'icon-192.png', 'icon-512.png'],
       manifest: {
-        name: 'Lagom — Swedish',
+        name: 'Lagom — Swedish, Russian, French',
         short_name: 'Lagom',
-        description: 'Learn to read and write Swedish, offline.',
+        description: 'Learn to read and write Swedish, Russian or French, offline.',
         start_url: './',
         scope: './',
         display: 'standalone',
@@ -26,7 +26,18 @@ export default defineConfig({
           { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,png,woff,woff2,json,mp3}'], maximumFileSizeToCacheInBytes: 3 * 1024 * 1024, navigateFallback: 'index.html' },
+      workbox: {
+        // the app itself is saved on install; voice clips are saved per language in the background
+        globPatterns: ['**/*.{js,css,html,png,woff,woff2,json}'],
+        globIgnores: ['audio/**'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+        navigateFallback: 'index.html',
+        runtimeCaching: [{
+          urlPattern: ({ url }) => url.pathname.includes('/audio/'),
+          handler: 'CacheFirst',
+          options: { cacheName: 'lagom-audio', rangeRequests: true, cacheableResponse: { statuses: [0, 200] } },
+        }],
+      },
     }),
   ],
 });

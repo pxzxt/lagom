@@ -1,5 +1,8 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
-import { words } from './engine.js';
+import { L } from './lang.js';
+import { audioTexts, audioUrl } from './audiolist.js';
+import { notes } from './grammar.js';
+import { words, content } from './engine.js';
 import { audioKey } from './audiokey.js';
 
 export const Icon = {
@@ -34,7 +37,7 @@ export function GlossLayer() {
   const top = pop.y > 140 ? pop.y - 12 : pop.y + pop.h + 12;
   return (
     <div style={{ position: 'fixed', zIndex: 20, left: `${Math.round(left)}px`, top: `${Math.round(top)}px`, transform: pop.y > 140 ? 'translate(-50%, -100%)' : 'translateX(-50%)', pointerEvents: 'none' }}>
-      <div class="gloss-pop" role="status"><b lang="sv">{pop.lemma}</b>{pop.en}</div>
+      <div class="gloss-pop" role="status"><b lang={L.code}>{pop.lemma}</b>{pop.en}</div>
     </div>
   );
 }
@@ -70,7 +73,7 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
 // Pick the most natural Swedish voice the iPad has: Premium > Enhanced > any sv-SE > any Swedish.
 export function swedishVoices() {
   const vs = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
-  return vs.filter((x) => x.lang && x.lang.toLowerCase().replace('_', '-').startsWith('sv'));
+  return vs.filter((x) => x.lang && L.voiceMatch.test(x.lang.toLowerCase().replace('_', '-')));
 }
 let chosenVoice = '';
 export function setVoiceName(n) { chosenVoice = n || ''; }
@@ -78,7 +81,7 @@ function bestVoice() {
   const sv = swedishVoices();
   if (chosenVoice) { const c = sv.find((v) => v.voiceURI === chosenVoice || v.name === chosenVoice); if (c) return c; }
   const score = (v) => (/premium/i.test(v.name) ? 30 : 0) + (/enhanced|förbättrad|förbättrat/i.test(v.name) ? 20 : 0)
-    + (v.lang.toLowerCase().replace('_', '-') === 'sv-se' ? 5 : 0) + (/alva|klara|oskar/i.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
+    + (v.lang.toLowerCase().replace('_', '-') === L.bcp.toLowerCase() ? 5 : 0) + (L.voiceBoost.test(v.name) ? 2 : 0) + (v.localService ? 1 : 0);
   return sv.sort((a, b) => score(b) - score(a))[0] || null;
 }
 
@@ -106,7 +109,7 @@ function systemSpeak(text, rate, id) {
     if (!synth || !text) return false;
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'sv-SE';
+    u.lang = L.bcp;
     u.rate = rate;
     const v = bestVoice();
     if (v) u.voice = v;
@@ -125,7 +128,7 @@ export function speak(text, rate = 0.9, id = 0) {
   try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {}
   p.pause();
   p.onended = p.onerror = null;
-  p.src = `./audio/${audioKey(text)}.mp3`;
+  p.src = audioUrl(L.code, audioKey(text));
   p.playbackRate = rate < 0.8 ? 0.72 : 1;
   try { p.preservesPitch = true; p.webkitPreservesPitch = true; } catch (e) {}
   speakingId = id; notify();
@@ -166,7 +169,7 @@ export function useSwedishVoice() {
   useEffect(() => {
     const synth = window.speechSynthesis;
     if (!synth) { setOk(false); return; }
-    const check = () => setOk(synth.getVoices().some((x) => x.lang && x.lang.toLowerCase().startsWith('sv')));
+    const check = () => setOk(synth.getVoices().some((x) => x.lang && L.voiceMatch.test(x.lang.toLowerCase())));
     check();
     synth.addEventListener && synth.addEventListener('voiceschanged', check);
     const t = setTimeout(check, 800);
@@ -179,4 +182,39 @@ export function useAutoFocus() {
   const ref = useRef(null);
   useEffect(() => { const t = setTimeout(() => ref.current && ref.current.focus({ preventScroll: true }), 280); return () => clearTimeout(t); }, []);
   return ref;
+}
+
+
+/* The voice clips of the language being learnt are saved on the device in the background,
+   so every sentence can be heard offline. Progress is shown in Settings. */
+const audioListeners = new Set();
+export let audioProgress = { done: 0, total: 0, running: false };
+export function useAudioProgress() {
+  const [p, setP] = useState(audioProgress);
+  useEffect(() => { const f = (x) => setP({ ...x }); audioListeners.add(f); return () => audioListeners.delete(f); }, []);
+  return p;
+}
+export async function prefetchAudio() {
+  if (typeof caches === 'undefined' || audioProgress.running) return;
+  const list = audioTexts(content, notes());
+  const flag = `lagom-audio-${L.code}`;
+  audioProgress = { done: 0, total: list.length, running: true };
+  try { if (Number(localStorage.getItem(flag)) === list.length) { audioProgress = { done: list.length, total: list.length, running: false }; return; } } catch (e) {}
+  const cache = await caches.open('lagom-audio');
+  let i = 0, fails = 0;
+  const tell = () => audioListeners.forEach((f) => f(audioProgress));
+  const worker = async () => {
+    while (i < list.length) {
+      const url = new URL(audioUrl(L.code, list[i++].k), location.href).href;
+      try {
+        if (!(await cache.match(url))) { const r = await fetch(url); if (r.ok) await cache.put(url, r); else fails++; }
+      } catch (e) { fails++; }
+      audioProgress.done++;
+      if (audioProgress.done % 25 === 0) tell();
+    }
+  };
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  audioProgress.running = false;
+  tell();
+  if (!fails) { try { localStorage.setItem(flag, String(list.length)); } catch (e) {} }
 }

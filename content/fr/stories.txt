@@ -1,0 +1,33 @@
+# Format: @story id | title | after unit | question | right answer | wrong | wrong
+# Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
+
+@story familj | La famille d'Anna | 8 | Where is Paul? | At school | At work | At the shop
+C'est Anna. Elle habite à Paris. = This is Anna. She lives in Paris.
+Anna a un fils et une fille. Le fils, c'est Paul, et la fille, c'est Léa. = Anna has a son and a daughter. The son is Paul, and the daughter is Léa.
+Paul est à l'école. Léa est au travail. Et Anna ? Anna est au magasin. = Paul is at school. Léa is at work. And Anna? Anna is at the shop.
+– Tu es où ? – Je suis au magasin. Je vais à la maison maintenant ! = "Where are you?" "I'm at the shop. I'm going home now!"
+À la maison, Anna et Léa boivent du thé, et Paul mange une pomme. = At home, Anna and Léa drink tea, and Paul eats an apple.
+C'est sa famille. Anna aime ses enfants. = It's her family. Anna loves her children.
+
+@story maja | Le matin | 15 | What does Paul drink? | Tea | Coffee with milk | Water
+C'est le matin. Anna est dans la cuisine. Elle boit un café avec du lait. = It's morning. Anna is in the kitchen. She's drinking a coffee with milk.
+Paul vient. – Salut ! dit Paul. = Paul comes in. "Hi!" says Paul.
+– Salut ! Tu veux un café ? – Non, merci. Je bois du thé. = "Hi! Do you want a coffee?" "No, thanks. I'm having tea."
+– Tu ne vas pas au travail ? – Non, aujourd'hui je suis à la maison. J'ai du travail ici. = "Aren't you going to work?" "No, today I'm at home. I have work to do here."
+Anna part au travail. – Au revoir ! À ce soir ! = Anna leaves for work. "Goodbye! See you tonight!"
+
+@story tag | À Paris | 17 | How does Thomas travel? | By train | By car | By bike
+Thomas habite à Lyon. Sa sœur Julie habite à Paris. = Thomas lives in Lyon. His sister Julie lives in Paris.
+Aujourd'hui, Thomas va à Paris. Il prend le train. = Today Thomas is going to Paris. He's taking the train.
+Il a son billet et son téléphone. Dans le train, il dort. = He has his ticket and his phone. On the train, he sleeps.
+Il est à Paris à dix heures. Julie attend à la gare. = He's in Paris at ten. Julie is waiting at the station.
+– Salut, Thomas ! Ça va ? – Ça va, merci ! Mais je veux manger ! = "Hi, Thomas! How are you?" "Fine, thanks! But I want to eat!"
+– On va à la maison. Il y a de la soupe et du pain. = "Let's go home. There's soup and bread."
+
+@story vader | Au parc | 22 | What does Léa do in the park? | She reads a book | She sleeps | She eats an apple
+Aujourd'hui, il fait beau. Il fait chaud et il y a du soleil. = Today the weather is nice. It's warm and sunny.
+Léa et son chien vont au parc. = Léa and her dog go to the park.
+Au parc, il y a beaucoup de gens et beaucoup d'enfants. = In the park there are lots of people and lots of children.
+Léa lit un livre près de la rivière. Le chien regarde les oiseaux. = Léa reads a book by the river. The dog watches the birds.
+Après, il pleut. – On va à la maison ! dit Léa. = Then it rains. "Let's go home!" says Léa.
+À la maison, Léa boit du thé et le chien dort. = At home, Léa drinks tea and the dog sleeps.

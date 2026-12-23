@@ -1,9 +1,16 @@
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
-import content from './content.json';
 import { hasPicture } from './pictures.js';
+import { wordsOf, strip, noMarks } from './tokens.js';
 
-export { content, Rating };
-export const words = content.words;
+export { Rating };
+// content of the language being learnt, loaded once at start-up
+export let content = { words: [], units: [], stories: [], freqTotal: 1 };
+export let words = content.words;
+export async function loadContent(code) {
+  const m = code === 'ru' ? await import('./content-ru.json') : code === 'fr' ? await import('./content-fr.json') : await import('./content.json');
+  content = m.default;
+  words = content.words;
+}
 
 // Long-term memory: no same-day learning steps, the session itself handles relearning.
 const scheduler = fsrs(generatorParameters({ request_retention: 0.9, enable_fuzz: true, enable_short_term: false, maximum_interval: 365 }));
@@ -88,7 +95,7 @@ export function markKnown(state, ids, now = new Date()) {
 export function buildCheck(state, unitIdx, size = 12) {
   const all = unitIdx.flatMap((u) => content.units[u].words).filter((id) => !state.introduced.includes(id));
   const sample = shuffle(all).slice(0, size);
-  const items = sample.map((id) => ({ type: hasPicture(words[id].lemma) && Math.random() < 0.4 ? 'picture' : 'meaning', w: id, ex: pickExample(id), check: true }));
+  const items = sample.map((id) => ({ type: hasPicture(words[id].pic) && Math.random() < 0.4 ? 'picture' : 'meaning', w: id, ex: pickExample(id), check: true }));
   return { mode: 'check', items, fresh: [], pool: all, units: unitIdx, startedAt: Date.now() };
 }
 
@@ -157,7 +164,7 @@ function reviewType(state, id) {
   const c = state.cards[id];
   if (!c) return 'write';
   const m = c.reps % 3;
-  const pic = hasPicture(words[id].lemma);
+  const pic = hasPicture(words[id].pic);
   if (m === 1) return pic && c.reps % 2 ? 'picture' : 'meaning';
   if (m === 2 && orderable(id)) return 'order';
   // well-known words: write the whole sentence from the English (production)
@@ -172,11 +179,11 @@ export function translatable(state, id, exi = 0) {
   return ws.length >= 2 && ws.length <= 7 && ws.every((s) => s.name || (s.w !== undefined && state.introduced.includes(s.w)));
 }
 
-export const hasPic = (id) => hasPicture(words[id].lemma);
+export const hasPic = (id) => hasPicture(words[id].pic);
 
 // pictures to choose from: the right one + 3 other pictured words
 export function pictureOptions(id) {
-  const pool = words.filter((w) => w.id !== id && hasPicture(w.lemma) && w.en !== words[id].en);
+  const pool = words.filter((w) => w.id !== id && hasPicture(w.pic) && w.pic !== words[id].pic && w.en !== words[id].en);
   return shuffle([id, ...shuffle(pool).slice(0, 3).map((w) => w.id)]);
 }
 
@@ -234,7 +241,7 @@ export function buildPractice(state, { voice = false, size = 20 } = {}) {
   }).sort((a, b) => b.s - a.s).slice(0, size).map((x) => x.id);
   const items = shuffle(scored).map((id, i) => {
     const k = i % 4;
-    const type = k === 0 ? 'write' : k === 1 ? (hasPicture(words[id].lemma) ? 'picture' : 'meaning') : k === 2 && orderable(id) ? 'order' : translatable(state, id) ? 'translate' : 'meaning';
+    const type = k === 0 ? 'write' : k === 1 ? (hasPicture(words[id].pic) ? 'picture' : 'meaning') : k === 2 && orderable(id) ? 'order' : translatable(state, id) ? 'translate' : 'meaning';
     return { type, w: id, ex: type === 'translate' ? 0 : pickExample(id), practice: true };
   });
   if (voice && state.settings.listening && items.length > 4) {
@@ -255,8 +262,6 @@ export function pickExample(id) {
 }
 
 // ---- answer checking
-const strip = (s) => s.toLowerCase().normalize('NFC').replace(/[^a-zåäöéü]/g, '');
-const noMarks = (s) => s.replace(/å/g, 'a').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/é/g, 'e');
 
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
@@ -278,14 +283,14 @@ export function checkAnswer(input, answer) {
 }
 
 export function compareSentence(input, target) {
-  const want = target.match(/[A-Za-zÅÄÖåäöÉé]+/g) || [];
-  const got = (input.match(/[A-Za-zÅÄÖåäöÉé]+/g) || []).map(strip);
+  const want = wordsOf(target);
+  const got = wordsOf(input).map(strip);
   return want.map((w) => ({ w, ok: got.includes(strip(w)) }));
 }
 
 // whole-sentence answer: 'right' if every word is there in order (accents forgiven as 'close')
 export function checkSentence(input, target) {
-  const tok = (x) => (x.match(/[A-Za-zÅÄÖåäöÉé]+/g) || []).map(strip);
+  const tok = (x) => wordsOf(x).map(strip);
   const a = tok(input), b = tok(target);
   if (!a.length) return { r: 'wrong', marks: b.map(() => false) };
   if (a.join(' ') === b.join(' ')) return { r: 'right', marks: b.map(() => true) };
