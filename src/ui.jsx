@@ -97,7 +97,12 @@ function getPlayer() {
   if (!player && typeof Audio !== 'undefined') { player = new Audio(); player.preload = 'auto'; }
   return player;
 }
+// iPhone/iPad on silent mode mute web audio. Declaring "playback" (like a music or
+// language app) lets the voice play even when the silent switch is on.
+function playbackSession() { try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (e) {} }
+if (typeof navigator !== 'undefined') playbackSession();
 if (typeof document !== 'undefined') {
+  document.addEventListener('pointerdown', playbackSession, { capture: true });
   // iPad only lets audio play after a first touch: unlock the player on the first tap anywhere
   const unlock = () => { const p = getPlayer(); if (p && !p.src) { p.src = SILENT; p.play().then(() => p.pause()).catch(() => {}); } };
   document.addEventListener('pointerdown', unlock, { once: true, capture: true });
