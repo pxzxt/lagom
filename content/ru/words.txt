@@ -175,7 +175,7 @@
 
 @unit Какой?
 какой | what, which, what kind of | pronoun | какой, какая, какое, какие, какую, каком, какого | *Какой* это дом? = What house is this? ; *Какая* у тебя работа? = What's your job?
-хороший | good | adjective | хороший, хорошая, хорошее, хорошие, хорошего, хорошую, хорошим | Он *хороший* друг. = He's a good friend. ; Это *хорошая* работа. = It's a good job.
+хороший | good | adjective | хороший, хорошая, хорошее, хорошие, хорошего, хорошую, хорошим, хорошем | Он *хороший* друг. = He's a good friend. ; Это *хорошая* работа. = It's a good job.
 плохой | bad | adjective | плохой, плохая, плохое, плохие, плохую | Это *плохой* дом. = It's a bad house. ; Это *плохая* работа. = It's a bad job.
 большой | big | adjective | большой, большая, большое, большие, большую, большом | У нас *большой* дом. = We have a big house. ; Москва – *большой* город. = Moscow is a big city.
 маленький | small, little | adjective | маленький, маленькая, маленькое, маленькие, маленькую | У нас *маленький* дом. = We have a small house. ; У неё *маленькие* дети. = She has small children.
@@ -213,7 +213,7 @@
 работать | work | verb | работаю, работаешь, работает, работаем, работаете, работают, работать, работал, работала, работали | Я *работаю* в Москве. = I work in Moscow. ; Где ты *работаешь*? = Where do you work?
 думать | think | verb | думаю, думаешь, думает, думаем, думаете, думают, думать, думал, думала, думали | Я *думаю*, что это правда. = I think it's true. ; Что ты *думаешь*? = What do you think?
 ждать | wait (for) | verb | жду, ждёшь, ждёт, ждём, ждёте, ждут, ждать, ждал, ждала, ждали, жди | Я *жду* тебя. = I'm waiting for you. ; *Жди* здесь! = Wait here!
-смотреть | look, watch | verb | смотрю, смотришь, смотрит, смотрим, смотрите, смотрят, смотреть, смотрел, смотрела, смотри | *Смотри*! = Look! ; Что ты *смотришь*? = What are you watching?
+смотреть | look, watch | verb | смотрю, смотришь, смотрит, смотрим, смотрите, смотрят, смотреть, смотрел, смотрела, смотри, посмотри | *Смотри*! = Look! ; Что ты *смотришь*? = What are you watching?
 слушать | listen | verb | слушаю, слушаешь, слушает, слушаем, слушаете, слушают, слушать, слушал, слушала, слушай | *Слушай*, это интересно! = Listen, this is interesting! ; Я тебя *слушаю*. = I'm listening to you.
 спать | sleep | verb | сплю, спишь, спит, спим, спите, спят, спать, спал, спала, спали | Ребёнок *спит*. = The baby is sleeping. ; Я хочу *спать*. = I want to sleep.
 сидеть | sit, be sitting | verb | сижу, сидишь, сидит, сидим, сидите, сидят, сидеть, сидел, сидела | Я *сижу* дома. = I'm sitting at home. ; Где ты *сидишь*? = Where are you sitting?
@@ -286,7 +286,7 @@
 погода | weather | noun · f | погода, погоды, погоде, погоду, погодой | Какая сегодня *погода*? = What's the weather like today? ; Хорошая *погода*! = Nice weather!
 солнце | sun | noun · n | солнце, солнца, солнцу, солнцем | Сегодня есть *солнце*. = It's sunny today.
 дождь | rain | noun · m | дождь, дождя, дождём | Сегодня *дождь*. = It's raining today. ; Я не люблю *дождь*. = I don't like rain.
-снег | snow | noun · m | снег, снега, снегом | На улице *снег*. = There's snow outside. ; Дети любят *снег*. = Children love snow.
+снег | snow | noun · m | снег, снега, снегом, снегу | На улице *снег*. = There's snow outside. ; Дети любят *снег*. = Children love snow.
 небо | sky | noun · n | небо, неба, небе | Какое красивое *небо*! = What a beautiful sky!
 море | sea | noun · n | море, моря, морю, морем, море | Мы едем на *море*. = We're going to the seaside. ; Я люблю *море*. = I love the sea.
 река | river | noun · f | река, реки, реке, реку, рекой | Это большая *река*. = It's a big river.
@@ -426,7 +426,7 @@
 взять | take | verb | возьму, возьмёшь, возьмёт, возьмём, возьмут, взять, взял, взяла, взяли, возьми | Я *возьму* машину. = I'll take the car. ; *Возьми* ключи! = Take the keys!
 купить | buy | verb | куплю, купишь, купит, купим, купят, купить, купил, купила, купили, купи | Я *куплю* хлеб. = I'll buy bread. ; Что ты *купил*? = What did you buy?
 начать | begin, start | verb | начну, начнёшь, начнёт, начнём, начнут, начать, начал, начала, начали | Давай *начнём*! = Let's start! ; Я *начал* читать книгу. = I've started reading a book.
-открыть | open | verb | открою, откроешь, откроет, откроем, откроют, открыть, открыл, открыла, открой, открыт | *Открой* окно, пожалуйста. = Open the window, please. ; Магазин *открыт*? = Is the shop open?
+открыть | open | verb | открою, откроешь, откроет, откроем, откроют, открыть, открыл, открыла, открой, открыт, открывает | *Открой* окно, пожалуйста. = Open the window, please. ; Магазин *открыт*? = Is the shop open?
 закрыть | close | verb | закрою, закроешь, закроет, закрыть, закрыл, закрыла, закрой, закрыт | *Закрой* дверь! = Close the door! ; Магазин *закрыт*. = The shop is closed.
 забыть | forget | verb | забуду, забудешь, забудет, забыть, забыл, забыла, забыли, забудь | Я *забыл* ключи. = I forgot the keys. ; Не *забудь* телефон! = Don't forget your phone!
 помнить | remember | verb | помню, помнишь, помнит, помним, помните, помнят, помнить, помнил | Я *помню*. = I remember. ; Ты *помнишь* Ивана? = Do you remember Ivan?
@@ -487,7 +487,7 @@
 @unit Одежда
 одежда | clothes | noun · f | одежда, одежды, одежду | Где моя *одежда*? = Where are my clothes?
 носить | wear; carry | verb | ношу, носишь, носит, носим, носят, носить, носил, носила | Что ты *носишь* на работу? = What do you wear to work? ; Он всегда *носит* часы. = He always wears a watch.
-надеть | put on | verb | надену, наденешь, наденет, надеть, надел, надела, надень | *Надень* ^куртку{jacket}! = Put on your jacket! ; Что мне *надеть*? = What should I wear?
+надеть | put on | verb | надену, наденешь, наденет, надеть, надел, надела, надень, надевает | *Надень* ^куртку{jacket}! = Put on your jacket! ; Что мне *надеть*? = What should I wear?
 куртка | jacket | noun · f | куртка, куртки, куртке, куртку | Это моя новая *куртка*. = This is my new jacket. ; Где моя *куртка*? = Where's my jacket?
 рубашка | shirt | noun · f | рубашка, рубашки, рубашку | Это новая *рубашка*. = It's a new shirt. ; Он носит *рубашку*. = He's wearing a shirt.
 платье | dress | noun · n | платье, платья, платьем | Какое красивое *платье*! = What a beautiful dress!
@@ -532,7 +532,7 @@
 следующий | next | adjective | следующий, следующая, следующее, следующей, следующую | До *следующей* недели! = Until next week! ; Это *следующий* автобус. = It's the next bus.
 любой | any | adjective | любой, любая, любое, любые, любого, любую | Приходи в *любой* день. = Come any day. ; *Любой* человек это знает. = Anyone knows that.
 настоящий | real, true | adjective | настоящий, настоящая, настоящее, настоящие | Он *настоящий* друг. = He's a real friend.
-важный | important | adjective | важный, важная, важное, важные, важно | Это очень *важно*. = It's very important. ; Это *важный* вопрос. = It's an important question.
+важный | important | adjective | важный, важная, важное, важные, важно, важна | Это очень *важно*. = It's very important. ; Это *важный* вопрос. = It's an important question.
 быстро | quickly, fast | adverb | быстро, быстрый, быстрая | Иди *быстро*! = Go quickly! ; Он говорит очень *быстро*. = He speaks very fast.
 медленно | slowly | adverb | медленно | Говорите *медленно*, пожалуйста. = Speak slowly, please.
 долго | for a long time | adverb | долго | Я *долго* ждал. = I waited a long time. ; Это *долго*? = Will it take long?
@@ -541,8 +541,8 @@
 @unit Узнать и понять
 узнать | find out; recognise | verb | узнаю, узнаешь, узнает, узнать, узнал, узнала, узнали | Я хочу *узнать* правду. = I want to find out the truth. ; Ты меня *узнал*? = Did you recognise me?
 понять | understand (get it) | verb | пойму, поймёшь, поймёт, понять, понял, поняла, поняли | Я *понял*! = I got it! ; Ты *поняла*? = Did you get it?
-рассказать | tell (a story) | verb | расскажу, расскажешь, расскажет, рассказать, рассказал, рассказала, расскажи | *Расскажи* о себе. = Tell me about yourself. ; Он всё *рассказал*. = He told everything.
-показать | show | verb | покажу, покажешь, покажет, показать, показал, показала, покажи | *Покажи* мне! = Show me! ; Я *покажу* тебе город. = I'll show you the town.
+рассказать | tell (a story) | verb | расскажу, расскажешь, расскажет, рассказать, рассказал, рассказала, расскажи, рассказывает, расскажите | *Расскажи* о себе. = Tell me about yourself. ; Он всё *рассказал*. = He told everything.
+показать | show | verb | покажу, покажешь, покажет, показать, показал, показала, покажи, показывает | *Покажи* мне! = Show me! ; Я *покажу* тебе город. = I'll show you the town.
 получить | get, receive | verb | получу, получишь, получит, получить, получил, получила | Я *получил* письмо. = I got a letter. ; Ты *получила* деньги? = Did you get the money?
 решить | decide; solve | verb | решу, решишь, решит, решить, решил, решила, решили | Мы *решили* ехать в Москву. = We decided to go to Moscow. ; Ты уже *решил*? = Have you decided yet?
 остаться | stay; be left | verb | останусь, останешься, останется, остаться, остался, осталась, остались, осталось | Я *останусь* дома. = I'll stay at home. ; Сколько денег *осталось*? = How much money is left?
@@ -580,7 +580,7 @@
 овощи | vegetables | noun | овощи, овощей | Я люблю *овощи*. = I love vegetables.
 фрукты | fruit | noun | фрукты, фруктов | Дети едят *фрукты*. = The children eat fruit.
 мороженое | ice cream | noun · n | мороженое, мороженого | Хочешь *мороженое*? = Do you want ice cream?
-торт | cake | noun · m | торт, торта, тортом | Это *торт* для мамы. = This cake is for Mum.
+торт | cake | noun · m | торт, торта, тортом, торте | Это *торт* для мамы. = This cake is for Mum.
 рис | rice | noun · m | рис, риса, рисом | Я ем *рис*. = I'm eating rice.
 курица | chicken | noun · f | курица, курицы, курицу, курицей | Я ем *курицу* с рисом. = I'm eating chicken with rice.
 соль | salt | noun · f | соль, соли, солью | Дай мне *соль*, пожалуйста. = Pass me the salt, please.
@@ -600,3 +600,547 @@
 этаж | floor, storey | noun · m | этаж, этажа, этаже | Я живу на втором *этаже*. = I live on the second floor.
 лифт | lift, elevator | noun · m | лифт, лифта, лифте | Мы едем на *лифте*. = We're taking the lift.
 сад | garden | noun · m | сад, сада, саду | Дети в *саду*. = The children are in the garden.
+
+@unit Времена года
+зима | winter | noun · f | зима, зимы, зиме, зиму, зимой | *Зимой* здесь очень холодно. = In winter it's very cold here. ; Я люблю *зиму*. = I love winter.
+весна | spring | noun · f | весна, весны, весну, весной | *Весной* всё зелёное. = In spring everything is green.
+лето | summer | noun · n | лето, лета, летом | *Летом* мы едем на море. = In summer we go to the seaside. ; Я люблю *лето*. = I love summer.
+осень | autumn | noun · f | осень, осени, осенью | *Осенью* идёт дождь. = In autumn it rains.
+часто | often | adverb | часто | Я *часто* пью чай. = I often drink tea. ; Ты *часто* здесь? = Are you here often?
+редко | rarely | adverb | редко | Я *редко* пью кофе. = I rarely drink coffee.
+недавно | recently | adverb | недавно | Я *недавно* был в Москве. = I was in Moscow recently.
+раньше | earlier; before, used to | adverb | раньше | *Раньше* я жил в Петербурге. = I used to live in Petersburg. ; Приходи *раньше*! = Come earlier!
+позже | later | adverb | позже | Я позвоню *позже*. = I'll call later.
+ветер | wind | noun · m | ветер, ветра, ветром | На улице *ветер*. = It's windy outside.
+холодный | cold | adjective | холодный, холодная, холодное, холодные, холодную | Это *холодная* вода. = It's cold water.
+тёплый | warm | adjective | тёплый, тёплая, тёплое, тёплые, тёплую | Надень *тёплую* куртку. = Put on a warm jacket.
+горячий | hot | adjective | горячий, горячая, горячее, горячие | Чай очень *горячий*. = The tea is very hot. ; Хочешь *горячий* суп? = Do you want hot soup?
+
+@unit На работе
+офис | office | noun · m | офис, офиса, офисе | Я работаю в *офисе*. = I work in an office.
+начальник | boss | noun · m | начальник, начальника, начальнику, начальником | Мой *начальник* хороший человек. = My boss is a good person.
+коллега | colleague | noun · m | коллега, коллеги, коллегой, коллегам | Это моя *коллега* Катя. = This is my colleague Katya.
+встреча | meeting | noun · f | встреча, встречи, встрече, встречу | У меня *встреча* в десять. = I have a meeting at ten.
+компания | company | noun · f | компания, компании, компанию | Он работает в большой *компании*. = He works for a big company.
+компьютер | computer | noun · m | компьютер, компьютера, компьютере | У меня новый *компьютер*. = I have a new computer.
+отпуск | holiday (from work) | noun · m | отпуск, отпуска, отпуске | Я в *отпуске*. = I'm on holiday. ; Когда у тебя *отпуск*? = When is your holiday?
+
+@unit Учёба
+язык | language; tongue | noun · m | язык, языка, языке, языки | Ты знаешь этот *язык*? = Do you know this language?
+учить | learn, study; teach | verb | учу, учишь, учит, учим, учат, учить, учил, учила | Я *учу* русский язык. = I'm learning Russian. ; Что ты *учишь*? = What are you studying?
+университет | university | noun · m | университет, университета, университете | Мой брат в *университете*. = My brother is at university.
+учиться | study (at school, university) | verb | учусь, учишься, учится, учимся, учатся, учиться, учился, училась | Я *учусь* в университете. = I study at university. ; Где ты *учишься*? = Where do you study?
+урок | lesson | noun · m | урок, урока, уроке, уроки | Сегодня у нас *урок*. = We have a lesson today. ; Это мой первый *урок*. = It's my first lesson.
+студент | student | noun · m | студент, студентка, студенты | Я *студент*. = I'm a student. ; Она *студентка*. = She's a student.
+учитель | teacher | noun · m | учитель, учителя, учительница | Мой папа – *учитель*. = My dad is a teacher. ; Она *учительница*. = She's a teacher.
+экзамен | exam | noun · m | экзамен, экзамена, экзамене | Завтра у меня *экзамен*. = I have an exam tomorrow.
+
+@unit Какие люди
+врач | doctor | noun · m | врач, врача, врачу | Мне нужен *врач*. = I need a doctor. ; Он *врач*. = He's a doctor.
+сосед | neighbour | noun · m | сосед, соседа, соседи, соседка | Это мой *сосед*. = This is my neighbour. ; Наши *соседи* очень хорошие. = Our neighbours are very nice.
+гость | guest | noun · m | гость, гостя, гости, гостей | У нас *гости*. = We have guests.
+водитель | driver | noun · m | водитель, водителя | Мой отец – *водитель* автобуса. = My father is a bus driver.
+продавец | shop assistant | noun · m | продавец, продавца | Где *продавец*? = Where's the shop assistant?
+полиция | police | noun · f | полиция, полиции, полицию | Позвони в *полицию*! = Call the police!
+молодой | young | adjective | молодой, молодая, молодое, молодые | Он ещё *молодой*. = He's still young. ; Это *молодая* женщина. = It's a young woman.
+добрый | kind; good (greetings) | adjective | добрый, доброе, добрая, добрые, доброго | Он *добрый* человек. = He's a kind person. ; *Доброе* утро! = Good morning!
+умный | clever | adjective | умный, умная, умные | Ты очень *умный*! = You're very clever!
+весёлый | cheerful, fun | adjective | весёлый, весёлая, весёлые | Она *весёлая* девушка. = She's a cheerful girl.
+счастливый | happy | adjective | счастливый, счастливая, счастлив, счастлива | Я очень *счастлив*. = I'm very happy. ; Это *счастливый* день. = It's a happy day.
+злой | angry, mean | adjective | злой, злая, злые | Почему ты такой *злой*? = Why are you so angry?
+
+@unit Дома каждый день
+готовить | cook; prepare | verb | готовлю, готовишь, готовит, готовим, готовить, готовил, готовила, готовят | Мама *готовит* ужин. = Mum is cooking dinner. ; Что ты *готовишь*? = What are you cooking?
+мыть | wash | verb | мою, моешь, моет, моем, мыть, мыл, мыла | Я *мою* руки. = I'm washing my hands.
+убирать | tidy up | verb | убираю, убираешь, убирает, убирать, убирал | Я *убираю* квартиру. = I'm tidying the flat.
+гулять | go for a walk | verb | гуляю, гуляешь, гуляет, гуляем, гулять, гулял, гуляла | Мы *гуляем* в парке. = We're walking in the park. ; Пойдём *гулять*! = Let's go for a walk!
+отдыхать | rest; be on holiday | verb | отдыхаю, отдыхаешь, отдыхает, отдыхаем, отдыхать, отдыхал | Я *отдыхаю*. = I'm resting. ; Летом мы *отдыхаем* на море. = In summer we holiday by the sea.
+играть | play | verb | играю, играешь, играет, играем, играют, играть, играл, играй | Дети *играют* в парке. = The children are playing in the park. ; Давай *играть*! = Let's play!
+петь | sing | verb | пою, поёшь, поёт, поют, петь, пел, пела | Она хорошо *поёт*. = She sings well.
+танцевать | dance | verb | танцую, танцуешь, танцует, танцевать, танцевал | Ты *танцуешь*? = Do you dance? ; Давай *танцевать*! = Let's dance!
+рисовать | draw | verb | рисую, рисуешь, рисует, рисовать, рисовал | Ребёнок *рисует* маму. = The child is drawing Mum.
+лежать | lie (be lying) | verb | лежу, лежишь, лежит, лежат, лежать, лежал | Книга *лежит* на столе. = The book is lying on the table. ; Я *лежу* на диване. = I'm lying on the sofa.
+положить | put (lying down) | verb | положу, положишь, положит, положить, положил, положила, положи | *Положи* ключи на стол. = Put the keys on the table. ; Куда ты *положил* телефон? = Where did you put the phone?
+сесть | sit down | verb | сяду, сядешь, сядет, сесть, сел, села, садись, садитесь, садится | *Садитесь*, пожалуйста. = Please sit down. ; Он *сел* на стул. = He sat down on the chair.
+встать | get up, stand up | verb | встану, встанешь, встанет, встать, встал, встала, вставай | Я *встал* в семь. = I got up at seven. ; *Вставай*! = Get up!
+
+@unit За столом
+стакан | glass (tumbler) | noun · m | стакан, стакана, стаканом | Дай мне *стакан* воды. = Give me a glass of water.
+чашка | cup | noun · f | чашка, чашки, чашку | *Чашка* чая, пожалуйста. = A cup of tea, please.
+тарелка | plate | noun · f | тарелка, тарелки, тарелку, тарелке | Хлеб на *тарелке*. = The bread is on the plate.
+ложка | spoon | noun · f | ложка, ложки, ложку, ложкой | Дай мне *ложку*. = Give me a spoon.
+вилка | fork | noun · f | вилка, вилки, вилку, вилкой | Где *вилка*? = Where's the fork?
+нож | knife | noun · m | нож, ножа, ножом | Дай мне *нож*. = Give me the knife.
+бутылка | bottle | noun · f | бутылка, бутылки, бутылку | *Бутылка* воды, пожалуйста. = A bottle of water, please.
+завтракать | have breakfast | verb | завтракаю, завтракаешь, завтракает, завтракать, завтракал | Я *завтракаю* в семь. = I have breakfast at seven. ; Ты уже *завтракал*? = Have you had breakfast yet?
+обедать | have lunch | verb | обедаю, обедаешь, обедает, обедаем, обедать, обедал | Мы *обедаем* дома. = We have lunch at home.
+ужинать | have dinner | verb | ужинаю, ужинаешь, ужинает, ужинаем, ужинать, ужинал | Мы *ужинаем* в семь. = We have dinner at seven.
+
+@unit По городу
+остановка | (bus) stop | noun · f | остановка, остановки, остановке, остановку | Где *остановка* автобуса? = Where's the bus stop?
+дорога | road; way | noun · f | дорога, дороги, дороге, дорогу | Это *дорога* в Москву. = This is the road to Moscow. ; Я знаю *дорогу*. = I know the way.
+аэропорт | airport | noun · m | аэропорт, аэропорта, аэропорту | Мы едем в *аэропорт*. = We're going to the airport. ; Я в *аэропорту*. = I'm at the airport.
+самолёт | plane | noun · m | самолёт, самолёта, самолёте | Я лечу на *самолёте*. = I'm flying by plane.
+такси | taxi | noun · n | такси | Я возьму *такси*. = I'll take a taxi.
+налево | to the left | adverb | налево | Идите *налево*. = Go left.
+направо | to the right | adverb | направо | Потом *направо*. = Then right.
+угол | corner | noun · m | угол, угла, углу | Магазин на *углу*. = The shop is on the corner.
+здание | building | noun · n | здание, здания, здании | Это старое *здание*. = It's an old building.
+рынок | market | noun · m | рынок, рынка, рынке | Мама на *рынке*. = Mum is at the market. ; Я иду на *рынок*. = I'm going to the market.
+почта | post office; post | noun · f | почта, почты, почте, почту | Где *почта*? = Where's the post office?
+церковь | church | noun · f | церковь, церкви | Это старая *церковь*. = It's an old church.
+
+@unit Здоровье
+лекарство | medicine | noun · n | лекарство, лекарства | Тебе нужно *лекарство*. = You need medicine. ; Я купил *лекарство* в аптеке. = I bought medicine at the pharmacy.
+таблетка | pill, tablet | noun · f | таблетка, таблетки, таблетку | Возьми *таблетку*. = Take a pill.
+температура | temperature; fever | noun · f | температура, температуры, температуру | У меня *температура*. = I have a temperature.
+больной | ill; patient | adjective | больной, больная, болен, больна | Я *болен*. = I'm ill. ; Он *больной*. = He's ill.
+чувствовать | feel | verb | чувствую, чувствуешь, чувствует, чувствовать, чувствовал | Как ты себя *чувствуешь*? = How do you feel? ; Я *чувствую* себя хорошо. = I feel fine.
+здоровье | health | noun · n | здоровье, здоровья | Как *здоровье*? = How's your health? ; За *здоровье*! = Cheers!
+отдохнуть | have a rest | verb | отдохну, отдохнёшь, отдохнуть, отдохнул | Тебе надо *отдохнуть*. = You need a rest.
+кашлять | cough | verb | кашляю, кашляешь, кашляет, кашлять | Ребёнок *кашляет*. = The child is coughing.
+
+@unit Природа
+гора | mountain | noun · f | гора, горы, горе, гору | Мы едем в *горы*. = We're going to the mountains. ; Это большая *гора*. = It's a big mountain.
+озеро | lake | noun · n | озеро, озера, озере, озеру | Мы живём около *озера*. = We live near a lake.
+остров | island | noun · m | остров, острова, острове | Это маленький *остров*. = It's a small island.
+поле | field | noun · n | поле, поля | Дети играют в *поле*. = The children are playing in the field.
+трава | grass | noun · f | трава, травы, траве, траву | Мы сидим на *траве*. = We're sitting on the grass.
+животное | animal | noun · n | животное, животные, животных | Я люблю *животных*. = I love animals.
+лошадь | horse | noun · f | лошадь, лошади, лошадей | У дедушки есть *лошадь*. = Grandpa has a horse.
+корова | cow | noun · f | корова, коровы, корову | Это *корова*. = It's a cow.
+камень | stone | noun · m | камень, камня, камне, камни | Он сидит на *камне*. = He's sitting on a stone.
+
+@unit Высокий и низкий
+высокий | tall, high | adjective | высокий, высокая, высокое, высокие | Мой брат очень *высокий*. = My brother is very tall. ; Это *высокая* гора. = It's a high mountain.
+низкий | low, short | adjective | низкий, низкая | Это *низкий* стол. = It's a low table.
+длинный | long | adjective | длинный, длинная, длинные | У неё *длинные* волосы. = She has long hair.
+короткий | short | adjective | короткий, короткая, короткие | Это *короткая* история. = It's a short story.
+широкий | wide | adjective | широкий, широкая | Это *широкая* улица. = It's a wide street.
+узкий | narrow | adjective | узкий, узкая | Здесь *узкая* дорога. = The road is narrow here.
+тяжёлый | heavy; hard | adjective | тяжёлый, тяжёлая, тяжело | Сумка очень *тяжёлая*. = The bag is very heavy. ; Мне *тяжело*. = It's hard for me.
+сильный | strong | adjective | сильный, сильная, сильно | Он очень *сильный*. = He's very strong. ; Сегодня *сильный* ветер. = There's a strong wind today.
+слабый | weak | adjective | слабый, слабая | Чай слишком *слабый*. = The tea is too weak.
+толстый | fat, thick | adjective | толстый, толстая | Это *толстая* книга. = It's a thick book.
+худой | thin | adjective | худой, худая | Он очень *худой*. = He's very thin.
+
+@unit Числа 2
+одиннадцать | eleven | number | одиннадцать | Сейчас *одиннадцать* часов. = It's eleven o'clock.
+двенадцать | twelve | number | двенадцать | Мы обедаем в *двенадцать*. = We have lunch at twelve.
+пятнадцать | fifteen | number | пятнадцать | Я буду через *пятнадцать* минут. = I'll be there in fifteen minutes.
+тридцать | thirty | number | тридцать | Мне *тридцать* лет. = I'm thirty.
+сорок | forty | number | сорок | Это стоит *сорок* рублей. = It costs forty roubles.
+пятьдесят | fifty | number | пятьдесят | Моему папе *пятьдесят* лет. = My dad is fifty.
+тысяча | thousand | noun · f | тысяча, тысячи, тысячу, тысяч | Это стоит *тысячу* рублей. = It costs a thousand roubles.
+половина | half | noun · f | половина, половину | *Половина* торта для тебя. = Half of the cake is for you.
+полчаса | half an hour | noun | полчаса | Я буду через *полчаса*. = I'll be there in half an hour.
+третий | third | adjective | третий, третья, третье | Это мой *третий* раз. = It's my third time.
+
+@unit Месяцы
+январь | January | noun · m | январь, января, январе | В *январе* очень холодно. = It's very cold in January.
+февраль | February | noun · m | февраль, февраля, феврале | В *феврале* много снега. = There's a lot of snow in February.
+март | March | noun · m | март, марта, марте | В *марте* приходит весна. = Spring comes in March.
+апрель | April | noun · m | апрель, апреля, апреле | В *апреле* идёт дождь. = It rains in April.
+май | May | noun · m | май, мая, мае | В *мае* всё зелёное. = In May everything is green.
+июнь | June | noun · m | июнь, июня, июне | *Июнь* – это лето. = June is summer.
+июль | July | noun · m | июль, июля, июле | В *июле* жарко. = It's hot in July.
+август | August | noun · m | август, августа, августе | В *августе* мы едем на море. = In August we go to the seaside.
+сентябрь | September | noun · m | сентябрь, сентября, сентябре | В *сентябре* дети идут в школу. = In September children go to school.
+октябрь | October | noun · m | октябрь, октября, октябре | В *октябре* уже холодно. = It's already cold in October.
+ноябрь | November | noun · m | ноябрь, ноября, ноябре | В *ноябре* часто идёт дождь. = It often rains in November.
+декабрь | December | noun · m | декабрь, декабря, декабре | В *декабре* у нас праздник. = We have a holiday in December.
+
+@unit На связи
+слышать | hear | verb | слышу, слышишь, слышит, слышать, слышал | Я тебя не *слышу*. = I can't hear you. ; Ты *слышишь*? = Can you hear?
+звонить | call (on the phone) | verb | звоню, звонишь, звонит, звонить, звонил | Кто *звонит*? = Who's calling? ; Я *звоню* маме каждый день. = I call Mum every day.
+сообщение | message | noun · n | сообщение, сообщения | Я получил *сообщение*. = I got a message.
+интернет | internet | noun · m | интернет, интернете | Я читаю новости в *интернете*. = I read the news online.
+фото | photo | noun · n | фото | Покажи *фото*! = Show me the photo! ; Это моё *фото*. = It's my photo.
+разговаривать | talk, chat | verb | разговариваю, разговариваешь, разговаривает, разговариваем, разговаривать, разговаривал | Мы *разговариваем* по телефону. = We're talking on the phone.
+объяснить | explain | verb | объясню, объяснишь, объяснить, объяснил, объясни | *Объясни*, пожалуйста. = Explain, please. ; Я тебе *объясню*. = I'll explain to you.
+повторить | repeat | verb | повторю, повторишь, повторить, повторил, повторите | *Повторите*, пожалуйста. = Please repeat.
+перевести | translate | verb | переведу, переведёшь, перевести, перевёл, переведи | *Переведи* это слово, пожалуйста. = Please translate this word.
+
+@unit Любовь и мечты
+любовь | love | noun · f | любовь, любви | Это *любовь*! = It's love!
+дружба | friendship | noun · f | дружба, дружбы | Наша *дружба* очень важна. = Our friendship is very important.
+счастье | happiness | noun · n | счастье, счастья | Это *счастье*! = That's happiness!
+мечта | dream | noun · f | мечта, мечты, мечту | Это моя *мечта*. = It's my dream.
+мечтать | dream (of) | verb | мечтаю, мечтаешь, мечтает, мечтать | Я *мечтаю* о море. = I dream of the sea.
+ошибка | mistake | noun · f | ошибка, ошибки, ошибку | Это *ошибка*. = It's a mistake. ; Я сделал *ошибку*. = I made a mistake.
+страх | fear | noun · m | страх, страха | У меня нет *страха*. = I have no fear.
+совет | advice | noun · m | совет, совета, советы | Дай мне *совет*. = Give me some advice.
+радоваться | be glad | verb | радуюсь, радуешься, радуется, радуются, радоваться | Дети *радуются* снегу. = The children are happy about the snow.
+улыбаться | smile | verb | улыбаюсь, улыбаешься, улыбается, улыбаться, улыбнись | Почему ты *улыбаешься*? = Why are you smiling? ; *Улыбнись*! = Smile!
+
+@unit Путешествие
+путешествие | journey, trip | noun · n | путешествие, путешествия | Это было хорошее *путешествие*. = It was a good trip.
+путешествовать | travel | verb | путешествую, путешествуешь, путешествовать, путешествовал | Я люблю *путешествовать*. = I love travelling.
+чемодан | suitcase | noun · m | чемодан, чемодана, чемоданы | Мой *чемодан* очень тяжёлый. = My suitcase is very heavy.
+паспорт | passport | noun · m | паспорт, паспорта | Где мой *паспорт*? = Where's my passport?
+пляж | beach | noun · m | пляж, пляже, пляжа | Мы на *пляже*. = We're on the beach.
+турист | tourist | noun · m | турист, туристы, туристов | Здесь много *туристов*. = There are lots of tourists here.
+страна | country | noun · f | страна, страны, стране, страну | Россия – большая *страна*. = Russia is a big country. ; Из какой ты *страны*? = Which country are you from?
+
+@unit Где-то и никуда
+зачем | what for, why | adverb | зачем | *Зачем* ты это сделал? = Why did you do that?
+чей | whose | pronoun | чей, чья, чьё, чьи | *Чей* это телефон? = Whose phone is this? ; *Чья* это сумка? = Whose bag is this?
+везде | everywhere | adverb | везде | Я искал *везде*. = I looked everywhere.
+нигде | nowhere | adverb | нигде | Я *нигде* не могу найти ключи. = I can't find the keys anywhere.
+никуда | nowhere (to) | adverb | никуда | Я *никуда* не иду. = I'm not going anywhere.
+где-то | somewhere | adverb | где-то | Ключи *где-то* здесь. = The keys are somewhere here.
+куда-то | somewhere (to) | adverb | куда-то | Он *куда-то* ушёл. = He's gone off somewhere.
+когда-нибудь | ever; some day | adverb | когда-нибудь | Ты *когда-нибудь* был в Москве? = Have you ever been to Moscow?
+что-нибудь | anything | pronoun | что-нибудь | Ты хочешь *что-нибудь*? = Do you want anything?
+кто-нибудь | anybody | pronoun | кто-нибудь | Здесь есть *кто-нибудь*? = Is anybody here?
+
+@unit Кстати
+кроме | except | word | кроме | Все здесь, *кроме* Ивана. = Everyone is here except Ivan.
+вместо | instead of | word | вместо | Я пью чай *вместо* кофе. = I drink tea instead of coffee.
+например | for example | word | например | Я люблю фрукты, *например*, яблоки. = I love fruit, for example apples.
+кстати | by the way | word | кстати | *Кстати*, где Маша? = By the way, where's Masha?
+также | also, as well | adverb | также | Я *также* говорю по-английски. = I also speak English.
+особенно | especially | adverb | особенно | Я люблю фрукты, *особенно* яблоки. = I love fruit, especially apples.
+итак | so, well then | word | итак | *Итак*, начнём! = So, let's begin!
+наверное | probably | adverb | наверное | *Наверное*, он дома. = He's probably at home.
+
+@unit Жизнь людей
+родиться | be born | verb | родился, родилась, родились, родиться | Я *родился* в Москве. = I was born in Moscow. ; Где ты *родилась*? = Where were you born?
+умереть | die | verb | умер, умерла, умерли, умереть | Его дедушка *умер*. = His grandfather died.
+жениться | marry (of a man) | verb | женился, женат, жениться | Он *женат*. = He's married. ; Мой брат *женился*. = My brother got married.
+замуж | (выйти замуж) marry, of a woman | adverb | замуж, замужем | Она *замужем*. = She's married. ; Моя сестра вышла *замуж*. = My sister got married.
+расти | grow | verb | расту, растёт, растут, расти, рос, росла | Дети быстро *растут*. = Children grow fast.
+познакомиться | get to know, meet | verb | познакомиться, познакомились, познакомимся | Давай *познакомимся*! = Let's get to know each other! ; Мы *познакомились* в Москве. = We met in Moscow.
+поздравлять | congratulate | verb | поздравляю, поздравлять | *Поздравляю*! = Congratulations!
+помогать | help (often) | verb | помогаю, помогаешь, помогает, помогают, помогать, помогал | Я *помогаю* маме. = I help Mum.
+спрашивать | ask (often) | verb | спрашиваю, спрашиваешь, спрашивать | Почему ты *спрашиваешь*? = Why are you asking?
+отвечать | answer (often) | verb | отвечаю, отвечаешь, отвечает, отвечать | Он не *отвечает*. = He isn't answering.
+
+@unit В комнате
+стена | wall | noun · f | стена, стены, стене, стену | Часы на *стене*. = The clock is on the wall.
+пол | floor | noun · m | пол, пола, полу | Кошка спит на *полу*. = The cat is sleeping on the floor.
+свет | light | noun · m | свет, света | В комнате нет *света*. = There's no light in the room.
+кресло | armchair | noun · n | кресло, кресла, кресле | Дедушка сидит в *кресле*. = Grandpa is sitting in the armchair.
+полка | shelf | noun · f | полка, полки, полке | Книги на *полке*. = The books are on the shelf.
+ковёр | carpet, rug | noun · m | ковёр, ковра, ковре | На полу *ковёр*. = There's a rug on the floor.
+мебель | furniture | noun · f | мебель, мебели | У нас новая *мебель*. = We have new furniture.
+картина | picture, painting | noun · f | картина, картины, картину | Это красивая *картина*. = It's a beautiful painting.
+ящик | box, drawer | noun · m | ящик, ящика, ящике | Ключи в *ящике*. = The keys are in the drawer.
+включить | switch on | verb | включу, включить, включи, включил | *Включи* свет, пожалуйста. = Switch on the light, please.
+выключить | switch off | verb | выключу, выключить, выключи, выключил | *Выключи* телефон. = Switch off your phone.
+
+@unit Одежда и тело
+живот | stomach | noun · m | живот, живота | У меня болит *живот*. = I have a stomach ache.
+палец | finger | noun · m | палец, пальца, пальцы | У меня болит *палец*. = My finger hurts.
+плечо | shoulder | noun · n | плечо, плеча, плечи | У меня болит *плечо*. = My shoulder hurts.
+шарф | scarf | noun · m | шарф, шарфа | Надень *шарф*! = Put on a scarf!
+перчатки | gloves | noun | перчатки, перчаток | Где мои *перчатки*? = Where are my gloves?
+сапоги | boots | noun | сапоги, сапог | Это мои новые *сапоги*. = These are my new boots.
+юбка | skirt | noun · f | юбка, юбки, юбку | Какая красивая *юбка*! = What a beautiful skirt!
+футболка | T-shirt | noun · f | футболка, футболки, футболку | Летом я ношу *футболку*. = In summer I wear a T-shirt.
+джинсы | jeans | noun | джинсы, джинсов | Я ношу *джинсы*. = I wear jeans.
+
+@unit Спорт и хобби
+спорт | sport | noun · m | спорт, спортом | Я люблю *спорт*. = I love sport. ; Ты любишь *спорт*? = Do you like sport?
+футбол | football | noun · m | футбол, футбола | Мы играем в *футбол*. = We're playing football.
+бегать | run (regularly) | verb | бегаю, бегаешь, бегает, бегать, бегал | Я *бегаю* каждое утро. = I run every morning.
+уметь | know how to, can | verb | умею, умеешь, умеет, уметь, умел | Я *умею* ^плавать{swim}. = I can swim. ; Ты *умеешь* готовить? = Can you cook?
+плавать | swim | verb | плаваю, плаваешь, плавает, плаваем, плавают, плавать, плавал | Ты умеешь *плавать*? = Can you swim? ; Летом я *плаваю* в море. = In summer I swim in the sea.
+мяч | ball | noun · m | мяч, мяча, мячом | Дети играют с *мячом*. = The children are playing with a ball.
+команда | team | noun · f | команда, команды, команду | Это моя *команда*. = It's my team.
+концерт | concert | noun · m | концерт, концерта, концерте | Мы идём на *концерт*. = We're going to a concert.
+гитара | guitar | noun · f | гитара, гитары, гитаре | Он играет на *гитаре*. = He plays the guitar.
+
+@unit На рынке
+сок | juice | noun · m | сок, сока, соком | Я пью *сок*. = I'm drinking juice. ; Хочешь *сок*? = Do you want some juice?
+колбаса | sausage | noun · f | колбаса, колбасы, колбасу, колбасой | Бутерброд с *колбасой*. = A sausage sandwich.
+огурец | cucumber | noun · m | огурец, огурца, огурцы | Я купил *огурцы*. = I bought cucumbers.
+помидор | tomato | noun · m | помидор, помидоры, помидоров | Это красные *помидоры*. = These are red tomatoes.
+лук | onion | noun · m | лук, лука, луком | Суп с *луком*. = Onion soup.
+морковь | carrot(s) | noun · f | морковь, моркови | Дети не любят *морковь*. = The children don't like carrots.
+капуста | cabbage | noun · f | капуста, капусты, капусту | Суп из *капусты*. = Cabbage soup.
+банан | banana | noun · m | банан, банана, бананы | Хочешь *банан*? = Do you want a banana?
+апельсин | orange | noun · m | апельсин, апельсина, апельсины | Я ем *апельсин*. = I'm eating an orange.
+килограмм | kilo | noun · m | килограмм, килограмма | *Килограмм* яблок, пожалуйста. = A kilo of apples, please.
+
+@unit Какой характер?
+спокойный | calm | adjective | спокойный, спокойная, спокойно, спокойной | Он очень *спокойный*. = He's very calm. ; *Спокойной* ночи! = Good night!
+грустный | sad | adjective | грустный, грустная | Почему ты такой *грустный*? = Why are you so sad?
+довольный | pleased | adjective | довольный, довольна, доволен | Я очень *доволен*. = I'm very pleased.
+одинокий | lonely | adjective | одинокий, одинокая | Он *одинокий* человек. = He's a lonely person.
+вежливый | polite | adjective | вежливый, вежливая, вежливым | Будь *вежливым*! = Be polite!
+честный | honest | adjective | честный, честная, честно | Он *честный* человек. = He's an honest man. ; *Честно*! = Honestly!
+ленивый | lazy | adjective | ленивый, ленивая | Моя кошка очень *ленивая*. = My cat is very lazy.
+смешной | funny | adjective | смешной, смешная, смешно | Это очень *смешно*! = That's very funny! ; Он *смешной*. = He's funny.
+милый | sweet, dear | adjective | милый, милая, мило | Какой *милый* ребёнок! = What a sweet child!
+
+@unit Принести и держать
+принести | bring (carrying) | verb | принесу, принесёшь, принесёт, принести, принёс, принесла, принеси | *Принеси* воды, пожалуйста. = Bring some water, please. ; Я *принёс* торт. = I brought a cake.
+нести | carry | verb | несу, несёшь, несёт, нести, нёс, несла | Я *несу* сумку. = I'm carrying a bag.
+держать | hold, keep | verb | держу, держишь, держит, держать, держал, держи | *Держи*! = Here, take it! ; Он *держит* ребёнка. = He's holding the baby.
+бросить | throw; quit | verb | брошу, бросишь, бросить, бросил, бросила, брось | *Брось* мяч! = Throw the ball! ; Он *бросил* работу. = He quit his job.
+поднять | lift, pick up | verb | подниму, поднимешь, поднять, поднял, подними | *Подними* сумку. = Pick up the bag.
+упасть | fall | verb | упаду, упадёшь, упасть, упал, упала | Ребёнок *упал*. = The child fell over.
+прыгать | jump | verb | прыгаю, прыгаешь, прыгает, прыгают, прыгать | Дети *прыгают*. = The children are jumping.
+привезти | bring (by vehicle) | verb | привезу, привезёшь, привезти, привёз, привезла | Папа *привёз* подарки. = Dad brought presents.
+отдать | give back | verb | отдам, отдашь, отдаст, отдать, отдал, отдай | *Отдай* мне книгу! = Give me back the book! ; Я *отдам* тебе деньги завтра. = I'll give you the money back tomorrow.
+
+@unit Прошлое и будущее
+прошлый | last (previous) | adjective | прошлый, прошлая, прошлом, прошлой | В *прошлом* году я был в Москве. = Last year I was in Moscow. ; На *прошлой* неделе. = Last week.
+будущий | next, future | adjective | будущий, будущая, будущей | На *будущей* неделе. = Next week.
+позавчера | the day before yesterday | adverb | позавчера | Я видел его *позавчера*. = I saw him the day before yesterday.
+послезавтра | the day after tomorrow | adverb | послезавтра | Я приеду *послезавтра*. = I'll come the day after tomorrow.
+полдень | noon | noun · m | полдень | Я приду в *полдень*. = I'll come at noon.
+полночь | midnight | noun · f | полночь | Уже *полночь*. = It's already midnight.
+век | century | noun · m | век, века, веке | Это было в прошлом *веке*. = It was in the last century.
+будущее | the future | noun · n | будущее, будущем | Что будет в *будущем*? = What will happen in the future?
+прошлое | the past | noun · n | прошлое, прошлом | Это всё в *прошлом*. = That's all in the past.
+
+@unit Животные
+кот | cat (tomcat) | noun · m | кот, кота, коты | У нас есть *кот*. = We have a cat.
+медведь | bear | noun · m | медведь, медведя | В лесу живёт *медведь*. = A bear lives in the forest.
+волк | wolf | noun · m | волк, волка, волки | Это *волк*! = It's a wolf!
+лиса | fox | noun · f | лиса, лисы, лису | Я видел *лису* в лесу. = I saw a fox in the forest.
+заяц | hare | noun · m | заяц, зайца | В лесу *заяц*. = There's a hare in the forest.
+мышь | mouse | noun · f | мышь, мыши | Кошка видит *мышь*. = The cat sees a mouse.
+свинья | pig | noun · f | свинья, свиньи | У дедушки есть *свинья*. = Grandpa has a pig.
+утка | duck | noun · f | утка, утки | На озере *утки*. = There are ducks on the lake.
+
+@unit Дела на работе
+зарплата | salary | noun · f | зарплата, зарплаты, зарплату | У меня хорошая *зарплата*. = I have a good salary.
+бизнес | business | noun · m | бизнес, бизнеса | У него свой *бизнес*. = He has his own business.
+клиент | client | noun · m | клиент, клиента, клиенты | Сегодня у меня три *клиента*. = I have three clients today.
+документ | document | noun · m | документ, документа, документы | Где мои *документы*? = Where are my documents?
+проект | project | noun · m | проект, проекта, проекте | Это новый *проект*. = It's a new project.
+задача | task | noun · f | задача, задачи, задачу | Это трудная *задача*. = It's a hard task.
+решение | decision; solution | noun · n | решение, решения | Это хорошее *решение*. = It's a good decision.
+план | plan | noun · m | план, плана, планы | Какие у тебя *планы*? = What are your plans?
+опоздать | be late | verb | опоздаю, опоздаешь, опоздать, опоздал, опоздала, опоздай, опаздывает | Я *опоздал* на работу. = I was late for work. ; Не *опоздай*! = Don't be late!
+закончить | finish | verb | закончу, закончишь, закончить, закончил, закончила | Я *закончил* работу. = I've finished work.
+
+@unit Куда пойти
+библиотека | library | noun · f | библиотека, библиотеки, библиотеке, библиотеку | Я иду в *библиотеку*. = I'm going to the library.
+бассейн | swimming pool | noun · m | бассейн, бассейне | Мы плаваем в *бассейне*. = We swim in the pool.
+стадион | stadium | noun · m | стадион, стадионе | Мы на *стадионе*. = We're at the stadium.
+зоопарк | zoo | noun · m | зоопарк, зоопарке | Дети в *зоопарке*. = The children are at the zoo.
+памятник | monument | noun · m | памятник, памятника | Это старый *памятник*. = It's an old monument.
+клуб | club | noun · m | клуб, клуба, клубе | Вечером мы идём в *клуб*. = In the evening we're going to a club.
+
+@unit В супермаркете
+продукты | groceries | noun | продукты, продуктов, продуктами | Я иду за *продуктами*. = I'm going for groceries.
+супермаркет | supermarket | noun · m | супермаркет, супермаркете | Я в *супермаркете*. = I'm in the supermarket.
+очередь | queue | noun · f | очередь, очереди | Здесь большая *очередь*. = There's a long queue here.
+размер | size | noun · m | размер, размера | Какой у вас *размер*? = What size are you?
+примерить | try on | verb | примерить, примерю, примерь | Можно *примерить*? = Can I try it on?
+скидка | discount | noun · f | скидка, скидки, скидку | Сегодня *скидка*! = There's a discount today!
+сдача | change (money) | noun · f | сдача, сдачи, сдачу | Вот ваша *сдача*. = Here's your change.
+наличные | cash | noun | наличные, наличными | Можно *наличными*? = Can I pay cash?
+чек | receipt | noun · m | чек, чека | Вот ваш *чек*. = Here's your receipt.
+
+@unit Мой день
+просыпаться | wake up | verb | просыпаюсь, просыпаешься, просыпается, просыпаться | Я *просыпаюсь* в семь. = I wake up at seven.
+вставать | get up | verb | встаю, встаёшь, встаёт, вставать | Я *встаю* рано. = I get up early.
+умываться | wash (oneself) | verb | умываюсь, умываешься, умываться | Утром я *умываюсь*. = In the morning I wash.
+одеваться | get dressed | verb | одеваюсь, одеваешься, одевается, одеваться | Я быстро *одеваюсь*. = I get dressed quickly.
+уходить | leave (regularly) | verb | ухожу, уходишь, уходит, уходить, уходи | Я *ухожу* на работу в восемь. = I leave for work at eight. ; Не *уходи*! = Don't go!
+приходить | come (regularly) | verb | прихожу, приходишь, приходить | Я *прихожу* домой в шесть. = I come home at six.
+возвращаться | come back (regularly) | verb | возвращаюсь, возвращаешься, возвращается, возвращаться | Я *возвращаюсь* поздно. = I come back late.
+ложиться | lie down; go to bed | verb | ложусь, ложишься, ложится, ложиться | Я *ложусь* спать в одиннадцать. = I go to bed at eleven.
+засыпать | fall asleep | verb | засыпаю, засыпаешь, засыпать | Я быстро *засыпаю*. = I fall asleep quickly.
+
+@unit Друг с другом
+целовать | kiss | verb | целую, целуешь, целовать, поцелуй | *Целую*! = Kisses! (at the end of a message)
+обнимать | hug | verb | обнимаю, обнимать, обними, обнимает | *Обнимаю*! = Hugs! ; *Обними* меня. = Hug me.
+ненавидеть | hate | verb | ненавижу, ненавидишь, ненавидеть | Я *ненавижу* дождь. = I hate rain.
+дружить | be friends | verb | дружу, дружишь, дружим, дружить | Мы *дружим* давно. = We've been friends for a long time.
+встречаться | meet; go out with | verb | встречаемся, встречается, встречаться | Мы *встречаемся* в шесть. = We're meeting at six.
+ссориться | quarrel | verb | ссоримся, ссорятся, ссориться | Не надо *ссориться*! = Don't quarrel!
+благодарить | thank | verb | благодарю, благодарить | *Благодарю*! = Thank you!
+
+@unit Север и юг
+север | north | noun · m | север, севере | Я живу на *севере*. = I live in the north.
+юг | south | noun · m | юг, юге | Летом мы едем на *юг*. = In summer we go south.
+запад | west | noun · m | запад, западе | Солнце садится на *западе*. = The sun sets in the west.
+восток | east | noun · m | восток, востоке | Солнце встаёт на *востоке*. = The sun rises in the east.
+район | district, area | noun · m | район, района, районе | Я живу в хорошем *районе*. = I live in a nice area.
+адрес | address | noun · m | адрес, адреса | Какой у тебя *адрес*? = What's your address?
+дача | country house | noun · f | дача, даче, дачу | Летом мы живём на *даче*. = In summer we live at our country house.
+деревня | village | noun · f | деревня, деревне, деревню | Бабушка живёт в *деревне*. = Grandma lives in a village.
+
+@unit Русская кухня
+салат | salad | noun · m | салат, салата | Я ем *салат*. = I'm eating a salad.
+пирог | pie | noun · m | пирог, пирога, пироги | Бабушка делает *пирог*. = Grandma is making a pie.
+блины | pancakes | noun | блины, блинов | Я люблю *блины*. = I love pancakes.
+борщ | borscht | noun · m | борщ, борща | Мама готовит *борщ*. = Mum is making borscht.
+блюдо | dish | noun · n | блюдо, блюда | Это русское *блюдо*. = It's a Russian dish.
+рецепт | recipe; prescription | noun · m | рецепт, рецепта | Дай мне *рецепт*! = Give me the recipe!
+варить | boil, cook | verb | варю, варишь, варит, варить | Мама *варит* суп. = Mum is making soup.
+жарить | fry | verb | жарю, жаришь, жарит, жарить | Папа *жарит* рыбу. = Dad is frying fish.
+вкус | taste | noun · m | вкус, вкуса | Какой *вкус*! = What a taste!
+
+@unit Техника
+телевизор | TV | noun · m | телевизор, телевизора, телевизору | Папа смотрит *телевизор*. = Dad is watching TV. ; Что по *телевизору*? = What's on TV?
+видео | video | noun · n | видео | Посмотри это *видео*! = Watch this video!
+экран | screen | noun · m | экран, экране | На *экране* ничего нет. = There's nothing on the screen.
+приложение | app | noun · n | приложение, приложения, приложении | Это хорошее *приложение*. = It's a good app.
+пароль | password | noun · m | пароль, пароля | Какой *пароль*? = What's the password?
+зарядка | charger | noun · f | зарядка, зарядки, зарядку | У тебя есть *зарядка*? = Do you have a charger?
+наушники | headphones | noun | наушники, наушниках | Я слушаю музыку в *наушниках*. = I listen to music on headphones.
+нажать | press | verb | нажми, нажать, нажал | *Нажми* здесь. = Press here.
+кнопка | button | noun · f | кнопка, кнопки, кнопку | Нажми эту *кнопку*. = Press this button.
+камера | camera | noun · f | камера, камеры, камеру | У телефона хорошая *камера*. = The phone has a good camera.
+
+@unit Небо и земля
+облако | cloud | noun · n | облако, облака | На небе *облака*. = There are clouds in the sky.
+туман | fog | noun · m | туман, тумана | Утром был *туман*. = There was fog in the morning.
+мороз | frost | noun · m | мороз, мороза | На улице *мороз*. = It's freezing outside.
+градус | degree | noun · m | градус, градуса, градусов | Сегодня десять *градусов*. = It's ten degrees today.
+звезда | star | noun · f | звезда, звезды, звёзды | Смотри, *звёзды*! = Look, stars!
+луна | moon | noun · f | луна, луны | Какая большая *луна*! = What a big moon!
+земля | earth, ground, land | noun · f | земля, земли, землю, земле | Книга упала на *землю*. = The book fell on the ground.
+воздух | air | noun · m | воздух, воздуха | Здесь хороший *воздух*. = The air is good here.
+огонь | fire | noun · m | огонь, огня, огнём | Не играй с *огнём*! = Don't play with fire!
+
+@unit Получилось!
+хотеться | feel like (мне хочется) | verb | хочется, хотелось | Мне *хочется* спать. = I feel like sleeping.
+повезти | be lucky (мне повезло) | verb | повезло | Мне *повезло*! = I was lucky!
+получиться | work out | verb | получилось, получится | У меня *получилось*! = I did it! ; Всё *получится*! = It'll all work out!
+надоесть | be fed up (мне надоело) | verb | надоело | Мне *надоело*! = I'm fed up!
+мешать | disturb, bother | verb | мешаю, мешаешь, мешает, мешать, мешай | Я не *мешаю*? = Am I disturbing you? ; Не *мешай*! = Don't bother me!
+спешить | hurry | verb | спешу, спешишь, спешить, спеши | Я *спешу*. = I'm in a hurry.
+успеть | have time, make it | verb | успею, успеешь, успеть, успел, успевает | Я *успел* на поезд. = I made the train.
+пытаться | try | verb | пытаюсь, пытаешься, пытаться | Я *пытаюсь* понять. = I'm trying to understand.
+попробовать | try (taste) | verb | попробую, попробовать, попробуй | *Попробуй* этот суп! = Try this soup!
+
+@unit Чистый и грязный
+чистый | clean | adjective | чистый, чистая, чистое | Это *чистая* вода. = It's clean water.
+грязный | dirty | adjective | грязный, грязная, грязные | У тебя *грязные* руки. = Your hands are dirty.
+пустой | empty | adjective | пустой, пустая | Холодильник *пустой*. = The fridge is empty.
+полный | full | adjective | полный, полная | Автобус *полный*. = The bus is full.
+свежий | fresh | adjective | свежий, свежая, свежее | Это *свежий* хлеб. = It's fresh bread.
+сладкий | sweet | adjective | сладкий, сладкая, сладкое | Я люблю *сладкое*. = I love sweet things.
+солёный | salty | adjective | солёный, солёная | Суп слишком *солёный*. = The soup is too salty.
+мокрый | wet | adjective | мокрый, мокрая | Ты весь *мокрый*! = You're all wet!
+сухой | dry | adjective | сухой, сухая | Одежда уже *сухая*. = The clothes are already dry.
+тёмный | dark | adjective | тёмный, тёмная, темно | В комнате *темно*. = It's dark in the room.
+светлый | light, bright | adjective | светлый, светлая, светло | Здесь *светло*. = It's light here.
+
+@unit Праздники
+рождение | birth (день рождения = birthday) | noun · n | рождение, рождения | С днём *рождения*! = Happy birthday!
+свадьба | wedding | noun · f | свадьба, свадьбы, свадьбе, свадьбу | Мы идём на *свадьбу*. = We're going to a wedding.
+ёлка | Christmas tree; fir tree | noun · f | ёлка, ёлки, ёлку | У нас большая *ёлка*. = We have a big Christmas tree.
+свеча | candle | noun · f | свеча, свечи, свечу, свечей | На торте пять *свечей*. = There are five candles on the cake.
+вечеринка | party | noun · f | вечеринка, вечеринки, вечеринку, вечеринке | Приходи на *вечеринку*! = Come to the party!
+пригласить | invite | verb | приглашу, пригласишь, пригласить, пригласил | Я *пригласил* друзей. = I've invited friends.
+
+@unit Вопросы и ответы
+
+@unit Чувства
+
+@unit Транспорт
+станция | station | noun · f | станция, станции, станцию | Какая это *станция*? = What station is this?
+пересадка | change (of train) | noun · f | пересадка, пересадку | Здесь *пересадка*. = You change here.
+
+@unit Работа мечты
+профессия | profession | noun · f | профессия, профессии | Какая у вас *профессия*? = What's your profession?
+опыт | experience | noun · m | опыт, опыта | У меня есть *опыт*. = I have experience.
+резюме | CV | noun · n | резюме | Вот моё *резюме*. = Here is my CV.
+собеседование | job interview | noun · n | собеседование, собеседования, собеседовании | Завтра у меня *собеседование*. = I have a job interview tomorrow.
+опытный | experienced | adjective | опытный, опытная | Он *опытный* врач. = He's an experienced doctor.
+должность | position, post | noun · f | должность, должности | Какая это *должность*? = What position is this?
+
+@unit Деньги
+копить | save up | verb | коплю, копишь, копить | Я *коплю* на машину. = I'm saving up for a car.
+тратить | spend | verb | трачу, тратишь, тратит, тратить | Ты *тратишь* много денег. = You spend a lot of money.
+бесплатно | free (of charge) | adverb | бесплатно | Это *бесплатно*. = It is free.
+цена | price | noun · f | цена, цены, цену | Какая *цена*? = What's the price?
+
+@unit Тело и здоровье
+горло | throat | noun · n | горло, горла | У меня болит *горло*. = I have a sore throat.
+лечь | lie down | verb | лягу, ляжешь, лечь, лёг, легла, ляг | *Ляг*, пожалуйста. = Lie down, please.
+
+@unit Сюрприз
+сюрприз | surprise | noun · m | сюрприз, сюрприза | Это *сюрприз*! = It's a surprise!
+секрет | secret | noun · m | секрет, секрета | Это *секрет*. = It's a secret.
+подарить | give (as a gift) | verb | подарю, подаришь, подарить, подарил, подарила | Что тебе *подарить*? = What should I give you?
+удивиться | be surprised | verb | удивился, удивилась | Она очень *удивилась*. = She was very surprised.
+спрятаться | hide | verb | спрячусь, спрячемся, спрятаться, спрятались, прячутся | Давай *спрячемся*! = Let's hide!
+
+@unit Уборка
+уборка | cleaning | noun · f | уборка, уборку | Сегодня *уборка*. = Today is cleaning day.
+посуда | dishes | noun · f | посуда, посуду | Кто моет *посуду*? = Who washes the dishes?
+мусор | rubbish | noun · m | мусор, мусора | Здесь много *мусора*. = There is a lot of rubbish here.
+пыль | dust | noun · f | пыль, пыли | Везде *пыль*. = There's dust everywhere.
+пылесос | vacuum cleaner | noun · m | пылесос, пылесоса | Где *пылесос*? = Where is the vacuum cleaner?
+стирать | wash (clothes) | verb | стираю, стираешь, стирает, стирать | Я *стираю* одежду. = I'm washing clothes.
+гладить | iron | verb | глажу, гладишь, гладить | Я не люблю *гладить*. = I don't like ironing.
+мыло | soap | noun · n | мыло, мыла, мылом | Мой руки с *мылом*. = Wash your hands with soap.
+полотенце | towel | noun · n | полотенце, полотенца | Дай мне *полотенце*. = Give me a towel.
+
+@unit Мой дом
+балкон | balcony | noun · m | балкон, балкона, балконе | Мы пьём кофе на *балконе*. = We drink coffee on the balcony.
+спальня | bedroom | noun · f | спальня, спальни, спальне | Моя *спальня* маленькая. = My bedroom is small.
+лестница | stairs | noun · f | лестница, лестницы, лестнице | Я иду по *лестнице*. = I'm taking the stairs.
+потолок | ceiling | noun · m | потолок, потолка, потолке | Какой высокий *потолок*! = What a high ceiling!
+подушка | pillow | noun · f | подушка, подушки, подушку | Это моя *подушка*. = This is my pillow.
+одеяло | blanket | noun · n | одеяло, одеяла | Дай мне *одеяло*, мне холодно. = Give me a blanket, I'm cold.
+соседка | neighbour (f) | noun · f | соседка, соседки, соседку | Моя *соседка* очень добрая. = My neighbour is very kind.
+шум | noise | noun · m | шум, шума | Что это за *шум*? = What's that noise?
+шуметь | make noise | verb | шумлю, шумишь, шумят, шуметь, шуми | Не *шуми*! = Don't make noise!
+
+@unit Ремонт
+ремонт | renovation, repair | noun · m | ремонт, ремонта, ремонте | У нас *ремонт*. = We're renovating.
+сломать | break | verb | сломал, сломала, сломать | Я *сломал* телефон. = I broke my phone.
+сломаться | break down | verb | сломался, сломалась, сломалось | Машина *сломалась*. = The car broke down.
+починить | fix, repair | verb | починю, починишь, починить, починил, почини | Ты можешь *починить* стул? = Can you fix the chair?
+инструмент | tool | noun · m | инструмент, инструменты | Где мои *инструменты*? = Where are my tools?
+молоток | hammer | noun · m | молоток, молотка, молотком | Дай мне *молоток*. = Give me the hammer.
+краска | paint | noun · f | краска, краски, краску | Какая *краска* тебе нравится? = Which paint do you like?
+бумага | paper | noun · f | бумага, бумаги, бумагу | У тебя есть *бумага*? = Do you have any paper?
+ножницы | scissors | noun | ножницы, ножниц | Где *ножницы*? = Where are the scissors?
+клей | glue | noun · m | клей, клея | Мне нужен *клей*. = I need glue.
+
+@unit Культура
+выставка | exhibition | noun · f | выставка, выставки, выставку, выставке | Пойдём на *выставку*! = Let's go to the exhibition!
+актёр | actor | noun · m | актёр, актёра, актёры | Он хороший *актёр*. = He's a good actor.
+сериал | TV series | noun · m | сериал, сериала | Я смотрю новый *сериал*. = I'm watching a new series.
+песня | song | noun · f | песня, песни, песню | Какая красивая *песня*! = What a beautiful song!
+танец | dance | noun · m | танец, танца | Это русский *танец*. = It's a Russian dance.
+фотография | photo | noun · f | фотография, фотографии, фотографию | Посмотри на эту *фотографию*. = Look at this photo.
+рисунок | drawing | noun · m | рисунок, рисунка | Это мой *рисунок*. = This is my drawing.
+газета | newspaper | noun · f | газета, газеты, газету | Папа читает *газету*. = Dad is reading the newspaper.
+журнал | magazine | noun · m | журнал, журнала | Это интересный *журнал*. = It's an interesting magazine.
+новости | news | noun | новости, новостей | Ты видел *новости*? = Did you see the news?
+
+@unit Путешествие 2
+багаж | luggage | noun · m | багаж, багажа | Где мой *багаж*? = Where is my luggage?
+рюкзак | backpack | noun · m | рюкзак, рюкзака, рюкзаке | Что у тебя в *рюкзаке*? = What's in your backpack?
+палатка | tent | noun · f | палатка, палатки, палатке | Мы спим в *палатке*. = We sleep in a tent.
+виза | visa | noun · f | виза, визы, визу | Мне нужна *виза*? = Do I need a visa?
+граница | border | noun · f | граница, границы, границу, границе | Мы на *границе*. = We're at the border.
+каникулы | holidays (school) | noun | каникулы, каникул | Летом у детей *каникулы*. = In summer the children have holidays.
+светофор | traffic light | noun · m | светофор, светофора, светофоре | На *светофоре* направо. = Turn right at the traffic light.
+напротив | opposite | preposition | напротив | Аптека *напротив* банка. = The pharmacy is opposite the bank.
+посылка | parcel | noun · f | посылка, посылки, посылку | Тебе *посылка*! = There's a parcel for you!
+
+@unit Как сказать
+шутка | joke | noun · f | шутка, шутки, шутку | Это была *шутка*! = It was a joke!
+шутить | joke | verb | шучу, шутишь, шутит, шутить | Ты *шутишь*? = Are you joking?
+врать | lie | verb | вру, врёшь, врёт, врать, ври | Не *ври*! = Don't lie!
+кричать | shout | verb | кричу, кричишь, кричит, кричать, кричи, кричат | Не *кричи*! = Don't shout!
+молчать | be silent | verb | молчу, молчишь, молчит, молчать | Почему ты *молчишь*? = Why are you silent?
+кажется | it seems | adverb | кажется | *Кажется*, будет дождь. = It looks like rain.
+ведь | after all, you know | particle | ведь | Это *ведь* правда! = It's true, after all!
+согласиться | agree | verb | соглашусь, согласиться, согласился, согласилась | Она *согласилась*. = She agreed.
+отказаться | refuse | verb | откажусь, отказаться, отказался, отказалась | Он *отказался*. = He refused.
+
+@unit Решения
+выбрать | choose | verb | выберу, выберешь, выбрать, выбрал, выбрала, выбери | *Выбери* один. = Choose one.
+выбор | choice | noun · m | выбор, выбора | У нас нет *выбора*. = We have no choice.
+проверить | check | verb | проверю, проверишь, проверить, проверь, проверяет | *Проверь*, пожалуйста. = Check, please.
+сравнить | compare | verb | сравнить, сравни, сравним | Давай *сравним*. = Let's compare.
+потерять | lose | verb | потерял, потеряла, потерять | Я *потерял* ключи. = I've lost my keys.
+вспомнить | remember, recall | verb | вспомню, вспомнить, вспомнил, вспомнила | Я не могу *вспомнить*. = I can't remember.
+заметить | notice | verb | заметил, заметила, заметить | Ты *заметил*? = Did you notice?
+продолжать | continue | verb | продолжаю, продолжаем, продолжать, продолжай | *Продолжай*! = Keep going!
+отдельно | separately | adverb | отдельно | Мы платим *отдельно*. = We're paying separately.

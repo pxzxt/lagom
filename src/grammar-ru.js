@@ -90,4 +90,12 @@ export const NOTES_RU = [
   { id: 'ru-compare', at: 'лучше', tag: 'adjectives', title: 'Better, more: лучше, больше',
     rule: 'The most common comparatives are irregular: хорошо → лучше, плохо → хуже, много → больше, мало → меньше. “Than” is чем.',
     ex: [['Так *лучше*.', 'That’s better.'], ['Сегодня *хуже*, *чем* вчера.', 'Today is worse than yesterday.']] },
+  { id: 'ru-mne', at: 'хотеться', tag: 'useful', title: 'Мне холодно, мне хочется: feelings “to me”',
+    rule: 'Many feelings are said “to me”: the person goes in the dative (мне, тебе, ему, ей, нам) and the verb stays in a neutral form ending in -о or -ся.',
+    ex: [['*Мне* скучно.', 'I’m bored.'], ['*Мне* хочется спать.', 'I feel like sleeping.'], ['*Мне* повезло!', 'I was lucky!'], ['*Нам* было весело.', 'We had fun.']],
+    tip: 'Compare: Я устал (I am tired) but Мне грустно (to me it is sad).' },
+  { id: 'ru-imper', at: 'повторить', tag: 'verbs', title: 'Telling someone to do something',
+    rule: 'The command form usually ends in -и or -й. Add -те when you speak politely or to several people.',
+    ex: [['Повтор*и*!', 'Repeat! (to a friend)'], ['Повтор*ите*, пожалуйста.', 'Repeat, please. (polite)'], ['Не бо*йся*!', 'Don’t be afraid!']],
+    tip: 'With не, Russian usually uses the imperfective verb: Не кричи! Не ври!' },
 ];

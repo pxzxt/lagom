@@ -70,3 +70,90 @@
 – Какой вкусный торт! – говорит Олег. – Где ты его купил? = "What a tasty cake!" says Oleg. "Where did you buy it?"
 – В магазине рядом с домом, – говорит Иван. = "In the shop next to the house," says Ivan.
 Потом они слушают музыку и смеются до ночи. = Then they listen to music and laugh until night.
+
+@story svenska | Экзамен | 66 | How did the exam go? | Well | Badly | He didn't go
+Олег – студент. Он учится в университете в Петербурге. = Oleg is a student. He studies at a university in Petersburg.
+Каждый день у него три урока. = Every day he has three lessons.
+Сегодня у него экзамен. Олег очень волнуется. = Today he has an exam. Oleg is very worried.
+Утром он пьёт кофе и читает свои книги ещё раз. = In the morning he drinks coffee and reads his books once more.
+Учитель даёт ему вопрос. Олег думает минуту и отвечает. = The teacher gives him a question. Oleg thinks for a minute and answers.
+– Отлично! – говорит учитель. = "Excellent!" says the teacher.
+Вечером Олег звонит маме. – Мама, всё хорошо! Экзамен был лёгкий. = In the evening Oleg calls his mum. "Mum, everything's fine! The exam was easy."
+
+@story kall | Зима | 68 | What does Masha drink at home? | Hot tea | Cold juice | Coffee
+Зима. На улице очень холодно, и везде снег. = Winter. It's very cold outside, and there's snow everywhere.
+Маша надевает тёплую куртку, шапку и шарф. = Masha puts on a warm jacket, a hat and a scarf.
+Она идёт на остановку. Автобуса нет. = She goes to the bus stop. There's no bus.
+Она ждёт десять минут. Ей очень холодно. = She waits ten minutes. She's very cold.
+Наконец автобус приходит. В автобусе тепло, и Маша садится у окна. = Finally the bus comes. It's warm on the bus, and Masha sits by the window.
+Вечером дома она пьёт горячий чай. = In the evening at home she drinks hot tea.
+– Я не люблю зиму! – говорит она, но улыбается. = "I don't like winter!" she says, but she smiles.
+
+@story flytta | Новая квартира | 72 | Who carries the sofa? | Oleg | Sasha | Masha
+У Анны и Ивана новая квартира. = Anna and Ivan have a new flat.
+Квартира большая: три комнаты, кухня и ванная. = The flat is big: three rooms, a kitchen and a bathroom.
+Друзья помогают. Олег несёт диван, а Саша – стол и стулья. = Their friends help. Oleg carries the sofa, and Sasha the table and chairs.
+Маша держит картину. – Где будет картина? – спрашивает она. = Masha holds a painting. "Where will the painting go?" she asks.
+– На стене в комнате, – говорит Анна. = "On the wall in the living room," says Anna.
+Вечером все сидят на полу и едят бутерброды. = In the evening everyone sits on the floor and eats sandwiches.
+– Хорошая квартира! – говорит Олег. – Только очень тяжёлый диван. = "Nice flat!" says Oleg. "Only the sofa is very heavy."
+
+@story skogen | В лесу | 74 | Which animal runs into the forest? | A fox | A bear | A wolf
+В субботу Катя и её папа едут в лес. = On Saturday Katya and her dad go to the forest.
+В лесу тихо. Они видят птиц и зайца. = It's quiet in the forest. They see birds and a hare.
+Папа показывает ей большое старое дерево. = Dad shows her a big old tree.
+– Смотри, там лиса! – говорит папа. Лиса быстро бежит в лес. = "Look, there's a fox!" says Dad. The fox runs quickly into the forest.
+Потом они идут к озеру. На озере плавают утки. = Then they walk to the lake. Ducks are swimming on the lake.
+Катя и папа сидят на камне и пьют чай. = Katya and Dad sit on a stone and drink tea.
+
+@story jobb | Новый проект | 75 | What does the boss give Ivan? | A new project | A day off | A new computer
+Иван работает в большой компании в Москве. = Ivan works for a big company in Moscow.
+В понедельник он приходит в офис в девять. = On Monday he arrives at the office at nine.
+У него много работы: документы, клиенты, встречи. = He has a lot of work: documents, clients, meetings.
+В двенадцать у него встреча с начальником. = At twelve he has a meeting with his boss.
+– У нас новый проект, – говорит начальник. – Это трудная задача, но ты можешь. = "We have a new project," says the boss. "It's a hard task, but you can do it."
+Иван очень рад. Вечером он всё рассказывает жене. = Ivan is very glad. In the evening he tells his wife everything.
+
+@story midsommar | Лето у бабушки | 76 | What does Grandpa do in the evening? | Plays the guitar | Cooks dinner | Swims in the river
+Лето. Маша и её брат едут к бабушке на две недели. = Summer. Masha and her brother go to their grandma's for two weeks.
+Бабушка живёт около реки. У неё большой сад и корова. = Grandma lives near a river. She has a big garden and a cow.
+Каждый день дети плавают в реке и играют в саду. = Every day the children swim in the river and play in the garden.
+Вечером бабушка готовит ужин, а дедушка играет на гитаре. = In the evening Grandma cooks dinner, and Grandpa plays the guitar.
+Все поют и смеются до ночи. = Everyone sings and laughs until night.
+– Это ^лучшее{the best} лето! – говорит Маша. = "This is the best summer!" says Masha.
+
+@story mat | Борщ бабушки | 82 | What does Masha forget to buy? | Beetroot | Meat | Bread
+Маша хочет сделать борщ. Это рецепт её бабушки. = Masha wants to make borscht. It's her grandma's recipe.
+Она идёт в супермаркет за продуктами: мясо, картошка, капуста и морковь. = She goes to the supermarket for groceries: meat, potatoes, cabbage and carrots.
+В супермаркете большая очередь. Маша ждёт и платит картой. = There's a long queue in the supermarket. Masha waits and pays by card.
+Дома она варит мясо и овощи. = At home she boils the meat and cuts the vegetables.
+Вдруг она видит: ^свёклы{beetroot} нет! Она забыла ^свёклу{beetroot}. = Suddenly she sees: there's no beetroot! She forgot the beetroot.
+Маша звонит бабушке. – Ничего, – говорит бабушка. – Я сейчас приду. У меня есть ^свёкла{beetroot}. = Masha calls her grandma. "No problem," says Grandma. "I'll come now. I have beetroot."
+Вечером они едят борщ вместе. – Какой вкус! – говорит Маша. = In the evening they eat the borscht together. "What a taste!" says Masha.
+
+@story buss | Опоздал! | 88 | How does Ivan get to work? | By taxi | By metro | On foot
+Утром Иван просыпается в восемь. Он опаздывает! = In the morning Ivan wakes up at eight. He's late!
+Он быстро одевается и уходит без завтрака. = He gets dressed quickly and leaves without breakfast.
+На остановке он видит: автобус уже уходит. = At the bus stop he sees: the bus is already leaving.
+Иван бежит в метро, но метро не работает. = Ivan runs to the metro, but the metro isn't working.
+– Что делать? – думает он. Он едет на такси. = "What to do?" he thinks. He takes a taxi.
+Водитель едет быстро, и Иван успевает на работу. = The driver goes fast, and Ivan gets to work in time.
+– Мне повезло! – говорит он. = "I was lucky!" he tells his colleagues.
+
+@story intervju | Собеседование | 100 | Does Anna get the job? | Yes | No | She doesn't know yet
+Анна ищет новую работу. Завтра у неё собеседование. = Anna is looking for a new job. Tomorrow she has a job interview.
+Вечером она проверяет своё резюме и ложится спать рано. = In the evening she checks her CV and goes to bed early.
+Утром она надевает красивое платье. Она немного волнуется. = In the morning she puts on a nice dress. She's a little nervous.
+– Расскажите о себе, – говорит начальник. = "Tell me about yourself," says the boss.
+– Я пять лет работаю в банке. У меня большой опыт, – отвечает Анна. = "I've been working at a bank for five years. I have a lot of experience," Anna answers.
+– А какая будет зарплата? – спрашивает она. = "And what will the salary be?" she asks.
+Через два дня начальник звонит: – Вы нам ^подходите{suit}! = Two days later the boss calls: "You're right for us!"
+
+@story overraskning | Сюрприз для папы | 100 | What do the children give Dad? | A drawing and a cake | A book | A new phone
+У папы день рождения. Дети хотят сделать сюрприз. = It's Dad's birthday. The children want to make a surprise.
+Мама и дети готовят торт. Это секрет! = Mum and the children make a cake. It's a secret!
+Катя делает рисунок, а Саша пишет ^открытку{card}. = Katya makes a drawing, and Petya writes a card.
+Вечером приходят гости. Все прячутся в комнате. = In the evening the guests arrive. Everyone hides in the room.
+Папа открывает дверь. – С днём рождения! – кричат все. = Dad opens the door. "Happy birthday!" everyone shouts.
+Папа очень удивился. Он обнимает детей. = Dad was very surprised. He hugs the children.
+На торте пять свечей. Папа очень рад. = Candles are burning on the cake. Dad makes a wish.
