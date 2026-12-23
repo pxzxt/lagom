@@ -177,3 +177,16 @@ a { color: var(--falu); text-underline-offset: 3px; }
 @media (max-width: 600px) { .cyr-row { gap: 3px; } .cyr-key { height: 44px; font-size: 18px; border-radius: 7px; } }
 @media (max-height: 760px) and (min-width: 900px) { .cyr-key { height: 42px; } }
 @media (max-width: 600px) { .lang-chip { display: none; } }
+
+/* ---------- Cyrillic alphabet ---------- */
+.abc-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.abc-card { display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
+.abc-letter { font-family: var(--serif); font-size: 44px; font-weight: 600; line-height: 1; min-width: 74px; display: inline-flex; align-items: baseline; gap: 6px; }
+.abc-letter span { font-size: 30px; font-weight: 400; color: var(--ink-2); }
+.abc-letter.big { font-size: clamp(90px, 12vw, 130px); min-width: 0; }
+.end-slot { white-space: nowrap; }
+.end-blank { display: inline-block; min-width: 1.6em; border-bottom: 3px solid var(--saffron); color: var(--muted); }
+.end-right { color: var(--sage-deep); font-weight: 600; }
+.end-wrong { color: var(--wrong); font-weight: 600; }
+.end-choice { min-width: 140px; flex-direction: column; display: inline-flex; align-items: center; padding: 14px 22px; position: relative; }
+.end-choice .kbd { position: absolute; top: 8px; left: 10px; }

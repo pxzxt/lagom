@@ -1,8 +1,9 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content } from './engine.js';
+import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions } from './engine.js';
 import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
 import { grammarFor } from './grammar.js';
 import { L } from './lang.js';
+import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
 import { Sv, Icon, speak, useSwedishVoice, SpeakBtn } from './ui.jsx';
 
@@ -59,7 +60,7 @@ function GrammarNote({ note, onDone }) {
       <div class="paper" style="margin-top:26px;padding:22px 28px;display:flex;flex-direction:column;gap:14px">
         {note.ex.map(([sv, en]) => (
           <div style="display:flex;align-items:center;gap:14px">
-            <div style="flex:1"><p lang={L.code} class="sv" style="margin:0;font-size:25px;line-height:1.35" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><p style="margin:2px 0 0;font-size:15px;color:var(--muted)">{en}</p></div>
+            <div style="flex:1"><p lang={L.code} class="sv" style="margin:0;font-size:25px;line-height:1.35" dangerouslySetInnerHTML={{ __html: accText(sv).replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><p style="margin:2px 0 0;font-size:15px;color:var(--muted)">{en}</p></div>
             <SpeakBtn text={sv.replace(/\*/g, '').replace(/→/g, ',')} size={40} />
           </div>
         ))}
@@ -96,14 +97,58 @@ function Picture({ item, known, onAnswer, onNext }) {
         {options.map((id, i) => (
           <button class={'pic-choice' + (pick !== null && id === w.id ? ' right' : pick === id ? ' wrong' : '')} disabled={pick !== null} aria-label={`Picture ${i + 1}`} onClick={() => choose(id)}>
             <Kbd k={i + 1} /><Pic lemma={words[id].pic} />
-            {pick !== null && <span lang={L.code} class="sv" style="font-size:18px">{words[id].lemma}</span>}
+            {pick !== null && <span lang={L.code} class="sv" style="font-size:18px">{acc(words[id].lemma)}</span>}
           </button>
         ))}
       </div>
       <div style="min-height:60px;margin-top:18px">
-        {pick !== null && <p class="rise" role="status" style={`margin:0;font-size:17px;color:${pick === w.id ? 'var(--sage-deep)' : 'var(--wrong)'}`}><b lang={L.code}>{ex.answer}</b> — {w.en.split(';')[0]}. {pick === w.id ? '' : ex.en}</p>}
+        {pick !== null && <p class="rise" role="status" style={`margin:0;font-size:17px;color:${pick === w.id ? 'var(--sage-deep)' : 'var(--wrong)'}`}><b lang={L.code}>{acc(ex.answer)}</b> — {w.en.split(';')[0]}. {pick === w.id ? '' : ex.en}</p>}
       </div>
       {pick !== null && pick !== w.id && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
+    </div>
+  );
+}
+
+/* ---------- which ending fits? (Russian cases and verb forms, in context) ---------- */
+function Ending({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const data = useMemo(() => endingOptions(w.id, item.ex), [item]);
+  const [pick, setPick] = useState(null);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const { options, stem, target } = data || { options: [], stem: '', target: '' };
+  useEffect(() => { if (!data) onNext(); }, []);
+  const end = (f) => f.slice(stem.length) || '—';
+  const choose = (f) => {
+    if (pick !== null) return;
+    setPick(f);
+    onAnswer(f === target ? 'right' : 'wrong', false);
+    if (f === target) timer.current = setTimeout(onNext, 900);
+  };
+  useChoiceKeys(options.length, (i) => choose(options[i]), pick === null && !!data);
+  if (!data) return null;
+  const cap = (t) => (ex.segs.find((x) => x.target)?.t[0] === ex.segs.find((x) => x.target)?.t[0].toUpperCase() ? t[0].toUpperCase() + t.slice(1) : t);
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:6vh">
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Which ending fits?</p>
+      <p style="margin:10px 0 0;font-size:18px;color:var(--muted)">{ex.en}</p>
+      <p lang={L.code} class="sv" style="margin:16px 0 0;font-size:clamp(32px,4.2vw,46px);line-height:1.3;max-width:1000px">
+        {ex.segs.map((x) => x.target
+          ? <span class="end-slot">{cap(stem)}<span class={pick === null ? 'end-blank' : pick === target ? 'end-right' : 'end-wrong'}>{pick === null ? '…' : end(target)}</span></span>
+          : x.kind === 'word' ? <Sv segs={[x]} known={known} /> : x.t)}
+      </p>
+      <div style="margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        {options.map((f, i) => (
+          <button class={'choice end-choice' + (pick !== null && f === target ? ' right' : pick === f ? ' wrong' : '')} disabled={pick !== null} onClick={() => choose(f)}>
+            <Kbd k={i + 1} /><span lang={L.code} style="font-family:var(--serif);font-size:30px">-{end(f)}</span><span lang={L.code} style="display:block;font-size:14px;color:var(--muted)">{acc(f)}</span>
+          </button>
+        ))}
+      </div>
+      <div style="min-height:60px;margin-top:18px">
+        {pick !== null && <p class="rise" role="status" style={`margin:0;font-size:17px;color:${pick === target ? 'var(--sage-deep)' : 'var(--wrong)'}`}>{pick === target ? `${L.right}.` : <>It's <b lang={L.code}>{acc(target)}</b> here. The ending shows the word's job in the sentence.</>}</p>}
+      </div>
+      {pick !== null && pick !== target && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
 }
@@ -140,7 +185,7 @@ function Translate({ item, known, onAnswer, onNext }) {
         {res && (
           <div class="rise" role="status">
             <div style="display:flex;align-items:center;justify-content:center;gap:14px">
-              <p lang={L.code} class="sv" style="margin:0;font-size:30px;line-height:1.35">{(() => { let k = -1; return ex.segs.map((x) => { if (x.kind !== 'word') return x.t; k++; return <span style={res.marks[k] ? null : 'background:var(--wrong-soft);color:var(--wrong);border-radius:6px;padding:0 6px'}>{x.t}</span>; }); })()}</p>
+              <p lang={L.code} class="sv" style="margin:0;font-size:30px;line-height:1.35">{(() => { let k = -1; return ex.segs.map((x) => { if (x.kind !== 'word') return x.t; k++; return <span style={res.marks[k] ? null : 'background:var(--wrong-soft);color:var(--wrong);border-radius:6px;padding:0 6px'}>{acc(x.t)}</span>; }); })()}</p>
               <SpeakBtn text={said} size={44} />
             </div>
             <p style="margin:8px 0 0;font-size:16px;color:var(--muted)">{res.r === 'right' ? `${L.perfect}. Writing whole sentences is what makes words usable.` : res.r === 'close' ? (res.order ? 'All the words are right — check the word order.' : 'Nearly — the marked words need another look.') : 'Here is the sentence. The marked words are the ones to look at.'}</p>
@@ -183,7 +228,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
         </div>
         {pick === null ? (
           <div class="rise" style="margin-top:28px">
-            <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang={L.code} class="sv" style="font-size:22px">{target}</span> means here?</h1>
+            <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> means here?</h1>
             <div style="display:flex;flex-direction:column;gap:10px;max-width:480px">
               {options.map((o, i) => <button class="choice" onClick={() => setPick(o)}><Kbd k={i + 1} />{o}</button>)}
             </div>
@@ -208,14 +253,14 @@ function Intro({ item, known, onDone, autoSpeak }) {
         {hasPicture(w.pic) && (
           <figure class="pic-card" style="margin:0">
             <Pic lemma={w.pic} style="height:clamp(150px,22vh,220px)" />
-            {pick !== null && <figcaption lang={L.code} class="sv rise" style="text-align:center;font-size:24px;font-weight:600;margin-top:6px">{(() => { const art = L.code === 'ru' ? '' : (w.kind.match(/· (\S+)/) || [])[1]; return art ? (art.endsWith("'") ? art + w.lemma : `${art} ${w.lemma}`) : w.lemma; })()}</figcaption>}
+            {pick !== null && <figcaption lang={L.code} class="sv rise" style="text-align:center;font-size:24px;font-weight:600;margin-top:6px">{(() => { const art = L.code === 'ru' ? '' : (w.kind.match(/· (\S+)/) || [])[1]; return art ? (art.endsWith("'") ? art + w.lemma : `${art} ${w.lemma}`) : acc(w.lemma); })()}</figcaption>}
           </figure>
         )}
         {pick !== null && (
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{w.lemma}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
-            {w.forms.length > 1 && <p lang={L.code} class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.join(' · ')}</p>}
+            {w.forms.length > 1 && <p lang={L.code} class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.map(acc).join(' · ')}</p>}
           </div>
         )}
         <button class="btn btn-primary" style="margin-top:auto" disabled={pick === null} onClick={() => { keepKeyboard(); onDone(); }}>{item.last ? 'Now write them' : 'Next'} {Icon.arrow}</button>
@@ -247,7 +292,7 @@ function Meaning({ item, known, onAnswer, onNext }) {
         <p lang={L.code} class="sv" style="margin:0;font-size:clamp(34px,4.4vw,48px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
         <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
       </div>
-      <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang={L.code} class="sv" style="font-size:22px">{target}</span> mean here?</h1>
+      <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> mean here?</h1>
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:640px">
         {options.map((o, i) => (
           <button class={'choice' + (pick !== null && o === right ? ' right' : pick === o ? ' wrong' : '')} disabled={pick !== null} onClick={() => choose(o)}><Kbd k={i + 1} />{o}</button>
@@ -287,11 +332,11 @@ function Order({ item, known, onAnswer, onNext }) {
       <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Put the words in order</p>
       <h1 style="margin:10px 0 0;font-size:22px;font-weight:500;color:var(--ink-2)">{ex.en}</h1>
       <div lang={L.code} aria-label="Your sentence" style={`margin-top:28px;min-height:76px;width:100%;max-width:820px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;padding:12px;border-bottom:2px solid ${res === 'right' ? 'var(--sage)' : res === 'wrong' ? 'var(--falu)' : 'var(--line)'}`}>
-        {placed.map((t) => <button class="tile" disabled={!!res} onClick={() => setPlaced(placed.filter((p) => p !== t))}>{t.x}</button>)}
+        {placed.map((t) => <button class="tile" disabled={!!res} onClick={() => setPlaced(placed.filter((p) => p !== t))}>{acc(t.x)}</button>)}
       </div>
       {!res && (
         <div lang={L.code} style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:820px">
-          {left.map((t) => <button class="tile tile-free" onClick={() => setPlaced([...placed, t])}>{t.x}</button>)}
+          {left.map((t) => <button class="tile tile-free" onClick={() => setPlaced([...placed, t])}>{acc(t.x)}</button>)}
         </div>
       )}
       <div style="min-height:110px;margin-top:20px">
@@ -365,8 +410,8 @@ function Write({ item, known, onAnswer, onNext }) {
       <div style="min-height:90px;margin-top:24px;max-width:640px">
         {res && <div class="rise" style="margin-bottom:12px;display:flex;justify-content:center"><SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" /></div>}
         {res === 'right' && <p class="rise" role="status" style="margin:0;font-size:18px;color:var(--sage-deep)"><strong lang={L.code}>{L.right}.</strong></p>}
-        {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang={L.code} class="sv" style="font-size:22px">{ex.answer}</strong>. Counted, but it comes back sooner.</p>}
-        {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:22px">{ex.answer}</strong> — {w.en.split(';')[0]}. {item.retry ? '' : 'Another try in a minute.'}</p>}
+        {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang={L.code} class="sv" style="font-size:22px">{acc(ex.answer)}</strong>. Counted, but it comes back sooner.</p>}
+        {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:22px">{acc(ex.answer)}</strong> — {w.en.split(';')[0]}. {item.retry ? '' : 'Another try in a minute.'}</p>}
       </div>
       <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
         {!res && <button type="button" class="btn btn-ghost" style="flex:1" onClick={() => { setRes('wrong'); setShakeN((n) => n + 1); onAnswer('wrong', hint); }}>I don't know</button>}
@@ -430,7 +475,7 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
     <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:32px 48px;margin-top:36px">
  <article lang={L.code} style="flex:1 1 480px;min-width:0">
         {sceneSvg(story.id) && <div class="scene" dangerouslySetInnerHTML={{ __html: sceneSvg(story.id) }} />}
-        <h1 class="sv" style="margin:0;font-weight:600;font-size:40px;letter-spacing:-0.01em">{story.title}</h1>
+        <h1 class="sv" style="margin:0;font-weight:600;font-size:40px;letter-spacing:-0.01em">{accText(story.title)}</h1>
         <p lang="en" style="margin:6px 0 0;font-size:14px;color:var(--muted)">{story.wordCount} words · you know {knownCount} of them · tap any word to see it</p>
         <div style="margin-top:24px;max-width:34em">
           {story.paras.map((p, i) => (
@@ -615,6 +660,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />
           : item.type === 'picture' ? <Picture key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'translate' ? <Translate key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+          : item.type === 'ending' ? <Ending key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'order' ? <Order key={i} item={item} known={known} onAnswer={answer} onNext={next} />

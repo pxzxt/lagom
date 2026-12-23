@@ -19,6 +19,18 @@ const NAMES_BY = {
 };
 const NAMES = new Set(NAMES_BY[lang]);
 const freqFile = path.join(here, '..', 'data', `${lang}_50k.txt`);
+// Russian: stressed vowel of every form (OpenRussian dictionary, CC BY-SA 4.0) + our own overrides
+const stressMap = new Map();
+if (lang === 'ru') {
+  const zlib = await import('node:zlib');
+  const raw = zlib.gunzipSync(fs.readFileSync(path.join(here, '..', 'data', 'ru_stress.tsv.gz'))).toString('utf8');
+  for (const line of raw.split('\n')) { const t = line.indexOf('\t'); if (t > 0) stressMap.set(line.slice(0, t), Number(line.slice(t + 1))); }
+  const ov = path.join(dir, 'stress.txt');
+  if (fs.existsSync(ov)) for (const line of fs.readFileSync(ov, 'utf8').split('\n')) {
+    const m = line.match(/^\s*([^#=\s]+)\s*=\s*(\S+)/); if (!m) continue;
+    const i = m[2].indexOf("'"); if (i > 0) stressMap.set(m[1].toLowerCase(), i - 1);
+  }
+}
 const OUT = path.join(here, '..', 'src', lang === 'sv' ? 'content.json' : `content-${lang}.json`);
 // pictures: Swedish words name the drawings; other languages find them through the English meaning
 const PICS = new Set(PICTURE_WORDS);
@@ -128,6 +140,20 @@ for (const s of stories) {
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, freqTotal };
+if (lang === 'ru') {
+  // which vowel is stressed in each form shown to the learner (one-vowel words and ё need no mark)
+  const VOW = /[аеёиоуыэюя]/g;
+  const stress = {}, missing = new Set();
+  const note = (t) => {
+    const f = t.toLowerCase();
+    if (stress[f] !== undefined || f.includes('ё') || (f.match(VOW) || []).length < 2) return;
+    if (stressMap.has(f)) stress[f] = stressMap.get(f); else missing.add(f);
+  };
+  for (const w of out.words) { note(w.lemma); w.forms.forEach(note); w.ex.forEach((e) => e.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
+  for (const st of out.stories) st.paras.forEach((p) => p.segs.forEach((x) => x.kind === 'word' && note(x.t)));
+  out.stress = stress;
+  if (missing.size) console.log(`stress missing for ${missing.size} forms: ${[...missing].join(' ')}`);
+}
 fs.writeFileSync(OUT, JSON.stringify(out));
 const cover = words.reduce((a, w) => a + w.count, 0) / freqTotal;
 console.log(`OK [${lang}]: ${words.length} words, ${units.length} units, ${stories.length} stories. All known = ${(cover * 100).toFixed(1)} % of everyday words.`);

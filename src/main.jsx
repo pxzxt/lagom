@@ -16,7 +16,10 @@ registerSW({
 import { buildRound, buildPractice, buildCheck, nextStory, loadContent } from './engine.js';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
+import { Alphabet } from './alphabet.jsx';
+import { ALPHABET } from './alphabet-ru.js';
 import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
+import { setStressShown } from './accent.js';
 import { Session, Story } from './session.jsx';
 import { GlossLayer, Icon, setVoiceName, prefetchAudio } from './ui.jsx';
 
@@ -28,9 +31,10 @@ function App() {
   const ref = useRef(null);
   const voice = true; // the built-in voice is always there
   const [round, setRound] = useState(0);
+  const [abc, setAbc] = useState(null); // Russian alphabet part being learnt
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStateRaw(s); }); }, []);
+  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setStateRaw(s); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;
@@ -44,6 +48,14 @@ function App() {
     open(buildRound(s2, { voice, extra: 10 }));
   };
   const check = (units, size) => open(buildCheck(ref.current, units, size));
+  if (abc !== null) {
+    return <Alphabet key={abc} part={abc} onExit={() => setAbc(null)} onDone={(part, more) => {
+      setState((s) => ({ ...s, alphabet: [...new Set([...(s.alphabet || []), ALPHABET[part].id])] }));
+      if (more && part + 1 < ALPHABET.length) setAbc(part + 1);
+      else { setAbc(null); if (more) open(buildRound(ref.current, { voice })); }
+    }} />;
+  }
+  const alphabet = L.code === 'ru' && !state.alphabetSkipped ? { open: (p) => setAbc(p), skip: () => setState((s) => ({ ...s, alphabetSkipped: true })) } : null;
   if (session) {
     return <><Session key={round} state={state} setState={setState} session={session} pickStory={() => nextStory(ref.current)}
       onExit={() => { const wasCheck = session.mode === 'check'; setSession(null); setRoute(wasCheck ? 'path' : 'today'); }}
@@ -64,7 +76,7 @@ function App() {
   return (
     <div class="shell">
       <Rail route={route} go={setRoute} />
-      {route === 'today' && <Today state={state} go={setRoute} start={() => open(buildRound(state, { voice }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'today' && <Today state={state} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
       {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
       {route === 'stories' && <Stories state={state} read={setReading} />}

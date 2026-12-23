@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { L } from './lang.js';
+import { acc } from './accent.js';
 import { audioTexts, audioUrl } from './audiolist.js';
+import { alphabetTexts } from './alphabet-ru.js';
 import { notes } from './grammar.js';
 import { words, content } from './engine.js';
 import { audioKey } from './audiokey.js';
@@ -37,7 +39,7 @@ export function GlossLayer() {
   const top = pop.y > 140 ? pop.y - 12 : pop.y + pop.h + 12;
   return (
     <div style={{ position: 'fixed', zIndex: 20, left: `${Math.round(left)}px`, top: `${Math.round(top)}px`, transform: pop.y > 140 ? 'translate(-50%, -100%)' : 'translateX(-50%)', pointerEvents: 'none' }}>
-      <div class="gloss-pop" role="status"><b lang={L.code}>{pop.lemma}</b>{pop.en}</div>
+      <div class="gloss-pop" role="status"><b lang={L.code}>{acc(pop.lemma)}</b>{pop.en}</div>
     </div>
   );
 }
@@ -61,11 +63,11 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
     else if (!isKnown && !s.target) cls += ' w-dim';
     const lemma = s.w !== undefined ? words[s.w].lemma : s.t;
     const en = s.gloss || (s.w !== undefined ? words[s.w].en : '');
-    if (!tappable || s.name || !en) return <span key={i} class={cls} style={inkTargets && s.target ? { animationDelay: `${300 + (inkTargets.delay || 0)}ms` } : null}>{s.t}</span>;
+    if (!tappable || s.name || !en) return <span key={i} class={cls} style={inkTargets && s.target ? { animationDelay: `${300 + (inkTargets.delay || 0)}ms` } : null}>{acc(s.t)}</span>;
     return (
       <span key={i} class={cls + ' w-tap'} role="button" tabIndex={0} aria-label={`${s.t}: ${en}`}
         onClick={(e) => showGloss(e.currentTarget, lemma, en)}
-        onKeyDown={(e) => { if (e.key === 'Enter') showGloss(e.currentTarget, lemma, en); }}>{s.t}</span>
+        onKeyDown={(e) => { if (e.key === 'Enter') showGloss(e.currentTarget, lemma, en); }}>{acc(s.t)}</span>
     );
   });
 }
@@ -201,7 +203,7 @@ export function useAudioProgress() {
 }
 export async function prefetchAudio() {
   if (typeof caches === 'undefined' || audioProgress.running) return;
-  const list = audioTexts(content, notes());
+  const list = audioTexts(content, notes(), L.code === 'ru' ? alphabetTexts() : []);
   const flag = `lagom-audio-${L.code}`;
   audioProgress = { done: 0, total: list.length, running: true };
   try { if (Number(localStorage.getItem(flag)) === list.length) { audioProgress = { done: list.length, total: list.length, running: false }; return; } } catch (e) {}

@@ -1,6 +1,7 @@
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
 import { hasPicture } from './pictures.js';
 import { wordsOf, strip, noMarks } from './tokens.js';
+import { L } from './lang.js';
 
 export { Rating };
 // content of the language being learnt, loaded once at start-up
@@ -166,6 +167,8 @@ function reviewType(state, id) {
   const m = c.reps % 3;
   const pic = hasPicture(words[id].pic);
   if (m === 1) return pic && c.reps % 2 ? 'picture' : 'meaning';
+  // Russian: every other written review becomes "pick the right ending" (cases, persons, past forms)
+  if (m === 0 && L.code === 'ru' && c.reps % 2 === 0 && endingExample(id) >= 0) return 'ending';
   if (m === 2 && orderable(id)) return 'order';
   // well-known words: write the whole sentence from the English (production)
   if (m === 0 && c.stability >= 6 && translatable(state, id)) return 'translate';
@@ -180,6 +183,29 @@ export function translatable(state, id, exi = 0) {
 }
 
 export const hasPic = (id) => hasPicture(words[id].pic);
+
+// "Which ending fits?": the right form + 2 other forms of the same word sharing its stem
+const prefixLen = (a, b) => { let i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++; return i; };
+export function endingOptions(id, exi = 0) {
+  const w = words[id];
+  const ex = w.ex[exi] || w.ex[0];
+  const target = ex.answer;
+  if (!target || /[\s']/.test(target)) return null;
+  const others = [...new Set(w.forms)].filter((f) => f !== target && !/[\s',]/.test(f) && prefixLen(f, target) >= 3)
+    .sort((a, b) => prefixLen(b, target) - prefixLen(a, target) || Math.abs(a.length - target.length) - Math.abs(b.length - target.length));
+  if (others.length < 2) return null;
+  const opts = [target, others[0], others[1]];
+  const stem = opts.reduce((p, f) => p.slice(0, prefixLen(p, f)), target);
+  return { options: shuffle(opts), stem, target };
+}
+
+// prefer the example where the word is not in its dictionary form (that's where endings matter)
+export function endingExample(id) {
+  const w = words[id];
+  let best = -1;
+  w.ex.forEach((e, i) => { if (endingOptions(id, i) && (best < 0 || (e.answer !== w.lemma && w.ex[best].answer === w.lemma))) best = i; });
+  return best;
+}
 
 // pictures to choose from: the right one + 3 other pictured words
 export function pictureOptions(id) {
@@ -210,7 +236,7 @@ export function buildRound(state, { extra = 0, voice = false } = {}) {
   const cap = allDue.length > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW;
   const want = extra || Math.min(cap, newLeftToday(state));
   const fresh = nextNewWords(state, want);
-  const reviews = shuffle(due).map((id) => { const type = reviewType(state, id); return { type, w: id, ex: type === 'translate' ? 0 : pickExample(id) }; });
+  const reviews = shuffle(due).map((id) => { const type = reviewType(state, id); return { type, w: id, ex: type === 'translate' ? 0 : type === 'ending' ? endingExample(id) : pickExample(id) }; });
   const items = [];
   let r = 0;
   fresh.forEach((id) => {

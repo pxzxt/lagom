@@ -16,3 +16,9 @@ Learn to read and write Swedish from English, offline on iPad. 947 words (the A1
 Word ids are their position in `content/words.txt`: only ever add words at the end, never reorder or delete, or saved progress points at the wrong words.
 
 Content lives in `content/words.txt` and `content/stories.txt`; `npm run build` checks every sentence and builds the app.
+
+## Credits
+
+- Russian stress marks: OpenRussian dictionary by Badestrand (CC BY-SA 4.0), https://github.com/Badestrand/russian-dictionary — compiled into `data/ru_stress.tsv.gz` by `tools/make-ru-stress.py`.
+- Word frequencies: FrequencyWords by Hermit Dave (CC BY-SA 4.0).
+- Voices: Piper (sv_SE-nst, ru_RU-irina, fr_FR-siwis).

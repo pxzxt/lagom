@@ -3,6 +3,7 @@ import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelIn
 import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
+import { acc, accText, setStressShown } from './accent.js';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
@@ -32,7 +33,7 @@ function Legend() {
   );
 }
 
-export function Today({ state, start, startExtra, practise, go }) {
+export function Today({ state, start, startExtra, practise, go, alphabet }) {
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const due = dueWords(state).length;
   const remaining = nextNewWords(state, 99999).length;
@@ -53,6 +54,7 @@ export function Today({ state, start, startExtra, practise, go }) {
 
   return (
     <main class="page" style="display:flex;flex-wrap:wrap;gap:32px 40px">
+      {alphabet && <AlphabetCard state={state} {...alphabet} />}
       <div style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
         <h1 lang={L.code} style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
         <p style="margin:10px 0 0;font-size:18px;color:var(--muted);line-height:1.45;max-width:46ch">
@@ -60,7 +62,7 @@ export function Today({ state, start, startExtra, practise, go }) {
             : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday {L.name}.</>}
         </p>
         <figure class="paper" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
-          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{preview.title}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
+          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{accText(preview.title)}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
           <div lang={L.code} class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
@@ -120,7 +122,7 @@ export function Stories({ state, read }) {
           return (
             <li>
               <button class="paper" disabled={!isOpen} onClick={() => read(s)} style={`width:100%;text-align:left;border:0;padding:24px 26px;opacity:${isOpen ? 1 : 0.7};transition:transform 160ms var(--ease-out)`}>
-                <span lang={L.code} class="sv" style="display:block;font-size:26px;font-weight:600">{s.title}</span>
+                <span lang={L.code} class="sv" style="display:block;font-size:26px;font-weight:600">{accText(s.title)}</span>
                 <span class="num" style="display:block;margin-top:6px;font-size:14px;color:var(--muted)">{s.wordCount} words · you know {Math.round((k / ws.length) * 100)} %</span>
                 <span style={`display:block;margin-top:14px;font-size:15px;font-weight:600;color:${isOpen ? 'var(--falu)' : 'var(--muted)'}`}>{isOpen ? (state.storiesRead.includes(s.id) ? 'Read again' : 'Read it now') : `Opens after unit ${s.after}: ${content.units[s.after - 1].title}`}</span>
               </button>
@@ -176,7 +178,7 @@ export function Words({ state, setState, practise, go }) {
         <div class="paper" style="margin-top:16px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;max-height:62vh;overflow:auto" lang={L.code}>
           {words.map((x, i) => (filter !== 'all' && st[i] !== filter) || (q && !x.lemma.includes(q.toLowerCase()) && !x.en.toLowerCase().includes(q.toLowerCase())) ? null : (
             <button onClick={() => setSel(x.id)} aria-label={`${x.lemma}: ${STRENGTH[st[i]].label}`}
-              style={`border:0;background:${sel === x.id ? 'var(--ink)' : 'transparent'};color:${sel === x.id ? 'var(--paper)' : st[i] === 'unseen' ? '#9DA39C' : 'var(--ink)'};font-family:var(--serif);font-size:19px;padding:2px 4px;border-radius:6px;box-shadow:${st[i] === 'unseen' ? 'none' : `inset 0 -3px 0 ${STRENGTH[st[i]].c}`}`}>{x.lemma}</button>
+              style={`border:0;background:${sel === x.id ? 'var(--ink)' : 'transparent'};color:${sel === x.id ? 'var(--paper)' : st[i] === 'unseen' ? '#9DA39C' : 'var(--ink)'};font-family:var(--serif);font-size:19px;padding:2px 4px;border-radius:6px;box-shadow:${st[i] === 'unseen' ? 'none' : `inset 0 -3px 0 ${STRENGTH[st[i]].c}`}`}>{acc(x.lemma)}</button>
           ))}
         </div>
         <ul style="list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--ink-2)">
@@ -189,7 +191,7 @@ export function Words({ state, setState, practise, go }) {
       <aside style="flex:0 1 300px;min-width:260px;display:flex;flex-direction:column">
         {w ? (
           <div class="rise" style="background:var(--paper);border-radius:16px;padding:22px 24px;margin-bottom:28px">
-            <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{w.lemma}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
+            <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:4px 0 0;font-size:16px;line-height:1.45">{w.en}</p>
             <p lang={L.code} class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
             <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">{card ? `Next review ${when(card.due)} · reviewed ${card.reps} time${card.reps === 1 ? '' : 's'}` : state.introduced.includes(w.id) ? 'Met, not written yet' : 'Coming in a later session'}</p>
@@ -226,6 +228,11 @@ export function Words({ state, setState, practise, go }) {
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
           <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
+        {L.code === 'ru' && (
+          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show stress marks <span lang="ru" style="font-family:var(--serif)">(молоко́)</span></span>
+            <input type="checkbox" checked={state.settings.stress !== false} onChange={(e) => { const v = e.currentTarget.checked; setStressShown(v); setState((s) => ({ ...s, settings: { ...s.settings, stress: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+          </label>
+        )}
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
           <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
@@ -330,8 +337,8 @@ export function Path({ state, setState, learnUnit, check }) {
                         <li class="unit-row">
                           <span class="unit-pic" aria-hidden="true" dangerouslySetInnerHTML={{ __html: pic ? pictureSvg(pic) : '' }} />
                           <span style="flex:1;min-width:0">
-                            <span lang={L.code} class="sv" style="display:block;font-size:20px;font-weight:600">{unit.title}{isFocus && <span class="tag-next">next</span>}</span>
-                            <span lang={L.code} style="display:block;margin-top:2px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{unit.words.slice(0, 7).map((id) => words[id].lemma).join(' · ')}</span>
+                            <span lang={L.code} class="sv" style="display:block;font-size:20px;font-weight:600">{accText(unit.title)}{isFocus && <span class="tag-next">next</span>}</span>
+                            <span lang={L.code} style="display:block;margin-top:2px;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{unit.words.slice(0, 7).map((id) => acc(words[id].lemma)).join(' · ')}</span>
                           </span>
                           <span class="num" style="font-size:14px;color:var(--muted);min-width:52px;text-align:right">{p.known}/{p.total}</span>
                           {full ? <span style="color:var(--sage-deep);display:flex;align-items:center;gap:6px;font-size:14px;min-width:150px;justify-content:flex-end">{Icon.check}Known</span> : (
@@ -382,7 +389,7 @@ function Grammar({ state }) {
             {open === n.id && (
               <span class="rise" style="display:block;margin-top:10px;text-align:left">
                 <span style="display:block;font-size:15px;line-height:1.5;color:var(--ink-2)">{n.rule}</span>
-                {n.ex.map(([sv, en]) => <span style="display:block;margin-top:8px"><span lang={L.code} class="sv" style="display:block;font-size:20px" dangerouslySetInnerHTML={{ __html: sv.replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><span style="font-size:13px;color:var(--muted)">{en}</span></span>)}
+                {n.ex.map(([sv, en]) => <span style="display:block;margin-top:8px"><span lang={L.code} class="sv" style="display:block;font-size:20px" dangerouslySetInnerHTML={{ __html: accText(sv).replace(/\*(.+?)\*/g, '<b class="g-hi">$1</b>') }} /><span style="font-size:13px;color:var(--muted)">{en}</span></span>)}
               </span>
             )}
           </button>
@@ -437,5 +444,27 @@ function AudioStatus() {
         : p.running ? <>Saving the voice for offline use… {p.done} of {p.total}</>
         : <>{p.done} of {p.total} sentences saved offline. <button class="link-btn" style="font-size:13px;padding:0" onClick={() => prefetchAudio()}>Finish now</button></>}
     </p>
+  );
+}
+
+/* Russian: learn to read Cyrillic first (can be skipped by those who already read it) */
+import { ALPHABET } from './alphabet-ru.js';
+export function AlphabetCard({ state, open, skip }) {
+  const done = state.alphabet || [];
+  const next = ALPHABET.findIndex((g) => !done.includes(g.id));
+  if (next < 0) return null;
+  return (
+    <section class="paper rise" style="flex:1 1 100%;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px">
+      <span lang="ru" aria-hidden="true" style="font-family:var(--serif);font-size:54px;font-weight:600;line-height:1;letter-spacing:.04em">Аа Бб Жж</span>
+      <span style="flex:1 1 320px">
+        <span style="display:block;font-size:13px;font-weight:600;color:var(--saffron-ink);text-transform:uppercase;letter-spacing:.05em">Start here · part {next + 1} of {ALPHABET.length}</span>
+        <span style="display:block;margin-top:6px;font-size:21px;font-weight:600">Learn to read Cyrillic first</span>
+        <span style="display:block;margin-top:4px;font-size:15px;line-height:1.5;color:var(--muted)">Five short parts, about 30 minutes in all: {ALPHABET[next].title.toLowerCase()} next. Every word after that becomes readable.</span>
+      </span>
+      <span style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+        <button class="btn btn-primary" style="min-width:240px" onClick={() => open(next)}>{next ? `Continue · part ${next + 1}` : 'Start the alphabet'} {Icon.arrow}</button>
+        <button class="link-btn" style="font-size:14px" onClick={skip}>I can already read Cyrillic</button>
+      </span>
+    </section>
   );
 }
