@@ -33,3 +33,40 @@
 Маша сидит около реки и читает книгу. Собака смотрит на птиц. = Masha sits by the river and reads a book. The dog watches the birds.
 Потом идёт дождь. – Пойдём домой! – говорит Маша. = Then it starts raining. "Let's go home!" says Masha.
 Дома тепло. Маша пьёт чай, а собака спит. = It's warm at home. Masha drinks tea, and the dog sleeps.
+
+@story halsa | Ивану плохо | 38 | Where does Masha go? | To the pharmacy | To work | To the cinema
+Утро. Ивану плохо. У него болит голова, и ему холодно. = Morning. Ivan feels bad. He has a headache, and he's cold.
+– Ты болеешь? – спрашивает Маша. – Да, мне очень плохо. = "Are you ill?" asks Masha. "Yes, I feel very bad."
+– Тебе нельзя идти на работу. Я пойду в аптеку. = "You can't go to work. I'll go to the pharmacy."
+Через час Маша приходит домой. Она делает чай с сахаром. = An hour later Masha comes home. She makes tea with sugar.
+Иван пьёт чай и спит весь день. = Ivan drinks the tea and sleeps all day.
+Вечером ему уже лучше. – Спасибо за помощь! – говорит он. = In the evening he already feels better. "Thanks for your help!" he says.
+
+@story parken | В парке с другом | 47 | Who runs towards them? | A dog | A child | A cat
+Сегодня суббота. Погода хорошая, и Саша идёт в парк с другом Олегом. = It's Saturday. The weather is nice, and Sasha goes to the park with his friend Oleg.
+Они сидят рядом с рекой и едят мороженое. = They sit by the river and eat ice cream.
+– Что ты обычно делаешь в выходные? – спрашивает Олег. = "What do you usually do at the weekend?" asks Oleg.
+– Обычно я дома, но сегодня я решил пойти в парк. = "Usually I'm at home, but today I decided to go to the park."
+Вдруг они видят собаку. Она бежит прямо к ним. = Suddenly they see a dog. It runs straight towards them.
+– Это моя собака! Простите! – говорит девушка. = "That's my dog! Sorry!" says a girl.
+Собака очень большая, но она хорошая. Девушку зовут Катя. = The dog is very big, but it's friendly. The girl's name is Katya.
+Теперь они сидят в парке вместе. = Now they sit in the park together.
+
+@story nycklar | Где ключи? | 48 | Where were the keys? | In the door | In the bag | Under the table
+Утро понедельника. Олег опять не может найти ключи. = Monday morning. Oleg can't find his keys again.
+– Где мои ключи? – спрашивает он. = "Where are my keys?" he asks.
+Он ищет на столе, под столом, на диване и на кухне. = He looks on the table, under the table, on the sofa and in the kitchen.
+– Может быть, в куртке? – говорит его жена Катя. = "Maybe in your jacket?" says his wife Katya.
+Олег смотрит в куртке. Нет. В сумке? Тоже нет. = Oleg looks in his jacket. No. In the bag? No again.
+Уже поздно, и Олег должен идти на работу. = It's already late, and Oleg has to go to work.
+Вдруг Катя смеётся. – Смотри! Ключи в двери! = Suddenly Katya laughs. "Look! The keys are in the door!"
+Олег тоже смеётся. – Спасибо! Что бы я делал без тебя? = Oleg laughs too. "Thanks! What would I do without you?"
+
+@story middag | Ужин у Анны | 48 | What did Ivan bring? | A cake | Wine | Flowers
+В пятницу вечером у Анны праздник. Её друзья приходят к ней на ужин. = On Friday evening Anna has a party. Her friends come to her place for dinner.
+Анна сделала курицу с рисом и овощи. = Anna has made chicken with rice and vegetables.
+Иван купил торт, а Маша – вино. = Ivan bought a cake, and Masha bought wine.
+Все сидят за столом. Всё очень вкусно. = Everyone sits at the table. Everything is very tasty.
+– Какой вкусный торт! – говорит Олег. – Где ты его купил? = "What a tasty cake!" says Oleg. "Where did you buy it?"
+– В магазине рядом с домом, – говорит Иван. = "In the shop next to the house," says Ivan.
+Потом они слушают музыку и смеются до ночи. = Then they listen to music and laugh until night.
