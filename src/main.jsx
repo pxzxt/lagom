@@ -17,7 +17,8 @@ import { buildRound, buildPractice, buildCheck, nextStory, loadContent } from '.
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
-import { ALPHABET } from './alphabet-ru.js';
+import { ALPHABET, learnedLetters } from './alphabet-ru.js';
+import { setLearned } from './translit.js';
 import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
 import { setStressShown } from './accent.js';
 import { Session, Story } from './session.jsx';
@@ -48,10 +49,11 @@ function App() {
     open(buildRound(s2, { voice, extra: 10 }));
   };
   const check = (units, size) => open(buildCheck(ref.current, units, size));
+  setLearned(L.code === 'ru' ? learnedLetters(state) : null);
   if (abc !== null) {
     return <Alphabet key={abc} part={abc} onExit={() => setAbc(null)} onDone={(part, more) => {
       setState((s) => ({ ...s, alphabet: [...new Set([...(s.alphabet || []), ALPHABET[part].id])] }));
-      if (more && part + 1 < ALPHABET.length) setAbc(part + 1);
+      if (more === 'letters' && part + 1 < ALPHABET.length) setAbc(part + 1);
       else { setAbc(null); if (more) open(buildRound(ref.current, { voice })); }
     }} />;
   }

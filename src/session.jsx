@@ -5,7 +5,7 @@ import { grammarFor } from './grammar.js';
 import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
-import { Sv, Icon, speak, useSwedishVoice, SpeakBtn } from './ui.jsx';
+import { Sv, Icon, speak, useSwedishVoice, SpeakBtn, Latin } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
@@ -226,6 +226,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
           <p lang={L.code} class="sv" style="margin:0;flex:1;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
           <span style="margin-top:6px"><SpeakBtn text={said} size={52} label="Listen to the sentence" /></span>
         </div>
+        <Latin text={said} style="margin-top:8px;font-size:18px" />
         {pick === null ? (
           <div class="rise" style="margin-top:28px">
             <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> means here?</h1>
@@ -258,7 +259,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
         )}
         {pick !== null && (
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><Latin text={w.lemma} style="font-size:16px" /><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
             {w.forms.length > 1 && <p lang={L.code} class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.map(acc).join(' · ')}</p>}
           </div>
@@ -292,6 +293,7 @@ function Meaning({ item, known, onAnswer, onNext }) {
         <p lang={L.code} class="sv" style="margin:0;font-size:clamp(34px,4.4vw,48px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
         <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
       </div>
+      <Latin text={sentenceText(ex.segs)} style="margin-top:8px;font-size:18px" />
       <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> mean here?</h1>
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:640px">
         {options.map((o, i) => (

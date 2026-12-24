@@ -448,21 +448,22 @@ function AudioStatus() {
 }
 
 /* Russian: learn to read Cyrillic first (can be skipped by those who already read it) */
-import { ALPHABET } from './alphabet-ru.js';
+import { ALPHABET, doneParts } from './alphabet-ru.js';
 export function AlphabetCard({ state, open, skip }) {
-  const done = state.alphabet || [];
-  const next = ALPHABET.findIndex((g) => !done.includes(g.id));
+  const done = doneParts(state);
+  const next = ALPHABET.findIndex((g) => !done.has(g.id));
   if (next < 0) return null;
+  const learnt = ALPHABET.slice(0, next).reduce((n, g) => n + g.letters.length, 0);
   return (
     <section class="paper rise" style="flex:1 1 100%;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px">
-      <span lang="ru" aria-hidden="true" style="font-family:var(--serif);font-size:54px;font-weight:600;line-height:1;letter-spacing:.04em">Аа Бб Жж</span>
+      <span lang="ru" aria-hidden="true" style="font-family:var(--serif);font-size:54px;font-weight:600;line-height:1;letter-spacing:.06em">{ALPHABET[next].letters.map((l) => l[0]).join(' ')}</span>
       <span style="flex:1 1 320px">
-        <span style="display:block;font-size:13px;font-weight:600;color:var(--saffron-ink);text-transform:uppercase;letter-spacing:.05em">Start here · part {next + 1} of {ALPHABET.length}</span>
-        <span style="display:block;margin-top:6px;font-size:21px;font-weight:600">Learn to read Cyrillic first</span>
-        <span style="display:block;margin-top:4px;font-size:15px;line-height:1.5;color:var(--muted)">Five short parts, about 30 minutes in all: {ALPHABET[next].title.toLowerCase()} next. Every word after that becomes readable.</span>
+        <span style="display:block;font-size:13px;font-weight:600;color:var(--saffron-ink);text-transform:uppercase;letter-spacing:.05em">Letters · part {next + 1} of {ALPHABET.length} · {ALPHABET[next].minutes} min</span>
+        <span style="display:block;margin-top:6px;font-size:21px;font-weight:600">{next ? ALPHABET[next].title : 'Read Russian in a few minutes a day'}</span>
+        <span style="display:block;margin-top:4px;font-size:15px;line-height:1.5;color:var(--muted)">{next ? `${learnt} of 33 letters so far. ` : 'Eight short parts, one or two a day. '}You can learn words at the same time: Latin letters appear under Russian until you know all of its letters.</span>
       </span>
       <span style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
-        <button class="btn btn-primary" style="min-width:240px" onClick={() => open(next)}>{next ? `Continue · part ${next + 1}` : 'Start the alphabet'} {Icon.arrow}</button>
+        <button class="btn btn-primary" style="min-width:240px" onClick={() => open(next)}>{next ? `Part ${next + 1}` : 'Start with 5 letters'} {Icon.arrow}</button>
         <button class="link-btn" style="font-size:14px" onClick={skip}>I can already read Cyrillic</button>
       </span>
     </section>

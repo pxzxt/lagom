@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
+import { hint } from './translit.js';
 import { L } from './lang.js';
 import { acc } from './accent.js';
 import { audioTexts, audioUrl } from './audiolist.js';
@@ -39,9 +40,15 @@ export function GlossLayer() {
   const top = pop.y > 140 ? pop.y - 12 : pop.y + pop.h + 12;
   return (
     <div style={{ position: 'fixed', zIndex: 20, left: `${Math.round(left)}px`, top: `${Math.round(top)}px`, transform: pop.y > 140 ? 'translate(-50%, -100%)' : 'translateX(-50%)', pointerEvents: 'none' }}>
-      <div class="gloss-pop" role="status"><b lang={L.code}>{acc(pop.lemma)}</b>{pop.en}</div>
+      <div class="gloss-pop" role="status"><b lang={L.code}>{acc(pop.lemma)}</b>{hint(pop.lemma) && <i class="gloss-latin">{hint(pop.lemma)}</i>}{pop.en}</div>
     </div>
   );
+}
+
+// Latin letters under Russian text while some of its letters are still new (fades as they are learned)
+export function Latin({ text, style }) {
+  const h = hint(text);
+  return h ? <span class="latin-hint" lang="ru-Latn" style={style}>{h}</span> : null;
 }
 
 export function showGloss(el, lemma, en) {
