@@ -17,6 +17,7 @@ import { buildRound, buildPractice, buildCheck, nextStory, loadContent } from '.
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
+import { isPhone } from './ui.jsx';
 import { ALPHABET, learnedLetters } from './alphabet-ru.js';
 import { setLearned } from './translit.js';
 import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
@@ -78,7 +79,7 @@ function App() {
   return (
     <div class="shell">
       <Rail route={route} go={setRoute} />
-      {route === 'today' && <Today state={state} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
       {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
       {route === 'stories' && <Stories state={state} read={setReading} />}

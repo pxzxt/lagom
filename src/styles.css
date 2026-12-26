@@ -198,3 +198,16 @@ a { color: var(--falu); text-underline-offset: 3px; }
 .gloss-latin { display: block; font-size: 13px; opacity: .75; margin: 1px 0 3px; }
 .cyr-key { position: relative; }
 .cyr-hint { position: absolute; bottom: 2px; left: 0; right: 0; font-size: 10px; line-height: 1; color: var(--muted); font-family: var(--sans, system-ui); }
+
+/* Safekeeping card */
+.safe-card { flex: 1 1 100%; padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.safe-icon { width: 40px; height: 40px; border-radius: 50%; background: var(--paper-2); display: inline-flex; align-items: center; justify-content: center; color: var(--saffron-ink); }
+/* Phone: today's action first, the story after it */
+@media (max-width: 700px) {
+  .today-main { display: contents !important; }
+  .today-hello { order: 1; flex: 1 1 100%; }
+  .today-aside { order: 2; padding-top: 0 !important; }
+  .safe-card { order: 3; }
+  .today-story { order: 4; flex: 1 1 100%; margin-top: 4px !important; }
+  .today-aside > div:last-child { display: none; }
+}

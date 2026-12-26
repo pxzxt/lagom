@@ -232,3 +232,8 @@ export async function prefetchAudio() {
   tell();
   if (!fails) { try { localStorage.setItem(flag, String(list.length)); } catch (e) {} }
 }
+
+// Layout helpers
+export const isPhone = () => typeof matchMedia !== 'undefined' && matchMedia('(max-width: 700px)').matches;
+export const isStandalone = () => (typeof navigator !== 'undefined' && navigator.standalone === true) || (typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches);
+export const isIOS = () => typeof navigator !== 'undefined' && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));

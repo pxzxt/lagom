@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions } from './engine.js';
+import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions, hearOptions } from './engine.js';
 import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
 import { grammarFor } from './grammar.js';
 import { L } from './lang.js';
@@ -266,6 +266,44 @@ function Intro({ item, known, onDone, autoSpeak }) {
         )}
         <button class="btn btn-primary" style="margin-top:auto" disabled={pick === null} onClick={() => { keepKeyboard(); onDone(); }}>{item.last ? 'Now write them' : 'Next'} {Icon.arrow}</button>
       </aside>
+    </div>
+  );
+}
+
+/* ---------- listen without reading, then pick the meaning ---------- */
+function Hear({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const exi = w.ex[item.ex] ? item.ex : 0;
+  const ex = w.ex[exi];
+  const text = sentenceText(ex.segs);
+  const { right, options } = useMemo(() => hearOptions(w.id, exi), [item]);
+  const [pick, setPick] = useState(null);
+  const [plays, setPlays] = useState(0);
+  const play = (rate = 0.9) => { if (speak(text, rate)) setPlays((p) => p + 1); };
+  useEffect(() => { const t = setTimeout(() => play(), 300); return () => clearTimeout(t); }, []);
+  const choose = (o) => { if (pick !== null) return; setPick(o); onAnswer(o === right ? 'right' : 'wrong', plays > 2); };
+  useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:6vh">
+      <h1 style="margin:0;font-size:18px;font-weight:600">Listen. What does it mean?</h1>
+      <p style="margin:6px 0 0;font-size:14px;color:var(--muted)">No text yet — just your ears.</p>
+      <div style="margin-top:22px;display:flex;align-items:center;gap:14px;justify-content:center">
+        <button aria-label="Play the sentence" onClick={() => play(0.9)} style="width:88px;height:88px;border-radius:50%;border:0;background:var(--falu);color:var(--on-falu);display:flex;align-items:center;justify-content:center;box-shadow:var(--btn-lift)">{Icon.play}</button>
+        <button class="btn btn-ghost btn-small" style="border-radius:24px;background:#fff" onClick={() => play(0.6)}>Slower</button>
+      </div>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:10px;width:100%;max-width:560px">
+        {options.map((o, i) => (
+          <button class={'choice' + (pick !== null && o === right ? ' right' : pick === o ? ' wrong' : '')} disabled={pick !== null} onClick={() => choose(o)}><Kbd k={i + 1} />{o}</button>
+        ))}
+      </div>
+      {pick !== null && (
+        <div class="rise" style="margin-top:22px;max-width:900px">
+          <p lang={L.code} class="sv" style="margin:0;font-size:clamp(26px,3.4vw,36px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
+          <Latin text={text} style="margin-top:6px;font-size:17px" />
+          <p style="margin:8px 0 0;font-size:15px;color:var(--muted)">{pick === right ? 'Understood by ear.' : 'Listen once more while you read it.'}</p>
+        </div>
+      )}
+      {pick !== null && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
 }
@@ -604,9 +642,13 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   const before = useRef(coverage(state.introduced)).current;
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const graded = useRef(new Set());
+  const lastT = useRef(Date.now());
+  // time spent today (pauses longer than 90 s are not counted)
+  const tick = () => { const now = Date.now(); const d = Math.min(90000, now - lastT.current); lastT.current = now; setState((s) => addDay(s, (dd) => ({ ms: (dd.ms || 0) + d }))); };
 
 
   const next = () => {
+    tick();
     if (i + 1 < queue.length) { setI(i + 1); return; }
     const s = phase === 'items' && session.mode === 'learn' ? pickStory() : null;
     if (s) { setStory(s); setPhase('story'); } else setPhase('end');
@@ -666,6 +708,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
           : item.type === 'intro' ? <Intro key={i} item={item} known={known} onDone={introduce} autoSpeak={state.settings.autoSpeak !== false} />
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'order' ? <Order key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+              : item.type === 'hear' ? <Hear key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
                 : <Listen key={i} item={item} onNext={next} />}
         </>

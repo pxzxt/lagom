@@ -1,10 +1,10 @@
 import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
-import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, stepsOf, unitProgress, markKnown } from './engine.js';
+import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, roundSize, minutesToday, DAILY_MINUTES, stepsOf, unitProgress, markKnown } from './engine.js';
 import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
 import { acc, accText, setStressShown } from './accent.js';
-import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio } from './ui.jsx';
+import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
 export function Rail({ route, go }) {
@@ -33,7 +33,8 @@ function Legend() {
   );
 }
 
-export function Today({ state, start, startExtra, practise, go, alphabet }) {
+export function Today({ state, setState, start, startBusy, startExtra, practise, go, alphabet }) {
+  const [pushOn, setPushOn] = useState(false);
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const due = dueWords(state).length;
   const remaining = nextNewWords(state, 99999).length;
@@ -47,7 +48,10 @@ export function Today({ state, start, startExtra, practise, go, alphabet }) {
   const lvl = levelInfo(state.introduced.length);
   const first = state.introduced.length === 0;
   const doneToday = !due && !left;
-  const roundNew = Math.min(due > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW, left), roundRev = Math.min(ROUND_REVIEWS, due);
+  const size = roundSize(state, { short: isPhone() });
+  const roundNew = Math.min(size.fresh, left), roundRev = Math.min(size.reviews, due);
+  const spent = minutesToday(state);
+  const tired = spent >= DAILY_MINUTES && !doneToday && !pushOn;
   const minutes = Math.max(3, Math.round(due * 0.2 + left * 0.9));
   const hour = new Date().getHours();
   const hello = L.hello(hour);
@@ -55,13 +59,16 @@ export function Today({ state, start, startExtra, practise, go, alphabet }) {
   return (
     <main class="page" style="display:flex;flex-wrap:wrap;gap:32px 40px">
       {alphabet && <AlphabetCard state={state} {...alphabet} />}
-      <div style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
+      <Safekeeping state={state} setState={setState} />
+      <div class="today-main" style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
+        <div class="today-hello">
         <h1 lang={L.code} style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
         <p style="margin:10px 0 0;font-size:18px;color:var(--muted);line-height:1.45;max-width:46ch">
           {first ? <>This is your first story. Each round inks in more of its words, until you can read all of it.</>
             : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday {L.name}.</>}
         </p>
-        <figure class="paper" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
+        </div>
+        <figure class="paper today-story" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
           <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{accText(preview.title)}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
           <div lang={L.code} class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
@@ -70,7 +77,7 @@ export function Today({ state, start, startExtra, practise, go, alphabet }) {
         </figure>
       </div>
 
-      <aside style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;padding-top:6px">
+      <aside class="today-aside" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;padding-top:6px">
         <h2 style="margin:0;font-size:15px;font-weight:600;color:var(--muted)">Today</h2>
         <div style="margin-top:12px;display:flex;align-items:baseline;justify-content:space-between">
           <span style="font-size:17px;font-weight:600">New words</span>
@@ -79,9 +86,14 @@ export function Today({ state, start, startExtra, practise, go, alphabet }) {
         <div aria-hidden="true" style="height:6px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden"><div style={{ width: `${Math.min(100, (learned / goal) * 100)}%`, height: '100%', background: 'var(--saffron)', borderRadius: 3, transition: 'width 400ms var(--ease-out)' }} /></div>
         <ul style="list-style:none;margin:20px 0 0;padding:0;border-bottom:1px solid var(--line)">
           <li class="list-row"><span class="num" style="width:52px;font-size:28px;font-weight:700;letter-spacing:-0.02em">{due}</span><span style="flex:1"><span style="display:block;font-size:16px;font-weight:600">Words to recall</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{due ? 'Each one just before you would forget it' : 'Nothing is fading right now'}</span></span></li>
-          <li class="list-row"><span class="num" style="width:52px;font-size:28px;font-weight:700;letter-spacing:-0.02em;color:var(--saffron-ink)">{left}</span><span style="flex:1"><span style="display:block;font-size:16px;font-weight:600">New words left today</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{left ? `In rounds of ${ROUND_NEW}, about ${minutes} min in all` : remaining ? 'Daily goal reached.' : 'You have every word in this version.'}</span></span></li>
+          <li class="list-row"><span class="num" style="width:52px;font-size:28px;font-weight:700;letter-spacing:-0.02em;color:var(--saffron-ink)">{left}</span><span style="flex:1"><span style="display:block;font-size:16px;font-weight:600">New words left today</span><span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{left ? `In rounds of ${size.fresh}, about ${minutes} min in all` : remaining ? 'Daily goal reached.' : 'You have every word in this version.'}</span></span></li>
         </ul>
-        {!doneToday ? (
+        {tired ? (
+          <>
+            <p style="margin:22px 0 0;font-size:16px;line-height:1.5"><strong>{spent} minutes today.</strong> That is plenty: past about half an hour, extra study sticks much less than a fresh session tomorrow. Your words are safe — their reviews wait for you.</p>
+            <button class="btn btn-ghost" style="margin-top:14px" onClick={() => { setPushOn(true); start(); }}>Keep going anyway</button>
+          </>
+        ) : !doneToday ? (
           <button class="btn btn-primary" style="margin-top:24px" onClick={start}>{first ? 'Start my first round' : `Start a round · ${roundNew ? `${roundNew} new` : ''}${roundNew && roundRev ? ' + ' : ''}${roundRev ? `${roundRev} reviews` : ''}`} {Icon.arrow}</button>
         ) : (
           <>
@@ -93,6 +105,7 @@ export function Today({ state, start, startExtra, practise, go, alphabet }) {
         {due > BACKLOG && <p style="margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--saffron-ink)">{due} words are waiting. Rounds now bring 5 new words instead of 10 until the pile is smaller — recalling what you have is worth more right now.</p>}
         {state.focus !== null && state.focus !== undefined && unitProgress(state, state.focus).known < unitProgress(state, state.focus).total && <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">Next new words come from <strong style="color:var(--ink)">{content.units[state.focus].title}</strong>. <button class="link-btn" style="font-size:14px;padding:0" onClick={() => go('path')}>Change</button></p>}
         <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
+          {!doneToday && !tired && <button class="link-btn" onClick={startBusy}>Busy day? 5 minutes</button>}
           <button class="link-btn" onClick={() => go('stories')}>Read a story instead</button>
           <button class="link-btn" onClick={() => go('path')}>Skip what you know</button>
         </div>
@@ -238,7 +251,7 @@ export function Words({ state, setState, practise, go }) {
         </label>
 
         <div style="margin-top:24px;display:flex;flex-direction:column;gap:10px">
-          <button class="btn btn-ghost btn-small" onClick={() => { exportFile(state); setMsg('Saved. On the iPad, choose “Save to Files” and keep it in iCloud Drive.'); }}>{Icon.down}Save a copy of my progress</button>
+          <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) { setState((s) => ({ ...s, lastBackup: Date.now() })); setMsg('Saved. Choose “Save to Files” and keep it in iCloud Drive.'); } }}>{Icon.down}Save a copy of my progress</button>
           <button class="btn btn-ghost btn-small" onClick={() => fileRef.current && fileRef.current.click()}>{Icon.up}Restore from a copy</button>
           <input ref={fileRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
             const f = e.currentTarget.files[0]; if (!f) return;
@@ -465,6 +478,36 @@ export function AlphabetCard({ state, open, skip }) {
       <span style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
         <button class="btn btn-primary" style="min-width:240px" onClick={() => open(next)}>{next ? `Part ${next + 1}` : 'Start with 5 letters'} {Icon.arrow}</button>
         <button class="link-btn" style="font-size:14px" onClick={skip}>I can already read Cyrillic</button>
+      </span>
+    </section>
+  );
+}
+
+/* Progress lives only on this device: ask for the Home Screen app (Safari may clear websites it
+   hasn't seen for a week) and for a copy in Files every week once there is something to lose. */
+const WEEK = 7 * 86400000;
+function Safekeeping({ state, setState }) {
+  const [hide, setHide] = useState(false);
+  if (hide) return null;
+  const inSafari = isIOS() && !isStandalone();
+  const due = state.introduced.length >= 20 && Date.now() - (state.lastBackup || state.created || 0) > WEEK;
+  if (!inSafari && !due) return null;
+  const save = async () => { if (await exportFile(state)) setState((s) => ({ ...s, lastBackup: Date.now() })); };
+  return (
+    <section class="paper rise safe-card">
+      <span class="safe-icon" aria-hidden="true">{Icon.down}</span>
+      <span style="flex:1 1 280px">
+        {inSafari ? <>
+          <strong style="display:block;font-size:17px">Keep Lagom on your Home Screen</strong>
+          <span style="display:block;margin-top:3px;font-size:15px;line-height:1.45;color:var(--muted)">You are in Safari, which can erase a website’s data after about a week without a visit. Tap the Share button, then “Add to Home Screen”, and open Lagom from there.</span>
+        </> : <>
+          <strong style="display:block;font-size:17px">Save a copy of your progress</strong>
+          <span style="display:block;margin-top:3px;font-size:15px;line-height:1.45;color:var(--muted)">Your {state.introduced.length} words live only on this device. Once a week, keep a copy in Files (iCloud Drive) so a lost or reset device costs you nothing.</span>
+        </>}
+      </span>
+      <span style="display:flex;gap:10px;align-items:center">
+        {due && <button class="btn btn-primary btn-small" onClick={save}>Save a copy</button>}
+        <button class="link-btn" style="font-size:14px" onClick={() => { setHide(true); if (due) setState((s) => ({ ...s, lastBackup: Date.now() - WEEK + 86400000 })); }}>Later</button>
       </span>
     </section>
   );

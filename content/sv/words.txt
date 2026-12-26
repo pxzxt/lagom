@@ -35,7 +35,7 @@ har | have, has | verb · ha | har, ha, hade, haft | Jag *har* ett hus. = I have
 min | my | pronoun | min, mitt, mina | Det är *min* man. = That's my husband. ; Det är *mitt* hus. = That's my house.
 din | your | pronoun | din, ditt, dina | Är det *ditt* barn? = Is that your child? ; Är det *din* man? = Is that your husband?
 hans | his | pronoun | hans | Det är *hans* hus. = It's his house.
-hennes | her (owner) | pronoun | hennes | Det är *hennes* barn. = It's her child.
+hennes | her, hers | pronoun | hennes | Det är *hennes* barn. = It's her child.
 vem | who | pronoun | vem | *Vem* är det? = Who is it? ; *Vem* är hon? = Who is she?
 
 @unit Vill du?
@@ -58,7 +58,7 @@ honom | him | pronoun | honom | Vi vill ha *honom* här. = We want him here.
 henne | her | pronoun | henne | Vi vill ha *henne* här. = We want her here.
 oss | us | pronoun | oss | Vill du ha *oss* här? = Do you want us here?
 dem | them | pronoun | dem | Jag vill inte ha *dem* här. = I don't want them here.
-med | with | word | med | Hon är här *med* mig. = She's here with me. ; Vill du ha mig *med*? = Do you want me along?
+med | with | word | med | Hon är här *med* mig. = She's here with me. ; Han är där *med* henne. = He is there with her.
 till | to, for | word | till | Det är *till* dig. = It's for you. ; Vad har du *till* mig? = What do you have for me?
 för | for | word | för | Det är *för* barnen. = It's for the children.
 från | from | word | från | Hon är *från* Sverige. = She's from Sweden. ; Är du *från* Stockholm? = Are you from Stockholm?

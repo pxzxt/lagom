@@ -35,7 +35,7 @@
 мой | my | pronoun | мой, моя, моё, мои, моего, моей, моему, моих, мою, моим | Это *мой* дом. = This is my house. ; Это *моя* ^мама{mum}. = This is my mum.
 твой | your (informal) | pronoun | твой, твоя, твоё, твои, твоего, твоей, твоему, твоих, твою | Это *твой* дом? = Is this your house? ; Это *твой* ребёнок? = Is that your child?
 его | his | pronoun | его | Это *его* дом. = It's his house.
-её | her (owner) | pronoun | её | Это *её* дом. = It's her house. ; Это *её* ребёнок. = It's her child.
+её | her, hers | pronoun | её | Это *её* дом. = It's her house. ; Это *её* ребёнок. = It's her child.
 у | at, by (у меня = I have) | word | у | *У* Ивана ^есть{there is} дом. = Ivan has a house. ; Я *у* Анны. = I'm at Anna's.
 есть | there is; (у меня есть) I have | verb | есть | У меня *есть* дом. = I have a house. ; У тебя *есть* дети? = Do you have children?
 

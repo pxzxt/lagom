@@ -143,16 +143,49 @@ function shuffle(a) {
   return r;
 }
 
+// Two glosses clash when they share a word or one word starts another (no / not, he / her):
+// offering both would make two answers look right.
+const STOP = new Set(['a', 'an', 'the', 'to', 'of', 'be', 'is', 'it', 'in', 'on', 'at', 'for', 'one', 's']);
+const gwords = (g) => g.toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter((x) => x.length > 1 && !STOP.has(x));
+export function clash(a, b) {
+  const A = gwords(a), B = gwords(b);
+  if (!A.length || !B.length) return a.toLowerCase() === b.toLowerCase();
+  return A.some((x) => B.some((y) => x === y || (x.length >= 2 && y.startsWith(x)) || (y.length >= 2 && x.startsWith(y))));
+}
+
 export function distractors(wordId, n = 2) {
   const w = words[wordId];
-  const pool = words.filter((x) => x.id !== wordId && x.en !== w.en && x.kind.split(' ')[0] === w.kind.split(' ')[0]);
-  const others = pool.length >= n ? pool : words.filter((x) => x.id !== wordId);
   const right = w.en.split(';')[0];
-  return [...new Set(shuffle(others).map((x) => x.en.split(';')[0]).filter((g) => g !== right))].slice(0, n);
+  const ok = (x) => x.id !== wordId && !clash(x.en, w.en);
+  const pool = words.filter((x) => ok(x) && x.kind.split(' ')[0] === w.kind.split(' ')[0]);
+  const others = pool.length >= n + 2 ? pool : words.filter(ok);
+  const out = [];
+  for (const x of shuffle(others)) {
+    const g = x.en.split(';')[0];
+    if (g !== right && !out.some((o) => clash(o, g))) out.push(g);
+    if (out.length >= n) break;
+  }
+  return out;
+}
+
+// Listening: the meaning of a whole sentence heard, among two other sentences of similar length.
+export function hearOptions(id, exi) {
+  const ex = words[id].ex[exi] || words[id].ex[0];
+  const right = ex.en;
+  const len = right.split(' ').length;
+  const pool = shuffle(words.filter((x) => x.id !== id)).flatMap((x) => x.ex.map((e) => e.en))
+    .filter((e) => e !== right && Math.abs(e.split(' ').length - len) <= 2);
+  const out = [];
+  for (const e of pool) { if (!out.includes(e)) out.push(e); if (out.length >= 2) break; }
+  return { right, options: shuffle([right, ...out]) };
 }
 
 export const ROUND_NEW = 10;
 export const ROUND_REVIEWS = 25;
+// on a phone, or on a busy day: a five-minute round
+export const SHORT_NEW = 4, SHORT_REVIEWS = 10, BUSY_NEW = 2;
+export const DAILY_MINUTES = 30; // after this, Lagom suggests stopping for the day
+export const minutesToday = (state) => Math.round(((state.days[today()] || {}).ms || 0) / 60000);
 export const BACKLOG = 120;
 
 export function newToday(state) {
@@ -229,11 +262,19 @@ function otherExample(id, not) {
 }
 
 // One round: up to 10 new words met inside sentences, interleaved with the most overdue reviews.
-export function buildRound(state, { extra = 0, voice = false } = {}) {
-  const allDue = dueWords(state);
-  const due = allDue.slice(0, ROUND_REVIEWS);
+export function roundSize(state, { short = false, busy = false } = {}) {
+  const allDue = dueWords(state).length;
+  const base = busy ? BUSY_NEW : short ? SHORT_NEW : ROUND_NEW;
   // when reviews pile up, fewer new words until the pile is back under control
-  const cap = allDue.length > BACKLOG ? Math.ceil(ROUND_NEW / 2) : ROUND_NEW;
+  const fresh = allDue > BACKLOG ? Math.ceil(base / 2) : base;
+  return { fresh, reviews: short || busy ? SHORT_REVIEWS : ROUND_REVIEWS };
+}
+
+export function buildRound(state, { extra = 0, voice = false, short = false, busy = false } = {}) {
+  const allDue = dueWords(state);
+  const size = roundSize(state, { short, busy });
+  const due = allDue.slice(0, size.reviews);
+  const cap = size.fresh;
   const want = extra || Math.min(cap, newLeftToday(state));
   const fresh = nextNewWords(state, want);
   const reviews = shuffle(due).map((id) => { const type = reviewType(state, id); return { type, w: id, ex: type === 'translate' ? 0 : type === 'ending' ? endingExample(id) : pickExample(id) }; });
@@ -249,11 +290,21 @@ export function buildRound(state, { extra = 0, voice = false } = {}) {
   while (r < reviews.length) items.push(reviews[r++]);
   // second retrieval of each new word at the end of the round (successive relearning)
   shuffle(fresh).forEach((id) => items.push({ type: 'meaning', w: id, ex: otherExample(id, 0), retry: true }));
-  if (voice && state.settings.listening && state.introduced.length >= 8 && items.length) {
+  if (voice && state.settings.listening) addHearing(state, items, short || busy ? 2 : 4);
+  if (voice && state.settings.listening && !short && !busy && state.introduced.length >= 8 && items.length) {
     const id = state.introduced[Math.floor(Math.random() * state.introduced.length)];
     items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });
   }
   return { mode: 'learn', items, fresh, startedAt: Date.now() };
+}
+
+// Some recognition items become "listen without reading, pick the meaning": reviews of words
+// seen at least twice first, then the end-of-round second look at today's new words.
+function addHearing(state, items, n) {
+  const cand = items.map((x, k) => ({ x, k })).filter(({ x }) => (x.type === 'meaning' || x.type === 'write' || x.type === 'picture') && !x.first
+    && (x.retry || (state.cards[x.w] && state.cards[x.w].reps >= 2)));
+  const pick = [...cand.filter(({ x }) => !x.retry), ...cand.filter(({ x }) => x.retry)].slice(0, n);
+  pick.forEach(({ x, k }) => { items[k] = { ...x, type: 'hear', ex: x.ex || 0 }; });
 }
 
 // Free practice once the day's work is done: weakest and least recently seen words first.

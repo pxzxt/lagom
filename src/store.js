@@ -28,14 +28,21 @@ export async function save(state) {
   try { if (state.settings.name) localStorage.setItem(NAME, state.settings.name); } catch (e) {}
 }
 
-export function exportFile(state) {
-  const blob = new Blob([JSON.stringify({ app: 'lagom', exported: new Date().toISOString(), state }, null, 1)], { type: 'application/json' });
+export async function exportFile(state) {
+  const name = `lagom-${L.code}-progress-${new Date().toISOString().slice(0, 10)}.json`;
+  const json = JSON.stringify({ app: 'lagom', exported: new Date().toISOString(), state }, null, 1);
+  // On iPad and iPhone the share sheet offers "Save to Files" (iCloud Drive)
+  try {
+    const file = new File([json], name, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'Lagom progress' }); return true; }
+  } catch (e) { if (e && e.name === 'AbortError') return false; }
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `lagom-${L.code}-progress-${new Date().toISOString().slice(0, 10)}.json`;
+  a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+  a.download = name;
   document.body.appendChild(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  return true;
 }
 
 export async function importFile(file) {
