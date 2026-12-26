@@ -1,0 +1,31 @@
+# Conversations. "@dialogue id | title | setting | who you talk to"
+# "Name: line = traduction" is the other person. "> right = traduction || wrong = … || wrong = …" is your turn (the first is right).
+# At this level the wrong answers are usually off in tone or meaning, not in grammar.
+
+@dialogue raise | Asking for a raise | You meet your manager to discuss your salary. Stay polite but firm. | Manager
+Manager: So, what did you want to talk about? = Alors, de quoi voulais-tu parler ?
+> I'd like to discuss my salary, if that's convenient. = J'aimerais parler de mon salaire, si ça vous arrange. || Give me more money, now. = Donnez-moi plus d'argent, tout de suite. || I'm actually very sensible about money. = Je suis en fait très sensible à l'argent.
+Manager: I see. What makes you think you deserve a raise? = Je vois. Qu'est-ce qui te fait penser que tu mérites une augmentation ?
+> My workload has grown a lot, and I've achieved all my goals this year. = Ma charge de travail a beaucoup augmenté, et j'ai atteint tous mes objectifs cette année. || I pretended to work very hard. = J'ai fait semblant de travailler très dur. || Eventually, I will achieve something. = Peut-être que je réussirai quelque chose.
+Manager: That's true. But the budget is tight this year. = C'est vrai. Mais le budget est serré cette année.
+> I understand. Could we find a compromise, like a smaller raise now and another in six months? = Je comprends. Pourrait-on trouver un compromis, une petite augmentation maintenant et une autre dans six mois ? || Then I'll resign tomorrow. = Alors je démissionne demain. || That's not my cup of tea. = Ce n'est pas mon truc.
+Manager: That sounds reasonable. Let me look into it and get back to you on Friday. = Ça me semble raisonnable. Laisse-moi étudier ça, je te réponds vendredi.
+> Thank you, I really appreciate it. = Merci, je l'apprécie vraiment. || Don't put it off, please. = Ne le repoussez pas, s'il vous plaît. || I'll follow up every hour. = Je relancerai toutes les heures.
+
+@dialogue meeting | Disagreeing in a meeting | A colleague proposes a plan you have doubts about. Disagree without offending. | Colleague
+Colleague: I think we should launch the new ^app{application} next month. Everyone agrees, right? = Je pense qu'on devrait lancer la nouvelle application le mois prochain. Tout le monde est d'accord, non ?
+> I see your point, but I have a few concerns about the timing. = Je comprends ton idée, mais j'ai quelques réserves sur le calendrier. || That's a stupid idea. = C'est une idée stupide. || I'm on the fence about lunch. = J'hésite pour le déjeuner.
+Colleague: Really? What's the problem? = Ah bon ? Quel est le problème ?
+> The tests haven't been carried out yet, and a launch could jeopardise our reputation if something goes wrong. = Les tests n'ont pas encore été effectués, et un lancement pourrait compromettre notre réputation en cas de problème. || I don't know, I just don't like it. = Je ne sais pas, ça ne me plaît pas, c'est tout. || In a nutshell, the tip of the iceberg. = En bref, la partie émergée de l'iceberg.
+Colleague: Fair enough. So what would you suggest? = D'accord. Alors, qu'est-ce que tu proposes ?
+> We could launch to a small group first, then weigh up the results. = On pourrait d'abord lancer auprès d'un petit groupe, puis évaluer les résultats. || Let's cancel the whole project. = Annulons tout le projet. || Let's play it by ear forever. = Improvisons pour toujours.
+Colleague: That's a sensible compromise. Let's do that. = C'est un compromis raisonnable. Faisons ça.
+
+@dialogue catchup | Catching up with an old friend | You run into a friend you haven't seen for years. | Ben
+Ben: No way! I haven't seen you in ages! How are you? = Pas possible ! Ça fait une éternité ! Comment ça va ?
+> I'm great, thanks! It's been far too long. What have you been up to? = Très bien, merci ! Ça fait bien trop longtemps. Qu'est-ce que tu deviens ? || I'm under the weather, goodbye. = Je suis patraque, au revoir. || Actually, I'm currently. = En fait, je suis actuellement.
+Ben: Well, I left my job and set up my own business. = Eh bien, j'ai quitté mon travail et j'ai créé ma propre entreprise.
+> Wow, that's ambitious! How's it going? = Waouh, c'est ambitieux ! Ça se passe comment ? || That's notorious. = C'est tristement célèbre. || How reckless of you! = Quelle imprudence de ta part !
+Ben: It was hard at first, lots of setbacks, but I'm finally getting the hang of it. = C'était dur au début, beaucoup de revers, mais je commence enfin à prendre le coup de main.
+> I'm so happy for you. We should meet up properly soon. = Je suis tellement content pour toi. On devrait se voir vraiment bientôt. || I hope it collapses. = J'espère que ça va s'effondrer. || Let's not break the ice. = Ne brisons pas la glace.
+Ben: Definitely! I'm free for the time being, so just let me know. = Carrément ! Je suis libre pour le moment, dis-moi juste quand.

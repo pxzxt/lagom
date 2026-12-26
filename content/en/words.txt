@@ -219,3 +219,75 @@ in a nutshell | en bref, en un mot | expression | in a nutshell | *In a nutshell
 take something for granted | considérer comme acquis | expression | take for granted, takes for granted, took for granted, taken for granted | Don't *take for granted* the people you love. = Ne considère pas comme acquis les gens que tu aimes. ; We *took for granted* that he would come. = Nous étions sûrs qu'il viendrait.
 get the hang of | prendre le coup de main | expression | get the hang of, got the hang of, getting the hang of | You'll soon *get the hang of* it. = Tu vas vite prendre le coup de main. ; I'm finally *getting the hang of* driving. = Je commence enfin à savoir conduire.
 it's not my cup of tea | ce n'est pas mon truc | expression | not my cup of tea | Opera is *not my cup of tea*. = L'opéra, ce n'est pas mon truc. ; Camping is really *not my cup of tea*. = Le camping, ce n'est vraiment pas mon truc.
+
+@unit Au travail
+delegate | déléguer | verb | delegate, delegates, delegated, delegating | A good manager knows how to *delegate*. = Un bon manager sait déléguer. ; I *delegated* the task to my assistant. = J'ai délégué la tâche à mon assistant.
+oversee | superviser | verb | oversee, oversees, oversaw, overseen, overseeing | She *oversees* a team of twenty people. = Elle supervise une équipe de vingt personnes. ; Who will *oversee* the project? = Qui va superviser le projet ?
+workload | charge de travail | noun | workload, workloads | My *workload* has ^doubled{doublé} this year. = Ma charge de travail a doublé cette année. ; We need to share the *workload*. = Nous devons répartir la charge de travail.
+incentive | incitation, motivation | noun | incentive, incentives | The bonus is an *incentive* to work harder. = La prime incite à travailler plus. ; There's no *incentive* to save money. = Rien n'incite à épargner.
+outline | grandes lignes ; exposer | noun | outline, outlines, outlined, outlining | Here's a brief *outline* of the plan. = Voici les grandes lignes du projet. ; She *outlined* her ideas in the meeting. = Elle a exposé ses idées pendant la réunion.
+undertake | entreprendre | verb | undertake, undertakes, undertook, undertaken, undertaking | The company *undertook* a major review. = L'entreprise a entrepris un examen approfondi. ; It's a huge *undertaking*. = C'est une entreprise énorme.
+streamline | rationaliser, simplifier | verb | streamline, streamlines, streamlined, streamlining | We've *streamlined* the process. = Nous avons simplifié le processus. ; The new system will *streamline* our work. = Le nouveau système va rationaliser notre travail.
+feasible | faisable, réalisable | adjective | feasible, feasibility | Is the plan *feasible*? = Le projet est-il réalisable ? ; We're doing a *feasibility* study. = Nous faisons une étude de faisabilité.
+milestone | étape importante, jalon | noun | milestone, milestones | Reaching a million ^users{utilisateurs} was a *milestone*. = Atteindre un million d'utilisateurs a été une étape importante. ; We set clear *milestones* for the project. = Nous avons fixé des jalons clairs pour le projet.
+follow up | relancer, donner suite | phrasal verb | follow up, follows up, followed up, following up | I'll *follow up* with an email. = Je relancerai par e-mail. ; Did anyone *follow up* on the complaint? = Est-ce que quelqu'un a donné suite à la plainte ?
+
+@unit Risques et décisions
+mitigate | atténuer | verb | mitigate, mitigates, mitigated, mitigating | We took steps to *mitigate* the risks. = Nous avons pris des mesures pour atténuer les risques. ; Trees help *mitigate* the heat. = Les arbres aident à atténuer la chaleur.
+jeopardise | compromettre, mettre en péril | verb | jeopardise, jeopardises, jeopardised, jeopardising, jeopardize, jeopardized | One mistake could *jeopardise* the whole deal. = Une seule erreur pourrait compromettre tout l'accord. ; Don't *jeopardise* your career. = Ne mets pas ta carrière en péril.
+pitfall | écueil, piège | noun | pitfall, pitfalls | Here are the common *pitfalls* to avoid. = Voici les pièges courants à éviter. ; Every new business has its *pitfalls*. = Toute nouvelle entreprise a ses écueils.
+trade-off | compromis, arbitrage | noun | trade-off, trade-offs | There's always a *trade-off* between price and quality. = Il y a toujours un arbitrage entre prix et qualité. ; It's a *trade-off* I'm willing to make. = C'est un compromis que je suis prêt à faire.
+drawback | inconvénient | noun | drawback, drawbacks | The main *drawback* is the cost. = Le principal inconvénient, c'est le coût. ; Every option has its *drawbacks*. = Chaque option a ses inconvénients.
+likelihood | probabilité | noun | likelihood | What's the *likelihood* of rain tomorrow? = Quelle est la probabilité qu'il pleuve demain ? ; In all *likelihood*, he'll say no. = Selon toute probabilité, il dira non.
+cautious | prudent | adjective | cautious, cautiously, caution | ^Investors{Les investisseurs} are being *cautious*. = Les investisseurs restent prudents. ; Drive with *caution*. = Conduisez avec prudence.
+wary | méfiant, sur ses gardes | adjective | wary | I'm *wary* of people who promise too much. = Je me méfie des gens qui promettent trop. ; Be *wary* of strangers online. = Méfie-toi des inconnus en ligne.
+viable | viable | adjective | viable | Is this a *viable* business? = Est-ce une entreprise viable ? ; Solar power is now a *viable* option. = L'énergie solaire est désormais une option viable.
+weigh up | peser (le pour et le contre) | phrasal verb | weigh up, weighs up, weighed up, weighing up | I need to *weigh up* my options. = Je dois peser mes options. ; She *weighed up* the ^pros{pour} and ^cons{contre}. = Elle a pesé le pour et le contre.
+
+@unit Communiquer
+convey | transmettre, exprimer | verb | convey, conveys, conveyed, conveying | It's hard to *convey* emotion in an email. = C'est difficile de transmettre une émotion par e-mail. ; Please *convey* my thanks to the team. = Merci de transmettre mes remerciements à l'équipe.
+elaborate | développer, donner des détails ; élaboré | verb | elaborate, elaborates, elaborated, elaborating | Could you *elaborate* on that? = Pourriez-vous développer ? ; He refused to *elaborate*. = Il a refusé d'en dire plus.
+imply | sous-entendre, impliquer | verb | imply, implies, implied, implying | Are you *implying* that I lied? = Tu sous-entends que j'ai menti ? ; Silence doesn't always *imply* agreement. = Le silence ne veut pas toujours dire accord.
+emphasis | accent, insistance | noun | emphasis | The school puts great *emphasis* on sport. = L'école met beaucoup l'accent sur le sport. ; The *emphasis* is on quality. = L'accent est mis sur la qualité.
+concise | concis | adjective | concise, concisely | Keep your answer *concise*. = Sois concis dans ta réponse. ; It's a clear and *concise* report. = C'est un rapport clair et concis.
+eloquent | éloquent | adjective | eloquent, eloquently | She gave an *eloquent* speech. = Elle a fait un discours éloquent. ; He spoke *eloquently* about his father. = Il a parlé de son père avec éloquence.
+explicit | explicite | adjective | explicit, explicitly | The instructions were *explicit*. = Les instructions étaient explicites. ; He *explicitly* said no. = Il a dit non clairement.
+implicit | implicite | adjective | implicit, implicitly | There was an *implicit* threat in his words. = Il y avait une menace implicite dans ses paroles. ; I trust her *implicitly*. = J'ai entièrement confiance en elle.
+nuance | nuance | noun | nuance, nuances, nuanced | The translation loses some *nuances*. = La traduction perd certaines nuances. ; It's a *nuanced* argument. = C'est un argument nuancé.
+get across | faire passer (un message) | phrasal verb | get across, gets across, got across, getting across | I couldn't *get across* what I meant. = Je n'ai pas réussi à faire passer ce que je voulais dire. ; The ad *gets across* a simple message. = La pub fait passer un message simple.
+
+@unit Caractère
+diligent | appliqué, consciencieux | adjective | diligent, diligently | She's a *diligent* student. = C'est une élève appliquée. ; He worked *diligently* all year. = Il a travaillé consciencieusement toute l'année.
+meticulous | méticuleux | adjective | meticulous, meticulously | He's *meticulous* about details. = Il est méticuleux sur les détails. ; The room was *meticulously* clean. = La pièce était impeccablement propre.
+shrewd | perspicace, malin | adjective | shrewd, shrewdly | She's a *shrewd* ^businesswoman{femme d'affaires}. = C'est une femme d'affaires avisée. ; That was a *shrewd* move. = C'était une décision habile.
+resilient | résilient, résistant | adjective | resilient, resilience | Children are often more *resilient* than we think. = Les enfants sont souvent plus résistants qu'on ne le pense. ; She showed great *resilience*. = Elle a fait preuve d'une grande résilience.
+pragmatic | pragmatique | adjective | pragmatic, pragmatically | We need a *pragmatic* solution. = Il nous faut une solution pragmatique. ; Let's think *pragmatically*. = Réfléchissons de façon pragmatique.
+sceptical | sceptique | adjective | sceptical, skeptical, scepticism | I'm *sceptical* about his promises. = Je suis sceptique quant à ses promesses. ; Many scientists remain *sceptical*. = Beaucoup de scientifiques restent sceptiques.
+frugal | économe, frugal | adjective | frugal, frugally | They live a *frugal* life. = Ils mènent une vie frugale. ; We ate a *frugal* meal. = Nous avons pris un repas frugal.
+notorious | tristement célèbre | adjective | notorious, notoriously | The road is *notorious* for accidents. = La route est connue pour ses accidents. ; He's *notoriously* late. = Il est connu pour être toujours en retard.
+arrogant | arrogant | adjective | arrogant, arrogance | He's clever but *arrogant*. = Il est intelligent mais arrogant. ; Her *arrogance* annoyed everyone. = Son arrogance agaçait tout le monde.
+down-to-earth | terre à terre, simple, les pieds sur terre | adjective | down-to-earth | Despite her fame, she's very *down-to-earth*. = Malgré sa célébrité, elle a gardé les pieds sur terre. ; I like his *down-to-earth* approach. = J'aime son approche concrète.
+
+@unit Changer les choses
+undermine | saper, affaiblir | verb | undermine, undermines, undermined, undermining | His comments *undermined* her authority. = Ses commentaires ont sapé son autorité. ; Lack of sleep can *undermine* your health. = Le manque de sommeil peut affaiblir ta santé.
+reinforce | renforcer | verb | reinforce, reinforces, reinforced, reinforcing | The results *reinforce* our view. = Les résultats renforcent notre point de vue. ; ^Repetition{La répétition} *reinforces* memory. = La répétition renforce la mémoire.
+enhance | améliorer, rehausser | verb | enhance, enhances, enhanced, enhancing | Good lighting can *enhance* a room. = Un bon éclairage peut mettre une pièce en valeur. ; The update *enhances* security. = La mise à jour renforce la sécurité.
+diminish | diminuer | verb | diminish, diminishes, diminished, diminishing | His influence has *diminished*. = Son influence a diminué. ; Nothing can *diminish* her ^achievement{exploit}. = Rien ne peut diminuer son exploit.
+disrupt | perturber | verb | disrupt, disrupts, disrupted, disrupting, disruption | The strike *disrupted* train services. = La grève a perturbé le trafic ferroviaire. ; Sorry for the *disruption*. = Désolé pour le dérangement.
+exceed | dépasser | verb | exceed, exceeds, exceeded, exceeding | The results *exceeded* our expectations. = Les résultats ont dépassé nos attentes. ; Don't *exceed* the speed limit. = Ne dépasse pas la limite de vitesse.
+sustain | maintenir, soutenir | verb | sustain, sustains, sustained, sustaining, sustainable | It's hard to *sustain* this pace. = C'est difficile de tenir ce rythme. ; We need *sustainable* energy. = Nous avons besoin d'énergie durable.
+foster | favoriser, encourager | verb | foster, fosters, fostered, fostering | The school *fosters* ^creativity{la créativité}. = L'école favorise la créativité. ; They *fostered* two children. = Ils ont accueilli deux enfants en famille d'accueil.
+hinder | entraver, gêner | verb | hinder, hinders, hindered, hindering | Bad weather *hindered* the rescue. = Le mauvais temps a entravé les secours. ; Fear can *hinder* progress. = La peur peut freiner le progrès.
+bring about | provoquer, entraîner | phrasal verb | bring about, brings about, brought about, bringing about | The internet *brought about* huge changes. = Internet a entraîné d'énormes changements. ; What *brought about* this decision? = Qu'est-ce qui a provoqué cette décision ?
+
+@unit Expressions (3)
+by the same token | de même, pour la même raison | expression | by the same token | You must respect others and, *by the same token*, expect respect. = Tu dois respecter les autres et, de même, attendre du respect. ; *By the same token*, we should help them. = Pour la même raison, nous devrions les aider.
+for the time being | pour le moment | expression | for the time being | I'm staying with friends *for the time being*. = Je loge chez des amis pour le moment. ; Let's leave it *for the time being*. = Laissons ça pour l'instant.
+at stake | en jeu | expression | at stake | There's a lot of money *at stake*. = Il y a beaucoup d'argent en jeu. ; Our future is *at stake*. = Notre avenir est en jeu.
+by no means | en aucun cas, loin de | expression | by no means | It's *by no means* certain. = C'est loin d'être certain. ; *By no means* should you tell him. = Tu ne dois en aucun cas le lui dire.
+on second thoughts | à la réflexion | expression | on second thoughts | *On second thoughts*, I'll stay at home. = À la réflexion, je vais rester à la maison. ; *On second thoughts*, let's take the train. = Tout bien réfléchi, prenons le train.
+the last straw | la goutte d'eau qui fait déborder le vase | expression | the last straw | His lie was *the last straw*. = Son mensonge a été la goutte d'eau. ; Losing my keys was *the last straw*. = Perdre mes clés, c'était le comble.
+a far cry from | très loin de | expression | a far cry from | This flat is *a far cry from* our old house. = Cet appartement n'a rien à voir avec notre ancienne maison. ; The result was *a far cry from* what we hoped. = Le résultat était très loin de nos espoirs.
+keep in mind | garder à l'esprit | expression | keep in mind, keeps in mind, kept in mind | *Keep in mind* that the shop closes early. = Garde à l'esprit que le magasin ferme tôt. ; I'll *keep in mind* what you said. = Je garderai à l'esprit ce que tu as dit.
+play it by ear | improviser, voir venir | expression | play it by ear, played it by ear, playing it by ear | Let's *play it by ear*. = On verra bien, on improvisera. ; We didn't make plans, we just *played it by ear*. = On n'a rien prévu, on a improvisé.
+the tip of the iceberg | la partie émergée de l'iceberg | expression | the tip of the iceberg | These problems are just *the tip of the iceberg*. = Ces problèmes ne sont que la partie émergée de l'iceberg. ; What we know is only *the tip of the iceberg*. = Ce que nous savons n'est que la partie visible.
