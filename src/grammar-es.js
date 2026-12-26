@@ -60,4 +60,13 @@ export const NOTES_ES = [
   { id: 'es-rr', at: 'perro', tag: 'sounds', title: 'R and rr',
     rule: 'A single r between vowels is a quick tap, like the tt in American “butter”. Rr, and r at the start of a word, is rolled.',
     ex: [['pe*rr*o', 'dog (rolled)'], ['pe*r*o', 'but (one tap)'], ['*r*ojo', 'red (rolled)']] },
+  { id: 'es-reflexive', at: 'despertarse', tag: 'verbs', title: 'Me levanto: verbs with me, te, se',
+    rule: 'Many daily-routine verbs take a pronoun that points back to the subject: me, te, se, nos, os, se. In the dictionary they end in -se: levantarse, lavarse.',
+    ex: [['*Me* levanto pronto.', 'I get up early.'], ['*Te* despiertas tarde.', 'You wake up late.'], ['Él *se* viste.', 'He gets dressed.']] },
+  { id: 'es-perfect', at: 'haber', tag: 'verbs', title: 'He comido: the recent past',
+    rule: 'Haber + the past participle (-ado, -ido) says what has happened, often today or recently. In Latin America the simple past (comí) is more common.',
+    ex: [['*He comido*.', 'I’ve eaten.'], ['¿*Has visto* a Carlos?', 'Have you seen Carlos?'], ['*Hemos ganado*.', 'We’ve won.']] },
+  { id: 'es-imperfect', at: 'época', tag: 'verbs', title: 'Vivía: how things used to be',
+    rule: 'The imperfect describes the past as a background or a habit: -aba for -ar verbs, -ía for -er and -ir verbs.',
+    ex: [['*Vivía* en Madrid.', 'I used to live in Madrid.'], ['*Llovía* a menudo.', 'It often rained.'], ['*Era* fácil.', 'It was easy.']] },
 ];

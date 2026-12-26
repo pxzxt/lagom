@@ -27,3 +27,175 @@ La mattina piove, e il cielo è grigio. = In the morning it rains, and the sky i
 – Che brutto tempo! dice Anna. = "What awful weather!" says Anna.
 Ma dopo arriva il sole. Il mare è blu e fa caldo. = But later the sun comes out. The sea is blue and it's hot.
 Mangiano pesce e bevono vino bianco. Sono molto felici. = They eat fish and drink white wine. They are very happy.
+
+@story halsa | Marco è malato | 73 | What does the doctor say? | Marco needs rest | Marco must go to hospital | Marco can go to school
+Questa mattina Marco non sta bene. Ha mal di testa e mal di pancia. = This morning Marco isn't well. He has a headache and a tummy ache.
+Ha anche la febbre. Resta a letto. = He also has a fever. He stays in bed.
+Anna chiama il medico. – Buongiorno, dottore. Mio figlio è malato. = Anna calls the doctor. "Good morning, doctor. My son is ill."
+Il medico viene a casa. Guarda la bocca e gli occhi di Marco. = The doctor comes to the house. He looks at Marco's mouth and eyes.
+– Non è niente, dice il medico. È un raffreddore. Ha bisogno di riposo. = "It's nothing," says the doctor. "It's a cold. He needs rest."
+Anna va in farmacia per comprare una medicina. = Anna goes to the pharmacy to buy medicine.
+La sera Marco mangia una zuppa calda. Sta meglio. = In the evening Marco has a hot soup. He feels better.
+
+@story jobb | In ufficio | 43 | What is Anna's new project? | A project with a big client | A trip to Milan | A new computer
+Anna lavora in una grande azienda a Roma. = Anna works for a big company in Rome.
+Il lunedì arriva in ufficio alle otto. = On Mondays she gets to the office at eight.
+Legge i messaggi e prende un caffè con i colleghi. = She reads her messages and has a coffee with her colleagues.
+Alle dieci ha una riunione con il suo capo. = At ten she has a meeting with her boss.
+– Abbiamo un nuovo progetto con un grande cliente, dice il capo. È per lei, Anna. = "We have a new project with a big client," says the boss. "It's for you, Anna."
+Anna è contenta, ma un po' nervosa. È un progetto difficile. = Anna is happy, but a bit nervous. It's a difficult project.
+La sera torna tardi. Racconta tutto a Paolo. = In the evening she comes home late. She tells Paolo everything.
+
+@story svenska | L'esame | 59 | How was the exam? | Easy | Very hard | Giulia didn't go
+Giulia è studentessa all'università. Impara l'inglese. = Giulia is a student at the university. She's learning English.
+Domani ha un esame. È nervosa. = Tomorrow she has an exam. She's nervous.
+La sera legge i suoi libri e scrive delle parole nel quaderno. = In the evening she reads her books and writes words in her notebook.
+Va a letto presto, ma dorme male. = She goes to bed early, but she sleeps badly.
+La mattina il professore dà le domande. Giulia legge, pensa, poi scrive. = In the morning the teacher hands out the questions. Giulia reads, thinks, then writes.
+La sera chiama sua madre. – Allora? – Era facile! Ho finito tutto! = In the evening she calls her mother. "So?" "It was easy! I finished everything!"
+
+@story mat | Al mercato | 64 | What does Anna forget? | The bread | The cheese | The tomatoes
+Il sabato mattina Anna va al mercato. = On Saturday morning Anna goes to the market.
+C'è molta gente. Compra frutta e verdura. = There are lots of people. She buys fruit and vegetables.
+– Un chilo di pomodori, per favore. – Ecco, signora. Sono tre euro. = "A kilo of tomatoes, please." "Here you are, madam. That's three euros."
+Compra anche il formaggio e una bottiglia di vino. = She also buys cheese and a bottle of wine.
+A casa prepara il pranzo. Ma dov'è il pane? = At home she makes lunch. But where's the bread?
+– No! Ho dimenticato il pane! = "Oh no! I forgot the bread!"
+Marco va subito in pasticceria… no, al supermercato! = Marco runs off to the cake shop… no, to the supermarket!
+
+@story kall | L'inverno | 63 | Why is Sofia sad at first? | It's cold and grey | She's ill | She lost her coat
+È inverno. Fa molto freddo e il cielo è grigio. = It's winter. It's very cold and the sky is grey.
+Sofia guarda dalla finestra. È un po' triste. = Sofia looks out of the window. She's a bit sad.
+Mette il cappotto, il cappello e le scarpe. = She puts on her coat, her hat and her shoes.
+Fuori comincia a ^nevicare{snow}. Tutto diventa bianco. = Outside it starts to snow. Everything turns white.
+I bambini giocano nella neve e ridono. = The children play in the snow and laugh.
+Sofia sorride. In fondo, l'inverno le piace. = Sofia smiles. Deep down, she likes winter.
+A casa beve un cioccolato caldo. = At home she drinks a hot chocolate.
+
+@story midsommar | Le vacanze | 38 | Where does the family go? | To the seaside | To the mountains | To Rome
+È estate. La famiglia parte in vacanza. = It's summer. The family is going on holiday.
+Le valigie sono pronte. Prendono la macchina. = The suitcases are ready. They take the car.
+Il viaggio è lungo, ma i bambini dormono. = The journey is long, but the children sleep.
+Arrivano al mare la sera. L'albergo è vicino alla spiaggia. = They arrive at the seaside in the evening. The hotel is near the beach.
+La mattina nuotano nel mare e mangiano il gelato. = In the morning they swim in the sea and eat ice cream.
+La sera guardano le stelle sulla spiaggia. = In the evening they look at the stars on the beach.
+– Sono le vacanze più belle! dice Giulia. = "It's the best holiday!" says Giulia.
+
+@story skogen | Nel bosco | 74 | Which animal do they see? | A rabbit | A bear | A horse
+Domenica Paolo e sua figlia vanno nel bosco. = On Sunday Paolo and his daughter go to the woods.
+Fa bello e c'è un po' di vento. = The weather is nice and it's a bit windy.
+Camminano tra gli alberi. = They walk among the trees.
+– Guarda, papà! Un coniglio! = "Look, Dad! A rabbit!"
+Il coniglio li guarda, poi ^scappa{runs} via. = The rabbit looks at them, then runs away.
+Mangiano un panino vicino a un piccolo lago. = They eat a sandwich by a small lake.
+La sera sono stanchi ma contenti. = In the evening they're tired but happy.
+
+@story middag | Al ristorante | 73 | What does Paolo order? | The chicken | A pizza | A salad
+Stasera Anna e Paolo vanno al ristorante. Paolo ha prenotato un tavolo. = Tonight Anna and Paolo are going to a restaurant. Paolo has booked a table.
+Arriva il cameriere. – Buonasera! Ecco il menù. = The waiter comes. "Good evening! Here's the menu."
+Anna prende un'insalata e il pesce. Paolo prende il pollo. = Anna has a salad and fish. Paolo has the chicken.
+– E da bere? – Una bottiglia di vino rosso, per favore. = "And to drink?" "A bottle of red wine, please."
+Il cibo è delizioso. Per dolce dividono un gelato al cioccolato. = The food is delicious. For dessert they share a chocolate ice cream.
+– Il conto, per favore! = "The bill, please!"
+È caro, ma è una bella serata. = It's expensive, but it's a lovely evening.
+
+@story buss | In ritardo! | 69 | How does Marco get to work? | By taxi | By bus | On foot
+Questa mattina Marco si sveglia alle otto. È in ritardo! = This morning Marco wakes up at eight. He's late!
+Si veste subito e parte senza colazione. = He gets dressed straight away and leaves without breakfast.
+Alla fermata, l'autobus parte davanti a lui. = At the stop, the bus leaves right in front of him.
+Corre alla metro, ma la metro non funziona. = He runs to the underground, but it isn't working.
+– Che faccio? Prende un taxi. = "What do I do?" He takes a taxi.
+Il taxi va veloce, e Marco arriva in ufficio alle nove. = The taxi goes fast, and Marco gets to the office at nine.
+– Che fortuna! dice ai colleghi. = "How lucky!" he tells his colleagues.
+
+@story flytta | Il trasloco | 75 | Who carries the sofa? | Paolo and Marco | Anna | Giulia
+Sofia trasloca. Il suo nuovo appartamento è grande: tre camere e una cucina. = Sofia is moving. Her new flat is big: three rooms and a kitchen.
+I suoi amici vengono ad ^aiutarla{help her}. Paolo e Marco portano il divano. = Her friends come to help her. Paolo and Marco carry the sofa.
+Giulia porta le sedie e la lampada. = Giulia brings the chairs and the lamp.
+– Dove metto il tavolo? – In cucina! = "Where shall I put the table?" "In the kitchen!"
+Marco rompe un bicchiere. – Non è grave! dice Sofia. = Marco breaks a glass. "It doesn't matter!" says Sofia.
+La sera sono seduti per terra e mangiano una pizza. = In the evening they sit on the floor and eat a pizza.
+– Grazie, amici! Siete fantastici! = "Thanks, friends! You're fantastic!"
+
+@story parken | La partita | 55 | Who wins the match? | Marco's team | The other team | Nobody
+La domenica Marco gioca a calcio con i suoi amici nel parco. = On Sundays Marco plays football with his friends in the park.
+Oggi c'è una partita. Le due squadre sono pronte. = Today there's a match. The two teams are ready.
+Giulia e il suo cane guardano la partita. = Giulia and her dog watch the match.
+All'inizio l'altra squadra è più forte. = At the beginning the other team is stronger.
+Poi Marco corre veloce con la palla e fa ^gol{a goal}! = Then Marco runs fast with the ball and scores!
+Alla fine la squadra di Marco ha vinto. = In the end Marco's team won.
+– Bravo! dice Giulia. Anche il cane è contento. = "Well done!" says Giulia. The dog is happy too.
+
+@story overraskning | La sorpresa | 75 | What do the friends give Anna? | A present and a cake | A trip | A new phone
+È il compleanno di Anna. I suoi amici preparano una sorpresa. = It's Anna's birthday. Her friends are preparing a surprise.
+Paolo fa una torta al cioccolato. Giulia compra un regalo. = Paolo makes a chocolate cake. Giulia buys a present.
+La sera arrivano gli ospiti e si nascondono in salotto. = In the evening the guests arrive and hide in the living room.
+Anna apre la porta. – Sorpresa! Buon compleanno! = Anna opens the door. "Surprise! Happy birthday!"
+Anna ride e abbraccia tutti. = Anna laughs and hugs everyone.
+Apre il regalo: è un bel libro. = She opens the present: it's a beautiful book.
+– Grazie! È la festa più bella! = "Thank you! It's the best party!"
+
+@story nycklar | Dove sono le chiavi? | 75 | Where are the keys? | In his coat pocket | On the table | In the car
+Paolo vuole uscire, ma non trova le chiavi. = Paolo wants to go out, but he can't find his keys.
+Cerca sul tavolo, in cucina e sotto il divano. = He looks on the table, in the kitchen and under the sofa.
+– Anna, hai visto le mie chiavi? – No, non lo so! = "Anna, have you seen my keys?" "No, I don't know!"
+Guarda nella borsa e in bagno. Niente. = He looks in his bag and in the bathroom. Nothing.
+È in ritardo. È arrabbiato. = He's late. He's angry.
+Poi mette il cappotto… e sente qualcosa nella tasca. = Then he puts on his coat… and feels something in the pocket.
+Le chiavi! Sono nella tasca del cappotto. = The keys! They're in his coat pocket.
+
+@story intervju | Il nuovo lavoro | 75 | Does Sofia get the job? | Yes | No | She doesn't know yet
+Sofia cerca lavoro. Domani ha un appuntamento in un'azienda. = Sofia is looking for a job. Tomorrow she has an appointment at a company.
+La sera prepara le risposte e sceglie i vestiti. = In the evening she prepares her answers and chooses her clothes.
+La mattina mette un bel vestito. È un po' nervosa. = In the morning she puts on a nice dress. She's a bit nervous.
+– Mi parli di lei, dice la direttrice. = "Tell me about yourself," says the manager.
+– Ho lavorato cinque anni in un albergo. Mi piace parlare con i clienti. = "I worked in a hotel for five years. I like talking to customers."
+– E qual è il suo scopo? – Imparare e crescere. = "And what's your aim?" "To learn and grow."
+Due giorni dopo la direttrice telefona: – Comincia lunedì! = Two days later the manager phones: "You start on Monday!"
+
+@story long-it1 | Una nuova vita a Milano | 75 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
+Giulia ha trenta anni. Abitava in un piccolo paese in campagna. = Giulia is thirty. She used to live in a small village in the countryside.
+In primavera ha trovato un nuovo lavoro a Milano, ed è partita ad agosto. = In spring she found a new job in Milan, and she left in August.
+Il suo appartamento è piccolo ma luminoso, ed è vicino al centro. = Her flat is small but bright, and it's near the centre.
+Le prime settimane erano difficili. Non conosceva nessuno, e pioveva spesso. = The first weeks were hard. She didn't know anyone, and it often rained.
+La sera restava a casa. Leggeva o telefonava a sua madre. = In the evenings she stayed at home. She read or phoned her mother.
+Ma in ufficio erano tutti gentili. Una collega, Sofia, l'ha invitata a prendere un caffè. = But at the office everyone was kind. A colleague, Sofia, invited her for a coffee.
+Dopo, hanno cominciato a ^vedersi{see each other} ogni venerdì dopo il lavoro. = After that they started seeing each other every Friday after work.
+Sofia le ha mostrato la città: i bar, i parchi e un piccolo ristorante vicino al fiume. = Sofia showed her the city: the cafés, the parks and a little restaurant near the river.
+Adesso Giulia ha molti amici, e la sua nuova vita le piace. = Now Giulia has many friends, and she likes her new life.
+– Mi manca la mia famiglia, dice, ma adesso casa mia è qui. = "I miss my family," she says, "but now my home is here."
+
+@story long-it2 | Un giorno d'inverno | 75 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
+È gennaio. Sono le sette, e fuori è ancora buio. = It's January. It's seven o'clock, and outside it's still dark.
+Paolo si sveglia e guarda dalla finestra. Tutto è bianco. Ha nevicato tutta la notte. = Paolo wakes up and looks out of the window. Everything is white. It snowed all night.
+Beve un caffè, mangia un po' di pane e mette il cappotto. = He drinks a coffee, eats some bread and puts on his coat.
+La macchina è in strada, piena di neve. Paolo vuole partire, ma la macchina non parte. = The car is in the street, full of snow. Paolo wants to leave, but the car won't start.
+– Ancora! dice. = "Again!" he says.
+Telefona in ufficio e dice che arriva in ritardo. = He phones the office and says he'll be late.
+Poi va alla fermata dell'autobus. Fa molto freddo. = Then he walks to the bus stop. It's very cold.
+Sull'autobus una signora anziana è seduta accanto a lui. Sorride e dice: – Che bella giornata! = On the bus an elderly lady is sitting next to him. She smiles and says: "What a lovely day!"
+Paolo guarda dalla finestra. Il sole ^sorge{rises}, e la neve ^brilla{shines} su tutta la città. = Paolo looks out of the window. The sun is rising, and the snow shines over the whole city.
+– Sì, dice. È vero, è bello. = "Yes," he says. "It's true, it's beautiful."
+
+@story long-it3 | L'estate dai nonni | 75 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
+Ogni estate la famiglia va dai nonni, in campagna. = Every summer the family goes to the grandparents' house in the countryside.
+La casa è vicino a un lago, lontano dalla città. È tranquillo, e l'aria è fresca. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
+La mattina i bambini aiutano la nonna in giardino. = In the morning the children help their grandmother in the garden.
+Poi vanno nel bosco con il nonno. = Then they go into the woods with their grandfather.
+A mezzogiorno tutta la famiglia mangia insieme fuori, sotto un grande albero. = At midday the whole family eats together outside, under a big tree.
+La sera i bambini nuotano nel lago, anche se l'acqua è fredda. = In the evening the children swim in the lake, even though the water is cold.
+D'estate fa buio molto tardi. Alle dieci di sera il cielo è ancora blu. = In summer it gets dark very late. At ten in the evening the sky is still blue.
+I bambini non vogliono dormire. Guardano le stelle con il nonno. = The children don't want to sleep. They look at the stars with their grandfather.
+– È il momento più bello dell'anno! dice Giulia. = "It's the best time of the year!" says Giulia.
+
+@story long-it4 | Una telefonata importante | 75 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
+Marco lavora nello stesso ufficio da cinque anni. = Marco has worked in the same office for five years.
+Gli piace il suo lavoro, ma è spesso stanco. = He likes his job, but he's often tired.
+Venerdì è il compleanno di sua figlia, e vuole restare a casa con lei. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
+Mercoledì telefona al suo capo. = On Wednesday he phones his boss.
+– Buongiorno, sono Marco. Ha un minuto? = "Good morning, it's Marco. Do you have a minute?"
+– Sì, certo. Cosa c'è? = "Yes, of course. What is it?"
+– Posso prendere libero venerdì? È il compleanno di mia figlia. = "Can I take Friday off? It's my daughter's birthday."
+Il capo non dice niente per un momento. Marco è nervoso. = The boss says nothing for a moment. Marco is nervous.
+– D'accordo, dice alla fine. La famiglia è importante. Tanti auguri a lei! = "All right," he says at last. "Family is important. Best wishes to her!"
+Marco è molto contento. Venerdì fa una torta con sua figlia. = Marco is very happy. On Friday he makes a cake with his daughter.

@@ -58,4 +58,10 @@ export const NOTES_IT = [
   { id: 'it-double', at: 'notte', tag: 'sounds', title: 'Double consonants are held longer',
     rule: 'A double consonant is really pronounced longer, and it can change the meaning.',
     ex: [['no*tt*e', 'NOT-teh (night)'], ['ca*s*a — ca*ss*a', 'house — till'], ['pa*p*a — pa*pp*a', 'pope — baby food']] },
+  { id: 'it-reflexive', at: 'svegliarsi', tag: 'verbs', title: 'Mi sveglio: verbs with mi, ti, si',
+    rule: 'Many daily-routine verbs take a pronoun that points back to the subject: mi, ti, si, ci, vi, si. In the dictionary they end in -si: alzarsi, lavarsi.',
+    ex: [['*Mi* alzo presto.', 'I get up early.'], ['*Ti* svegli tardi.', 'You wake up late.'], ['Lui *si* veste.', 'He gets dressed.']] },
+  { id: 'it-imperfetto', at: 'epoca', tag: 'verbs', title: 'Abitavo: how things used to be',
+    rule: 'The imperfect describes the past as a background or a habit: -avo, -avi, -ava (and -evo, -ivo). Use the passato prossimo (ho mangiato) for what happened.',
+    ex: [['*Abitavo* a Roma.', 'I used to live in Rome.'], ['*Pioveva* spesso.', 'It often rained.'], ['*Era* facile.', 'It was easy.']] },
 ];
