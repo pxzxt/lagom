@@ -6,7 +6,7 @@
 @unit Ciao!
 ciao | hi; bye | greeting | ciao | *Ciao*, Anna! = Hi, Anna! ; *Ciao*, Marco! = Hi, Marco!
 io | I | pronoun | io | *Io* ^sono{am} Anna. = I'm Anna.
-essere | be | verb | sono, sei, è, siamo, siete, essere, stato, stata, era, ero, erano, sarà, sarò | Io *sono* Anna. = I'm Anna. ; *Sono* Marco. = I'm Marco.
+essere | be | verb | sono, sei, è, siamo, siete, essere, stato, stata, era, ero, erano, sarà, sarò, sia | Io *sono* Anna. = I'm Anna. ; *Sono* Marco. = I'm Marco.
 tu | you (one person, informal) | pronoun | tu, te, ti | *Tu* sei Marco? = Are you Marco? ; Io sono Anna. *Tu* sei Marco. = I'm Anna. You're Marco.
 sì | yes | word | sì | *Sì*, sono Anna. = Yes, I'm Anna.
 no | no | word | no | *No*, sono Giulia. = No, I'm Giulia. ; Sei Marco? – *No*. = Are you Marco? – No.
@@ -53,7 +53,7 @@ tuo | your | pronoun | tuo, tua, tuoi, tue | È *tua* sorella? = Is she your sis
 suo | his, her, its | pronoun | suo, sua, suoi, sue | È *sua* madre. = She's his mother. ; È *suo* figlio. = He's her son.
 
 @unit Avere
-avere | have | verb | ho, hai, ha, abbiamo, avete, hanno, avere, avuto, aveva, avevo, avevano, aver | *Ho* un fratello. = I have a brother. ; Anna *ha* una figlia. = Anna has a daughter.
+avere | have | verb | ho, hai, ha, abbiamo, avete, hanno, avere, avuto, aveva, avevo, avevano, aver, avremmo | *Ho* un fratello. = I have a brother. ; Anna *ha* una figlia. = Anna has a daughter.
 amico | friend | noun · un | amico, amica, amici, amiche | È un *amico*. = He's a friend. ; È la mia *amica* Sofia. = She's my friend Sofia.
 cane | dog | noun · un | cane, cani | Ho un *cane*. = I have a dog.
 gatto | cat | noun · un | gatto, gatti | Hai un *gatto*? = Do you have a cat?
@@ -76,11 +76,11 @@ quando | when | adverb | quando | *Quando*? = When? ; *Quando* sei a casa? = Whe
 
 @unit Fare e andare
 caffè | coffee | noun · un | caffè | Un *caffè*, grazie. = A coffee, please.
-fare | do, make | verb | faccio, fai, fa, facciamo, fate, fanno, fare, fatto, faceva, farlo | Cosa *fai*? = What are you doing? ; *Faccio* il caffè. = I'm making coffee.
+fare | do, make | verb | faccio, fai, fa, facciamo, fate, fanno, fare, fatto, faceva, farlo, facevano | Cosa *fai*? = What are you doing? ; *Faccio* il caffè. = I'm making coffee.
 andare | go | verb | vado, vai, va, andiamo, andate, vanno, andare, andato, andata, andati, andando | *Vado* a casa. = I'm going home. ; Dove *vai*? = Where are you going?
 venire | come | verb | vengo, vieni, viene, veniamo, venite, vengono, venire, venuto, venuta, verrà, venivano | *Vieni* qui! = Come here! ; Marco *viene* a casa. = Marco is coming home.
 volere | want | verb | voglio, vuoi, vuole, vogliamo, volete, vogliono, volere, voluto, vorrei, voleva | *Voglio* un caffè. = I want a coffee. ; *Vorrei* un caffè. = I'd like a coffee.
-potere | can, be able to | verb | posso, puoi, può, possiamo, potete, possono, potere, potuto, potevamo | *Posso* venire? = Can I come? ; Non *posso*. = I can't.
+potere | can, be able to | verb | posso, puoi, può, possiamo, potete, possono, potere, potuto, potevamo, poter | *Posso* venire? = Can I come? ; Non *posso*. = I can't.
 dovere | must, have to | verb | devo, devi, deve, dobbiamo, dovete, devono, dovere, dovuto, doveva, dovevano | *Devo* andare. = I have to go.
 ora | now; hour | adverb | ora, ore | Vado a casa *ora*. = I'm going home now.
 adesso | now | adverb | adesso | Vieni *adesso*! = Come now!
@@ -88,7 +88,7 @@ sempre | always | adverb | sempre | Sono *sempre* qui. = I'm always here.
 mai | never; ever | adverb | mai | Non vado *mai* lì. = I never go there.
 
 @unit Mangiare e bere
-mangiare | eat | verb | mangio, mangi, mangia, mangiamo, mangiate, mangiano, mangiare, mangiato | *Mangio* a casa. = I eat at home. ; Cosa *mangi*? = What are you eating?
+mangiare | eat | verb | mangio, mangi, mangia, mangiamo, mangiate, mangiano, mangiare, mangiato, mangiavano | *Mangio* a casa. = I eat at home. ; Cosa *mangi*? = What are you eating?
 bere | drink | verb | bevo, bevi, beve, beviamo, bevete, bevono, bere, bevuto | *Bevo* un caffè. = I'm having a coffee.
 acqua | water | noun · una | acqua | Bevo *acqua*. = I drink water. ; Dov'è l'*acqua*? = Where's the water?
 pane | bread | noun · un | pane | Mangio il *pane*. = I'm eating the bread.
@@ -152,7 +152,7 @@ inglese | English | adjective | inglese, inglesi | Parlo *inglese*. = I speak En
 dire | say, tell | verb | dico, dici, dice, diciamo, dite, dicono, dire, detto | Cosa *dici*? = What are you saying? ; Marco *dice* di no. = Marco says no.
 lo | it, him | pronoun | lo, l', li | *Lo* ^so{know}. = I know (it).
 sapere | know | verb | so, sai, sa, sappiamo, sapete, sanno, sapere, saputo | Non lo *so*. = I don't know. ; *Sai* dov'è Marco? = Do you know where Marco is?
-capire | understand | verb | capisco, capisci, capisce, capiamo, capite, capiscono, capire, capito | Non *capisco*. = I don't understand. ; *Capisci* l'italiano? = Do you understand Italian?
+capire | understand | verb | capisco, capisci, capisce, capiamo, capite, capiscono, capire, capito, capiscano | Non *capisco*. = I don't understand. ; *Capisci* l'italiano? = Do you understand Italian?
 libro | book | noun · un | libro, libri | È un *libro*. = It's a book. ; Dov'è il mio *libro*? = Where's my book?
 leggere | read | verb | leggo, leggi, legge, leggiamo, leggete, leggono, leggere, letto, leggeva | *Leggo* un libro. = I'm reading a book.
 scrivere | write | verb | scrivo, scrivi, scrive, scriviamo, scrivete, scrivono, scrivere, scritto, scritte, scriveva | *Scrivo* a mia madre. = I'm writing to my mother.
@@ -165,7 +165,7 @@ per favore | please | greeting | favore | Un caffè, per *favore*. = A coffee, p
 @unit Grande e piccolo
 grande | big | adjective | grande, grandi | La casa è *grande*. = The house is big.
 piccolo | small | adjective | piccolo, piccola, piccoli, piccole | È un *piccolo* cane. = It's a small dog. ; La mia casa è *piccola*. = My house is small.
-bello | beautiful, nice | adjective | bello, bella, belli, belle, bel, bellissimo, bellissima | Che *bella* casa! = What a beautiful house! ; Roma è *bella*. = Rome is beautiful.
+bello | beautiful, nice | adjective | bello, bella, belli, belle, bel, bellissimo, bellissima, bei | Che *bella* casa! = What a beautiful house! ; Roma è *bella*. = Rome is beautiful.
 brutto | ugly; bad | adjective | brutto, brutta, brutte | Non è *brutto*. = It's not ugly.
 nuovo | new | adjective | nuovo, nuova, nuovi, nuove | È una macchina *nuova*. = It's a new car.
 vecchio | old | adjective | vecchio, vecchia, vecchi, vecchie | Il mio cane è *vecchio*. = My dog is old.
@@ -192,7 +192,7 @@ tempo | weather; time | noun · un | tempo | Che *tempo* fa? = What's the weathe
 sole | sun | noun · un | sole | C'è il *sole*. = It's sunny.
 piacere | please, like (mi piace = I like) | verb | piace, piacciono, piacere, piaciuto | Mi *piace* il caffè. = I like coffee. ; Ti *piace* Roma? = Do you like Rome?
 pioggia | rain | noun · una | pioggia | Non mi piace la *pioggia*. = I don't like rain.
-piovere | rain | verb | piove, pioveva, piovuto, piovere | *Piove*. = It's raining. ; Oggi *piove* molto. = It's raining a lot today.
+piovere | rain | verb | piove, pioveva, piovuto, piovere, piova | *Piove*. = It's raining. ; Oggi *piove* molto. = It's raining a lot today.
 neve | snow | noun · una | neve | C'è la *neve*! = There's snow!
 vento | wind | noun · un | vento | C'è molto *vento*. = It's very windy.
 estate | summer | noun · una | estate | In *estate* fa caldo. = In summer it's hot.
@@ -202,8 +202,8 @@ mare | sea | noun · un | mare | Vado al *mare*. = I'm going to the seaside.
 
 @unit Vedere e sentire
 vedere | see | verb | vedo, vedi, vede, vediamo, vedete, vedono, vedere, visto | *Vedo* Marco. = I see Marco. ; Ci *vediamo* domani! = See you tomorrow!
-guardare | look at, watch | verb | guardo, guardi, guarda, guardiamo, guardate, guardano, guardare, guardato | *Guarda*! = Look! ; *Guardo* il cielo. = I'm looking at the sky.
-sentire | hear; feel | verb | sento, senti, sente, sentiamo, sentite, sentono, sentire, sentito | Mi *senti*? = Can you hear me? ; Non *sento* bene. = I can't hear well.
+guardare | look at, watch | verb | guardo, guardi, guarda, guardiamo, guardate, guardano, guardare, guardato, guardavano | *Guarda*! = Look! ; *Guardo* il cielo. = I'm looking at the sky.
+sentire | hear; feel | verb | sento, senti, sente, sentiamo, sentite, sentono, sentire, sentito, sentiva | Mi *senti*? = Can you hear me? ; Non *sento* bene. = I can't hear well.
 ascoltare | listen | verb | ascolto, ascolti, ascolta, ascoltiamo, ascoltate, ascoltano, ascoltare, ascoltato | *Ascolta*! = Listen! ; Non mi *ascolti*! = You're not listening to me!
 cercare | look for | verb | cerco, cerchi, cerca, cerchiamo, cercate, cercano, cercare, cercato | *Cerco* la stazione. = I'm looking for the station.
 trovare | find | verb | trovo, trovi, trova, troviamo, trovate, trovano, trovare, trovato | Non *trovo* il mio libro. = I can't find my book.
@@ -249,7 +249,7 @@ stanco | tired | adjective | stanco, stanca, stanchi | Sono molto *stanco*. = I'
 malato | ill | adjective | malato, malata | Marco è *malato*. = Marco is ill.
 paura | fear | noun · una | paura | Ho *paura*. = I'm scared.
 amare | love | verb | amo, ami, ama, amiamo, amate, amano, amare, amato | Ti *amo*. = I love you.
-pensare | think | verb | penso, pensi, pensa, pensiamo, pensate, pensano, pensare, pensato | *Penso* di sì. = I think so. ; A cosa *pensi*? = What are you thinking about?
+pensare | think | verb | penso, pensi, pensa, pensiamo, pensate, pensano, pensare, pensato, pensava | *Penso* di sì. = I think so. ; A cosa *pensi*? = What are you thinking about?
 credere | believe | verb | credo, credi, crede, crediamo, credete, credono, credere, creduto | *Credo* di no. = I don't think so. ; Non ti *credo*. = I don't believe you.
 sperare | hope | verb | spero, speri, spera, speriamo, sperate, sperano, sperare, sperato | *Spero* di sì. = I hope so.
 
@@ -257,7 +257,7 @@ sperare | hope | verb | spero, speri, spera, speriamo, sperate, sperano, sperare
 arrivare | arrive | verb | arrivo, arrivi, arriva, arriviamo, arrivate, arrivano, arrivare, arrivato, arrivata, arrivati | *Arrivo*! = I'm coming! ; Il treno *arriva* alle otto. = The train arrives at eight.
 partire | leave | verb | parto, parti, parte, partiamo, partite, partono, partire, partito, partita | *Parto* domani. = I'm leaving tomorrow.
 tornare | come back, return | verb | torno, torni, torna, torniamo, tornate, tornano, tornare, tornato, tornata | *Torno* a casa. = I'm going back home. ; Quando *torni*? = When are you coming back?
-uscire | go out | verb | esco, esci, esce, usciamo, uscite, escono, uscire, uscito, uscita | *Esco* questa sera. = I'm going out this evening. ; Vuoi *uscire*? = Do you want to go out?
+uscire | go out | verb | esco, esci, esce, usciamo, uscite, escono, uscire, uscito, uscita, usciti | *Esco* questa sera. = I'm going out this evening. ; Vuoi *uscire*? = Do you want to go out?
 entrare | come in, go in | verb | entro, entri, entra, entriamo, entrate, entrano, entrare, entrato | *Entra*! = Come in! ; *Entriamo* nel negozio. = Let's go into the shop.
 restare | stay | verb | resto, resti, resta, restiamo, restate, restano, restare, restato, restava | *Resto* a casa oggi. = I'm staying at home today.
 finire | finish | verb | finisco, finisci, finisce, finiamo, finite, finiscono, finire, finito, finita | Ho *finito*! = I've finished! ; La scuola *finisce* alle quattro. = School finishes at four.
@@ -369,9 +369,9 @@ così | so, like this | adverb | così | È *così* bello! = It's so beautiful! 
 quasi | almost | adverb | quasi | Ho *quasi* finito. = I've almost finished.
 
 @unit Lungo e corto
-lungo | long | adjective | lungo, lunga, lunghi | Ha i capelli *lunghi*. = She has long hair. ; La settimana è *lunga*. = The week is long.
+lungo | long | adjective | lungo, lunga, lunghi, lunghe | Ha i capelli *lunghi*. = She has long hair. ; La settimana è *lunga*. = The week is long.
 corto | short | adjective | corto, corta, corti | Ha i capelli *corti*. = He has short hair.
-alto | tall, high | adjective | alto, alta, alti | Marco è molto *alto*. = Marco is very tall.
+alto | tall, high | adjective | alto, alta, alti, altissime | Marco è molto *alto*. = Marco is very tall.
 basso | short, low | adjective | basso, bassa | Mio fratello è *basso*. = My brother is short.
 giovane | young | adjective | giovane, giovani | È molto *giovane*. = She's very young.
 ricco | rich | adjective | ricco, ricca | È *ricco*. = He's rich.
@@ -412,7 +412,7 @@ capo | boss; head | noun · un | capo | Il mio *capo* è gentile. = My boss is k
 riunione | meeting | noun · una | riunione | Ho una *riunione* alle dieci. = I have a meeting at ten.
 cliente | customer | noun · un | cliente, clienti | Il *cliente* aspetta. = The customer is waiting.
 computer | computer | noun · un | computer | Ho un *computer* nuovo. = I have a new computer.
-funzionare | work (machine) | verb | funziona, funzionano, funzionare | Non *funziona*. = It doesn't work.
+funzionare | work (machine) | verb | funziona, funzionano, funzionare, funzionato | Non *funziona*. = It doesn't work.
 messaggio | message | noun · un | messaggio, messaggi | Hai un *messaggio*. = You have a message.
 mandare | send | verb | mando, mandi, manda, mandiamo, mandate, mandano, mandare, mandato | Ti *mando* un messaggio. = I'll send you a message.
 problema | problem | noun · un | problema, problemi | Non c'è *problema*! = No problem! ; C'è un *problema*. = There's a problem.
@@ -433,7 +433,7 @@ studiare | study | verb | studio, studi, studia, studiamo, studiate, studiano, s
 domanda | question | noun · una | domanda, domande | Ho una *domanda*. = I have a question.
 quale | which | pronoun | quale, quali, qual | *Quale* vuoi? = Which one do you want? ; *Qual* è il tuo nome? = What's your name?
 risposta | answer | noun · una | risposta, risposte | Qual è la *risposta*? = What's the answer?
-esame | exam | noun · un | esame | Domani ho un *esame*. = I have an exam tomorrow.
+esame | exam | noun · un | esame, esami | Domani ho un *esame*. = I have an exam tomorrow.
 spiegare | explain | verb | spiego, spieghi, spiega, spiegare, spiegato | Puoi *spiegare*? = Can you explain?
 dimenticare | forget | verb | dimentico, dimentichi, dimentica, dimenticare, dimenticato | Ho *dimenticato*! = I forgot! ; Non *dimenticare* la borsa. = Don't forget your bag.
 ricordare | remember | verb | ricordo, ricordi, ricorda, ricordare, ricordato | *Ricordi* Marco? = Do you remember Marco?
@@ -619,7 +619,7 @@ tenere | hold, keep | verb | tengo, tieni, tiene, teniamo, tenere, tenuto | *Tie
 scegliere | choose | verb | scelgo, scegli, sceglie, scegliere, scelto | *Scegli* una carta. = Choose a card.
 cambiare | change | verb | cambio, cambi, cambia, cambiare, cambiato, cambiamo | Sei *cambiato*! = You've changed!
 continuare | continue | verb | continuo, continui, continua, continuare, continuato | *Continua*! = Keep going!
-fermare | stop | verb | fermo, fermi, ferma, fermare, fermato | *Ferma*! = Stop! ; L'autobus si *ferma* qui. = The bus stops here.
+fermare | stop | verb | fermo, fermi, ferma, fermare, fermato, fermarsi | *Ferma*! = Stop! ; L'autobus si *ferma* qui. = The bus stops here.
 usare | use | verb | uso, usi, usa, usare, usato, usiamo, usate | Posso *usare* il tuo telefono? = Can I use your phone?
 incontrare | meet | verb | incontro, incontri, incontra, incontrare, incontrato | Ho *incontrato* Marco ieri. = I met Marco yesterday.
 mostrare | show | verb | mostro, mostri, mostra, mostrare, mostrato | Ti *mostro* la mia casa. = I'll show you my house.
@@ -631,7 +631,7 @@ perdere | lose; miss | verb | perdo, perdi, perde, perdere, perso, perdiamo | Ho
 guidare | drive | verb | guido, guidi, guida, guidare, guidato | Sai *guidare*? = Can you drive?
 lasciare | leave, let | verb | lascio, lasci, lascia, lasciare, lasciato | *Lascio* la chiave qui. = I'm leaving the key here.
 chiedere | ask | verb | chiedo, chiedi, chiede, chiedere, chiesto | *Chiedo* a Marco. = I'm asking Marco.
-rispondere | answer | verb | rispondo, rispondi, risponde, rispondere, risposto | Non *risponde*. = He's not answering.
+rispondere | answer | verb | rispondo, rispondi, risponde, rispondere, risposto, rispondeva | Non *risponde*. = He's not answering.
 
 @unit Al ristorante
 cameriere | waiter | noun · un | cameriere, cameriera | Il *cameriere* arriva. = The waiter is coming.
@@ -660,7 +660,7 @@ fine | end | noun · una | fine | È la *fine* del film. = It's the end of the f
 futuro | future | noun · un | futuro | Penso al *futuro*. = I'm thinking about the future.
 attenzione | attention, careful | noun · una | attenzione | *Attenzione*! = Careful!
 altro | other | adjective | altro, altra, altri, altre | Vorrei un *altro* caffè. = I'd like another coffee. ; Gli *altri* sono qui. = The others are here.
-stesso | same | adjective | stesso, stessa | È lo *stesso* libro. = It's the same book.
+stesso | same | adjective | stesso, stessa, stessi | È lo *stesso* libro. = It's the same book.
 qualcuno | someone | pronoun | qualcuno | C'è *qualcuno*? = Is anyone there?
 qualcosa | something | pronoun | qualcosa | Vuoi *qualcosa*? = Do you want something?
 nessuno | nobody, no one | pronoun | nessuno, nessuna, nessun | Non c'è *nessuno*. = There's nobody here.
@@ -706,7 +706,7 @@ mondo | world | noun · un | mondo | È il paese più bello del *mondo*! = It's 
 
 @unit Aiuto!
 emergenza | emergency | noun · una | emergenza | È un'*emergenza*! = It's an emergency!
-incidente | accident | noun · un | incidente | C'è stato un *incidente*. = There's been an accident.
+incidente | accident | noun · un | incidente, incidenti | C'è stato un *incidente*. = There's been an accident.
 polizia | police | noun · una | polizia | Chiamate la *polizia*! = Call the police!
 pericolo | danger | noun · un | pericolo | Non c'è *pericolo*. = There's no danger.
 ladro | thief | noun · un | ladro | Al *ladro*! = Stop, thief!
@@ -797,7 +797,7 @@ partita | match, game | noun · una | partita | Guardiamo la *partita* stasera? 
 giocatore | player | noun · un | giocatore, giocatrice, giocatori | È un bravo *giocatore*. = He's a good player.
 palla | ball | noun · una | palla, pallone | I bambini giocano a *palla*. = The children are playing ball.
 piscina | swimming pool | noun · una | piscina | Vado in *piscina*. = I'm going to the pool.
-passeggiata | walk | noun · una | passeggiata | Facciamo una *passeggiata*? = Shall we go for a walk?
+passeggiata | walk | noun · una | passeggiata, passeggiate | Facciamo una *passeggiata*? = Shall we go for a walk?
 corsa | race; run | noun · una | corsa | Ha vinto la *corsa*. = He won the race.
 palestra | gym | noun · una | palestra | Vado in *palestra* ogni giorno. = I go to the gym every day.
 
@@ -1256,7 +1256,7 @@ zanzara | mosquito | noun · una | zanzara, zanzare | In estate ci sono tante *z
 gallina | hen | noun · una | gallina, galline | Abbiamo delle *galline* in campagna. = We have hens in the countryside.
 
 @unit Parole frequenti 1
-giusto | right, fair | adjective | giusto, giusta, giusti | Hai ragione, è *giusto*. = You're right, it's fair. ; È la risposta *giusta*. = It's the right answer.
+giusto | right, fair | adjective | giusto, giusta, giusti, giuste | Hai ragione, è *giusto*. = You're right, it's fair. ; È la risposta *giusta*. = It's the right answer.
 poco | little, not much | adverb | poco, poca, pochi, poche | Ho *poco* tempo. = I have little time. ; Ci sono *pochi* turisti. = There are few tourists.
 fino | until, as far as | preposition | fino | Lavoro *fino* alle sei. = I work until six.
 durante | during | preposition | durante | Non parlare *durante* il film. = Don't talk during the film.
@@ -1336,7 +1336,7 @@ interessante | interesting | adjective | interessante | Il libro è molto *inter
 pericoloso | dangerous | adjective | pericoloso, pericolosa | Questa strada è *pericolosa*. = This road is dangerous.
 necessario | necessary | adjective | necessario, necessaria | Non è *necessario*. = It's not necessary.
 simile | similar | adjective | simile, simili | Sono molto *simili*. = They're very similar.
-pubblico | public; audience | adjective | pubblico, pubblica | È un luogo *pubblico*. = It's a public place.
+pubblico | public; audience | adjective | pubblico, pubblica, pubblici | È un luogo *pubblico*. = It's a public place.
 umano | human | adjective | umano, umana | È un errore *umano*. = It's a human error.
 intero | whole | adjective | intero, intera | Ho dormito tutto il giorno *intero*. = I slept the whole day.
 responsabile | responsible | adjective | responsabile | Chi è il *responsabile*? = Who is in charge?
@@ -1430,3 +1430,224 @@ ringraziare | thank | verb | ringraziare, ringrazio, ringrazia | *Ringrazio* tut
 nostro | our | pronoun | nostro, nostra, nostri, nostre | È la *nostra* casa. = It's our house. ; I *nostri* amici arrivano domani. = Our friends arrive tomorrow.
 vostro | your (plural) | pronoun | vostro, vostra, vostri, vostre | È la *vostra* macchina? = Is it your car?
 là | there | adverb | là, lì | Il libro è *lì*, sul tavolo. = The book is there, on the table.
+
+@unit Adattarsi
+adattarsi | adapt | verb | adattarsi, adattare, adattato | Bisogna *adattarsi*. = You have to adapt.
+esprimere | express | verb | esprimere, esprime, espresso | È difficile *esprimere* i ^sentimenti{feelings}. = It's hard to express feelings.
+abituarsi | get used to | verb | abituarsi, abituato, abituata | Non sono *abituato* al freddo. = I'm not used to the cold.
+dedicare | devote | verb | dedicare, dedica, dedicato | *Dedica* molto tempo alla musica. = She devotes a lot of time to music.
+includere | include | verb | includere, include, incluso | Il prezzo *include* la colazione. = The price includes breakfast.
+migliorare | improve | verb | migliorare, migliora, migliorato | Voglio *migliorare* il mio italiano. = I want to improve my Italian.
+peggiorare | get worse | verb | peggiorare, peggiora, peggiorato | Il tempo è *peggiorato*. = The weather got worse.
+semplificare | simplify | verb | semplificare, semplifica, semplificato | La ^tecnologia{technology} *semplifica* la vita. = Technology makes life simpler.
+prevenire | prevent | verb | prevenire, previene, prevenuto | Vogliamo *prevenire* gli incidenti. = We want to prevent accidents.
+distribuire | distribute | verb | distribuire, distribuisce, distribuito | Dobbiamo *distribuire* il lavoro. = We have to share out the work.
+
+@unit Conoscenze e requisiti
+legame | link, bond | noun · un | legame, legami | C'è un *legame* tra ^sonno{sleep} e salute. = There's a link between sleep and health.
+contesto | context | noun · un | contesto | La parola cambia ^significato{meaning} nel *contesto*. = The word changes meaning in context.
+condizione | condition | noun · una | condizione, condizioni | Quali sono le *condizioni*? = What are the conditions?
+requisito | requirement | noun · un | requisito, requisiti | L'italiano è un *requisito* per il lavoro. = Italian is a requirement for the job.
+qualità | quality | noun · una | qualità | I vestiti sono di buona *qualità*. = The clothes are good quality.
+sforzo | effort | noun · uno | sforzo, sforzi | Grazie per lo *sforzo*! = Thanks for the effort!
+capacità | ability | noun · una | capacità | Ha una grande *capacità* di ascoltare. = She has a great ability to listen.
+conoscenza | knowledge | noun · una | conoscenza, conoscenze | Ha una buona *conoscenza* dell'italiano. = He has a good knowledge of Italian.
+competenza | skill, competence | noun · una | competenza, competenze | Cerchiamo qualcuno con le giuste *competenze*. = We're looking for someone with the right skills.
+atteggiamento | attitude | noun · un | atteggiamento | Ha un *atteggiamento* positivo. = She has a positive attitude.
+valore | value | noun · un | valore, valori | Abbiamo gli stessi *valori*. = We share the same values.
+cultura | culture | noun · una | cultura | Mi interessa la *cultura* italiana. = I'm interested in Italian culture.
+religione | religion | noun · una | religione | Abbiamo parlato di *religione*. = We talked about religion.
+
+@unit Giusto o ingiusto
+notevole | considerable | adjective | notevole | C'è una differenza *notevole*. = There's a considerable difference.
+decisivo | decisive | adjective | decisivo, decisiva | È un momento *decisivo*. = It's a decisive moment.
+essenziale | essential | adjective | essenziale | È *essenziale* che tutti capiscano. = It's essential that everyone understands.
+adatto | suitable | adjective | adatto, adatta | È un momento *adatto*? = Is it a suitable time?
+disponibile | available | adjective | disponibile, disponibili | Il servizio è *disponibile* tutto il giorno. = The service is available all day.
+indipendente | independent | adjective | indipendente | È una donna *indipendente*. = She's an independent woman.
+ragionevole | reasonable | adjective | ragionevole | Il prezzo è *ragionevole*. = The price is reasonable.
+ingiusto | unfair | adjective | ingiusto, ingiusta | La vita a volte è *ingiusta*. = Life is sometimes unfair.
+efficiente | efficient | adjective | efficiente | Lavora in modo molto *efficiente*. = She works very efficiently.
+sostenibile | sustainable | adjective | sostenibile | Abbiamo bisogno di una società *sostenibile*. = We need a sustainable society.
+uguaglianza | equality | noun · la | uguaglianza | Crediamo nell'*uguaglianza*. = We believe in equality.
+
+@unit Argomentare
+tuttavia | however | adverb | tuttavia | Il piano era buono. *Tuttavia* non ha funzionato. = The plan was good. However, it didn't work.
+pertanto | therefore | adverb | pertanto | Piove, *pertanto* restiamo a casa. = It's raining, therefore we're staying at home.
+purché | provided that | conjunction | purché | Vengo, *purché* non piova. = I'll come, provided it doesn't rain.
+nonostante | despite | preposition | nonostante | *Nonostante* la pioggia, siamo usciti. = Despite the rain, we went out.
+sebbene | although | conjunction | sebbene | *Sebbene* sia stanco, lavoro. = Although I'm tired, I'm working.
+ossia | that is | conjunction | ossia | Ci vediamo venerdì, *ossia* tra tre giorni. = See you on Friday, that is in three days.
+infine | finally, lastly | adverb | infine | *Infine*, vorrei ringraziare tutti. = Lastly, I'd like to thank everyone.
+
+@unit Burocrazia
+modulo | form | noun · un | modulo, moduli | Scrivi qui sul *modulo*, per favore. = Write here on the form, please.
+certificato | certificate | noun · un | certificato | Ti serve un *certificato* medico. = You need a medical certificate.
+assicurazione | insurance | noun · una | assicurazione | Hai l'*assicurazione* per la macchina? = Do you have car insurance?
+contributo | contribution; allowance | noun · un | contributo, contributi | La famiglia riceve un *contributo* per i figli. = The family gets an allowance for the children.
+congedo | leave | noun · un | congedo | È in *congedo* di ^maternità{maternity}. = She's on maternity leave.
+
+@unit Il lavoro 3
+flessibile | flexible | adjective | flessibile | Sono una persona *flessibile*. = I'm a flexible person.
+orario | timetable; working hours | noun · un | orario, orari | Ho un *orario* flessibile. = I have flexible hours.
+straordinario | overtime; extraordinary | noun · uno | straordinario, straordinari | Ieri ho fatto lo *straordinario*. = Yesterday I worked overtime.
+conferenza | conference | noun · una | conferenza | Va a una *conferenza* a Milano. = She's going to a conference in Milan.
+priorità | priority | noun · una | priorità | La salute è la mia *priorità*. = Health is my priority.
+scadenza | deadline; expiry | noun · una | scadenza | La *scadenza* è venerdì. = The deadline is Friday.
+
+@unit Tecnologia e scienza
+invenzione | invention | noun · una | invenzione | Il telefono è una grande *invenzione*. = The telephone is a great invention.
+elettrico | electric | adjective | elettrico, elettrica | Ha comprato una macchina *elettrica*. = He bought an electric car.
+solare | solar | adjective | solare | La casa usa l'energia *solare*. = The house uses solar energy.
+pianeta | planet | noun · un | pianeta, pianeti | La Terra è un *pianeta*. = The Earth is a planet.
+universo | universe | noun · un | universo | L'*universo* è molto grande. = The universe is very big.
+atmosfera | atmosphere | noun · una | atmosfera | C'era una bella *atmosfera* alla festa. = There was a nice atmosphere at the party.
+
+@unit Cultura 3
+poesia | poem; poetry | noun · una | poesia, poesie | Ha letto una *poesia* ad alta voce. = He read a poem aloud.
+regista | director | noun · un | regista | Il *regista* ha vinto un ^premio{prize}. = The director won a prize.
+spettacolo | show | noun · uno | spettacolo | Lo *spettacolo* comincia alle otto. = The show starts at eight.
+recensione | review | noun · una | recensione, recensioni | Il film ha avuto buone *recensioni*. = The film got good reviews.
+strumento | instrument; tool | noun · uno | strumento, strumenti | Suoni uno *strumento*? = Do you play an instrument?
+orchestra | orchestra | noun · un' | orchestra | L'*orchestra* suona stasera. = The orchestra is playing tonight.
+
+@unit Stare bene dentro
+ansia | anxiety | noun · l' | ansia | Ha l'*ansia* prima degli esami. = She gets anxious before exams.
+preoccupazione | worry | noun · una | preoccupazione, preoccupazioni | Non ho *preoccupazioni*. = I have no worries.
+psicologo | psychologist | noun · uno | psicologo, psicologa | Parla con una *psicologa*. = She talks to a psychologist.
+terapia | therapy | noun · una | terapia | La *terapia* può aiutare. = Therapy can help.
+
+@unit Trasporti pubblici
+trasporto | transport | noun · un | trasporto, trasporti | Uso i *trasporti* pubblici. = I use public transport.
+pendolare | commuter | noun · un | pendolare, pendolari | Molti *pendolari* prendono il treno. = Many commuters take the train.
+tram | tram | noun · un | tram | Prendi il *tram* per il centro. = Take the tram to the centre.
+traghetto | ferry | noun · un | traghetto | Prendiamo il *traghetto* per l'isola. = We take the ferry to the island.
+abbonamento | season ticket, subscription | noun · un | abbonamento | Ho l'*abbonamento* ^mensile{monthly}. = I have a monthly pass.
+
+@unit Scuola 3
+elementare | primary (school) | adjective | elementare, elementari | Mio figlio va alle *elementari*. = My son goes to primary school.
+asilo | nursery school | noun · un | asilo | Portiamo la bambina all'*asilo*. = We take our daughter to nursery.
+preside | head teacher | noun · un | preside | Il *preside* vuole parlare con te. = The head teacher wants to talk to you.
+intervallo | break | noun · un | intervallo | I bambini giocano durante l'*intervallo*. = The children play during break.
+tema | essay; theme | noun · un | tema | Scrivo un *tema* sul clima. = I'm writing an essay on the climate.
+
+@unit Previsioni del tempo
+previsioni | forecast | noun · plural | previsioni | Secondo le *previsioni* domani c'è il sole. = According to the forecast it'll be sunny tomorrow.
+nuvoloso | cloudy | adjective | nuvoloso, nuvolosa | Oggi è *nuvoloso*. = It's cloudy today.
+soleggiato | sunny | adjective | soleggiato, soleggiata | Sarà un fine settimana *soleggiato*. = It'll be a sunny weekend.
+piovoso | rainy | adjective | piovoso, piovosa | È stata un'estate *piovosa*. = It was a rainy summer.
+ventoso | windy | adjective | ventoso, ventosa | Al mare è *ventoso*. = It's windy by the sea.
+afoso | muggy | adjective | afoso, afosa | In agosto è molto *afoso*. = In August it's very muggy.
+contadino | farmer | noun · un | contadino, contadini | Il *contadino* ha molte mucche. = The farmer has many cows.
+siccità | drought | noun · la | siccità | La *siccità* è un problema per i contadini. = The drought is a problem for farmers.
+
+@unit Amore e conflitti
+geloso | jealous | adjective | geloso, gelosa | È *geloso* dei suoi amici. = He's jealous of her friends.
+compromesso | compromise | noun · un | compromesso | Abbiamo trovato un *compromesso*. = We found a compromise.
+divorzio | divorce | noun · un | divorzio | Il *divorzio* è stato difficile per i bambini. = The divorce was hard for the children.
+fidanzarsi | get engaged | verb | fidanzarsi, fidanzati, fidanzato, fidanzata | Si sono *fidanzati*! = They got engaged!
+frequentarsi | date, see each other | verb | frequentarsi, frequentano, frequentare | Si *frequentano* da un anno. = They've been seeing each other for a year.
+
+@unit In cucina 2
+ingrediente | ingredient | noun · un | ingrediente, ingredienti | Quali *ingredienti* servono? = Which ingredients are needed?
+sbucciare | peel | verb | sbucciare, sbuccia | Puoi *sbucciare* le patate? = Can you peel the potatoes?
+grigliare | grill | verb | grigliare, griglia, grigliato | Facciamo il pesce alla *griglia*. = We're grilling fish.
+piccante | spicy | adjective | piccante | Il cibo è un po' troppo *piccante*. = The food is a bit too spicy.
+
+@unit Mestieri 2
+elettricista | electrician | noun · un | elettricista | Ci serve un *elettricista*. = We need an electrician.
+falegname | carpenter | noun · un | falegname | Il *falegname* fa una cucina nuova. = The carpenter is making a new kitchen.
+idraulico | plumber | noun · un | idraulico | Chiama un *idraulico*! = Call a plumber!
+architetto | architect | noun · un | architetto | L'*architetto* ha ^progettato{designed} la casa. = The architect designed the house.
+fotografo | photographer | noun · un | fotografo, fotografa | Il *fotografo* ha fatto foto al matrimonio. = The photographer took photos at the wedding.
+
+@unit Vestiti 2
+gonna | skirt | noun · una | gonna, gonne | Ha comprato una *gonna* nuova. = She bought a new skirt.
+cravatta | tie | noun · una | cravatta | Devo mettere la *cravatta*? = Do I have to wear a tie?
+sciarpa | scarf | noun · una | sciarpa | Metti la *sciarpa*, fa freddo. = Put on your scarf, it's cold.
+stivali | boots | noun · plural | stivale, stivali | Metti gli *stivali*, piove. = Put on your boots, it's raining.
+sandali | sandals | noun · plural | sandalo, sandali | D'estate porto i *sandali*. = In summer I wear sandals.
+gioiello | piece of jewellery | noun · un | gioiello, gioielli | Ha tanti bei *gioielli*. = She has lots of nice jewellery.
+collana | necklace | noun · una | collana | È una *collana* della nonna. = It's a necklace from grandma.
+
+@unit Successo e difficoltà
+fallimento | failure | noun · un | fallimento | Un *fallimento* non è la fine. = A failure isn't the end.
+sfida | challenge | noun · una | sfida, sfide | È una grande *sfida*. = It's a big challenge.
+ostacolo | obstacle | noun · un | ostacolo, ostacoli | Ci sono molti *ostacoli*. = There are many obstacles.
+difficoltà | difficulty | noun · una | difficoltà | Ha *difficoltà* con la ^matematica{maths}. = He has difficulties with maths.
+ambizione | ambition | noun · un' | ambizione, ambizioni | Ha grandi *ambizioni*. = She has big ambitions.
+
+@unit Politica
+elezioni | election | noun · plural | elezioni | Le *elezioni* sono a settembre. = The elections are in September.
+parlamento | parliament | noun · il | parlamento | Il *parlamento* ha ^approvato{passed} la legge. = Parliament passed the law.
+ministro | minister | noun · un | ministro | Il *ministro* ha risposto alle domande. = The minister answered the questions.
+re | king | noun · un | re | La Spagna ha un *re*. = Spain has a king.
+dibattito | debate | noun · un | dibattito | C'è stato un *dibattito* ^vivace{lively}. = There was a lively debate.
+manifestazione | demonstration | noun · una | manifestazione | ^Migliaia{thousands} di persone sono andate alla *manifestazione*. = Thousands of people went to the demonstration.
+protestare | protest | verb | protestare, protestano, protestato | Gli studenti *protestano*. = The students are protesting.
+referendum | referendum | noun · un | referendum | Ci sarà un *referendum*. = There will be a referendum.
+
+@unit Legge 2
+rapina | robbery | noun · una | rapina | C'è stata una *rapina* in banca. = There was a bank robbery.
+truffa | scam, fraud | noun · una | truffa | È una *truffa*! = It's a scam!
+condannare | sentence, condemn | verb | condannare, condannato | È stato *condannato* a due anni. = He was sentenced to two years.
+innocente | innocent | adjective | innocente | Dice di essere *innocente*. = He says he's innocent.
+testimoniare | testify | verb | testimoniare, testimonia, testimoniato | Ha *testimoniato* in tribunale. = She testified in court.
+
+@unit In ospedale
+allergia | allergy | noun · un' | allergia, allergie, allergico, allergica | Hai *allergie*? = Do you have any allergies? ; Sono *allergico* alle ^noci{nuts}. = I'm allergic to nuts.
+vaccino | vaccine | noun · un | vaccino | Hai fatto il *vaccino*? = Have you had the vaccine?
+pressione | pressure; blood pressure | noun · la | pressione | Il medico mi ha misurato la *pressione*. = The doctor measured my blood pressure.
+operazione | operation | noun · un' | operazione | L'*operazione* è andata bene. = The operation went well.
+
+@unit Piccoli animali
+scoiattolo | squirrel | noun · uno | scoiattolo | Uno *scoiattolo* ^salta{jumps} sull'albero. = A squirrel jumps on the tree.
+riccio | hedgehog; curly | noun · un | riccio | Un *riccio* vive nel giardino. = A hedgehog lives in the garden.
+ragno | spider | noun · un | ragno, ragni | C'è un *ragno* in bagno! = There's a spider in the bathroom!
+formica | ant | noun · una | formica, formiche | Ci sono le *formiche* in cucina. = There are ants in the kitchen.
+
+@unit Il mondo
+continente | continent | noun · un | continente | L'Africa è un grande *continente*. = Africa is a big continent.
+confine | border | noun · un | confine | Siamo vicino al *confine* con la Francia. = We're near the border with France.
+regione | region | noun · una | regione, regioni | L'Italia ha venti *regioni*. = Italy has twenty regions.
+capitale | capital | noun · una | capitale | Roma è la *capitale* d'Italia. = Rome is the capital of Italy.
+
+@unit Parole frequenti 5
+forza | strength, force | noun · la | forza | Non ho più *forza*. = I have no strength left. ; *Forza*! = Come on!
+faccia | face | noun · la | faccia | Lavati la *faccia*! = Wash your face!
+passato | past | noun · il | passato | Non pensare al *passato*. = Don't think about the past.
+genere | kind, type; gender | noun · il | genere | Che *genere* di musica ascolti? = What kind of music do you listen to?
+unico | only, unique | adjective | unico, unica | Sei la mia *unica* amica qui. = You're my only friend here.
+passo | step | noun · il | passo, passi | Un *passo* alla volta. = One step at a time.
+sistema | system | noun · il | sistema | Il *sistema* non funziona. = The system isn't working.
+nave | ship | noun · la | nave, navi | La *nave* parte alle dieci. = The ship leaves at ten.
+informazione | information | noun · un' | informazione, informazioni | Mi servono più *informazioni*. = I need more information.
+generale | general | adjective | generale | In *generale* sono d'accordo. = In general I agree.
+peggio | worse | adverb | peggio | Oggi sto *peggio*. = Today I feel worse.
+sala | hall, room | noun · la | sala | La riunione è nella *sala* grande. = The meeting is in the big room.
+base | base, basis | noun · la | base | La *base* è importante. = The basics are important.
+relazione | relationship; report | noun · una | relazione | Ho scritto una *relazione*. = I wrote a report.
+contatto | contact | noun · un | contatto, contatti | Restiamo in *contatto*! = Let's stay in touch!
+regola | rule | noun · una | regola, regole | Ci sono delle *regole*. = There are rules.
+decisione | decision | noun · una | decisione | È una *decisione* difficile. = It's a difficult decision.
+occasione | opportunity, occasion | noun · un' | occasione | È una buona *occasione*. = It's a good opportunity.
+anima | soul | noun · l' | anima | Canta con tutta l'*anima*. = She sings with all her soul.
+
+@unit Parole frequenti 6
+reale | real | adjective | reale | È una storia *reale*. = It's a true story.
+maggiore | bigger; older | adjective | maggiore | Mio fratello *maggiore* vive a Roma. = My older brother lives in Rome.
+interno | inside; internal | adjective | interno, interna | Il bagno *interno* è piccolo. = The inside bathroom is small.
+presente | present | adjective | presente, presenti | Tutti erano *presenti*. = Everyone was present.
+lato | side | noun · un | lato | Dall'altro *lato* della strada. = On the other side of the street.
+documento | document | noun · un | documento, documenti | Mi fa vedere un *documento*, per favore? = Can I see some ID, please?
+giudice | judge | noun · un | giudice | Il *giudice* ha deciso. = The judge has decided.
+nord | north | noun · il | nord | Milano è al *nord*. = Milan is in the north.
+sud | south | noun · il | sud | Napoli è al *sud*. = Naples is in the south.
+est | east | noun · l' | est | Il sole ^sorge{rises} a *est*. = The sun rises in the east.
+ovest | west | noun · l' | ovest | Il sole ^tramonta{sets} a *ovest*. = The sun sets in the west.
+periodo | period | noun · un | periodo | È stato un *periodo* difficile. = It was a difficult period.
+segno | sign | noun · un | segno | È un buon *segno*. = It's a good sign.
+speranza | hope | noun · la | speranza | Non perdere la *speranza*. = Don't lose hope.
+rischio | risk | noun · un | rischio | C'è il *rischio* di pioggia. = There's a risk of rain.
+scherzo | joke | noun · uno | scherzo | È solo uno *scherzo*! = It's only a joke!
+tale | such | adjective | tale | Non ho mai visto una *tale* cosa. = I've never seen such a thing.

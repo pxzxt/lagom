@@ -153,7 +153,7 @@ La mattina mette un bel vestito. È un po' nervosa. = In the morning she puts on
 – E qual è il suo scopo? – Imparare e crescere. = "And what's your aim?" "To learn and grow."
 Due giorni dopo la direttrice telefona: – Comincia lunedì! = Two days later the manager phones: "You start on Monday!"
 
-@story long-it1 | Una nuova vita a Milano | 105 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
+@story long-it1 | Una nuova vita a Milano | 129 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
 Giulia ha trenta anni. Abitava in un piccolo paese in campagna. = Giulia is thirty. She used to live in a small village in the countryside.
 In primavera ha trovato un nuovo lavoro a Milano, ed è partita ad agosto. = In spring she found a new job in Milan, and she left in August.
 Il suo appartamento è piccolo ma luminoso, ed è vicino al centro. = Her flat is small but bright, and it's near the centre.
@@ -165,7 +165,7 @@ Sofia le ha mostrato la città: i bar, i parchi e un piccolo ristorante vicino a
 Adesso Giulia ha molti amici, e la sua nuova vita le piace. = Now Giulia has many friends, and she likes her new life.
 – Mi manca la mia famiglia, dice, ma adesso casa mia è qui. = "I miss my family," she says, "but now my home is here."
 
-@story long-it2 | Un giorno d'inverno | 105 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
+@story long-it2 | Un giorno d'inverno | 129 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
 È gennaio. Sono le sette, e fuori è ancora buio. = It's January. It's seven o'clock, and outside it's still dark.
 Paolo si sveglia e guarda dalla finestra. Tutto è bianco. Ha nevicato tutta la notte. = Paolo wakes up and looks out of the window. Everything is white. It snowed all night.
 Beve un caffè, mangia un po' di pane e mette il cappotto. = He drinks a coffee, eats some bread and puts on his coat.
@@ -177,7 +177,7 @@ Sull'autobus una signora anziana è seduta accanto a lui. Sorride e dice: – Ch
 Paolo guarda dalla finestra. Il sole ^sorge{rises}, e la neve ^brilla{shines} su tutta la città. = Paolo looks out of the window. The sun is rising, and the snow shines over the whole city.
 – Sì, dice. È vero, è bello. = "Yes," he says. "It's true, it's beautiful."
 
-@story long-it3 | L'estate dai nonni | 105 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
+@story long-it3 | L'estate dai nonni | 129 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
 Ogni estate la famiglia va dai nonni, in campagna. = Every summer the family goes to the grandparents' house in the countryside.
 La casa è vicino a un lago, lontano dalla città. È tranquillo, e l'aria è fresca. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
 La mattina i bambini aiutano la nonna in giardino. = In the morning the children help their grandmother in the garden.
@@ -188,7 +188,7 @@ D'estate fa buio molto tardi. Alle dieci di sera il cielo è ancora blu. = In su
 I bambini non vogliono dormire. Guardano le stelle con il nonno. = The children don't want to sleep. They look at the stars with their grandfather.
 – È il momento più bello dell'anno! dice Giulia. = "It's the best time of the year!" says Giulia.
 
-@story long-it4 | Una telefonata importante | 105 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
+@story long-it4 | Una telefonata importante | 129 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
 Marco lavora nello stesso ufficio da cinque anni. = Marco has worked in the same office for five years.
 Gli piace il suo lavoro, ma è spesso stanco. = He likes his job, but he's often tired.
 Venerdì è il compleanno di sua figlia, e vuole restare a casa con lei. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
@@ -242,3 +242,24 @@ Hanno lavorato tutta l'estate. Hanno dipinto le ^pareti{walls}, cambiato le fine
 Un giorno, mentre Paolo ^toglieva{was removing} un vecchio muro, ha scoperto qualcosa: una scatola con delle vecchie lettere. Erano state scritte quasi cento anni fa. = One day, while Paolo was removing an old wall, he discovered something: a box of old letters. They had been written almost a hundred years ago.
 Le lettere erano di un giovane che era partito per l'America. Scriveva della sua nuova vita e di quanto gli mancava la famiglia. = The letters were from a young man who had left for America. He wrote about his new life and how much he missed his family.
 Paolo e sua moglie hanno letto le lettere tutta la sera. – Questa casa ha una storia, ha detto lei. Adesso tocca a noi ^creare{to create} nuovi ricordi. = Paolo and his wife read the letters all evening. "This house has a history," she said. "Now it's our turn to create new memories."
+
+@story b2-testimone | La testimone | 129 | What helps the police find the robber? | Giulia's description of his jacket | A camera | His car
+Un martedì pomeriggio Giulia era in ^fila{queue} in banca quando un uomo ha gridato: – Fermi tutti! Aveva un cappello nero e una giacca rossa. = One Tuesday afternoon Giulia was in the queue at the bank when a man shouted: "Nobody move!" He had a black hat and a red jacket.
+C'è stato un silenzio ^totale{total}. L'uomo ha preso i soldi ed è ^scappato{ran away} dalla porta. La rapina è ^durata{lasted} meno di due minuti. = There was total silence. The man took the money and ran out of the door. The robbery lasted less than two minutes.
+Giulia ^tremava{was shaking}, ma ha cercato di ricordare tutto. Quando è arrivata la polizia, ha descritto l'uomo con attenzione: la sua ^altezza{height}, la sua voce e la giacca rossa con un ^logo{logo} bianco sulla schiena. = Giulia was shaking, but she tried to remember everything. When the police arrived, she described the man carefully: his height, his voice and the red jacket with a white logo on the back.
+Due giorni dopo la polizia ha telefonato. Avevano arrestato un sospetto, e aveva una giacca rossa con un ^logo{logo} bianco. Giulia ha dovuto testimoniare in tribunale. = Two days later the police phoned. They had arrested a suspect, and he had a red jacket with a white logo. Giulia had to testify in court.
+L'uomo è stato condannato. Dopo, il giudice ha detto a Giulia: – Senza la sua ^descrizione{description} non lo avremmo mai trovato. Grazie. = The man was convicted. Afterwards the judge said to Giulia: "Without your description we would never have found him. Thank you."
+
+@story b2-isola | Un fine settimana sull'isola | 115 | Why do they stay an extra night? | The ferry is cancelled because of the storm | They miss the ferry | They love the island
+Luca e la sua ragazza hanno preso il traghetto per una piccola isola un venerdì di agosto. Avevano affittato una ^casetta{little house} senza televisione e senza internet. = Luca and his girlfriend took the ferry to a small island one Friday in August. They had rented a little house without a TV and without internet.
+L'isola era fantastica. Facevano il bagno nel mare, mangiavano pesce e guardavano il ^tramonto{sunset}. I telefoni erano in un ^cassetto{drawer}. = The island was fantastic. They swam in the sea, ate fish and watched the sunset. The phones were in a drawer.
+Domenica dovevano tornare a casa. Ma il tempo è peggiorato in fretta. È arrivata una tempesta e le onde erano altissime. = On Sunday they were supposed to go home. But the weather got worse quickly. A storm came and the waves were very high.
+– Oggi il traghetto è cancellato, ha detto un vicino. È troppo pericoloso. Luca ha chiamato il suo capo e ha spiegato la situazione. Il capo è stato ^comprensivo{understanding}. = "The ferry is cancelled today," said a neighbour. "It's too dangerous." Luca called his boss and explained the situation. The boss was understanding.
+Sono rimasti un'altra notte. Fuori c'era la tempesta, ma dentro era caldo e ^accogliente{cosy}. – È il fine settimana più bello da tanto tempo, ha detto lei. = They stayed another night. Outside there was the storm, but inside it was warm and cosy. "It's the best weekend in a long time," she said.
+
+@story b2-troppo | Troppo lavoro | 122 | What helps Marco feel better? | Rest, walks and shorter days | A new job | A holiday abroad
+Marco era un ingegnere ^ambizioso{ambitious}. Faceva lo straordinario quasi ogni sera e rispondeva alle ^e-mail{emails} anche nel fine settimana. Pensava di poter fare tutto. = Marco was an ambitious engineer. He worked overtime almost every evening and answered emails even at weekends. He thought he could do everything.
+Ma una mattina non è riuscito ad alzarsi dal letto. Era completamente ^esausto{exhausted}, sia ^fisicamente{physically} che ^mentalmente{mentally}. Il medico gli ha detto di fermarsi. = But one morning he couldn't get out of bed. He was completely exhausted, both physically and mentally. The doctor told him to stop.
+Le prime settimane ha dormito molto. Aveva difficoltà a ^concentrarsi{concentrate} e sentiva ansia per il lavoro. Ha cominciato a parlare con uno psicologo. = The first weeks he slept a lot. He found it hard to concentrate and felt anxious about work. He started talking to a psychologist.
+Piano piano è stato meglio. Faceva lunghe passeggiate ogni giorno e ha imparato a dire di no. = Little by little he got better. He took long walks every day and learned to say no.
+Quando è tornato al lavoro, ha cominciato a tempo ^parziale{part-}. Adesso ha altre priorità. – La salute è più importante di ^qualsiasi{any} scadenza, dice. = When he went back to work, he started part-time. Now he has different priorities. "Health is more important than any deadline," he says.
