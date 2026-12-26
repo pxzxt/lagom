@@ -418,3 +418,73 @@ export function streakDays(state) {
   }
   return n;
 }
+
+// ---------- words you struggle with ----------
+// Every miss is counted per word, and when you pick another word by mistake, the pair is remembered.
+// A word with 3 misses since it was last fixed is a "tough word": it gets its own short session,
+// your own memory hook, and is shown side by side with the word it gets mixed up with.
+export const TOUGH_AT = 3;
+let formMap = null;
+export function wordOfForm(f) {
+  if (!formMap || formMap.words !== words) { formMap = { words, m: new Map() }; words.forEach((w) => w.forms.forEach((x) => { if (!formMap.m.has(x)) formMap.m.set(x, w.id); })); }
+  return f ? formMap.m.get(String(f).trim().toLowerCase()) ?? formMap.m.get(String(f).trim()) : undefined;
+}
+export function wordOfGloss(g) { const w = words.find((x) => x.en.split(';')[0] === g); return w ? w.id : undefined; }
+
+export function noteMiss(state, id, other, count = true) {
+  const misses = { ...(state.misses || {}) };
+  if (count) misses[id] = (misses[id] || 0) + 1;
+  let confused = state.confused || {};
+  if (other !== undefined && other !== null && other !== id) {
+    const row = { ...(confused[id] || {}) };
+    row[other] = (row[other] || 0) + 1;
+    confused = { ...confused, [id]: row };
+  }
+  return { ...state, misses, confused };
+}
+export function toughScore(state, id) { return ((state.misses || {})[id] || 0) - ((state.toughFixed || {})[id] || 0); }
+export function toughWords(state) {
+  return state.introduced.filter((id) => toughScore(state, id) >= TOUGH_AT).sort((a, b) => toughScore(state, b) - toughScore(state, a));
+}
+export function fixTough(state, id) { return { ...state, toughFixed: { ...(state.toughFixed || {}), [id]: (state.misses || {})[id] || 0 } }; }
+
+// the word this one gets mixed up with most (in either direction)
+export function confusedWith(state, id) {
+  const c = state.confused || {};
+  const score = {};
+  Object.entries(c[id] || {}).forEach(([o, n]) => { score[o] = (score[o] || 0) + n; });
+  Object.entries(c).forEach(([o, row]) => { if (row[id]) score[o] = (score[o] || 0) + row[id]; });
+  const best = Object.entries(score).sort((a, b) => b[1] - a[1])[0];
+  return best ? +best[0] : null;
+}
+
+// words that share a character (Chinese) or the start of the word (other languages): learning them together helps
+export function relatedWords(state, id) {
+  const w = words[id];
+  const known = state.introduced;
+  if (L.code === 'zh') {
+    const chars = [...w.lemma];
+    return known.filter((o) => o !== id && chars.some((c) => words[o].lemma.includes(c))).slice(0, 4);
+  }
+  const stem = w.lemma.toLowerCase().replace(/[\u0301]/g, '');
+  if (stem.length < 5) return [];
+  const p = stem.slice(0, Math.max(4, stem.length - 3));
+  return known.filter((o) => o !== id && words[o].lemma.toLowerCase().replace(/[\u0301]/g, '').startsWith(p)).slice(0, 3);
+}
+
+// Your own memory hooks, available to every screen.
+export let hooks = {};
+export function setHooks(h) { hooks = h || {}; }
+
+// A short session for tough words: look again closely, then recall each one three ways.
+export function buildTough(state, { size = 8 } = {}) {
+  const ids = toughWords(state).slice(0, size);
+  const items = [];
+  ids.forEach((id) => items.push({ type: 'tough', w: id, practice: true }));
+  const recall = [];
+  shuffle(ids).forEach((id) => recall.push({ type: 'meaning', w: id, ex: otherExample(id, 0), practice: true, tough: true }));
+  shuffle(ids).forEach((id) => recall.push({ type: 'write', w: id, ex: pickExample(id), practice: true, tough: true }));
+  // spaced: the last check of each word comes after the others
+  shuffle(ids).forEach((id) => recall.push({ type: hasPicture(words[id].pic) ? 'picture' : 'meaning', w: id, ex: pickExample(id), practice: true, tough: true, final: true }));
+  return { mode: 'tough', items: [...items, ...recall], fresh: [], startedAt: Date.now() };
+}

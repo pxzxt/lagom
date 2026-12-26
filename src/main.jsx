@@ -14,7 +14,7 @@ registerSW({
   },
 });
 import { setSpeakingPref } from './speech.js';
-import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content } from './engine.js';
+import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content, buildTough, setHooks } from './engine.js';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
@@ -52,6 +52,7 @@ function App() {
   };
   const check = (units, size) => open(buildCheck(ref.current, units, size));
   setLearned(L.code === 'ru' ? learnedLetters(state) : null);
+  setHooks(state.hooks);
   setPinyin(L.code === 'zh' && state.settings.pinyin !== false ? content.pinyin || {} : null);
   if (abc !== null) {
     return <Alphabet key={abc} part={abc} onExit={() => setAbc(null)} onDone={(part, more) => {
@@ -81,11 +82,11 @@ function App() {
   return (
     <div class="shell">
       <Rail route={route} go={setRoute} />
-      {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} />}
       {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
       {route === 'stories' && <Stories state={state} read={setReading} />}
-      {route === 'words' && <Words state={state} setState={setState} go={setRoute} practise={() => open(buildPractice(state, { voice }))} />}
+      {route === 'words' && <Words state={state} setState={setState} go={setRoute} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} />}
       <GlossLayer />
     </div>
   );

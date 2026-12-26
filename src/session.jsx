@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
-import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions, hearOptions } from './engine.js';
+import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions, hearOptions, noteMiss, wordOfForm, wordOfGloss, fixTough, confusedWith, relatedWords, hooks, toughScore } from './engine.js';
 import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
 import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
@@ -130,7 +130,7 @@ function Picture({ item, known, onAnswer, onNext }) {
   const choose = (id) => {
     if (pick !== null) return;
     setPick(id);
-    onAnswer(id === w.id ? 'right' : 'wrong', false);
+    onAnswer(id === w.id ? 'right' : 'wrong', false, id);
     if (id === w.id) timer.current = setTimeout(onNext, 750);
   };
   useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
@@ -470,6 +470,82 @@ function Speak({ item, known, onNext, onSkipAll }) {
   );
 }
 
+
+/* ---------- when you mix two words up: both side by side, plus your own hook ---------- */
+function Mixup({ right, other }) {
+  const hook = hooks[right];
+  const show = other !== undefined && other !== null && other !== right && words[other];
+  if (!show && !hook) return null;
+  return (
+    <div class="rise mixup" lang="en">
+      {show && <div class="mixup-pair">
+        {[right, other].map((id, k) => (
+          <div class={'mixup-cell' + (k ? ' other' : '')}>
+            <span lang={L.code} class="sv" style="font-size:24px">{rb(words[id].lemma)}</span>
+            <span style="font-size:14px;color:var(--ink-2)">{words[id].en.split(';')[0]}</span>
+            <span style="font-size:12px;color:var(--muted)">{k ? 'what you picked' : 'the one here'}</span>
+          </div>
+        ))}
+      </div>}
+      {hook && <p style="margin:8px 0 0;font-size:14px;color:var(--ink-2)"><strong>Your hook:</strong> {hook}</p>}
+    </div>
+  );
+}
+
+/* ---------- a tough word, looked at closely ---------- */
+function Tough({ item, known, state, setState, onNext }) {
+  const w = words[item.w];
+  const mix = confusedWith(state, w.id);
+  const rel = relatedWords(state, w.id).filter((x) => x !== mix);
+  const [hook, setHook] = useState((state.hooks || {})[w.id] || '');
+  useEffect(() => { const t = setTimeout(() => speak(w.lemma, 0.8), 300); return () => clearTimeout(t); }, []);
+  const save = () => { const v = hook.trim(); setState((s) => { const h = { ...(s.hooks || {}) }; if (v) h[w.id] = v; else delete h[w.id]; return { ...s, hooks: h }; }); onNext(); };
+  return (
+    <div class="stage" style="padding-top:4vh;max-width:980px">
+      <p style="margin:0;font-size:14px;font-weight:600;color:var(--saffron-ink)">Tough word · missed {toughScore(state, w.id)} times</p>
+      <div style="margin-top:10px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <span lang={L.code} class="sv" style="font-size:clamp(44px,6vw,64px);font-weight:600;line-height:1.2">{rb(w.lemma)}</span>
+        <SpeakBtn text={w.lemma} size={52} label="Listen to the word" />
+        <span style="font-size:15px;color:var(--muted)">{w.kind}</span>
+      </div>
+      {L.code !== 'zh' && <Latin text={w.lemma} style="font-size:18px" />}
+      <p style="margin:6px 0 0;font-size:22px">{w.en}</p>
+      <div style="margin-top:18px;display:flex;flex-direction:column;gap:10px">
+        {w.ex.slice(0, 2).map((ex) => (
+          <div style="display:flex;align-items:center;gap:12px">
+            <SpeakBtn text={sentenceText(ex.segs)} size={38} label="Listen to the sentence" />
+            <div><p lang={L.code} class="sv" style="margin:0;font-size:23px;line-height:1.5"><Sv segs={ex.segs} known={known} highlight /></p><p style="margin:0;font-size:15px;color:var(--muted)">{ex.en}</p></div>
+          </div>
+        ))}
+      </div>
+      {mix !== null && words[mix] && (
+        <div class="mixup" style="margin-top:20px;text-align:left">
+          <p style="margin:0 0 8px;font-size:14px;font-weight:600">You mix it up with:</p>
+          <div class="mixup-pair" style="justify-content:flex-start">
+            {[w.id, mix].map((id, k) => (
+              <div class={'mixup-cell' + (k ? ' other' : '')}>
+                <span lang={L.code} class="sv" style="font-size:26px">{rb(words[id].lemma)}</span>
+                <span style="font-size:14px;color:var(--ink-2)">{words[id].en.split(';')[0]}</span>
+                <SpeakBtn text={words[id].lemma} size={34} label="Listen" />
+              </div>
+            ))}
+          </div>
+          <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">Say both aloud and notice the one thing that differs.</p>
+        </div>
+      )}
+      {rel.length > 0 && (
+        <p style="margin:16px 0 0;font-size:15px;color:var(--ink-2)">{L.code === 'zh' ? 'Same character in: ' : 'Same family: '}
+          {rel.map((id, k) => <span>{k ? ' · ' : ''}<span lang={L.code} class="sv" style="font-size:19px">{rb(words[id].lemma)}</span> <span style="color:var(--muted)">{words[id].en.split(';')[0]}</span></span>)}
+        </p>
+      )}
+      <label style="margin-top:20px;display:block;font-size:15px;font-weight:600" for="hook">Your hook <span style="font-weight:400;color:var(--muted)">— a picture, a sound-alike, a silly story. Your own works best.</span></label>
+      <textarea id="hook" rows="2" value={hook} onInput={(e) => setHook(e.currentTarget.value)} placeholder={L.code === 'zh' ? 'e.g. 买 (buy) has no top; 卖 (sell) adds 十 on top: you sell what you have extra' : 'e.g. it sounds like… / I picture…'}
+        style="margin-top:8px;width:100%;max-width:640px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px;font-family:inherit;background:#fff;resize:vertical" />
+      <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px;align-self:center" onClick={save}>{hook.trim() ? 'Keep my hook' : 'Next'} {Icon.arrow}</button>
+    </div>
+  );
+}
+
 /* ---------- recognise the meaning (fast reviews) ---------- */
 function Meaning({ item, known, onAnswer, onNext }) {
   const w = words[item.w];
@@ -482,7 +558,7 @@ function Meaning({ item, known, onAnswer, onNext }) {
   const choose = (o) => {
     if (pick !== null) return;
     setPick(o);
-    onAnswer(o === right ? 'right' : 'wrong', false);
+    onAnswer(o === right ? 'right' : 'wrong', false, wordOfGloss(o));
     if (o === right) timer.current = setTimeout(onNext, 650);
   };
   useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
@@ -502,6 +578,7 @@ function Meaning({ item, known, onAnswer, onNext }) {
       </div>
       <div style="min-height:70px;margin-top:20px">
         {pick !== null && pick !== right && <p class="rise" role="status" style="margin:0;font-size:17px;color:var(--wrong)">{ex.en}</p>}
+        {pick !== null && pick !== right && <Mixup right={w.id} other={wordOfGloss(pick)} />}
       </div>
       {pick !== null && pick !== right && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
@@ -579,7 +656,7 @@ function WritePick({ item, known, onAnswer, onNext }) {
   const [pick, setPick] = useState(null);
   const timer = useRef(null);
   useEffect(() => () => clearTimeout(timer.current), []);
-  const choose = (o) => { if (pick !== null) return; setPick(o); const ok = o === ex.answer; onAnswer(ok ? 'right' : 'wrong', false); if (ok) timer.current = setTimeout(onNext, 1000); };
+  const choose = (o) => { if (pick !== null) return; setPick(o); const ok = o === ex.answer; onAnswer(ok ? 'right' : 'wrong', false, wordOfForm(o)); if (ok) timer.current = setTimeout(onNext, 1000); };
   useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
   const slot = <span class={'gap-slot' + (pick === null ? '' : ' gap-right')}>{pick === null ? '\u00a0\u00a0\u00a0' : rb(ex.answer)}</span>;
   return (
@@ -592,6 +669,7 @@ function WritePick({ item, known, onAnswer, onNext }) {
       <div style="min-height:70px;margin-top:18px">
         {pick !== null && <div class="rise" style="display:flex;justify-content:center"><SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" /></div>}
         {pick !== null && pick !== ex.answer && <p class="rise" role="status" style="margin:10px 0 0;font-size:18px;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:24px">{rb(ex.answer)}</strong> — {w.en.split(';')[0]}.</p>}
+        {pick !== null && pick !== ex.answer && <Mixup right={w.id} other={wordOfForm(pick)} />}
       </div>
       {pick !== null && pick !== ex.answer && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
@@ -616,7 +694,7 @@ function WriteType({ item, known, onAnswer, onNext }) {
     const r = checkAnswer(val, ex.answer);
     setRes(r);
     if (r === 'wrong') setShakeN((n) => n + 1);
-    onAnswer(r, hint);
+    onAnswer(r, hint, r === 'wrong' ? wordOfForm(val) : undefined);
     if (r === 'right') timer.current = setTimeout(go, 900);
   };
   const type = (c) => { setVal((v) => v + c); input.current && input.current.focus({ preventScroll: true }); };
@@ -650,6 +728,7 @@ function WriteType({ item, known, onAnswer, onNext }) {
         {res === 'right' && <p class="rise" role="status" style="margin:0;font-size:18px;color:var(--sage-deep)"><strong lang={L.code}>{L.right}.</strong></p>}
         {res === 'close' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--saffron-ink)"><strong>Almost.</strong> It's spelled <strong lang={L.code} class="sv" style="font-size:22px">{acc(ex.answer)}</strong>. Counted, but it comes back sooner.</p>}
         {res === 'wrong' && <p class="rise" role="status" style="margin:0;font-size:18px;line-height:1.5;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:22px">{acc(ex.answer)}</strong> — {w.en.split(';')[0]}. {item.retry ? '' : 'Another try in a minute.'}</p>}
+        {res === 'wrong' && <Mixup right={w.id} other={wordOfForm(val)} />}
       </div>
       <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
         {!res && <button type="button" class="btn btn-ghost" style="flex:1" onClick={() => { setRes('wrong'); setShakeN((n) => n + 1); onAnswer('wrong', hint); }}>I don't know</button>}
@@ -800,7 +879,7 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
   const moreNew = Math.min(10, Math.max(0, goal - learned), nextNewWords(state, 99).length);
   const hasNext = moreNew > 0 || due > 0;
   const mins = Math.max(1, Math.round((Date.now() - session.startedAt) / 60000));
-  const practice = session.mode === 'practice';
+  const practice = session.mode === 'practice' || session.mode === 'tough';
   const title = practice ? L.goodPractice : fresh.length ? L.more(fresh.length) : L.goodWork;
   const gain = Math.round(after * 100) - Math.round(before * 100);
   // ignore taps for a moment so a quick double tap on the last answer can't skip this screen
@@ -882,8 +961,12 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
     next();
   };
 
-  const answer = (r, hint) => {
+  const missedHere = useRef(new Set());
+  const answer = (r, hint, picked) => {
     const key = item.w;
+    if (r === 'wrong' && !item.check) { const first = !missedHere.current.has(key); missedHere.current.add(key); setState((s) => noteMiss(s, key, picked, first)); }
+    // a tough word recalled cleanly all through its session counts as fixed
+    if (item.final && r !== 'wrong' && !missedHere.current.has(key)) setState((s) => fixTough(s, key));
     setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 }));
     if (item.check) {
       // a skip test: words you recognise count as known straight away
@@ -906,7 +989,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   };
 
   const total = queue.length + (story ? 1 : 0);
-  const label = session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'check' ? `Quick check · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
+  const label = session.mode === 'tough' ? `Tough words · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'check' ? `Quick check · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
 
   return (
     <div class="session">
@@ -922,6 +1005,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />
           : item.type === 'gcheck' ? <GramCheck key={i} item={item} onNext={next} />
+          : item.type === 'tough' ? <Tough key={i} item={item} known={known} state={state} setState={setState} onNext={next} />
           : item.type === 'picture' ? <Picture key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'translate' ? <Translate key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'ending' ? <Ending key={i} item={item} known={known} onAnswer={answer} onNext={next} />

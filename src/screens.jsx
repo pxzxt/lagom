@@ -1,5 +1,5 @@
 import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
-import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, roundSize, minutesToday, DAILY_MINUTES, stepsOf, unitProgress, markKnown } from './engine.js';
+import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, roundSize, minutesToday, DAILY_MINUTES, stepsOf, unitProgress, markKnown , toughWords } from './engine.js';
 import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
@@ -34,7 +34,8 @@ function Legend() {
   );
 }
 
-export function Today({ state, setState, start, startBusy, startExtra, practise, go, alphabet }) {
+export function Today({ state, setState, start, startBusy, startExtra, practise, go, alphabet, tough }) {
+  const toughN = toughWords(state).length;
   const [pushOn, setPushOn] = useState(false);
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
   const due = dueWords(state).length;
@@ -105,6 +106,7 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
         )}
         {due > BACKLOG && <p style="margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--saffron-ink)">{due} words are waiting. Rounds now bring 5 new words instead of 10 until the pile is smaller — recalling what you have is worth more right now.</p>}
         {state.focus !== null && state.focus !== undefined && unitProgress(state, state.focus).known < unitProgress(state, state.focus).total && <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">Next new words come from <strong style="color:var(--ink)">{content.units[state.focus].title}</strong>. <button class="link-btn" style="font-size:14px;padding:0" onClick={() => go('path')}>Change</button></p>}
+        {toughN >= 3 && <button class="tough-call" onClick={tough}><strong>{toughN} tough words</strong><span>A 5-minute session to fix the words you keep missing</span>{Icon.arrow}</button>}
         <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
           {!doneToday && !tired && <button class="link-btn" onClick={startBusy}>Busy day? 5 minutes</button>}
           <button class="link-btn" onClick={() => go('stories')}>Read a story instead</button>
@@ -163,7 +165,8 @@ function when(ts) {
   return `in about ${Math.round(d / 30)} month${d >= 60 ? 's' : ''}`;
 }
 
-export function Words({ state, setState, practise, go }) {
+export function Words({ state, setState, practise, go, tough }) {
+  const toughSet = new Set(toughWords(state));
   const [sel, setSel] = useState(null);
   const [msg, setMsg] = useState('');
   const [filter, setFilter] = useState('all');
@@ -182,15 +185,18 @@ export function Words({ state, setState, practise, go }) {
         <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Every word you know</h1>
         <p style="margin:8px 0 0;font-size:16px;color:var(--muted);line-height:1.5;max-width:54ch">{known} of {words.length} words met so far. The line under each word shows how solid it is in your memory.</p>
         <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center">
-          {[['all', 'All'], ['fragile', 'Fragile'], ['settling', 'Settling'], ['solid', 'Solid']].map(([k, l]) => (
-            <button class="chip" aria-pressed={filter === k ? 'true' : 'false'} onClick={() => setFilter(k)}>{l}{k !== 'all' && counts[k] !== undefined ? ` · ${counts[k]}` : ''}</button>
+          {[['all', 'All'], ['tough', 'Tough'], ['fragile', 'Fragile'], ['settling', 'Settling'], ['solid', 'Solid']].filter(([k]) => k !== 'tough' || toughSet.size).map(([k, l]) => (
+            <button class="chip" aria-pressed={filter === k ? 'true' : 'false'} onClick={() => setFilter(k)}>{l}{k === 'tough' ? ` · ${toughSet.size}` : k !== 'all' && counts[k] !== undefined ? ` · ${counts[k]}` : ''}</button>
           ))}
           <label class="sr" for="wsearch">Find a word</label>
           <input id="wsearch" type="search" placeholder="Find a word…" value={q} onInput={(e) => setQ(e.currentTarget.value)} style="flex:1 1 140px;min-width:140px;height:40px;border-radius:20px;border:1px solid var(--line);background:#fff;padding:0 16px;font-size:15px" />
         </div>
-        {counts.fragile > 0 && <button class="btn btn-ghost btn-small" style="margin-top:14px" onClick={practise}>Practise my weakest words</button>}
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          {toughSet.size > 0 && <button class="btn btn-ghost btn-small" onClick={tough}>Work on {toughSet.size} tough word{toughSet.size === 1 ? '' : 's'}</button>}
+          {counts.fragile > 0 && <button class="btn btn-ghost btn-small" onClick={practise}>Practise my weakest words</button>}
+        </div>
         <div class="paper" style="margin-top:16px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:6px 12px;max-height:62vh;overflow:auto" lang={L.code}>
-          {words.map((x, i) => (filter !== 'all' && st[i] !== filter) || (q && !x.lemma.includes(q.toLowerCase()) && !x.en.toLowerCase().includes(q.toLowerCase())) ? null : (
+          {words.map((x, i) => (filter === 'tough' ? !toughSet.has(x.id) : filter !== 'all' && st[i] !== filter) || (q && !x.lemma.includes(q.toLowerCase()) && !x.en.toLowerCase().includes(q.toLowerCase())) ? null : (
             <button onClick={() => setSel(x.id)} aria-label={`${x.lemma}: ${STRENGTH[st[i]].label}`}
               style={`border:0;background:${sel === x.id ? 'var(--ink)' : 'transparent'};color:${sel === x.id ? 'var(--paper)' : st[i] === 'unseen' ? '#9DA39C' : 'var(--ink)'};font-family:var(--serif);font-size:19px;padding:2px 4px;border-radius:6px;box-shadow:${st[i] === 'unseen' ? 'none' : `inset 0 -3px 0 ${STRENGTH[st[i]].c}`}`}>{acc(x.lemma)}</button>
           ))}
@@ -208,6 +214,8 @@ export function Words({ state, setState, practise, go }) {
             <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:4px 0 0;font-size:16px;line-height:1.45">{w.en}</p>
             <p lang={L.code} class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
+            {(state.hooks || {})[w.id] && <p style="margin:10px 0 0;font-size:14px;color:var(--ink-2)"><strong>Your hook:</strong> {state.hooks[w.id]}</p>}
+            {toughSet.has(w.id) && <p style="margin:8px 0 0;font-size:13px;font-weight:600;color:var(--saffron-ink)">Tough word — in your next tough-word session</p>}
             <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">{card ? `Next review ${when(card.due)} · reviewed ${card.reps} time${card.reps === 1 ? '' : 's'}` : state.introduced.includes(w.id) ? 'Met, not written yet' : 'Coming in a later session'}</p>
           </div>
         ) : null}
@@ -273,7 +281,7 @@ export function Words({ state, setState, practise, go }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.2 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.3 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
         </div>
       </aside>
     </main>
