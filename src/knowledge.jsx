@@ -83,12 +83,13 @@ export function buildKnowSession(mod, s, { extra = 0 } = {}) {
 }
 
 // ---------- screens ----------
-function Bar({ done, total, onExit }) {
+function Bar({ done, total, onExit, onSkip }) {
   return (
     <header class="sbar">
       <button class="icon-btn" aria-label="Arrêter" onClick={onExit}>{Icon.close}</button>
       <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax={total} aria-valuenow={done}><div style={{ width: `${Math.max(2, (done / Math.max(total, 1)) * 100)}%` }} /></div>
       <span class="num" style="font-size:14px;color:var(--muted)">{Math.min(done + 1, total)} / {total}</span>
+      {onSkip && <button class="skip-btn" onClick={onSkip} title="Pas maintenant : la carte revient plus tard">Passer</button>}
     </header>
   );
 }
@@ -269,11 +270,17 @@ function Session({ mod, s, setS, session, onEnd }) {
     // a miss comes back a few cards later, in another form
     if (r === 'wrong' && !item.retry) setQueue((q) => { const n = [...q]; n.splice(Math.min(i + 4, n.length), 0, { ...testFor(mod, s, c, false), kind: c.type === 'fact' ? 'mc' : testFor(mod, s, c, false).kind, retry: true }); return n; });
   };
+  // Passer: the card comes back a few cards later (once); a new card skipped twice waits for another day
+  const skip = () => {
+    let q = queue;
+    if (!item.skipped) { q = [...queue]; q.splice(Math.min(i + 5, q.length), 0, { ...item, skipped: true }); setQueue(q); }
+    if (i + 1 < q.length) setI(i + 1); else onEnd(stats);
+  };
   if (!c) return null;
   const p = { c, mod, s, onAnswer: answer, onNext: next };
   return (
     <div class="session">
-      <Bar done={i} total={queue.length} onExit={() => onEnd(stats, true)} />
+      <Bar done={i} total={queue.length} onExit={() => onEnd(stats, true)} onSkip={skip} />
       {item.kind === 'learn' ? <Learn key={i} {...p} onNext={introduce} />
         : item.kind === 'mc' ? <MC key={i} {...p} /> : item.kind === 'recall' ? <Recall key={i} {...p} />
         : item.kind === 'year' ? <Year key={i} {...p} /> : item.kind === 'order' ? <Order key={i} {...p} />

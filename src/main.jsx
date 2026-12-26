@@ -19,7 +19,7 @@ import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
 import { KnowledgeApp } from './knowledge.jsx';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
-import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
+import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker, Settings } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
 import { isPhone } from './ui.jsx';
 import { ALPHABET, learnedLetters } from './alphabet-ru.js';
@@ -98,6 +98,7 @@ function App() {
       <Rail route={route} go={setRoute} />
       {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} tones={() => open(buildTones(state))} writing={() => open(buildWriting(state))} />}
       {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
+      {route === 'settings' && <Settings state={state} setState={setState} go={setRoute} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
       {route === 'stories' && <Stories state={state} read={setReading} talk={setTalking} />}
       {route === 'words' && <Words state={state} setState={setState} go={setRoute} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} />}

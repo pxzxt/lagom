@@ -34,12 +34,13 @@ function useChoiceKeys(n, onPick, active) {
   }, [n, onPick, active]);
 }
 
-function Bar({ done, total, onExit, label }) {
+function Bar({ done, total, onExit, label, onSkip }) {
   return (
     <header class="sbar">
       <button class="icon-btn" aria-label="Pause and go back" onClick={onExit}>{Icon.close}</button>
       <div class="track" role="progressbar" aria-label="Round progress" aria-valuemin="0" aria-valuemax={total} aria-valuenow={done}><div style={{ width: `${Math.max(2, (done / Math.max(total, 1)) * 100)}%` }} /></div>
       <span class="num" style="font-size:14px;color:var(--muted);white-space:nowrap">{label}</span>
+      {onSkip && <button class="skip-btn" onClick={onSkip} title="Not now: it comes back later">Skip</button>}
     </header>
   );
 }
@@ -126,12 +127,13 @@ function Picture({ item, known, onAnswer, onNext }) {
   const ex = w.ex[item.ex] || w.ex[0];
   const options = useMemo(() => pictureOptions(w.id), [item]);
   const [pick, setPick] = useState(null);
+  const [tr, setTr] = useState(false);
   const timer = useRef(null);
   useEffect(() => () => clearTimeout(timer.current), []);
   const choose = (id) => {
     if (pick !== null) return;
     setPick(id);
-    onAnswer(id === w.id ? 'right' : 'wrong', false, id);
+    onAnswer(id === w.id ? 'right' : 'wrong', tr, id);
     if (id === w.id) timer.current = setTimeout(onNext, 750);
   };
   useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
@@ -142,6 +144,7 @@ function Picture({ item, known, onAnswer, onNext }) {
         <p lang={L.code} class="sv" style="margin:0;font-size:clamp(32px,4.2vw,46px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
         <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
       </div>
+      {pick === null && <TranslateHint en={ex.en} shown={tr} onShow={() => setTr(true)} />}
       <div class="pic-grid" style="margin-top:30px">
         {options.map((id, i) => (
           <button class={'pic-choice' + (pick !== null && id === w.id ? ' right' : pick === id ? ' wrong' : '')} disabled={pick !== null} aria-label={`Picture ${i + 1}`} onClick={() => choose(id)}>
@@ -472,6 +475,13 @@ function Speak({ item, known, onNext, onSkipAll }) {
 }
 
 
+/* ---------- stuck? show the whole sentence in English (counts as a hint) ---------- */
+function TranslateHint({ en, shown, onShow }) {
+  if (!en) return null;
+  return shown ? <p class="rise" lang="en" style="margin:8px 0 0;font-size:16px;color:var(--ink-2)">{en}</p>
+    : <button class="link-btn" style="margin-top:4px;font-size:14px" onClick={onShow}>Translate the sentence</button>;
+}
+
 /* ---------- when you mix two words up: both side by side, plus your own hook ---------- */
 function Mixup({ right, other }) {
   const hook = hooks[right];
@@ -554,12 +564,13 @@ function Meaning({ item, known, onAnswer, onNext }) {
   const right = w.en.split(';')[0];
   const options = useMemo(() => meaningOptions(w.id), [item]);
   const [pick, setPick] = useState(null);
+  const [tr, setTr] = useState(false);
   const timer = useRef(null);
   useEffect(() => () => clearTimeout(timer.current), []);
   const choose = (o) => {
     if (pick !== null) return;
     setPick(o);
-    onAnswer(o === right ? 'right' : 'wrong', false, wordOfGloss(o));
+    onAnswer(o === right ? 'right' : 'wrong', tr, wordOfGloss(o));
     if (o === right) timer.current = setTimeout(onNext, 650);
   };
   useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
@@ -571,6 +582,7 @@ function Meaning({ item, known, onAnswer, onNext }) {
         <SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" />
       </div>
       <Latin text={sentenceText(ex.segs)} style="margin-top:8px;font-size:18px" />
+      {pick === null && <TranslateHint en={ex.en} shown={tr} onShow={() => setTr(true)} />}
       <h1 style="margin:28px 0 0;font-size:18px;font-weight:600">What does <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> mean here?</h1>
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:640px">
         {options.map((o, i) => (
@@ -951,6 +963,14 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
     if (s) { setStory(s); setPhase('story'); } else setPhase('end');
   };
   const next = () => advance(queue);
+  // Skip: the exercise comes back a little later in the round (once); a skipped new word waits for another round
+  const skipItem = () => {
+    let q;
+    if (item.type === 'intro') q = queue.filter((x, k) => k <= i || x.w !== item.w);
+    else if (item.skipped) q = queue;
+    else { q = [...queue]; q.splice(Math.min(i + 6, q.length), 0, { ...item, skipped: true }); }
+    setQueue(q); advance(q);
+  };
   const skipSpeaking = () => { const q = queue.filter((x, k) => k <= i || x.type !== 'speak'); setQueue(q); advance(q); };
   const item = queue[i];
 
@@ -1002,7 +1022,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
         <RoundEnd state={state} session={session} before={before} stats={stats} onNext={onNextRound} onClose={onExit} onPractice={onPractice} />
       ) : (
         <>
-          <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} />
+          <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} onSkip={phase === 'items' && item && item.type !== 'grammar' ? skipItem : null} />
           {phase === 'story' ? (
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />

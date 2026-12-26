@@ -318,3 +318,12 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .know-answer { margin: 16px 0 0; font-family: var(--serif); font-size: clamp(30px, 4vw, 40px); font-weight: 600; color: var(--sage-deep); }
 .know-sub { margin: 12px 0 0; font-size: 17px; line-height: 1.55; color: var(--ink-2); max-width: 40em; }
 .know-note { margin-top: 18px; padding: 14px 18px; border-radius: 14px; background: var(--paper); border: 1px solid var(--sage-soft); font-size: 16px; line-height: 1.5; max-width: 620px; text-align: left; }
+
+/* settings */
+.settings-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; align-items: start; }
+.settings-card { padding: 20px 22px; }
+.settings-card h2 { margin: 0 0 4px; font-size: 17px; font-weight: 700; }
+
+.skip-btn { border: 1px solid var(--line); background: #fff; color: var(--ink-2); border-radius: 18px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+
+@media (min-width: 701px) { .rail { position: sticky; top: 0; height: 100vh; height: 100dvh; align-self: flex-start; } }

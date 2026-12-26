@@ -22,6 +22,8 @@ export function Rail({ route, go }) {
       {item('path', 'Path', Icon.path)}
       {item('stories', 'Stories', Icon.book)}
       {item('words', 'Words', Icon.words)}
+      {item('lang', 'Explore', Icon.explore)}
+      {item('settings', 'Settings', Icon.gear)}
       <div class="rail-foot">Works offline<br />on this iPad</div>
     </nav>
   );
@@ -280,70 +282,6 @@ export function Words({ state, setState, practise, go, tough }) {
           })}
         </ol>
 
-        <h2 style="margin:14px 0 0;font-size:15px;font-weight:600;color:var(--muted)">Settings</h2>
-        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px">
-          <span style="display:flex;align-items:center;gap:8px">Learning <Flag code={L.code} /> <strong>{L.name}</strong></span>
-          <button class="btn btn-ghost btn-small" onClick={() => go && go('lang')}>Change language</button>
-        </div>
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Your name
-          <input value={state.settings.name} maxLength={30} autocomplete="given-name" onChange={(e) => { const v = e.currentTarget.value.trim(); setState((s) => ({ ...s, settings: { ...s.settings, name: v } })); }} style="width:150px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px" />
-        </label>
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">New words a day
-          <select value={state.settings.newPerDay} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, newPerDay: Number(e.currentTarget.value) } }))} style="height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
-            {[10, 20, 30, 35, 40, 50].map((n) => <option value={n}>{n}</option>)}
-          </select>
-        </label>
-        <VoicePicker state={state} setState={setState} />
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
-          <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
-        </label>
-        {L.code === 'zh' && (
-          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show pinyin above the characters <span lang="zh">(<ruby>你好<rt>nǐhǎo</rt></ruby>)</span></span>
-            <input type="checkbox" checked={state.settings.pinyin !== false} onChange={(e) => { const v = e.currentTarget.checked; setState((s) => ({ ...s, settings: { ...s.settings, pinyin: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
-          </label>
-        )}
-        {L.code === 'ru' && (
-          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show stress marks <span lang="ru" style="font-family:var(--serif)">(молоко́)</span></span>
-            <input type="checkbox" checked={state.settings.stress !== false} onChange={(e) => { const v = e.currentTarget.checked; setStressShown(v); setState((s) => ({ ...s, settings: { ...s.settings, stress: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
-          </label>
-        )}
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Say it aloud after the voice <span style="color:var(--muted)">(no microphone)</span></span>
-          <input type="checkbox" checked={!!state.settings.aloud} onChange={(e) => { const v = e.currentTarget.checked; setAloud(v); setState((s) => ({ ...s, settings: { ...s.settings, aloud: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
-        </label>
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Speaking with the microphone <span style="color:var(--muted)">{canRecognise() ? '(needs internet)' : '(not available in this browser)'}</span></span>
-          <input type="checkbox" disabled={!canRecognise()} checked={canRecognise() && state.settings.speaking !== false} onChange={(e) => { const v = e.currentTarget.checked; setSpeakingPref(v); setState((s) => ({ ...s, settings: { ...s.settings, speaking: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
-        </label>
-        <Reminder />
-        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
-          <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
-        </label>
-
-        <div style="margin-top:24px;display:flex;flex-direction:column;gap:10px">
-          <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) { setState((s) => ({ ...s, lastBackup: Date.now() })); setMsg('Saved. Choose “Save to Files” and keep it in iCloud Drive.'); } }}>{Icon.down}Save a copy of my progress</button>
-          <button class="btn btn-ghost btn-small" onClick={() => fileRef.current && fileRef.current.click()}>{Icon.up}Restore from a copy</button>
-          <input ref={fileRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
-            const el = e.currentTarget; const f = el.files[0]; if (!f) return;
-            try { const s = await importFile(f); if (confirm('Replace the progress on this iPad with this copy?')) { setState(() => s); setMsg('Progress restored.'); } }
-            catch (err) { setMsg(err.message || 'That file could not be read.'); }
-            el.value = '';
-          }} />
-          <div class="sync-box">
-            <p style="margin:0;font-size:15px;font-weight:600">Use Lagom on two devices</p>
-            <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">On this device tap “Send to my other device” and choose AirDrop (or Messages). On the other one, open Lagom, then “Merge from my other device” and pick the file. Words, reviews and stories from both are kept.</p>
-            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) setMsg('Sent. On the other device, choose “Merge from my other device”.'); }}>{Icon.up}Send to my other device</button>
-              <button class="btn btn-ghost btn-small" onClick={() => mergeRef.current && mergeRef.current.click()}>{Icon.down}Merge from my other device</button>
-            </div>
-            <input ref={mergeRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
-              const el = e.currentTarget; const f = el.files[0]; if (!f) return;
-              try { const other = await importFile(f); const before = state.introduced.length; setState((s) => mergeStates(s, other)); setMsg(`Merged. You now have ${new Set([...state.introduced, ...(other.introduced || [])]).size} words (${before} before).`); }
-              catch (err) { setMsg(err.message || 'That file could not be read.'); }
-              el.value = '';
-            }} />
-          </div>
-          {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 5.0 · Swedish, Russian, French, Italian, Spanish and Chinese, plus general knowledge and critical thinking, each with its own progress.</p>
-        </div>
       </aside>
     </main>
   );
@@ -392,6 +330,94 @@ function VoicePicker({ state, setState }) {
   );
 }
 
+
+/* ---------- settings: everything about how Lagom works for you ---------- */
+export function Settings({ state, setState, go }) {
+  const [msg, setMsg] = useState('');
+  const fileRef = useRef(null);
+  const mergeRef = useRef(null);
+  return (
+    <main class="page settings-page">
+      <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Settings</h1>
+      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:56ch;line-height:1.5">These settings are for {L.name}. Each language and subject keeps its own.</p>
+      <div class="settings-grid">
+      <section class="paper settings-card">
+        <h2>You and your pace</h2>
+        
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px">
+          <span style="display:flex;align-items:center;gap:8px">Learning <Flag code={L.code} /> <strong>{L.name}</strong></span>
+          <button class="btn btn-ghost btn-small" onClick={() => go && go('lang')}>Languages & subjects</button>
+        </div>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Your name
+          <input value={state.settings.name} maxLength={30} autocomplete="given-name" onChange={(e) => { const v = e.currentTarget.value.trim(); setState((s) => ({ ...s, settings: { ...s.settings, name: v } })); }} style="width:150px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px" />
+        </label>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">New words a day
+          <select value={state.settings.newPerDay} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, newPerDay: Number(e.currentTarget.value) } }))} style="height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
+            {[10, 20, 30, 35, 40, 50].map((n) => <option value={n}>{n}</option>)}
+          </select>
+        </label>
+        <VoicePicker state={state} setState={setState} />
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
+          <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
+        {L.code === 'zh' && (
+          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show pinyin above the characters <span lang="zh">(<ruby>你好<rt>nǐhǎo</rt></ruby>)</span></span>
+            <input type="checkbox" checked={state.settings.pinyin !== false} onChange={(e) => { const v = e.currentTarget.checked; setState((s) => ({ ...s, settings: { ...s.settings, pinyin: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+          </label>
+        )}
+        {L.code === 'ru' && (
+          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show stress marks <span lang="ru" style="font-family:var(--serif)">(молоко́)</span></span>
+            <input type="checkbox" checked={state.settings.stress !== false} onChange={(e) => { const v = e.currentTarget.checked; setStressShown(v); setState((s) => ({ ...s, settings: { ...s.settings, stress: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+          </label>
+        )}
+      </section>
+      <section class="paper settings-card">
+        <h2>Exercises</h2>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Say it aloud after the voice <span style="color:var(--muted)">(no microphone)</span></span>
+          <input type="checkbox" checked={!!state.settings.aloud} onChange={(e) => { const v = e.currentTarget.checked; setAloud(v); setState((s) => ({ ...s, settings: { ...s.settings, aloud: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Speaking with the microphone <span style="color:var(--muted)">{canRecognise() ? '(needs internet)' : '(not available in this browser)'}</span></span>
+          <input type="checkbox" disabled={!canRecognise()} checked={canRecognise() && state.settings.speaking !== false} onChange={(e) => { const v = e.currentTarget.checked; setSpeakingPref(v); setState((s) => ({ ...s, settings: { ...s.settings, speaking: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
+        <Reminder />
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
+          <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
+
+      </section>
+      <section class="paper settings-card">
+        <h2>Your progress</h2>
+        <div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+          <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) { setState((s) => ({ ...s, lastBackup: Date.now() })); setMsg('Saved. Choose “Save to Files” and keep it in iCloud Drive.'); } }}>{Icon.down}Save a copy of my progress</button>
+          <button class="btn btn-ghost btn-small" onClick={() => fileRef.current && fileRef.current.click()}>{Icon.up}Restore from a copy</button>
+          <input ref={fileRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
+            const el = e.currentTarget; const f = el.files[0]; if (!f) return;
+            try { const s = await importFile(f); if (confirm('Replace the progress on this iPad with this copy?')) { setState(() => s); setMsg('Progress restored.'); } }
+            catch (err) { setMsg(err.message || 'That file could not be read.'); }
+            el.value = '';
+          }} />
+          <div class="sync-box">
+            <p style="margin:0;font-size:15px;font-weight:600">Use Lagom on two devices</p>
+            <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">On this device tap “Send to my other device” and choose AirDrop (or Messages). On the other one, open Lagom, then “Merge from my other device” and pick the file. Words, reviews and stories from both are kept.</p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) setMsg('Sent. On the other device, choose “Merge from my other device”.'); }}>{Icon.up}Send to my other device</button>
+              <button class="btn btn-ghost btn-small" onClick={() => mergeRef.current && mergeRef.current.click()}>{Icon.down}Merge from my other device</button>
+            </div>
+            <input ref={mergeRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
+              const el = e.currentTarget; const f = el.files[0]; if (!f) return;
+              try { const other = await importFile(f); const before = state.introduced.length; setState((s) => mergeStates(s, other)); setMsg(`Merged. You now have ${new Set([...state.introduced, ...(other.introduced || [])]).size} words (${before} before).`); }
+              catch (err) { setMsg(err.message || 'That file could not be read.'); }
+              el.value = '';
+            }} />
+          </div>
+          {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 5.1 · Swedish, Russian, French, Italian, Spanish and Chinese, plus general knowledge and critical thinking, each with its own progress.</p>
+        </div>
+      </section>
+      </div>
+    </main>
+  );
+}
 
 /* ---------- the path: every theme, in order; pick one or skip what you know ---------- */
 export function Path({ state, setState, learnUnit, check }) {
@@ -513,8 +539,8 @@ export function LanguagePicker({ current, onClose, progress = {} }) {
     <main class={current ? 'page' : ''} style={current ? '' : 'min-height:100vh;min-height:100dvh;background:var(--wall);display:flex;align-items:center;justify-content:center;padding:40px 28px'}>
       <div class="rise" style="width:100%;max-width:720px">
         {!current && <img src="./icon-192.png" alt="" width="64" height="64" style="border-radius:16px;display:block" />}
-        <h1 style="margin:28px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{current ? 'Your languages' : 'What do you want to learn?'}</h1>
-        <p style="margin:12px 0 0;font-size:17px;line-height:1.55;color:var(--ink-2);max-width:56ch">Each language is kept apart, with its own words, stories and progress. Switch any time — nothing is lost.</p>
+        <h1 style="margin:28px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{current ? 'Languages & subjects' : 'What do you want to learn?'}</h1>
+        <p style="margin:12px 0 0;font-size:17px;line-height:1.55;color:var(--ink-2);max-width:56ch">Each one keeps its own progress. Switch any time — nothing is lost.</p>
         <div style="margin-top:28px;display:flex;flex-direction:column;gap:12px">
           {Object.values(LANGS).map((l) => (
             <button class={'paper lang-card' + (l.code === current ? ' on' : '')} onClick={() => pick(l.code)}>
