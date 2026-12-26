@@ -128,7 +128,7 @@
 @unit Этот и тот
 этот | this | pronoun | этот, эта, эти, этого, этой, этому, этим, эту, этих | *Этот* дом мой. = This house is mine. ; Кто *эта* женщина? = Who is this woman?
 тот | that | pronoun | тот, та, то, те, того, той, тому, ту, тех | *Тот* дом твой? = Is that house yours? ; Это *та* женщина. = That's the woman.
-один | one; alone | number | один, одна, одно, одни, одного, одной, одну, одним | У меня *один* брат. = I have one brother. ; Я дома *один*. = I'm at home alone.
+один | one; alone | number | один, одна, одно, одни, одного, одной, одну, одним, одном | У меня *один* брат. = I have one brother. ; Я дома *один*. = I'm at home alone.
 два | two | number | два, две, двух | У меня *два* брата. = I have two brothers. ; У неё *две* сестры. = She has two sisters.
 три | three | number | три, трёх | У нас *три* ребёнка. = We have three children.
 много | a lot, many, much | adverb | много | У него *много* друзей. = He has a lot of friends.
@@ -177,11 +177,11 @@
 какой | what, which, what kind of | pronoun | какой, какая, какое, какие, какую, каком, какого | *Какой* это дом? = What house is this? ; *Какая* у тебя работа? = What's your job?
 хороший | good | adjective | хороший, хорошая, хорошее, хорошие, хорошего, хорошую, хорошим, хорошем | Он *хороший* друг. = He's a good friend. ; Это *хорошая* работа. = It's a good job.
 плохой | bad | adjective | плохой, плохая, плохое, плохие, плохую | Это *плохой* дом. = It's a bad house. ; Это *плохая* работа. = It's a bad job.
-большой | big | adjective | большой, большая, большое, большие, большую, большом | У нас *большой* дом. = We have a big house. ; Москва – *большой* город. = Moscow is a big city.
-маленький | small, little | adjective | маленький, маленькая, маленькое, маленькие, маленькую | У нас *маленький* дом. = We have a small house. ; У неё *маленькие* дети. = She has small children.
+большой | big | adjective | большой, большая, большое, большие, большую, большом, большим | У нас *большой* дом. = We have a big house. ; Москва – *большой* город. = Moscow is a big city.
+маленький | small, little | adjective | маленький, маленькая, маленькое, маленькие, маленькую, маленьком | У нас *маленький* дом. = We have a small house. ; У неё *маленькие* дети. = She has small children.
 новый | new | adjective | новый, новая, новое, новые, новую, новом | Это мой *новый* дом. = This is my new house. ; У меня *новая* работа. = I have a new job.
 старый | old | adjective | старый, старая, старое, старые, старую | Это *старый* город. = It's an old town. ; Мой папа уже *старый*. = My dad is already old.
-красивый | beautiful | adjective | красивый, красивая, красивое, красивые, красивую | Какой *красивый* город! = What a beautiful city! ; Она очень *красивая*. = She's very beautiful.
+красивый | beautiful | adjective | красивый, красивая, красивое, красивые, красивую, красиво | Какой *красивый* город! = What a beautiful city! ; Она очень *красивая*. = She's very beautiful.
 интересный | interesting | adjective | интересный, интересная, интересное, интересные, интересно | Это *интересно*! = That's interesting! ; Это *интересный* город. = It's an interesting city.
 такой | such, so | pronoun | такой, такая, такое, такие | Он *такой* хороший! = He's so good! ; Я не знаю, что это *такое*. = I don't know what that is.
 
@@ -291,7 +291,7 @@
 море | sea | noun · n | море, моря, морю, морем, море | Мы едем на *море*. = We're going to the seaside. ; Я люблю *море*. = I love the sea.
 река | river | noun · f | река, реки, реке, реку, рекой | Это большая *река*. = It's a big river.
 лес | forest | noun · m | лес, леса, лесу, лесом | Мы идём в *лес*. = We're going to the forest. ; Я живу около *леса*. = I live near the forest.
-парк | park | noun · m | парк, парка, парку, парком, парке | Дети в *парке*. = The children are in the park.
+парк | park | noun · m | парк, парка, парку, парком, парке, парки | Дети в *парке*. = The children are in the park.
 дерево | tree | noun · n | дерево, дерева, деревом, деревья | Это старое *дерево*. = It's an old tree.
 
 @unit Вещи
@@ -468,7 +468,7 @@
 музей | museum | noun · m | музей, музея, музее | Мы идём в *музей*. = We're going to the museum.
 театр | theatre | noun · m | театр, театра, театре | Вечером мы идём в *театр*. = In the evening we're going to the theatre.
 кино | cinema; film | noun · n | кино | Пойдём в *кино*! = Let's go to the cinema!
-центр | centre | noun · m | центр, центра, центре | Я живу в *центре*. = I live in the centre. ; Мы едем в *центр*. = We're going to the centre.
+центр | centre | noun · m | центр, центра, центре, центру | Я живу в *центре*. = I live in the centre. ; Мы едем в *центр*. = We're going to the centre.
 площадь | square | noun · f | площадь, площади | Мы на *площади*. = We're in the square. ; Это большая *площадь*. = It's a big square.
 мост | bridge | noun · m | мост, моста, мосту, мостом, мосте | Мы идём через *мост*. = We walk across the bridge.
 
@@ -752,7 +752,7 @@
 
 @unit На связи
 слышать | hear | verb | слышу, слышишь, слышит, слышать, слышал | Я тебя не *слышу*. = I can't hear you. ; Ты *слышишь*? = Can you hear?
-звонить | call (on the phone) | verb | звоню, звонишь, звонит, звонить, звонил | Кто *звонит*? = Who's calling? ; Я *звоню* маме каждый день. = I call Mum every day.
+звонить | call (on the phone) | verb | звоню, звонишь, звонит, звонить, звонил, звонила | Кто *звонит*? = Who's calling? ; Я *звоню* маме каждый день. = I call Mum every day.
 сообщение | message | noun · n | сообщение, сообщения | Я получил *сообщение*. = I got a message.
 интернет | internet | noun · m | интернет, интернете | Я читаю новости в *интернете*. = I read the news online.
 фото | photo | noun · n | фото | Покажи *фото*! = Show me the photo! ; Это моё *фото*. = It's my photo.
@@ -915,7 +915,7 @@
 задача | task | noun · f | задача, задачи, задачу | Это трудная *задача*. = It's a hard task.
 решение | decision; solution | noun · n | решение, решения | Это хорошее *решение*. = It's a good decision.
 план | plan | noun · m | план, плана, планы | Какие у тебя *планы*? = What are your plans?
-опоздать | be late | verb | опоздаю, опоздаешь, опоздать, опоздал, опоздала, опоздай, опаздывает | Я *опоздал* на работу. = I was late for work. ; Не *опоздай*! = Don't be late!
+опоздать | be late | verb | опоздаю, опоздаешь, опоздать, опоздал, опоздала, опоздай, опаздывает, опоздает | Я *опоздал* на работу. = I was late for work. ; Не *опоздай*! = Don't be late!
 закончить | finish | verb | закончу, закончишь, закончить, закончил, закончила | Я *закончил* работу. = I've finished work.
 
 @unit Куда пойти
@@ -1033,9 +1033,7 @@
 вечеринка | party | noun · f | вечеринка, вечеринки, вечеринку, вечеринке | Приходи на *вечеринку*! = Come to the party!
 пригласить | invite | verb | приглашу, пригласишь, пригласить, пригласил | Я *пригласил* друзей. = I've invited friends.
 
-@unit Вопросы и ответы
 
-@unit Чувства
 
 @unit Транспорт
 станция | station | noun · f | станция, станции, станцию | Какая это *станция*? = What station is this?

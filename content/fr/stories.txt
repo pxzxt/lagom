@@ -156,3 +156,50 @@ Le matin, elle met une jolie robe. Elle est un peu nerveuse. = In the morning sh
 – J'ai travaillé cinq ans dans un hôtel. J'aime parler aux clients. = "I worked in a hotel for five years. I like talking to customers."
 – Et quel est votre but ? – Apprendre et devenir ^responsable{manager}. = "And what's your aim?" "To learn and become a manager."
 Deux jours après, la patronne appelle : – Vous commencez lundi ! = Two days later the boss calls: "You start on Monday!"
+
+@story long-fr1 | Une nouvelle vie à Lyon | 75 | Why does Julie move to Lyon? | For a new job | To study | Her family lives there
+Julie a trente ans. Elle habitait dans un petit village à la campagne. = Julie is thirty. She used to live in a small village in the countryside.
+Au printemps, elle a trouvé un nouveau travail à Lyon, et elle est partie en août. = In spring she found a new job in Lyon, and she left in August.
+Son appartement est petit mais clair, et il est près du centre. = Her flat is small but bright, and it's near the centre.
+Les premières semaines étaient difficiles. Elle ne connaissait personne, et il pleuvait souvent. = The first weeks were hard. She didn't know anyone, and it often rained.
+Le soir, elle restait à la maison. Elle lisait ou elle téléphonait à sa mère. = In the evenings she stayed at home. She read or phoned her mother.
+Mais au bureau, tout le monde était gentil. Une collègue, Marie, l'a invitée à boire un café. = But at the office everyone was kind. A colleague, Marie, invited her for a coffee.
+Après, elles ont commencé à se voir chaque vendredi après le travail. = After that they started seeing each other every Friday after work.
+Marie lui a montré la ville : les cafés, les parcs et un petit restaurant près de la rivière. = Marie showed her the city: the cafés, the parks and a little restaurant by the river.
+Maintenant, Julie a beaucoup d'amis, et elle aime sa nouvelle vie. = Now Julie has lots of friends, and she loves her new life.
+– Ma famille me manque, dit-elle, mais maintenant, ma maison, c'est ici. = "I miss my family," she says, "but now my home is here."
+
+@story long-fr2 | Un jour d'hiver | 75 | What happens to Thomas's car? | It won't start | It's stolen | It's at the garage
+C'est janvier. Il est sept heures, et dehors il fait encore nuit. = It's January. It's seven o'clock, and outside it's still dark.
+Thomas se réveille et regarde par la fenêtre. Tout est blanc. Il a ^neigé{snowed} toute la nuit. = Thomas wakes up and looks out of the window. Everything is white. It snowed all night.
+Il boit un café, mange du pain et met son manteau. = He drinks a coffee, eats some bread and puts on his coat.
+La voiture est dans la rue, pleine de neige. Thomas veut partir, mais elle ne ^démarre{starts} pas. = The car is in the street, full of snow. Thomas wants to leave, but it won't start.
+– Encore ! dit-il. = "Again!" he says.
+Il téléphone au bureau et dit qu'il va arriver en retard. = He phones the office and says he's going to be late.
+Puis il va à la station de bus. Il fait très froid, moins dix degrés. = Then he walks to the bus stop. It's very cold, minus ten degrees.
+Dans le bus, une vieille femme est assise à côté de lui. Elle sourit et dit : – Quelle belle journée ! = On the bus an old woman is sitting next to him. She smiles and says: "What a lovely day!"
+Thomas regarde par la fenêtre. Le soleil se lève, et la neige ^brille{shines} sur toute la ville. = Thomas looks out of the window. The sun is rising, and the snow shines over the whole city.
+– Oui, dit-il. C'est vrai, c'est beau. = "Yes," he says. "It's true, it's beautiful."
+
+@story long-fr3 | L'été chez les grands-parents | 75 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
+Chaque été, la famille part chez les grands-parents, à la campagne. = Every summer the family goes to the grandparents' house in the countryside.
+La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
+Le matin, les enfants aident leur grand-mère dans le jardin. = In the morning the children help their grandmother in the garden.
+Ensuite, ils vont dans la forêt avec leur grand-père. = Afterwards they go into the forest with their grandfather.
+À midi, toute la famille mange ensemble dehors, sous un grand arbre. = At noon the whole family eats together outside, under a big tree.
+Le soir, les enfants nagent dans le lac, même si l'eau est froide. = In the evening the children swim in the lake, even though the water is cold.
+En été, il fait jour très tard. À dix heures du soir, on voit encore le ciel bleu. = In summer it stays light very late. At ten in the evening you can still see the blue sky.
+Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père. = The children don't want to sleep. They look at the stars with their grandfather.
+– C'est le plus beau moment de l'année ! dit Léa. = "It's the best time of the year!" says Léa.
+
+@story long-fr4 | Un appel important | 75 | Why does Paul call his boss? | To ask for a day off | To say he is ill | To ask for more money
+Paul travaille dans le même bureau depuis cinq ans. = Paul has worked in the same office for five years.
+Il aime son travail, mais il est souvent fatigué. = He likes his job, but he's often tired.
+Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
+Mercredi, il téléphone à sa patronne. = On Wednesday he phones his boss.
+– Bonjour, c'est Paul. Vous avez une minute ? = "Hello, it's Paul. Do you have a minute?"
+– Oui, bien sûr. Qu'est-ce qui se passe ? = "Yes, of course. What's going on?"
+– Est-ce que je peux prendre mon vendredi ? C'est l'anniversaire de ma fille. = "Can I take Friday off? It's my daughter's birthday."
+La patronne ne dit rien pendant un moment. Paul est nerveux. = The boss says nothing for a moment. Paul is nervous.
+– D'accord, dit-elle enfin. La famille, c'est important. Bon anniversaire à elle ! = "All right," she says at last. "Family is important. Happy birthday to her!"
+Paul est très content. Vendredi, il fait un gâteau avec sa fille. = Paul is very happy. On Friday he makes a cake with his daughter.

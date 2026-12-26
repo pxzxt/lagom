@@ -158,7 +158,7 @@ cent | a hundred | number | cent | C'est *cent* ^euros{euros}. = It's a hundred 
 quel | which, what | pronoun | quel, quelle, quels, quelles | Il est *quelle* heure ? = What time is it? ; *Quelle* ville ? = Which town?
 
 @unit Dire et venir
-dire | say, tell | verb | dis, dit, disons, dites, disent, dire | Qu'est-ce qu'il *dit* ? = What's he saying? ; Je ne *dis* rien. = I'm not saying anything.
+dire | say, tell | verb | dis, dit, disons, dites, disent, dire, dit-il, dit-elle | Qu'est-ce qu'il *dit* ? = What's he saying? ; Je ne *dis* rien. = I'm not saying anything.
 venir | come | verb | viens, vient, venons, venez, viennent, venir, venu, venue | Tu *viens* ? = Are you coming? ; Je *viens* de Paris. = I'm from Paris.
 prendre | take; have (food, drink) | verb | prends, prend, prenons, prenez, prennent, prendre, pris | Je *prends* un café. = I'll have a coffee. ; Tu *prends* du thé ? = Will you have some tea?
 mettre | put | verb | mets, met, mettons, mettez, mettent, mettre, mis | Je *mets* le pain ici. = I'm putting the bread here. ; Tu *mets* du lait ? = Do you take milk?
@@ -167,7 +167,7 @@ attendre | wait (for) | verb | attends, attend, attendons, attendez, attendent, 
 regarder | look at, watch | verb | regarde, regardes, regardons, regardez, regardent, regarder, regardé | *Regarde* ! = Look! ; Je *regarde* les enfants. = I'm watching the children.
 écouter | listen (to) | verb | écoute, écoutes, écoutons, écoutez, écoutent, écouter | *Écoute* ! = Listen! ; Tu m'*écoutes* ? = Are you listening to me?
 dormir | sleep | verb | dors, dort, dormons, dormez, dorment, dormir, dormi | L'enfant *dort*. = The child is sleeping. ; Tu *dors* ? = Are you asleep?
-lire | read | verb | lis, lit, lisons, lisez, lisent, lire, lu | Je *lis*. = I'm reading. ; Qu'est-ce que tu *lis* ? = What are you reading?
+lire | read | verb | lis, lit, lisons, lisez, lisent, lire, lu, lisait | Je *lis*. = I'm reading. ; Qu'est-ce que tu *lis* ? = What are you reading?
 écrire | write | verb | écris, écrit, écrivons, écrivez, écrivent, écrire | J'*écris* à ma mère. = I'm writing to my mother. ; Qu'est-ce que tu *écris* ? = What are you writing?
 travailler | work | verb | travaille, travailles, travaillons, travaillez, travaillent, travailler, travaillé | Je *travaille* à Paris. = I work in Paris. ; Tu *travailles* aujourd'hui ? = Are you working today?
 penser | think | verb | pense, penses, pensons, pensez, pensent, penser, pensé | Je *pense* que oui. = I think so. ; Tu *penses* à moi ? = Are you thinking of me?
@@ -248,7 +248,7 @@ malade | ill, sick | adjective | malade, malades | Je suis *malade*. = I'm ill. 
 
 @unit Dehors
 soleil | sun | noun · un | soleil | Il y a du *soleil*. = It's sunny. ; J'aime le *soleil*. = I love the sun.
-pleuvoir | rain (il pleut = it's raining) | verb | pleut, pleuvoir | Il *pleut*. = It's raining. ; Il *pleut* encore ! = It's raining again!
+pleuvoir | rain (il pleut = it's raining) | verb | pleut, pleuvoir, pleuvait | Il *pleut*. = It's raining. ; Il *pleut* encore ! = It's raining again!
 pluie | rain | noun · une | pluie | Je n'aime pas la *pluie*. = I don't like rain.
 neige | snow | noun · une | neige | Il y a de la *neige*. = There's snow. ; Les enfants aiment la *neige*. = The children love snow.
 ciel | sky | noun · un | ciel | Le *ciel* est beau. = The sky is beautiful.
@@ -294,7 +294,7 @@ ouvrir | open | verb | ouvre, ouvres, ouvrons, ouvrez, ouvrent, ouvrir, ouvert, 
 fermer | close | verb | ferme, fermes, fermons, fermez, ferment, fermer, fermé, fermée | *Ferme* la fenêtre ! = Close the window! ; Le magasin est *fermé*. = The shop is closed.
 commencer | begin, start | verb | commence, commences, commençons, commencez, commencent, commencer, commencé | Je *commence* à huit heures. = I start at eight.
 finir | finish | verb | finis, finit, finissons, finissez, finissent, finir, fini | Je *finis* à six heures. = I finish at six. ; C'est *fini* ! = It's over!
-connaître | know (a person, a place) | verb | connais, connaît, connaissons, connaissez, connaissent, connaître, connu | Tu *connais* Paul ? = Do you know Paul? ; Je *connais* bien Paris. = I know Paris well.
+connaître | know (a person, a place) | verb | connais, connaît, connaissons, connaissez, connaissent, connaître, connu, connaissait | Tu *connais* Paul ? = Do you know Paul? ; Je *connais* bien Paris. = I know Paris well.
 croire | believe, think | verb | crois, croit, croyons, croyez, croient, croire, cru | Je *crois* que oui. = I think so. ; Tu me *crois* ? = Do you believe me?
 
 @unit Couleurs
@@ -354,7 +354,7 @@ reposer | rest | verb | repose, reposes, reposer, reposé | Je vais me *reposer*
 devoir | must, have to | verb | dois, doit, devons, devez, doivent, devoir, dû, devrais | Je *dois* partir. = I have to go. ; Tu *devrais* dormir. = You should sleep.
 falloir | be necessary (il faut) | verb | faut, falloir, fallu, fallait | Il *faut* manger. = You have to eat. ; Il *faut* partir maintenant. = We have to leave now.
 passer | pass, spend (time), drop by | verb | passe, passes, passons, passez, passent, passer, passé | Je *passe* chez toi demain. = I'll drop by your place tomorrow.
-rester | stay | verb | reste, restes, restons, restez, restent, rester, resté, restée | Je *reste* à la maison. = I'm staying at home. ; *Reste* ici ! = Stay here!
+rester | stay | verb | reste, restes, restons, restez, restent, rester, resté, restée, restait | Je *reste* à la maison. = I'm staying at home. ; *Reste* ici ! = Stay here!
 demander | ask | verb | demande, demandes, demandons, demandez, demandent, demander, demandé | Je *demande* à Paul. = I'm asking Paul.
 répondre | answer | verb | réponds, répond, répondons, répondez, répondent, répondre, répondu | *Réponds*, s'il te plaît ! = Answer, please! ; Il ne *répond* pas. = He's not answering.
 entendre | hear | verb | entends, entend, entendons, entendez, entendent, entendre, entendu | Tu m'*entends* ? = Can you hear me? ; Je n'*entends* rien. = I can't hear anything.
@@ -448,7 +448,7 @@ drôle | funny | adjective | drôle, drôles | C'est *drôle* ! = That's funny!
 calme | calm, quiet | adjective | calme | La rue est *calme*. = The street is quiet.
 simple | simple | adjective | simple, simples | C'est très *simple*. = It's very simple.
 possible | possible | adjective | possible | C'est *possible*. = It's possible.
-premier | first | adjective | premier, première | C'est mon *premier* jour. = It's my first day. ; C'est la *première* fois. = It's the first time.
+premier | first | adjective | premier, première, premières | C'est mon *premier* jour. = It's my first day. ; C'est la *première* fois. = It's the first time.
 vrai | true, real | adjective | vrai, vraie | C'est *vrai* ? = Is it true?
 sûr | sure, safe | adjective | sûr, sûre | Tu es *sûr* ? = Are you sure? ; Bien *sûr* ! = Of course!
 
@@ -646,7 +646,7 @@ cuillère | spoon | noun · une | cuillère | Il me faut une *cuillère*. = I ne
 bouteille | bottle | noun · une | bouteille | Une *bouteille* de vin rouge. = A bottle of red wine.
 
 @unit La famille
-parent | parent | noun · un | parent, parents | Mes *parents* habitent à Lyon. = My parents live in Lyon.
+parent | parent | noun · un | parent, parents, grands-parents | Mes *parents* habitent à Lyon. = My parents live in Lyon.
 grand-mère | grandmother | noun · une | grand-mère | Je vais chez ma *grand-mère*. = I'm going to my grandmother's.
 grand-père | grandfather | noun · un | grand-père | Mon *grand-père* est très vieux. = My grandfather is very old.
 oncle | uncle | noun · un | oncle | Mon *oncle* habite à Marseille. = My uncle lives in Marseille.
@@ -672,7 +672,7 @@ fêter | celebrate | verb | fête, fêtons, fêter, fêté | On va *fêter* ça 
 souhaiter | wish | verb | souhaite, souhaitons, souhaiter, souhaité | Je te *souhaite* un bon anniversaire. = I wish you a happy birthday.
 
 @unit Le téléphone
-téléphoner | phone | verb | téléphone, téléphones, téléphonons, téléphonez, téléphonent, téléphoner, téléphoné | Je te *téléphone* ce soir. = I'll phone you tonight.
+téléphoner | phone | verb | téléphone, téléphones, téléphonons, téléphonez, téléphonent, téléphoner, téléphoné, téléphonait | Je te *téléphone* ce soir. = I'll phone you tonight.
 numéro | number | noun · un | numéro | Quel est ton *numéro* ? = What's your number?
 écran | screen | noun · un | écran | L'*écran* est trop petit. = The screen is too small.
 internet | internet | noun · un | internet | Il n'y a pas d'*internet* ici. = There's no internet here.

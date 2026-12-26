@@ -135,6 +135,23 @@ function systemSpeak(text, rate, id) {
   } catch (e) { return false; }
 }
 
+// Play several texts one after another (a whole story). Returns a stop function.
+export function speakAll(texts, onStep, onEnd) {
+  let k = 0, stopped = false;
+  const next = () => {
+    if (stopped) return;
+    if (k >= texts.length) { onEnd && onEnd(); return; }
+    onStep && onStep(k);
+    const id = 9000 + k;
+    speak(texts[k], 0.9, id);
+    const p = getPlayer();
+    if (p && !chosenVoice) { const prev = p.onended; p.onended = () => { prev && prev(); k++; setTimeout(next, 350); }; }
+    else { k++; setTimeout(next, Math.max(1500, texts[k - 1].length * 70)); }
+  };
+  next();
+  return () => { stopped = true; try { const p = getPlayer(); p && p.pause(); window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {} };
+}
+
 export function speak(text, rate = 0.9, id = 0) {
   if (!text) return false;
   if (chosenVoice) return systemSpeak(text, rate, id);

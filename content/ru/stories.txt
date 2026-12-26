@@ -131,7 +131,7 @@
 Маша звонит бабушке. – Ничего, – говорит бабушка. – Я сейчас приду. У меня есть ^свёкла{beetroot}. = Masha calls her grandma. "No problem," says Grandma. "I'll come now. I have beetroot."
 Вечером они едят борщ вместе. – Какой вкус! – говорит Маша. = In the evening they eat the borscht together. "What a taste!" says Masha.
 
-@story buss | Опоздал! | 88 | How does Ivan get to work? | By taxi | By metro | On foot
+@story buss | Опоздал! | 86 | How does Ivan get to work? | By taxi | By metro | On foot
 Утром Иван просыпается в восемь. Он опаздывает! = In the morning Ivan wakes up at eight. He's late!
 Он быстро одевается и уходит без завтрака. = He gets dressed quickly and leaves without breakfast.
 На остановке он видит: автобус уже уходит. = At the bus stop he sees: the bus is already leaving.
@@ -140,7 +140,7 @@
 Водитель едет быстро, и Иван успевает на работу. = The driver goes fast, and Ivan gets to work in time.
 – Мне повезло! – говорит он. = "I was lucky!" he tells his colleagues.
 
-@story intervju | Собеседование | 100 | Does Anna get the job? | Yes | No | She doesn't know yet
+@story intervju | Собеседование | 98 | Does Anna get the job? | Yes | No | She doesn't know yet
 Анна ищет новую работу. Завтра у неё собеседование. = Anna is looking for a new job. Tomorrow she has a job interview.
 Вечером она проверяет своё резюме и ложится спать рано. = In the evening she checks her CV and goes to bed early.
 Утром она надевает красивое платье. Она немного волнуется. = In the morning she puts on a nice dress. She's a little nervous.
@@ -149,7 +149,7 @@
 – А какая будет зарплата? – спрашивает она. = "And what will the salary be?" she asks.
 Через два дня начальник звонит: – Вы нам ^подходите{suit}! = Two days later the boss calls: "You're right for us!"
 
-@story overraskning | Сюрприз для папы | 100 | What do the children give Dad? | A drawing and a cake | A book | A new phone
+@story overraskning | Сюрприз для папы | 98 | What do the children give Dad? | A drawing and a cake | A book | A new phone
 У папы день рождения. Дети хотят сделать сюрприз. = It's Dad's birthday. The children want to make a surprise.
 Мама и дети готовят торт. Это секрет! = Mum and the children make a cake. It's a secret!
 Катя делает рисунок, а Саша пишет ^открытку{card}. = Katya makes a drawing, and Petya writes a card.
@@ -157,3 +157,50 @@
 Папа открывает дверь. – С днём рождения! – кричат все. = Dad opens the door. "Happy birthday!" everyone shouts.
 Папа очень удивился. Он обнимает детей. = Dad was very surprised. He hugs the children.
 На торте пять свечей. Папа очень рад. = Candles are burning on the cake. Dad makes a wish.
+
+@story long-ru1 | Новая жизнь в Петербурге | 98 | Why does Katya move to Petersburg? | For a new job | To study | Her family lives there
+Кате тридцать лет. Она жила в маленьком городе на севере. = Katya is thirty. She lived in a small town in the north.
+Весной она нашла новую работу в Петербурге и в августе ^переехала{moved} туда. = In spring she found a new job in Petersburg and moved there in August.
+Её квартира маленькая, но светлая, и она близко к центру. = Her flat is small but bright, and it's not far from the centre.
+Первые недели были ^трудными{hard}. Она никого не знала, и почти каждый день шёл дождь. = The first weeks were hard. She didn't know anyone, and it rained almost every day.
+Вечером она сидела дома, читала или звонила маме. = In the evenings she sat at home, read or called her mum.
+Но на работе все были добрые. Коллега Маша спросила, хочет ли она пойти с ней в кафе. = But at work everyone was kind. Her colleague Masha asked if she wanted to go to a café with her.
+После этого они стали встречаться каждую пятницу после работы. = After that they started meeting every Friday after work.
+Маша показала ей город: ^лучшие{the best} кафе, парки и маленький ресторан у реки. = Masha showed her the city: the best cafés, the parks and a little restaurant by the river.
+Теперь у Кати много друзей, и ей нравится её новая жизнь. = Now Katya has many friends, and she likes her new life.
+– Я всё ещё скучаю по семье, – говорит она, – но теперь мой дом здесь. = "I still miss my family," she says, "but now my home is here."
+
+@story long-ru2 | Зимний день | 98 | What happens to Ivan's car? | It won't start | It's stolen | It's at a friend's
+Январь. Семь часов утра, и на улице ещё темно. = January. Seven in the morning, and it's still dark outside.
+Иван просыпается и смотрит в окно. Всё белое. Всю ночь шёл снег. = Ivan wakes up and looks out of the window. Everything is white. It snowed all night.
+Он пьёт кофе, ест бутерброд и надевает тёплую куртку. = He drinks coffee, eats a sandwich and puts on a warm jacket.
+Машина стоит на улице, вся в снегу. Иван хочет ехать на работу, но машина не ^заводится{starts}. = The car is in the street, all covered in snow. Ivan wants to drive to work, but the car won't start.
+– Опять! – говорит он. = "Again!" he says.
+Он звонит на работу и говорит, что опоздает. = He calls work and says he'll be late.
+Потом он идёт на остановку. Очень холодно, мороз двадцать градусов. = Then he walks to the bus stop. It's very cold, twenty degrees below zero.
+В автобусе рядом с ним сидит старая женщина. Она улыбается и говорит: – Какой красивый день! = On the bus an old woman sits next to him. She smiles and says: "What a beautiful day!"
+Иван смотрит в окно. Встаёт солнце, и снег ^блестит{sparkles} по всему городу. = Ivan looks out of the window. The sun is rising, and the snow sparkles all over the city.
+– Да, – говорит он. – Правда красиво. = "Yes," he says. "It really is beautiful."
+
+@story long-ru3 | Лето на даче | 98 | What do the children do in the evening? | Swim in the river | Watch TV | Do homework
+Каждое лето семья едет к бабушке на дачу. = Every summer the family goes to grandma's country house.
+Дача стоит у реки, далеко от города. Там тихо, и воздух чистый. = The country house stands by a river, far from the city. It's quiet there, and the air is clean.
+Утром дети помогают бабушке в саду. = In the morning the children help grandma in the garden.
+Потом они идут в лес за ^грибами{mushrooms}. = Then they go to the forest to pick mushrooms.
+Днём папа готовит ^шашлык{shashlik}, а мама делает салат. = In the afternoon Dad makes shashlik, and Mum makes a salad.
+Все едят вместе за большим столом в саду. = Everyone eats together at a big table in the garden.
+Вечером дети плавают в реке, хотя вода холодная. = In the evening the children swim in the river, although the water is cold.
+Летом солнце садится очень поздно. В одиннадцать часов вечера ещё светло. = In summer the sun sets very late. At eleven in the evening it's still light.
+– Это ^лучшее{the best} время года! – говорит Маша. = "This is the best time of the year!" says Masha.
+
+@story long-ru4 | Важный разговор | 98 | Why does Oleg call his boss? | To ask for a day off | To say he is ill | To ask for more money
+Олег пять лет работает в одном офисе. = Oleg has worked in the same office for five years.
+Ему нравится его работа, но он часто ^устаёт{gets tired}. = He likes his job, but he often gets tired.
+В пятницу у его дочери день рождения, и он хочет быть дома. = On Friday it's his daughter's birthday, and he wants to be at home.
+В среду он звонит начальнику. = On Wednesday he calls his boss.
+– Здравствуйте, это Олег. У вас есть минута? = "Hello, it's Oleg. Do you have a minute?"
+– Да, конечно. Что случилось? = "Yes, of course. What's happened?"
+– Можно мне в пятницу не работать? У дочери день рождения. = "Could I have Friday off? It's my daughter's birthday."
+Начальник молчит. Олег волнуется. = The boss is silent. Oleg is nervous.
+– Хорошо, – говорит он наконец. – Семья ^важнее{more important}. Поздравляю её! = "All right," he says at last. "Family is more important. Congratulations to her!"
+Олег очень рад. В пятницу он делает торт вместе с дочерью. = Oleg is very glad. On Friday he makes a cake with his daughter.

@@ -5,7 +5,7 @@ import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
-import { Sv, Icon, speak, useSwedishVoice, SpeakBtn, Latin } from './ui.jsx';
+import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
@@ -559,21 +559,39 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
   const [pick, setPick] = useState(null);
   const options = useMemo(() => shuffle(story.question.options.map((o, i) => ({ o, i }))), [story]);
   const knownCount = story.paras.reduce((a, p) => a + p.segs.filter((s) => s.kind === 'word' && (s.name || (s.w !== undefined && known.has(s.w)))).length, 0);
+  // listen first: the text stays blurred while the whole story plays, then it is revealed
+  const [hidden, setHidden] = useState(false);
+  const [playing, setPlaying] = useState(-1);
+  const stopRef = useRef(null);
+  useEffect(() => () => stopRef.current && stopRef.current(), []);
+  const playAll = (hide) => {
+    stopRef.current && stopRef.current();
+    if (hide) setHidden(true);
+    stopRef.current = speakAll(story.paras.map((p) => sentenceText(p.segs)), setPlaying, () => setPlaying(-1));
+  };
+  const stop = () => { stopRef.current && stopRef.current(); setPlaying(-1); };
   return (
     <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:32px 48px;margin-top:36px">
  <article lang={L.code} style="flex:1 1 480px;min-width:0">
         {sceneSvg(story.id) && <div class="scene" dangerouslySetInnerHTML={{ __html: sceneSvg(story.id) }} />}
         <h1 class="sv" style="margin:0;font-weight:600;font-size:40px;letter-spacing:-0.01em">{accText(story.title)}</h1>
         <p lang="en" style="margin:6px 0 0;font-size:14px;color:var(--muted)">{story.wordCount} words · you know {knownCount} of them · tap any word to see it</p>
-        <div style="margin-top:24px;max-width:34em">
+        <div lang="en" class="listen-bar">
+          {playing < 0
+            ? <><button class="btn btn-ghost btn-small" onClick={() => playAll(true)}>{Icon.play} Listen first, text hidden</button><button class="link-btn" style="font-size:14px" onClick={() => playAll(false)}>Read along with the voice</button></>
+            : <button class="btn btn-ghost btn-small" onClick={stop}>Stop · paragraph {playing + 1} of {story.paras.length}</button>}
+          {hidden && <button class="link-btn" style="font-size:14px" onClick={() => setHidden(false)}>Show the text</button>}
+        </div>
+        {hidden && <p lang="en" style="margin:10px 0 0;font-size:15px;color:var(--ink-2);max-width:46ch;line-height:1.5">Understand what you can by ear — then show the text and read it. Hearing before reading trains real listening.</p>}
+        <div class={hidden ? 'story-hidden' : ''} style="margin-top:24px;max-width:34em">
           {story.paras.map((p, i) => (
-            <div style="margin-bottom:14px">
-              <p class="sv" style="margin:0;font-size:23px;line-height:1.66"><Sv segs={p.segs} known={known} /></p>
+            <div style="margin-bottom:14px" class={playing === i ? 'para-now' : ''}>
+              <p class="sv" style="margin:0;font-size:23px;line-height:1.66" aria-hidden={hidden ? 'true' : undefined}><Sv segs={p.segs} known={known} tappable={!hidden} /></p>
               <div style="display:flex;align-items:center;gap:14px;margin-top:2px">
                 <SpeakBtn text={sentenceText(p.segs)} size={36} label="Listen to this paragraph" />
-                {!showEn[i] && <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
+                {!showEn[i] && !hidden && <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
               </div>
-              {showEn[i] && <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>}
+              {showEn[i] && !hidden && <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>}
             </div>
           ))}
         </div>

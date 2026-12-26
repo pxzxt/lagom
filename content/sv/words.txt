@@ -84,9 +84,9 @@ på | on, at | word | på | Han är *på* ^jobbet. = He's at work. ; Vi är *på
 jobb | job, work | noun · ett | jobb, jobbet, jobben | Jag har ett bra *jobb*. = I have a good job. ; Hon är på *jobbet*. = She's at work.
 tid | time | noun · en | tid, tiden, tider | Jag har inte *tid*. = I don't have time. ; Vi har *tid* nu. = We have time now.
 hinna | have time to, manage to | verb | hinner, hinna, hann, hunnit | Jag *hinner* inte. = I won't have time. ; *Hann* du? = Did you make it?
-år | year | noun · ett | år, året, åren | Det är ett bra *år*. = It's a good year.
+år | year | noun · ett | år, året, åren, årets | Det är ett bra *år*. = It's a good year.
 morgon | morning; i morgon = tomorrow | noun · en | morgon, morgonen, morgnar | Det är *morgon*. = It's morning. ; Han kommer i *morgon*. = He's coming tomorrow.
-kväll | evening | noun · en | kväll, kvällen, kvällar | Vad gör du i *kväll*? = What are you doing tonight?
+kväll | evening | noun · en | kväll, kvällen, kvällar, kvällarna | Vad gör du i *kväll*? = What are you doing tonight?
 alltid | always | adverb | alltid | Han är *alltid* här. = He's always here.
 aldrig | never | adverb | aldrig | Jag har *aldrig* tid. = I never have time. ; Hon kommer *aldrig*. = She never comes.
 sedan | then, later | adverb | sedan | Vad gör vi *sedan*? = What do we do then?
@@ -194,7 +194,7 @@ ljus | light; bright | noun · ett | ljus, ljuset, ljust, ljusa | *Ljuset* är p
 städa | clean, tidy | verb | städar, städa, städade | Vi *städar* huset. = We're cleaning the house. ; Jag måste *städa*. = I have to clean.
 
 @unit Veckan
-vecka | week | noun · en | vecka, veckan, veckor | Hon är här en *vecka*. = She's here for a week. ; Hur var *veckan*? = How was the week?
+vecka | week | noun · en | vecka, veckan, veckor, veckorna | Hon är här en *vecka*. = She's here for a week. ; Hur var *veckan*? = How was the week?
 helg | weekend | noun · en | helg, helgen, helger | Vad gör du i *helgen*? = What are you doing this weekend?
 igår | yesterday | adverb | igår | Var var du *igår*? = Where were you yesterday? ; Hon kom hem *igår*. = She came home yesterday.
 jobba | work | verb | jobbar, jobba, jobbade, jobbat | Jag *jobbar* i Stockholm. = I work in Stockholm.
@@ -226,7 +226,7 @@ vinter | winter | noun · en | vinter, vintern, vintrar | Det är kallt på *vin
 sommar | summer | noun · en | sommar, sommaren, somrar | På *sommaren* är det ljust och varmt. = In summer it's light and warm.
 grad | degree | noun · en | grad, graden, grader | Det är tre *grader* ute. = It's three degrees outside.
 blåsa | blow (wind) | verb | blåser, blåsa, blåste | Det *blåser*. = It's windy. ; Det *blåser* mycket i dag. = It's very windy today.
-snöa | snow (it snows) | verb | snöar, snöa, snöade | Det *snöar*! = It's snowing!
+snöa | snow (it snows) | verb | snöar, snöa, snöade, snöat | Det *snöar*! = It's snowing!
 fin | nice, fine, pretty | adjective | fin, fint, fina | Det är *fint* väder i dag. = It's nice weather today. ; Vad *fin* du är! = You look nice!
 
 @unit Känslor
@@ -297,7 +297,7 @@ börja | begin, start | verb | börjar, börja, började, börjat | Nu *börjar*
 sluta | stop, end | verb | slutar, sluta, slutade, slutat | *Sluta*! = Stop it! ; Jobbet *slutar* klockan sex. = Work ends at six.
 försöka | try | verb | försöker, försöka, försökte, försökt, försök | Jag *försöker*. = I'm trying. ; *Försök* igen! = Try again!
 hjälpa | help | verb | hjälper, hjälpa, hjälpte, hjälp | Kan du *hjälpa* mig? = Can you help me? ; *Hjälp*! = Help!
-viktig | important | adjective | viktig, viktigt, viktiga | Det är *viktigt*. = It's important.
+viktig | important | adjective | viktig, viktigt, viktiga, viktigast | Det är *viktigt*. = It's important.
 lätt | easy | adjective | lätt, lätta | Det är inte *lätt*. = It's not easy. ; Svenska är *lätt*! = Swedish is easy!
 svår | difficult | adjective | svår, svårt, svåra | Det är *svårt*. = It's difficult. ; Ett *svårt* ord. = A difficult word.
 
@@ -422,7 +422,7 @@ sjukhus | hospital | noun · ett | sjukhus, sjukhuset | Hon jobbar på ett *sjuk
 kyrka | church | noun · en | kyrka, kyrkan, kyrkor | *Kyrkan* är gammal. = The church is old.
 hotell | hotel | noun · ett | hotell, hotellet | Vi bor på *hotell*. = We're staying at a hotel.
 restaurang | restaurant | noun · en | restaurang, restaurangen | Ska vi äta på *restaurang*? = Shall we eat at a restaurant?
-park | park | noun · en | park, parken, parker | Vi tar en promenad i *parken*. = We're going for a walk in the park.
+park | park | noun · en | park, parken, parker, parkerna | Vi tar en promenad i *parken*. = We're going for a walk in the park.
 skog | forest, woods | noun · en | skog, skogen, skogar | Vi går i *skogen*. = We're walking in the forest.
 sjö | lake | noun · en | sjö, sjön, sjöar | Sverige har många *sjöar*. = Sweden has many lakes.
 hav | sea | noun · ett | hav, havet | Huset ligger nära *havet*. = The house is near the sea.

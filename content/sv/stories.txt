@@ -146,3 +146,51 @@ På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In th
 – Grattis! säger alla. Hennes familj, hennes mamma och alla hennes vänner står i köket. = "Happy birthday!" everyone says. Her family, her mum and all her friends are standing in the kitchen.
 Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
 – Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
+
+@story long-sv1 | Ett nytt liv i Göteborg | 86 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
+Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
+I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
+Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
+De första veckorna var svåra. Hon kände ingen, och det regnade nästan varje dag. = The first weeks were hard. She didn't know anyone, and it rained almost every day.
+På kvällarna satt hon hemma och läste eller ringde till sin mamma. = In the evenings she sat at home and read or called her mum.
+Men på jobbet var alla snälla. En kollega, Lina, frågade om hon ville följa med på fika. = But at work everyone was kind. A colleague, Lina, asked if she wanted to come along for coffee.
+Efter det började de träffas varje fredag efter jobbet. = After that they started meeting every Friday after work.
+Lina visade henne stan: de bästa ^kaféerna{cafés}, parkerna och en liten restaurang vid vattnet. = Lina showed her the city: the best cafés, the parks and a little restaurant by the water.
+I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvinnor. = In October Sara started playing football in a team with other women.
+Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
+– Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
+
+@story long-sv2 | En vinterdag | 86 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
+Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
+Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
+Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
+Bilen står på gatan, full av snö. Erik försöker starta den, men den vill inte. = The car is in the street, full of snow. Erik tries to start it, but it won't.
+– Inte idag igen! säger han. = "Not again today!" he says.
+Han ringer till sitt jobb och säger att han kommer lite senare. = He calls work and says he'll be a bit late.
+Sedan går han till bussen. Det är mycket kallt ute. = Then he walks to the bus. It's very cold outside.
+På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken vacker dag! = On the bus an old woman sits next to him. She smiles and says: "What a beautiful day!"
+Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
+– Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
+
+@story long-sv3 | Midsommar hos mormor | 86 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
+Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
+Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
+På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
+Sedan gör de ^kransar{wreaths} och sätter dem på huvudet. = Then they make wreaths and put them on their heads.
+Senare dansar alla runt ^midsommarstången{the maypole} och sjunger. = Later everyone dances around the maypole and sings.
+Till middag äter de ^sill{herring}, potatis och ^jordgubbar{strawberries}. = For dinner they eat herring, potatoes and strawberries.
+Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust. = The sun hardly sets. At eleven in the evening it's still light.
+Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
+– Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
+
+@story long-sv4 | Ett viktigt samtal | 86 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
+Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
+Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
+Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
+På onsdagen ringer han till sin chef. = On Wednesday he calls his boss.
+– Hej, det är Johan. Har du tid en minut? = "Hi, it's Johan. Do you have a minute?"
+– Ja, självklart. Vad gäller det? = "Yes, of course. What is it about?"
+– Kan jag vara ledig på fredag? Min dotter ^fyller{has} år. = "Can I have Friday off? It's my daughter's birthday."
+Chefen är tyst en stund. Johan blir nervös. = The boss is silent for a while. Johan gets nervous.
+– Det går bra, säger hon till slut. Familjen är viktigast. Grattis till henne! = "That's fine," she says at last. "Family comes first. Happy birthday to her!"
+Johan blir glad. På fredag ^bakar{bakes} han en ^tårta{cake} med sin dotter. = Johan is happy. On Friday he bakes a cake with his daughter.
