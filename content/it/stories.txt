@@ -1,0 +1,29 @@
+# Format: @story id | title | after unit | question | right answer | wrong | wrong
+# Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
+
+@story familj | La famiglia di Anna | 11 | Where is Marco? | At school | At work | At the shop
+Questa è Anna. Abita a Roma. = This is Anna. She lives in Rome.
+Anna ha un figlio e una figlia. Il figlio è Marco, e la figlia è Giulia. = Anna has a son and a daughter. The son is Marco, and the daughter is Giulia.
+Marco è a scuola. Giulia è al lavoro. E Anna? Anna è al negozio. = Marco is at school. Giulia is at work. And Anna? Anna is at the shop.
+– Dove sei? – Sono al negozio. Vado a casa adesso! = "Where are you?" "I'm at the shop. I'm going home now!"
+
+@story maja | Un caffè con Sofia | 19 | What does Sofia drink? | A coffee with milk | A glass of wine | Water
+Oggi Anna vede la sua amica Sofia. = Today Anna is seeing her friend Sofia.
+Vanno al ^bar{café}. Anna prende un caffè nero. Sofia prende un caffè con latte. = They go to the café. Anna has a black coffee. Sofia has a coffee with milk.
+– Come stai? – Sto bene, grazie. E tu? – Bene, ma sono un po' stanca. = "How are you?" "I'm fine, thank you. And you?" "Fine, but I'm a bit tired."
+Sofia lavora molto. Ha un lavoro nuovo a Milano. = Sofia works a lot. She has a new job in Milan.
+– Ti piace il lavoro? – Sì, molto! = "Do you like the job?" "Yes, a lot!"
+
+@story tag | Il treno per Firenze | 22 | Why is Marco late? | The train is late | He missed the bus | He's ill
+Marco va a Firenze. Prende il treno alle otto. = Marco is going to Florence. He's taking the train at eight.
+È alla stazione, ma il treno non c'è. = He's at the station, but the train isn't there.
+Aspetta dieci minuti. Poi aspetta ^ancora{again}. = He waits ten minutes. Then he waits some more.
+Il treno arriva alle otto e mezza. = The train arrives at half past eight.
+Marco chiama sua sorella: – Arrivo tardi! = Marco calls his sister: "I'll be late!"
+
+@story vader | Al mare | 22 | What's the weather like at the end? | Sunny | Rainy | Snowy
+Oggi Anna e Paolo vanno al mare. = Today Anna and Paolo are going to the seaside.
+La mattina piove, e il cielo è grigio. = In the morning it rains, and the sky is grey.
+– Che brutto tempo! dice Anna. = "What awful weather!" says Anna.
+Ma dopo arriva il sole. Il mare è blu e fa caldo. = But later the sun comes out. The sea is blue and it's hot.
+Mangiano pesce e bevono vino bianco. Sono molto felici. = They eat fish and drink white wine. They are very happy.

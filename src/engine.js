@@ -8,7 +8,8 @@ export { Rating };
 export let content = { words: [], units: [], stories: [], freqTotal: 1 };
 export let words = content.words;
 export async function loadContent(code) {
-  const m = code === 'ru' ? await import('./content-ru.json') : code === 'fr' ? await import('./content-fr.json') : await import('./content.json');
+  const load = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json') };
+  const m = await (load[code] || load.sv)();
   content = m.default;
   words = content.words;
 }

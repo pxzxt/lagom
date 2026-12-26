@@ -11,9 +11,9 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['apple-touch-icon.png', 'icon-192.png', 'icon-512.png'],
       manifest: {
-        name: 'Lagom — Swedish, Russian, French',
+        name: 'Lagom — learn languages',
         short_name: 'Lagom',
-        description: 'Learn to read and write Swedish, Russian or French, offline.',
+        description: 'Learn to read and write Swedish, Russian, French, Italian or Spanish, offline.',
         start_url: './',
         scope: './',
         display: 'standalone',

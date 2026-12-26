@@ -1,0 +1,287 @@
+# Format: lemma | english | kind | forms (comma) | sentence = translation ; sentence = translation
+# *x* marks the target form. ^x{gloss} marks a later word shown pale.
+# Names are always allowed: Anna Carlos Lucía Pablo Elena Javier Madrid España Barcelona Sevilla México
+# Word ids are their position in this file: only ever add words at the end.
+
+@unit ¡Hola!
+hola | hi, hello | greeting | hola | ¡*Hola*, Anna! = Hi, Anna! ; ¡*Hola*, Carlos! = Hi, Carlos!
+yo | I | pronoun | yo | *Yo* ^soy{am} Anna. = I'm Anna.
+ser | be (who or what) | verb | soy, eres, es, somos, sois, son, ser, sido, era, eras, fue, será | Yo *soy* Anna. = I'm Anna. ; *Soy* Carlos. = I'm Carlos.
+tú | you (one person, informal) | pronoun | tú, te, ti | ¿*Tú* eres Carlos? = Are you Carlos? ; Yo soy Anna. *Tú* eres Carlos. = I'm Anna. You're Carlos.
+sí | yes | word | sí | *Sí*, soy Anna. = Yes, I'm Anna.
+no | no; not | word | no | *No*, soy Lucía. = No, I'm Lucía. ; *No* soy Lucía. = I'm not Lucía.
+y | and | word | y, e | Anna *y* Carlos. = Anna and Carlos. ; Yo soy Anna *y* tú eres Carlos. = I'm Anna and you're Carlos.
+él | he; him | pronoun | él | *Él* es Carlos. = He's Carlos.
+ella | she; her | pronoun | ella, ellas | *Ella* es Anna. = She's Anna.
+usted | you (polite) | pronoun | usted, ustedes | ¿*Usted* es Lucía? = Are you Lucía? (polite)
+
+@unit Aquí y allí
+estar | be (where, how) | verb | estoy, estás, está, estamos, estáis, están, estar, estado, estaba | *Estoy* ^aquí{here}. = I'm here.
+aquí | here | adverb | aquí | Estoy *aquí*. = I'm here. ; ¿Carlos está *aquí*? = Is Carlos here?
+allí | there | adverb | allí, ahí | Anna está *allí*. = Anna is there.
+quién | who | pronoun | quién, quiénes | ¿*Quién* es? = Who is it? ; ¿*Quién* es él? = Who is he?
+nosotros | we; us | pronoun | nosotros, nosotras | *Nosotros* estamos aquí. = We're here.
+vosotros | you (more than one) | pronoun | vosotros, vosotras | ¿*Vosotros* estáis aquí? = Are you all here?
+ellos | they; them | pronoun | ellos | *Ellos* están allí. = They're there.
+dónde | where | adverb | dónde, donde | ¿*Dónde* estás? = Where are you? ; ¿*Dónde* está Carlos? = Where's Carlos?
+pero | but | word | pero | Estoy aquí, *pero* Carlos no está. = I'm here, but Carlos isn't.
+también | also, too | adverb | también | Yo *también*. = Me too. ; Estoy aquí *también*. = I'm here too.
+
+@unit Un hombre, una mujer
+un | a, an (masculine) | article | un | Es *un* ^hombre{man}. = It's a man.
+una | a, an (feminine) | article | una | Es *una* ^mujer{woman}. = It's a woman.
+el | the (masculine) | article | el, los | *El* ^café{coffee} está aquí. = The coffee is here.
+la | the (feminine) | article | la, las | *La* ^mujer{woman} está allí. = The woman is there.
+hombre | man | noun · un | hombre, hombres | Es un *hombre*. = It's a man. ; ¿Dónde está el *hombre*? = Where's the man?
+mujer | woman; wife | noun · una | mujer, mujeres | Es una *mujer*. = It's a woman. ; La *mujer* está allí. = The woman is there.
+niño | child | noun · un | niño, niña, niños, niñas | Es un *niño*. = It's a child. ; ¿Dónde están los *niños*? = Where are the children?
+casa | house, home | noun · una | casa, casas | Es una *casa*. = It's a house. ; ¿Dónde está la *casa*? = Where's the house?
+en | in, at, on | word | en | Estoy *en* Madrid. = I'm in Madrid. ; Carlos está *en* casa. = Carlos is at home.
+de | of, from | word | de, del | Soy *de* Madrid. = I'm from Madrid. ; La casa *de* Anna. = Anna's house.
+
+@unit La familia
+familia | family | noun · una | familia, familias | Es la *familia* de Anna. = It's Anna's family.
+madre | mother | noun · una | madre, mamá | Es la *madre* de Carlos. = She's Carlos's mother. ; ¡Hola, *mamá*! = Hi, Mum!
+padre | father | noun · un | padre, papá, padres | Es el *padre* de Lucía. = He's Lucía's father. ; ¡Hola, *papá*! = Hi, Dad!
+hijo | son | noun · un | hijo, hijos | Carlos es el *hijo* de Anna. = Carlos is Anna's son.
+hija | daughter | noun · una | hija, hijas | Lucía es la *hija* de Anna. = Lucía is Anna's daughter.
+hermano | brother | noun · un | hermano, hermanos | Pablo es el *hermano* de Lucía. = Pablo is Lucía's brother.
+hermana | sister | noun · una | hermana, hermanas | Lucía es la *hermana* de Pablo. = Lucía is Pablo's sister.
+mi | my | pronoun | mi, mis | Es *mi* madre. = She's my mother. ; Son *mis* hermanos. = They're my brothers.
+tu | your | pronoun | tu, tus | ¿Es *tu* hermana? = Is she your sister? ; ¿Dónde está *tu* padre? = Where's your father?
+su | his, her, their, your (polite) | pronoun | su, sus | Es *su* madre. = She's his mother. ; Es *su* hijo. = He's her son.
+
+@unit Tener
+tener | have | verb | tengo, tienes, tiene, tenemos, tenéis, tienen, tener, tenido, tenía | *Tengo* un hermano. = I have a brother. ; Anna *tiene* una hija. = Anna has a daughter.
+amigo | friend | noun · un | amigo, amiga, amigos, amigas | Es un *amigo*. = He's a friend. ; Es mi *amiga* Elena. = She's my friend Elena.
+perro | dog | noun · un | perro, perros | Tengo un *perro*. = I have a dog.
+gato | cat | noun · un | gato, gatos | ¿Tienes un *gato*? = Do you have a cat?
+hay | there is, there are | word | hay | *Hay* un perro aquí. = There's a dog here. ; ¿*Hay* niños? = Are there children?
+nombre | name | noun · un | nombre | Mi *nombre* es Anna. = My name is Anna.
+me | me, to me; myself | pronoun | me | *Me* ^llamo{call} Anna. = My name is Anna.
+llamar | call | verb | llamo, llamas, llama, llamamos, llamáis, llaman, llamar, llamado | Me *llamo* Anna. = My name is Anna.
+
+@unit ¿Qué?
+qué | what | pronoun | qué | ¿*Qué* es? = What is it? ; ¿*Qué* tienes? = What do you have?
+este | this | pronoun | este, esta, estos, estas, esto | *Este* es mi hermano. = This is my brother. ; *Esta* es mi casa. = This is my house.
+ese | that | pronoun | ese, esa, esos, esas, eso | ¿Quién es *esa* mujer? = Who's that woman? ; *Eso* es. = That's it.
+cómo | how | adverb | cómo, como | ¿*Cómo* estás? = How are you? ; ¿*Cómo* te llamas? = What's your name?
+bien | well, fine | adverb | bien | Estoy *bien*. = I'm fine. ; ¡*Bien*! = Good!
+gracias | thank you | greeting | gracias | ¡*Gracias*! = Thank you! ; Estoy bien, *gracias*. = I'm fine, thank you.
+cuándo | when | adverb | cuándo, cuando | ¿*Cuándo*? = When? ; ¿*Cuándo* estás en casa? = When are you at home?
+muy | very | adverb | muy | Estoy *muy* bien. = I'm very well.
+
+@unit Hacer e ir
+hacer | do, make | verb | hago, haces, hace, hacemos, hacéis, hacen, hacer, hecho, hacía | ¿Qué *haces*? = What are you doing? ; *Hago* ^café{coffee}. = I'm making coffee.
+ir | go | verb | voy, vas, va, vamos, vais, van, ir, ido, iba, fue, fui | *Voy* ^a{to} casa. = I'm going home. ; ¿Dónde *vas*? = Where are you going?
+a | to, at | word | a, al | Voy *a* Madrid. = I'm going to Madrid. ; Voy *al* ^trabajo{work}. = I'm going to work.
+venir | come | verb | vengo, vienes, viene, venimos, venís, vienen, venir, venido, ven | ¡*Ven* aquí! = Come here! ; Carlos *viene* a casa. = Carlos is coming home.
+por | for, by, through | word | por | Gracias *por* el ^café{coffee}. = Thanks for the coffee. ; ¿*Por* qué? = Why?
+favor | favour (por favor = please) | noun · un | favor | Por *favor*. = Please. ; Un ^café{coffee}, por *favor*. = A coffee, please.
+café | coffee | noun · un | café | Un *café*, por favor. = A coffee, please.
+querer | want; love | verb | quiero, quieres, quiere, queremos, queréis, quieren, querer, querido, quería | *Quiero* un café. = I want a coffee. ; Te *quiero*. = I love you.
+poder | can, be able to | verb | puedo, puedes, puede, podemos, podéis, pueden, poder, podido | ¿*Puedo* venir? = Can I come? ; No *puedo*. = I can't.
+porque | because | word | porque | Voy a casa *porque* tengo un gato. = I'm going home because I have a cat.
+ahora | now | adverb | ahora | Voy a casa *ahora*. = I'm going home now.
+siempre | always | adverb | siempre | Estoy *siempre* aquí. = I'm always here.
+nunca | never | adverb | nunca | *Nunca* voy allí. = I never go there.
+ya | already; now | adverb | ya | *Ya* estoy aquí. = I'm already here. ; ¡*Ya* voy! = I'm coming!
+
+@unit Comer y beber
+comer | eat | verb | como, comes, come, comemos, coméis, comen, comer, comido | *Como* en casa. = I eat at home. ; ¿Qué *comes*? = What are you eating?
+beber | drink | verb | bebo, bebes, bebe, bebemos, bebéis, beben, beber, bebido | *Bebo* un café. = I'm having a coffee.
+agua | water | noun · el | agua | Bebo *agua*. = I drink water. ; ¿Dónde está el *agua*? = Where's the water?
+pan | bread | noun · un | pan | Como *pan*. = I'm eating bread.
+leche | milk | noun · una | leche | ¿Quieres *leche*? = Do you want milk?
+vino | wine | noun · un | vino | No bebo *vino*. = I don't drink wine.
+queso | cheese | noun · un | queso | Como pan y *queso*. = I'm eating bread and cheese.
+carne | meat | noun · una | carne | No como *carne*. = I don't eat meat.
+pescado | fish (food) | noun · un | pescado | ¿Quieres el *pescado*? = Do you want the fish?
+manzana | apple | noun · una | manzana, manzanas | Como una *manzana*. = I'm eating an apple.
+hambre | hunger | noun · el | hambre | Tengo *hambre*. = I'm hungry.
+sed | thirst | noun · la | sed | Tengo *sed*. = I'm thirsty.
+bueno | good | adjective | bueno, buena, buenos, buenas, buen | ¡Es *bueno*! = It's good! ; La carne es *buena*. = The meat is good.
+poco | little, a bit | adverb | poco, poca, pocos | Un *poco* de agua, por favor. = A little water, please.
+
+@unit Los números
+dos | two | number | dos | Tengo *dos* hermanos. = I have two brothers.
+tres | three | number | tres | Tengo *tres* hijos. = I have three children.
+cuatro | four | number | cuatro | Hay *cuatro* gatos. = There are four cats.
+cinco | five | number | cinco | Tengo *cinco* amigos aquí. = I have five friends here.
+seis | six | number | seis | Tengo *seis* manzanas. = I have six apples.
+siete | seven | number | siete | Hay *siete* niños. = There are seven children.
+ocho | eight | number | ocho | Son las *ocho*. = It's eight o'clock.
+nueve | nine | number | nueve | Tengo *nueve* amigas. = I have nine (female) friends.
+diez | ten | number | diez | Hay *diez* manzanas. = There are ten apples.
+cuánto | how much, how many | adverb | cuánto, cuánta, cuántos, cuántas | ¿*Cuántos* hijos tienes? = How many children do you have?
+año | year | noun · un | año, años | Tengo diez *años*. = I'm ten years old. ; ¿Cuántos *años* tienes? = How old are you?
+
+@unit Hoy y mañana
+hoy | today | adverb | hoy | *Hoy* estoy en casa. = Today I'm at home.
+mañana | tomorrow; morning | adverb | mañana | ¿Vienes *mañana*? = Are you coming tomorrow? ; Bebo café por la *mañana*. = I drink coffee in the morning.
+ayer | yesterday | adverb | ayer | *Ayer* estaba en Madrid. = Yesterday I was in Madrid.
+día | day | noun · un | día, días | ¡Buenos *días*! = Good morning! ; Hay siete *días*. = There are seven days.
+noche | night | noun · una | noche, noches | ¡Buenas *noches*! = Good night!
+tarde | afternoon; late | noun · una | tarde, tardes | ¡Buenas *tardes*! = Good afternoon! ; Es *tarde*. = It's late.
+semana | week | noun · una | semana, semanas | Hay siete días en una *semana*. = There are seven days in a week.
+hasta | until | word | hasta | ¡*Hasta* mañana! = See you tomorrow!
+pronto | soon; early | adverb | pronto | ¡Hasta *pronto*! = See you soon! ; Voy a casa *pronto*. = I'm going home early.
+
+@unit En la ciudad
+ciudad | city, town | noun · una | ciudad | Madrid es una *ciudad*. = Madrid is a city. ; ¿Dónde está la *ciudad*? = Where's the town?
+escuela | school | noun · una | escuela, colegio | Carlos está en la *escuela*. = Carlos is at school.
+trabajo | work, job | noun · un | trabajo | Anna está en el *trabajo*. = Anna is at work.
+trabajar | work | verb | trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan, trabajar, trabajado | *Trabajo* en Madrid. = I work in Madrid. ; ¿Dónde *trabajas*? = Where do you work?
+vivir | live | verb | vivo, vives, vive, vivimos, vivís, viven, vivir, vivido | *Vivo* en Madrid. = I live in Madrid. ; ¿Dónde *vives*? = Where do you live?
+tienda | shop | noun · una | tienda, tiendas | Voy a la *tienda*. = I'm going to the shop.
+calle | street | noun · una | calle, calles | La tienda está en esta *calle*. = The shop is in this street.
+estación | station | noun · una | estación | ¿Dónde está la *estación*? = Where's the station?
+tren | train | noun · un | tren, trenes | El *tren* está aquí. = The train is here.
+coche | car | noun · un | coche, coches | Tengo un *coche*. = I have a car.
+autobús | bus | noun · un | autobús | El *autobús* está allí. = The bus is there.
+con | with | word | con, conmigo, contigo | Voy *con* Anna. = I'm going with Anna. ; Un café *con* leche. = A coffee with milk.
+para | for; in order to | word | para | Es *para* ti. = It's for you. ; Un café *para* Carlos. = A coffee for Carlos.
+
+@unit Hablar
+español | Spanish | adjective | español, española, españoles | Soy *español*. = I'm Spanish. ; Anna es *española*. = Anna is Spanish.
+hablar | speak, talk | verb | hablo, hablas, habla, hablamos, habláis, hablan, hablar, hablado | *Hablo* español. = I speak Spanish. ; ¿*Hablas* español? = Do you speak Spanish?
+inglés | English | adjective | inglés, inglesa | Hablo *inglés*. = I speak English.
+decir | say, tell | verb | digo, dices, dice, decimos, decís, dicen, decir, dicho | ¿Qué *dices*? = What are you saying? ; Carlos *dice* ^que{that} no. = Carlos says no.
+que | that; than | word | que | Carlos dice *que* no. = Carlos says no. ; Digo *que* sí. = I say yes.
+lo | it, him | pronoun | lo, la, los, las | *Lo* ^sé{know}. = I know (it).
+saber | know | verb | sé, sabes, sabe, sabemos, sabéis, saben, saber, sabido | No lo *sé*. = I don't know. ; ¿*Sabes* dónde está Carlos? = Do you know where Carlos is?
+entender | understand | verb | entiendo, entiendes, entiende, entendemos, entendéis, entienden, entender, entendido | No *entiendo*. = I don't understand. ; ¿*Entiendes* el español? = Do you understand Spanish?
+libro | book | noun · un | libro, libros | Es un *libro*. = It's a book. ; ¿Dónde está mi *libro*? = Where's my book?
+leer | read | verb | leo, lees, lee, leemos, leéis, leen, leer, leído | *Leo* un libro. = I'm reading a book.
+escribir | write | verb | escribo, escribes, escribe, escribimos, escribís, escriben, escribir, escrito | *Escribo* a mi madre. = I'm writing to my mother.
+lengua | language; tongue | noun · una | lengua, lenguas | Hablo dos *lenguas*. = I speak two languages.
+palabra | word | noun · una | palabra, palabras | No entiendo esta *palabra*. = I don't understand this word.
+perdón | sorry, excuse me | greeting | perdón | ¡*Perdón*! = Sorry! ; *Perdón*, ¿dónde está la estación? = Excuse me, where's the station?
+de nada | you're welcome | greeting | nada | ¡Gracias! – De *nada*. = Thank you! – You're welcome.
+
+@unit Grande y pequeño
+grande | big | adjective | grande, grandes, gran | La casa es *grande*. = The house is big.
+pequeño | small | adjective | pequeño, pequeña, pequeños, pequeñas | Es un perro *pequeño*. = It's a small dog. ; Mi casa es *pequeña*. = My house is small.
+bonito | pretty, nice | adjective | bonito, bonita, bonitos | ¡Qué *bonita*! = How pretty! ; Madrid es *bonito*. = Madrid is nice.
+feo | ugly | adjective | feo, fea | No es *feo*. = It's not ugly.
+nuevo | new | adjective | nuevo, nueva, nuevos | Es un coche *nuevo*. = It's a new car.
+viejo | old | adjective | viejo, vieja, viejos | Mi perro es *viejo*. = My dog is old.
+mucho | a lot; much, many | adverb | mucho, mucha, muchos, muchas | Tengo *muchos* amigos. = I have a lot of friends. ; Trabajo *mucho*. = I work a lot.
+demasiado | too, too much | adverb | demasiado | Es *demasiado* grande. = It's too big.
+caliente | hot | adjective | caliente | El café está *caliente*. = The coffee is hot.
+frío | cold | adjective | frío, fría | El agua está *fría*. = The water is cold. ; Tengo *frío*. = I'm cold.
+calor | heat | noun · el | calor | Tengo *calor*. = I'm hot.
+fácil | easy | adjective | fácil | ¡Es *fácil*! = It's easy!
+difícil | difficult | adjective | difícil | El español no es *difícil*. = Spanish isn't difficult.
+más | more | adverb | más | Quiero *más* agua. = I want more water. ; ¡*Más* café! = More coffee!
+
+@unit Los colores
+color | colour | noun · un | color, colores | ¿De qué *color* es? = What colour is it?
+rojo | red | adjective | rojo, roja, rojos | El coche es *rojo*. = The car is red. ; Tengo una casa *roja*. = I have a red house.
+azul | blue | adjective | azul, azules | Mi libro es *azul*. = My book is blue.
+verde | green | adjective | verde, verdes | La manzana es *verde*. = The apple is green.
+amarillo | yellow | adjective | amarillo, amarilla | Es un autobús *amarillo*. = It's a yellow bus.
+blanco | white | adjective | blanco, blanca, blancos | El gato es *blanco*. = The cat is white. ; Vino *blanco*, por favor. = White wine, please.
+negro | black | adjective | negro, negra, negros | Tengo un perro *negro*. = I have a black dog.
+gris | grey | adjective | gris | El gato es *gris*. = The cat is grey.
+
+@unit El tiempo
+tiempo | weather; time | noun · un | tiempo | ¿Qué *tiempo* hace? = What's the weather like? ; No tengo *tiempo*. = I don't have time.
+sol | sun | noun · un | sol | Hace *sol*. = It's sunny.
+gustar | please, like (me gusta = I like) | verb | gusta, gustan, gustar, gustado | Me *gusta* el café. = I like coffee. ; ¿Te *gusta* Madrid? = Do you like Madrid?
+lluvia | rain | noun · una | lluvia | No me gusta la *lluvia*. = I don't like rain.
+llover | rain | verb | llueve, llovía, llover, llovido | *Llueve*. = It's raining. ; Hoy *llueve* mucho. = It's raining a lot today.
+nieve | snow | noun · una | nieve | ¡Hay *nieve*! = There's snow!
+viento | wind | noun · un | viento | Hace mucho *viento*. = It's very windy.
+verano | summer | noun · un | verano | En *verano* hace calor. = In summer it's hot.
+invierno | winter | noun · un | invierno | En *invierno* hace frío. = In winter it's cold.
+cielo | sky | noun · un | cielo | El *cielo* es azul. = The sky is blue.
+mar | sea | noun · el | mar | Voy al *mar*. = I'm going to the sea.
+
+@unit Ver y oír
+ver | see | verb | veo, ves, ve, vemos, veis, ven, ver, visto, veía | *Veo* a Carlos. = I see Carlos. ; ¿*Ves* el mar? = Can you see the sea?
+mirar | look at, watch | verb | miro, miras, mira, miramos, miráis, miran, mirar, mirado | ¡*Mira*! = Look! ; *Miro* el cielo. = I'm looking at the sky.
+oír | hear | verb | oigo, oyes, oye, oímos, oís, oyen, oír, oído | ¿Me *oyes*? = Can you hear me? ; No *oigo* bien. = I can't hear well.
+escuchar | listen | verb | escucho, escuchas, escucha, escuchamos, escucháis, escuchan, escuchar, escuchado | ¡*Escucha*! = Listen! ; No me *escuchas*. = You're not listening to me.
+buscar | look for | verb | busco, buscas, busca, buscamos, buscáis, buscan, buscar, buscado | *Busco* la estación. = I'm looking for the station.
+encontrar | find | verb | encuentro, encuentras, encuentra, encontramos, encontráis, encuentran, encontrar, encontrado | No *encuentro* mi libro. = I can't find my book.
+esperar | wait; hope | verb | espero, esperas, espera, esperamos, esperáis, esperan, esperar, esperado | ¡*Espera*! = Wait! ; *Espero* el autobús. = I'm waiting for the bus.
+tomar | take; have (food, drink) | verb | tomo, tomas, toma, tomamos, tomáis, toman, tomar, tomado | *Tomo* el tren. = I'm taking the train. ; ¿Qué *tomas*? = What are you having?
+dar | give | verb | doy, das, da, damos, dais, dan, dar, dado | ¿Me *das* el pan? = Can you give me the bread?
+poner | put | verb | pongo, pones, pone, ponemos, ponéis, ponen, poner, puesto | *Pongo* leche en el café. = I put milk in my coffee.
+nada | nothing | pronoun | nada | No veo *nada*. = I can't see anything. ; ¡*Nada*! = Nothing!
+todo | all, everything | pronoun | todo, toda, todos, todas | ¿*Todo* bien? = All good? ; ¡Hola a *todos*! = Hi everyone!
+
+@unit En casa
+habitación | room, bedroom | noun · una | habitación | Esta es mi *habitación*. = This is my bedroom.
+cocina | kitchen | noun · una | cocina | Mamá está en la *cocina*. = Mum is in the kitchen.
+puerta | door | noun · una | puerta | ¿Quién está en la *puerta*? = Who's at the door?
+abrir | open | verb | abro, abres, abre, abrimos, abrís, abren, abrir, abierto, abierta | ¡*Abre* la puerta! = Open the door! ; La tienda está *abierta*. = The shop is open.
+cerrar | close | verb | cierro, cierras, cierra, cerramos, cerráis, cierran, cerrar, cerrado, cerrada | ¡*Cierra* la puerta! = Close the door! ; La tienda está *cerrada*. = The shop is closed.
+ventana | window | noun · una | ventana | ¡Abre la *ventana*! = Open the window!
+mesa | table | noun · una | mesa | Es una *mesa* grande. = It's a big table.
+sobre | on; about | word | sobre | El libro está *sobre* la mesa. = The book is on the table.
+silla | chair | noun · una | silla, sillas | Toma una *silla*. = Take a chair.
+cama | bed | noun · una | cama | Voy a la *cama*. = I'm going to bed.
+baño | bathroom | noun · un | baño | ¿Dónde está el *baño*? = Where's the bathroom?
+llave | key | noun · una | llave, llaves | ¿Dónde están mis *llaves*? = Where are my keys?
+dormir | sleep | verb | duermo, duermes, duerme, dormimos, dormís, duermen, dormir, dormido | El niño *duerme*. = The child is sleeping. ; ¡*Duerme* bien! = Sleep well!
+
+@unit Las personas
+persona | person | noun · una | persona, personas | Hay tres *personas*. = There are three people.
+gente | people | noun · la | gente | Hay mucha *gente*. = There are a lot of people.
+chico | boy, young man | noun · un | chico, chicos | ¿Quién es ese *chico*? = Who's that boy?
+chica | girl, young woman | noun · una | chica, chicas | Es una *chica* muy bonita. = She's a very pretty girl.
+señor | man, sir; Mr | noun · un | señor | ¡Buenos días, *señor*! = Good morning, sir!
+señora | lady, madam; Mrs | noun · una | señora | ¡Buenas tardes, *señora*! = Good afternoon, madam!
+marido | husband | noun · un | marido | Es mi *marido*, Pablo. = This is my husband, Pablo.
+abuelo | grandfather | noun · un | abuelo, abuela, abuelos | Voy a casa de mis *abuelos*. = I'm going to my grandparents' house. ; Mi *abuela* es muy vieja. = My grandmother is very old.
+novio | boyfriend | noun · un | novio, novia | Es mi *novia*. = She's my girlfriend.
+
+@unit Feliz y cansado
+feliz | happy | adjective | feliz, felices | Estoy *feliz*. = I'm happy.
+contento | glad, pleased | adjective | contento, contenta | Estoy muy *contento*. = I'm very pleased. ; Anna está *contenta*. = Anna is glad.
+triste | sad | adjective | triste, tristes | ¿Por qué estás *triste*? = Why are you sad?
+cansado | tired | adjective | cansado, cansada | Estoy muy *cansado*. = I'm very tired.
+enfermo | ill | adjective | enfermo, enferma | Carlos está *enfermo*. = Carlos is ill.
+miedo | fear | noun · un | miedo | Tengo *miedo*. = I'm scared.
+pensar | think | verb | pienso, piensas, piensa, pensamos, pensáis, piensan, pensar, pensado | ¿En qué *piensas*? = What are you thinking about?
+creer | believe | verb | creo, crees, cree, creemos, creéis, creen, creer, creído | *Creo* que sí. = I think so. ; *Creo* que no. = I don't think so.
+
+@unit Llegar y salir
+llegar | arrive | verb | llego, llegas, llega, llegamos, llegáis, llegan, llegar, llegado | ¡Ya *llego*! = I'm almost there! ; El tren *llega* a las ocho. = The train arrives at eight.
+salir | go out, leave | verb | salgo, sales, sale, salimos, salís, salen, salir, salido | *Salgo* esta noche. = I'm going out tonight. ; ¿Quieres *salir*? = Do you want to go out?
+volver | come back | verb | vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven, volver, vuelto | *Vuelvo* a casa. = I'm going back home. ; ¿Cuándo *vuelves*? = When are you coming back?
+entrar | come in, go in | verb | entro, entras, entra, entramos, entráis, entran, entrar, entrado | ¡*Entra*! = Come in! ; *Entramos* en la tienda. = We go into the shop.
+quedarse | stay | verb | quedo, quedas, queda, quedamos, quedar, quedado | Me *quedo* en casa hoy. = I'm staying at home today.
+terminar | finish | verb | termino, terminas, termina, terminamos, terminan, terminar, terminado | La escuela *termina* a las cuatro. = School finishes at four.
+empezar | begin, start | verb | empiezo, empiezas, empieza, empezamos, empiezan, empezar, empezado | El trabajo *empieza* a las nueve. = Work starts at nine.
+ayudar | help | verb | ayudo, ayudas, ayuda, ayudamos, ayudan, ayudar, ayudado | ¿Me *ayudas*? = Can you help me? ; ¡*Ayuda*! = Help!
+conocer | know (a person, a place) | verb | conozco, conoces, conoce, conocemos, conocen, conocer, conocido | ¿*Conoces* a Carlos? = Do you know Carlos? ; No *conozco* Madrid. = I don't know Madrid.
+después | after, later | adverb | después | Como, y *después* salgo. = I eat, and then I go out. ; *Después* del trabajo voy a casa. = After work I go home.
+antes | before | adverb | antes | *Antes* de comer, bebo agua. = Before eating, I drink water.
+luego | then; later | adverb | luego | ¡Hasta *luego*! = See you later!
+
+@unit Comprar
+dinero | money | noun · un | dinero | No tengo *dinero*. = I don't have any money.
+comprar | buy | verb | compro, compras, compra, compramos, compran, comprar, comprado | *Compro* pan. = I'm buying bread.
+pagar | pay | verb | pago, pagas, paga, pagamos, pagan, pagar, pagado | ¡*Pago* yo! = I'll pay! ; ¿Puedo *pagar* ahora? = Can I pay now?
+costar | cost | verb | cuesta, cuestan, costar, costado | ¿Cuánto *cuesta*? = How much is it? ; ¿Cuánto *cuestan* las manzanas? = How much are the apples?
+euro | euro | noun · un | euro, euros | Cuesta diez *euros*. = It costs ten euros.
+caro | expensive | adjective | caro, cara, caros | Es demasiado *caro*. = It's too expensive.
+barato | cheap | adjective | barato, barata | Es muy *barato*. = It's very cheap.
+tarjeta | card | noun · una | tarjeta | ¿Puedo pagar con *tarjeta*? = Can I pay by card?
+mercado | market | noun · un | mercado | Voy al *mercado*. = I'm going to the market.
+bolsa | bag | noun · una | bolsa | ¿Dónde está mi *bolsa*? = Where's my bag?
+
+@unit ¿Qué hora es?
+hora | hour; time (o'clock) | noun · una | hora, horas | ¿Qué *hora* es? = What time is it?
+media | half | adjective | media, medio | Son las ocho y *media*. = It's half past eight.
+minuto | minute | noun · un | minuto, minutos | ¡Espera un *minuto*! = Wait a minute!
+once | eleven | number | once | Son las *once*. = It's eleven o'clock.
+doce | twelve | number | doce | Son las *doce*. = It's twelve o'clock.
+veinte | twenty | number | veinte | Tengo *veinte* años. = I'm twenty.
+treinta | thirty | number | treinta | Tengo *treinta* años. = I'm thirty.
+cien | a hundred | number | cien, ciento | Cuesta *cien* euros. = It costs a hundred euros.
+mil | a thousand | number | mil | ¡*Mil* gracias! = Thanks a lot!
+primero | first | adjective | primero, primera, primer | Es mi *primer* día. = It's my first day.

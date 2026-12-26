@@ -1,0 +1,29 @@
+# Format: @story id | title | after unit | question | right answer | wrong | wrong
+# Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
+
+@story familj | La familia de Anna | 11 | Where is Carlos? | At school | At work | At the shop
+Esta es Anna. Vive en Madrid. = This is Anna. She lives in Madrid.
+Anna tiene un hijo y una hija. El hijo es Carlos, y la hija es Lucía. = Anna has a son and a daughter. The son is Carlos, and the daughter is Lucía.
+Carlos está en la escuela. Lucía está en el trabajo. ¿Y Anna? Anna está en la tienda. = Carlos is at school. Lucía is at work. And Anna? Anna is at the shop.
+– ¿Dónde estás? – Estoy en la tienda. ¡Voy a casa ahora! = "Where are you?" "I'm at the shop. I'm going home now!"
+
+@story maja | Un café con Elena | 19 | What does Elena drink? | A coffee with milk | A glass of wine | Water
+Hoy Anna ve a su amiga Elena. = Today Anna is seeing her friend Elena.
+Van a un ^bar{café}. Anna toma un café negro. Elena toma un café con leche. = They go to a café. Anna has a black coffee. Elena has a coffee with milk.
+– ¿Cómo estás? – Bien, gracias. ¿Y tú? – Bien, pero un poco cansada. = "How are you?" "Fine, thanks. And you?" "Fine, but a bit tired."
+Elena trabaja mucho. Tiene un trabajo nuevo en Barcelona. = Elena works a lot. She has a new job in Barcelona.
+– ¿Te gusta el trabajo? – ¡Sí, mucho! = "Do you like the job?" "Yes, a lot!"
+
+@story tag | El tren a Sevilla | 22 | Why is Carlos late? | The train is late | He missed the bus | He's ill
+Carlos va a Sevilla. Toma el tren a las ocho. = Carlos is going to Seville. He's taking the train at eight.
+Está en la estación, pero el tren no está. = He's at the station, but the train isn't there.
+Espera diez minutos. Luego espera más. = He waits ten minutes. Then he waits longer.
+El tren llega a las ocho y media. = The train arrives at half past eight.
+Carlos llama a su hermana: – ¡Llego tarde! = Carlos calls his sister: "I'll be late!"
+
+@story vader | En el mar | 22 | What's the weather like at the end? | Sunny | Rainy | Snowy
+Hoy Anna y Pablo van al mar. = Today Anna and Pablo are going to the seaside.
+Por la mañana llueve, y el cielo está gris. = In the morning it rains, and the sky is grey.
+– ¡Qué ^mal{bad} tiempo! dice Anna. = "What awful weather!" says Anna.
+Pero después sale el sol. El mar es azul y hace calor. = But later the sun comes out. The sea is blue and it's hot.
+Comen pescado y beben vino blanco. Están muy felices. = They eat fish and drink white wine. They're very happy.

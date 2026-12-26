@@ -1,0 +1,292 @@
+# Format: lemma | english | kind | forms (comma) | sentence = translation ; sentence = translation
+# *x* marks the target form (also inside elisions: *l'*amico). ^x{gloss} marks a later word shown pale.
+# Names are always allowed: Anna Marco Giulia Luca Sofia Paolo Roma Milano Italia Napoli Firenze
+# Word ids are their position in this file: only ever add words at the end.
+
+@unit Ciao!
+ciao | hi; bye | greeting | ciao | *Ciao*, Anna! = Hi, Anna! ; *Ciao*, Marco! = Hi, Marco!
+io | I | pronoun | io | *Io* ^sono{am} Anna. = I'm Anna.
+essere | be | verb | sono, sei, è, siamo, siete, essere, stato, stata, era, ero, erano, sarà, sarò | Io *sono* Anna. = I'm Anna. ; *Sono* Marco. = I'm Marco.
+tu | you (one person, informal) | pronoun | tu, te, ti | *Tu* sei Marco? = Are you Marco? ; Io sono Anna. *Tu* sei Marco. = I'm Anna. You're Marco.
+sì | yes | word | sì | *Sì*, sono Anna. = Yes, I'm Anna.
+no | no | word | no | *No*, sono Giulia. = No, I'm Giulia. ; Sei Marco? – *No*. = Are you Marco? – No.
+e | and | word | e, ed | Anna *e* Marco. = Anna and Marco. ; Io sono Anna, *e* tu sei Marco. = I'm Anna, and you're Marco.
+lui | he; him | pronoun | lui | *Lui* è Marco. = He's Marco.
+lei | she; her; you (polite) | pronoun | lei | *Lei* è Anna. = She's Anna. ; *Lei* è Giulia? = Are you Giulia? (polite)
+non | not | word | non | *Non* sono Giulia. = I'm not Giulia. ; Lui *non* è Marco. = He isn't Marco.
+
+@unit Qui e lì
+qui | here | adverb | qui | Sono *qui*. = I'm here. ; Marco è *qui*? = Is Marco here?
+lì | there | adverb | lì | Anna è *lì*. = Anna is there.
+chi | who | pronoun | chi | *Chi* è? = Who is it? ; *Chi* è lui? = Who is he?
+noi | we; us | pronoun | noi | *Noi* siamo qui. = We're here.
+voi | you (more than one) | pronoun | voi | *Voi* siete qui? = Are you here?
+loro | they; them; their | pronoun | loro | *Loro* sono lì. = They're there.
+dove | where | adverb | dove, dov' | *Dove* sei? = Where are you? ; *Dov'*è Marco? = Where's Marco?
+ma | but | word | ma | Io sono qui, *ma* Marco non è qui. = I'm here, but Marco isn't.
+anche | also, too | adverb | anche, anch' | Sono qui *anche* io. = I'm here too. ; *Anch'*io! = Me too!
+ecco | here is, there is | word | ecco | *Ecco* Anna! = Here's Anna! ; *Ecco* Marco. = There's Marco.
+
+@unit Un uomo, una donna
+un | a, an (masculine) | article | un, uno | È *un* ^uomo{man}. = It's a man.
+una | a, an (feminine) | article | una, un' | È *una* ^donna{woman}. = It's a woman.
+il | the (masculine) | article | il, lo, l', i, gli | *Il* ^caffè{coffee} è qui. = The coffee is here.
+la | the (feminine) | article | la, le | *La* ^donna{woman} è lì. = The woman is there.
+uomo | man | noun · un | uomo, uomini | È un *uomo*. = It's a man. ; Dov'è l'*uomo*? = Where's the man?
+donna | woman | noun · una | donna, donne | È una *donna*. = It's a woman. ; La *donna* è lì. = The woman is there.
+bambino | child | noun · un | bambino, bambina, bambini | È un *bambino*. = It's a child. ; Dove sono i *bambini*? = Where are the children?
+casa | house, home | noun · una | casa, case | È una *casa*. = It's a house. ; Dov'è la *casa*? = Where's the house?
+a | at, in, to | word | a, al, alla, ai, alle, all' | Sono *a* Roma. = I'm in Rome. ; Marco è *a* casa. = Marco is at home.
+in | in, into | word | in, nel, nella, nei, nell' | Sono *in* Italia. = I'm in Italy. ; Anna è *nella* casa. = Anna is in the house.
+
+@unit La famiglia
+di | of, from | word | di, d', del, della, dei, delle, dell' | Sono *di* Roma. = I'm from Rome. ; La casa *di* Anna. = Anna's house.
+famiglia | family | noun · una | famiglia, famiglie | È la *famiglia* di Anna. = It's Anna's family.
+madre | mother | noun · una | madre, mamma | È la *madre* di Marco. = She's Marco's mother. ; Ciao, *mamma*! = Hi, Mum!
+padre | father | noun · un | padre, papà | È il *padre* di Giulia. = He's Giulia's father. ; Ciao, *papà*! = Hi, Dad!
+figlio | son | noun · un | figlio, figli | Marco è il *figlio* di Anna. = Marco is Anna's son.
+figlia | daughter | noun · una | figlia, figlie | Giulia è la *figlia* di Anna. = Giulia is Anna's daughter.
+fratello | brother | noun · un | fratello, fratelli | Luca è il *fratello* di Giulia. = Luca is Giulia's brother.
+sorella | sister | noun · una | sorella, sorelle | Giulia è la *sorella* di Luca. = Giulia is Luca's sister.
+mio | my | pronoun | mio, mia, miei, mie | È *mia* madre. = She's my mother. ; Ecco *mio* fratello. = Here's my brother.
+tuo | your | pronoun | tuo, tua, tuoi, tue | È *tua* sorella? = Is she your sister? ; Dov'è *tuo* padre? = Where's your father?
+suo | his, her, its | pronoun | suo, sua, suoi, sue | È *sua* madre. = She's his mother. ; È *suo* figlio. = He's her son.
+
+@unit Avere
+avere | have | verb | ho, hai, ha, abbiamo, avete, hanno, avere, avuto, aveva, avevo | *Ho* un fratello. = I have a brother. ; Anna *ha* una figlia. = Anna has a daughter.
+amico | friend | noun · un | amico, amica, amici, amiche | È un *amico*. = He's a friend. ; È la mia *amica* Sofia. = She's my friend Sofia.
+cane | dog | noun · un | cane, cani | Ho un *cane*. = I have a dog.
+gatto | cat | noun · un | gatto, gatti | Hai un *gatto*? = Do you have a cat?
+ci | there; us | pronoun | ci, c' | *C'*è un cane qui. = There's a dog here. ; *Ci* sono i bambini? = Are the children there?
+nome | name | noun · un | nome | Il mio *nome* è Anna. = My name is Anna.
+mi | me, to me; myself | pronoun | mi, m' | *Mi* ^chiamo{call} Anna. = My name is Anna.
+chiamare | call | verb | chiamo, chiami, chiama, chiamiamo, chiamate, chiamano, chiamare, chiamato | Mi *chiamo* Anna. = My name is Anna. ; Anna *chiama* Marco. = Anna calls Marco.
+
+@unit Che cosa?
+che | what; that | pronoun | che, ch' | *Che* è? = What is it?
+cosa | thing; what | noun · una | cosa, cose | *Cosa* è? = What is it?
+questo | this | pronoun | questo, questa, questi, queste, quest' | *Questo* è mio fratello. = This is my brother. ; *Questa* è la mia casa. = This is my house.
+quello | that | pronoun | quello, quella, quelli, quelle, quel, quell' | Chi è *quella* donna? = Who's that woman? ; *Quello* è il mio cane. = That's my dog.
+come | how; like | adverb | come, com' | *Come* ti chiami? = What's your name? ; *Com'*è la casa? = What's the house like?
+stare | stay; be (well, unwell) | verb | sto, stai, sta, stiamo, state, stanno, stare, stato | Come *stai*? = How are you? ; Come *sta* tua madre? = How's your mother?
+grazie | thank you | greeting | grazie | *Grazie*! = Thank you! ; *Grazie*, Marco. = Thank you, Marco.
+bene | well, fine | adverb | bene | Sto *bene*, grazie. = I'm fine, thank you. ; *Bene*! = Good!
+perché | why; because | adverb | perché | *Perché*? = Why? ; *Perché* sei qui? = Why are you here?
+quando | when | adverb | quando | *Quando*? = When? ; *Quando* sei a casa? = When are you at home?
+
+@unit Fare e andare
+caffè | coffee | noun · un | caffè | Un *caffè*, grazie. = A coffee, please.
+fare | do, make | verb | faccio, fai, fa, facciamo, fate, fanno, fare, fatto, faceva | Cosa *fai*? = What are you doing? ; *Faccio* il caffè. = I'm making coffee.
+andare | go | verb | vado, vai, va, andiamo, andate, vanno, andare, andato, andata | *Vado* a casa. = I'm going home. ; Dove *vai*? = Where are you going?
+venire | come | verb | vengo, vieni, viene, veniamo, venite, vengono, venire, venuto, venuta | *Vieni* qui! = Come here! ; Marco *viene* a casa. = Marco is coming home.
+volere | want | verb | voglio, vuoi, vuole, vogliamo, volete, vogliono, volere, voluto, vorrei | *Voglio* un caffè. = I want a coffee. ; *Vorrei* un caffè. = I'd like a coffee.
+potere | can, be able to | verb | posso, puoi, può, possiamo, potete, possono, potere, potuto | *Posso* venire? = Can I come? ; Non *posso*. = I can't.
+dovere | must, have to | verb | devo, devi, deve, dobbiamo, dovete, devono, dovere, dovuto | *Devo* andare. = I have to go.
+ora | now; hour | adverb | ora, ore | Vado a casa *ora*. = I'm going home now.
+adesso | now | adverb | adesso | Vieni *adesso*! = Come now!
+sempre | always | adverb | sempre | Sono *sempre* qui. = I'm always here.
+mai | never; ever | adverb | mai | Non vado *mai* lì. = I never go there.
+
+@unit Mangiare e bere
+mangiare | eat | verb | mangio, mangi, mangia, mangiamo, mangiate, mangiano, mangiare, mangiato | *Mangio* a casa. = I eat at home. ; Cosa *mangi*? = What are you eating?
+bere | drink | verb | bevo, bevi, beve, beviamo, bevete, bevono, bere, bevuto | *Bevo* un caffè. = I'm having a coffee.
+acqua | water | noun · una | acqua | Bevo *acqua*. = I drink water. ; Dov'è l'*acqua*? = Where's the water?
+pane | bread | noun · un | pane | Mangio il *pane*. = I'm eating the bread.
+latte | milk | noun · un | latte | Vuoi il *latte*? = Do you want milk?
+vino | wine | noun · un | vino | Non bevo *vino*. = I don't drink wine.
+formaggio | cheese | noun · un | formaggio | Mangio pane e *formaggio*. = I'm eating bread and cheese.
+carne | meat | noun · una | carne | Non mangio *carne*. = I don't eat meat.
+pesce | fish | noun · un | pesce, pesci | Vuoi il *pesce*? = Do you want the fish?
+mela | apple | noun · una | mela, mele | Mangio una *mela*. = I'm eating an apple.
+pasta | pasta | noun · una | pasta | Facciamo la *pasta*! = Let's make pasta!
+fame | hunger | noun · una | fame | Ho *fame*. = I'm hungry.
+sete | thirst | noun · una | sete | Ho *sete*. = I'm thirsty.
+buono | good, tasty | adjective | buono, buona, buoni, buone, buon | È *buono*! = It's good! ; La pasta è *buona*. = The pasta is good.
+po | a little (un po') | adverb | po | Vorrei un *po*' d'acqua. = I'd like a little water. ; Un *po*', grazie. = A little, thank you.
+
+@unit I numeri
+due | two | number | due | Ho *due* fratelli. = I have two brothers.
+tre | three | number | tre | Ho *tre* figli. = I have three children.
+quattro | four | number | quattro | Ci sono *quattro* gatti. = There are four cats.
+cinque | five | number | cinque | Ho *cinque* amici qui. = I have five friends here.
+sei | six | number | sei | Ho *sei* mele. = I have six apples.
+sette | seven | number | sette | Ci sono *sette* bambini. = There are seven children.
+otto | eight | number | otto | Sono le *otto*. = It's eight o'clock.
+nove | nine | number | nove | Ho *nove* amiche. = I have nine (female) friends.
+dieci | ten | number | dieci | Ci sono *dieci* mele. = There are ten apples.
+quanto | how much, how many | adverb | quanto, quanta, quanti, quante | *Quanti* figli hai? = How many children do you have?
+anno | year | noun · un | anno, anni | Ho dieci *anni*. = I'm ten years old. ; Quanti *anni* hai? = How old are you?
+
+@unit Oggi e domani
+oggi | today | adverb | oggi | *Oggi* sono a casa. = Today I'm at home.
+domani | tomorrow | adverb | domani | Vieni *domani*? = Are you coming tomorrow?
+ieri | yesterday | adverb | ieri | *Ieri* ero a Roma. = Yesterday I was in Rome.
+giorno | day | noun · un | giorno, giorni | Buon *giorno*! = Good morning! ; Ci sono sette *giorni*. = There are seven days.
+notte | night | noun · una | notte, notti | Buona *notte*! = Good night!
+mattina | morning | noun · una | mattina | Bevo un caffè la *mattina*. = I have a coffee in the morning.
+sera | evening | noun · una | sera | Buona *sera*! = Good evening! ; Vieni questa *sera*? = Are you coming this evening?
+settimana | week | noun · una | settimana, settimane | Ci sono sette giorni in una *settimana*. = There are seven days in a week.
+presto | early; soon | adverb | presto | A *presto*! = See you soon! ; Vado a casa *presto*. = I'm going home early.
+tardi | late | adverb | tardi | È *tardi*. = It's late. ; Vieni *tardi*? = Are you coming late?
+
+@unit In città
+città | city, town | noun · una | città | Roma è una *città*. = Rome is a city. ; Dov'è la *città*? = Where's the town?
+scuola | school | noun · una | scuola, scuole | Marco è a *scuola*. = Marco is at school.
+lavoro | work, job | noun · un | lavoro | Anna è al *lavoro*. = Anna is at work.
+lavorare | work | verb | lavoro, lavori, lavora, lavoriamo, lavorate, lavorano, lavorare, lavorato | *Lavoro* a Milano. = I work in Milan. ; Dove *lavori*? = Where do you work?
+abitare | live | verb | abito, abiti, abita, abitiamo, abitate, abitano, abitare, abitato | *Abito* a Roma. = I live in Rome. ; Dove *abiti*? = Where do you live?
+negozio | shop | noun · un | negozio, negozi | Vado al *negozio*. = I'm going to the shop.
+strada | street, road | noun · una | strada, strade | Il negozio è in questa *strada*. = The shop is in this street.
+stazione | station | noun · una | stazione | Dov'è la *stazione*? = Where's the station?
+treno | train | noun · un | treno, treni | Il *treno* è qui. = The train is here.
+macchina | car | noun · una | macchina, macchine | Ho una *macchina*. = I have a car.
+autobus | bus | noun · un | autobus | L'*autobus* è lì. = The bus is there.
+con | with | word | con, col | Vado *con* Anna. = I'm going with Anna. ; Un caffè *con* latte. = A coffee with milk.
+per | for; through | word | per | È *per* te. = It's for you. ; Un caffè *per* Marco. = A coffee for Marco.
+da | from; at (someone's) | word | da, dal, dalla, dai, dall' | Vengo *da* Roma. = I come from Rome. ; Vado *da* Marco. = I'm going to Marco's.
+
+@unit Parlare
+italiano | Italian | adjective | italiano, italiana, italiani | Sono *italiano*. = I'm Italian. ; Anna è *italiana*. = Anna is Italian.
+parlare | speak, talk | verb | parlo, parli, parla, parliamo, parlate, parlano, parlare, parlato | *Parlo* italiano. = I speak Italian. ; *Parli* italiano? = Do you speak Italian?
+inglese | English | adjective | inglese, inglesi | Parlo *inglese*. = I speak English.
+dire | say, tell | verb | dico, dici, dice, diciamo, dite, dicono, dire, detto | Cosa *dici*? = What are you saying? ; Marco *dice* di no. = Marco says no.
+lo | it, him | pronoun | lo, l' | *Lo* ^so{know}. = I know (it).
+sapere | know | verb | so, sai, sa, sappiamo, sapete, sanno, sapere, saputo | Non lo *so*. = I don't know. ; *Sai* dov'è Marco? = Do you know where Marco is?
+capire | understand | verb | capisco, capisci, capisce, capiamo, capite, capiscono, capire, capito | Non *capisco*. = I don't understand. ; *Capisci* l'italiano? = Do you understand Italian?
+libro | book | noun · un | libro, libri | È un *libro*. = It's a book. ; Dov'è il mio *libro*? = Where's my book?
+leggere | read | verb | leggo, leggi, legge, leggiamo, leggete, leggono, leggere, letto | *Leggo* un libro. = I'm reading a book.
+scrivere | write | verb | scrivo, scrivi, scrive, scriviamo, scrivete, scrivono, scrivere, scritto | *Scrivo* a mia madre. = I'm writing to my mother.
+lingua | language; tongue | noun · una | lingua, lingue | Parlo due *lingue*. = I speak two languages.
+parola | word | noun · una | parola, parole | Non capisco questa *parola*. = I don't understand this word.
+scusa | sorry, excuse me | greeting | scusa, scusi | *Scusa*! = Sorry! ; *Scusi*, dov'è la stazione? = Excuse me, where's the station?
+prego | you're welcome; please | greeting | prego | Grazie! – *Prego*! = Thank you! – You're welcome!
+per favore | please | greeting | favore | Un caffè, per *favore*. = A coffee, please.
+
+@unit Grande e piccolo
+grande | big | adjective | grande, grandi | La casa è *grande*. = The house is big.
+piccolo | small | adjective | piccolo, piccola, piccoli, piccole | È un *piccolo* cane. = It's a small dog. ; La mia casa è *piccola*. = My house is small.
+bello | beautiful, nice | adjective | bello, bella, belli, belle, bel | Che *bella* casa! = What a beautiful house! ; Roma è *bella*. = Rome is beautiful.
+brutto | ugly; bad | adjective | brutto, brutta | Non è *brutto*. = It's not ugly.
+nuovo | new | adjective | nuovo, nuova, nuovi, nuove | È una macchina *nuova*. = It's a new car.
+vecchio | old | adjective | vecchio, vecchia, vecchi | Il mio cane è *vecchio*. = My dog is old.
+molto | very; a lot | adverb | molto, molta, molti, molte | È *molto* bello. = It's very nice. ; Ho *molti* amici. = I have a lot of friends.
+troppo | too, too much | adverb | troppo | È *troppo* grande. = It's too big.
+caldo | hot, warm | adjective | caldo, calda | Il caffè è *caldo*. = The coffee is hot. ; Ho *caldo*. = I'm hot.
+freddo | cold | adjective | freddo, fredda | L'acqua è *fredda*. = The water is cold. ; Ho *freddo*. = I'm cold.
+facile | easy | adjective | facile, facili | È *facile*! = It's easy!
+difficile | difficult | adjective | difficile, difficili | L'italiano non è *difficile*. = Italian isn't difficult.
+più | more | adverb | più | Vorrei *più* acqua. = I'd like more water. ; Non vado *più* lì. = I don't go there any more.
+
+@unit I colori
+colore | colour | noun · un | colore, colori | Che *colore* è? = What colour is it?
+rosso | red | adjective | rosso, rossa, rossi, rosse | La macchina è *rossa*. = The car is red. ; Bevo vino *rosso*. = I drink red wine.
+blu | blue | adjective | blu | Il mio libro è *blu*. = My book is blue.
+verde | green | adjective | verde, verdi | La mela è *verde*. = The apple is green.
+giallo | yellow | adjective | giallo, gialla | È un autobus *giallo*. = It's a yellow bus.
+bianco | white | adjective | bianco, bianca, bianchi | Il gatto è *bianco*. = The cat is white. ; Vino *bianco*, per favore. = White wine, please.
+nero | black | adjective | nero, nera, neri | Ho un cane *nero*. = I have a black dog. ; Un caffè *nero*. = A black coffee.
+grigio | grey | adjective | grigio, grigia | Il gatto è *grigio*. = The cat is grey.
+
+@unit Il tempo che fa
+tempo | weather; time | noun · un | tempo | Che *tempo* fa? = What's the weather like? ; Non ho *tempo*. = I don't have time.
+sole | sun | noun · un | sole | C'è il *sole*. = It's sunny.
+piacere | please, like (mi piace = I like) | verb | piace, piacciono, piacere, piaciuto | Mi *piace* il caffè. = I like coffee. ; Ti *piace* Roma? = Do you like Rome?
+pioggia | rain | noun · una | pioggia | Non mi piace la *pioggia*. = I don't like rain.
+piovere | rain | verb | piove, pioveva, piovuto, piovere | *Piove*. = It's raining. ; Oggi *piove* molto. = It's raining a lot today.
+neve | snow | noun · una | neve | C'è la *neve*! = There's snow!
+vento | wind | noun · un | vento | C'è molto *vento*. = It's very windy.
+estate | summer | noun · una | estate | In *estate* fa caldo. = In summer it's hot.
+inverno | winter | noun · un | inverno | In *inverno* fa freddo. = In winter it's cold.
+cielo | sky | noun · un | cielo | Il *cielo* è blu. = The sky is blue.
+mare | sea | noun · un | mare | Vado al *mare*. = I'm going to the seaside.
+
+@unit Vedere e sentire
+vedere | see | verb | vedo, vedi, vede, vediamo, vedete, vedono, vedere, visto | *Vedo* Marco. = I see Marco. ; Ci *vediamo* domani! = See you tomorrow!
+guardare | look at, watch | verb | guardo, guardi, guarda, guardiamo, guardate, guardano, guardare, guardato | *Guarda*! = Look! ; *Guardo* il cielo. = I'm looking at the sky.
+sentire | hear; feel | verb | sento, senti, sente, sentiamo, sentite, sentono, sentire, sentito | Mi *senti*? = Can you hear me? ; Non *sento* bene. = I can't hear well.
+ascoltare | listen | verb | ascolto, ascolti, ascolta, ascoltiamo, ascoltate, ascoltano, ascoltare, ascoltato | *Ascolta*! = Listen! ; Non mi *ascolti*! = You're not listening to me!
+cercare | look for | verb | cerco, cerchi, cerca, cerchiamo, cercate, cercano, cercare, cercato | *Cerco* la stazione. = I'm looking for the station.
+trovare | find | verb | trovo, trovi, trova, troviamo, trovate, trovano, trovare, trovato | Non *trovo* il mio libro. = I can't find my book.
+aspettare | wait | verb | aspetto, aspetti, aspetta, aspettiamo, aspettate, aspettano, aspettare, aspettato | *Aspetta*! = Wait! ; *Aspetto* l'autobus. = I'm waiting for the bus.
+prendere | take; have (food) | verb | prendo, prendi, prende, prendiamo, prendete, prendono, prendere, preso | *Prendo* il treno. = I'm taking the train. ; Cosa *prendi*? = What are you having?
+dare | give | verb | do, dai, dà, diamo, date, danno, dare, dato | Mi *dai* il pane? = Can you give me the bread?
+mettere | put | verb | metto, metti, mette, mettiamo, mettete, mettono, mettere, messo | *Metto* il latte nel caffè. = I put milk in my coffee.
+niente | nothing | pronoun | niente | Non vedo *niente*. = I can't see anything. ; *Niente*! = Nothing!
+tutto | all, everything | pronoun | tutto, tutta, tutti, tutte | *Tutto* bene? = All good? ; Ciao a *tutti*! = Hi everyone!
+
+@unit In casa
+camera | room, bedroom | noun · una | camera | Questa è la mia *camera*. = This is my bedroom.
+cucina | kitchen | noun · una | cucina | Mamma è in *cucina*. = Mum is in the kitchen.
+porta | door | noun · una | porta | Chi è alla *porta*? = Who's at the door?
+aprire | open | verb | apro, apri, apre, apriamo, aprite, aprono, aprire, aperto | *Apri* la porta! = Open the door! ; Il negozio è *aperto*. = The shop is open.
+chiudere | close | verb | chiudo, chiudi, chiude, chiudiamo, chiudete, chiudono, chiudere, chiuso, chiusa | *Chiudi* la porta! = Close the door! ; Il negozio è *chiuso*. = The shop is closed.
+finestra | window | noun · una | finestra | Apri la *finestra*! = Open the window!
+tavolo | table | noun · un | tavolo | È un *tavolo* grande. = It's a big table.
+su | on | word | su, sul, sulla, sui, sull' | Il libro è *sul* tavolo. = The book is on the table.
+sedia | chair | noun · una | sedia, sedie | Prendi una *sedia*. = Take a chair.
+letto | bed | noun · un | letto | Vado a *letto*. = I'm going to bed.
+bagno | bathroom | noun · un | bagno | Dov'è il *bagno*? = Where's the bathroom?
+chiave | key | noun · una | chiave, chiavi | Dove sono le mie *chiavi*? = Where are my keys?
+dormire | sleep | verb | dormo, dormi, dorme, dormiamo, dormite, dormono, dormire, dormito | Il bambino *dorme*. = The child is sleeping. ; *Dormi* bene! = Sleep well!
+
+@unit Le persone
+persona | person | noun · una | persona, persone | Ci sono tre *persone*. = There are three people.
+gente | people | noun · una | gente | C'è molta *gente*. = There are a lot of people.
+ragazzo | boy, young man; boyfriend | noun · un | ragazzo, ragazzi | Chi è quel *ragazzo*? = Who's that boy?
+ragazza | girl, young woman; girlfriend | noun · una | ragazza, ragazze | È la mia *ragazza*. = She's my girlfriend.
+signore | man, sir; Mr | noun · un | signore, signor | Buon giorno, *signore*! = Good morning, sir! ; Il *signor* Rossi è qui. = Mr Rossi is here.
+signora | lady, madam; Mrs | noun · una | signora | Buona sera, *signora*! = Good evening, madam!
+marito | husband | noun · un | marito | È mio *marito*, Paolo. = This is my husband, Paolo.
+moglie | wife | noun · una | moglie | È mia *moglie*, Sofia. = This is my wife, Sofia.
+nonno | grandfather | noun · un | nonno, nonna, nonni | Vado dai *nonni*. = I'm going to my grandparents'. ; Mia *nonna* è molto vecchia. = My grandmother is very old.
+bravo | good, clever; well done | adjective | bravo, brava, bravi | *Bravo*! = Well done! ; Sei *brava*! = You're good! (to a woman)
+
+@unit Felice e stanco
+felice | happy | adjective | felice, felici | Sono *felice*. = I'm happy.
+contento | glad, pleased | adjective | contento, contenta | Sono molto *contento*. = I'm very pleased. ; Anna è *contenta*. = Anna is glad.
+triste | sad | adjective | triste, tristi | Perché sei *triste*? = Why are you sad?
+stanco | tired | adjective | stanco, stanca, stanchi | Sono molto *stanco*. = I'm very tired.
+malato | ill | adjective | malato, malata | Marco è *malato*. = Marco is ill.
+paura | fear | noun · una | paura | Ho *paura*. = I'm scared.
+amare | love | verb | amo, ami, ama, amiamo, amate, amano, amare, amato | Ti *amo*. = I love you.
+pensare | think | verb | penso, pensi, pensa, pensiamo, pensate, pensano, pensare, pensato | *Penso* di sì. = I think so. ; A cosa *pensi*? = What are you thinking about?
+credere | believe | verb | credo, credi, crede, crediamo, credete, credono, credere, creduto | *Credo* di no. = I don't think so. ; Non ti *credo*. = I don't believe you.
+sperare | hope | verb | spero, speri, spera, speriamo, sperate, sperano, sperare, sperato | *Spero* di sì. = I hope so.
+
+@unit Arrivare e partire
+arrivare | arrive | verb | arrivo, arrivi, arriva, arriviamo, arrivate, arrivano, arrivare, arrivato, arrivata | *Arrivo*! = I'm coming! ; Il treno *arriva* alle otto. = The train arrives at eight.
+partire | leave | verb | parto, parti, parte, partiamo, partite, partono, partire, partito, partita | *Parto* domani. = I'm leaving tomorrow.
+tornare | come back, return | verb | torno, torni, torna, torniamo, tornate, tornano, tornare, tornato, tornata | *Torno* a casa. = I'm going back home. ; Quando *torni*? = When are you coming back?
+uscire | go out | verb | esco, esci, esce, usciamo, uscite, escono, uscire, uscito, uscita | *Esco* questa sera. = I'm going out this evening. ; Vuoi *uscire*? = Do you want to go out?
+entrare | come in, go in | verb | entro, entri, entra, entriamo, entrate, entrano, entrare, entrato | *Entra*! = Come in! ; *Entriamo* nel negozio. = Let's go into the shop.
+restare | stay | verb | resto, resti, resta, restiamo, restate, restano, restare, restato | *Resto* a casa oggi. = I'm staying at home today.
+finire | finish | verb | finisco, finisci, finisce, finiamo, finite, finiscono, finire, finito | Ho *finito*! = I've finished! ; La scuola *finisce* alle quattro. = School finishes at four.
+cominciare | begin, start | verb | comincio, cominci, comincia, cominciamo, cominciate, cominciano, cominciare, cominciato | Il lavoro *comincia* alle nove. = Work starts at nine.
+aiutare | help | verb | aiuto, aiuti, aiuta, aiutiamo, aiutate, aiutano, aiutare, aiutato | Mi *aiuti*? = Can you help me? ; *Aiuto*! = Help!
+conoscere | know (a person, a place) | verb | conosco, conosci, conosce, conosciamo, conoscete, conoscono, conoscere, conosciuto | *Conosci* Marco? = Do you know Marco? ; Non *conosco* Roma. = I don't know Rome.
+subito | right away | adverb | subito | Vieni *subito*! = Come right away! ; Torno *subito*. = I'll be right back.
+
+@unit Comprare
+soldi | money | noun · un | soldi | Non ho *soldi*. = I don't have any money.
+comprare | buy | verb | compro, compri, compra, compriamo, comprate, comprano, comprare, comprato | *Compro* il pane. = I'm buying bread.
+pagare | pay | verb | pago, paghi, paga, paghiamo, pagate, pagano, pagare, pagato | *Pago* io! = I'll pay! ; Devo *pagare* adesso? = Do I have to pay now?
+costare | cost | verb | costa, costano, costare, costato | Quanto *costa*? = How much is it? ; Quanto *costano* le mele? = How much are the apples?
+euro | euro | noun · un | euro | Costa dieci *euro*. = It costs ten euros.
+caro | expensive; dear | adjective | caro, cara, cari | È troppo *caro*. = It's too expensive. ; *Cara* Anna, … = Dear Anna, …
+carta | paper; card | noun · una | carta | Posso pagare con la *carta*? = Can I pay by card?
+mercato | market | noun · un | mercato | Vado al *mercato*. = I'm going to the market.
+borsa | bag | noun · una | borsa | Dov'è la mia *borsa*? = Where's my bag?
+
+@unit Che ore sono?
+mezzo | half | adjective | mezzo, mezza | Sono le otto e *mezza*. = It's half past eight.
+minuto | minute | noun · un | minuto, minuti | Aspetta un *minuto*! = Wait a minute!
+mezzogiorno | midday | noun · un | mezzogiorno | Mangiamo a *mezzogiorno*. = We eat at midday.
+undici | eleven | number | undici | Sono le *undici*. = It's eleven o'clock.
+dodici | twelve | number | dodici | Sono le *dodici*. = It's twelve o'clock.
+venti | twenty | number | venti | Ho *venti* anni. = I'm twenty.
+trenta | thirty | number | trenta | Ho *trenta* anni. = I'm thirty.
+cento | a hundred | number | cento | Costa *cento* euro. = It costs a hundred euros.
+mille | a thousand | number | mille | *Mille* grazie! = Thanks a lot!
+primo | first | adjective | primo, prima | È il mio *primo* giorno. = It's my first day.
+poi | then | adverb | poi | Mangio, *poi* esco. = I eat, then I go out.
+dopo | after, later | adverb | dopo | A *dopo*! = See you later! ; *Dopo* il lavoro vado a casa. = After work I go home.

@@ -4,6 +4,8 @@
 import { L } from './lang.js';
 import { NOTES_RU } from './grammar-ru.js';
 import { NOTES_FR } from './grammar-fr.js';
+import { NOTES_IT } from './grammar-it.js';
+import { NOTES_ES } from './grammar-es.js';
 
 export const NOTES = [
   { id: 'verb-same', at: 'är', tag: 'verbs', title: 'One verb form for everyone',
@@ -93,6 +95,6 @@ export const NOTES = [
     tip: 'You don’t need to study it: listen to the voice and copy the melody of whole words.' },
 ];
 
-export const NOTES_BY = { sv: NOTES, ru: NOTES_RU, fr: NOTES_FR };
+export const NOTES_BY = { sv: NOTES, ru: NOTES_RU, fr: NOTES_FR, it: NOTES_IT, es: NOTES_ES };
 export const notes = () => NOTES_BY[L.code] || [];
 export const grammarFor = (lemma) => notes().find((n) => n.at === lemma) || null;

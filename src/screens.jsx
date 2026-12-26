@@ -264,7 +264,7 @@ export function Words({ state, setState, practise, go }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 3.0 · Swedish, Russian and French, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.0 · Swedish, Russian, French, Italian and Spanish, each with its own progress.</p>
         </div>
       </aside>
     </main>
@@ -422,6 +422,7 @@ export function Flag({ code, size = 18 }) {
   const c = LANGS[code].flag;
   const h = Math.round(size * 0.7);
   if (code === 'sv') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 16 10" style="border-radius:2px;flex-shrink:0"><rect width="16" height="10" fill={c[0]} /><path d="M5 0v10M0 5h16" stroke={c[1]} stroke-width="2" /></svg>;
+  if (code === 'es') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><rect y="2.5" width="15" height="5" fill={c[1]} /></svg>;
   if (code === 'ru') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="15" height="10" fill={c[0]} /><rect y="3.33" width="15" height="3.34" fill={c[1]} /><rect y="6.66" width="15" height="3.34" fill={c[2]} /></svg>;
   return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="5" height="10" fill={c[0]} /><rect x="5" width="5" height="10" fill={c[1]} /><rect x="10" width="5" height="10" fill={c[2]} /></svg>;
 }

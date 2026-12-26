@@ -38,6 +38,26 @@ export const LANGS = {
     orderTip: 'Note where ne … pas and the little pronouns go: around the verb.', orderRight: 'that’s French word order.',
     voiceMatch: /^fr/, voiceBoost: /thomas|amélie|amelie|audrey/i,
   },
+  it: {
+    code: 'it', bcp: 'it-IT', name: 'Italian', native: 'Italiano', flag: ['#2F7A4A', '#FFFFFF', '#B23A2E'], speakers: 'Italians',
+    sample: 'Ciao, Anna!', keys: ['à', 'è', 'é', 'ì', 'ò', 'ù'], storeKey: 'lagom-progress-it',
+    hello: (h) => (h >= 18 ? 'Buonasera' : 'Buongiorno'),
+    welcome: 'Benvenuto.', right: 'Giusto', perfect: 'Perfetto', done: 'Fatto.', almost: 'Quasi.', youKnow: 'Lo sai già.',
+    goodWork: 'Bravo.', goodPractice: 'Buon allenamento.',
+    more: (n) => (n === 1 ? 'Una parola nuova in più.' : `${n} parole nuove in più.`),
+    orderTip: 'Little pronouns (mi, ti, lo, ci) go before the verb.', orderRight: 'that’s Italian word order.',
+    voiceMatch: /^it/, voiceBoost: /alice|federica|luca|paola/i,
+  },
+  es: {
+    code: 'es', bcp: 'es-ES', name: 'Spanish', native: 'Español', flag: ['#B23A2E', '#E8B53A', '#B23A2E'], speakers: 'Spanish speakers',
+    sample: '¡Hola, Anna!', keys: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'], storeKey: 'lagom-progress-es',
+    hello: (h) => (h >= 20 ? 'Buenas noches' : h >= 13 ? 'Buenas tardes' : 'Buenos días'),
+    welcome: 'Bienvenido.', right: 'Correcto', perfect: 'Perfecto', done: 'Hecho.', almost: 'Casi.', youKnow: 'Ya lo sabes.',
+    goodWork: 'Muy bien.', goodPractice: 'Buen entrenamiento.',
+    more: (n) => (n === 1 ? 'Una palabra nueva más.' : `${n} palabras nuevas más.`),
+    orderTip: 'Little pronouns (me, te, lo, le) go before the verb.', orderRight: 'that’s Spanish word order.',
+    voiceMatch: /^es/, voiceBoost: /m[oó]nica|jorge|paulina|marisol/i,
+  },
 };
 
 const KEY = 'lagom-lang';

@@ -16,6 +16,8 @@ const NAMES_BY = {
   sv: ['anna', 'erik', 'sara', 'lars', 'maja', 'johan', 'stockholm', 'sverige', 'göteborg', 'lina', 'oskar', 'malmö', 'uppsala', 'norge'],
   ru: ['анна', 'анны', 'анне', 'анну', 'анной', 'иван', 'ивана', 'ивану', 'иваном', 'иване', 'маша', 'маши', 'маше', 'машу', 'машей', 'саша', 'саши', 'саше', 'сашу', 'сашей', 'олег', 'олега', 'олегу', 'олегом', 'олеге', 'катя', 'кати', 'кате', 'катю', 'катей', 'москва', 'москвы', 'москве', 'москву', 'москвой', 'петербург', 'петербурга', 'петербурге', 'петербургу', 'россия', 'россии', 'россию'],
   fr: ['anna', 'paul', 'marie', 'léa', 'thomas', 'julie', 'paris', 'lyon', 'france', 'marseille'],
+  it: ['anna', 'marco', 'giulia', 'luca', 'sofia', 'paolo', 'roma', 'milano', 'italia', 'napoli', 'firenze'],
+  es: ['anna', 'carlos', 'lucía', 'pablo', 'elena', 'javier', 'madrid', 'españa', 'barcelona', 'sevilla', 'méxico'],
 };
 const NAMES = new Set(NAMES_BY[lang]);
 const freqFile = path.join(here, '..', 'data', `${lang}_50k.txt`);
