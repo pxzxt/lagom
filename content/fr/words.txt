@@ -74,7 +74,7 @@ savoir | know (a fact) | verb | sais, sait, savons, savez, savent, savoir, su, s
 faire | do, make | verb | fais, fait, faisons, faites, font, faire, faisait | Qu'est-ce que tu *fais* ? = What are you doing? ; Qu'est-ce qu'il *fait* ? = What is he doing?
 parler | speak, talk | verb | parle, parles, parlons, parlez, parlent, parler, parlé, parlait | Je *parle* ^français{French}. = I speak French. ; Tu *parles* ^anglais{English} ? = Do you speak English?
 comprendre | understand | verb | comprends, comprend, comprenons, comprenez, comprennent, comprendre, compris | Je ne *comprends* pas. = I don't understand. ; Tu *comprends* ? = Do you understand?
-habiter | live (somewhere) | verb | habite, habites, habitons, habitez, habitent, habiter, habité | J'*habite* à Paris. = I live in Paris. ; Tu *habites* où ? = Where do you live?
+habiter | live (somewhere) | verb | habite, habites, habitons, habitez, habitent, habiter, habité, habitais, habitait | J'*habite* à Paris. = I live in Paris. ; Tu *habites* où ? = Where do you live?
 aimer | love, like | verb | aime, aimes, aimons, aimez, aiment, aimer, aimé, aimerais | Je t'*aime*. = I love you. ; Tu *aimes* Paris ? = Do you like Paris?
 voir | see | verb | vois, voit, voyons, voyez, voient, voir, vu, vue | Je *vois* Paul. = I see Paul. ; Tu *vois* la maison ? = Do you see the house?
 
@@ -178,7 +178,7 @@ grand | big, tall | adjective | grand, grande, grands, grandes | C'est une *gran
 petit | small, little | adjective | petit, petite, petits, petites | J'ai une *petite* maison. = I have a small house. ; Les enfants sont *petits*. = The children are small.
 bon | good | adjective | bon, bonne, bons, bonnes | C'est *bon* ! = It's good! ; *Bonne* nuit ! = Good night!
 mauvais | bad | adjective | mauvais, mauvaise | C'est *mauvais*. = It's bad. ; Le café est *mauvais* ici. = The coffee is bad here.
-nouveau | new | adjective | nouveau, nouvelle, nouveaux, nouvel | C'est ma *nouvelle* maison. = It's my new house. ; J'ai un *nouveau* travail. = I have a new job.
+nouveau | new | adjective | nouveau, nouvelle, nouveaux, nouvel, nouvelles | C'est ma *nouvelle* maison. = It's my new house. ; J'ai un *nouveau* travail. = I have a new job.
 vieux | old | adjective | vieux, vieille, vieil | C'est une *vieille* maison. = It's an old house. ; Mon père est *vieux*. = My father is old.
 beau | beautiful, nice | adjective | beau, belle, beaux, bel, belles | Paris est une *belle* ville. = Paris is a beautiful city. ; Il fait *beau*. = The weather is nice.
 joli | pretty | adjective | joli, jolie, jolis, jolies | C'est *joli* ! = It's pretty! ; Ta maison est très *jolie*. = Your house is very pretty.
@@ -290,8 +290,8 @@ donner | give | verb | donne, donnes, donnons, donnez, donnent, donner, donné |
 aider | help | verb | aide, aides, aidons, aidez, aident, aider, aidé | Tu peux m'*aider* ? = Can you help me? ; Je t'*aide*. = I'll help you.
 acheter | buy | verb | achète, achètes, achetons, achetez, achètent, acheter, acheté | J'*achète* du pain. = I'm buying bread. ; Qu'est-ce que tu *achètes* ? = What are you buying?
 payer | pay | verb | paie, paies, payons, payez, paient, payer, payé | Je *paie*. = I'll pay. ; On *paie* où ? = Where do we pay?
-ouvrir | open | verb | ouvre, ouvres, ouvrons, ouvrez, ouvrent, ouvrir, ouvert | *Ouvre* la porte, s'il te plaît. = Open the door, please. ; Le magasin est *ouvert* ? = Is the shop open?
-fermer | close | verb | ferme, fermes, fermons, fermez, ferment, fermer, fermé | *Ferme* la fenêtre ! = Close the window! ; Le magasin est *fermé*. = The shop is closed.
+ouvrir | open | verb | ouvre, ouvres, ouvrons, ouvrez, ouvrent, ouvrir, ouvert, ouverte | *Ouvre* la porte, s'il te plaît. = Open the door, please. ; Le magasin est *ouvert* ? = Is the shop open?
+fermer | close | verb | ferme, fermes, fermons, fermez, ferment, fermer, fermé, fermée | *Ferme* la fenêtre ! = Close the window! ; Le magasin est *fermé*. = The shop is closed.
 commencer | begin, start | verb | commence, commences, commençons, commencez, commencent, commencer, commencé | Je *commence* à huit heures. = I start at eight.
 finir | finish | verb | finis, finit, finissons, finissez, finissent, finir, fini | Je *finis* à six heures. = I finish at six. ; C'est *fini* ! = It's over!
 connaître | know (a person, a place) | verb | connais, connaît, connaissons, connaissez, connaissent, connaître, connu | Tu *connais* Paul ? = Do you know Paul? ; Je *connais* bien Paris. = I know Paris well.
@@ -306,3 +306,793 @@ blanc | white | adjective | blanc, blanche, blancs, blanches | La neige est *bla
 noir | black | adjective | noir, noire, noirs, noires | J'ai un chat *noir*. = I have a black cat.
 jaune | yellow | adjective | jaune, jaunes | C'est une fleur *jaune*. = It's a yellow flower.
 gris | grey | adjective | gris, grise | Le ciel est *gris*. = The sky is grey.
+
+@unit Lui et eux
+lui | him, her (to him or her) | pronoun | lui | C'est pour *lui*. = It's for him. ; Je *lui* parle. = I'm talking to him.
+leur | them (to them); their | pronoun | leur, leurs | C'est *leur* maison. = It's their house. ; Je *leur* donne un livre. = I give them a book.
+notre | our | pronoun | notre, nos | C'est *notre* maison. = It's our house. ; Ce sont *nos* enfants. = They're our children.
+votre | your (polite or plural) | pronoun | votre, vos | C'est *votre* voiture ? = Is it your car? ; Où sont *vos* enfants ? = Where are your children?
+eux | them (after a preposition) | pronoun | eux | Je vais chez *eux*. = I'm going to their place.
+cet | this, that | pronoun | cet, cette, ces | *Cette* maison est grande. = This house is big. ; J'aime *ces* fleurs. = I like these flowers.
+autre | other | adjective | autre, autres | Je veux un *autre* café. = I want another coffee. ; Les *autres* sont là. = The others are here.
+même | same; even | adjective | même, mêmes | C'est le *même* livre. = It's the same book.
+chose | thing | noun · une | chose, choses | C'est une bonne *chose*. = It's a good thing. ; J'ai beaucoup de *choses* à faire. = I have lots of things to do.
+quelqu'un | someone | pronoun | quelqu'un | Il y a *quelqu'un* ? = Is anyone there?
+chaque | each, every | adjective | chaque | Je bois du café *chaque* matin. = I drink coffee every morning.
+quelque | some, a few | adjective | quelque, quelques | J'ai *quelques* amis à Lyon. = I have a few friends in Lyon.
+
+@unit Le corps
+corps | body | noun · un | corps | Le *corps* a besoin d'eau. = The body needs water.
+tête | head | noun · une | tête, têtes | Il a une grande *tête*. = He has a big head.
+mal | pain; badly | noun · un | mal | J'ai *mal* à la tête. = I have a headache. ; Il dort *mal*. = He sleeps badly.
+ventre | stomach, belly | noun · un | ventre | J'ai mal au *ventre*. = My stomach hurts.
+main | hand | noun · une | main, mains | Elle a une petite *main*. = She has a small hand.
+bras | arm | noun · un | bras | J'ai mal au *bras*. = My arm hurts.
+jambe | leg | noun · une | jambe, jambes | J'ai mal à la *jambe*. = My leg hurts.
+pied | foot | noun · un | pied, pieds | Je vais au travail à *pied*. = I walk to work.
+œil | eye | noun · un | œil, yeux | Elle a les *yeux* bleus. = She has blue eyes.
+bouche | mouth | noun · une | bouche | Ouvre la *bouche*. = Open your mouth.
+dent | tooth | noun · une | dent, dents | J'ai mal aux *dents*. = I have toothache.
+cheveu | hair | noun · un | cheveu, cheveux | Elle a les *cheveux* noirs. = She has black hair.
+cœur | heart | noun · un | cœur | Il a un grand *cœur*. = He has a big heart.
+
+@unit Chez le médecin
+important | important | adjective | important, importante, importants | C'est très *important*. = It's very important.
+santé | health | noun · une | santé | La *santé*, c'est important. = Health is important.
+docteur | doctor | noun · un | docteur | Je vais chez le *docteur*. = I'm going to the doctor's.
+hôpital | hospital | noun · un | hôpital | Il est à l'*hôpital*. = He's in hospital.
+pharmacie | pharmacy | noun · une | pharmacie | Où est la *pharmacie* ? = Where's the pharmacy?
+médicament | medicine | noun · un | médicament, médicaments | Prends ton *médicament*. = Take your medicine.
+fièvre | fever | noun · une | fièvre | J'ai de la *fièvre*. = I have a fever.
+rhume | cold (illness) | noun · un | rhume | J'ai un *rhume*. = I have a cold.
+mieux | better | adverb | mieux | Ça va *mieux* ? = Are you feeling better? ; C'est *mieux* ici. = It's better here.
+sentir | feel; smell | verb | sens, sent, sentons, sentez, sentent, sentir, senti | Je me *sens* mieux. = I feel better. ; Ça *sent* bon ! = It smells good!
+repos | rest | noun · un | repos | Tu as besoin de *repos*. = You need rest.
+reposer | rest | verb | repose, reposes, reposer, reposé | Je vais me *reposer*. = I'm going to rest.
+
+@unit Il faut
+devoir | must, have to | verb | dois, doit, devons, devez, doivent, devoir, dû, devrais | Je *dois* partir. = I have to go. ; Tu *devrais* dormir. = You should sleep.
+falloir | be necessary (il faut) | verb | faut, falloir, fallu, fallait | Il *faut* manger. = You have to eat. ; Il *faut* partir maintenant. = We have to leave now.
+passer | pass, spend (time), drop by | verb | passe, passes, passons, passez, passent, passer, passé | Je *passe* chez toi demain. = I'll drop by your place tomorrow.
+rester | stay | verb | reste, restes, restons, restez, restent, rester, resté, restée | Je *reste* à la maison. = I'm staying at home. ; *Reste* ici ! = Stay here!
+demander | ask | verb | demande, demandes, demandons, demandez, demandent, demander, demandé | Je *demande* à Paul. = I'm asking Paul.
+répondre | answer | verb | réponds, répond, répondons, répondez, répondent, répondre, répondu | *Réponds*, s'il te plaît ! = Answer, please! ; Il ne *répond* pas. = He's not answering.
+entendre | hear | verb | entends, entend, entendons, entendez, entendent, entendre, entendu | Tu m'*entends* ? = Can you hear me? ; Je n'*entends* rien. = I can't hear anything.
+laisser | leave, let | verb | laisse, laisses, laissons, laissez, laissent, laisser, laissé | Je *laisse* la clé ici. = I'm leaving the key here. ; *Laisse* la porte ouverte. = Leave the door open.
+
+@unit Arriver et partir
+arriver | arrive; happen | verb | arrive, arrives, arrivons, arrivez, arrivent, arriver, arrivé, arrivée | J'*arrive* ! = I'm coming! ; Le train *arrive* à huit heures. = The train arrives at eight.
+sortir | go out | verb | sors, sort, sortons, sortez, sortent, sortir, sorti, sortie | Je *sors* ce soir. = I'm going out tonight. ; Tu veux *sortir* ? = Do you want to go out?
+entrer | come in, go in | verb | entre, entres, entrons, entrez, entrent, entrer, entré, entrée | *Entrez* ! = Come in! ; Il *entre* dans la maison. = He goes into the house.
+rentrer | go home, come back | verb | rentre, rentres, rentrons, rentrez, rentrent, rentrer, rentré, rentrée | Je *rentre* à la maison. = I'm going home. ; Tu *rentres* quand ? = When are you coming home?
+revenir | come back | verb | reviens, revient, revenons, revenez, reviennent, revenir, revenu, revenue | Je *reviens* demain. = I'll come back tomorrow. ; Il *revient* ce soir. = He's coming back tonight.
+monter | go up, get on | verb | monte, montes, montons, montez, montent, monter, monté, montée | Je *monte* dans le bus. = I'm getting on the bus.
+descendre | go down, get off | verb | descends, descend, descendons, descendez, descendent, descendre, descendu, descendue | Je *descends* ici. = I'm getting off here.
+tomber | fall | verb | tombe, tombes, tombons, tombez, tombent, tomber, tombé, tombée | Tu vas *tomber* ! = You're going to fall! ; La neige *tombe*. = The snow is falling.
+
+@unit Les jours
+lundi | Monday | noun · un | lundi | Je travaille *lundi*. = I'm working on Monday.
+mardi | Tuesday | noun · un | mardi | Tu viens *mardi* ? = Are you coming on Tuesday?
+mercredi | Wednesday | noun · un | mercredi | Le *mercredi*, Léa n'a pas école. = On Wednesdays Léa has no school.
+jeudi | Thursday | noun · un | jeudi | Tu viens *jeudi* ? = Are you coming on Thursday?
+vendredi | Friday | noun · un | vendredi | *Vendredi* soir, je sors. = On Friday evening I'm going out.
+samedi | Saturday | noun · un | samedi | *Samedi*, je dors ! = On Saturday I sleep!
+dimanche | Sunday | noun · un | dimanche | Le *dimanche*, on mange chez ma mère. = On Sundays we eat at my mother's.
+quoi | what | pronoun | quoi | C'est *quoi* ? = What is it? ; *Quoi* ? = What?
+week-end | weekend | noun · un | week-end | Bon *week-end* ! = Have a good weekend! ; Tu fais quoi ce *week-end* ? = What are you doing this weekend?
+prochain | next | adjective | prochain, prochaine, prochains | À la semaine *prochaine* ! = See you next week! ; Le *prochain* train est à dix heures. = The next train is at ten.
+dernier | last | adjective | dernier, dernière, derniers | C'est le *dernier* bus. = It's the last bus. ; La semaine *dernière*, j'étais à Lyon. = Last week I was in Lyon.
+
+@unit Les mois
+mois | month | noun · un | mois | Je pars dans un *mois*. = I'm leaving in a month.
+année | year | noun · une | année, années | Bonne *année* ! = Happy New Year! ; Cette *année*, je vais en France. = This year I'm going to France.
+janvier | January | noun · un | janvier | En *janvier*, il fait froid. = In January it's cold.
+février | February | noun · un | février | En *février*, il neige. = In February it snows.
+mars | March | noun · un | mars | En *mars*, il pleut beaucoup. = In March it rains a lot.
+avril | April | noun · un | avril | Je pars en *avril*. = I'm leaving in April.
+mai | May | noun · un | mai | En *mai*, il y a des fleurs. = In May there are flowers.
+juin | June | noun · un | juin | L'école finit en *juin*. = School finishes in June.
+juillet | July | noun · un | juillet | En *juillet*, il fait chaud. = In July it's hot.
+août | August | noun · un | août | En *août*, je suis à la mer. = In August I'm at the seaside.
+septembre | September | noun · un | septembre | L'école commence en *septembre*. = School starts in September.
+octobre | October | noun · un | octobre | Il pleut en *octobre*. = It rains in October.
+novembre | November | noun · un | novembre | En *novembre*, il fait gris. = In November it's grey.
+décembre | December | noun · un | décembre | En *décembre*, il neige. = In December it snows.
+saison | season | noun · une | saison, saisons | Quelle *saison* tu aimes ? = Which season do you like?
+été | summer | noun · un | été | En *été*, je vais à la mer. = In summer I go to the seaside.
+hiver | winter | noun · un | hiver | En *hiver*, il fait froid. = In winter it's cold.
+printemps | spring | noun · un | printemps | Au *printemps*, il y a des fleurs. = In spring there are flowers.
+automne | autumn | noun · un | automne | En *automne*, il pleut. = In autumn it rains.
+
+@unit Alors ?
+alors | so, then | adverb | alors | *Alors*, tu viens ? = So, are you coming? ; Il pleut, *alors* je reste ici. = It's raining, so I'm staying here.
+donc | so, therefore | adverb | donc | Je suis malade, *donc* je reste à la maison. = I'm ill, so I'm staying at home.
+puis | then | adverb | puis | Je mange, *puis* je pars. = I eat, then I leave.
+ensuite | next, afterwards | adverb | ensuite | *Ensuite*, on va au parc. = Afterwards, we're going to the park.
+enfin | finally; well | adverb | enfin | *Enfin* ! Tu es là ! = At last! You're here!
+peut-être | maybe | adverb | peut-être | *Peut-être* demain. = Maybe tomorrow.
+vraiment | really | adverb | vraiment | C'est *vraiment* bon ! = It's really good! ; *Vraiment* ? = Really?
+trop | too, too much | adverb | trop | C'est *trop* loin. = It's too far. ; J'ai *trop* mangé. = I've eaten too much.
+assez | enough; quite | adverb | assez | J'ai *assez* mangé. = I've eaten enough. ; C'est *assez* loin. = It's quite far.
+vite | quickly | adverb | vite | Viens *vite* ! = Come quickly! ; Le temps passe *vite*. = Time flies.
+souvent | often | adverb | souvent | Je vais *souvent* à Paris. = I often go to Paris.
+parfois | sometimes | adverb | parfois | *Parfois*, je travaille le samedi. = Sometimes I work on Saturdays.
+bientôt | soon | adverb | bientôt | À *bientôt* ! = See you soon! ; Il arrive *bientôt*. = He's arriving soon.
+tard | late | adverb | tard | Il est *tard*. = It's late. ; Je rentre *tard* ce soir. = I'm coming home late tonight.
+tôt | early | adverb | tôt | Je pars *tôt* demain. = I'm leaving early tomorrow.
+ensemble | together | adverb | ensemble | On mange *ensemble* ? = Shall we eat together?
+seulement | only | adverb | seulement | J'ai *seulement* dix minutes. = I only have ten minutes.
+comme | like, as | word | comme | Il parle *comme* son père. = He talks like his father. ; *Comme* tu veux. = As you like.
+pendant | during, for | word | pendant | Il pleut *pendant* la nuit. = It rains during the night.
+depuis | since, for | word | depuis | J'habite ici *depuis* deux ans. = I've lived here for two years.
+
+@unit Long et court
+long | long | adjective | long, longue, longs, longues | Elle a les cheveux *longs*. = She has long hair. ; La semaine est *longue*. = The week is long.
+court | short | adjective | court, courte, courts, courtes | Il a les cheveux *courts*. = He has short hair.
+haut | high, tall | adjective | haut, haute, hauts | C'est un *haut* arbre. = It's a tall tree. ; La porte est *haute*. = The door is high.
+jeune | young | adjective | jeune, jeunes | Elle est très *jeune*. = She's very young.
+cher | expensive; dear | adjective | cher, chère, chers | C'est trop *cher*. = It's too expensive. ; *Chère* Anna, … = Dear Anna, …
+riche | rich | adjective | riche, riches | Il est *riche*. = He's rich.
+pauvre | poor | adjective | pauvre, pauvres | *Pauvre* Paul ! = Poor Paul!
+libre | free | adjective | libre, libres | Tu es *libre* ce soir ? = Are you free tonight?
+prêt | ready | adjective | prêt, prête, prêts, prêtes | Tu es *prêt* ? = Are you ready? ; Le dîner est *prêt* ! = Dinner is ready!
+seul | alone; only | adjective | seul, seule, seuls | J'habite *seul*. = I live alone. ; Elle est *seule* à la maison. = She's alone at home.
+propre | clean; own | adjective | propre, propres | La cuisine est *propre*. = The kitchen is clean.
+sale | dirty | adjective | sale, sales | Tes mains sont *sales*. = Your hands are dirty.
+plein | full | adjective | plein, pleine | Le bus est *plein*. = The bus is full.
+vide | empty | adjective | vide, vides | La maison est *vide*. = The house is empty.
+fort | strong; loud | adjective | fort, forte | Il est très *fort*. = He's very strong. ; Parle plus *fort* ! = Speak louder!
+gentil | kind, nice | adjective | gentil, gentille, gentils | Tu es très *gentil*. = You're very kind. ; Merci, c'est *gentil*. = Thanks, that's kind.
+heureux | happy | adjective | heureux, heureuse | Je suis *heureux*. = I'm happy. ; Elle est très *heureuse*. = She's very happy.
+drôle | funny | adjective | drôle, drôles | C'est *drôle* ! = That's funny!
+calme | calm, quiet | adjective | calme | La rue est *calme*. = The street is quiet.
+simple | simple | adjective | simple, simples | C'est très *simple*. = It's very simple.
+possible | possible | adjective | possible | C'est *possible*. = It's possible.
+premier | first | adjective | premier, première | C'est mon *premier* jour. = It's my first day. ; C'est la *première* fois. = It's the first time.
+vrai | true, real | adjective | vrai, vraie | C'est *vrai* ? = Is it true?
+sûr | sure, safe | adjective | sûr, sûre | Tu es *sûr* ? = Are you sure? ; Bien *sûr* ! = Of course!
+
+@unit Les vêtements
+vêtement | piece of clothing | noun · un | vêtement, vêtements | J'achète des *vêtements*. = I'm buying clothes.
+pantalon | trousers | noun · un | pantalon, pantalons | Il porte un *pantalon* noir. = He's wearing black trousers.
+porter | wear; carry | verb | porte, portes, portons, portez, portent, porter, porté | Il *porte* un sac. = He's carrying a bag.
+robe | dress | noun · une | robe, robes | C'est une jolie *robe*. = It's a pretty dress.
+chemise | shirt | noun · une | chemise, chemises | Il a une *chemise* blanche. = He has a white shirt.
+pull | jumper | noun · un | pull, pulls | Mets un *pull*, il fait froid. = Put on a jumper, it's cold.
+manteau | coat | noun · un | manteau, manteaux | Où est mon *manteau* ? = Where's my coat?
+chaussure | shoe | noun · une | chaussure, chaussures | J'ai de nouvelles *chaussures*. = I have new shoes.
+chaussette | sock | noun · une | chaussette, chaussettes | Où sont mes *chaussettes* ? = Where are my socks?
+chapeau | hat | noun · un | chapeau | Il porte un *chapeau*. = He's wearing a hat.
+lunettes | glasses | noun · des | lunettes | Où sont mes *lunettes* ? = Where are my glasses?
+taille | size | noun · une | taille | Quelle *taille* ? = What size?
+essayer | try (on) | verb | essaie, essaies, essayons, essayez, essaient, essayer, essayé | Je peux *essayer* ? = Can I try it on? ; *Essaie* encore ! = Try again!
+
+@unit Au travail
+bureau | office; desk | noun · un | bureau | Je suis au *bureau*. = I'm at the office.
+entreprise | company | noun · une | entreprise | Il travaille dans une grande *entreprise*. = He works for a big company.
+collègue | colleague | noun · un | collègue, collègues | C'est ma *collègue*. = She's my colleague.
+patron | boss | noun · un | patron, patronne | Mon *patron* est gentil. = My boss is kind.
+réunion | meeting | noun · une | réunion, réunions | J'ai une *réunion* à dix heures. = I have a meeting at ten.
+client | customer, client | noun · un | client, cliente, clients | Le *client* attend. = The customer is waiting.
+ordinateur | computer | noun · un | ordinateur | J'ai un nouvel *ordinateur*. = I have a new computer.
+marcher | walk; work (machine) | verb | marche, marches, marchons, marchez, marchent, marcher, marché | Ça ne *marche* pas. = It doesn't work. ; Je *marche* beaucoup. = I walk a lot.
+message | message | noun · un | message, messages | Tu as un *message*. = You have a message.
+envoyer | send | verb | envoie, envoies, envoyons, envoyez, envoient, envoyer, envoyé | Je t'*envoie* un message. = I'll send you a message.
+problème | problem | noun · un | problème, problèmes | Pas de *problème* ! = No problem! ; Il y a un *problème*. = There's a problem.
+idée | idea | noun · une | idée, idées | C'est une bonne *idée* ! = That's a good idea!
+projet | project, plan | noun · un | projet, projets | J'ai un nouveau *projet*. = I have a new project.
+gagner | earn, win | verb | gagne, gagnes, gagnons, gagnez, gagnent, gagner, gagné | Il *gagne* beaucoup d'argent. = He earns a lot of money. ; On a *gagné* ! = We won!
+métier | job, trade | noun · un | métier | Quel est ton *métier* ? = What's your job?
+
+@unit À l'école
+élève | pupil | noun · un | élève, élèves | Léa est une bonne *élève*. = Léa is a good pupil.
+classe | class, classroom | noun · une | classe | Il y a vingt élèves dans la *classe*. = There are twenty pupils in the class.
+cours | lesson, class | noun · un | cours | J'ai un *cours* de français. = I have a French lesson.
+étudiant | student | noun · un | étudiant, étudiante, étudiants | Je suis *étudiant*. = I'm a student.
+université | university | noun · une | université | Elle va à l'*université*. = She goes to university.
+apprendre | learn | verb | apprends, apprend, apprenons, apprenez, apprennent, apprendre, appris | J'*apprends* le français. = I'm learning French.
+langue | language; tongue | noun · une | langue, langues | Tu parles quelles *langues* ? = Which languages do you speak?
+mot | word | noun · un | mot, mots | Je ne comprends pas ce *mot*. = I don't understand this word.
+phrase | sentence | noun · une | phrase, phrases | Lis la *phrase*. = Read the sentence.
+question | question | noun · une | question, questions | J'ai une *question*. = I have a question.
+réponse | answer | noun · une | réponse, réponses | Quelle est la *réponse* ? = What's the answer?
+examen | exam | noun · un | examen | J'ai un *examen* demain. = I have an exam tomorrow.
+expliquer | explain | verb | explique, expliques, expliquons, expliquez, expliquent, expliquer, expliqué | Tu peux *expliquer* ? = Can you explain?
+oublier | forget | verb | oublie, oublies, oublions, oubliez, oublient, oublier, oublié | J'ai *oublié* ! = I forgot! ; N'*oublie* pas ton sac. = Don't forget your bag.
+
+@unit Loisirs
+film | film | noun · un | film, films | On regarde un *film* ? = Shall we watch a film?
+musique | music | noun · une | musique | J'aime la *musique*. = I love music.
+chanson | song | noun · une | chanson, chansons | C'est une belle *chanson*. = It's a beautiful song.
+chanter | sing | verb | chante, chantes, chantons, chantez, chantent, chanter, chanté | Elle *chante* bien. = She sings well.
+danser | dance | verb | danse, danses, dansons, dansez, dansent, danser, dansé | Tu veux *danser* ? = Do you want to dance?
+jouer | play | verb | joue, joues, jouons, jouez, jouent, jouer, joué | Les enfants *jouent* dans le parc. = The children are playing in the park.
+jeu | game | noun · un | jeu, jeux | C'est un *jeu* facile. = It's an easy game.
+sport | sport | noun · un | sport | Je fais du *sport*. = I do sport.
+football | football | noun · un | football, foot | Il joue au *football*. = He plays football.
+nager | swim | verb | nage, nages, nageons, nagez, nagent, nager, nagé | Je *nage* dans la mer. = I swim in the sea.
+courir | run | verb | cours, court, courons, courez, courent, courir, couru | Je *cours* le matin. = I run in the morning.
+photo | photo | noun · une | photo, photos | Regarde cette *photo* ! = Look at this photo!
+cinéma | cinema | noun · un | cinéma | On va au *cinéma* ? = Shall we go to the cinema?
+préférer | prefer | verb | préfère, préfères, préférons, préférez, préfèrent, préférer, préféré | Je *préfère* le thé. = I prefer tea.
+
+@unit Les courses
+courses | shopping (food) | noun · des | courses | Je fais les *courses*. = I'm doing the shopping.
+marché | market | noun · un | marché | Je vais au *marché* le samedi. = I go to the market on Saturdays.
+supermarché | supermarket | noun · un | supermarché | Le *supermarché* est fermé. = The supermarket is closed.
+boulangerie | bakery | noun · une | boulangerie | Je vais à la *boulangerie*. = I'm going to the bakery.
+prix | price | noun · un | prix | Quel est le *prix* ? = What's the price?
+coûter | cost | verb | coûte, coûtent, coûter, coûté | Ça *coûte* cher. = It's expensive.
+combien | how much, how many | adverb | combien | C'est *combien* ? = How much is it? ; Tu as *combien* d'enfants ? = How many children do you have?
+euro | euro | noun · un | euro, euros | Ça fait dix *euros*. = That's ten euros.
+kilo | kilo | noun · un | kilo, kilos | Un *kilo* de pommes, s'il vous plaît. = A kilo of apples, please.
+fruit | fruit | noun · un | fruit, fruits | Je mange des *fruits*. = I eat fruit.
+légume | vegetable | noun · un | légume, légumes | Il faut manger des *légumes*. = You have to eat vegetables.
+tomate | tomato | noun · une | tomate, tomates | Je voudrais des *tomates*. = I'd like some tomatoes.
+riz | rice | noun · un | riz | Je mange du *riz*. = I'm eating rice.
+pâtes | pasta | noun · des | pâtes | Les enfants aiment les *pâtes*. = Children love pasta.
+beurre | butter | noun · un | beurre | Du pain avec du *beurre*. = Bread with butter.
+sel | salt | noun · un | sel | Tu peux me donner le *sel* ? = Can you give me the salt?
+chocolat | chocolate | noun · un | chocolat | J'aime le *chocolat*. = I like chocolate. ; Un *chocolat* chaud, s'il vous plaît. = A hot chocolate, please.
+
+@unit En ville
+centre | centre | noun · un | centre | J'habite dans le *centre*. = I live in the centre.
+place | square; seat; room | noun · une | place, places | Il y a une *place* libre ? = Is there a free seat? ; Il n'y a pas de *place*. = There's no room.
+pont | bridge | noun · un | pont | Le *pont* est très vieux. = The bridge is very old.
+église | church | noun · une | église | L'*église* est sur la place. = The church is on the square.
+musée | museum | noun · un | musée | On va au *musée* ? = Shall we go to the museum?
+restaurant | restaurant | noun · un | restaurant | On mange au *restaurant* ce soir. = We're eating at a restaurant tonight.
+hôtel | hotel | noun · un | hôtel | L'*hôtel* est près de la gare. = The hotel is near the station.
+banque | bank | noun · une | banque | La *banque* est fermée. = The bank is closed.
+poste | post office | noun · une | poste | Je vais à la *poste*. = I'm going to the post office.
+droite | right | noun · une | droite | À *droite* ! = To the right! ; C'est à *droite*. = It's on the right.
+gauche | left | noun · une | gauche | C'est à *gauche*. = It's on the left.
+tourner | turn | verb | tourne, tournes, tournez, tourner, tourné | *Tournez* à gauche. = Turn left.
+tout droit | straight on | adverb | droit | Allez tout *droit*. = Go straight on.
+coin | corner | noun · un | coin | La banque est au *coin* de la rue. = The bank is on the corner of the street.
+côté | side | noun · un | côté | La poste est à *côté*. = The post office is next door. ; C'est à *côté* de la gare. = It's next to the station.
+derrière | behind | word | derrière | Le parc est *derrière* l'église. = The park is behind the church.
+devant | in front of | word | devant | Je t'attends *devant* le cinéma. = I'll wait for you in front of the cinema.
+
+@unit Ma journée
+réveiller | wake up | verb | réveille, réveilles, réveillons, réveillez, réveillent, réveiller, réveillé | Je me *réveille* à sept heures. = I wake up at seven.
+lever | get up; raise | verb | lève, lèves, levons, levez, lèvent, lever, levé | Je me *lève* tôt. = I get up early.
+laver | wash | verb | lave, laves, lavons, lavez, lavent, laver, lavé | Je me *lave* les mains. = I wash my hands.
+douche | shower | noun · une | douche | Je prends une *douche*. = I'm taking a shower.
+habiller | dress | verb | habille, habilles, habillons, habillez, habillent, habiller, habillé | Je m'*habille* vite. = I get dressed quickly.
+se | himself, herself, themselves | pronoun | se | Il *se* lève tôt. = He gets up early. ; Elle *se* lave les mains. = She washes her hands.
+coucher | go to bed; put to bed | verb | couche, couches, couchons, couchez, couchent, coucher, couché | Je me *couche* tard. = I go to bed late.
+préparer | prepare | verb | prépare, prépares, préparons, préparez, préparent, préparer, préparé | Je *prépare* le dîner. = I'm making dinner.
+cuisiner | cook | verb | cuisine, cuisines, cuisinons, cuisinez, cuisinent, cuisiner, cuisiné | Mon père *cuisine* bien. = My father cooks well.
+nettoyer | clean | verb | nettoie, nettoies, nettoyons, nettoyez, nettoient, nettoyer, nettoyé | Je *nettoie* la cuisine. = I'm cleaning the kitchen.
+midi | midday, noon | noun · un | midi | On mange à *midi*. = We eat at noon.
+minuit | midnight | noun · un | minuit | Il est *minuit*. = It's midnight.
+demi | half | adjective | demi, demie | Il est huit heures et *demie*. = It's half past eight.
+quart | quarter | noun · un | quart | Il est dix heures et *quart*. = It's quarter past ten.
+
+@unit Les sentiments
+sentiment | feeling | noun · un | sentiment | C'est un beau *sentiment*. = It's a beautiful feeling.
+amour | love | noun · un | amour | C'est l'*amour* ! = It's love!
+vie | life | noun · une | vie | C'est la *vie* ! = That's life! ; La *vie* est belle. = Life is beautiful.
+rire | laugh | verb | ris, rit, rions, riez, rient, rire, ri | Pourquoi tu *ris* ? = Why are you laughing?
+pleurer | cry | verb | pleure, pleures, pleurons, pleurez, pleurent, pleurer, pleuré | Ne *pleure* pas. = Don't cry. ; L'enfant *pleure*. = The child is crying.
+inquiet | worried | adjective | inquiet, inquiète | Je suis *inquiet*. = I'm worried.
+surpris | surprised | adjective | surpris, surprise | Elle est très *surprise*. = She's very surprised.
+désolé | sorry | adjective | désolé, désolée | Je suis *désolé*. = I'm sorry.
+fâché | angry | adjective | fâché, fâchée | Il est *fâché*. = He's angry.
+nerveux | nervous | adjective | nerveux, nerveuse | Je suis un peu *nerveux*. = I'm a bit nervous.
+ennuyer | bore; bother | verb | ennuie, ennuies, ennuyer | Je m'*ennuie*. = I'm bored.
+espérer | hope | verb | espère, espères, espérons, espérez, espèrent, espérer, espéré | J'*espère* ! = I hope so! ; J'*espère* que tu vas bien. = I hope you're well.
+rêver | dream | verb | rêve, rêves, rêvons, rêvez, rêvent, rêver, rêvé | Je *rêve* de Paris. = I dream of Paris.
+rêve | dream | noun · un | rêve, rêves | C'est mon *rêve*. = It's my dream.
+
+@unit Le voyage
+voyage | trip, journey | noun · un | voyage, voyages | Bon *voyage* ! = Have a good trip! ; C'est un long *voyage*. = It's a long journey.
+voyager | travel | verb | voyage, voyages, voyageons, voyagez, voyagent, voyager, voyagé | J'aime *voyager*. = I love travelling.
+vacances | holidays | noun · des | vacances | Bonnes *vacances* ! = Have a good holiday! ; Je suis en *vacances*. = I'm on holiday.
+valise | suitcase | noun · une | valise, valises | Ma *valise* est prête. = My suitcase is ready.
+avion | plane | noun · un | avion | Je prends l'*avion* demain. = I'm flying tomorrow.
+aéroport | airport | noun · un | aéroport | Je suis à l'*aéroport*. = I'm at the airport.
+passeport | passport | noun · un | passeport | Où est mon *passeport* ? = Where's my passport?
+pays | country | noun · un | pays | C'est un beau *pays*. = It's a beautiful country.
+étranger | foreign; abroad | adjective | étranger, étrangère | Il habite à l'*étranger*. = He lives abroad.
+visiter | visit (a place) | verb | visite, visites, visitons, visitez, visitent, visiter, visité | On *visite* Paris demain. = We're visiting Paris tomorrow.
+touriste | tourist | noun · un | touriste, touristes | Il y a beaucoup de *touristes*. = There are lots of tourists.
+carte | map; card | noun · une | carte, cartes | Tu as une *carte* de la ville ? = Do you have a map of the city? ; Je paie par *carte*. = I'm paying by card.
+plage | beach | noun · une | plage | On va à la *plage* ? = Shall we go to the beach?
+montagne | mountain | noun · une | montagne, montagnes | J'aime la *montagne*. = I love the mountains.
+lac | lake | noun · un | lac | Le *lac* est très beau. = The lake is very beautiful.
+île | island | noun · une | île | C'est une petite *île*. = It's a small island.
+vue | view | noun · une | vue | Quelle belle *vue* ! = What a beautiful view!
+
+@unit La nature
+nature | nature | noun · une | nature | J'aime la *nature*. = I love nature.
+animal | animal | noun · un | animal, animaux | Tu aimes les *animaux* ? = Do you like animals?
+cheval | horse | noun · un | cheval, chevaux | Le *cheval* est très grand. = The horse is very big.
+vache | cow | noun · une | vache, vaches | Il y a des *vaches* ici. = There are cows here.
+poule | hen | noun · une | poule, poules | La *poule* est blanche. = The hen is white.
+lapin | rabbit | noun · un | lapin | J'ai un petit *lapin*. = I have a little rabbit.
+souris | mouse | noun · une | souris | Le chat voit une *souris*. = The cat sees a mouse.
+herbe | grass | noun · une | herbe | L'*herbe* est verte. = The grass is green.
+feuille | leaf; sheet | noun · une | feuille, feuilles | Les *feuilles* tombent. = The leaves are falling.
+terre | earth, ground | noun · une | terre | Le livre est par *terre*. = The book is on the floor.
+pierre | stone | noun · une | pierre | C'est une maison en *pierre*. = It's a stone house.
+étoile | star | noun · une | étoile, étoiles | Regarde les *étoiles* ! = Look at the stars!
+lune | moon | noun · une | lune | La *lune* est belle ce soir. = The moon is beautiful tonight.
+vent | wind | noun · un | vent | Il y a du *vent*. = It's windy.
+nuage | cloud | noun · un | nuage, nuages | Il y a des *nuages*. = It's cloudy.
+orage | storm | noun · un | orage | Il y a un *orage*. = There's a storm.
+degré | degree | noun · un | degré, degrés | Il fait vingt *degrés*. = It's twenty degrees.
+
+@unit La maison
+salon | living room | noun · un | salon | Les enfants sont dans le *salon*. = The children are in the living room.
+salle | room (salle de bain = bathroom) | noun · une | salle | La *salle* de ^bain{bath} est en haut. = The bathroom is upstairs.
+toilettes | toilet | noun · des | toilettes | Où sont les *toilettes* ? = Where's the toilet?
+jardin | garden | noun · un | jardin | Il y a des fleurs dans le *jardin*. = There are flowers in the garden.
+escalier | stairs | noun · un | escalier | Prends l'*escalier*. = Take the stairs.
+étage | floor (storey) | noun · un | étage | J'habite au premier *étage*. = I live on the first floor.
+mur | wall | noun · un | mur, murs | Les *murs* sont blancs. = The walls are white.
+lumière | light | noun · une | lumière | Il n'y a pas de *lumière*. = There's no light.
+lampe | lamp | noun · une | lampe | La *lampe* est sur la table. = The lamp is on the table.
+canapé | sofa | noun · un | canapé | Il dort sur le *canapé*. = He's sleeping on the sofa.
+frigo | fridge | noun · un | frigo | Le lait est dans le *frigo*. = The milk is in the fridge.
+four | oven | noun · un | four | Le gâteau est dans le *four*. = The cake is in the oven.
+tasse | cup | noun · une | tasse | Une *tasse* de thé ? = A cup of tea?
+verre | glass | noun · un | verre | Un *verre* d'eau, s'il te plaît. = A glass of water, please.
+assiette | plate | noun · une | assiette, assiettes | Mets les *assiettes* sur la table. = Put the plates on the table.
+couteau | knife | noun · un | couteau | Je n'ai pas de *couteau*. = I don't have a knife.
+fourchette | fork | noun · une | fourchette | Une *fourchette*, s'il vous plaît. = A fork, please.
+cuillère | spoon | noun · une | cuillère | Il me faut une *cuillère*. = I need a spoon.
+bouteille | bottle | noun · une | bouteille | Une *bouteille* de vin rouge. = A bottle of red wine.
+
+@unit La famille
+parent | parent | noun · un | parent, parents | Mes *parents* habitent à Lyon. = My parents live in Lyon.
+grand-mère | grandmother | noun · une | grand-mère | Je vais chez ma *grand-mère*. = I'm going to my grandmother's.
+grand-père | grandfather | noun · un | grand-père | Mon *grand-père* est très vieux. = My grandfather is very old.
+oncle | uncle | noun · un | oncle | Mon *oncle* habite à Marseille. = My uncle lives in Marseille.
+tante | aunt | noun · une | tante | C'est ma *tante*. = She's my aunt.
+cousin | cousin | noun · un | cousin, cousine, cousins | Mon *cousin* a dix ans. = My cousin is ten.
+mari | husband | noun · un | mari | C'est mon *mari*, Thomas. = This is my husband, Thomas.
+bébé | baby | noun · un | bébé | Le *bébé* dort. = The baby is sleeping.
+âge | age | noun · un | âge | Tu as quel *âge* ? = How old are you?
+nom | name | noun · un | nom | Quel est ton *nom* ? = What's your name?
+naître | be born | verb | né, née, naître | Je suis *né* à Paris. = I was born in Paris. ; Elle est *née* en mai. = She was born in May.
+vivre | live | verb | vis, vit, vivons, vivez, vivent, vivre, vécu | Il *vit* seul. = He lives alone. ; On ne *vit* qu'une fois. = You only live once.
+mourir | die | verb | meurt, mourir, mort, morte | Son chat est *mort*. = Her cat died.
+marier | marry | verb | marie, marier, marié, mariée, mariés | Ils sont *mariés*. = They're married.
+
+@unit Les fêtes
+fête | party; celebration | noun · une | fête, fêtes | Tu viens à la *fête* ? = Are you coming to the party?
+anniversaire | birthday | noun · un | anniversaire | Bon *anniversaire* ! = Happy birthday!
+cadeau | present | noun · un | cadeau, cadeaux | C'est un *cadeau* pour toi. = It's a present for you.
+Noël | Christmas | noun · un | Noël | Bon *Noël* ! = Merry Christmas! ; On passe *Noël* chez mes parents. = We're spending Christmas at my parents'.
+inviter | invite | verb | invite, invites, invitons, invitez, invitent, inviter, invité | Je t'*invite* au restaurant. = I'm taking you to a restaurant.
+invité | guest | noun · un | invité, invitée, invités | Les *invités* arrivent. = The guests are arriving.
+fêter | celebrate | verb | fête, fêtons, fêter, fêté | On va *fêter* ça ! = Let's celebrate!
+souhaiter | wish | verb | souhaite, souhaitons, souhaiter, souhaité | Je te *souhaite* un bon anniversaire. = I wish you a happy birthday.
+
+@unit Le téléphone
+téléphoner | phone | verb | téléphone, téléphones, téléphonons, téléphonez, téléphonent, téléphoner, téléphoné | Je te *téléphone* ce soir. = I'll phone you tonight.
+numéro | number | noun · un | numéro | Quel est ton *numéro* ? = What's your number?
+écran | screen | noun · un | écran | L'*écran* est trop petit. = The screen is too small.
+internet | internet | noun · un | internet | Il n'y a pas d'*internet* ici. = There's no internet here.
+portable | mobile phone; laptop | noun · un | portable | Où est mon *portable* ? = Where's my phone?
+rappeler | call back; remind | verb | rappelle, rappelles, rappeler, rappelé | Je te *rappelle* demain. = I'll call you back tomorrow.
+recevoir | receive | verb | reçois, reçoit, recevons, recevez, reçoivent, recevoir, reçu | J'ai *reçu* ton message. = I got your message.
+
+@unit Encore des verbes
+devenir | become | verb | deviens, devient, devenons, devenez, deviennent, devenir, devenu, devenue | Il veut *devenir* médecin. = He wants to become a doctor.
+sembler | seem | verb | semble, sembles, semblent, sembler, semblé | Tu *sembles* fatigué. = You seem tired.
+tenir | hold | verb | tiens, tient, tenons, tenez, tiennent, tenir, tenu | *Tiens*, c'est pour toi. = Here, this is for you. ; Il *tient* la main de sa fille. = He's holding his daughter's hand.
+choisir | choose | verb | choisis, choisit, choisissons, choisissez, choisissent, choisir, choisi | *Choisis* une carte. = Choose a card.
+changer | change | verb | change, changes, changeons, changez, changent, changer, changé | Tu as *changé* ! = You've changed!
+continuer | continue | verb | continue, continues, continuons, continuez, continuent, continuer, continué | *Continue* ! = Keep going!
+arrêter | stop | verb | arrête, arrêtes, arrêtons, arrêtez, arrêtent, arrêter, arrêté | *Arrête* ! = Stop it! ; Le bus s'*arrête* ici. = The bus stops here.
+utiliser | use | verb | utilise, utilises, utilisons, utilisez, utilisent, utiliser, utilisé | Je peux *utiliser* ton téléphone ? = Can I use your phone?
+rencontrer | meet | verb | rencontre, rencontres, rencontrons, rencontrez, rencontrent, rencontrer, rencontré | J'ai *rencontré* Paul hier. = I met Paul yesterday.
+montrer | show | verb | montre, montres, montrons, montrez, montrent, montrer, montré | Je te *montre* ma maison. = I'll show you my house.
+raconter | tell (a story) | verb | raconte, racontes, racontons, racontez, racontent, raconter, raconté | *Raconte* ! = Tell me!
+histoire | story; history | noun · une | histoire, histoires | C'est une belle *histoire*. = It's a beautiful story.
+compter | count | verb | compte, comptes, comptons, comptez, comptent, compter, compté | Je *compte* jusqu'à dix. = I count to ten.
+vendre | sell | verb | vends, vend, vendons, vendez, vendent, vendre, vendu | Il *vend* sa voiture. = He's selling his car.
+perdre | lose | verb | perds, perd, perdons, perdez, perdent, perdre, perdu | J'ai *perdu* mes clés. = I've lost my keys.
+rendre | give back | verb | rends, rend, rendons, rendez, rendent, rendre, rendu | Je te *rends* ton livre. = I'm giving you your book back.
+conduire | drive | verb | conduis, conduit, conduisons, conduisez, conduisent, conduire, conduit | Tu sais *conduire* ? = Can you drive?
+réfléchir | think (it over) | verb | réfléchis, réfléchit, réfléchissons, réfléchissez, réfléchissent, réfléchir, réfléchi | Je vais *réfléchir*. = I'll think about it.
+
+@unit Au restaurant
+serveur | waiter | noun · un | serveur, serveuse | Le *serveur* arrive. = The waiter is coming.
+menu | menu | noun · un | menu | Le *menu*, s'il vous plaît. = The menu, please.
+commander | order | verb | commande, commandes, commandons, commandez, commandent, commander, commandé | Vous voulez *commander* ? = Would you like to order?
+plat | dish | noun · un | plat, plats | C'est un *plat* français. = It's a French dish.
+boisson | drink | noun · une | boisson, boissons | Et comme *boisson* ? = And to drink?
+salade | salad | noun · une | salade | Je voudrais une *salade*. = I'd like a salad.
+poulet | chicken | noun · un | poulet | Je prends le *poulet*. = I'll have the chicken.
+frites | chips, fries | noun · des | frites | Du poulet avec des *frites*. = Chicken with chips.
+sandwich | sandwich | noun · un | sandwich | Je mange un *sandwich* à midi. = I eat a sandwich at noon.
+pizza | pizza | noun · une | pizza | On commande une *pizza* ? = Shall we order a pizza?
+dessert | dessert | noun · un | dessert | Et pour le *dessert* ? = And for dessert?
+glace | ice cream; ice | noun · une | glace, glaces | Une *glace* au chocolat ! = A chocolate ice cream!
+addition | bill | noun · une | addition | L'*addition*, s'il vous plaît. = The bill, please.
+réserver | book, reserve | verb | réserve, réserves, réservons, réservez, réservent, réserver, réservé | J'ai *réservé* une table. = I've booked a table.
+délicieux | delicious | adjective | délicieux, délicieuse | C'est *délicieux* ! = It's delicious!
+
+@unit Les grands nombres
+onze | eleven | number | onze | Il a *onze* ans. = He's eleven.
+douze | twelve | number | douze | Il est *douze* heures. = It's twelve o'clock.
+treize | thirteen | number | treize | J'ai *treize* euros. = I have thirteen euros.
+quatorze | fourteen | number | quatorze | Elle a *quatorze* ans. = She's fourteen.
+quinze | fifteen | number | quinze | Dans *quinze* minutes. = In fifteen minutes.
+seize | sixteen | number | seize | Il a *seize* ans. = He's sixteen.
+trente | thirty | number | trente | J'ai *trente* ans. = I'm thirty.
+quarante | forty | number | quarante | Ça fait *quarante* euros. = That's forty euros.
+cinquante | fifty | number | cinquante | Mon père a *cinquante* ans. = My father is fifty.
+soixante | sixty | number | soixante | Il y a *soixante* minutes dans une heure. = There are sixty minutes in an hour.
+mille | thousand | number | mille | Ça coûte *mille* euros. = It costs a thousand euros.
+million | million | number | million, millions | Il a un *million* d'euros ! = He has a million euros!
+moitié | half | noun · une | moitié | Je mange la *moitié*. = I'm eating half.
+
+@unit Petits mots utiles
+presque | almost | adverb | presque | J'ai *presque* fini. = I've almost finished.
+abord | first (d'abord) | adverb | abord | D'*abord*, on mange. = First, we eat.
+environ | about, roughly | adverb | environ | Il y a *environ* dix minutes. = About ten minutes ago.
+surtout | above all, especially | adverb | surtout | J'aime *surtout* le chocolat. = I especially like chocolate.
+sinon | otherwise | adverb | sinon | Viens vite, *sinon* on part sans toi. = Come quickly, otherwise we'll leave without you.
+car | because, for | word | car | Je reste ici, *car* il pleut. = I'm staying here, because it's raining.
+pourtant | yet, however | adverb | pourtant | C'est *pourtant* simple ! = Yet it's simple!
+contre | against | word | contre | Je suis *contre*. = I'm against it.
+moment | moment | noun · un | moment | Un *moment*, s'il vous plaît. = One moment, please. ; En ce *moment*, je travaille beaucoup. = At the moment I'm working a lot.
+début | beginning | noun · un | début | Au *début*, c'est difficile. = At the beginning it's hard.
+fin | end | noun · une | fin | C'est la *fin* du film. = It's the end of the film.
+avenir | future | noun · un | avenir | Je pense à l'*avenir*. = I'm thinking about the future.
+attention | attention, careful | noun · une | attention | *Attention* ! = Careful! ; Fais *attention*. = Be careful.
+
+@unit Le caractère
+intelligent | intelligent, clever | adjective | intelligent, intelligente | Elle est très *intelligente*. = She's very clever.
+sympa | nice, friendly | adjective | sympa | Il est *sympa*, ton ami. = Your friend is nice.
+méchant | nasty, mean | adjective | méchant, méchante | Le chien n'est pas *méchant*. = The dog isn't nasty.
+sérieux | serious | adjective | sérieux, sérieuse | Tu es *sérieux* ? = Are you serious?
+timide | shy | adjective | timide | Mon fils est *timide*. = My son is shy.
+poli | polite | adjective | poli, polie | Il est très *poli*. = He's very polite.
+curieux | curious | adjective | curieux, curieuse | Les enfants sont *curieux*. = Children are curious.
+paresseux | lazy | adjective | paresseux, paresseuse | Mon chat est *paresseux*. = My cat is lazy.
+génial | great, brilliant | adjective | génial, géniale | C'est *génial* ! = That's brilliant!
+super | great | adjective | super | *Super* ! = Great!
+parfait | perfect | adjective | parfait, parfaite | C'est *parfait*. = It's perfect.
+célèbre | famous | adjective | célèbre | Paris est une ville *célèbre*. = Paris is a famous city.
+ancien | old, former | adjective | ancien, ancienne | C'est une *ancienne* maison. = It's an old house.
+moderne | modern | adjective | moderne | C'est une ville *moderne*. = It's a modern city.
+
+@unit Les métiers
+vendeur | shop assistant | noun · un | vendeur, vendeuse | La *vendeuse* est gentille. = The shop assistant is kind.
+acteur | actor | noun · un | acteur, actrice | C'est un *acteur* célèbre. = He's a famous actor.
+chanteur | singer | noun · un | chanteur, chanteuse | Elle est *chanteuse*. = She's a singer.
+policier | police officer | noun · un | policier, policière | Mon frère est *policier*. = My brother is a police officer.
+avocat | lawyer; avocado | noun · un | avocat, avocate | Ma sœur est *avocate*. = My sister is a lawyer.
+ingénieur | engineer | noun · un | ingénieur | Il est *ingénieur*. = He's an engineer.
+infirmier | nurse | noun · un | infirmier, infirmière | Elle est *infirmière* à l'hôpital. = She's a nurse at the hospital.
+cuisinier | cook | noun · un | cuisinier, cuisinière | Mon père est un bon *cuisinier*. = My father is a good cook.
+boulanger | baker | noun · un | boulanger, boulangère | Le *boulanger* commence à quatre heures. = The baker starts at four.
+artiste | artist | noun · un | artiste | Elle est *artiste*. = She's an artist.
+journaliste | journalist | noun · un | journaliste | Il veut devenir *journaliste*. = He wants to become a journalist.
+
+@unit Les pays
+Europe | Europe | noun · une | Europe | La France est en *Europe*. = France is in Europe.
+Allemagne | Germany | noun · une | Allemagne | Il habite en *Allemagne*. = He lives in Germany.
+Espagne | Spain | noun · une | Espagne | On va en *Espagne* cet été. = We're going to Spain this summer.
+Italie | Italy | noun · une | Italie | J'aime beaucoup l'*Italie*. = I really like Italy.
+Suisse | Switzerland | noun · une | Suisse | J'habite en *Suisse*. = I live in Switzerland.
+Angleterre | England | noun · une | Angleterre | Il vient d'*Angleterre*. = He comes from England.
+allemand | German | adjective | allemand, allemande | Elle parle *allemand*. = She speaks German.
+espagnol | Spanish | adjective | espagnol, espagnole | Je parle un peu *espagnol*. = I speak a little Spanish.
+italien | Italian | adjective | italien, italienne | J'aime la cuisine *italienne*. = I love Italian food.
+suisse | Swiss | adjective | suisse, suisses | Le chocolat *suisse* est très bon. = Swiss chocolate is very good.
+
+@unit Au secours !
+secours | help (au secours = help!) | noun · un | secours | Au *secours* ! = Help!
+urgence | emergency | noun · une | urgence, urgences | C'est une *urgence* ! = It's an emergency!
+accident | accident | noun · un | accident | Il y a eu un *accident*. = There's been an accident.
+police | police | noun · une | police | Appelez la *police* ! = Call the police!
+danger | danger | noun · un | danger | Il n'y a pas de *danger*. = There's no danger.
+voleur | thief | noun · un | voleur | Au *voleur* ! = Stop, thief!
+blesser | injure | verb | blessé, blessée, blesser | Il est *blessé*. = He's injured.
+ambulance | ambulance | noun · une | ambulance | Appelez une *ambulance* ! = Call an ambulance!
+pompier | firefighter | noun · un | pompier, pompiers | Les *pompiers* arrivent. = The firefighters are coming.
+feu | fire; traffic light | noun · un | feu | Au *feu* ! = Fire! ; Le *feu* est rouge. = The light is red.
+
+@unit Avoir raison
+avis | opinion | noun · un | avis | À mon *avis*, c'est une bonne idée. = In my opinion, it's a good idea.
+raison | reason; right (avoir raison) | noun · une | raison | Tu as *raison*. = You're right.
+tort | wrong (avoir tort) | noun · un | tort | Il a *tort*. = He's wrong.
+vérité | truth | noun · une | vérité | C'est la *vérité*. = It's the truth.
+mentir | lie | verb | mens, ment, mentons, mentez, mentent, mentir, menti | Tu *mens* ! = You're lying!
+permettre | allow | verb | permets, permet, permettons, permettez, permettent, permettre, permis | Vous *permettez* ? = May I?
+interdit | forbidden | adjective | interdit, interdite | C'est *interdit*. = It's not allowed.
+réussir | succeed, pass | verb | réussis, réussit, réussissons, réussissez, réussissent, réussir, réussi | J'ai *réussi* mon examen ! = I passed my exam!
+
+@unit Lent et rapide
+lent | slow | adjective | lent, lente | Le bus est *lent*. = The bus is slow.
+rapide | fast | adjective | rapide | Le train est *rapide*. = The train is fast.
+doux | soft, mild, gentle | adjective | doux, douce | Il fait *doux* aujourd'hui. = It's mild today.
+dur | hard | adjective | dur, dure | C'est *dur* ! = It's hard!
+lourd | heavy | adjective | lourd, lourde | Ma valise est *lourde*. = My suitcase is heavy.
+léger | light | adjective | léger, légère | Ce sac est *léger*. = This bag is light.
+frais | fresh; cool | adjective | frais, fraîche | Le pain est *frais*. = The bread is fresh.
+sec | dry | adjective | sec, sèche | Il fait très *sec*. = It's very dry.
+bruit | noise | noun · un | bruit | Il y a trop de *bruit*. = There's too much noise.
+silence | silence | noun · un | silence | *Silence*, s'il vous plaît. = Quiet, please.
+goût | taste | noun · un | goût | Ça a un bon *goût*. = It tastes good.
+clair | light, clear | adjective | clair, claire | La chambre est *claire*. = The bedroom is bright. ; C'est *clair* ? = Is that clear?
+partout | everywhere | adverb | partout | Il y a des fleurs *partout*. = There are flowers everywhere.
+ailleurs | elsewhere | adverb | ailleurs | On va manger *ailleurs*. = Let's eat somewhere else.
+dehors | outside | adverb | dehors | Les enfants jouent *dehors*. = The children are playing outside.
+autour | around | adverb | autour | Il y a des arbres *autour* de la maison. = There are trees around the house.
+
+@unit En route
+taxi | taxi | noun · un | taxi | On prend un *taxi* ? = Shall we take a taxi?
+route | road | noun · une | route | La *route* est longue. = The road is long.
+station | station, stop | noun · une | station | Je descends à la prochaine *station*. = I'm getting off at the next stop.
+ticket | ticket | noun · un | ticket | Un *ticket* de métro, s'il vous plaît. = A metro ticket, please.
+retard | delay (en retard = late) | noun · un | retard | Le train a du *retard*. = The train is late. ; Je suis en *retard* ! = I'm late!
+quai | platform | noun · un | quai | Le train part du *quai* deux. = The train leaves from platform two.
+moto | motorbike | noun · une | moto | Il a une *moto* rouge. = He has a red motorbike.
+camion | lorry, truck | noun · un | camion | Il y a un *camion* devant la maison. = There's a lorry in front of the house.
+parking | car park | noun · un | parking | Le *parking* est plein. = The car park is full.
+essence | petrol | noun · une | essence | Il n'y a plus d'*essence*. = There's no more petrol.
+dépêcher | hurry (se dépêcher) | verb | dépêche, dépêches, dépêchez, dépêcher | Je me *dépêche* ! = I'm hurrying! ; Il faut se *dépêcher*. = We have to hurry.
+
+@unit Les fruits
+orange | orange | noun · une | orange, oranges | Je mange une *orange*. = I'm eating an orange.
+jus | juice | noun · un | jus | Un *jus* d'orange, s'il vous plaît. = An orange juice, please.
+banane | banana | noun · une | banane, bananes | J'achète des *bananes*. = I'm buying bananas.
+fraise | strawberry | noun · une | fraise, fraises | Une glace à la *fraise*. = A strawberry ice cream.
+citron | lemon | noun · un | citron | Un thé au *citron*. = A lemon tea.
+carotte | carrot | noun · une | carotte, carottes | Le lapin mange une *carotte*. = The rabbit is eating a carrot.
+oignon | onion | noun · un | oignon, oignons | Une soupe à l'*oignon*. = An onion soup.
+huile | oil | noun · une | huile | Un peu d'*huile*. = A bit of oil.
+poivre | pepper | noun · un | poivre | Du sel et du *poivre*. = Salt and pepper.
+confiture | jam | noun · une | confiture | Du pain avec de la *confiture*. = Bread with jam.
+yaourt | yoghurt | noun · un | yaourt | Je mange un *yaourt*. = I'm eating a yoghurt.
+jambon | ham | noun · un | jambon | Un sandwich au *jambon*. = A ham sandwich.
+repas | meal | noun · un | repas | Bon *repas* ! = Enjoy your meal!
+couper | cut | verb | coupe, coupes, coupons, coupez, coupent, couper, coupé | Je *coupe* le pain. = I'm cutting the bread.
+cuire | cook (food) | verb | cuit, cuire, cuite | Le poulet est *cuit*. = The chicken is cooked.
+
+@unit Prendre et donner
+apporter | bring | verb | apporte, apportes, apportons, apportez, apportent, apporter, apporté | J'*apporte* le dessert. = I'm bringing dessert.
+garder | keep | verb | garde, gardes, gardons, gardez, gardent, garder, gardé | Je *garde* ce livre. = I'm keeping this book.
+cacher | hide | verb | cache, caches, cachons, cachez, cachent, cacher, caché | Où est-ce que tu *caches* le chocolat ? = Where do you hide the chocolate?
+pousser | push; grow | verb | pousse, pousses, poussez, pousser, poussé | *Poussez* la porte. = Push the door.
+tirer | pull | verb | tire, tires, tirez, tirer, tiré | *Tirez* la porte. = Pull the door.
+jeter | throw | verb | jette, jettes, jetons, jetez, jettent, jeter, jeté | Ne *jette* pas ça ! = Don't throw that away!
+casser | break | verb | casse, casses, cassons, cassez, cassent, casser, cassé, cassée | J'ai *cassé* un verre. = I broke a glass.
+réparer | repair | verb | répare, répares, réparons, réparez, réparent, réparer, réparé | Tu peux *réparer* mon vélo ? = Can you fix my bike?
+partager | share | verb | partage, partages, partageons, partagez, partagent, partager, partagé | On *partage* la pizza ? = Shall we share the pizza?
+prêter | lend | verb | prête, prêtes, prêtons, prêtez, prêtent, prêter, prêté | Tu me *prêtes* ton stylo ? = Can you lend me your pen?
+décider | decide | verb | décide, décides, décidons, décidez, décident, décider, décidé | C'est toi qui *décides*. = It's up to you.
+accepter | accept | verb | accepte, acceptes, acceptons, acceptez, acceptent, accepter, accepté | J'*accepte* ! = I accept!
+refuser | refuse | verb | refuse, refuses, refusons, refusez, refusent, refuser, refusé | Il *refuse* de manger. = He refuses to eat.
+promettre | promise | verb | promets, promet, promettons, promettez, promettent, promettre, promis | Je te le *promets*. = I promise you.
+dessiner | draw | verb | dessine, dessines, dessinons, dessinez, dessinent, dessiner, dessiné | L'enfant *dessine* une maison. = The child is drawing a house.
+déménager | move house | verb | déménage, déménages, déménageons, déménagez, déménagent, déménager, déménagé | On *déménage* en juin. = We're moving in June.
+crier | shout | verb | crie, cries, crions, criez, crient, crier, crié | Ne *crie* pas ! = Don't shout!
+
+@unit Le sport
+équipe | team | noun · une | équipe, équipes | Mon *équipe* a gagné ! = My team won!
+match | match | noun · un | match | On regarde le *match* ce soir ? = Shall we watch the match tonight?
+joueur | player | noun · un | joueur, joueuse, joueurs | C'est un bon *joueur*. = He's a good player.
+ballon | ball | noun · un | ballon | Les enfants jouent au *ballon*. = The children are playing ball.
+piscine | swimming pool | noun · une | piscine | Je vais à la *piscine*. = I'm going to the pool.
+promener | walk (se promener) | verb | promène, promènes, promenons, promenez, promènent, promener, promené | Je *promène* le chien. = I'm walking the dog.
+promenade | walk | noun · une | promenade | On fait une *promenade* ? = Shall we go for a walk?
+course | race; errand | noun · une | course | Il a gagné la *course*. = He won the race.
+
+@unit Les amis
+copain | friend, boyfriend | noun · un | copain, copine, copains | C'est mon *copain*. = He's my boyfriend. ; Je sors avec des *copains*. = I'm going out with friends.
+couple | couple | noun · un | couple | C'est un beau *couple*. = They're a lovely couple.
+rendez-vous | appointment, date | noun · un | rendez-vous | J'ai un *rendez-vous* chez le médecin. = I have a doctor's appointment.
+embrasser | kiss, hug | verb | embrasse, embrasses, embrassons, embrassez, embrassent, embrasser, embrassé | Je t'*embrasse* ! = Love! (end of a letter)
+adorer | love, adore | verb | adore, adores, adorons, adorez, adorent, adorer, adoré | J'*adore* le chocolat ! = I love chocolate!
+détester | hate | verb | déteste, détestes, détestons, détestez, détestent, détester, détesté | Je *déteste* la pluie. = I hate rain.
+manquer | miss | verb | manque, manques, manquer, manqué | Tu me *manques*. = I miss you.
+pardon | sorry, excuse me | word | pardon | *Pardon* ! = Sorry! ; *Pardon*, où est la gare ? = Excuse me, where's the station?
+remercier | thank | verb | remercie, remercions, remercier, remercié | Je vous *remercie*. = Thank you.
+bravo | well done | word | bravo | *Bravo* ! = Well done!
+chance | luck; chance | noun · une | chance | Bonne *chance* ! = Good luck! ; Tu as de la *chance*. = You're lucky.
+dommage | pity | noun · un | dommage | C'est *dommage*. = That's a pity.
+heureusement | luckily | adverb | heureusement | *Heureusement*, il fait beau. = Luckily, the weather is nice.
+malheureusement | unfortunately | adverb | malheureusement | *Malheureusement*, je ne peux pas venir. = Unfortunately I can't come.
+
+@unit Le temps qui passe
+journée | day | noun · une | journée | Bonne *journée* ! = Have a nice day!
+soirée | evening; party | noun · une | soirée | Bonne *soirée* ! = Have a nice evening!
+seconde | second | noun · une | seconde | Une *seconde*, s'il te plaît. = One second, please.
+date | date | noun · une | date | Quelle est la *date* aujourd'hui ? = What's the date today?
+futur | future | noun · un | futur | On parle du *futur*. = We're talking about the future.
+époque | time, era | noun · une | époque | À cette *époque*, j'habitais à Lyon. = At that time I lived in Lyon.
+quotidien | daily, everyday | adjective | quotidien, quotidienne | C'est la vie *quotidienne*. = It's everyday life.
+exemple | example | noun · un | exemple | Par *exemple* ? = For example?
+façon | way | noun · une | façon | De toute *façon*, je viens. = Anyway, I'm coming.
+partie | part; game | noun · une | partie | Une *partie* de la maison est vieille. = Part of the house is old.
+milieu | middle | noun · un | milieu | Au *milieu* de la nuit. = In the middle of the night.
+bout | end, bit | noun · un | bout | Au *bout* de la rue. = At the end of the street.
+bas | low; bottom | adjective | bas, basse | Parle plus *bas*. = Speak more quietly. ; En *bas*. = Downstairs.
+
+@unit L'argent
+monnaie | change, currency | noun · une | monnaie | Vous avez de la *monnaie* ? = Do you have change?
+pièce | coin; room; play | noun · une | pièce, pièces | L'appartement a trois *pièces*. = The flat has three rooms.
+caisse | till, checkout | noun · une | caisse | Payez à la *caisse*. = Pay at the till.
+gratuit | free (no cost) | adjective | gratuit, gratuite | C'est *gratuit* ! = It's free!
+salaire | salary | noun · un | salaire | Il a un bon *salaire*. = He has a good salary.
+loyer | rent | noun · un | loyer | Le *loyer* est trop cher. = The rent is too expensive.
+louer | rent | verb | loue, loues, louons, louez, louent, louer, loué | On *loue* une voiture. = We're renting a car.
+facture | bill, invoice | noun · une | facture | Je paie la *facture*. = I'm paying the bill.
+soldes | sales | noun · des | soldes | C'est les *soldes* ! = The sales are on!
+emploi | job, employment | noun · un | emploi | Je cherche un *emploi*. = I'm looking for a job.
+
+@unit Les objets
+objet | object | noun · un | objet, objets | C'est un vieil *objet*. = It's an old object.
+boîte | box | noun · une | boîte | Il y a des gâteaux dans la *boîte*. = There are biscuits in the box.
+papier | paper | noun · un | papier | Tu as du *papier* ? = Do you have any paper?
+cahier | notebook | noun · un | cahier | J'écris dans mon *cahier*. = I'm writing in my notebook.
+journal | newspaper; diary | noun · un | journal | Mon père lit le *journal*. = My father is reading the newspaper.
+image | picture | noun · une | image | Regarde cette *image*. = Look at this picture.
+miroir | mirror | noun · un | miroir | Il se regarde dans le *miroir*. = He's looking at himself in the mirror.
+savon | soap | noun · un | savon | Je me lave les mains avec du *savon*. = I wash my hands with soap.
+serviette | towel; napkin | noun · une | serviette | Où est ma *serviette* ? = Where's my towel?
+parapluie | umbrella | noun · un | parapluie | Prends ton *parapluie*, il pleut. = Take your umbrella, it's raining.
+poche | pocket | noun · une | poche | Mes clés sont dans ma *poche*. = My keys are in my pocket.
+portefeuille | wallet | noun · un | portefeuille | J'ai perdu mon *portefeuille*. = I've lost my wallet.
+plante | plant | noun · une | plante, plantes | Il y a des *plantes* dans la cuisine. = There are plants in the kitchen.
+télé | TV | noun · une | télé | On regarde la *télé*. = We're watching TV.
+radio | radio | noun · une | radio | J'écoute la *radio*. = I'm listening to the radio.
+machine | machine | noun · une | machine | La *machine* à laver est cassée. = The washing machine is broken.
+poubelle | bin | noun · une | poubelle | Jette ça à la *poubelle*. = Throw that in the bin.
+chauffage | heating | noun · un | chauffage | Le *chauffage* ne marche pas. = The heating isn't working.
+
+@unit Les animaux
+insecte | insect | noun · un | insecte, insectes | Il y a un *insecte* dans ma soupe ! = There's an insect in my soup!
+abeille | bee | noun · une | abeille, abeilles | Les *abeilles* aiment les fleurs. = Bees love flowers.
+papillon | butterfly | noun · un | papillon | Regarde le *papillon* ! = Look at the butterfly!
+serpent | snake | noun · un | serpent, serpents | J'ai peur des *serpents*. = I'm afraid of snakes.
+ours | bear | noun · un | ours | Il y a des *ours* dans la forêt. = There are bears in the forest.
+loup | wolf | noun · un | loup | Le *loup* a faim. = The wolf is hungry.
+lion | lion | noun · un | lion | Le *lion* dort. = The lion is sleeping.
+singe | monkey | noun · un | singe, singes | Les *singes* aiment les bananes. = Monkeys love bananas.
+éléphant | elephant | noun · un | éléphant | L'*éléphant* est très grand. = The elephant is very big.
+canard | duck | noun · un | canard, canards | Il y a des *canards* sur le lac. = There are ducks on the lake.
+mouton | sheep | noun · un | mouton, moutons | Les *moutons* mangent l'herbe. = The sheep are eating the grass.
+cochon | pig | noun · un | cochon | Le *cochon* mange beaucoup. = The pig eats a lot.
+
+@unit À la campagne
+campagne | countryside | noun · une | campagne | J'habite à la *campagne*. = I live in the countryside.
+village | village | noun · un | village | C'est un petit *village*. = It's a small village.
+champ | field | noun · un | champ, champs | Les vaches sont dans le *champ*. = The cows are in the field.
+colline | hill | noun · une | colline | La maison est sur la *colline*. = The house is on the hill.
+côte | coast | noun · une | côte | On va sur la *côte*. = We're going to the coast.
+sable | sand | noun · un | sable | Le *sable* est chaud. = The sand is hot.
+vague | wave | noun · une | vague, vagues | Les *vagues* sont grandes aujourd'hui. = The waves are big today.
+océan | ocean | noun · un | océan | L'*océan* est froid. = The ocean is cold.
+chaleur | heat | noun · une | chaleur | Quelle *chaleur* ! = It's so hot!
+humide | damp, humid | adjective | humide | Il fait *humide*. = It's humid.
+
+@unit Plus ou moins
+moins | less, minus | adverb | moins | C'est *moins* cher. = It's cheaper. ; Il est huit heures *moins* le quart. = It's quarter to eight.
+plusieurs | several | adjective | plusieurs | J'ai *plusieurs* amis à Paris. = I have several friends in Paris.
+aucun | no, not any | adjective | aucun, aucune | Je n'ai *aucune* idée. = I have no idea.
+certain | certain, some | adjective | certain, certaine, certains | *Certains* enfants aiment l'école. = Some children like school.
+chacun | each one | pronoun | chacun, chacune | *Chacun* a son livre. = Each one has his book.
+lequel | which one | pronoun | lequel, laquelle, lesquels | *Lequel* tu préfères ? = Which one do you prefer?
+plutôt | rather | adverb | plutôt | Je préfère *plutôt* le thé. = I'd rather have tea.
+tellement | so, so much | adverb | tellement | Je suis *tellement* fatigué ! = I'm so tired!
+autant | as much | adverb | autant | Je n'ai jamais *autant* mangé ! = I've never eaten so much!
+ainsi | thus, like this | adverb | ainsi | C'est *ainsi*. = That's how it is.
+cependant | however | adverb | cependant | Il fait froid. *Cependant*, il y a du soleil. = It's cold. However, it's sunny.
+lorsque | when | word | lorsque, lorsqu' | *Lorsqu'*il pleut, je reste à la maison. = When it rains, I stay at home.
+
+@unit Encore des verbes utiles
+sourire | smile | verb | souris, sourit, sourions, souriez, sourient, sourire, souri | Elle *sourit*. = She's smiling.
+asseoir | sit (s'asseoir) | verb | assieds, assied, asseyez, asseoir, assis, assise | Il est *assis* sur une chaise. = He's sitting on a chair. ; Elle est *assise* par terre. = She's sitting on the floor.
+suivre | follow | verb | suis, suit, suivons, suivez, suivent, suivre, suivi | Le chien *suit* l'enfant. = The dog follows the child.
+servir | serve | verb | sers, sert, servons, servez, servent, servir, servi | À quoi ça *sert* ? = What's it for?
+offrir | offer, give (a present) | verb | offre, offres, offrons, offrez, offrent, offrir, offert | Je t'*offre* un café. = I'll buy you a coffee.
+découvrir | discover | verb | découvre, découvres, découvrons, découvrez, découvrent, découvrir, découvert | On *découvre* la ville. = We're discovering the city.
+ajouter | add | verb | ajoute, ajoutes, ajoutons, ajoutez, ajoutent, ajouter, ajouté | *Ajoute* un peu de sel. = Add a bit of salt.
+souvenir | memory; remember (se souvenir) | noun · un | souvenir, souviens, souvient | C'est un bon *souvenir*. = It's a good memory. ; Tu te *souviens* ? = Do you remember?
+tromper | deceive (se tromper = make a mistake) | verb | trompe, trompes, tromper, trompé | Je me *trompe* souvent. = I often make mistakes.
+souffrir | suffer | verb | souffre, souffres, souffrir, souffert | Il *souffre* beaucoup. = He's suffering a lot.
+
+@unit Les lieux
+bibliothèque | library | noun · une | bibliothèque | Je travaille à la *bibliothèque*. = I work at the library.
+théâtre | theatre | noun · un | théâtre | On va au *théâtre* samedi. = We're going to the theatre on Saturday.
+stade | stadium | noun · un | stade | Le *stade* est plein. = The stadium is full.
+mairie | town hall | noun · une | mairie | La *mairie* est sur la place. = The town hall is on the square.
+lycée | secondary school | noun · un | lycée | Paul va au *lycée*. = Paul goes to secondary school.
+librairie | bookshop | noun · une | librairie | J'achète un livre à la *librairie*. = I'm buying a book at the bookshop.
+pâtisserie | cake shop | noun · une | pâtisserie | Les gâteaux de la *pâtisserie* sont délicieux. = The cakes from the cake shop are delicious.
+coiffeur | hairdresser | noun · un | coiffeur, coiffeuse | Je vais chez le *coiffeur*. = I'm going to the hairdresser's.
+devoirs | homework | noun · des | devoirs | Tu as fait tes *devoirs* ? = Have you done your homework?
+leçon | lesson | noun · une | leçon | C'est la première *leçon*. = It's the first lesson.
+exercice | exercise | noun · un | exercice | Fais cet *exercice*. = Do this exercise.
+note | mark; note | noun · une | note, notes | J'ai une bonne *note*. = I got a good mark.
+niveau | level | noun · un | niveau | Quel est ton *niveau* ? = What's your level?
+
+@unit Avoir envie
+envie | wish, desire (avoir envie de) | noun · une | envie | J'ai *envie* d'une glace. = I feel like an ice cream. ; Tu as *envie* de sortir ? = Do you feel like going out?
+air | air; look (avoir l'air) | noun · un | air | Tu as l'*air* fatigué. = You look tired. ; On sort prendre l'*air*. = Let's go out for some fresh air.
+genre | kind, type | noun · un | genre | Quel *genre* de musique tu aimes ? = What kind of music do you like?
+truc | thing, thingy | noun · un | truc, trucs | C'est quoi, ce *truc* ? = What's this thing?
+coup | blow, knock; time | noun · un | coup | Tu me donnes un *coup* de main ? = Can you give me a hand?
+voix | voice | noun · une | voix | Elle a une belle *voix*. = She has a beautiful voice.
+chemin | path, way | noun · un | chemin | C'est le bon *chemin* ? = Is this the right way?
+cas | case | noun · un | cas | Dans ce *cas*, je viens. = In that case, I'm coming.
+effet | effect (en effet = indeed) | noun · un | effet | En *effet*, c'est vrai. = Indeed, it's true.
+nouvelle | piece of news | noun · une | nouvelle, nouvelles | J'ai une bonne *nouvelle* ! = I have good news!
+groupe | group | noun · un | groupe | On voyage en *groupe*. = We're travelling as a group.
+sens | sense; direction | noun · un | sens | Ça n'a pas de *sens*. = It makes no sense.
+
+@unit S'occuper de tout
+occuper | occupy (s'occuper de = look after) | verb | occupe, occupes, occuper, occupé, occupée | Je m'*occupe* des enfants. = I'm looking after the children. ; Je suis très *occupé*. = I'm very busy.
+inquiéter | worry (s'inquiéter) | verb | inquiète, inquiètes, inquiéter | Ne t'*inquiète* pas ! = Don't worry!
+intéresser | interest | verb | intéresse, intéresses, intéresser, intéressé | Ça m'*intéresse*. = I'm interested.
+amuser | amuse (s'amuser = have fun) | verb | amuse, amusent, amusez, amuser, amusé | Les enfants s'*amusent* dans le jardin. = The children are having fun in the garden.
+toucher | touch | verb | touche, touches, touchez, toucher, touché | Ne *touche* pas ! = Don't touch!
+frapper | knock, hit | verb | frappe, frappes, frapper, frappé | On *frappe* à la porte. = Someone's knocking at the door.
+fumer | smoke | verb | fume, fumes, fumer, fumé | Il ne *fume* pas. = He doesn't smoke.
+goûter | taste; afternoon snack | verb | goûte, goûtes, goûtez, goûter, goûté | *Goûte*, c'est délicieux ! = Taste it, it's delicious!
+remplir | fill (in) | verb | remplis, remplit, remplissez, remplir, rempli | *Remplissez* ce papier, s'il vous plaît. = Fill in this paper, please.
+vérifier | check | verb | vérifie, vérifies, vérifier, vérifié | Je *vérifie* mes messages. = I'm checking my messages.
+signer | sign | verb | signe, signez, signer, signé | *Signez* ici, s'il vous plaît. = Sign here, please.
+télécharger | download | verb | télécharge, télécharger, téléchargé | Je *télécharge* le film. = I'm downloading the film.
+imprimer | print | verb | imprime, imprimer, imprimé | Tu peux *imprimer* le billet ? = Can you print the ticket?
+
+@unit En ligne
+application | app | noun · une | application | Je télécharge l'*application*. = I'm downloading the app.
+site | website; site | noun · un | site | Regarde sur le *site*. = Look on the website.
+email | email | noun · un | email, emails | Je t'envoie un *email*. = I'll send you an email.
+vidéo | video | noun · une | vidéo, vidéos | Regarde cette *vidéo* ! = Watch this video!
+batterie | battery | noun · une | batterie | Je n'ai plus de *batterie*. = My battery's dead.
+charger | charge, load | verb | charge, charges, charger, chargé | Je *charge* mon téléphone. = I'm charging my phone.
+ligne | line | noun · une | ligne | Je fais les courses en *ligne*. = I do my shopping online.
+appel | call | noun · un | appel | J'ai un *appel*. = I have a call.
+code | code | noun · un | code | Quel est le *code* ? = What's the code?
+réseau | network | noun · un | réseau | Il n'y a pas de *réseau* ici. = There's no signal here.
+
+@unit Normal ou bizarre ?
+normal | normal | adjective | normal, normale | C'est *normal*. = It's normal.
+bizarre | strange, weird | adjective | bizarre | C'est *bizarre* ! = That's weird!
+différent | different | adjective | différent, différente, différents | C'est très *différent*. = It's very different.
+pareil | the same, alike | adjective | pareil, pareille | C'est *pareil*. = It's the same.
+spécial | special | adjective | spécial, spéciale | C'est un jour *spécial*. = It's a special day.
+gros | big, fat | adjective | gros, grosse | C'est un *gros* problème. = It's a big problem.
+mince | slim; darn | adjective | mince | *Mince* ! J'ai oublié ma clé. = Darn! I forgot my key.
+grave | serious | adjective | grave | Ce n'est pas *grave*. = It doesn't matter.
+erreur | mistake | noun · une | erreur | C'est une *erreur*. = It's a mistake.
+faute | fault; mistake | noun · une | faute, fautes | Ce n'est pas ma *faute*. = It's not my fault.
+solution | solution | noun · une | solution | Il y a une *solution*. = There's a solution.
+conseil | advice | noun · un | conseil, conseils | Tu as un *conseil* pour moi ? = Do you have any advice for me?
+choix | choice | noun · un | choix | Je n'ai pas le *choix*. = I have no choice.
+différence | difference | noun · une | différence | Quelle est la *différence* ? = What's the difference?
+résultat | result | noun · un | résultat | Le *résultat* est bon. = The result is good.
+situation | situation | noun · une | situation | C'est une *situation* difficile. = It's a difficult situation.
+service | service; favour | noun · un | service | Tu peux me rendre un *service* ? = Can you do me a favour?
+sujet | subject | noun · un | sujet | Changeons de *sujet*. = Let's change the subject.
+manière | way, manner | noun · une | manière | De quelle *manière* ? = In what way?
+sorte | sort, kind | noun · une | sorte | C'est une *sorte* de gâteau. = It's a kind of cake.
+type | type; guy | noun · un | type | C'est un *type* sympa. = He's a nice guy.
+but | goal, aim | noun · un | but | Quel est ton *but* ? = What's your aim?
+
+@unit Formes et mesures
+rose | pink; rose | adjective | rose, roses | Elle a une robe *rose*. = She has a pink dress.
+marron | brown | adjective | marron | Il a les yeux *marron*. = He has brown eyes.
+violet | purple | adjective | violet, violette, violettes | J'aime les fleurs *violettes*. = I like purple flowers.
+rond | round | adjective | rond, ronde | La table est *ronde*. = The table is round.
+carré | square | adjective | carré, carrée | C'est une boîte *carrée*. = It's a square box.
+forme | shape; form | noun · une | forme | Je suis en *forme* ! = I'm in good shape!
+mètre | metre | noun · un | mètre, mètres | La porte fait deux *mètres*. = The door is two metres high.
+kilomètre | kilometre | noun · un | kilomètre, kilomètres | La gare est à deux *kilomètres*. = The station is two kilometres away.
+litre | litre | noun · un | litre, litres | Un *litre* de lait, s'il vous plaît. = A litre of milk, please.
+gramme | gram | noun · un | gramme, grammes | Cent *grammes* de fromage. = A hundred grams of cheese.
+poids | weight | noun · un | poids | Quel est le *poids* de la valise ? = How heavy is the suitcase?
+hauteur | height | noun · une | hauteur | Quelle est la *hauteur* de l'arbre ? = How tall is the tree?
+mesurer | measure | verb | mesure, mesures, mesurer, mesuré | Je *mesure* la table. = I'm measuring the table.
