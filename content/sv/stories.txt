@@ -147,7 +147,7 @@ På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In th
 Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
 – Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
 
-@story long-sv1 | Ett nytt liv i Göteborg | 119 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
+@story long-sv1 | Ett nytt liv i Göteborg | 141 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
 Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
 I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
 Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
@@ -160,7 +160,7 @@ I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvin
 Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
 – Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
 
-@story long-sv2 | En vinterdag | 119 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
+@story long-sv2 | En vinterdag | 141 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
 Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
 Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
 Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
@@ -172,7 +172,7 @@ På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken
 Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
 – Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
 
-@story long-sv3 | Midsommar hos mormor | 119 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
+@story long-sv3 | Midsommar hos mormor | 141 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
 Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
 Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
 På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
@@ -183,7 +183,7 @@ Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust
 Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
 – Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
 
-@story long-sv4 | Ett viktigt samtal | 119 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
+@story long-sv4 | Ett viktigt samtal | 141 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
 Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
 Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
 Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
@@ -237,3 +237,33 @@ Hela sommaren arbetade de. De målade väggarna, bytte fönster och lade nya gol
 En dag när Jonas tog bort en gammal vägg upptäckte han något: en låda med gamla brev. De var skrivna för nästan hundra år sedan. = One day when Jonas removed an old wall, he discovered something: a box of old letters. They were written almost a hundred years ago.
 Breven var från en ung man som hade flyttat till Amerika. Han skrev om sitt nya liv och om hur mycket han saknade sin familj. = The letters were from a young man who had moved to America. He wrote about his new life and about how much he missed his family.
 Jonas och hans fru läste breven hela kvällen. – Huset har en historia, sa hon. Nu är det vår tur att skapa nya minnen här. = Jonas and his wife read the letters all evening. "The house has a history," she said. "Now it's our turn to create new memories here."
+
+@story b2-midsommar | Midsommar på landet | 140 | What does Tom find hardest? | Dancing around the pole | The food | The weather
+Tom kommer från England och har bott i Sverige i ett ^halvår{half a year}. När hans kollega Lina bjuder in honom till midsommar hos hennes släkt blir han både glad och nervös. = Tom is from England and has lived in Sweden for six months. When his colleague Lina invites him to Midsummer with her family, he is both happy and nervous.
+– Vad ska jag ta med mig? frågar han. – Bara gott humör, svarar Lina. Och kanske en flaska något gott. = "What should I bring?" he asks. "Just a good mood," Lina answers. "And maybe a bottle of something nice."
+Familjen har en gammal gård vid en sjö. På ^förmiddagen{the morning} plockar alla blommor på ängen och ^klär{decorates} ^stången{the pole}. Sedan ^reser{raise} de den tillsammans, och alla jublar. = The family has an old farm by a lake. In the morning everyone picks flowers in the meadow and decorates the pole. Then they raise it together, and everyone cheers.
+Det ^svåraste{hardest} för Tom är ^dansen{the dance} runt ^stången{the pole}. Alla hoppar som små ^grodor{frogs} och sjunger, och han förstår ingenting. Men han skrattar och gör som de andra. = The hardest thing for Tom is the dance around the pole. Everyone jumps like little frogs and sings, and he understands nothing. But he laughs and does as the others do.
+Till middag äter de ^sill{herring}, ^färskpotatis{new potatoes} och ^jordgubbar{strawberries}. Lina förklarar traditionerna, och Toms svenska blir bättre för varje timme. = For dinner they eat herring, new potatoes and strawberries. Lina explains the traditions, and Tom's Swedish gets better every hour.
+Sent på kvällen är det fortfarande ljust. Tom sitter vid sjön och njuter av tystnaden. – Nu förstår jag varför ni älskar sommaren, säger han. = Late in the evening it's still light. Tom sits by the lake and enjoys the silence. "Now I understand why you love summer," he says.
+
+@story b2-debatt | En debatt i skolan | 130 | What does the class decide in the end? | To try a phone-free day | To ban phones completely | To change nothing
+I Elins klass ska eleverna diskutera en fråga: borde mobiler vara förbjudna i skolan? Läraren delar in klassen i två grupper. = In Elin's class the pupils are going to discuss a question: should mobile phones be banned at school? The teacher divides the class into two groups.
+Den första gruppen hävdar att mobilerna stör ^undervisningen{teaching}. – Många tittar på sociala medier i stället för att lyssna, säger Ahmed. Forskning visar att det påverkar ^koncentrationen{concentration}. = The first group claims that phones disturb teaching. "Lots of people look at social media instead of listening," says Ahmed. "Research shows it affects concentration."
+Den andra gruppen håller inte med. – Mobilen är ett verktyg, säger Elin. Vi använder den för att söka information och för att kontakta våra föräldrar. Ett ^förbud{ban} vore orimligt. = The second group doesn't agree. "The phone is a tool," says Elin. "We use it to look up information and to contact our parents. A ban would be unreasonable."
+^Diskussionen{the discussion} blir ^livlig{lively}. Båda sidorna har bra argument, och läraren uppmuntrar alla att uttrycka sina åsikter med respekt. = The discussion becomes lively. Both sides have good arguments, and the teacher encourages everyone to express their opinions with respect.
+Till slut föreslår någon en ^kompromiss{compromise}: en ^mobilfri{phone-free} dag i veckan, som ett ^test{test}. Majoriteten röstar ja. – Ett bra exempel på demokrati, säger läraren och ler. = In the end someone suggests a compromise: one phone-free day a week, as a test. The majority votes yes. "A good example of democracy," says the teacher with a smile.
+
+@story b2-flytt | Flytten till norr | 140 | Why does Maria move to the north? | For a job | For love | To study
+Maria hade bott i Stockholm hela sitt liv. Men när hon fick erbjudande om ett jobb som läkare i en liten stad i ^norr{the north}, bestämde hon sig för att tacka ja. = Maria had lived in Stockholm all her life. But when she was offered a job as a doctor in a small town in the north, she decided to say yes.
+Hennes vänner var ^förvånade{surprised}. – Där är det ju mörkt hela vintern! sa de. Maria var själv lite orolig, men hon längtade efter förändring. = Her friends were surprised. "It's dark all winter there!" they said. Maria was a little worried herself, but she longed for change.
+Den första vintern var ^tuff{tough}. Solen gick ^knappt{hardly} upp, och det var ^minus{minus} trettio grader. Men hon upptäckte också något fantastiskt: ^norrskenet{the northern lights}. = The first winter was tough. The sun hardly rose, and it was minus thirty degrees. But she also discovered something fantastic: the northern lights.
+Människorna i staden var lugna och vänliga. Grannarna bjöd henne på kaffe och lärde henne att åka ^skidor{skis}. Snart hade hon en ny ^vänskapskrets{circle of friends}. = The people in the town were calm and friendly. The neighbours invited her for coffee and taught her to ski. Soon she had a new circle of friends.
+Nu har det gått tre år. När vännerna frågar om hon vill flytta tillbaka, skrattar Maria. – Aldrig! Här har jag hittat mitt hem. = Now three years have passed. When her friends ask if she wants to move back, Maria laughs. "Never! Here I've found my home."
+
+@story b2-mobil | Den försvunna mobilen | 135 | Where is the phone in the end? | In the freezer | In the car | At the café
+En morgon kunde Oskar inte hitta sin mobil. Han letade i jackan, i väskan och under soffan. Ingenstans. = One morning Oskar couldn't find his phone. He looked in his jacket, in his bag and under the sofa. Nowhere.
+Utan mobilen kände han sig helt förvirrad. Han kunde inte ^kolla{check} tiden, inte läsa nyheterna och inte betala ^bussbiljetten{the bus ticket}. = Without his phone he felt completely confused. He couldn't check the time, couldn't read the news and couldn't pay for the bus ticket.
+Han fick gå till jobbet. På vägen märkte han saker han aldrig hade sett förut: en liten park, ett gammalt hus, en man som spelade ^gitarr{guitar}. = He had to walk to work. On the way he noticed things he had never seen before: a small park, an old house, a man playing the guitar.
+På jobbet var det tyst runt honom. Han pratade med kollegorna i stället för att titta på skärmen. Det var faktiskt ganska trevligt. = At work it was quiet around him. He talked to his colleagues instead of looking at the screen. It was actually quite nice.
+När han kom hem på kvällen öppnade han frysen för att ta glass. Där låg mobilen, ^iskall{ice-cold}, bredvid glassen. Han skrattade högt. = When he got home in the evening he opened the freezer to get some ice cream. There was the phone, ice cold, next to the ice cream. He laughed out loud.
+Efter den dagen bestämde Oskar att ha en ^mobilfri{phone-free} kväll varje vecka. – Ibland är det skönt att vara ^offline{offline}, säger han. = After that day Oskar decided to have a phone-free evening every week. "Sometimes it's nice to be offline," he says.

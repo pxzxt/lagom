@@ -297,3 +297,5 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .bubble-tools { margin-top: 4px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .say-it { display: inline-flex; align-items: center; gap: 8px; }
 .your-turn { margin-top: 18px; padding: 16px; border-radius: 16px; border: 1px dashed var(--line); }
+
+.sync-box { margin-top: 8px; padding: 14px 16px; border-radius: 14px; background: var(--paper); }

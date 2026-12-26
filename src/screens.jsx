@@ -7,7 +7,7 @@ import { acc, accText, setStressShown, setAloud } from './accent.js';
 import { canRecognise, setSpeakingPref } from './speech.js';
 import { DialogueList } from './dialogue.jsx';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
-import { exportFile, importFile } from './store.js';
+import { exportFile, importFile, mergeStates } from './store.js';
 
 export function Rail({ route, go }) {
   const item = (id, label, icon) => (
@@ -217,6 +217,7 @@ export function Words({ state, setState, practise, go, tough }) {
   const [filter, setFilter] = useState('all');
   const [q, setQ] = useState('');
   const fileRef = useRef(null);
+  const mergeRef = useRef(null);
   const counts = { solid: 0, settling: 0, fragile: 0 };
   const st = words.map((w) => { const s = state.introduced.includes(w.id) ? strength(state.cards[w.id]) : 'unseen'; if (counts[s] !== undefined) counts[s]++; return s; });
   const known = state.introduced.length;
@@ -320,13 +321,27 @@ export function Words({ state, setState, practise, go, tough }) {
           <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) { setState((s) => ({ ...s, lastBackup: Date.now() })); setMsg('Saved. Choose “Save to Files” and keep it in iCloud Drive.'); } }}>{Icon.down}Save a copy of my progress</button>
           <button class="btn btn-ghost btn-small" onClick={() => fileRef.current && fileRef.current.click()}>{Icon.up}Restore from a copy</button>
           <input ref={fileRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
-            const f = e.currentTarget.files[0]; if (!f) return;
+            const el = e.currentTarget; const f = el.files[0]; if (!f) return;
             try { const s = await importFile(f); if (confirm('Replace the progress on this iPad with this copy?')) { setState(() => s); setMsg('Progress restored.'); } }
             catch (err) { setMsg(err.message || 'That file could not be read.'); }
-            e.currentTarget.value = '';
+            el.value = '';
           }} />
+          <div class="sync-box">
+            <p style="margin:0;font-size:15px;font-weight:600">Use Lagom on two devices</p>
+            <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">On this device tap “Send to my other device” and choose AirDrop (or Messages). On the other one, open Lagom, then “Merge from my other device” and pick the file. Words, reviews and stories from both are kept.</p>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn btn-ghost btn-small" onClick={async () => { if (await exportFile(state)) setMsg('Sent. On the other device, choose “Merge from my other device”.'); }}>{Icon.up}Send to my other device</button>
+              <button class="btn btn-ghost btn-small" onClick={() => mergeRef.current && mergeRef.current.click()}>{Icon.down}Merge from my other device</button>
+            </div>
+            <input ref={mergeRef} type="file" accept="application/json,.json" class="sr" onChange={async (e) => {
+              const el = e.currentTarget; const f = el.files[0]; if (!f) return;
+              try { const other = await importFile(f); const before = state.introduced.length; setState((s) => mergeStates(s, other)); setMsg(`Merged. You now have ${new Set([...state.introduced, ...(other.introduced || [])]).size} words (${before} before).`); }
+              catch (err) { setMsg(err.message || 'That file could not be read.'); }
+              el.value = '';
+            }} />
+          </div>
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.4 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.5 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
         </div>
       </aside>
     </main>
