@@ -57,7 +57,7 @@ Anna lagar fisk med ägg och bröd. Det är mycket mat på bordet. Alla äter oc
 – Maten är så god! säger Sara. Hur gör du? – Jag lärde mig av mamma, säger Anna och ler. = "The food is so good!" says Sara. "How do you do it?" "I learned from Mum," says Anna, smiling.
 Sent på kvällen går Erik och Sara hem. Det var en bra kväll. = Late in the evening Erik and Sara go home. It was a good evening.
 
-@story parken | En dag i parken | 39 | How do they get to the park? | By bike | By bus | On foot
+@story parken | En dag i parken | 38 | How do they get to the park? | By bike | By bus | On foot
 Det är helg och solen är ute. Maja och Lars cyklar till parken med sin pappa. = It's the weekend and the sun is out. Maja and Lars cycle to the park with their dad.
 I parken leker många barn. Några spelar musik och några dansar. = In the park lots of children are playing. Some play music and some dance.
 Lars vill simma i sjön, men vattnet är kallt. = Lars wants to swim in the lake, but the water is cold.
@@ -65,7 +65,7 @@ Pappa köper ^glass{ice cream} till barnen. Maja tar en röd och Lars tar en gul
 – Det här är den bästa dagen, säger Maja. = "This is the best day," says Maja.
 Hemma sover barnen direkt. = At home the children fall asleep straight away.
 
-@story flytta | Vi flyttar | 44 | Why do they move? | They need more space | The flat is too expensive | Johan has a new job
+@story flytta | Vi flyttar | 43 | Why do they move? | They need more space | The flat is too expensive | Johan has a new job
 Johan och Sara ska flytta. De har bott i en liten lägenhet i fem år. Nu behöver de mer plats, för de har två barn och en hund. = Johan and Sara are going to move. They've lived in a small flat for five years. Now they need more space, because they have two children and a dog.
 De hittar ett gammalt hus på landet, nära en sjö. Huset har fyra rum och det finns många träd. = They find an old house in the countryside, near a lake. The house has four rooms and there are lots of trees.
 – Det är dyrt, säger Johan. – Ja, men det är så vackert, säger Sara. = "It's expensive," says Johan. "Yes, but it's so beautiful," says Sara.
@@ -73,7 +73,7 @@ De köper huset. Först är det svårt: allt är gammalt och mycket fungerar int
 Men de lagar det som är fel, och efter en månad känns huset som deras hem. = But they fix what's wrong, and after a month the house feels like their home.
 Barnen simmar i sjön och hunden springer i skogen. Alla är glada. = The children swim in the lake and the dog runs in the forest. Everyone is happy.
 
-@story jobb | Första dagen | 48 | When do they have fika? | At three | At nine | They don't have fika
+@story jobb | Första dagen | 45 | When do they have fika? | At three | At nine | They don't have fika
 I dag börjar Sara på ett nytt jobb. Hon är lite rädd. = Today Sara starts a new job. She's a little scared.
 Hon vaknar tidigt, äter frukost och tar bussen till kontoret. = She wakes up early, eats breakfast and takes the bus to the office.
 Hennes chef heter Lars. Han är snäll och visar henne kontoret. = Her boss is called Lars. He's kind and shows her the office.
@@ -91,14 +91,14 @@ Klockan är redan åtta. Han måste gå nu, annars kommer han för sent. = It's 
 Plötsligt skrattar Anna. – Titta, säger hon. De sitter i dörren! = Suddenly Anna laughs. "Look," she says. "They're in the door!"
 Erik skrattar också. – Tack, säger han, och springer till bussen. = Erik laughs too. "Thanks," he says, and runs to the bus.
 
-@story midsommar | Midsommar | 55 | What do people dance around? | The maypole | A tree in the forest | The church
+@story midsommar | Midsommar | 54 | What do people dance around? | The maypole | A tree in the forest | The church
 I Sverige är midsommar en stor fest. Den är på sommaren, när det är ljust hela natten. = In Sweden, Midsummer is a big celebration. It's in summer, when it's light all night.
 Många reser ut på landet. Vi äter fisk och ^jordgubbar{strawberries}, och vi dricker öl. = Many people travel to the countryside. We eat fish and strawberries, and we drink beer.
 Sedan dansar alla runt ^midsommarstången{the maypole}. Barnen har blommor i håret. = Then everyone dances around the maypole. The children have flowers in their hair.
 Det är roligt, och ingen vill gå och lägga sig. = It's fun, and nobody wants to go to bed.
 Klockan tre på natten är det fortfarande ljust. = At three in the morning it's still light.
 
-@story mat | Fredag kväll | 69 | What do they have for dessert? | Ice cream | Cake | Fruit
+@story mat | Fredag kväll | 68 | What do they have for dessert? | Ice cream | Cake | Fruit
 Det är fredag kväll. Anna och Erik lagar mat tillsammans. Erik lagar kyckling och ris, och Anna gör en soppa. = It's Friday evening. Anna and Erik are cooking together. Erik is making chicken and rice, and Anna is making a soup.
 – Smaka, säger Erik. Behöver den mer salt? = "Taste it," says Erik. "Does it need more salt?"
 – Nej, den är perfekt, säger Anna. Men jag vill ha lite mer potatis. = "No, it's perfect," says Anna. "But I'd like a bit more potato."
@@ -122,7 +122,7 @@ Läkaren tittar i hans hals och lyssnar när han andas. = The doctor looks in hi
 – Du är förkyld, säger hon. Du behöver ingen medicin. Du behöver vila och sömn. Drick mycket vatten. = "You have a cold," she says. "You don't need any medicine. You need rest and sleep. Drink lots of water."
 Johan går hem och lägger sig i soffan. Hans fru gör te. – Krya på dig, säger hon. = Johan goes home and lies down on the sofa. His wife makes tea. "Get well soon," she says.
 
-@story skogen | Svamp i skogen | 81 | What do they find in the forest? | Mushrooms and berries | Only stones | A lost cat
+@story skogen | Svamp i skogen | 78 | What do they find in the forest? | Mushrooms and berries | Only stones | A lost cat
 En lördag i september åker familjen till skogen. Det är kallt, men solen lyser. = One Saturday in September the family goes to the forest. It's cold, but the sun is shining.
 Barnen springer före. – Försiktig! säger pappa. Stanna på vägen! = The children run ahead. "Careful!" says Dad. "Stay on the path!"
 Mamma har en karta och en stor påse. Hon vet var det finns svamp. = Mum has a map and a big bag. She knows where there are mushrooms.
@@ -147,7 +147,7 @@ På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In th
 Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
 – Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
 
-@story long-sv1 | Ett nytt liv i Göteborg | 86 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
+@story long-sv1 | Ett nytt liv i Göteborg | 119 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
 Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
 I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
 Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
@@ -160,7 +160,7 @@ I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvin
 Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
 – Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
 
-@story long-sv2 | En vinterdag | 86 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
+@story long-sv2 | En vinterdag | 119 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
 Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
 Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
 Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
@@ -172,7 +172,7 @@ På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken
 Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
 – Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
 
-@story long-sv3 | Midsommar hos mormor | 86 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
+@story long-sv3 | Midsommar hos mormor | 119 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
 Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
 Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
 På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
@@ -183,7 +183,7 @@ Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust
 Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
 – Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
 
-@story long-sv4 | Ett viktigt samtal | 86 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
+@story long-sv4 | Ett viktigt samtal | 119 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
 Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
 Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
 Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
@@ -194,3 +194,46 @@ På onsdagen ringer han till sin chef. = On Wednesday he calls his boss.
 Chefen är tyst en stund. Johan blir nervös. = The boss is silent for a while. Johan gets nervous.
 – Det går bra, säger hon till slut. Familjen är viktigast. Grattis till henne! = "That's fine," she says at last. "Family comes first. Happy birthday to her!"
 Johan blir glad. På fredag ^bakar{bakes} han en ^tårta{cake} med sin dotter. = Johan is happy. On Friday he bakes a cake with his daughter.
+
+@story b1-jobb | Ett nytt jobb | 119 | Why does Sara get the job? | She has experience and is calm | She knows the boss | She is the only one who applied
+Sara har varit arbetslös i fyra månader. Varje morgon läser hon annonser på nätet och skickar ansökningar. Det är jobbigt, men hon ger inte upp. = Sara has been unemployed for four months. Every morning she reads ads online and sends applications. It's hard, but she doesn't give up.
+En dag ringer telefonen. Det är ett företag i Göteborg. De vill träffa henne på en intervju på fredag. Sara blir både glad och nervös. = One day the phone rings. It's a company in Gothenburg. They want to meet her for an interview on Friday. Sara is both happy and nervous.
+Hela torsdagen förbereder hon sig. Hon läser om företaget och övar på svar. Hennes sambo ställer frågor, och hon svarar så tydligt hon kan. = All Thursday she prepares. She reads about the company and practises her answers. Her partner asks questions, and she answers as clearly as she can.
+På intervjun är chefen vänlig. Hon frågar om Saras erfarenhet och hur hon hanterar stress. Sara berättar om sitt förra jobb och om ett svårt projekt som hon ledde. = At the interview the manager is friendly. She asks about Sara's experience and how she handles stress. Sara talks about her last job and about a difficult project that she led.
+– Du verkar lugn och ansvarsfull, säger chefen. Det är precis vad vi behöver. = "You seem calm and responsible," says the manager. "That's exactly what we need."
+På måndag får Sara ett mejl. De erbjuder henne jobbet, på heltid! Hon skriver på kontraktet samma vecka. Äntligen! = On Monday Sara gets an email. They're offering her the job, full-time! She signs the contract the same week. At last!
+
+@story b1-storm | Stormen | 119 | What happens at the end? | The power comes back | They move to a hotel | The house burns down
+I går kväll kom en kraftig storm. Vinden blåste hårt och det regnade hela natten. Plötsligt gick strömmen. = Yesterday evening a strong storm came. The wind blew hard and it rained all night. Suddenly the power went.
+Det blev helt mörkt i huset. Barnen var rädda, men pappa hittade ljus och tändstickor. Vi satt i köket och lyssnade på radion. = It went completely dark in the house. The children were scared, but Dad found candles and matches. We sat in the kitchen and listened to the radio.
+Enligt nyheterna var det många träd som hade fallit över vägarna. Tågen var inställda och flera områden hade översvämningar. = According to the news, many trees had fallen across the roads. The trains were cancelled and several areas had floods.
+Vi kunde inte laga mat, så vi åt bröd och ost. Efteråt spelade vi kort vid levande ljus. Det var faktiskt ganska mysigt. = We couldn't cook, so we ate bread and cheese. Afterwards we played cards by candlelight. It was actually quite cosy.
+På morgonen var stormen över. Klockan sju kom strömmen tillbaka, och alla jublade. = In the morning the storm was over. At seven the power came back, and everyone cheered.
+
+@story b1-tjuv | Cykeln som försvann | 119 | Where is the bike in the end? | Behind the school | At the police station | In a shop
+När Leo skulle cykla till skolan i ^måndags{on Monday} var hans cykel borta. Han letade överallt, men den fanns ingenstans. Någon hade stulit den. = When Leo was going to cycle to school on Monday, his bike was gone. He looked everywhere, but it was nowhere. Someone had stolen it.
+Hans mamma sa: – Vi måste anmäla det till polisen. Så de gick till ^polisstationen{the police station} och berättade vad som hade hänt. = His mum said, "We have to report it to the police." So they went to the police station and told them what had happened.
+Polisen var vänlig men ärlig: – Det är tyvärr ovanligt att vi hittar stulna cyklar, sa hon. = The police officer was friendly but honest: "Unfortunately it's unusual for us to find stolen bikes," she said.
+Leo var ledsen hela veckan. Han fick gå till skolan, och det tog dubbelt så lång tid. = Leo was sad all week. He had to walk to school, and it took twice as long.
+Men på fredagen hände något. En granne ringde: – Jag tror att jag har sett din cykel bakom skolan! Leo sprang dit, och där stod den, lite smutsig men hel. = But on Friday something happened. A neighbour called: "I think I've seen your bike behind the school!" Leo ran there, and there it was, a bit dirty but in one piece.
+
+@story b1-miljo | Mindre plast | 119 | What does the family stop buying? | Water in plastic bottles | Meat | Newspapers
+Familjen Nyström har bestämt sig för att leva mer ^miljövänligt{eco-friendly}. Det började när dottern Ella kom hem från skolan och berättade om klimatet. = The Berg family have decided to live in a more environmentally friendly way. It started when their daughter Ella came home from school and talked about the climate.
+– Vi slänger för mycket plast, sa hon. Det påverkar haven och djuren. = "We throw away too much plastic," she said. "It affects the oceans and the animals."
+Föräldrarna höll med. Nu återvinner de allt: papper, glas och metall. De har slutat köpa vatten i ^plastflaskor{plastic bottles} och dricker vatten från kranen i stället. = Her parents agreed. Now they recycle everything: paper, glass and metal. They've stopped buying water in plastic bottles and drink tap water instead.
+Pappa cyklar till jobbet i stället för att ta bilen. Det är bra för både miljön och hälsan, säger han. = Dad cycles to work instead of taking the car. It's good for both the environment and his health, he says.
+Det är inte alltid lätt att ändra sina vanor. Men Ella är stolt: – Om alla bidrar lite, kan vi förändra mycket. = It isn't always easy to change your habits. But Ella is proud: "If everyone contributes a little, we can change a lot."
+
+@story b1-resa | Inställt! | 119 | How do they finally get to Rome? | By train the next day | By car | By bus
+Anna och Erik skulle flyga till Rom på semester. De var på flygplatsen tidigt, checkade in och gick genom ^säkerhetskontrollen{security}. = Anna and Erik were going to fly to Rome on holiday. They were at the airport early, checked in and went through security.
+Men på skärmen stod det: "Inställt". Ett problem med ^planet{the plane}, sa personalen. Hundra passagerare stod plötsligt utan flyg. = But on the screen it said: "Cancelled". A problem with the plane, said the staff. A hundred passengers were suddenly without a flight.
+Det blev en lång kö vid disken. Vissa människor klagade högt. Erik var irriterad, men Anna var lugn: – Det är ingen idé att bli arg. = There was a long queue at the desk. Some people complained loudly. Erik was annoyed, but Anna was calm: "There's no point getting angry."
+Till slut fick de ett erbjudande: ett hotell för natten och ett tåg till Rom nästa morgon. De tackade ja. = In the end they got an offer: a hotel for the night and a train to Rome the next morning. They said yes.
+^Tågresan{the train journey} tog lång tid, men utsikten var fantastisk. När de äntligen kom fram sa Erik: – Det här var nästan bättre än att flyga! = The train journey took a long time, but the view was fantastic. When they finally arrived, Erik said: "This was almost better than flying!"
+
+@story b1-hus | Det gamla huset | 119 | What do they find in the wall? | Old letters | Money | A cat
+Jonas och hans fru köpte ett gammalt hus på landet. Det var billigt, men det behövde repareras. Taket läckte och tapeterna var fula. = Jonas and his wife bought an old house in the countryside. It was cheap, but it needed repairs. The roof leaked and the wallpaper was ugly.
+Hela sommaren arbetade de. De målade väggarna, bytte fönster och lade nya golv. Grannarna kom ofta förbi och hjälpte till med verktyg och goda råd. = All summer they worked. They painted the walls, changed the windows and laid new floors. The neighbours often came by and helped with tools and good advice.
+En dag när Jonas tog bort en gammal vägg upptäckte han något: en låda med gamla brev. De var skrivna för nästan hundra år sedan. = One day when Jonas removed an old wall, he discovered something: a box of old letters. They were written almost a hundred years ago.
+Breven var från en ung man som hade flyttat till Amerika. Han skrev om sitt nya liv och om hur mycket han saknade sin familj. = The letters were from a young man who had moved to America. He wrote about his new life and about how much he missed his family.
+Jonas och hans fru läste breven hela kvällen. – Huset har en historia, sa hon. Nu är det vår tur att skapa nya minnen här. = Jonas and his wife read the letters all evening. "The house has a history," she said. "Now it's our turn to create new memories here."
