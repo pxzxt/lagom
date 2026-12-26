@@ -147,7 +147,7 @@ På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In th
 Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
 – Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
 
-@story long-sv1 | Ett nytt liv i Göteborg | 162 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
+@story long-sv1 | Ett nytt liv i Göteborg | 177 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
 Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
 I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
 Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
@@ -160,7 +160,7 @@ I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvin
 Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
 – Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
 
-@story long-sv2 | En vinterdag | 162 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
+@story long-sv2 | En vinterdag | 177 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
 Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
 Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
 Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
@@ -172,7 +172,7 @@ På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken
 Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
 – Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
 
-@story long-sv3 | Midsommar hos mormor | 162 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
+@story long-sv3 | Midsommar hos mormor | 177 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
 Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
 Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
 På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
@@ -183,7 +183,7 @@ Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust
 Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
 – Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
 
-@story long-sv4 | Ett viktigt samtal | 162 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
+@story long-sv4 | Ett viktigt samtal | 177 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
 Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
 Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
 Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
@@ -288,3 +288,17 @@ Men en morgon kunde han inte gå upp ur sängen. Han var helt slut, både fysisk
 De första veckorna sov han mycket. Han hade svårt att ^koncentrera{concentrate} sig och kände ångest över jobbet. Han började träffa en psykolog. = The first weeks he slept a lot. He found it hard to concentrate and felt anxious about work. He started seeing a psychologist.
 Sakta blev det bättre. Han tog långa promenader i skogen varje dag och lärde sig att säga nej. Återhämtningen tog flera månader. = Slowly it got better. He took long walks in the forest every day and learned to say no. The recovery took several months.
 När han kom tillbaka till jobbet började han på ^halvtid{half-time}. Han prioriterar nu ^annorlunda{differently}. – Hälsan är ^viktigare{more important} än någon deadline, säger han. = When he came back to work he started part-time. He now prioritises differently. "Health is more important than any deadline," he says.
+
+@story b2-vindkraft | Striden om vindkraften | 174 | What do the villagers decide in the end? | Fewer turbines, further from the houses | No turbines at all | The plan as it was
+Kommunen planerade att bygga tio ^vindkraftverk{wind turbines} nära en liten by. Förslaget skapade en ^livlig{lively} debatt bland invånarna. = The municipality planned to build ten wind turbines near a small village. The proposal created a lively debate among the residents.
+En del var positiva. – Vi behöver förnybar energi, sa Karin, som är lärare. Det är vår skyldighet mot framtida generationer. = Some were positive. "We need renewable energy," said Karin, who is a teacher. "It's our duty to future generations."
+Andra var emot. – ^Verken{the turbines} förstör utsikten och skapar ^buller{noise}, hävdade en bonde. Ingen har frågat oss vad vi tycker. = Others were against. "The turbines ruin the view and make noise," claimed a farmer. "No one has asked us what we think."
+Kommunen ordnade ett möte. ^Experter{experts} förklarade fördelarna och nackdelarna, och alla fick uttrycka sin åsikt. ^Diskussionen{the discussion} var ibland upprörd, men alltid ^respektfull{respectful}. = The municipality organised a meeting. Experts explained the advantages and disadvantages, and everyone could express their opinion. The discussion was sometimes heated, but always respectful.
+Till slut hittade man en kompromiss: sex ^verk{turbines} i stället för tio, och ^längre{further} bort från husen. Inte alla var nöjda, men de ^flesta{most} tyckte att lösningen var rimlig. = In the end they found a compromise: six turbines instead of ten, and further away from the houses. Not everyone was satisfied, but most thought the solution was reasonable.
+
+@story b2-pappaledig | Pappa hemma | 177 | What surprises Erik most? | How tiring and wonderful it is | How easy it is | How boring it is
+När dottern Alva var ett år blev Erik föräldraledig i sex månader. I Sverige är det vanligt att båda föräldrarna är hemma med barnen. = When their daughter Alva was one, Erik went on parental leave for six months. In Sweden it's common for both parents to stay at home with the children.
+Erik trodde att det skulle bli lugnt. Han hade planerat att läsa böcker och renovera köket. Men verkligheten var en helt annan. = Erik thought it would be calm. He had planned to read books and renovate the kitchen. But reality was completely different.
+Alva vaknade tidigt varje morgon. Hon ville leka, äta, gå ut och leka igen. Erik var trött hela tiden, och köket blev aldrig klart. = Alva woke up early every morning. She wanted to play, eat, go out and play again. Erik was tired all the time, and the kitchen never got finished.
+Men han upptäckte också något viktigt. Han lärde känna sin dotter på ett nytt sätt. Han såg hennes första ^steg{steps} och hörde hennes första ord: "Pappa!" = But he also discovered something important. He got to know his daughter in a new way. He saw her first steps and heard her first word: "Daddy!"
+När han började jobba igen sa han till sina kollegor: – Det var det ^jobbigaste{hardest} jag har gjort. Och det bästa. = When he started working again he said to his colleagues: "It was the hardest thing I've done. And the best."
