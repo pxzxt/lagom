@@ -68,6 +68,16 @@ export const LANGS = {
     orderTip: 'Chinese order: who · when · where · does what. Time comes early, near the start.', orderRight: 'that’s Chinese word order.',
     voiceMatch: /^zh(-CN|_CN|-Hans)?/i, voiceBoost: /tingting|lili|yu-shu|ting-ting/i,
   },
+  en: {
+    code: 'en', bcp: 'en-GB', name: 'English', native: 'English', from: 'French', band: 'B2 → C1', flag: ['#22407A', '#FFFFFF', '#B23A2E'], speakers: 'English speakers',
+    sample: 'Nice to meet you, Anna.', keys: [], storeKey: 'lagom-progress-en', glossLang: 'fr',
+    hello: (h) => (h < 12 ? 'Good morning' : h >= 18 ? 'Good evening' : 'Hello'),
+    welcome: 'Welcome.', right: 'Right', perfect: 'Spot on', done: 'Done.', almost: 'Nearly.', youKnow: 'You already know this one.',
+    goodWork: 'Well done.', goodPractice: 'Good practice.',
+    more: (n) => (n === 1 ? 'One more new word.' : `${n} more new words.`),
+    orderTip: 'English keeps a strict order: subject, verb, object, then where and when.', orderRight: 'that’s natural English word order.',
+    voiceMatch: /^en[-_](GB|US|IE|AU)/i, voiceBoost: /daniel|serena|kate|arthur|stephanie|jamie/i,
+  },
 };
 
 const KEY = 'lagom-lang';

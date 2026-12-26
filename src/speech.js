@@ -75,6 +75,11 @@ function compareWords(targets, h) {
   const ok = targets.map((t) => {
     if (t === null) return null; // names: spelled many ways, never held against you
     const w = plain(t);
+    if (w.includes(' ')) { // a multi-word expression: every part must be heard
+      const ks = w.split(/\s+/).map((p) => toks.findIndex((x, i) => !used.has(i) && x === p));
+      if (ks.every((k) => k >= 0)) { ks.forEach((k) => used.add(k)); return true; }
+      return false;
+    }
     let k = toks.findIndex((x, i) => !used.has(i) && x === w);
     if (k < 0 && w.length >= 4) k = toks.findIndex((x, i) => !used.has(i) && lev(x, w) <= (w.length >= 7 ? 2 : 1));
     if (k < 0 && /\d/.test(h) && targets.length > 1) return null; // numbers often come back as digits: don't count them against you

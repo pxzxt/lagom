@@ -10,10 +10,11 @@ export { Rating };
 export let content = { words: [], units: [], stories: [], freqTotal: 1 };
 export let words = content.words;
 export async function loadContent(code) {
-  const load = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json'), zh: () => import('./content-zh.json') };
+  const load = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json'), zh: () => import('./content-zh.json'), en: () => import('./content-en.json') };
   const m = await (load[code] || load.sv)();
   content = m.default;
   words = content.words;
+  LEVELS = content.levels || BASE_LEVELS;
 }
 
 // Long-term memory: no same-day learning steps, the session itself handles relearning.
@@ -123,15 +124,17 @@ export function nextStory(state) {
 // Share of everyday Swedish (film & TV dialogue frequency list) made of words you know.
 export function coverage(ids) {
   const sum = ids.reduce((a, id) => a + words[id].count, 0);
-  return sum / content.freqTotal;
+  return ((content.baseCount || 0) + sum) / content.freqTotal;
 }
 
-export const LEVELS = [
+const BASE_LEVELS = [
   { name: 'A1', words: 1000 },
   { name: 'A2', words: 2000 },
   { name: 'B1', words: 3000 },
   { name: 'B2', words: 4000 },
 ];
+// a course can set its own levels (English starts at B2: the basics are assumed)
+export let LEVELS = BASE_LEVELS;
 
 export function levelInfo(known) {
   const next = LEVELS.find((l) => known < l.words) || LEVELS[LEVELS.length - 1];

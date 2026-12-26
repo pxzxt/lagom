@@ -1,0 +1,5 @@
+# Assumed known on top of the 8 000 most frequent forms: contractions (the frequency list splits them) and British spellings.
+i'm you're he's she's it's we're they're i've you've we've they've i'd you'd he'd she'd we'd they'd i'll you'll he'll she'll it'll we'll they'll
+isn't aren't wasn't weren't don't doesn't didn't won't wouldn't can't couldn't shouldn't haven't hasn't hadn't mustn't needn't
+that's there's here's what's who's where's how's let's that'll there'll
+behaviour colour colours favourite neighbour neighbours centre centres theatre metre metres organise organised realise realised recognise recognised apologise apologised travelling travelled cancelled programme labour honour humour flavour defence licence practise grey jewellery tyre tyres cheque mum mums

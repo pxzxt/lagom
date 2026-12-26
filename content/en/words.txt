@@ -1,0 +1,221 @@
+# English B2 → C1, learnt from French. Glosses and translations are in French.
+# Format: lemma | français | kind | forms (comma) | sentence = traduction ; sentence = traduction
+# The 5 000 most frequent English forms are assumed known (see build-content.mjs, BASE_N); only words beyond them,
+# false friends and multi-word expressions (*come up with*) are taught.
+# Word ids are their position in this file: only ever add words at the end.
+
+@unit Faux amis (1)
+actually | en fait, en réalité (pas « actuellement ») | adverb | actually | I thought he was French, but he's *actually* ^Belgian{belge}. = Je pensais qu'il était français, mais en fait il est belge. ; *Actually*, I've changed my mind. = En fait, j'ai changé d'avis.
+eventually | finalement, à la longue (pas « éventuellement ») | adverb | eventually | We got lost, but we *eventually* found the hotel. = On s'est perdus, mais on a fini par trouver l'hôtel. ; She'll understand *eventually*. = Elle finira par comprendre.
+currently | actuellement, en ce moment | adverb | currently | He's *currently* working in London. = Il travaille actuellement à Londres. ; The museum is *currently* closed. = Le musée est fermé en ce moment.
+sensible | raisonnable, sensé (pas « sensible ») | adjective | sensible | That's a *sensible* idea. = C'est une idée raisonnable. ; Be *sensible* and take a coat. = Sois raisonnable et prends un manteau.
+sensitive | sensible, délicat | adjective | sensitive | She's very *sensitive* to ^criticism{la critique}. = Elle est très sensible à la critique. ; This is a *sensitive* subject. = C'est un sujet délicat.
+pretend | faire semblant (pas « prétendre ») | verb | pretend, pretends, pretended, pretending | He *pretended* to be asleep. = Il a fait semblant de dormir. ; Don't *pretend* you didn't see me. = Ne fais pas semblant de ne pas m'avoir vu.
+attend | assister à, aller à (pas « attendre ») | verb | attend, attends, attended, attending | About fifty people *attended* the meeting. = Une cinquantaine de personnes ont assisté à la réunion. ; Which school did you *attend*? = Dans quelle école es-tu allé ?
+assist | aider (pas « assister à ») | verb | assist, assists, assisted, assisting | A nurse *assisted* the doctor. = Une infirmière aidait le médecin. ; How can I *assist* you? = Comment puis-je vous aider ?
+library | bibliothèque (pas « librairie ») | noun | library, libraries | I borrowed this book from the *library*. = J'ai emprunté ce livre à la bibliothèque. ; The *library* is open until eight. = La bibliothèque est ouverte jusqu'à huit heures.
+bookshop | librairie | noun | bookshop, bookshops | There's a nice *bookshop* near the station. = Il y a une jolie librairie près de la gare. ; I bought it in a ^second-hand{d'occasion} *bookshop*. = Je l'ai acheté dans une librairie d'occasion.
+
+@unit Faux amis (2)
+lecture | cours magistral, conférence (pas « lecture ») | noun | lecture, lectures | The *lecture* starts at nine. = Le cours commence à neuf heures. ; She gave a *lecture* on climate change. = Elle a donné une conférence sur le changement climatique.
+injury | blessure (pas « injure ») | noun | injury, injuries | He missed the match because of an *injury*. = Il a raté le match à cause d'une blessure. ; Nobody suffered serious *injuries*. = Personne n'a été gravement blessé.
+resume | reprendre (après une pause) (pas « résumer ») | verb | resume, resumes, resumed, resuming | The meeting will *resume* after lunch. = La réunion reprendra après le déjeuner. ; Classes *resumed* in September. = Les cours ont repris en septembre.
+summary | résumé | noun | summary, summaries | Can you give me a quick *summary*? = Tu peux me faire un rapide résumé ? ; Read the *summary* at the end of the chapter. = Lis le résumé à la fin du chapitre.
+sympathetic | compatissant, compréhensif (pas « sympathique ») | adjective | sympathetic | My boss was very *sympathetic* when my father was ill. = Mon patron a été très compréhensif quand mon père était malade. ; She gave me a *sympathetic* smile. = Elle m'a fait un sourire compatissant.
+deceive | tromper, duper (pas « décevoir ») | verb | deceive, deceives, deceived, deceiving | He *deceived* everyone for years. = Il a trompé tout le monde pendant des années. ; Don't let ^appearances{les apparences} *deceive* you. = Ne te laisse pas tromper par les apparences.
+disappoint | décevoir | verb | disappoint, disappoints, disappointed, disappointing | The film *disappointed* me. = Le film m'a déçu. ; I'm sorry to *disappoint* you. = Je suis désolé de te décevoir.
+fabric | tissu (pas « fabrique ») | noun | fabric, fabrics | This *fabric* is soft and light. = Ce tissu est doux et léger. ; She chose a blue *fabric* for the curtains. = Elle a choisi un tissu bleu pour les rideaux.
+achieve | atteindre, réussir à (pas « achever ») | verb | achieve, achieves, achieved, achieving | She *achieved* all her goals this year. = Elle a atteint tous ses objectifs cette année. ; What do you want to *achieve*? = Qu'est-ce que tu veux accomplir ?
+gentle | doux, délicat (pas « gentil ») | adjective | gentle, gentler, gentlest, gently | Be *gentle* with the baby. = Sois doux avec le bébé. ; There was a *gentle* wind. = Il y avait un vent léger.
+
+@unit Faux amis (3)
+journey | trajet, voyage (pas « journée ») | noun | journey, journeys | The *journey* to work takes an hour. = Le trajet jusqu'au travail prend une heure. ; Have a safe *journey*! = Bon voyage !
+location | emplacement, lieu (pas « location ») | noun | location, locations | The hotel is in a perfect *location*. = L'hôtel est parfaitement situé. ; They changed the *location* of the meeting. = Ils ont changé le lieu de la réunion.
+rent | loyer ; louer | noun | rent, rents, rented, renting | The *rent* is due on Monday. = Le loyer est à payer lundi. ; We *rented* a car for the weekend. = Nous avons loué une voiture pour le week-end.
+notice | remarquer ; préavis | verb | notice, notices, noticed, noticing | Did you *notice* anything strange? = Tu as remarqué quelque chose de bizarre ? ; I didn't *notice* that she had left. = Je n'ai pas remarqué qu'elle était partie.
+demand | exiger ; demande (forte) (pas « demander ») | verb | demand, demands, demanded, demanding | The workers are *demanding* higher wages. = Les ouvriers exigent des salaires plus élevés. ; There's a huge *demand* for nurses. = Il y a une énorme demande d'infirmiers.
+eager | impatient, désireux de | adjective | eager, eagerly | The children were *eager* to open their presents. = Les enfants étaient impatients d'ouvrir leurs cadeaux. ; She's *eager* to learn. = Elle a très envie d'apprendre.
+genuine | authentique, sincère | adjective | genuine, genuinely | Is this a *genuine* diamond? = C'est un vrai diamant ? ; He seemed *genuinely* surprised. = Il avait l'air sincèrement surpris.
+convenient | pratique, qui arrange (pas « convenable ») | adjective | convenient, conveniently | Is Monday *convenient* for you? = Lundi, ça t'arrange ? ; The flat is *conveniently* close to the station. = L'appartement est pratique, tout près de la gare.
+accurate | exact, précis | adjective | accurate, accurately, accuracy | The weather ^forecast{prévision} was ^surprisingly{étonnamment} *accurate*. = La météo était étonnamment juste. ; Please check the *accuracy* of these figures. = Merci de vérifier l'exactitude de ces chiffres.
+naive | naïf | adjective | naive, naively | It was *naive* of me to trust him. = C'était naïf de ma part de lui faire confiance. ; Don't be so *naive*. = Ne sois pas si naïf.
+
+@unit Faire face
+overcome | surmonter | verb | overcome, overcomes, overcame, overcoming | She *overcame* her fear of flying. = Elle a surmonté sa peur de l'avion. ; We have a few problems to *overcome*. = Nous avons quelques problèmes à surmonter.
+cope | s'en sortir, faire face | verb | cope, copes, coped, coping | How do you *cope* with so much stress? = Comment tu gères autant de stress ? ; She's *coping* well after the operation. = Elle s'en sort bien après l'opération.
+endure | endurer, supporter ; durer | verb | endure, endures, endured, enduring | They *endured* a long, cold winter. = Ils ont enduré un long hiver froid. ; Their friendship has *endured* for forty years. = Leur amitié dure depuis quarante ans.
+tolerate | tolérer | verb | tolerate, tolerates, tolerated, tolerating | I won't *tolerate* this kind of behaviour. = Je ne tolérerai pas ce genre de comportement. ; Some plants can *tolerate* very little water. = Certaines plantes supportent très peu d'eau.
+anxiety | anxiété, inquiétude | noun | anxiety, anxieties | Exams cause a lot of *anxiety*. = Les examens causent beaucoup d'anxiété. ; She hid her *anxiety* well. = Elle cachait bien son inquiétude.
+fragile | fragile | adjective | fragile, fragility | Be careful, the glass is *fragile*. = Attention, le verre est fragile. ; The peace between the two countries is still *fragile*. = La paix entre les deux pays reste fragile.
+collapse | s'effondrer ; effondrement | verb | collapse, collapses, collapsed, collapsing | The old bridge *collapsed* in the storm. = Le vieux pont s'est effondré pendant la tempête. ; The company *collapsed* in 2008. = L'entreprise s'est effondrée en 2008.
+shrink | rétrécir, diminuer | verb | shrink, shrinks, shrank, shrunk, shrinking | My ^jumper{pull} *shrank* in the wash. = Mon pull a rétréci au lavage. ; The forest is *shrinking* every year. = La forêt diminue chaque année.
+withdraw | retirer ; se retirer | verb | withdraw, withdraws, withdrew, withdrawn, withdrawing | I need to *withdraw* some cash. = Je dois retirer de l'argent. ; He *withdrew* from the race after an injury. = Il s'est retiré de la course après une blessure.
+resign | démissionner | verb | resign, resigns, resigned, resigning, resignation | The minister *resigned* last night. = Le ministre a démissionné hier soir. ; She handed in her *resignation*. = Elle a remis sa démission.
+
+@unit Négocier
+negotiate | négocier | verb | negotiate, negotiates, negotiated, negotiating, negotiation, negotiations | We *negotiated* a better price. = Nous avons négocié un meilleur prix. ; The *negotiations* lasted all night. = Les négociations ont duré toute la nuit.
+compromise | compromis ; transiger | noun | compromise, compromises, compromised | After hours of talks, they reached a *compromise*. = Après des heures de discussion, ils sont parvenus à un compromis. ; Nobody was willing to *compromise*. = Personne n'était prêt à faire de compromis.
+persuade | persuader, convaincre | verb | persuade, persuades, persuaded, persuading | I *persuaded* him to come with us. = Je l'ai convaincu de venir avec nous. ; She's hard to *persuade*. = Elle est difficile à convaincre.
+ensure | garantir, veiller à ce que | verb | ensure, ensures, ensured, ensuring | Please *ensure* that all windows are closed. = Veuillez vous assurer que toutes les fenêtres sont fermées. ; We'll do everything to *ensure* your safety. = Nous ferons tout pour garantir votre sécurité.
+essential | essentiel, indispensable | adjective | essential, essentially, essentials | Water is *essential* for life. = L'eau est indispensable à la vie. ; *Essentially*, they want more money. = En gros, ils veulent plus d'argent.
+crucial | crucial, décisif | adjective | crucial, crucially | The next few days will be *crucial*. = Les prochains jours seront décisifs. ; Trust is *crucial* in any relationship. = La confiance est essentielle dans toute relation.
+precise | précis | adjective | precise, precisely, precision | Can you be more *precise*? = Tu peux être plus précis ? ; That's *precisely* what I meant. = C'est exactement ce que je voulais dire.
+reliable | fiable | adjective | reliable, reliably, reliability | Is this car *reliable*? = Est-ce que cette voiture est fiable ? ; He's the most *reliable* person I know. = C'est la personne la plus fiable que je connaisse.
+regardless | quand même ; sans tenir compte de (regardless of) | adverb | regardless | Everyone is welcome, *regardless* of age. = Tout le monde est bienvenu, quel que soit l'âge. ; It was raining, but we went out *regardless*. = Il pleuvait, mais nous sommes sortis quand même.
+ultimately | en fin de compte, au bout du compte | adverb | ultimately | *Ultimately*, it's your decision. = En fin de compte, c'est ta décision. ; The plan *ultimately* failed. = Le plan a finalement échoué.
+
+@unit Nuancer
+whereas | alors que (contraste) | word | whereas | He loves the city, *whereas* his wife ^prefers{préfère} the countryside. = Il adore la ville, alors que sa femme préfère la campagne. ; Some students work hard, *whereas* others do nothing. = Certains élèves travaillent dur, tandis que d'autres ne font rien.
+nevertheless | néanmoins, pourtant | adverb | nevertheless | The task was difficult, but *nevertheless* we finished on time. = La tâche était difficile, mais nous avons néanmoins fini à temps. ; It's expensive, but I'll buy it *nevertheless*. = C'est cher, mais je vais l'acheter quand même.
+hence | d'où, par conséquent | adverb | hence | The roads were ^icy{verglacées}, *hence* the delay. = Les routes étaient verglacées, d'où le retard. ; He's from Scotland, *hence* his accent. = Il est écossais, d'où son accent.
+overall | dans l'ensemble ; global | adverb | overall | *Overall*, I'm happy with the results. = Dans l'ensemble, je suis content des résultats. ; The *overall* cost was lower than expected. = Le coût total a été plus bas que prévu.
+roughly | à peu près, environ | adverb | roughly | It takes *roughly* two hours. = Ça prend à peu près deux heures. ; *Roughly* half of the students agreed. = Environ la moitié des élèves étaient d'accord.
+approximately | approximativement, environ | adverb | approximately | The flight takes *approximately* three hours. = Le vol dure environ trois heures. ; *Approximately* 200 people were there. = Environ 200 personnes étaient présentes.
+relatively | relativement | adverb | relatively | The test was *relatively* easy. = Le test était relativement facile. ; Prices here are *relatively* low. = Les prix ici sont relativement bas.
+virtually | pratiquement, quasiment | adverb | virtually | The town was *virtually* empty. = La ville était pratiquement vide. ; It's *virtually* impossible to get a ticket. = C'est quasiment impossible d'avoir un billet.
+utterly | complètement, totalement | adverb | utterly | I was *utterly* exhausted. = J'étais complètement épuisé. ; The idea is *utterly* ridiculous. = L'idée est totalement ridicule.
+thoroughly | à fond, minutieusement | adverb | thoroughly | Read the contract *thoroughly* before you sign. = Lis le contrat attentivement avant de signer. ; I *thoroughly* enjoyed the evening. = J'ai vraiment adoré la soirée.
+
+@unit Trouver ses mots (verbes à particule 1)
+come up with | trouver, imaginer (une idée) | phrasal verb | come up with, comes up with, came up with, coming up with | She *came up with* a brilliant idea. = Elle a eu une idée géniale. ; We need to *come up with* a solution. = Nous devons trouver une solution.
+figure out | comprendre, trouver | phrasal verb | figure out, figures out, figured out, figuring out | I can't *figure out* how this works. = Je n'arrive pas à comprendre comment ça marche. ; Did you *figure out* the answer? = Tu as trouvé la réponse ?
+carry out | mener, effectuer | phrasal verb | carry out, carries out, carried out, carrying out | The tests were *carried out* last year. = Les tests ont été effectués l'année dernière. ; We will *carry out* a full investigation. = Nous mènerons une enquête complète.
+put off | repousser, remettre à plus tard | phrasal verb | put off, puts off, putting off | Stop *putting off* your homework! = Arrête de repousser tes devoirs ! ; The meeting has been *put off* until Friday. = La réunion a été repoussée à vendredi.
+turn down | refuser (une offre) ; baisser (le son) | phrasal verb | turn down, turns down, turned down, turning down | He *turned down* the job offer. = Il a refusé l'offre d'emploi. ; Could you *turn down* the music? = Tu peux baisser la musique ?
+bring up | aborder (un sujet) ; élever (un enfant) | phrasal verb | bring up, brings up, brought up, bringing up | Don't *bring up* politics at dinner. = N'aborde pas la politique au dîner. ; She was *brought up* by her grandmother. = Elle a été élevée par sa grand-mère.
+point out | faire remarquer, signaler | phrasal verb | point out, points out, pointed out, pointing out | She *pointed out* a mistake in my report. = Elle a signalé une erreur dans mon rapport. ; As I *pointed out* earlier, time is short. = Comme je l'ai fait remarquer, le temps presse.
+end up | finir par, se retrouver | phrasal verb | end up, ends up, ended up, ending up | We *ended up* staying until midnight. = On a fini par rester jusqu'à minuit. ; If you're not careful, you'll *end up* in trouble. = Si tu ne fais pas attention, tu vas avoir des ennuis.
+run out of | ne plus avoir de, être à court de | phrasal verb | run out of, runs out of, ran out of, running out of | We've *run out of* milk. = On n'a plus de lait. ; I'm *running out of* patience. = Je commence à perdre patience.
+look forward to | avoir hâte de | phrasal verb | look forward to, looks forward to, looked forward to, looking forward to | I'm *looking forward to* the holidays. = J'ai hâte d'être en vacances. ; We *look forward to* hearing from you. = Dans l'attente de votre réponse.
+
+@unit Agir
+pursue | poursuivre (un but, une carrière) | verb | pursue, pursues, pursued, pursuing | She wants to *pursue* a career in medicine. = Elle veut faire carrière dans la médecine. ; The police *pursued* the car for miles. = La police a poursuivi la voiture sur des kilomètres.
+seize | saisir, s'emparer de | verb | seize, seizes, seized, seizing | You should *seize* this opportunity. = Tu devrais saisir cette occasion. ; Police *seized* two tons of drugs. = La police a saisi deux tonnes de drogue.
+restore | restaurer, rétablir | verb | restore, restores, restored, restoring | They *restored* the old church. = Ils ont restauré la vieille église. ; Power was *restored* after three hours. = Le courant a été rétabli après trois heures.
+adjust | ajuster, s'adapter | verb | adjust, adjusts, adjusted, adjusting, adjustment | You can *adjust* the height of the chair. = On peut régler la hauteur de la chaise. ; It took me a while to *adjust* to the new job. = Il m'a fallu un moment pour m'adapter au nouveau travail.
+resolve | résoudre ; résolution | verb | resolve, resolves, resolved, resolving | The problem was *resolved* quickly. = Le problème a été résolu rapidement. ; We need to *resolve* this before Friday. = Nous devons régler ça avant vendredi.
+confront | affronter, confronter | verb | confront, confronts, confronted, confronting | She finally *confronted* her fears. = Elle a enfin affronté ses peurs. ; He was *confronted* with a difficult choice. = Il s'est retrouvé face à un choix difficile.
+justify | justifier | verb | justify, justifies, justified, justifying, justification | How can you *justify* such a high price? = Comment peux-tu justifier un prix aussi élevé ? ; Her fears were *justified*. = Ses craintes étaient fondées.
+submit | soumettre, remettre | verb | submit, submits, submitted, submitting | Please *submit* your application by Friday. = Merci d'envoyer votre candidature avant vendredi. ; I *submitted* my report yesterday. = J'ai remis mon rapport hier.
+cease | cesser | verb | cease, ceases, ceased, ceasing | The factory *ceased* production in 1990. = L'usine a cessé sa production en 1990. ; He never *ceases* to ^amaze{étonner} me. = Il ne cesse de m'étonner.
+tackle | s'attaquer à (un problème) | verb | tackle, tackles, tackled, tackling | We need to *tackle* climate change now. = Nous devons nous attaquer au changement climatique dès maintenant. ; How would you *tackle* this problem? = Comment aborderais-tu ce problème ?
+
+@unit Juger
+legitimate | légitime | adjective | legitimate, legitimately, legitimacy | That's a *legitimate* question. = C'est une question légitime. ; Is this company *legitimate*? = Est-ce que cette entreprise est sérieuse ?
+relevant | pertinent | adjective | relevant, relevance, irrelevant | That's not *relevant* to our discussion. = Ce n'est pas pertinent pour notre discussion. ; Your age is *irrelevant*. = Ton âge n'a aucune importance.
+consistent | cohérent, constant | adjective | consistent, consistently, consistency | His results have been *consistent* all year. = Ses résultats ont été réguliers toute l'année. ; You need to be *consistent* with children. = Il faut être cohérent avec les enfants.
+efficient | efficace (sans gaspiller) | adjective | efficient, efficiently, efficiency | This new ^heater{chauffage} is much more *efficient*. = Ce nouveau chauffage est bien plus performant. ; She works fast and *efficiently*. = Elle travaille vite et efficacement.
+subtle | subtil | adjective | subtle, subtly | There's a *subtle* difference between the two. = Il y a une différence subtile entre les deux. ; The changes were *subtle* but important. = Les changements étaient discrets mais importants.
+blunt | franc, direct ; émoussé | adjective | blunt, bluntly | To be *blunt*, your work isn't good enough. = Pour être franc, ton travail n'est pas assez bon. ; This knife is *blunt*. = Ce couteau ne coupe plus.
+reckless | imprudent, téméraire | adjective | reckless, recklessly | He was ^fined{condamné à une amende} for *reckless* driving. = Il a eu une amende pour conduite dangereuse. ; It was *reckless* to swim there. = C'était imprudent de nager là.
+hostile | hostile | adjective | hostile, hostility | The crowd was *hostile*. = La foule était hostile. ; They faced *hostility* from the locals. = Ils ont fait face à l'hostilité des habitants.
+ambitious | ambitieux | adjective | ambitious, ambition, ambitions | It's an *ambitious* project. = C'est un projet ambitieux. ; Her *ambition* is to become a judge. = Son ambition est de devenir juge.
+inevitable | inévitable | adjective | inevitable, inevitably | Change is *inevitable*. = Le changement est inévitable. ; *Inevitably*, the project cost more than planned. = Inévitablement, le projet a coûté plus cher que prévu.
+
+@unit Idées et résultats
+outcome | résultat, issue | noun | outcome, outcomes | We're waiting for the *outcome* of the vote. = Nous attendons le résultat du vote. ; Nobody can predict the *outcome*. = Personne ne peut prédire l'issue.
+verdict | verdict | noun | verdict, verdicts | The jury reached a *verdict* after two days. = Le jury a rendu son verdict après deux jours. ; So what's your *verdict* on the new restaurant? = Alors, ton avis sur le nouveau restaurant ?
+capacity | capacité | noun | capacity, capacities | The stadium has a *capacity* of 50,000. = Le stade a une capacité de 50 000 places. ; She has a great *capacity* for work. = Elle a une grande capacité de travail.
+integrity | intégrité | noun | integrity | He's a man of great *integrity*. = C'est un homme d'une grande intégrité. ; The scandal damaged the *integrity* of the election. = Le scandale a nui à l'intégrité de l'élection.
+welfare | bien-être ; aide sociale | noun | welfare | The *welfare* of the children comes first. = Le bien-être des enfants passe avant tout. ; The government is cutting *welfare* spending. = Le gouvernement réduit les dépenses sociales.
+asset | atout ; actif (bien) | noun | asset, assets | Her languages are a real *asset*. = Ses langues sont un vrai atout. ; The company sold some of its *assets*. = L'entreprise a vendu une partie de ses actifs.
+deadline | date limite, échéance | noun | deadline, deadlines | The *deadline* is next Friday. = La date limite est vendredi prochain. ; We missed the *deadline*. = Nous avons raté l'échéance.
+venture | entreprise (risquée) ; s'aventurer | noun | venture, ventures, ventured | Their new business *venture* was a success. = Leur nouvelle entreprise a été un succès. ; Few people *ventured* out in the snow. = Peu de gens se sont aventurés dehors sous la neige.
+breakthrough | percée, avancée majeure | noun | breakthrough, breakthroughs | Scientists have made a major *breakthrough*. = Les scientifiques ont fait une avancée majeure. ; The talks led to a *breakthrough*. = Les discussions ont débouché sur une percée.
+expertise | expertise, savoir-faire | noun | expertise | We need someone with legal *expertise*. = Nous avons besoin de quelqu'un qui a des compétences juridiques. ; Thanks for sharing your *expertise*. = Merci de partager votre savoir-faire.
+
+@unit Expressions (1)
+on the other hand | d'un autre côté, en revanche | expression | on the other hand | The job pays well. *On the other hand*, the hours are long. = Le poste paie bien. En revanche, les horaires sont longs. ; *On the other hand*, it might be fun. = D'un autre côté, ça pourrait être drôle.
+in the long run | à long terme | expression | in the long run | It's cheaper *in the long run*. = C'est moins cher à long terme. ; *In the long run*, hard work pays off. = À la longue, le travail paie.
+to some extent | dans une certaine mesure | expression | to some extent | I agree with you *to some extent*. = Je suis d'accord avec toi dans une certaine mesure. ; *To some extent*, it was our fault. = Dans une certaine mesure, c'était notre faute.
+in terms of | en termes de, du point de vue de | expression | in terms of | *In terms of* price, it's the best option. = Du point de vue du prix, c'est la meilleure option. ; How is she doing *in terms of* health? = Comment va-t-elle, côté santé ?
+as far as i'm concerned | en ce qui me concerne | expression | as far as i'm concerned | *As far as I'm concerned*, the matter is closed. = En ce qui me concerne, l'affaire est close. ; You can do what you like, *as far as I'm concerned*. = Tu peux faire ce que tu veux, en ce qui me concerne.
+by and large | dans l'ensemble | expression | by and large | *By and large*, the trip went well. = Dans l'ensemble, le voyage s'est bien passé. ; People here are, *by and large*, very friendly. = Les gens ici sont, dans l'ensemble, très gentils.
+the bottom line | l'essentiel, le fond du problème | expression | the bottom line | *The bottom line* is that we need more money. = Le fond du problème, c'est qu'il nous faut plus d'argent. ; So what's *the bottom line*? = Alors, qu'est-ce qu'il faut retenir ?
+cut corners | bâcler, faire des économies sur la qualité | expression | cut corners, cutting corners, cuts corners | They *cut corners* and the building wasn't safe. = Ils ont bâclé le travail et le bâtiment n'était pas sûr. ; Don't *cut corners* on safety. = Ne lésine pas sur la sécurité.
+on the fence | indécis | expression | on the fence | I'm still *on the fence* about the job. = J'hésite encore pour le poste. ; Many ^voters{électeurs} are *on the fence*. = Beaucoup d'électeurs sont indécis.
+a blessing in disguise | un mal pour un bien | expression | a blessing in disguise | Losing that job was *a blessing in disguise*. = Perdre ce travail a été un mal pour un bien. ; The rain turned out to be *a blessing in disguise*. = La pluie s'est finalement révélée être un mal pour un bien.
+
+@unit Penser clairement
+assumption | supposition, hypothèse | noun | assumption, assumptions | That's a dangerous *assumption*. = C'est une supposition dangereuse. ; We made the *assumption* that prices would fall. = Nous avons supposé que les prix baisseraient.
+perception | perception, image | noun | perception, perceptions | Our *perception* of time changes with age. = Notre perception du temps change avec l'âge. ; The scandal changed the public *perception* of the company. = Le scandale a changé l'image de l'entreprise auprès du public.
+insight | aperçu, compréhension fine | noun | insight, insights | The book gives a fascinating *insight* into life in prison. = Le livre donne un aperçu fascinant de la vie en prison. ; Thanks for your *insights*. = Merci pour vos éclairages.
+intuition | intuition | noun | intuition, intuitive | My *intuition* told me something was wrong. = Mon intuition m'a dit que quelque chose n'allait pas. ; The ^app{application} is very *intuitive*. = L'application est très intuitive.
+clarity | clarté | noun | clarity | I admire the *clarity* of her writing. = J'admire la clarté de son écriture. ; We need more *clarity* about the rules. = Nous avons besoin de règles plus claires.
+clarify | clarifier, préciser | verb | clarify, clarifies, clarified, clarifying | Could you *clarify* what you mean? = Pourriez-vous préciser ce que vous voulez dire ? ; Let me *clarify* one point. = Permettez-moi de clarifier un point.
+grasp | saisir, comprendre ; prise | verb | grasp, grasps, grasped, grasping | It took me a while to *grasp* the idea. = Il m'a fallu un moment pour saisir l'idée. ; She has a good *grasp* of ^maths{les maths}. = Elle a une bonne maîtrise des maths.
+interpret | interpréter | verb | interpret, interprets, interpreted, interpreting, interpretation | How do you *interpret* these results? = Comment interprètes-tu ces résultats ? ; That's one possible *interpretation*. = C'est une interprétation possible.
+hypothesis | hypothèse (scientifique) | noun | hypothesis, hypotheses | The results support our *hypothesis*. = Les résultats confirment notre hypothèse. ; We tested three *hypotheses*. = Nous avons testé trois hypothèses.
+dilemma | dilemme | noun | dilemma, dilemmas | I'm facing a real *dilemma*. = Je suis face à un vrai dilemme. ; It's a moral *dilemma*. = C'est un dilemme moral.
+
+@unit Évaluer
+assess | évaluer | verb | assess, assesses, assessed, assessing, assessment | Doctors are *assessing* his condition. = Les médecins évaluent son état. ; The *assessment* takes two hours. = L'évaluation dure deux heures.
+evaluate | évaluer (en détail) | verb | evaluate, evaluates, evaluated, evaluating, evaluation | We need to *evaluate* the risks. = Nous devons évaluer les risques. ; Each project is *evaluated* by experts. = Chaque projet est évalué par des experts.
+verify | vérifier | verb | verify, verifies, verified, verifying | Please *verify* your email address. = Veuillez vérifier votre adresse e-mail. ; The story could not be *verified*. = L'histoire n'a pas pu être vérifiée.
+sufficient | suffisant | adjective | sufficient, sufficiently | There isn't *sufficient* evidence. = Il n'y a pas de preuves suffisantes. ; Is the room *sufficiently* large? = La pièce est-elle assez grande ?
+adequate | adéquat, suffisant | adjective | adequate, adequately, inadequate | The pay is barely *adequate*. = Le salaire est à peine suffisant. ; The hospital's equipment is *inadequate*. = L'équipement de l'hôpital est insuffisant.
+thorough | minutieux, approfondi | adjective | thorough | The police carried out a *thorough* search. = La police a mené une fouille minutieuse. ; She's very *thorough* in her work. = Elle est très consciencieuse dans son travail.
+vague | vague, flou | adjective | vague, vaguely | His answer was very *vague*. = Sa réponse était très floue. ; I *vaguely* remember her. = Je me souviens vaguement d'elle.
+apparent | apparent, évident | adjective | apparent, apparently | For no *apparent* reason, he left. = Sans raison apparente, il est parti. ; *Apparently*, the shop is closing. = Apparemment, le magasin va fermer.
+plausible | plausible | adjective | plausible | His excuse sounded *plausible*. = Son excuse semblait plausible. ; It's a *plausible* explanation. = C'est une explication plausible.
+flawed | défectueux, imparfait | adjective | flawed, flaw, flaws | The study was deeply *flawed*. = L'étude comportait de graves défauts. ; Every plan has its *flaws*. = Chaque plan a ses défauts.
+
+@unit Avancer
+gradually | progressivement | adverb | gradually, gradual | The pain *gradually* disappeared. = La douleur a progressivement disparu. ; There's been a *gradual* ^improvement{amélioration}. = Il y a eu une amélioration progressive.
+steadily | régulièrement, de façon constante | adverb | steadily, steady | Prices have ^risen{augmenté} *steadily*. = Les prix ont augmenté régulièrement. ; She has a *steady* job. = Elle a un emploi stable.
+increasingly | de plus en plus | adverb | increasingly | It's becoming *increasingly* difficult to find a flat. = Il devient de plus en plus difficile de trouver un appartement. ; He was *increasingly* worried. = Il était de plus en plus inquiet.
+initially | au départ, initialement | adverb | initially, initial | *Initially*, I didn't like him. = Au départ, je ne l'aimais pas. ; My *initial* reaction was shock. = Ma première réaction a été le choc.
+emerge | émerger, apparaître | verb | emerge, emerges, emerged, emerging | New problems *emerged* during the tests. = De nouveaux problèmes sont apparus pendant les tests. ; It later *emerged* that he had lied. = On a appris plus tard qu'il avait menti.
+evolve | évoluer | verb | evolve, evolves, evolved, evolving | Languages *evolve* over time. = Les langues évoluent avec le temps. ; The project has *evolved* a lot. = Le projet a beaucoup évolué.
+boost | stimuler, booster ; coup de pouce | verb | boost, boosts, boosted, boosting | The new park has *boosted* ^tourism{le tourisme}. = Le nouveau parc a stimulé le tourisme. ; Winning gave her confidence a real *boost*. = Gagner lui a vraiment donné confiance.
+decline | déclin ; baisser ; décliner (une offre) | noun | decline, declines, declined, declining | There's been a sharp *decline* in sales. = Il y a eu une forte baisse des ventes. ; She ^politely{poliment} *declined* the invitation. = Elle a poliment décliné l'invitation.
+momentum | élan, dynamique | noun | momentum | The campaign is ^gaining{prend} *momentum*. = La campagne prend de l'ampleur. ; We can't lose *momentum* now. = On ne peut pas perdre notre élan maintenant.
+trend | tendance | noun | trend, trends | It's a worrying *trend*. = C'est une tendance inquiétante. ; She always follows the latest *trends*. = Elle suit toujours les dernières tendances.
+
+@unit Verbes à particule (2)
+set up | créer, installer | phrasal verb | set up, sets up, setting up | She *set up* her own company at 25. = Elle a créé sa propre entreprise à 25 ans. ; Can you help me *set up* the ^printer{imprimante}? = Tu peux m'aider à installer l'imprimante ?
+look into | examiner, se pencher sur | phrasal verb | look into, looks into, looked into, looking into | The police are *looking into* the matter. = La police examine l'affaire. ; I'll *look into* it tomorrow. = Je m'en occupe demain.
+rule out | exclure, écarter | phrasal verb | rule out, rules out, ruled out, ruling out | The doctor *ruled out* a broken bone. = Le médecin a écarté une fracture. ; We can't *rule out* the possibility. = On ne peut pas exclure cette possibilité.
+take over | reprendre, prendre le contrôle | phrasal verb | take over, takes over, took over, taken over, taking over | A bigger company *took over* the firm. = Une plus grande entreprise a racheté la société. ; Can you *take over* while I'm away? = Tu peux prendre le relais pendant mon absence ?
+get over | se remettre de | phrasal verb | get over, gets over, got over, getting over | It took her months to *get over* the ^break-up{rupture}. = Il lui a fallu des mois pour se remettre de la rupture. ; I can't *get over* how big he's got! = Je n'en reviens pas de voir comme il a grandi !
+keep up with | suivre (le rythme), se tenir au courant | phrasal verb | keep up with, keeps up with, kept up with, keeping up with | It's hard to *keep up with* the news. = C'est difficile de suivre l'actualité. ; Slow down, I can't *keep up with* you! = Ralentis, je n'arrive pas à te suivre !
+make up for | compenser, rattraper | phrasal verb | make up for, makes up for, made up for, making up for | I'll *make up for* lost time. = Je vais rattraper le temps perdu. ; Nothing can *make up for* what happened. = Rien ne peut compenser ce qui s'est passé.
+cut down on | réduire (sa consommation de) | phrasal verb | cut down on, cuts down on, cutting down on | I'm trying to *cut down on* sugar. = J'essaie de manger moins de sucre. ; We need to *cut down on* costs. = Nous devons réduire les coûts.
+give in | céder | phrasal verb | give in, gives in, gave in, given in, giving in | After hours of crying, his parents *gave in*. = Après des heures de pleurs, ses parents ont cédé. ; Don't *give in* to pressure. = Ne cède pas à la pression.
+back up | soutenir ; sauvegarder | phrasal verb | back up, backs up, backed up, backing up | Can you *back up* your claims with evidence? = Peux-tu étayer tes affirmations par des preuves ? ; Always *back up* your files. = Sauvegarde toujours tes fichiers.
+
+@unit Avec le recul
+hindsight | recul (après coup) | noun | hindsight | In *hindsight*, I should have said no. = Avec le recul, j'aurais dû dire non. ; *Hindsight* is a wonderful thing. = C'est facile après coup.
+regret | regretter ; regret | verb | regret, regrets, regretted, regretting | I *regret* not travelling more. = Je regrette de ne pas avoir plus voyagé. ; I have no *regrets*. = Je n'ai aucun regret.
+setback | revers, contretemps | noun | setback, setbacks | The injury was a major *setback*. = La blessure a été un sérieux revers. ; Despite a few *setbacks*, the project succeeded. = Malgré quelques contretemps, le projet a réussi.
+overlook | négliger, ne pas voir ; donner sur | verb | overlook, overlooks, overlooked, overlooking | We *overlooked* an important detail. = Nous avons négligé un détail important. ; Our room *overlooks* the sea. = Notre chambre donne sur la mer.
+neglect | négliger ; négligence | verb | neglect, neglects, neglected, neglecting | He *neglected* his health for years. = Il a négligé sa santé pendant des années. ; The garden has been *neglected*. = Le jardin a été laissé à l'abandon.
+dwell on | ressasser | phrasal verb | dwell on, dwells on, dwelt on, dwelled on, dwelling on | Don't *dwell on* your mistakes. = Ne ressasse pas tes erreurs. ; There's no point *dwelling on* the past. = Ça ne sert à rien de ressasser le passé.
+reluctant | réticent | adjective | reluctant, reluctantly, reluctance | She was *reluctant* to admit she was wrong. = Elle avait du mal à admettre qu'elle avait tort. ; He *reluctantly* agreed. = Il a accepté à contrecœur.
+deliberate | délibéré, intentionnel | adjective | deliberate, deliberately | It was a *deliberate* attack. = C'était une attaque délibérée. ; Did you do that *deliberately*? = Tu l'as fait exprès ?
+seldom | rarement | adverb | seldom | We *seldom* go out these days. = Nous sortons rarement ces temps-ci. ; *Seldom* have I seen such a mess. = J'ai rarement vu un tel désordre.
+albeit | bien que, quoique | word | albeit | He agreed, *albeit* reluctantly. = Il a accepté, bien qu'à contrecœur. ; It was a success, *albeit* a small one. = Ce fut un succès, quoique modeste.
+
+@unit Société
+inequality | inégalité | noun | inequality, inequalities | *Inequality* has grown in many countries. = Les inégalités ont augmenté dans de nombreux pays. ; We must reduce *inequalities* in health. = Nous devons réduire les inégalités de santé.
+diversity | diversité | noun | diversity, diverse | The city is famous for its *diversity*. = La ville est célèbre pour sa diversité. ; We have a very *diverse* team. = Nous avons une équipe très variée.
+consensus | consensus | noun | consensus | There's a broad *consensus* among scientists. = Il y a un large consensus parmi les scientifiques. ; We failed to reach a *consensus*. = Nous ne sommes pas parvenus à un consensus.
+controversy | controverse, polémique | noun | controversy, controversial | The decision caused a lot of *controversy*. = La décision a fait beaucoup de bruit. ; It's a *controversial* subject. = C'est un sujet controversé.
+stance | position, prise de position | noun | stance, stances | What's the party's *stance* on taxes? = Quelle est la position du parti sur les impôts ? ; She took a firm *stance* against the plan. = Elle a pris position fermement contre le projet.
+mandatory | obligatoire | adjective | mandatory | Wearing a helmet is *mandatory*. = Le port du casque est obligatoire. ; The course is *mandatory* for all staff. = La formation est obligatoire pour tout le personnel.
+impose | imposer | verb | impose, imposes, imposed, imposing | The government *imposed* new taxes. = Le gouvernement a imposé de nouvelles taxes. ; I don't want to *impose* on you. = Je ne veux pas te déranger.
+comply | se conformer à, respecter | verb | comply, complies, complied, complying, compliance | All products must *comply* with safety rules. = Tous les produits doivent respecter les règles de sécurité. ; He refused to *comply*. = Il a refusé d'obtempérer.
+uphold | maintenir, faire respecter | verb | uphold, upholds, upheld, upholding | Judges must *uphold* the law. = Les juges doivent faire respecter la loi. ; The court *upheld* the decision. = Le tribunal a confirmé la décision.
+unprecedented | sans précédent | adjective | unprecedented | We're living in *unprecedented* times. = Nous vivons une époque sans précédent. ; The crisis reached an *unprecedented* scale. = La crise a atteint une ampleur sans précédent.
+
+@unit Expressions (2)
+hit the nail on the head | mettre le doigt dessus | expression | hit the nail on the head, hits the nail on the head | You've *hit the nail on the head*. = Tu as mis le doigt dessus. ; She *hit the nail on the head* with that comment. = Elle a vu juste avec ce commentaire.
+the elephant in the room | le sujet que tout le monde évite | expression | the elephant in the room | Money was *the elephant in the room*. = L'argent était le sujet que tout le monde évitait. ; Let's talk about *the elephant in the room*. = Parlons de ce que tout le monde évite.
+beat around the bush | tourner autour du pot | expression | beat around the bush, beating around the bush | Stop *beating around the bush* and tell me. = Arrête de tourner autour du pot et dis-le-moi. ; I won't *beat around the bush*. = Je ne vais pas tourner autour du pot.
+under the weather | patraque, pas en forme | expression | under the weather | I'm feeling a bit *under the weather*. = Je me sens un peu patraque. ; She stayed home because she was *under the weather*. = Elle est restée chez elle parce qu'elle n'était pas en forme.
+a piece of cake | du gâteau, très facile | expression | a piece of cake | The exam was *a piece of cake*. = L'examen était du gâteau. ; Don't worry, it's *a piece of cake*. = Ne t'inquiète pas, c'est facile.
+break the ice | briser la glace | expression | break the ice, broke the ice, breaking the ice | He told a joke to *break the ice*. = Il a raconté une blague pour briser la glace. ; A game helped *break the ice*. = Un jeu a aidé à briser la glace.
+in a nutshell | en bref, en un mot | expression | in a nutshell | *In a nutshell*, we need more time. = En bref, il nous faut plus de temps. ; That's the plan *in a nutshell*. = Voilà le projet en résumé.
+take something for granted | considérer comme acquis | expression | take for granted, takes for granted, took for granted, taken for granted | Don't *take for granted* the people you love. = Ne considère pas comme acquis les gens que tu aimes. ; We *took for granted* that he would come. = Nous étions sûrs qu'il viendrait.
+get the hang of | prendre le coup de main | expression | get the hang of, got the hang of, getting the hang of | You'll soon *get the hang of* it. = Tu vas vite prendre le coup de main. ; I'm finally *getting the hang of* driving. = Je commence enfin à savoir conduire.
+it's not my cup of tea | ce n'est pas mon truc | expression | not my cup of tea | Opera is *not my cup of tea*. = L'opéra, ce n'est pas mon truc. ; Camping is really *not my cup of tea*. = Le camping, ce n'est vraiment pas mon truc.

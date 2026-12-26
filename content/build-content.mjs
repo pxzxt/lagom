@@ -18,6 +18,7 @@ const NAMES_BY = {
   fr: ['anna', 'paul', 'marie', 'léa', 'thomas', 'julie', 'paris', 'lyon', 'france', 'marseille'],
   it: ['anna', 'marco', 'giulia', 'luca', 'sofia', 'paolo', 'roma', 'milano', 'italia', 'napoli', 'firenze', 'parigi', 'america', 'rossi', 'africa', 'francia', 'sardegna'],
   zh: ['安娜', '王明', '李华', '小明', '大卫', '北京', '上海', '中国', '王', '李'],
+  en: ['anna', 'tom', 'sarah', 'james', 'emma', 'david', 'london', 'england', 'britain', 'america', 'europe', 'france', 'paris', 'new', 'york', 'sophie', 'ben', 'lucy', 'oliver', 'mark', 'kate', 'jack', 'chen', 'priya', 'raj', 'india', 'china', 'scotland', 'manchester', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'january', 'february', 'march', 'april', 'june', 'july', 'august', 'september', 'october', 'november', 'december', 'english', 'french', 'british', 'american', 'european', 'christmas', 'internet', 'covid'],
   es: ['anna', 'carlos', 'lucía', 'pablo', 'elena', 'javier', 'madrid', 'españa', 'barcelona', 'sevilla', 'méxico'],
 };
 const NAMES = new Set(NAMES_BY[lang]);
@@ -45,14 +46,24 @@ if (lang !== 'sv') {
 
 const freq = new Map();
 let freqTotal = 0;
+// English is taught from B2: the most frequent forms are assumed known ("base") and never taught
+const BASE = new Set();
+const BASE_N = 8000;
+let rank = 0;
 for (const line of fs.readFileSync(freqFile, 'utf8').split('\n')) {
   const [w, c] = line.trim().split(' ');
   if (!w) continue;
   freq.set(w, Number(c));
   freqTotal += Number(c);
+  if (lang === 'en' && ++rank <= BASE_N) BASE.add(w);
+}
+if (lang === 'en') {
+  const extra = path.join(dir, 'base.txt');
+  if (fs.existsSync(extra)) for (const w of fs.readFileSync(extra, 'utf8').split(/\s+/)) if (w && !w.startsWith('#')) BASE.add(w.toLowerCase());
+  for (const w of [...BASE]) { BASE.add(w + "'s"); BASE.add(w + "s'"); }
 }
 
-const TOKEN = new RegExp(`(\\^?\\*(?:${WORD})\\*(?:\\{[^}]*\\})?|\\^?(?:${WORD})(?:\\{[^}]*\\})?)`, 'iu');
+const TOKEN = new RegExp(`(\\^?\\*[\\p{L}'’-]+(?: [\\p{L}'’-]+)+\\*(?:\\{[^}]*\\})?|\\^?\\*(?:${WORD})\\*(?:\\{[^}]*\\})?|\\^?(?:${WORD})(?:\\{[^}]*\\})?)`, 'iu');
 const WORD_ONE = WORD_APP.replace('(?=\\p{L})', '');
 const ONE = new RegExp(`^(\\^?)(\\*?)(${WORD_ONE})\\*?(?:\\{([^}]*)\\})?$`, 'iu');
 
@@ -61,6 +72,8 @@ function segment(text) {
   const out = [];
   for (const part of text.split(TOKEN)) {
     if (!part) continue;
+    const mw = part.match(/^(\^?)\*([^*]+ [^*]+)\*(?:\{([^}]*)\})?$/u); // multi-word target: *come up with*
+    if (mw) { out.push({ t: mw[2], kind: 'word', pale: mw[1] === '^', target: true, gloss: mw[3] }); continue; }
     const m = part.match(ONE);
     if (m) out.push({ t: m[3], kind: 'word', pale: m[1] === '^', target: m[2] === '*', gloss: m[4] });
     else out.push({ t: part, kind: 'sep' });
@@ -84,9 +97,35 @@ for (const raw of fs.readFileSync(path.join(dir, 'words.txt'), 'utf8').split('\n
     ex: exs.split(' ; ').map((e) => { const [sv, tr] = e.split(' = '); return { sv: sv.trim(), en: (tr || '').trim() }; }),
   };
   for (const f of w.forms) if (!formOwner.has(f)) formOwner.set(f, w.id);
-  w.pic = lang === 'sv' ? (PICS.has(lemma) ? lemma : undefined) : picByEn.get(en.split(/[;,(]/)[0].trim().toLowerCase());
+  w.pic = lang === 'sv' ? (PICS.has(lemma) ? lemma : undefined) : lang === 'en' ? picByEn.get(lemma.toLowerCase()) : picByEn.get(en.split(/[;,(]/)[0].trim().toLowerCase());
   units[unit].words.push(w.id);
   words.push(w);
+}
+
+// multi-word forms (come up with, in a nutshell…) found in running text become one tappable word
+const MULTI = [...formOwner.keys()].filter((f) => f.includes(' ')).sort((a, b) => b.split(' ').length - a.split(' ').length);
+function mergeMulti(segs) {
+  if (!MULTI.length) return segs;
+  const out = [];
+  for (let i = 0; i < segs.length; i++) {
+    let done = false;
+    if (segs[i].kind === 'word' && !segs[i].target && !segs[i].pale) {
+      for (const f of MULTI) {
+        const parts = f.split(' ');
+        let k = i, ok = true;
+        const texts = [];
+        for (let p = 0; p < parts.length; p++) {
+          const sg = segs[k];
+          if (!sg || sg.kind !== 'word' || sg.target || sg.pale || sg.t.toLowerCase().replace(/’/g, "'") !== parts[p]) { ok = false; break; }
+          texts.push(sg.t);
+          if (p < parts.length - 1) { if (!segs[k + 1] || segs[k + 1].t !== ' ') { ok = false; break; } k += 2; } else k += 1;
+        }
+        if (ok) { out.push({ t: texts.join(' '), kind: 'word' }); i = k - 1; done = true; break; }
+      }
+    }
+    if (!done) out.push(segs[i]);
+  }
+  return out;
 }
 
 const lemmaIndex = new Map(words.map((w) => [w.lemma.toLowerCase(), w.id]));
@@ -101,6 +140,7 @@ function resolve(seg, knownMax, where, self) {
     if (owner === undefined && !seg.gloss) errors.push(`${where}: pale word "${seg.t}" has no gloss`);
     return { ...seg, w: owner, gloss: seg.gloss || (owner !== undefined ? words[owner].en : undefined) };
   }
+  if (BASE.has(lw) && !seg.target && owner === undefined) return { ...seg, name: true, base: true };
   if (owner === undefined) { errors.push(`${where}: unknown word "${seg.t}"`); return seg; }
   if (!seg.target && owner >= knownMax && owner !== self) errors.push(`${where}: "${seg.t}" (${words[owner].lemma}) is not known yet`);
   return { ...seg, w: owner };
@@ -108,7 +148,7 @@ function resolve(seg, knownMax, where, self) {
 
 for (const w of words) {
   w.ex = w.ex.map((e, i) => {
-    const segs = segment(e.sv).map((s) => (s.kind === 'word' ? resolve(s, w.id, `${w.lemma} ex${i + 1}`, w.id) : s));
+    const segs = mergeMulti(segment(e.sv)).map((s) => (s.kind === 'word' ? resolve(s, w.id, `${w.lemma} ex${i + 1}`, w.id) : s));
     const tgt = segs.find((s) => s.target);
     if (!tgt) errors.push(`${w.lemma} ex${i + 1}: no *target*`);
     else if (!w.forms.includes(tgt.t.toLowerCase().replace(/’/g, "'"))) errors.push(`${w.lemma} ex${i + 1}: target "${tgt.t}" not in forms`);
@@ -131,7 +171,7 @@ for (const raw of fs.readFileSync(path.join(dir, 'stories.txt'), 'utf8').split('
   }
   const [sv, en] = line.split(' = ');
   const knownMax = units.slice(0, cur.after).reduce((a, u) => a + u.words.length, 0);
-  const segs = segment(sv.trim()).map((s) => (s.kind === 'word' ? resolve(s, knownMax, `story ${cur.id}`) : s));
+  const segs = mergeMulti(segment(sv.trim())).map((s) => (s.kind === 'word' ? resolve(s, knownMax, `story ${cur.id}`) : s));
   cur.paras.push({ segs, en: (en || '').trim() });
 }
 // ---- dialogues: you take part. "A:" lines are the other person; "> right = en || wrong = en || wrong = en" is your turn.
@@ -139,7 +179,7 @@ const dialogues = [];
 const dFile = path.join(dir, 'dialogues.txt');
 if (fs.existsSync(dFile)) {
   let d = null;
-  const seg = (t, where) => segment(t.trim()).map((s) => (s.kind === 'word' ? resolve(s, words.length, where) : s));
+  const seg = (t, where) => mergeMulti(segment(t.trim())).map((s) => (s.kind === 'word' ? resolve(s, words.length, where) : s));
   for (const raw of fs.readFileSync(dFile, 'utf8').split('\n')) {
     const line = raw.trim();
     if (!line || line.startsWith('#')) continue;
@@ -204,6 +244,11 @@ if (fs.existsSync(pairFile)) {
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, dialogues, freqTotal };
+if (lang === 'en') {
+  // base forms count as known for coverage; a taught word owns its forms, so they are not counted twice
+  out.baseCount = [...BASE].filter((f) => !formOwner.has(f)).reduce((a, f) => a + (freq.get(f) || 0), 0);
+  out.levels = [{ name: 'B2', words: 600 }, { name: 'C1', words: 1500 }, { name: 'C1+', words: 2500 }];
+}
 if (lang === 'ru') {
   // which vowel is stressed in each form shown to the learner (one-vowel words and ё need no mark)
   const VOW = /[аеёиоуыэюя]/g;

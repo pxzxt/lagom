@@ -527,6 +527,7 @@ export function Flag({ code, size = 18 }) {
   const h = Math.round(size * 0.7);
   if (code === 'sv') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 16 10" style="border-radius:2px;flex-shrink:0"><rect width="16" height="10" fill={c[0]} /><path d="M5 0v10M0 5h16" stroke={c[1]} stroke-width="2" /></svg>;
   if (code === 'zh') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><path d="M2.5 1.2l.55 1.7h1.8l-1.45 1.05.55 1.7-1.45-1.05-1.45 1.05.55-1.7L.15 2.9h1.8z" fill={c[1]} /></svg>;
+  if (code === 'en') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><path d="M0 0L15 10M15 0L0 10" stroke={c[1]} stroke-width="2" /><path d="M0 0L15 10M15 0L0 10" stroke={c[2]} stroke-width="0.7" /><path d="M7.5 0v10M0 5h15" stroke={c[1]} stroke-width="3" /><path d="M7.5 0v10M0 5h15" stroke={c[2]} stroke-width="1.6" /></svg>;
   if (code === 'es') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><rect y="2.5" width="15" height="5" fill={c[1]} /></svg>;
   if (code === 'ru') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="15" height="10" fill={c[0]} /><rect y="3.33" width="15" height="3.34" fill={c[1]} /><rect y="6.66" width="15" height="3.34" fill={c[2]} /></svg>;
   return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="5" height="10" fill={c[0]} /><rect x="5" width="5" height="10" fill={c[1]} /><rect x="10" width="5" height="10" fill={c[2]} /></svg>;
@@ -547,7 +548,7 @@ export function LanguagePicker({ current, onClose, progress = {} }) {
               <Flag code={l.code} size={34} />
               <span style="flex:1;text-align:left">
                 <span lang={l.code} style="display:block;font-family:var(--serif);font-size:26px;font-weight:600">{l.native}</span>
-                <span style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{l.name} from English{progress[l.code] ? ` · ${progress[l.code]} words learnt` : ''}</span>
+                <span style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{l.name} from {l.from || 'English'}{l.band ? ` · ${l.band}` : ''}{progress[l.code] ? ` · ${progress[l.code]} words learnt` : ''}</span>
               </span>
               <span style="font-size:14px;font-weight:600;color:var(--sage-deep)">{l.code === current ? 'Learning now' : progress[l.code] ? 'Continue' : 'Start'}</span>
             </button>
