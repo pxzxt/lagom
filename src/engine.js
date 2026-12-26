@@ -1,3 +1,4 @@
+import { speakingReady } from './speech.js';
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
 import { hasPicture } from './pictures.js';
 import { wordsOf, strip, noMarks } from './tokens.js';
@@ -296,7 +297,24 @@ export function buildRound(state, { extra = 0, voice = false, short = false, bus
     const id = state.introduced[Math.floor(Math.random() * state.introduced.length)];
     items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });
   }
+  if (speakingReady(state)) addSpeaking(state, items, short || busy ? 1 : 2);
   return { mode: 'learn', items, fresh, startedAt: Date.now() };
+}
+
+// Say it aloud: words you have already met, in a sentence you have seen, spread through the round.
+function addSpeaking(state, items, n) {
+  const seen = new Set(state.introduced);
+  const pool = items.filter((x) => (x.type === 'meaning' || x.type === 'write' || x.type === 'picture' || x.type === 'hear') && !x.first && seen.has(x.w));
+  const met = items.filter((x) => x.type === 'intro').map((x) => ({ w: x.w, ex: 0 }));
+  const cand = shuffle([...pool.map((x) => ({ w: x.w, ex: x.ex || 0 })), ...met]).filter((c) => words[c.w].ex[c.ex] && words[c.w].ex[c.ex].segs.filter((g) => g.kind === 'word').length <= 9);
+  const used = new Set();
+  const pick = cand.filter((c) => !used.has(c.w) && used.add(c.w)).slice(0, n);
+  pick.forEach((c, k) => {
+    const at = Math.min(items.length, Math.floor(items.length * (n === 1 ? 0.7 : k === 0 ? 0.5 : 0.9)));
+    // never before the word itself has been introduced
+    const intro = items.findIndex((x) => x.type === 'intro' && x.w === c.w);
+    items.splice(Math.max(at, intro + 1), 0, { type: 'speak', w: c.w, ex: c.ex });
+  });
 }
 
 // Some recognition items become "listen without reading, pick the meaning": reviews of words
@@ -326,6 +344,7 @@ export function buildPractice(state, { voice = false, size = 20 } = {}) {
     const id = scored[0];
     items.splice(4, 0, { type: 'listen', w: id, ex: pickExample(id), practice: true });
   }
+  if (speakingReady(state) && items.length > 6) [3, 12].forEach((at) => { const x = items[at]; if (x) items.splice(at, 0, { type: 'speak', w: x.w, ex: pickExample(x.w), practice: true }); });
   return { mode: 'practice', items, fresh: [], startedAt: Date.now() };
 }
 

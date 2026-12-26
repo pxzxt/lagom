@@ -6,6 +6,7 @@ import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
 import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb } from './ui.jsx';
+import { recognise, compare, speechErrorText, blockSpeaking, micAvailable } from './speech.js';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
@@ -358,6 +359,117 @@ function Hear({ item, known, onAnswer, onNext }) {
   );
 }
 
+
+/* ---------- say it: the microphone listens and checks each word ---------- */
+export const micIcon = <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" /></svg>;
+const wordSegs = (segs) => segs.filter((x) => x.kind === 'word');
+
+// One listening attempt, shared by exercises and stories. Returns { listen, state, result, error, partial }.
+export function useMic(segs) {
+  const [st, setSt] = useState('idle'); // idle | listening | done | error
+  const [partial, setPartial] = useState('');
+  const [result, setResult] = useState(null);
+  const [error, setError] = useState('');
+  const handle = useRef(null);
+  useEffect(() => () => handle.current && handle.current.stop(), []);
+  const listen = () => {
+    if (st === 'listening') { handle.current && handle.current.stop(); return; }
+    setPartial(''); setError(''); setResult(null); setSt('listening');
+    handle.current = recognise(setPartial);
+    handle.current.promise.then((heard) => {
+      const r = compare(wordSegs(segs).map((x) => (x.name ? null : x.t)), heard);
+      if (!heard.length) { setError(speechErrorText('no-speech')); setSt('error'); return; }
+      setResult(r); setSt('done');
+    }).catch((e) => {
+      const code = e.message;
+      if (code === 'not-allowed' || code === 'service-not-allowed' || code === 'network') blockSpeaking();
+      setError(speechErrorText(code)); setSt('error');
+    });
+  };
+  return { listen, st, partial, result, error };
+}
+
+// The sentence with each word marked as heard (green) or not (amber).
+export function SaidLine({ segs, result, size = 'clamp(28px,3.6vw,40px)' }) {
+  let k = -1;
+  return (
+    <p lang={L.code} class="sv said" style={`margin:0;font-size:${size};line-height:1.45`}>
+      {segs.map((x) => {
+        if (x.kind !== 'word') return x.t;
+        k++;
+        const cls = !result ? '' : result.ok[k] ? 'said-ok' : 'said-miss';
+        return <span class={cls}>{rb(x.t)}</span>;
+      })}
+    </p>
+  );
+}
+
+export function MicButton({ mic, size = 92 }) {
+  return (
+    <button class={'mic' + (mic.st === 'listening' ? ' on' : '')} aria-label={mic.st === 'listening' ? 'Stop listening' : 'Speak now'} onClick={mic.listen}
+      style={`width:${size}px;height:${size}px`}>{micIcon}</button>
+  );
+}
+
+// Read a story paragraph aloud: says which words didn't come through.
+function ParaMic({ segs }) {
+  const mic = useMic(segs);
+  const ws = segs.filter((x) => x.kind === 'word');
+  const missed = mic.result ? [...new Set(ws.filter((_, k) => !mic.result.ok[k]).map((x) => x.t))] : [];
+  return (
+    <>
+      <button class={'mic mic-small' + (mic.st === 'listening' ? ' on' : '')} aria-label={mic.st === 'listening' ? 'Stop listening' : 'Read this paragraph aloud'} onClick={mic.listen}>{micIcon}</button>
+      <span lang="en" role="status" style="font-size:13px;color:var(--muted)">
+        {mic.st === 'listening' ? 'Listening… read the paragraph'
+          : mic.st === 'error' ? <span style="color:var(--wrong)">{mic.error}</span>
+          : mic.result ? (missed.length ? <>{Math.round(mic.result.score * 100)} % clear · practise <span lang={L.code} class="sv" style="color:#B7791F;font-size:15px">{missed.slice(0, 6).map((t) => acc(t)).reduce((a, b) => [a, ' · ', b])}</span></> : <span style="color:var(--sage)">Every word came through clearly.</span>)
+          : ''}
+      </span>
+    </>
+  );
+}
+
+function Speak({ item, known, onNext, onSkipAll }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const text = sentenceText(ex.segs);
+  const mic = useMic(ex.segs);
+  const [tries, setTries] = useState(0);
+  useEffect(() => { const t = setTimeout(() => speak(text, 0.85), 300); return () => clearTimeout(t); }, []);
+  useEffect(() => { if (mic.st === 'done' || mic.st === 'error') setTries((n) => n + 1); }, [mic.st]);
+  const pct = mic.result ? Math.round(mic.result.score * 100) : 0;
+  const good = mic.result && mic.result.score >= 0.75;
+  const blocked = mic.st === 'error' && /internet|isn’t allowed|No microphone/.test(mic.error);
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:5vh">
+      <h1 style="margin:0;font-size:18px;font-weight:600">Say it aloud</h1>
+      <p style="margin:6px 0 0;font-size:14px;color:var(--muted)">Listen, then tap the microphone and read the sentence.</p>
+      <div style="margin-top:22px;display:flex;align-items:center;justify-content:center;gap:16px;max-width:1000px">
+        <SaidLine segs={ex.segs} result={mic.result} />
+        <SpeakBtn text={text} size={48} label="Listen to the sentence" />
+      </div>
+      <Latin text={text} style="margin-top:6px;font-size:17px" />
+      <p style="margin:10px 0 0;font-size:16px;color:var(--muted)">{ex.en}</p>
+      <div style="margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:12px;min-height:170px">
+        {!blocked && <MicButton mic={mic} />}
+        <p role="status" style="margin:0;font-size:16px;min-height:24px;max-width:620px">
+          {mic.st === 'listening' ? (mic.partial ? <span lang={L.code} class="sv">{mic.partial}</span> : 'Listening…')
+            : mic.st === 'error' ? <span style="color:var(--wrong)">{mic.error}</span>
+            : mic.result ? (good ? <span style="color:var(--sage);font-weight:600">Clearly said — {pct} % of the words understood.</span>
+              : <span>{pct} % understood. The amber words need more care: listen again and try once more.</span>)
+            : ''}
+        </p>
+        {mic.result && mic.result.heard && <p style="margin:0;font-size:14px;color:var(--muted)">Heard: <span lang={L.code}>{mic.result.heard}</span></p>}
+      </div>
+      <div style="margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;max-width:540px">
+        {(good || tries >= 2 || blocked) ? <button class="btn btn-primary" style="width:100%" onClick={onNext} autoFocus>Next {Icon.arrow}</button>
+          : <button class="btn btn-ghost" style="width:100%" onClick={onNext}>Skip this one</button>}
+        {!good && <button class="link-btn" style="font-size:14px" onClick={onSkipAll}>Can’t talk right now — no more speaking this round</button>}
+      </div>
+    </div>
+  );
+}
+
 /* ---------- recognise the meaning (fast reviews) ---------- */
 function Meaning({ item, known, onAnswer, onNext }) {
   const w = words[item.w];
@@ -627,6 +739,7 @@ export function Story({ story, known, onDone, doneLabel = 'Finish the story' }) 
               <p class="sv" style="margin:0;font-size:23px;line-height:1.66" aria-hidden={hidden ? 'true' : undefined}><Sv segs={p.segs} known={known} tappable={!hidden} /></p>
               <div style="display:flex;align-items:center;gap:14px;margin-top:2px">
                 <SpeakBtn text={sentenceText(p.segs)} size={36} label="Listen to this paragraph" />
+                {!hidden && micAvailable() && <ParaMic segs={p.segs} />}
                 {!showEn[i] && !hidden && <button lang="en" class="link-btn" style="font-size:13px;padding:2px 0" onClick={() => setShowEn({ ...showEn, [i]: true })}>Show English</button>}
               </div>
               {showEn[i] && !hidden && <p lang="en" class="rise" style="margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--muted)">{p.en}</p>}
@@ -751,12 +864,14 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   const tick = () => { const now = Date.now(); const d = Math.min(90000, now - lastT.current); lastT.current = now; setState((s) => addDay(s, (dd) => ({ ms: (dd.ms || 0) + d }))); };
 
 
-  const next = () => {
+  const advance = (q) => {
     tick();
-    if (i + 1 < queue.length) { setI(i + 1); return; }
+    if (i + 1 < q.length) { setI(i + 1); return; }
     const s = phase === 'items' && session.mode === 'learn' ? pickStory() : null;
     if (s) { setStory(s); setPhase('story'); } else setPhase('end');
   };
+  const next = () => advance(queue);
+  const skipSpeaking = () => { const q = queue.filter((x, k) => k <= i || x.type !== 'speak'); setQueue(q); advance(q); };
   const item = queue[i];
 
   const introduce = () => {
@@ -814,6 +929,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
             : item.type === 'meaning' ? <Meaning key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'order' ? <Order key={i} item={item} known={known} onAnswer={answer} onNext={next} />
               : item.type === 'hear' ? <Hear key={i} item={item} known={known} onAnswer={answer} onNext={next} />
+              : item.type === 'speak' ? <Speak key={i} item={item} known={known} onNext={next} onSkipAll={skipSpeaking} />
               : item.type === 'write' ? <Write key={i} item={item} known={known} onAnswer={answer} onNext={next} />
                 : <Listen key={i} item={item} onNext={next} />}
         </>

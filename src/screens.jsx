@@ -4,6 +4,7 @@ import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
 import { acc, accText, setStressShown, setAloud } from './accent.js';
+import { canRecognise, setSpeakingPref } from './speech.js';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
@@ -254,6 +255,9 @@ export function Words({ state, setState, practise, go }) {
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Say it aloud after the voice <span style="color:var(--muted)">(no microphone)</span></span>
           <input type="checkbox" checked={!!state.settings.aloud} onChange={(e) => { const v = e.currentTarget.checked; setAloud(v); setState((s) => ({ ...s, settings: { ...s.settings, aloud: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Speaking with the microphone <span style="color:var(--muted)">{canRecognise() ? '(needs internet)' : '(not available in this browser)'}</span></span>
+          <input type="checkbox" disabled={!canRecognise()} checked={canRecognise() && state.settings.speaking !== false} onChange={(e) => { const v = e.currentTarget.checked; setSpeakingPref(v); setState((s) => ({ ...s, settings: { ...s.settings, speaking: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
         <Reminder />
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
           <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
@@ -269,7 +273,7 @@ export function Words({ state, setState, practise, go }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.1 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.2 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
         </div>
       </aside>
     </main>

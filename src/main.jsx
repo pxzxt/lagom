@@ -13,6 +13,7 @@ registerSW({
     setInterval(check, 30 * 60 * 1000);
   },
 });
+import { setSpeakingPref } from './speech.js';
 import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content } from './engine.js';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
@@ -36,7 +37,7 @@ function App() {
   const [abc, setAbc] = useState(null); // Russian alphabet part being learnt
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setStateRaw(s); }); }, []);
+  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;
