@@ -200,8 +200,8 @@ function reviewType(state, id) {
   const m = c.reps % 3;
   const pic = hasPicture(words[id].pic);
   if (m === 1) return pic && c.reps % 2 ? 'picture' : 'meaning';
-  // Russian: every other written review becomes "pick the right ending" (cases, persons, past forms)
-  if (m === 0 && L.code === 'ru' && c.reps % 2 === 0 && endingExample(id) >= 0) return 'ending';
+  // Russian: from the 3rd review, every other written review is "pick the right ending" (cases, persons, past forms)
+  if (m === 0 && L.code === 'ru' && c.reps >= 3 && (c.reps / 3) % 2 === 1 && endingExample(id) >= 0) return 'ending';
   if (m === 2 && orderable(id)) return 'order';
   // well-known words: write the whole sentence from the English (production)
   if (m === 0 && c.stability >= 6 && translatable(state, id)) return 'translate';

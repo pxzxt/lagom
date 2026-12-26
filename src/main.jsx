@@ -21,7 +21,7 @@ import { isPhone } from './ui.jsx';
 import { ALPHABET, learnedLetters } from './alphabet-ru.js';
 import { setLearned } from './translit.js';
 import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
-import { setStressShown } from './accent.js';
+import { setStressShown, setAloud } from './accent.js';
 import { Session, Story } from './session.jsx';
 import { GlossLayer, Icon, setVoiceName, prefetchAudio } from './ui.jsx';
 
@@ -36,7 +36,7 @@ function App() {
   const [abc, setAbc] = useState(null); // Russian alphabet part being learnt
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setStateRaw(s); }); }, []);
+  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setStateRaw(s); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;

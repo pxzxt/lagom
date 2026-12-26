@@ -28,8 +28,9 @@ export default defineConfig({
       },
       workbox: {
         // the app itself is saved on install; voice clips are saved per language in the background
-        globPatterns: ['**/*.{js,css,html,png,woff,woff2,json}'],
-        globIgnores: ['audio/**'],
+        // fonts: modern woff2 only, and only the latin and cyrillic subsets the three languages use
+        globPatterns: ['**/*.{js,css,html,png,woff2,json}'],
+        globIgnores: ['audio/**', '**/*-vietnamese-*', '**/*-latin-ext-*', '**/*-cyrillic-ext-*', '**/*-greek-*'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [{

@@ -11,3 +11,8 @@ export function acc(t) {
   return i === undefined ? t : t.slice(0, i + 1) + '\u0301' + t.slice(i + 1);
 }
 export const accText = (s) => (L.code === 'ru' && shown ? s.replace(new RegExp(WORD, 'giu'), acc) : s);
+
+// Optional: after hearing a sentence, say it aloud (shadowing). No microphone, nothing recorded.
+let aloud = false;
+export const setAloud = (v) => { aloud = !!v; };
+export const aloudOn = () => aloud;

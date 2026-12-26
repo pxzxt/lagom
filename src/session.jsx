@@ -5,7 +5,7 @@ import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
-import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin } from './ui.jsx';
+import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
@@ -274,6 +274,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
           <span style="margin-top:6px"><SpeakBtn text={said} size={52} label="Listen to the sentence" /></span>
         </div>
         <Latin text={said} style="margin-top:8px;font-size:18px" />
+        {pick !== null && <Aloud text={said} />}
         {pick === null ? (
           <div class="rise" style="margin-top:28px">
             <h1 style="margin:0 0 14px;font-size:18px;font-weight:600">What do you think <span lang={L.code} class="sv" style="font-size:22px">{acc(target)}</span> means here?</h1>
@@ -348,6 +349,7 @@ function Hear({ item, known, onAnswer, onNext }) {
         <div class="rise" style="margin-top:22px;max-width:900px">
           <p lang={L.code} class="sv" style="margin:0;font-size:clamp(26px,3.4vw,36px);line-height:1.3"><Sv segs={ex.segs} known={known} highlight /></p>
           <Latin text={text} style="margin-top:6px;font-size:17px" />
+          <Aloud text={text} />
           <p style="margin:8px 0 0;font-size:15px;color:var(--muted)">{pick === right ? 'Understood by ear.' : 'Listen once more while you read it.'}</p>
         </div>
       )}

@@ -3,8 +3,8 @@ import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelIn
 import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
-import { acc, accText, setStressShown } from './accent.js';
-import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS } from './ui.jsx';
+import { acc, accText, setStressShown, setAloud } from './accent.js';
+import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
 export function Rail({ route, go }) {
@@ -246,6 +246,10 @@ export function Words({ state, setState, practise, go }) {
             <input type="checkbox" checked={state.settings.stress !== false} onChange={(e) => { const v = e.currentTarget.checked; setStressShown(v); setState((s) => ({ ...s, settings: { ...s.settings, stress: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
           </label>
         )}
+        <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Say it aloud after the voice <span style="color:var(--muted)">(no microphone)</span></span>
+          <input type="checkbox" checked={!!state.settings.aloud} onChange={(e) => { const v = e.currentTarget.checked; setAloud(v); setState((s) => ({ ...s, settings: { ...s.settings, aloud: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+        </label>
+        <Reminder />
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Listening exercise
           <input type="checkbox" checked={state.settings.listening} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, listening: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
@@ -332,8 +336,8 @@ export function Path({ state, setState, learnUnit, check }) {
             <section class="paper" style="padding:0;overflow:hidden">
               <button class="step-head" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? -1 : si)}>
                 <span class="step-badge" style={done ? 'background:var(--sage);color:#fff' : ''}>{st.level}<small>{st.n}</small></span>
-                <span style="flex:1;text-align:left"><span style="display:block;font-size:19px;font-weight:600">{st.level} · step {st.n}</span><span class="num" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{st.units.length} themes · {prog.k} of {prog.t} words known</span></span>
-                <span aria-hidden="true" style="width:120px;height:5px;border-radius:3px;background:var(--line);overflow:hidden"><span style={{ display: 'block', height: '100%', width: `${(prog.k / prog.t) * 100}%`, background: 'var(--sage)' }} /></span>
+                <span style="flex:1;text-align:left"><span style="display:block;font-size:19px;font-weight:600">{st.level} · step {st.n}</span><span class="num" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{st.units.length} themes · {prog.k}/{prog.t} words</span></span>
+                <span aria-hidden="true" class="step-bar" style="width:120px;height:5px;border-radius:3px;background:var(--line);overflow:hidden"><span style={{ display: 'block', height: '100%', width: `${(prog.k / prog.t) * 100}%`, background: 'var(--sage)' }} /></span>
                 <span aria-hidden="true" style={`transition:transform 200ms var(--ease-out);transform:rotate(${isOpen ? 90 : 0}deg);color:var(--muted)`}>›</span>
               </button>
               {isOpen && (
@@ -394,6 +398,7 @@ function Grammar({ state }) {
     <section style="margin-top:40px">
       <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">How {L.name} works</h2>
       <p style="margin:6px 0 0;font-size:15px;color:var(--muted);max-width:60ch;line-height:1.5">{notes().length} short notes. Each appears once in a round, just before the first word that needs it. Read them again here any time.</p>
+      {L.code === 'ru' && <CaseTable />}
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start">
         {notes().map((n) => (
           <button class="paper g-card" aria-expanded={open === n.id} onClick={() => setOpen(open === n.id ? null : n.id)}>
@@ -509,6 +514,46 @@ function Safekeeping({ state, setState }) {
         {due && <button class="btn btn-primary btn-small" onClick={save}>Save a copy</button>}
         <button class="link-btn" style="font-size:14px" onClick={() => { setHide(true); if (due) setState((s) => ({ ...s, lastBackup: Date.now() - WEEK + 86400000 })); }}>Later</button>
       </span>
+    </section>
+  );
+}
+
+function Reminder() {
+  const [time, setTime] = useState('19:00');
+  const [done, setDone] = useState(false);
+  return (
+    <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+      <span style="display:block;font-size:15px">Daily reminder</span>
+      <span style="display:block;margin-top:2px;font-size:13px;color:var(--muted);line-height:1.45">Adds a repeating 15-minute event to your calendar. Works offline; delete it in Calendar any time.</span>
+      <span style="margin-top:8px;display:flex;gap:10px;align-items:center">
+        <input type="time" value={time} onInput={(e) => setTime(e.currentTarget.value)} aria-label="Reminder time" style="font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff" />
+        <button class="btn btn-ghost btn-small" onClick={() => { calendarReminder(time); setDone(true); }}>Add to my calendar</button>
+      </span>
+      {done && <span role="status" style="display:block;margin-top:6px;font-size:13px;color:var(--sage-deep)">Open the file, then tap “Add All” in Calendar.</span>}
+    </div>
+  );
+}
+
+// Russian cases on one card: the question each answers, what it is for, and the endings for three common words
+const CASES = [
+  ['Nominative', 'кто? что?', 'the subject', 'ма́ма', 'брат', 'я'],
+  ['Genitive', 'кого́? чего́?', 'of; after нет, у, мно́го', 'ма́мы', 'бра́та', 'меня́'],
+  ['Dative', 'кому́? чему́?', 'to, for; мне нра́вится', 'ма́ме', 'бра́ту', 'мне'],
+  ['Accusative', 'кого́? что?', 'the object; в/на + where to', 'ма́му', 'бра́та', 'меня́'],
+  ['Instrumental', 'кем? чем?', 'with; by; рабо́тать кем', 'ма́мой', 'бра́том', 'мной'],
+  ['Prepositional', 'о ком? где?', 'about; в/на + where', 'о ма́ме', 'о бра́те', 'обо мне'],
+];
+export function CaseTable() {
+  return (
+    <section class="paper case-card">
+      <h3 style="margin:0;font-size:19px;font-weight:700">The six cases at a glance</h3>
+      <p style="margin:4px 0 12px;font-size:14px;color:var(--muted);line-height:1.45">A Russian noun changes its ending to show its role. You don’t need to learn this table: the endings come with the words. Use it to look things up.</p>
+      <div class="case-scroll">
+        <table class="case-table">
+          <thead><tr><th>Case</th><th>Asks</th><th>Used for</th><th lang="ru">ма́ма</th><th lang="ru">брат</th><th lang="ru">я</th></tr></thead>
+          <tbody>{CASES.map((r) => <tr><th scope="row">{r[0]}</th><td lang="ru">{r[1]}</td><td>{r[2]}</td><td lang="ru">{r[3]}</td><td lang="ru">{r[4]}</td><td lang="ru">{r[5]}</td></tr>)}</tbody>
+        </table>
+      </div>
     </section>
   );
 }

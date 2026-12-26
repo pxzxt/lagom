@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
 import { hint } from './translit.js';
+import { aloudOn } from './accent.js';
 import { L } from './lang.js';
 import { acc } from './accent.js';
 import { audioTexts, audioUrl } from './audiolist.js';
@@ -255,3 +256,31 @@ export async function prefetchAudio() {
 export const isPhone = () => typeof matchMedia !== 'undefined' && matchMedia('(max-width: 700px)').matches;
 export const isStandalone = () => (typeof navigator !== 'undefined' && navigator.standalone === true) || (typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches);
 export const isIOS = () => typeof navigator !== 'undefined' && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+
+// Shadowing: hear it slowly, say it aloud at the same time. Shown only when the setting is on.
+export function Aloud({ text }) {
+  if (!aloudOn() || !text) return null;
+  return (
+    <p class="aloud rise" lang="en">
+      <button class="btn btn-ghost btn-small" onClick={() => speak(text, 0.7)}>{Icon.play} Slowly</button>
+      <span>Say it aloud with the voice, twice. Copy the melody, not just the words.</span>
+    </p>
+  );
+}
+
+// A daily reminder in the person's own calendar: works offline, no account, no server.
+export function calendarReminder(time = '19:00', appName = 'Lagom', url = location.href.split('#')[0]) {
+  const [h, m] = time.split(':');
+  const d = new Date(); d.setDate(d.getDate() + (new Date().getHours() * 60 + new Date().getMinutes() >= +h * 60 + +m ? 1 : 0));
+  const day = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lagom//EN', 'BEGIN:VEVENT', `UID:lagom-daily-${stamp}@lagom`, `DTSTAMP:${stamp}`,
+    `DTSTART:${day}T${h}${m}00`, `DTEND:${day}T${h}${String(+m + 15).padStart(2, '0')}00`, 'RRULE:FREQ=DAILY', `SUMMARY:${appName} · 15 minutes`, `DESCRIPTION:Open ${appName}: ${url}`,
+    'BEGIN:VALARM', 'TRIGGER:PT0M', 'ACTION:DISPLAY', `DESCRIPTION:${appName}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const blob = new Blob([ics], { type: 'text/calendar' });
+  const href = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = href; a.download = 'lagom-reminder.ics';
+  document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(href); a.remove(); }, 4000);
+}

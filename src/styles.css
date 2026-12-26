@@ -225,3 +225,19 @@ a { color: var(--falu); text-underline-offset: 3px; }
 .listen-bar .btn svg { width: 18px; height: 18px; margin-right: 4px; }
 .story-hidden .sv { filter: blur(7px); user-select: none; transition: filter 300ms ease; }
 .para-now { background: var(--paper-2); border-radius: 12px; box-shadow: 0 0 0 10px var(--paper-2); }
+
+/* say it aloud */
+.aloud { margin: 14px auto 0; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--ink-2); max-width: 520px; }
+.aloud .btn svg { width: 16px; height: 16px; margin-right: 4px; }
+/* Russian cases */
+.case-card { margin-top: 16px; padding: 20px 22px; }
+.case-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.case-table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+.case-table th, .case-table td { text-align: left; padding: 9px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.case-table thead th { border-top: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
+.case-table td[lang="ru"], .case-table thead th[lang="ru"] { font-family: var(--serif); font-size: 18px; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.case-table tbody th { font-weight: 600; }
+/* tap targets: taller touch area for tappable words, same look */
+.w-tap { padding: 5px 0; margin: -5px 0; }
+/* Path on phone */
+@media (max-width: 700px) { .step-bar { display: none; } .step-head { gap: 12px; } }
