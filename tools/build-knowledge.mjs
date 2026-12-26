@@ -16,10 +16,12 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
   fs.readFileSync(path.join(dir, file), 'utf8').split('\n').forEach((raw, n) => {
     const line = raw.trim();
     if (!line || line.startsWith('#')) return;
-    const p = line.split('|').map((x) => x.trim());
+    let p = line.split('|').map((x) => x.trim());
+    const imgField = p.find((x) => x.startsWith('img='));
+    p = p.filter((x) => !x.startsWith('img='));
     const where = `${file}:${n + 1}`;
     if (p[0].startsWith('@module')) { mod.id = p[0].slice(8).trim(); mod.title = p[1]; mod.blurb = p[2] || ''; return; }
-    if (p[0].startsWith('@deck')) { deck = { id: p[0].slice(6).trim(), title: p[1] }; mod.decks.push(deck); return; }
+    if (p[0].startsWith('@deck')) { const id = p[0].slice(6).trim(); deck = mod.decks.find((d) => d.id === id); if (!deck) { deck = { id, title: p[1] }; mod.decks.push(deck); } return; }
     if (!deck) { errors.push(`${where}: card before any @deck`); return; }
     const t = p[0];
     let c;
@@ -29,7 +31,8 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
     else if (t === 'case') { c = { type: 'case', text: p[1], answer: p[2], note: p[3] || '' }; }
     else { errors.push(`${where}: unknown line type "${t}"`); return; }
     c.deck = deck.id;
-    c.id = `${deck.id}-${hash(c.event || c.q || c.name || c.text)}`;
+    if (imgField) c.img = imgField.slice(4);
+    c.id = `${deck.id}-${hash((c.event || c.q || c.name || c.text) + (c.img || ''))}`;
     mod.cards.push(c);
   });
   const names = new Set(mod.cards.filter((c) => c.type === 'concept').map((c) => c.name));

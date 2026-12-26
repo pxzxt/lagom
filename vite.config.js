@@ -34,6 +34,10 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [{
+          urlPattern: ({ url }) => url.hostname.endsWith('wikimedia.org'),
+          handler: 'CacheFirst',
+          options: { cacheName: 'lagom-paintings', expiration: { maxEntries: 400 }, cacheableResponse: { statuses: [0, 200] } },
+        }, {
           urlPattern: ({ url }) => url.pathname.includes('/strokes/'),
           handler: 'CacheFirst',
           options: { cacheName: 'lagom-strokes', cacheableResponse: { statuses: [0, 200] } },

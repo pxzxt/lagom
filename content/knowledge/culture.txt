@@ -117,3 +117,186 @@ fact | Qui a parlé de la « main invisible » du marché ? | Adam Smith | Karl 
 fact | Qui a écrit Le Deuxième Sexe ? | Simone de Beauvoir | Simone Weil | Virginia Woolf | George Sand | « On ne naît pas femme, on le devient. » (1949)
 fact | Qui a fondé la psychanalyse ? | Sigmund Freud | Carl Jung | Jean Piaget | Ivan Pavlov | Il s'intéresse à l'inconscient et aux rêves.
 fact | Qui a écrit Le Contrat social ? | Jean-Jacques Rousseau | Voltaire | Montesquieu | Diderot | En 1762 : le pouvoir vient du peuple.
+
+# ---- v5.2: more of everything ----
+@deck peinture | Peinture : reconnaître les tableaux
+fact | Quel est ce tableau ? | La Joconde, de Léonard de Vinci | La Dame à l'hermine, de Léonard de Vinci | La Jeune Fille à la perle, de Vermeer | Les Ménines, de Velázquez | Peinte vers 1503-1519 ; exposée au Louvre derrière une vitre blindée. Son sourire semble changer selon l'endroit où l'on regarde. | img=Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg
+fact | Quel est ce tableau ? | La Nuit étoilée, de Van Gogh | Les Tournesols, de Van Gogh | Impression, soleil levant, de Monet | Le Cri, de Munch | 1889 : la vue de sa fenêtre à l'asile de Saint-Rémy, avec un ciel tourbillonnant. Aujourd'hui au MoMA de New York. | img=Van Gogh - Starry Night - Google Art Project.jpg
+fact | Quel est ce tableau ? | Impression, soleil levant, de Monet | Les Nymphéas, de Monet | Le Déjeuner sur l'herbe, de Manet | La Nuit étoilée, de Van Gogh | 1872, le port du Havre au lever du soleil. Le titre a donné son nom à l'impressionnisme. | img=Monet - Impression, Sunrise.jpg
+fact | Quel est ce tableau ? | La Naissance de Vénus, de Botticelli | Le Printemps, de Botticelli | La Joconde, de Léonard de Vinci | L'École d'Athènes, de Raphaël | Vers 1485, Florence : la déesse arrive sur un coquillage. Aux Offices de Florence. | img=Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg
+fact | Quel est ce tableau ? | La Jeune Fille à la perle, de Vermeer | La Joconde, de Léonard de Vinci | La Laitière, de Vermeer | Les Ménines, de Velázquez | Vers 1665, Pays-Bas. Ce n'est pas un portrait d'une personne précise mais une « tronie », une tête de fantaisie. À La Haye. | img=Meisje met de parel.jpg
+fact | Quel est ce tableau ? | La Ronde de nuit, de Rembrandt | Les Ménines, de Velázquez | Le Radeau de la Méduse, de Géricault | Le Tres de Mayo, de Goya | 1642, une compagnie de la garde civile d'Amsterdam. Malgré son nom, la scène se passe de jour : le vernis avait noirci. | img=La ronda de noche, por Rembrandt van Rijn.jpg
+fact | Quel est ce tableau ? | Les Ménines, de Velázquez | La Ronde de nuit, de Rembrandt | Les Époux Arnolfini, de Van Eyck | La Jeune Fille à la perle, de Vermeer | 1656, la cour d'Espagne. Le peintre s'est représenté lui-même à gauche, en train de peindre. Au Prado de Madrid. | img=Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg
+fact | Quel est ce tableau ? | La Liberté guidant le peuple, de Delacroix | Le Radeau de la Méduse, de Géricault | Le Sacre de Napoléon, de David | Le Tres de Mayo, de Goya | Il célèbre la révolution de juillet 1830 à Paris. Marianne, drapeau à la main, en est devenue un symbole. Au Louvre. | img=Eugène Delacroix - La liberté guidant le peuple.jpg
+fact | Quelle est cette œuvre ? | La Grande Vague de Kanagawa, d'Hokusai | Le Pont japonais, de Monet | La Nuit étoilée, de Van Gogh | Le Mont Fuji rouge, d'Hiroshige | Vers 1831 : une estampe japonaise gravée sur bois, tirée à des milliers d'exemplaires. Le mont Fuji est tout petit, au fond. | img=Tsunami by hokusai 19th century.jpg
+fact | Quel est ce tableau ? | Le Cri, de Munch | La Nuit étoilée, de Van Gogh | Le Baiser, de Klimt | Le Voyageur contemplant une mer de nuages, de Friedrich | 1893, Norvège. Munch disait avoir senti « un cri infini traverser la nature ». À Oslo. | img=Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg
+fact | Quelle est cette œuvre ? | La Création d'Adam, de Michel-Ange | La Cène, de Léonard de Vinci | L'École d'Athènes, de Raphaël | La Naissance de Vénus, de Botticelli | Une fresque du plafond de la chapelle Sixtine, au Vatican (vers 1512). Les deux doigts qui ne se touchent pas sont parmi les images les plus copiées au monde. | img=Michelangelo - Creation of Adam (cropped).jpg
+fact | Quelle est cette œuvre ? | La Cène, de Léonard de Vinci | La Création d'Adam, de Michel-Ange | Les Noces de Cana, de Véronèse | L'École d'Athènes, de Raphaël | Peinte sur un mur d'un couvent de Milan vers 1495-1498 : Jésus annonce que l'un des apôtres va le trahir. | img=Última Cena - Da Vinci 5.jpg
+fact | Quel est ce tableau ? | Le Jardin des délices, de Jérôme Bosch | Les Chasseurs dans la neige, de Bruegel | Les Époux Arnolfini, de Van Eyck | La Tour de Babel, de Bruegel | Vers 1500 : un triptyque peuplé de centaines de créatures étranges, du paradis à l'enfer. Au Prado. | img=The Garden of earthly delights.jpg
+fact | Quel est ce tableau ? | Les Tournesols, de Van Gogh | Les Nymphéas, de Monet | La Nuit étoilée, de Van Gogh | Les Coquelicots, de Monet | 1888, à Arles : Van Gogh en a peint toute une série pour décorer la chambre de son ami Gauguin. | img=Vincent Willem van Gogh 127.jpg
+fact | Quel est ce tableau ? | Le Radeau de la Méduse, de Géricault | La Liberté guidant le peuple, de Delacroix | La Ronde de nuit, de Rembrandt | La Mort de Socrate, de David | 1819 : les survivants d'un vrai naufrage, abandonnés sur un radeau. Un scandale à l'époque. Au Louvre. | img=JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg
+fact | Quel est ce tableau ? | Le Tres de Mayo, de Goya | Le Radeau de la Méduse, de Géricault | La Liberté guidant le peuple, de Delacroix | Guernica, de Picasso | 1814 : l'exécution de civils espagnols par les soldats de Napoléon, le 3 mai 1808. Picasso s'en inspirera pour Guernica. | img=El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg
+fact | Quel est ce tableau ? | Le Baiser, de Klimt | Le Cri, de Munch | La Naissance de Vénus, de Botticelli | Le Bal du moulin de la Galette, de Renoir | 1908, Vienne : un couple enlacé dans un manteau couvert de feuilles d'or. | img=The Kiss - Gustav Klimt - Google Cultural Institute.jpg
+fact | Quel est ce tableau ? | Le Déjeuner sur l'herbe, de Manet | Le Bal du moulin de la Galette, de Renoir | Un dimanche après-midi à la Grande Jatte, de Seurat | Les Glaneuses, de Millet | 1863 : refusé au Salon officiel, il fait scandale au « Salon des refusés ». Au musée d'Orsay. | img=Edouard Manet - Luncheon on the Grass - Google Art Project.jpg
+fact | Quel est ce tableau ? | Le Voyageur contemplant une mer de nuages, de Friedrich | Le Cri, de Munch | Les Chasseurs dans la neige, de Bruegel | Bonaparte franchissant le Grand-Saint-Bernard, de David | Vers 1818 : l'emblème du romantisme allemand, l'homme seul face à la nature immense. À Hambourg. | img=Caspar David Friedrich - Wanderer above the sea of fog.jpg
+fact | Quel est ce tableau ? | Les Glaneuses, de Millet | L'Angélus, de Millet | Le Déjeuner sur l'herbe, de Manet | Les Chasseurs dans la neige, de Bruegel | 1857 : trois paysannes ramassent les épis oubliés après la moisson. Au musée d'Orsay. | img=Jean-François Millet - Gleaners - Google Art Project 2.jpg
+fact | Quel est ce tableau ? | Un dimanche après-midi à la Grande Jatte, de Seurat | Le Déjeuner sur l'herbe, de Manet | Le Bal du moulin de la Galette, de Renoir | Impression, soleil levant, de Monet | 1884-1886 : peint entièrement avec de petits points de couleur, la technique du pointillisme. À Chicago. | img=A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg
+fact | Quel est ce tableau ? | Les Époux Arnolfini, de Van Eyck | Les Ménines, de Velázquez | La Jeune Fille à la perle, de Vermeer | Le Jardin des délices, de Bosch | 1434 : le petit miroir rond au fond reflète toute la pièce, et deux personnes de plus. À la National Gallery de Londres. | img=Van Eyck - Arnolfini Portrait.jpg
+fact | Quel est ce tableau ? | Le Bal du moulin de la Galette, de Renoir | Le Déjeuner sur l'herbe, de Manet | Un dimanche après-midi à la Grande Jatte, de Seurat | Le Baiser, de Klimt | 1876 : un dimanche dansant à Montmartre, la lumière filtrée par les arbres. Au musée d'Orsay. | img=Pierre-Auguste Renoir, Le Moulin de la Galette.jpg
+fact | Quel est ce tableau ? | Les Chasseurs dans la neige, de Bruegel | Le Jardin des délices, de Bosch | Les Glaneuses, de Millet | Le Voyageur contemplant une mer de nuages, de Friedrich | 1565 : des chasseurs rentrent bredouilles au village, sous un ciel d'hiver. À Vienne. | img=Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg
+fact | Quel est ce tableau ? | La Mort de Socrate, de David | Le Radeau de la Méduse, de Géricault | La Cène, de Léonard de Vinci | Les Ménines, de Velázquez | 1787 : condamné à mort, le philosophe continue d'enseigner en tendant la main vers la coupe de ciguë. À New York. | img=David - The Death of Socrates.jpg
+fact | Quel est ce tableau ? | Bonaparte franchissant le Grand-Saint-Bernard, de David | La Liberté guidant le peuple, de Delacroix | Le Tres de Mayo, de Goya | Le Voyageur contemplant une mer de nuages, de Friedrich | 1801 : un portrait de propagande ; en réalité, Bonaparte a passé les Alpes à dos de mulet. | img=Jacques Louis David - Bonaparte franchissant le Grand Saint-Bernard, 20 mai 1800 - Google Art Project.jpg
+fact | Quel mouvement cherche à peindre la lumière et l'instant, en touches rapides ? | L'impressionnisme | Le cubisme | Le surréalisme | Le baroque | Monet, Renoir, Degas, Pissarro… à partir des années 1870.
+fact | Quel mouvement décompose les objets en formes géométriques vues sous plusieurs angles ? | Le cubisme | L'impressionnisme | Le romantisme | Le pop art | Lancé par Picasso et Braque vers 1907.
+fact | Quel mouvement explore les rêves et l'inconscient ? | Le surréalisme | Le réalisme | Le cubisme | Le classicisme | André Breton, Salvador Dalí, René Magritte, dans les années 1920-1930.
+fact | Quel artiste a peint une soupe Campbell et Marilyn en série ? | Andy Warhol | Roy Lichtenstein | Jackson Pollock | Keith Haring | Figure du pop art américain des années 1960.
+fact | Dans quel musée se trouve La Joconde ? | Le Louvre, à Paris | Le Prado, à Madrid | Les Offices, à Florence | La National Gallery, à Londres | Le Louvre est le musée le plus visité au monde.
+
+@deck histoire | Histoire : les dates clés
+date | -10000 | Débuts de l'agriculture au Proche-Orient | Dans le « Croissant fertile », les humains cultivent des céréales et deviennent sédentaires.
+date | -221 | Première unification de la Chine | Qin Shi Huang devient le premier empereur ; il fait relier des murailles et enterrer l'armée de terre cuite.
+date | -27 | Auguste devient le premier empereur romain | Fin de la République romaine, début de l'Empire.
+date | 1096 | Première croisade | Des armées chrétiennes partent vers Jérusalem, prise en 1099.
+date | 1206 | Gengis Khan unifie les Mongols | Son empire deviendra le plus grand empire continu de l'histoire.
+date | 1337 | Début de la guerre de Cent Ans | Entre la France et l'Angleterre ; elle dure en réalité jusqu'en 1453.
+date | 1431 | Jeanne d'Arc est brûlée à Rouen | Elle avait mené l'armée française et fait sacrer Charles VII à Reims.
+date | 1498 | Vasco de Gama atteint l'Inde par la mer | En contournant l'Afrique : une nouvelle route des épices.
+date | 1519 | Début du premier tour du monde (Magellan) | Magellan meurt en route ; l'expédition revient en 1522.
+date | 1598 | Édit de Nantes | Henri IV accorde la liberté de culte aux protestants.
+date | 1610 | Galilée observe les lunes de Jupiter | Avec sa lunette, il trouve des preuves pour le système de Copernic.
+date | 1661 | Début du règne personnel de Louis XIV | Le « Roi-Soleil » règne 72 ans et fait construire Versailles.
+date | 1793 | Exécution de Louis XVI | Le 21 janvier ; la Terreur commence quelques mois plus tard.
+date | 1830 | Première ligne de chemin de fer entre deux villes | Liverpool–Manchester : le train transforme le monde.
+date | 1861 | Début de la guerre de Sécession aux États-Unis | Le Nord l'emporte en 1865 et l'esclavage est aboli.
+date | 1871 | Unification de l'Allemagne | L'Empire allemand est proclamé dans la galerie des Glaces de Versailles.
+date | 1876 | Brevet du téléphone | Déposé par Alexander Graham Bell.
+date | 1885 | Premier vaccin contre la rage | Louis Pasteur sauve le jeune Joseph Meister.
+date | 1895 | Première projection du cinématographe | Les frères Lumière, à Paris.
+date | 1905 | Loi de séparation des Églises et de l'État en France | Fondement de la laïcité française.
+date | 1912 | Naufrage du Titanic | Le paquebot « insubmersible » heurte un iceberg lors de son premier voyage.
+date | 1944 | Débarquement en Normandie | Le 6 juin, le « Jour J » : début de la libération de l'Europe de l'Ouest.
+date | 1947 | Indépendance de l'Inde | Après la lutte non violente menée par Gandhi.
+date | 1949 | Proclamation de la République populaire de Chine | Par Mao Zedong.
+date | 1957 | Traité de Rome | Six pays fondent la Communauté économique européenne, ancêtre de l'Union européenne.
+date | 1962 | Crise des missiles de Cuba | Le moment où la guerre froide a été la plus proche d'une guerre nucléaire.
+date | 1963 | Discours « I have a dream » | Martin Luther King, à Washington, pour les droits civiques.
+date | 1983 | Naissance d'Internet (protocole TCP/IP) | Le réseau ARPANET adopte le langage commun d'Internet.
+date | 1991 | Mise en ligne du premier site web | Créé par Tim Berners-Lee au CERN, près de Genève.
+date | 1994 | Fin de l'apartheid, Mandela président | Premières élections ouvertes à tous en Afrique du Sud.
+date | 2002 | L'euro devient la monnaie de tous les jours | Pièces et billets en circulation dans douze pays.
+date | 2020 | Pandémie de Covid-19 | Confinements dans une grande partie du monde.
+
+@deck geo | Géographie
+fact | Quelle est la capitale de l'Égypte ? | Le Caire | Alexandrie | Louxor | Gizeh | La plus grande ville du monde arabe.
+fact | Quelle est la capitale de l'Argentine ? | Buenos Aires | Córdoba | Rosario | Mendoza | Le nom veut dire « bons vents ».
+fact | Quelle est la capitale du Kenya ? | Nairobi | Mombasa | Kisumu | Nakuru | Point de départ de nombreux safaris.
+fact | Quelle est la capitale de la Corée du Sud ? | Séoul | Busan | Incheon | Daegu | Près de la moitié des Sud-Coréens vit dans sa région.
+fact | Quelle est la capitale de la Norvège ? | Oslo | Bergen | Stavanger | Trondheim | Là où est exposé Le Cri de Munch.
+fact | Quelle est la capitale de la Suède ? | Stockholm | Göteborg | Malmö | Uppsala | Construite sur 14 îles.
+fact | Quelle est la capitale du Portugal ? | Lisbonne | Porto | Coimbra | Faro | Reconstruite après le grand tremblement de terre de 1755.
+fact | Quelle est la capitale de l'Iran ? | Téhéran | Ispahan | Chiraz | Tabriz | Au pied des monts Elbourz.
+fact | Quelle est la capitale de la Thaïlande ? | Bangkok | Chiang Mai | Phuket | Pattaya | Son nom thaï complet est l'un des plus longs du monde.
+fact | Quelle est la capitale du Mexique ? | Mexico | Guadalajara | Monterrey | Cancún | Construite sur l'ancienne capitale aztèque, Tenochtitlan.
+fact | Quelle est la capitale de la Colombie ? | Bogota | Medellín | Cali | Carthagène | Perchée à environ 2 600 m d'altitude.
+fact | Quelle est la capitale de l'Afrique du Sud (siège du gouvernement) ? | Pretoria | Johannesburg | Le Cap | Durban | Le pays a trois capitales : Pretoria, Le Cap (parlement) et Bloemfontein (justice).
+fact | Quelle est la capitale de l'Indonésie aujourd'hui ? | Jakarta | Bali | Surabaya | Bandung | Une nouvelle capitale, Nusantara, est en construction sur l'île de Bornéo.
+fact | Quelle est la capitale de la Hongrie ? | Budapest | Debrecen | Szeged | Pécs | Deux villes, Buda et Pest, réunies de part et d'autre du Danube.
+fact | Quel est le plus long fleuve du monde ? | Le Nil ou l'Amazone, selon la mesure | Le Mississippi | Le Yangzi Jiang | Le Congo | Les deux font environ 6 400 à 7 000 km ; le classement dépend de l'endroit où l'on place la source.
+fact | Quel fleuve a le plus grand débit du monde ? | L'Amazone | Le Nil | Le Congo | Le Mississippi | À lui seul, environ un cinquième de l'eau douce qui arrive dans les océans.
+fact | Quel pays compte le plus d'habitants ? | L'Inde | La Chine | Les États-Unis | L'Indonésie | L'Inde a dépassé la Chine en 2023, avec plus de 1,4 milliard d'habitants.
+fact | Combien de continents compte-t-on habituellement en France ? | 6 (ou 5 habités) | 4 | 7 | 8 | Europe, Asie, Afrique, Amérique, Océanie et Antarctique ; les anglophones séparent souvent les deux Amériques, et comptent 7.
+fact | Quel est le plus grand lac d'eau douce d'Europe occidentale (hors Russie et Scandinavie) ? | Le lac Léman | Le lac de Constance | Le lac de Garde | Le lac Majeur | Partagé entre la Suisse et la France, autour de Genève et Lausanne.
+fact | Quelle chaîne de montagnes sépare la France de l'Espagne ? | Les Pyrénées | Les Alpes | Le Jura | Les Vosges | Avec un petit pays au milieu : l'Andorre.
+fact | Quel est le point le plus bas de la Terre émergée ? | Les rives de la mer Morte | La Vallée de la Mort | Le lac Baïkal | Le désert d'Atacama | Plus de 400 m sous le niveau de la mer ; l'eau y est si salée qu'on flotte sans effort.
+fact | Quel est le lac le plus profond du monde ? | Le lac Baïkal | Le lac Tanganyika | Le lac Supérieur | Le lac Titicaca | En Sibérie : plus de 1 600 m de profondeur et environ un cinquième de l'eau douce liquide de surface.
+fact | Quel est le désert le plus sec du monde (hors pôles) ? | L'Atacama | Le Sahara | Le Gobi | Le Kalahari | Au Chili : certaines stations n'ont jamais enregistré de pluie.
+fact | Combien de cantons compte la Suisse ? | 26 | 20 | 23 | 30 | Et quatre langues nationales : allemand, français, italien et romanche.
+fact | Quel est le pays le plus vaste d'Afrique ? | L'Algérie | Le Congo (RDC) | Le Soudan | La Libye | Depuis la division du Soudan en 2011.
+fact | Quelle ligne imaginaire partage la Terre en hémisphères nord et sud ? | L'équateur | Le méridien de Greenwich | Le tropique du Cancer | Le cercle polaire | Elle passe par l'Équateur (le pays), le Kenya, l'Indonésie…
+
+@deck sciences | Sciences
+fact | Quelle force nous retient au sol ? | La gravité | Le magnétisme | La friction | La pression de l'air | Plus une masse est grande, plus elle attire ; la Lune attire un peu les océans, d'où les marées.
+fact | D'où viennent les marées ? | Surtout de l'attraction de la Lune | Du vent | De la rotation des courants | Du dégel des pôles | Le Soleil joue aussi, plus faiblement : quand ils s'alignent, ce sont les grandes marées.
+fact | Pourquoi y a-t-il des saisons ? | Parce que l'axe de la Terre est incliné | Parce que la Terre s'éloigne du Soleil | Parce que le Soleil chauffe plus fort en été | À cause de la Lune | La Terre est même au plus près du Soleil début janvier ; c'est l'inclinaison (environ 23°) qui compte.
+fact | Combien de temps met la lumière du Soleil pour arriver jusqu'à nous ? | Environ 8 minutes | 8 secondes | 1 heure | 1 jour | Quand on regarde le Soleil, on le voit tel qu'il était il y a 8 minutes.
+fact | Qu'est-ce qu'une année-lumière ? | Une distance | Une durée | Une vitesse | Une unité d'énergie | La distance parcourue par la lumière en un an : environ 9 500 milliards de km.
+fact | Quelle est l'étoile la plus proche de la Terre ? | Le Soleil | Proxima du Centaure | Sirius | L'étoile Polaire | Après lui, Proxima du Centaure, à un peu plus de 4 années-lumière.
+fact | Quelle planète est surnommée la planète rouge ? | Mars | Vénus | Jupiter | Mercure | Sa couleur vient de l'oxyde de fer, la rouille, dans son sol.
+fact | Quelle est la planète la plus chaude du système solaire ? | Vénus | Mercure | Mars | Jupiter | Plus loin du Soleil que Mercure, mais son épaisse atmosphère piège la chaleur : plus de 450 °C.
+fact | Quel est le plus petit constituant d'un élément chimique qui garde ses propriétés ? | L'atome | La molécule | La cellule | Le photon | Un atome est fait d'un noyau (protons, neutrons) entouré d'électrons.
+fact | Combien d'éléments compte le tableau périodique, environ ? | 118 | 92 | 64 | 200 | Classés par Mendeleïev en 1869, qui avait laissé des cases vides pour des éléments encore inconnus.
+fact | Quel est l'élément le plus abondant dans l'univers ? | L'hydrogène | L'oxygène | Le carbone | Le fer | Environ trois quarts de la matière ordinaire.
+fact | Quel métal est liquide à température ambiante ? | Le mercure | Le plomb | L'aluminium | L'étain | C'est pour cela qu'on l'utilisait dans les anciens thermomètres.
+fact | À quelle température l'eau gèle-t-elle ? | 0 °C | −10 °C | 4 °C | −4 °C | Et elle est la plus dense vers 4 °C : c'est pourquoi la glace flotte et les lacs gèlent par le dessus.
+fact | Quel est le zéro absolu ? | −273,15 °C | −100 °C | −459 °C | 0 °C | La température la plus basse possible : les particules ne bougent presque plus.
+fact | Combien de chromosomes a une cellule humaine ? | 46 (23 paires) | 23 | 64 | 32 | Une moitié vient de la mère, l'autre du père.
+fact | Où se trouve l'information génétique dans une cellule ? | Dans l'ADN, surtout dans le noyau | Dans la membrane | Dans le sang | Dans les protéines | Un ADN déroulé d'une seule cellule mesurerait environ 2 mètres.
+fact | Qui a établi les lois de l'hérédité avec des petits pois ? | Gregor Mendel | Charles Darwin | Louis Pasteur | Jean-Baptiste Lamarck | Un moine morave, dans les années 1860 ; son travail n'a été compris qu'en 1900.
+fact | Quel organe filtre le sang pour fabriquer l'urine ? | Les reins | Le foie | La rate | Le pancréas | Ils filtrent environ 180 litres de plasma par jour, et en renvoient presque tout dans le sang.
+fact | Quel est le rôle des globules rouges ? | Transporter l'oxygène | Combattre les microbes | Faire coaguler le sang | Digérer les graisses | Grâce à l'hémoglobine, qui contient du fer et leur donne leur couleur.
+fact | Quelle part du cerveau représente la masse du corps, environ ? | 2 % | 10 % | 20 % | 0,5 % | Mais il consomme environ 20 % de l'énergie du corps au repos.
+fact | Est-il vrai qu'on n'utilise que 10 % de son cerveau ? | Non, c'est un mythe | Oui | Oui, mais seulement en dormant | Seulement chez l'enfant | L'imagerie montre que toutes les zones servent ; aucune n'est « en réserve ».
+fact | Que mesure l'échelle de Richter ? | La force d'un séisme | La force du vent | La dureté des minéraux | L'acidité | Chaque degré correspond à environ 32 fois plus d'énergie libérée.
+fact | Qu'est-ce que la tectonique des plaques ? | Le déplacement lent des morceaux de la croûte terrestre | La formation des nuages | Le mouvement des marées | La rotation de la Terre | Quelques centimètres par an, à peu près la vitesse de pousse des ongles. Cela explique séismes, volcans et montagnes.
+fact | Quel gaz les plantes absorbent-elles pour pousser ? | Le dioxyde de carbone | L'oxygène | L'azote | L'hélium | Elles fixent le carbone et rejettent de l'oxygène.
+fact | Qu'est-ce que l'effet de serre ? | Des gaz de l'atmosphère retiennent une partie de la chaleur de la Terre | Un trou dans la couche d'ozone | La chaleur des volcans | Le reflet du soleil sur les glaces | Naturel, il rend la Terre habitable ; renforcé par nos émissions de CO₂, il réchauffe le climat.
+fact | Qui a proposé la théorie de la relativité ? | Albert Einstein | Isaac Newton | Max Planck | Galilée | Relativité restreinte en 1905, générale en 1915 : le temps passe plus lentement quand on va très vite.
+fact | Qui a inventé l'ampoule électrique la plus pratique et l'a commercialisée ? | Thomas Edison | Nikola Tesla | Benjamin Franklin | Alessandro Volta | D'autres inventeurs y travaillaient avant lui, mais il en a fait un produit durable vers 1880.
+fact | Que mesure-t-on en hertz ? | Une fréquence | Une puissance | Une tension | Une masse | Le nombre de répétitions par seconde : le la du diapason vibre à 440 Hz.
+fact | Quelle est la différence entre un virus et une bactérie ? | Une bactérie est une cellule vivante ; un virus a besoin d'une cellule pour se multiplier | Aucune | Un virus est plus gros | Les antibiotiques tuent les virus | Les antibiotiques agissent sur les bactéries, pas sur les virus.
+
+@deck litterature | Littérature
+fact | Qui a écrit Les Fables (Le Corbeau et le Renard) ? | Jean de La Fontaine | Charles Perrault | Molière | Racine | Inspiré d'Ésope, au XVIIᵉ siècle.
+fact | Qui a écrit les contes du Petit Chaperon rouge et de Cendrillon (version française) ? | Charles Perrault | Les frères Grimm | Hans Christian Andersen | La Fontaine | En 1697 ; les frères Grimm publieront leurs propres versions en Allemagne plus tard.
+fact | Qui a écrit Le Bourgeois gentilhomme et L'Avare ? | Molière | Corneille | Racine | Marivaux | Le français est parfois appelé « la langue de Molière ».
+fact | Qui a écrit Candide ? | Voltaire | Rousseau | Diderot | Montesquieu | 1759 : un conte philosophique qui se moque de l'optimisme naïf. « Il faut cultiver notre jardin. »
+fact | Qui a écrit Germinal ? | Émile Zola | Victor Hugo | Gustave Flaubert | Guy de Maupassant | La vie des mineurs du Nord de la France, en 1885.
+fact | Qui a écrit Madame Bovary ? | Gustave Flaubert | Stendhal | Balzac | Zola | 1857 : le roman fit l'objet d'un procès pour atteinte aux bonnes mœurs.
+fact | Qui a écrit Le Comte de Monte-Cristo et Les Trois Mousquetaires ? | Alexandre Dumas | Victor Hugo | Jules Verne | Eugène Sue | « Un pour tous, tous pour un ! »
+fact | Qui a écrit Vingt mille lieues sous les mers ? | Jules Verne | H. G. Wells | Alexandre Dumas | Victor Hugo | Avec le capitaine Nemo et son sous-marin, le Nautilus (1870).
+fact | Qui a écrit L'Étranger ? | Albert Camus | Jean-Paul Sartre | André Gide | Marguerite Duras | 1942. « Aujourd'hui, maman est morte. » Camus reçoit le prix Nobel en 1957.
+fact | Qui a écrit À la recherche du temps perdu ? | Marcel Proust | André Gide | Céline | Colette | L'épisode de la madeleine trempée dans le thé, qui fait revenir les souvenirs.
+fact | Qui a écrit Roméo et Juliette ? | William Shakespeare | Christopher Marlowe | Molière | Lope de Vega | Vers 1595, à Vérone.
+fact | Qui a écrit Guerre et Paix ? | Léon Tolstoï | Fiodor Dostoïevski | Anton Tchekhov | Alexandre Pouchkine | La Russie face à Napoléon, sur plus de mille pages.
+fact | Qui a écrit Crime et Châtiment ? | Fiodor Dostoïevski | Léon Tolstoï | Nicolas Gogol | Ivan Tourgueniev | Un étudiant pauvre de Saint-Pétersbourg commet un meurtre et ne supporte pas sa conscience.
+fact | Qui a écrit La Divine Comédie ? | Dante Alighieri | Pétrarque | Boccace | Virgile | Au début du XIVᵉ siècle : un voyage à travers l'Enfer, le Purgatoire et le Paradis.
+fact | Qui a écrit Cent ans de solitude ? | Gabriel García Márquez | Jorge Luis Borges | Pablo Neruda | Mario Vargas Llosa | 1967, le village imaginaire de Macondo : chef-d'œuvre du « réalisme magique ».
+fact | Qui a écrit Orgueil et Préjugés ? | Jane Austen | Charlotte Brontë | Virginia Woolf | Mary Shelley | 1813 : Elizabeth Bennet et Mr Darcy.
+fact | Qui a écrit Frankenstein ? | Mary Shelley | Bram Stoker | Edgar Allan Poe | Jane Austen | Écrit à 18 ans, au bord du lac Léman, en 1816.
+fact | Qui a écrit Le Meilleur des mondes ? | Aldous Huxley | George Orwell | Ray Bradbury | Philip K. Dick | 1932 : une société contrôlée par le plaisir et le conditionnement.
+fact | Qui a écrit Les Fleurs du mal ? | Charles Baudelaire | Arthur Rimbaud | Paul Verlaine | Stéphane Mallarmé | 1857, poésie ; condamné lui aussi pour « outrage aux bonnes mœurs ».
+fact | Qui a écrit Le Vieil Homme et la Mer ? | Ernest Hemingway | John Steinbeck | F. Scott Fitzgerald | Herman Melville | 1952 : un vieux pêcheur cubain lutte contre un énorme marlin.
+fact | Qui a écrit Moby Dick ? | Herman Melville | Ernest Hemingway | Mark Twain | Jack London | 1851 : le capitaine Achab poursuit une baleine blanche.
+fact | Qui a écrit Le Seigneur des anneaux ? | J. R. R. Tolkien | C. S. Lewis | J. K. Rowling | George R. R. Martin | Publié en 1954-1955 ; Tolkien était professeur de langues anciennes à Oxford.
+fact | Qui a écrit La Métamorphose, où un homme se réveille transformé en insecte ? | Franz Kafka | Thomas Mann | Hermann Hesse | Stefan Zweig | 1915. Le mot « kafkaïen » vient de lui.
+fact | Qui a écrit Le Journal d'Anne Frank ? | Anne Frank | Primo Levi | Elie Wiesel | Simone Veil | Une adolescente juive cachée à Amsterdam pendant la guerre ; elle meurt en déportation en 1945.
+
+@deck musique | Musique
+fact | Quel compositeur, devenu sourd, a continué à composer ? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Johann Sebastian Bach | Frédéric Chopin | Il a écrit sa Neuvième Symphonie alors qu'il n'entendait presque plus rien.
+fact | Quel compositeur a écrit La Flûte enchantée et a composé dès l'âge de 5 ans ? | Wolfgang Amadeus Mozart | Joseph Haydn | Antonio Vivaldi | Franz Schubert | Né à Salzbourg en 1756, mort à 35 ans après plus de 600 œuvres.
+fact | Qui a composé Les Quatre Saisons ? | Antonio Vivaldi | Jean-Sébastien Bach | Georg Friedrich Haendel | Mozart | Quatre concertos pour violon, vers 1720, à Venise.
+fact | Qui a composé Le Lac des cygnes et Casse-Noisette ? | Piotr Ilitch Tchaïkovski | Sergueï Rachmaninov | Igor Stravinsky | Modeste Moussorgski | Ballets russes de la fin du XIXᵉ siècle.
+fact | Qui a composé le Boléro ? | Maurice Ravel | Claude Debussy | Erik Satie | Camille Saint-Saëns | 1928 : le même thème répété en grossissant pendant environ quinze minutes.
+fact | Quel compositeur polonais est célèbre pour ses œuvres pour piano ? | Frédéric Chopin | Franz Liszt | Robert Schumann | Johannes Brahms | Nocturnes, valses, polonaises ; il a vécu à Paris.
+fact | Qui a composé les Concertos brandebourgeois et l'Art de la fugue ? | Jean-Sébastien Bach | Vivaldi | Haendel | Telemann | Maître de la musique baroque allemande.
+fact | Combien de touches compte un piano classique ? | 88 | 76 | 100 | 64 | 52 blanches et 36 noires.
+fact | Combien de notes compte la gamme de do majeur (sans répéter le do) ? | 7 | 5 | 8 | 12 | Do, ré, mi, fa, sol, la, si. Les noms viennent d'un chant latin du Moyen Âge.
+fact | De quelle ville viennent les Beatles ? | Liverpool | Londres | Manchester | Birmingham | Le groupe le plus vendu de l'histoire, actif de 1960 à 1970.
+fact | Quel style de musique est né à La Nouvelle-Orléans au début du XXᵉ siècle ? | Le jazz | Le rock | Le reggae | La country | Des musiciens afro-américains mêlant blues, ragtime et fanfares.
+fact | De quel pays vient le reggae ? | La Jamaïque | Cuba | Le Brésil | Trinité-et-Tobago | Rendu célèbre dans le monde par Bob Marley dans les années 1970.
+
+@deck philo | Philosophie et idées
+fact | Quel philosophe disait « Je sais que je ne sais rien » ? | Socrate | Platon | Aristote | Diogène | Il interrogeait les gens dans les rues d'Athènes pour leur montrer les limites de leur savoir.
+fact | Qui fut l'élève de Platon et le précepteur d'Alexandre le Grand ? | Aristote | Socrate | Épicure | Pythagore | Il a écrit sur presque tout : logique, biologie, politique, éthique.
+fact | Que conseillent les stoïciens ? | Distinguer ce qui dépend de nous de ce qui n'en dépend pas | Rechercher le plaisir avant tout | Douter de tout | Fuir la société | Épictète, Sénèque, l'empereur Marc Aurèle. La base de nombreuses thérapies modernes.
+fact | Quel philosophe a écrit « L'homme est né libre, et partout il est dans les fers » ? | Jean-Jacques Rousseau | Voltaire | Montesquieu | John Locke | Dans Du contrat social, en 1762, un texte qui a inspiré la Révolution française.
+fact | Qui a théorisé la séparation des pouvoirs (législatif, exécutif, judiciaire) ? | Montesquieu | Rousseau | Voltaire | Hobbes | Dans De l'esprit des lois (1748), pour que « le pouvoir arrête le pouvoir ».
+fact | Qui a écrit Le Capital ? | Karl Marx | Adam Smith | Friedrich Nietzsche | John Maynard Keynes | Une critique du capitalisme, au XIXᵉ siècle.
+fact | Qui a décrit la « main invisible » du marché ? | Adam Smith | Karl Marx | Keynes | David Ricardo | Dans La Richesse des nations (1776), fondateur de l'économie moderne.
+fact | Quel philosophe a annoncé « Dieu est mort » ? | Friedrich Nietzsche | Jean-Paul Sartre | Søren Kierkegaard | Arthur Schopenhauer | Une formule pour dire que les anciennes valeurs perdaient leur force ; à lui de les repenser.
+fact | Qui a dit « L'existence précède l'essence » ? | Jean-Paul Sartre | Albert Camus | Simone de Beauvoir | Heidegger | L'idée de l'existentialisme : on n'est pas défini d'avance, on se construit par ses choix.
+fact | Qui a écrit Le Deuxième Sexe (« On ne naît pas femme, on le devient ») ? | Simone de Beauvoir | Simone Weil | Marguerite Yourcenar | Virginia Woolf | 1949, un texte fondateur du féminisme.
+fact | Quel philosophe a écrit « L'homme n'est qu'un roseau, mais c'est un roseau pensant » ? | Blaise Pascal | René Descartes | Montaigne | Spinoza | Pascal était aussi mathématicien et a inventé une machine à calculer.
+fact | Qui a écrit les Essais, en se prenant lui-même comme sujet ? | Michel de Montaigne | Rabelais | Pascal | La Boétie | Au XVIᵉ siècle. Sa devise : « Que sais-je ? »
+fact | Que dit le « rasoir d'Ockham » ? | Entre deux explications, préférer la plus simple qui suffit | Il faut toujours douter de ses sens | Le plus fort a toujours raison | Tout est relatif | Un principe du XIVᵉ siècle, encore utilisé en science.
+fact | Qui a écrit Le Léviathan, selon lequel sans État « l'homme est un loup pour l'homme » ? | Thomas Hobbes | John Locke | Machiavel | Rousseau | 1651 ; la formule elle-même vient d'un auteur latin, Plaute.

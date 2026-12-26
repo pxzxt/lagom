@@ -411,7 +411,7 @@ export function Settings({ state, setState, go }) {
             }} />
           </div>
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 5.1 · Swedish, Russian, French, Italian, Spanish and Chinese, plus general knowledge and critical thinking, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 5.2 · Swedish, Russian, French, Italian, Spanish and Chinese, plus general knowledge and critical thinking, each with its own progress.</p>
         </div>
       </section>
       </div>

@@ -104,6 +104,22 @@ function Choices({ options, right, onPick, picked, render = (o) => o }) {
   );
 }
 const Next = ({ onNext, label = 'Continuer' }) => <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>{label} {Icon.arrow}</button>;
+// Public-domain paintings from Wikimedia Commons, kept by the service worker once seen (see vite.config.js)
+export const imgUrl = (f) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(f.replace(/ /g, '_'))}?width=800`;
+export function prefetchImages(mod) {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+  mod.cards.filter((c) => c.img).forEach((c, k) => setTimeout(() => fetch(imgUrl(c.img), { mode: 'no-cors' }).catch(() => {}), k * 150));
+}
+function Pic({ c }) {
+  const [bad, setBad] = useState(false);
+  if (!c.img || bad) return null;
+  return (
+    <figure class="know-pic">
+      <img src={imgUrl(c.img)} alt="" loading="eager" onError={() => setBad(true)} />
+      <figcaption>Domaine public · Wikimedia Commons</figcaption>
+    </figure>
+  );
+}
 const Note = ({ children, ok }) => <div class="rise know-note" style={ok === false ? 'border-color:var(--wrong-soft)' : ''}>{children}</div>;
 const yearText = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
 
@@ -113,7 +129,7 @@ function Learn({ c, mod, onNext }) {
     <div class="stage know-stage">
       <p class="know-kicker">Nouveau · {deck ? deck.title : ''}</p>
       {c.type === 'date' && <><p class="know-year">{Math.abs(c.year)}{c.year < 0 && <span class="know-era">av. J.-C.</span>}</p><h1 class="know-big">{c.event}</h1>{c.note && <p class="know-sub">{c.note}</p>}</>}
-      {c.type === 'fact' && <><h1 class="know-q">{c.q}</h1><p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
+      {c.type === 'fact' && <><Pic c={c} /><h1 class="know-q">{c.q}</h1><p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
       {c.type === 'concept' && <>
         <h1 class="know-big">{c.name}</h1>
         <p class="know-sub" style="font-size:20px;color:var(--ink)">{c.def}</p>
@@ -131,6 +147,7 @@ function MC({ c, onAnswer, onNext }) {
   const [p, setP] = useState(null);
   return (
     <div class="stage know-stage">
+      <Pic c={c} />
       <h1 class="know-q">{c.q}</h1>
       <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong'); }} />
       {p !== null && <Note ok={p === c.a}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
@@ -146,6 +163,7 @@ function Recall({ c, onAnswer, onNext }) {
   return (
     <div class="stage know-stage">
       <p class="know-kicker">De mémoire</p>
+      <Pic c={c} />
       <h1 class="know-q">{c.q}</h1>
       {!shown ? <>
         <p style="margin:14px 0 0;font-size:15px;color:var(--muted)">Dis la réponse dans ta tête avant de regarder : c'est cet effort qui fixe le souvenir.</p>
@@ -359,7 +377,7 @@ export function KnowledgeApp({ id, onSwitch }) {
   const [end, setEnd] = useState(null);
   const [n, setN] = useState(0);
   const ref = useRef(null);
-  useEffect(() => { Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); ref.current = st; setRaw(st); }); }, [id]);
+  useEffect(() => { Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); prefetchImages(m); ref.current = st; setRaw(st); }); }, [id]);
   const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
   const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, opts)); setN((k) => k + 1); };
