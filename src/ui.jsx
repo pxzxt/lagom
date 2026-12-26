@@ -69,7 +69,8 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
     else if (s.pale && !isKnown) cls += ' w-pale';
     else if (!isKnown && !s.target) cls += ' w-dim';
     const lemma = s.w !== undefined ? words[s.w].lemma : s.t;
-    const en = s.gloss || (s.w !== undefined ? words[s.w].en : '');
+    const pw = s.w !== undefined && words[s.w].pair !== undefined ? words[words[s.w].pair] : null;
+    const en = (s.gloss || (s.w !== undefined ? words[s.w].en : '')) + (pw && !s.gloss ? ` · pair: ${pw.lemma}` : '');
     if (!tappable || s.name || !en) return <span key={i} class={cls} style={inkTargets && s.target ? { animationDelay: `${300 + (inkTargets.delay || 0)}ms` } : null}>{acc(s.t)}</span>;
     return (
       <span key={i} class={cls + ' w-tap'} role="button" tabIndex={0} aria-label={`${s.t}: ${en}`}

@@ -1,7 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'preact/hooks';
 import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentenceText, distractors, addDay, coverage, meaningOptions, newToday, dueWords, nextNewWords, pictureOptions, checkSentence, markKnown, ROUND_REVIEWS, content, endingOptions, hearOptions } from './engine.js';
 import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
-import { grammarFor } from './grammar.js';
+import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
@@ -67,6 +67,53 @@ function GrammarNote({ note, onDone }) {
       </div>
       {note.tip && <p style="margin:18px 0 0;font-size:16px;color:var(--muted);line-height:1.5">{note.tip}</p>}
       <button class="btn btn-primary" style="margin-top:auto;align-self:flex-end;min-width:280px" onClick={() => { keepKeyboard(); onDone(); }}>Got it {Icon.arrow}</button>
+    </div>
+  );
+}
+
+/* ---------- right after a grammar note: use it once or twice (fill the gap) ---------- */
+const STAR = /\*([^*]+)\*/g;
+export function grammarChecks(note, max = 2) {
+  if (note.tag === 'sounds') return [];
+  const chunkOf = (sv) => { const m = [...sv.matchAll(STAR)]; return m.length === 1 ? m[0][1] : null; };
+  const usable = note.ex.filter(([sv]) => { const c = chunkOf(sv); return c && sv.replace(STAR, '').trim().length > 1 && !sv.includes('→'); });
+  const same = [...new Set(note.ex.map(([sv]) => chunkOf(sv)).filter(Boolean))];
+  const others = notes().filter((n) => n.id !== note.id && n.tag !== 'sounds').flatMap((n) => n.ex.map(([sv]) => chunkOf(sv)).filter(Boolean));
+  const low = (x) => x.toLowerCase().trim();
+  return shuffle(usable).slice(0, max).map(([sv, en]) => {
+    const answer = chunkOf(sv);
+    const pool = [...shuffle(same), ...shuffle(others.filter((o) => Math.abs(o.length - answer.length) <= 3))];
+    const opts = [];
+    for (const o of pool) { if (low(o) !== low(answer) && !opts.some((x) => low(x) === low(o))) opts.push(o); if (opts.length >= 2) break; }
+    const [before, after] = sv.split(`*${answer}*`);
+    return { type: 'gcheck', note, before, after, answer, en, options: shuffle([answer, ...opts]) };
+  }).filter((x) => x.options.length >= 2);
+}
+
+function GramCheck({ item, onNext }) {
+  const [pick, setPick] = useState(null);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const choose = (o) => { if (pick !== null) return; setPick(o); if (o === item.answer) timer.current = setTimeout(onNext, 1100); };
+  useChoiceKeys(item.options.length, (i) => choose(item.options[i]), pick === null);
+  const full = item.before + item.answer + item.after;
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:7vh">
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--sage-deep)">Try it · {item.note.title}</p>
+      <div style="margin-top:22px;display:flex;align-items:center;gap:14px;justify-content:center;max-width:960px">
+        <p lang={L.code} class="sv" style="margin:0;font-size:clamp(32px,4.2vw,46px);line-height:1.3">
+          {accText(item.before)}<span class={'gap-slot' + (pick === null ? '' : ' gap-right')}>{pick === null ? '\u00a0\u00a0\u00a0\u00a0' : accText(item.answer)}</span>{accText(item.after)}
+        </p>
+        {pick !== null && <SpeakBtn text={full.replace(/→/g, ',')} size={44} />}
+      </div>
+      <p style="margin:10px 0 0;font-size:18px;color:var(--muted)">{item.en}</p>
+      <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:640px">
+        {item.options.map((o, i) => (
+          <button lang={L.code} class={'choice sv' + (pick !== null && o === item.answer ? ' right' : pick === o ? ' wrong' : '')} style="width:auto;min-width:150px;justify-content:center;font-size:22px" disabled={pick !== null} onClick={() => choose(o)}><Kbd k={i + 1} />{accText(o)}</button>
+        ))}
+      </div>
+      {pick !== null && pick !== item.answer && <p class="rise" role="status" style="margin:18px 0 0;font-size:16px;color:var(--ink-2);max-width:56ch">{item.note.rule}</p>}
+      {pick !== null && pick !== item.answer && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
 }
@@ -261,6 +308,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
             <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><Latin text={w.lemma} style="font-size:16px" /><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
             <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
+            {w.pair !== undefined && <p class="pair-note"><span>{w.aspect === 'impf' ? 'Ongoing or repeated.' : 'One finished result.'}</span> Its pair: <b lang={L.code}>{acc(words[w.pair].lemma)}</b> — {w.aspect === 'impf' ? 'done once, finished' : 'in progress or a habit'}.</p>}
             {w.forms.length > 1 && <p lang={L.code} class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.map(acc).join(' · ')}</p>}
           </div>
         )}
@@ -629,7 +677,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
       // a grammar note comes right before the first word that needs it
       if (x.type === 'intro') {
         const note = grammarFor(words[x.w].lemma);
-        if (note && !seenNotes.has(note.id)) { seenNotes.add(note.id); out.push({ type: 'grammar', note, w: x.w }); }
+        if (note && !seenNotes.has(note.id)) { seenNotes.add(note.id); out.push({ type: 'grammar', note, w: x.w }); out.push(...grammarChecks(note)); }
       }
       out.push(k === lastIntro ? { ...x, last: true } : x);
     });
@@ -702,6 +750,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
           {phase === 'story' ? (
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />
+          : item.type === 'gcheck' ? <GramCheck key={i} item={item} onNext={next} />
           : item.type === 'picture' ? <Picture key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'translate' ? <Translate key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'ending' ? <Ending key={i} item={item} known={known} onAnswer={answer} onNext={next} />

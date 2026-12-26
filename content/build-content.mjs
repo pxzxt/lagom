@@ -137,6 +137,32 @@ for (const s of stories) {
   s.paleCount = ws.filter((x) => x.pale).length;
 }
 
+// French: "s'" is "se" before a verb (s'appelle) and "si" only before il/ils (s'il)
+if (lang === 'fr' && lemmaIndex.has('se')) {
+  const se = lemmaIndex.get('se');
+  const fix = (segs) => segs.forEach((x, k) => {
+    if (x.kind !== 'word' || x.target || x.name || !/^s['’]$/i.test(x.t)) return;
+    const nx = segs.slice(k + 1).find((y) => y.kind === 'word');
+    if (nx && !/^ils?$/i.test(nx.t)) { x.w = se; if (!x.pale) delete x.gloss; }
+  });
+  words.forEach((w) => w.ex.forEach((e) => fix(e.segs)));
+  stories.forEach((st) => st.paras.forEach((p) => fix(p.segs)));
+}
+
+// Russian: verbs that come as an aspect pair (ongoing / finished) point at each other
+const pairFile = path.join(dir, 'pairs.txt');
+if (fs.existsSync(pairFile)) {
+  for (const raw of fs.readFileSync(pairFile, 'utf8').split('\n')) {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) continue;
+    const [a, b] = line.split('/').map((x) => x.trim());
+    const ia = lemmaIndex.get(a), ib = lemmaIndex.get(b);
+    if (ia === undefined || ib === undefined) { errors.push(`pairs: "${line}" — both verbs must be in the word list`); continue; }
+    Object.assign(words[ia], { pair: ib, aspect: 'impf' });
+    Object.assign(words[ib], { pair: ia, aspect: 'pf' });
+  }
+}
+
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, freqTotal };

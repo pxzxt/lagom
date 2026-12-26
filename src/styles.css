@@ -211,3 +211,11 @@ a { color: var(--falu); text-underline-offset: 3px; }
   .today-story { order: 4; flex: 1 1 100%; margin-top: 4px !important; }
   .today-aside > div:last-child { display: none; }
 }
+
+/* grammar gap and aspect pairs */
+.gap-slot { display: inline-block; min-width: 2.2em; padding: 0 .15em; border-bottom: 3px solid var(--saffron); border-radius: 4px 4px 0 0; }
+.gap-slot.gap-right { color: var(--sage-deep); border-color: var(--sage); background: var(--sage-soft); }
+.gap-slot.gap-wrong { color: var(--wrong); border-color: var(--falu); background: var(--wrong-soft); }
+.pair-note { margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.pair-note span { font-weight: 600; color: var(--sage-deep); }
+.pair-note b { font-family: var(--serif); font-size: 19px; }
