@@ -58,6 +58,16 @@ export const LANGS = {
     orderTip: 'Little pronouns (me, te, lo, le) go before the verb.', orderRight: 'that’s Spanish word order.',
     voiceMatch: /^es/, voiceBoost: /m[oó]nica|jorge|paulina|marisol/i,
   },
+  zh: {
+    code: 'zh', bcp: 'zh-CN', name: 'Chinese', native: '中文', flag: ['#C8362B', '#F2C94C'], speakers: 'Chinese speakers',
+    sample: '你好，安娜！', keys: [], noTyping: true, storeKey: 'lagom-progress-zh',
+    hello: (h) => (h >= 18 ? '晚上好' : h < 11 ? '早上好' : '你好'),
+    welcome: '欢迎。', right: '对', perfect: '很好', done: '完成了。', almost: '差不多。', youKnow: '你已经知道了。',
+    goodWork: '做得好。', goodPractice: '练习得好。',
+    more: (n) => `又学了${n}个新词。`,
+    orderTip: 'Chinese order: who · when · where · does what. Time comes early, near the start.', orderRight: 'that’s Chinese word order.',
+    voiceMatch: /^zh(-CN|_CN|-Hans)?/i, voiceBoost: /tingting|lili|yu-shu|ting-ting/i,
+  },
 };
 
 const KEY = 'lagom-lang';

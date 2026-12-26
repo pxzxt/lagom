@@ -43,7 +43,7 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
   const learned = newToday(state);
   const cov = coverage(state.introduced);
   const preview = content.stories.find((s) => !state.storiesRead.includes(s.id)) || content.stories[content.stories.length - 1];
-  const pWords = preview.paras.flatMap((p) => p.segs.filter((s) => s.kind === 'word'));
+  const pWords = preview ? preview.paras.flatMap((p) => p.segs.filter((s) => s.kind === 'word')) : [];
   const pKnown = pWords.filter((s) => s.name || (s.w !== undefined && known.has(s.w))).length;
   const lvl = levelInfo(state.introduced.length);
   const first = state.introduced.length === 0;
@@ -68,13 +68,13 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
             : <>You can already read <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} words out of every 100</strong> in everyday {L.name}.</>}
         </p>
         </div>
-        <figure class="paper today-story" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
+        {preview && <figure class="paper today-story" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
           <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{accText(preview.title)}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
           <div lang={L.code} class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
           <Legend />
-        </figure>
+        </figure>}
       </div>
 
       <aside class="today-aside" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;padding-top:6px">
@@ -241,6 +241,11 @@ export function Words({ state, setState, practise, go }) {
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Read new words aloud
           <input type="checkbox" checked={state.settings.autoSpeak !== false} onChange={(e) => setState((s) => ({ ...s, settings: { ...s.settings, autoSpeak: e.currentTarget.checked } }))} style="width:22px;height:22px;accent-color:var(--sage)" />
         </label>
+        {L.code === 'zh' && (
+          <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show pinyin above the characters <span lang="zh">(<ruby>你好<rt>nǐhǎo</rt></ruby>)</span></span>
+            <input type="checkbox" checked={state.settings.pinyin !== false} onChange={(e) => { const v = e.currentTarget.checked; setState((s) => ({ ...s, settings: { ...s.settings, pinyin: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
+          </label>
+        )}
         {L.code === 'ru' && (
           <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px"><span>Show stress marks <span lang="ru" style="font-family:var(--serif)">(молоко́)</span></span>
             <input type="checkbox" checked={state.settings.stress !== false} onChange={(e) => { const v = e.currentTarget.checked; setStressShown(v); setState((s) => ({ ...s, settings: { ...s.settings, stress: v } })); }} style="width:22px;height:22px;accent-color:var(--sage)" />
@@ -264,7 +269,7 @@ export function Words({ state, setState, practise, go }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.0 · Swedish, Russian, French, Italian and Spanish, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.1 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
         </div>
       </aside>
     </main>
@@ -422,6 +427,7 @@ export function Flag({ code, size = 18 }) {
   const c = LANGS[code].flag;
   const h = Math.round(size * 0.7);
   if (code === 'sv') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 16 10" style="border-radius:2px;flex-shrink:0"><rect width="16" height="10" fill={c[0]} /><path d="M5 0v10M0 5h16" stroke={c[1]} stroke-width="2" /></svg>;
+  if (code === 'zh') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><path d="M2.5 1.2l.55 1.7h1.8l-1.45 1.05.55 1.7-1.45-1.05-1.45 1.05.55-1.7L.15 2.9h1.8z" fill={c[1]} /></svg>;
   if (code === 'es') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0"><rect width="15" height="10" fill={c[0]} /><rect y="2.5" width="15" height="5" fill={c[1]} /></svg>;
   if (code === 'ru') return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="15" height="10" fill={c[0]} /><rect y="3.33" width="15" height="3.34" fill={c[1]} /><rect y="6.66" width="15" height="3.34" fill={c[2]} /></svg>;
   return <svg aria-hidden="true" width={size} height={h} viewBox="0 0 15 10" style="border-radius:2px;flex-shrink:0;outline:1px solid rgba(0,0,0,.12)"><rect width="5" height="10" fill={c[0]} /><rect x="5" width="5" height="10" fill={c[1]} /><rect x="10" width="5" height="10" fill={c[2]} /></svg>;

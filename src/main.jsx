@@ -13,13 +13,13 @@ registerSW({
     setInterval(check, 30 * 60 * 1000);
   },
 });
-import { buildRound, buildPractice, buildCheck, nextStory, loadContent } from './engine.js';
+import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content } from './engine.js';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
 import { isPhone } from './ui.jsx';
 import { ALPHABET, learnedLetters } from './alphabet-ru.js';
-import { setLearned } from './translit.js';
+import { setLearned, setPinyin } from './translit.js';
 import { L, LANGS, savedLang, saveLang, useLangMeta } from './lang.js';
 import { setStressShown, setAloud } from './accent.js';
 import { Session, Story } from './session.jsx';
@@ -51,6 +51,7 @@ function App() {
   };
   const check = (units, size) => open(buildCheck(ref.current, units, size));
   setLearned(L.code === 'ru' ? learnedLetters(state) : null);
+  setPinyin(L.code === 'zh' && state.settings.pinyin !== false ? content.pinyin || {} : null);
   if (abc !== null) {
     return <Alphabet key={abc} part={abc} onExit={() => setAbc(null)} onDone={(part, more) => {
       setState((s) => ({ ...s, alphabet: [...new Set([...(s.alphabet || []), ALPHABET[part].id])] }));

@@ -8,7 +8,7 @@ export { Rating };
 export let content = { words: [], units: [], stories: [], freqTotal: 1 };
 export let words = content.words;
 export async function loadContent(code) {
-  const load = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json') };
+  const load = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json'), zh: () => import('./content-zh.json') };
   const m = await (load[code] || load.sv)();
   content = m.default;
   words = content.words;
@@ -205,7 +205,7 @@ function reviewType(state, id) {
   if (m === 0 && L.code === 'ru' && c.reps >= 3 && (c.reps / 3) % 2 === 1 && endingExample(id) >= 0) return 'ending';
   if (m === 2 && orderable(id)) return 'order';
   // well-known words: write the whole sentence from the English (production)
-  if (m === 0 && c.stability >= 6 && translatable(state, id)) return 'translate';
+  if (m === 0 && c.stability >= 6 && !L.noTyping && translatable(state, id)) return 'translate';
   return 'write';
 }
 
@@ -292,7 +292,7 @@ export function buildRound(state, { extra = 0, voice = false, short = false, bus
   // second retrieval of each new word at the end of the round (successive relearning)
   shuffle(fresh).forEach((id) => items.push({ type: 'meaning', w: id, ex: otherExample(id, 0), retry: true }));
   if (voice && state.settings.listening) addHearing(state, items, short || busy ? 2 : 4);
-  if (voice && state.settings.listening && !short && !busy && state.introduced.length >= 8 && items.length) {
+  if (voice && state.settings.listening && !L.noTyping && !short && !busy && state.introduced.length >= 8 && items.length) {
     const id = state.introduced[Math.floor(Math.random() * state.introduced.length)];
     items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });
   }
@@ -319,10 +319,10 @@ export function buildPractice(state, { voice = false, size = 20 } = {}) {
   }).sort((a, b) => b.s - a.s).slice(0, size).map((x) => x.id);
   const items = shuffle(scored).map((id, i) => {
     const k = i % 4;
-    const type = k === 0 ? 'write' : k === 1 ? (hasPicture(words[id].pic) ? 'picture' : 'meaning') : k === 2 && orderable(id) ? 'order' : translatable(state, id) ? 'translate' : 'meaning';
+    const type = k === 0 ? 'write' : k === 1 ? (hasPicture(words[id].pic) ? 'picture' : 'meaning') : k === 2 && orderable(id) ? 'order' : !L.noTyping && translatable(state, id) ? 'translate' : 'meaning';
     return { type, w: id, ex: type === 'translate' ? 0 : pickExample(id), practice: true };
   });
-  if (voice && state.settings.listening && items.length > 4) {
+  if (voice && state.settings.listening && !L.noTyping && items.length > 4) {
     const id = scored[0];
     items.splice(4, 0, { type: 'listen', w: id, ex: pickExample(id), practice: true });
   }

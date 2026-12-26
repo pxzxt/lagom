@@ -5,7 +5,7 @@ import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
-import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud } from './ui.jsx';
+import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb } from './ui.jsx';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
 
@@ -302,7 +302,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
         {hasPicture(w.pic) && (
           <figure class="pic-card" style="margin:0">
             <Pic lemma={w.pic} style="height:clamp(150px,22vh,220px)" />
-            {pick !== null && <figcaption lang={L.code} class="sv rise" style="text-align:center;font-size:24px;font-weight:600;margin-top:6px">{(() => { const art = L.code === 'ru' ? '' : (w.kind.match(/· (\S+)/) || [])[1]; return art ? (art.endsWith("'") ? art + w.lemma : `${art} ${w.lemma}`) : acc(w.lemma); })()}</figcaption>}
+            {pick !== null && <figcaption lang={L.code} class="sv rise" style="text-align:center;font-size:24px;font-weight:600;margin-top:6px">{(() => { const art = L.code === 'ru' ? '' : (w.kind.match(/· (\S+)/) || [])[1]; if (L.code === 'zh') return art ? `一${art}${w.lemma}` : w.lemma; return art ? (art.endsWith("'") ? art + w.lemma : `${art} ${w.lemma}`) : acc(w.lemma); })()}</figcaption>}
           </figure>
         )}
         {pick !== null && (
@@ -422,11 +422,11 @@ function Order({ item, known, onAnswer, onNext }) {
       <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Put the words in order</p>
       <h1 style="margin:10px 0 0;font-size:22px;font-weight:500;color:var(--ink-2)">{ex.en}</h1>
       <div lang={L.code} aria-label="Your sentence" style={`margin-top:28px;min-height:76px;width:100%;max-width:820px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;padding:12px;border-bottom:2px solid ${res === 'right' ? 'var(--sage)' : res === 'wrong' ? 'var(--falu)' : 'var(--line)'}`}>
-        {placed.map((t) => <button class="tile" disabled={!!res} onClick={() => setPlaced(placed.filter((p) => p !== t))}>{acc(t.x)}</button>)}
+        {placed.map((t) => <button class="tile" disabled={!!res} onClick={() => setPlaced(placed.filter((p) => p !== t))}>{rb(t.x)}</button>)}
       </div>
       {!res && (
         <div lang={L.code} style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:820px">
-          {left.map((t) => <button class="tile tile-free" onClick={() => setPlaced([...placed, t])}>{acc(t.x)}</button>)}
+          {left.map((t) => <button class="tile tile-free" onClick={() => setPlaced([...placed, t])}>{rb(t.x)}</button>)}
         </div>
       )}
       <div style="min-height:110px;margin-top:20px">
@@ -450,7 +450,43 @@ function Order({ item, known, onAnswer, onNext }) {
 }
 
 /* ---------- write the word from memory ---------- */
-function Write({ item, known, onAnswer, onNext }) {
+// Chinese has no keyboard here: the gap is filled by choosing the right word among four
+function Write(props) { return L.noTyping ? <WritePick {...props} /> : <WriteType {...props} />; }
+
+function WritePick({ item, known, onAnswer, onNext }) {
+  const w = words[item.w];
+  const ex = w.ex[item.ex] || w.ex[0];
+  const options = useMemo(() => {
+    const ans = ex.answer, kind = w.kind.split(' ')[0];
+    const pool = words.filter((x) => x.id !== w.id && (known.has(x.id) || x.id < w.id + 40)).flatMap((x) => x.forms.map((f) => ({ f, same: x.kind.split(' ')[0] === kind })))
+      .filter((o) => o.f !== ans && o.f.length === ans.length);
+    const pick = [];
+    for (const o of [...pool.filter((o) => o.same).sort(() => Math.random() - 0.5), ...pool.sort(() => Math.random() - 0.5)]) { if (!pick.includes(o.f)) pick.push(o.f); if (pick.length >= 3) break; }
+    return [ans, ...pick].sort(() => Math.random() - 0.5);
+  }, [item]);
+  const [pick, setPick] = useState(null);
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const choose = (o) => { if (pick !== null) return; setPick(o); const ok = o === ex.answer; onAnswer(ok ? 'right' : 'wrong', false); if (ok) timer.current = setTimeout(onNext, 1000); };
+  useChoiceKeys(options.length, (i) => choose(options[i]), pick === null);
+  const slot = <span class={'gap-slot' + (pick === null ? '' : ' gap-right')}>{pick === null ? '\u00a0\u00a0\u00a0' : rb(ex.answer)}</span>;
+  return (
+    <div class="stage" style="align-items:center;text-align:center;padding-top:7vh">
+      <h1 style="margin:0;font-size:20px;font-weight:500;color:var(--muted)">{ex.en}</h1>
+      <p lang={L.code} class="sv" style="margin:30px 0 0;font-size:clamp(34px,4.4vw,50px);line-height:1.8;max-width:960px"><Sv segs={ex.segs} known={known} slot={slot} /></p>
+      <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:640px">
+        {options.map((o, i) => <button lang={L.code} class={'choice sv' + (pick !== null && o === ex.answer ? ' right' : pick === o ? ' wrong' : '')} style="width:auto;min-width:130px;justify-content:center;font-size:26px" disabled={pick !== null} onClick={() => choose(o)}><Kbd k={i + 1} />{rb(o)}</button>)}
+      </div>
+      <div style="min-height:70px;margin-top:18px">
+        {pick !== null && <div class="rise" style="display:flex;justify-content:center"><SpeakBtn text={sentenceText(ex.segs)} size={48} label="Listen to the sentence" /></div>}
+        {pick !== null && pick !== ex.answer && <p class="rise" role="status" style="margin:10px 0 0;font-size:18px;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:24px">{rb(ex.answer)}</strong> — {w.en.split(';')[0]}.</p>}
+      </div>
+      {pick !== null && pick !== ex.answer && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
+    </div>
+  );
+}
+
+function WriteType({ item, known, onAnswer, onNext }) {
   const w = words[item.w];
   const ex = w.ex[item.ex] || w.ex[0];
   const [val, setVal] = useState('');

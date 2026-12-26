@@ -24,9 +24,9 @@ jobs:
           python-version: '3.12'
       - run: npm ci
       - name: Build content (every sentence checked)
-        run: for l in sv ru fr it es; do node content/build-content.mjs $l; done
+        run: for l in sv ru fr it es zh; do node content/build-content.mjs $l; done
       - name: List texts to voice
-        run: for l in sv ru fr it es; do node tools/audio-texts.mjs $l; done
+        run: for l in sv ru fr it es zh; do node tools/audio-texts.mjs $l; done
       - name: Restore voice clips from earlier runs
         uses: actions/cache@v4
         with:
@@ -39,7 +39,7 @@ jobs:
         run: |
           which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
           pip install piper-tts==1.9.2
-          python -m piper.download_voices sv_SE-nst-medium ru_RU-irina-medium fr_FR-siwis-medium it_IT-paola-medium es_ES-davefx-medium --data-dir voices
+          python -m piper.download_voices sv_SE-nst-medium ru_RU-irina-medium fr_FR-siwis-medium it_IT-paola-medium es_ES-davefx-medium zh_CN-huayan-medium --data-dir voices
       - name: Record the clips
         run: |
           python tools/make-audio.py voices/sv_SE-nst-medium.onnx public/audio audio-texts-sv.json
@@ -47,6 +47,7 @@ jobs:
           python tools/make-audio.py voices/fr_FR-siwis-medium.onnx public/audio/fr audio-texts-fr.json
           python tools/make-audio.py voices/it_IT-paola-medium.onnx public/audio/it audio-texts-it.json
           python tools/make-audio.py voices/es_ES-davefx-medium.onnx public/audio/es audio-texts-es.json
+          python tools/make-audio.py voices/zh_CN-huayan-medium.onnx public/audio/zh audio-texts-zh.json || echo "::warning::Chinese voice failed; the app falls back to the device voice"
       - run: npx vite build
       - uses: actions/upload-pages-artifact@v3
         with:

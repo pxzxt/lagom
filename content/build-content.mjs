@@ -17,6 +17,7 @@ const NAMES_BY = {
   ru: ['анна', 'анны', 'анне', 'анну', 'анной', 'иван', 'ивана', 'ивану', 'иваном', 'иване', 'маша', 'маши', 'маше', 'машу', 'машей', 'саша', 'саши', 'саше', 'сашу', 'сашей', 'олег', 'олега', 'олегу', 'олегом', 'олеге', 'катя', 'кати', 'кате', 'катю', 'катей', 'москва', 'москвы', 'москве', 'москву', 'москвой', 'петербург', 'петербурга', 'петербурге', 'петербургу', 'россия', 'россии', 'россию'],
   fr: ['anna', 'paul', 'marie', 'léa', 'thomas', 'julie', 'paris', 'lyon', 'france', 'marseille'],
   it: ['anna', 'marco', 'giulia', 'luca', 'sofia', 'paolo', 'roma', 'milano', 'italia', 'napoli', 'firenze'],
+  zh: ['安娜', '王明', '李华', '小明', '大卫', '北京', '上海', '中国', '王', '李'],
   es: ['anna', 'carlos', 'lucía', 'pablo', 'elena', 'javier', 'madrid', 'españa', 'barcelona', 'sevilla', 'méxico'],
 };
 const NAMES = new Set(NAMES_BY[lang]);
@@ -181,6 +182,24 @@ if (lang === 'ru') {
   for (const st of out.stories) st.paras.forEach((p) => p.segs.forEach((x) => x.kind === 'word' && note(x.t)));
   out.stress = stress;
   if (missing.size) console.log(`stress missing for ${missing.size} forms: ${[...missing].join(' ')}`);
+}
+if (lang === 'zh') {
+  // Chinese is written without spaces: the source separates words with spaces, the app shows none.
+  const squeeze = (segs) => segs.forEach((x) => { if (x.kind !== 'word') x.t = x.t.replace(/\s+/g, ''); });
+  for (const w of out.words) w.ex.forEach((e) => squeeze(e.segs));
+  for (const st of out.stories) { st.paras.forEach((p) => squeeze(p.segs)); st.title = st.title.replace(/\s+/g, ''); }
+  // pinyin for every word shown (data/zh_pinyin.tsv from tools/make-zh-pinyin.py, fixes in content/zh/pinyin.txt)
+  const pyMap = new Map();
+  const pyFile = path.join(here, '..', 'data', 'zh_pinyin.tsv');
+  if (fs.existsSync(pyFile)) for (const line of fs.readFileSync(pyFile, 'utf8').split('\n')) { const t = line.indexOf('\t'); if (t > 0) pyMap.set(line.slice(0, t), line.slice(t + 1)); }
+  const fixFile = path.join(dir, 'pinyin.txt');
+  if (fs.existsSync(fixFile)) for (const line of fs.readFileSync(fixFile, 'utf8').split('\n')) { const m = line.match(/^(\S+)\s*=\s*(.+)$/); if (m) pyMap.set(m[1], m[2].trim()); }
+  const pinyin = {}, missing = new Set();
+  const note = (t) => { if (!/\p{Script=Han}/u.test(t) || pinyin[t]) return; if (pyMap.has(t)) pinyin[t] = pyMap.get(t); else missing.add(t); };
+  for (const w of out.words) { note(w.lemma); w.forms.forEach(note); w.ex.forEach((e) => e.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
+  for (const st of out.stories) { note(st.title); st.paras.forEach((p) => p.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
+  out.pinyin = pinyin;
+  if (missing.size) console.log(`pinyin missing for ${missing.size} words (run tools/make-zh-pinyin.py): ${[...missing].slice(0, 30).join(' ')}`);
 }
 fs.writeFileSync(OUT, JSON.stringify(out));
 const cover = words.reduce((a, w) => a + w.count, 0) / freqTotal;

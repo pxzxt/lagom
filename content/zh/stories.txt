@@ -1,0 +1,172 @@
+# Format: @story id | title | after unit | question | right answer | wrong | wrong
+# Story ids that match a drawing (familj, maja, tag, vader…) get that scene. Words are separated by spaces (the app shows none).
+
+@story familj | 安娜 的 家 | 9 | Where is Wang Ming? | At school | At work | At the shop
+这 是 安娜 。 她 住 在 北京 。 = This is Anna. She lives in Beijing.
+安娜 有 一 个 儿子 和 一 个 女儿 。 儿子 叫 王明 ， 女儿 叫 李华 。 = Anna has a son and a daughter. The son is called Wang Ming, and the daughter Li Hua.
+王明 在 学校 。 李华 在 工作 。 安娜 呢 ？ 安娜 在 商店 。 = Wang Ming is at school. Li Hua is at work. And Anna? Anna is at the shop.
+“ 妈妈 ， 你 在 哪儿 ？ ” “ 我 在 商店 。 ” = "Mum, where are you?" "I'm at the shop."
+
+@story maja | 跟 李华 喝 咖啡 | 25 | What does Li Hua drink? | Coffee with milk | Tea | Beer
+今天 是 星期 六 。 安娜 不 上班 。 她 给 李华 打 电话 。 = Today is Saturday. Anna isn't working. She calls Li Hua.
+“ 李华 ！ 你 今天 有 时间 吗 ？ 我们 去 喝 咖啡 吧 ！ ” “ 好 啊 ！ ” = "Hello, Li Hua! Do you have time today? Let's go for a coffee!" "OK!"
+她们 去 学校 旁边 的 一 个 小 ^咖啡馆{café} 。 人 不 多 ， 很 安静 。 = They go to a small café next to the school. There aren't many people; it's very quiet.
+服务员 问 ： “ 你们 要 什么 ？ ” 安娜 要 一 杯 茶 。 李华 要 一 杯 咖啡 ， 还 要 一点儿 牛奶 。 = The waiter asks: "What would you like?" Anna has a cup of tea. Li Hua has a coffee, with a little milk.
+“ 你 最近 怎么样 ？ ” 安娜 问 。 “ 很 忙 ， 可是 很 开心 。 我 在 学 英文 ！ ” = "How have you been lately?" Anna asks. "Very busy, but happy. I'm learning English!"
+她们 聊天 。 两 个 小时 以后 ， 李华 说 ： “ 今天 我 ^请客{treat} ！ ” = They chat. Two hours later, Li Hua says: "My treat today!"
+
+@story tag | 去 上海 的 火车 | 27 | Why is Wang Ming late? | The metro was slow | He got up late | He forgot his ticket
+王明 要 去 上海 看 朋友 。 他 买 了 一 张 火车 票 。 火车 八 点 出发 。 = Wang Ming is going to Shanghai to see a friend. He bought a train ticket. The train leaves at eight.
+早上 他 六 点 起床 ， 洗 手 ， 吃 早饭 ， 然后 坐 地铁 去 火车 站 。 = In the morning he gets up at six, showers, has breakfast, then takes the metro to the train station.
+可是 今天 地铁 很 慢 ， 人 也 很 多 。 王明 很 紧张 ： “ 太 晚 了 ！ ” = But today the metro is very slow, and there are lots of people. Wang Ming is nervous: "I'm going to be late!"
+他 到 火车 站 的 时候 ， 已经 七 点 五 十 五 分 了 。 他 跑 ！ = When he gets to the station, it's already 7:55. He runs!
+他 终于 坐 上 了 火车 。 火车 开 了 。 王明 笑 了 ， 给 朋友 打 电话 ： “ 我 在 火车 上 ！ ” = He finally gets on the train. The train pulls out. Wang Ming smiles and calls his friend: "I'm on the train!"
+
+@story vader | 在 海边 | 27 | What's the weather like at the end? | Sunny | Rainy | Snowy
+夏天 ， 安娜 一 家 去 海 ^边{side} 玩 。 天气 很 好 ， 有 太阳 ， 很 热 。 = In summer, Anna's family goes to the seaside. The weather is great: sunny and hot.
+孩子 很 高兴 。 李华 去 游泳 ， 王明 在 海 ^边{side} 踢 球 。 = The children are very happy. Li Hua goes swimming and Wang Ming plays football by the sea.
+下午 ， 突然 风 很 大 ， 天 上 有 很 多 黑 ^云{clouds} 。 然后 下雨 了 ！ = In the afternoon the wind suddenly picks up and there are lots of dark clouds in the sky. Then it rains!
+他们 没有 ^伞{umbrella} ， 跑 回 酒店 。 “ 真 冷 ！ ” 王明 说 。 = They have no umbrella and run back to the hotel. "It's so cold!" Wang Ming says.
+他们 在 酒店 喝 茶 ， 看 电视 。 一 个 小时 以后 ， 不 下雨 了 ， 太阳 又 出来 了 。 = They drink tea and watch TV in the hotel. An hour later the rain stops and the sun comes out again.
+
+@story halsa | 王明 病 了 | 26 | What does the doctor say? | Wang Ming needs rest | He must go to hospital | He can go to school
+星期 一 早上 ， 王明 不 想 起床 。 他 头 疼 ， 也 咳嗽 。 = On Monday morning Wang Ming doesn't want to get up. He has a headache and a cough.
+妈妈 说 ： “ 你 发烧 了 ！ 今天 别 去 学校 了 。 我们 去 看病 吧 。 ” = Mum says: "You've got a fever! Don't go to school today. Let's go and see a doctor."
+医生 问 ： “ 你 哪儿 不 舒服 ？ ” 王明 说 ： “ 头 疼 ， 肚子 也 有点儿 疼 。 ” = The doctor asks: "What's bothering you?" Wang Ming says: "My head hurts, and my stomach a bit too."
+医生 看 了 一下 ， 说 ： “ 你 感冒 了 。 不 要 担心 。 你 需要 多 休息 ， 多 喝 水 。 ” = The doctor examines him and says: "You have a cold. Don't worry. You need to rest a lot and drink plenty of water."
+王明 在 家 睡觉 ， 吃 药 。 三 天 以后 ， 他 的 身体 好 了 。 = Wang Ming sleeps at home and takes his medicine. Three days later he's well again.
+
+@story jobb | 在 办公室 | 31 | What is Anna's new project? | Work with a big client | A trip to Beijing | A new computer
+安娜 在 一 个 大 公司 工作 。 她 每 天 八 点 半 上班 。 = Anna works at a big company. She starts work at half past eight every day.
+今天 早上 ， 经理 说 ： “ 安娜 ， 你 来 我 的 办公室 一下 。 ” 安娜 有点儿 紧张 。 = This morning the manager says: "Anna, come to my office for a moment." Anna is a bit nervous.
+经理 说 ： “ 我们 有 一 个 新 ^客户{client} ， 是 一 个 很 大 的 公司 。 我 希望 你 跟 他们 工作 。 ” = The manager says: "We have a new client, a very famous company. I'd like you to work with them."
+安娜 很 高兴 ： “ 谢谢 ！ 太 好 了 ！ ” = Anna is delighted: "Thank you! That's wonderful!"
+下午 他们 开会 ， ^讨论{discuss} 工作 。 晚上 安娜 还 在 工作 ， 可是 她 不 觉得 累 。 = In the afternoon they have a meeting and discuss the plan. In the evening Anna works late, but she doesn't feel tired.
+
+@story svenska | 考试 | 28 | How was the exam? | Not very hard | Very hard | Li Hua didn't go
+明天 李华 有 英文 考试 。 她 很 紧张 。 = Tomorrow Li Hua has an English exam. She's very nervous.
+晚上 她 在 房间 里 学习 。 她 看 句子 ， 写 词 ， 听 英文 。 = In the evening she revises in her room. She reads sentences, writes words and listens to English.
+王明 问 ： “ 你 要 帮助 吗 ？ ” 李华 说 ： “ 好 啊 ！ 你 问 我 问题 吧 。 ” = Wang Ming asks: "Do you want help?" Li Hua says: "Sure! Ask me questions."
+考试 那 天 ， 九 点 开始 ， 十 一 点 结束 。 = On the day of the exam, it starts at nine and ends at eleven.
+李华 回家 的 时候 很 开心 。 “ 考试 怎么样 ？ ” 妈妈 问 。 “ 不 太 难 ！ 我 都 懂 ！ ” = Li Hua is happy when she gets home. "How was the exam?" Mum asks. "Not too hard! I understood everything!"
+
+@story mat | 在 超市 | 33 | What does Anna forget? | The eggs | The fish | The apples
+星期 天 ， 安娜 和 王明 去 超市 买 东西 。 = On Sunday, Anna and Wang Ming go to the supermarket.
+他们 买 了 米饭 、 面条 、 牛奶 、 鱼 和 很 多 菜 。 王明 还 要 苹果 。 = They buy rice, noodles, milk, fish and lots of vegetables. Wang Ming wants apples too.
+“ 这 个 苹果 很 甜 ， 也 很 便宜 ！ ” 王明 说 。 他们 买 了 五 个 。 = "These apples are sweet, and cheap too!" says Wang Ming. They buy five.
+他们 付钱 。 一共 一 百 二 十 块 。 = They pay. 120 yuan altogether.
+回 到 家 ， 安娜 想 做 ^蛋炒饭{egg fried rice} 。 可是 … 冰箱 里 没有 鸡蛋 ！ “ 我 忘 了 买 鸡蛋 ！ ” = Back home, Anna wants to make egg fried rice. But… there are no eggs in the fridge! "I forgot to buy eggs!"
+
+@story kall | 冬天 | 33 | Why is Li Hua sad at first? | It's cold and grey | She's ill | She lost her coat
+北京 的 冬天 很 冷 。 今天 非常 冷 ， 也 没有 太阳 。 = Winter in Beijing is cold. Today it's freezing, and there's no sun.
+李华 不 想 出去 。 她 坐 在 沙发 上 ， 有点儿 不 高兴 ： “ 冬天 真 没意思 。 ” = Li Hua doesn't want to go out. She sits on the sofa, a bit sad: "Winter is so boring."
+下午 ， 王明 跑 进来 ： “ 姐姐 ！ 快 看 外面 ！ 下 雪 了 ！ ” = In the afternoon Wang Ming runs in: "Sis! Look outside, quick! It's snowing!"
+外面 很 白 ， 很 漂亮 。 李华 穿 上 大衣 ， 跟 弟弟 一起 出去 。 = Outside it's all white and beautiful. Li Hua puts on her coat and goes out with her brother.
+他们 在 公园 里 玩 了 一 个 下午 。 回家 以后 ， 妈妈 给 他们 做 了 热 ^汤{soup} 。 李华 说 ： “ 我 喜欢 冬天 ！ ” = They play in the park all afternoon. Back home, Mum makes them hot soup. Li Hua says: "I love winter!"
+
+@story midsommar | 放假 了 ！ | 30 | Where does the family go? | To grandpa's in the countryside | To the seaside | To Shanghai
+七 月 ， 学校 没有 课 了 。 王明 和 李华 非常 高兴 。 = In July the school holidays begin. Wang Ming and Li Hua are very happy.
+爸爸 说 ： “ 我们 去 看 爷爷 奶奶 吧 ！ ” 他们 坐 火车 去 ， 坐 了 五 个 小时 。 = Dad says: "Let's go and see grandpa and grandma!" They go by train; the journey takes five hours.
+爷爷 奶奶 的 房子 在 山 旁边 。 房子 前边 有 一 条 小 河 ， 后边 有 很 多 树 。 = Grandpa and grandma's house is next to a mountain. In front of the house is a little river, and behind it lots of trees.
+奶奶 做 了 很 多 好吃 的 菜 。 晚上 他们 在 外面 吃饭 ， 看 星星 。 = Grandma cooks lots of delicious dishes. In the evening they eat outside and look at the stars.
+李华 说 ： “ 这儿 的 空气 真 好 ， 也 很 安静 。 我 不 想 回 北京 ！ ” = Li Hua says: "The air here is so fresh, and it's so quiet. I don't want to go back to Beijing!"
+
+@story skogen | 在 森林 里 | 33 | Which animal do they see? | A bird | A panda | A horse
+星期 六 ， 大卫 和 王明 去 爬 山 。 山 上 有 一 个 大 森林 。 = On Saturday, David and Wang Ming go hiking. On the mountain there's a big forest.
+森林 里 很 安静 。 他们 在 路 上 聊天 。 = It's very quiet in the forest. They chat as they walk.
+突然 ， 大卫 说 ： “ 别 说 ！ 你 听 ！ ” 树 上 有 一 只 很 漂亮 的 鸟 ， 在 唱歌 。 = Suddenly David says: "Don't talk! Listen!" In a tree there's a beautiful bird, singing.
+王明 想 ^拍{take} 照片 ， 可是 鸟 飞 走 了 。 “ 太 快 了 ！ ” = Wang Ming wants to take a photo, but the bird flies away. "Too fast!"
+后来 他们 ^迷路{got lost} 了 。 他们 有点儿 怕 ， 可是 大卫 有 地图 。 晚上 七 点 ， 他们 终于 回 到 家 。 = Later they get lost. They're a bit scared, but David has a map. At seven in the evening they finally get home.
+
+@story middag | 在 饭馆 | 36 | What does Wang Ming order? | Dumplings | Noodles | Fish
+今天 是 爸爸 的 生日 。 一 家 人 去 一 个 有名 的 饭馆 吃 晚饭 。 = Today is Dad's birthday. The whole family goes to a famous restaurant for dinner.
+服务员 给 他们 菜单 。 “ 你们 想 吃 什么 ？ ” 妈妈 问 。 = The waiter gives them the menu. "What would you like to eat?" Mum asks.
+王明 说 ： “ 我 要 饺子 ！ ” 李华 要 鱼 。 爸爸 要 肉 和 一 杯 啤酒 。 = Wang Ming says: "I'd like dumplings!" Li Hua wants fish. Dad wants meat and a glass of beer.
+菜 很 好吃 ， 可是 鱼 有点儿 辣 。 李华 喝 了 很 多 水 。 = The food is delicious, but the fish is a bit spicy. Li Hua drinks a lot of water.
+后来 ， 服务员 拿 来 一 个 大 蛋糕 。 大家 一起 说 ： “ 祝 你 生日 快乐 ！ ” 爸爸 笑 了 。 = At the end, the waiter brings a big cake. Everyone says together: "Happy birthday to you!" Dad smiles.
+
+@story buss | 迟到 了 ！ | 28 | How does Anna get to work? | By taxi | By bus | On foot
+今天 早上 ， 安娜 起床 的 时候 ， 已经 八 点 了 ！ 她 九 点 要 开会 。 = This morning when Anna gets up, it's already eight! She has a meeting at nine.
+她 没 吃 早饭 ， 马上 出去 。 她 想 坐 公交车 ， 可是 公交车 站 人 太 多 了 。 = She skips breakfast and goes straight out. She wants to take the bus, but there are too many people at the bus stop.
+“ 太 晚 了 ！ ” 她 坐 出租车 。 可是 路 上 车 太 多 了 。 = "I'm too late!" She takes a taxi. But there are far too many cars on the road.
+司机 说 ： “ 别 担心 ， 我 知道 一 条 小 路 。 ” 他 往 左 走 ， 然后 一直 走 。 = The driver says: "Don't worry, I know a little back road." He turns left, then goes straight on.
+安娜 八 点 五 十 八 分 到 公司 。 她 对 司机 说 ： “ 太 谢谢 你 了 ！ ” = Anna arrives at the office at 8:58. She says to the driver: "Thank you so much!"
+
+@story flytta | 搬家 | 34 | Who carries the sofa? | Dad and David | Anna | Li Hua
+安娜 一 家 要 搬家 了 。 新 房子 比 以前 的 大 ， 离 学校 也 很 近 。 = Anna's family is moving house. The new house is bigger than the old one and close to the school.
+早上 ， 大家 都 很 忙 。 李华 把 衣服 放 在 箱子 里 。 王明 拿 他 的 书 和 电脑 。 = In the morning, everyone is busy. Li Hua puts the clothes in boxes. Wang Ming takes his books and computer.
+沙发 很 重 。 爸爸 给 大卫 打 电话 ： “ 你 能 来 帮 我们 吗 ？ ” “ 没 问题 ！ ” = The sofa is heavy. Dad calls David: "Can you come and help us?" "No problem!"
+爸爸 和 大卫 把 沙发 ^搬{carry} 上 三 楼 。 “ 太 累 了 ！ ” 大卫 说 。 = Dad and David carry the sofa up to the third floor. "That was exhausting!" David says.
+晚上 ， 新 房子 里 都 是 箱子 。 可是 大家 很 开心 。 他们 坐 在 沙发 上 ， 一起 吃 饺子 。 = In the evening, the new house is full of boxes. But everyone is happy. They sit on the sofa and eat dumplings together.
+
+@story parken | 足球 比赛 | 34 | Who wins the match? | Wang Ming's team | The other team | Nobody
+星期 六 下午 ， 王明 的 学校 有 足球 比赛 。 = On Saturday afternoon, Wang Ming's school has a football match.
+爸爸 、 妈妈 和 李华 都 来 了 。 他们 坐 在 旁边 看 。 天气 很 好 ， 人 很 多 ， 很 热闹 。 = Dad, Mum and Li Hua all come. They sit at the side and watch. The weather is lovely, there are lots of people and it's very lively.
+比赛 开始 了 。 那 个 队 很 好 ， 他们 先 进 了 一 个 球 。 王明 有点儿 不 高兴 。 = The match begins. The other team is very good, and they score first. Wang Ming is a bit disappointed.
+可是 王明 的 队 很 努力 。 后来 ， 王明 跑 得 非常 快 ， 踢 进 了 一 个 球 ！ 大家 都 站 起来 了 。 = But Wang Ming's team tries hard. Later, Wang Ming runs really fast and scores a goal! Everyone stands up.
+比赛 结束 以前 ， 他 的 同学 又 进 了 一 个 球 。 二 比 一 ！ 王明 的 队 赢 了 ！ = Before the end of the match, his classmate scores another goal. Two–one! Wang Ming's team wins!
+
+@story overraskning | 生日 礼物 | 36 | What do the friends give Anna? | A present and a cake | A trip | A new phone
+明天 是 安娜 的 生日 。 她 的 朋友 有 一 个 ^秘密{secret} ^计划{plan} 。 = Tomorrow is Anna's birthday. Her friends have a secret plan.
+李华 给 大家 打 电话 ： “ 明天 晚上 七 点 ， 来 我 家 。 别 告诉 妈妈 ！ ” = Li Hua calls everyone: "Tomorrow at seven in the evening, come to our place. Don't tell Mum!"
+第 二 天 ， 安娜 下班 回家 。 家 里 很 安静 ， 灯 也 没 开 。 “ 奇怪 ， 大家 在 哪儿 ？ ” = The next day, Anna comes home from work. The house is quiet and the lights are off. "Strange, where is everyone?"
+她 开 灯 。 突然 ， 很 多 人 一起 说 ： “ 生日 快乐 ！ ” = She turns on the light. Suddenly lots of people shout together: "Happy birthday!"
+桌子 上 有 一 个 大 蛋糕 和 很 多 礼物 。 安娜 非常 高兴 ， 笑 着 说 ： “ 谢谢 你们 ！ 我 太 高兴 了 ！ ” = On the table there's a big cake and lots of presents. Anna is thrilled and says with a smile: "Thank you all! I'm so happy!"
+
+@story nycklar | 钥匙 在 哪儿 ？ | 34 | Where are the keys? | In his coat | On the table | In the car
+大卫 要 去 上班 ， 可是 他 找 不 到 他 的 钥匙 。 = David has to go to work, but he can't find his keys.
+他 看 了 桌子 上 ， 没有 。 他 看 了 沙发 上 ， 也 没有 。 = He looks on the table: nothing. He looks on the sofa: nothing there either.
+“ 我 的 钥匙 在 哪儿 ？ 我 要 晚 了 ！ ” 他 很 紧张 。 他 找 了 厨房 、 洗手间 和 房间 。 = "Where are my keys? I'm going to be late!" He's very stressed. He searches the kitchen, the bathroom and the bedroom.
+他 的 妻子 笑 着 说 ： “ 你 看 一下 你 的 大衣 ！ ” = His wife says with a laugh: "Have a look in your coat!"
+大衣 里 有 钥匙 ！ 大卫 说 ： “ 你 真 聪明 ！ ” 然后 他 马上 跑 出去 了 。 = The keys are in the coat! David says: "You're so clever!" Then he rushes straight out.
+
+@story intervju | 新 工作 | 36 | Does Li Hua get the job? | Yes | No | She doesn't know yet
+李华 大学 ^毕业{graduated} 了 。 她 想 找 一 个 好 工作 。 = Li Hua has graduated from university. She wants to find a good job.
+今天 她 有 一 个 面试 。 她 穿 了 新 衣服 ， 很 早 就 出发 了 。 = Today she has an interview. She puts on new clothes and sets off very early.
+经理 问 了 她 很 多 问题 ： “ 你 有 经验 吗 ？ 你 会 说 英文 吗 ？ 你 为什么 想 来 我们 公司 ？ ” = The manager asks her lots of questions: "Do you have experience? Do you speak English? Why do you want to join our company?"
+李华 有点儿 紧张 ， 可是 她 回答 得 很 好 。 她 用 英文 说 了 她 自己 的 事 。 = Li Hua is a bit nervous, but she answers well. She introduces herself in English.
+晚上 ， 她 的 手机 ^响{rang} 了 。 是 经理 ！ “ 李华 ， 欢迎 你 来 我们 公司 工作 ！ ” 李华 高兴 得 ^跳{jumped} 了 起来 。 = In the evening her phone rings. It's the manager! "Li Hua, welcome to our company!" Li Hua jumps for joy.
+
+@story long-zh1 | 大卫 在 北京 的 新 生活 | 51 | Why did David come to Beijing? | For a new job | To study | His wife is from Beijing
+大卫 是 英国人 。 去年 九 月 ， 他 来 北京 工作 。 他 在 一 个 大 公司 当 经理 。 = David is British. Last September he came to Beijing to work. He's a manager at a big company.
+刚 来 的 时候 ， 他 一 个 中国 朋友 也 没有 。 他 不 会 说 中文 ， 也 看 不 懂 汉字 。 去 饭馆 的 时候 ， 他 只 能 用 手 点菜 。 = When he first arrived, he didn't have a single Chinese friend. He couldn't speak Chinese or read characters. At restaurants he could only order by pointing.
+他 觉得 很 难 ， 有时候 也 很 想 家 。 可是 他 决定 ： “ 我 要 学 中文 ！ ” = He found it hard, and sometimes he was homesick. But he decided: "I'm going to learn Chinese!"
+他 找 了 一 个 老师 。 老师 ^姓{surname is} 王 ， 非常 热情 ， 也 很 认真 。 他们 每 个 星期 上 三 次 课 。 = He found a teacher. Her surname is Wang; she's very warm and very conscientious. They have three lessons a week.
+大卫 每 天 早上 坐 地铁 上班 的 时候 ， 都 听 中文 。 晚上 回家 以后 ， 他 练习 写 汉字 。 = Every morning on the metro to work, David listens to Chinese. In the evening after getting home, he practises writing characters.
+他 的 邻居 是 一 个 老 爷爷 。 爷爷 每 天 早上 在 公园 锻炼 身体 。 有 一 天 ， 爷爷 说 ： “ 你 跟 我 一起 来 吧 ！ ” = His neighbour is an old man. Every morning the old man exercises in the park. One day he says: "Come with me!"
+从 那 天 开始 ， 大卫 每 天 早上 都 去 公园 。 他 跟 爷爷 和 他 的 朋友 一起 锻炼 ， 一起 聊天 。 他 的 中文 越来越 好 。 = From that day on, David goes to the park every morning. He exercises and chats with the old man and his friends. His Chinese gets better and better.
+现在 ， 大卫 已经 在 北京 住 了 一 年 多 了 。 他 有 很 多 中国 朋友 ， 也 会 做 饺子 。 = Now David has lived in Beijing for over a year. He has lots of Chinese friends, and he can even make dumplings.
+他 说 ： “ 学 中文 很 难 ， 可是 非常 有意思 。 我 越来越 喜欢 北京 了 ！ ” = He says: "Learning Chinese is hard, but really interesting. I like Beijing more and more!"
+
+@story long-zh2 | 一 个 下雪 的 星期 一 | 39 | What happens to Dad's car? | It won't start | It's stolen | It's at the garage
+星期 一 早上 ， 外面 下 了 很 大 的 雪 。 路 上 都 是 白 的 ， 天气 非常 冷 。 = On Monday morning it has snowed heavily outside. The roads are all white and it's bitterly cold.
+爸爸 七 点 起床 ， 喝 了 一 杯 咖啡 ， 然后 去 开车 。 可是 车 开 不 了 ！ 他 试 了 三 次 ， 车 还是 不 走 。 = Dad gets up at seven, drinks a coffee, then goes to drive. But the car won't start! He tries three times and it still won't go.
+“ 怎么 ^办{do} ？ 我 九 点 要 开会 ！ ” 爸爸 很 紧张 。 他 想 坐 出租车 ， 可是 今天 没有 出租车 。 = "What do I do? I have a meeting at nine!" Dad is very stressed. He wants to take a taxi, but there are no taxis today.
+妈妈 说 ： “ 别 担心 ， 坐 地铁 吧 。 下 雪 的 时候 ， 地铁 最 方便 。 ” = Mum says: "Don't worry, take the metro. When it snows, the metro is the most convenient."
+地铁 里 人 非常 多 。 大家 都 穿 着 大衣 ， 戴 着 帽子 。 爸爸 站 了 四 十 分钟 。 = The metro is packed. Everyone is wearing coats and hats. Dad stands for forty minutes.
+他 九 点 五 分 到 公司 。 他 觉得 经理 会 生气 ， 可是 经理 也 刚 到 ！ 经理 笑 着 说 ： “ 今天 大家 都 迟到 了 。 ” = He reaches the office at 9:05. He thought the manager would be angry, but the manager has only just arrived too! The manager laughs: "Everyone's late today."
+晚上 ， 爸爸 回 到 家 。 孩子 在 外面 玩 雪 ， 非常 开心 。 = In the evening Dad gets home. The children are outside playing in the snow, very happy.
+王明 说 ： “ 爸爸 ， 你 也 来 玩 吧 ！ ” 爸爸 很 累 ， 可是 他 还是 出去 了 。 他们 一起 玩 了 一 个 小时 。 = Wang Ming says: "Dad, come and play too!" Dad was tired, but he goes out anyway. They play together for an hour.
+第 二 天 ， 太阳 出来 了 。 爸爸 的 车 也 能 开 了 。 = The next day, the sun comes out. Dad's car works again too.
+
+@story long-zh3 | 在 爷爷 奶奶 家 过 夏天 | 55 | What do the children do in the evening? | Swim in the river | Watch TV | Do their homework
+今年 夏天 ， 王明 和 李华 在 爷爷 奶奶 家 住 了 一 个 月 。 爷爷 奶奶 住 在 农村 ， 离 北京 很 远 。 = This summer, Wang Ming and Li Hua stayed at their grandparents' for a month. Their grandparents live in the countryside, far from Beijing.
+农村 的 生活 跟 北京 很 不 一样 。 这儿 没有 地铁 ， 也 没有 大 超市 。 可是 有 山 ， 有 河 ， 有 很 多 树 和 花 。 = Life in the countryside is very different from Beijing. There's no metro and no big supermarket. But there are mountains, a river, and lots of trees and flowers.
+每 天 早上 ， 爷爷 五 点 就 起床 了 。 他 先 喝 茶 ， 然后 去 看 他 的 菜 。 王明 有时候 跟 爷爷 一起 去 。 = Every morning grandpa is already up at five. First he drinks tea, then he goes to check on his vegetables. Sometimes Wang Ming goes with him.
+奶奶 做 的 菜 特别 好吃 。 她 用 自己 的 菜 和 鸡蛋 做饭 ， 都 很 新鲜 。 李华 跟 奶奶 学 了 做 包子 。 = Grandma's cooking is especially delicious. She cooks with her own vegetables and eggs, all very fresh. Li Hua learnt to make steamed buns from grandma.
+下午 天气 很 热 ， 大家 都 在 家 里 休息 。 爷爷 给 孩子 讲 故事 ， 讲 他 小 的 时候 的 事 。 = In the afternoon it's very hot, and everyone rests indoors. Grandpa tells the children stories about when he was little.
+晚上 凉快 了 ， 孩子 去 河 里 游泳 。 河 水 很 干净 。 王明 ^游{swims} 得 很 快 ， 李华 ^游{swims} 得 比较 慢 。 = In the evening it's cooler, and the children go swimming in the river. The water is very clean. Wang Ming swims fast; Li Hua swims more slowly.
+有 一 天 晚上 ， 他们 坐 在 外面 看 星星 。 天 上 的 星星 非常 多 。 李华 说 ： “ 在 北京 ， 我 从来 没 看 过 ^这么{so} 多 星星 ！ ” = One evening they sit outside looking at the stars. There are so many stars in the sky. Li Hua says: "In Beijing I've never seen so many stars!"
+一 个 月 很 快 就 过去 了 。 走 的 那 天 ， 奶奶 哭 了 。 她 给 孩子 拿 了 很 多 水果 和 包子 。 = The month passes very quickly. On the day they leave, grandma cries. She gives the children lots of fruit and steamed buns.
+在 火车 上 ， 王明 说 ： “ 明年 夏天 我们 还 来 ！ ” = On the train, Wang Ming says: "We're coming back next summer!"
+
+@story long-zh4 | 一 个 重要 的 电话 | 42 | Why does Anna call her boss? | To ask for a day off | To say she is ill | To ask for more money
+安娜 的 妈妈 住 在 上海 。 下 个 星期 三 是 妈妈 的 七 十 岁 生日 。 = Anna's mother lives in Shanghai. Next Wednesday is her mother's seventieth birthday.
+安娜 很 想 去 上海 ， 可是 星期 三 她 要 上班 。 她 有点儿 紧张 ， 因为 公司 最近 很 忙 。 = Anna really wants to go to Shanghai, but she has to work on Wednesday. She's a bit nervous because the company has been very busy lately.
+她 想 了 很 ^久{long} ， 然后 给 经理 打 电话 。 = She thinks about it for a long time, then calls her manager.
+“ 喂 ， 王 经理 ， 你 好 ！ 我 是 安娜 。 我 想 问 你 一 件 事 。 ” “ 你 说 吧 。 ” = "Hello, Mr Wang! It's Anna. I'd like to ask you something." "Go ahead."
+“ 下 个 星期 三 是 我 妈妈 的 七 十 岁 生日 。 她 住 在 上海 。 我 可以 ^请假{take leave} 一 天 吗 ？ ” = "Next Wednesday is my mother's seventieth birthday. She lives in Shanghai. Could I take a day off?"
+经理 没 马上 回答 。 安娜 更 紧张 了 。 = The manager doesn't answer straight away. Anna gets even more nervous.
+后来 ， 经理 笑 了 ： “ 当然 可以 ！ 七 十 岁 的 生日 非常 重要 。 你 去 吧 ， 星期 四 也 不 要 来 。 祝 你 妈妈 生日 快乐 ！ ” = Then the manager laughs: "Of course! A seventieth birthday is very important. Go, and you don't need to come in on Thursday either. Happy birthday to your mother!"
+安娜 非常 高兴 。 她 马上 买 了 火车 票 ， 还 给 妈妈 买 了 一 件 漂亮 的 衣服 。 = Anna is delighted. She buys a train ticket straight away, and also buys her mother a beautiful piece of clothing.
+星期 三 ， 安娜 到 了 上海 。 妈妈 看见 她 的 时候 ， 高兴 得 哭 了 。 那 天 晚上 ， 一 家 人 一起 吃 了 晚饭 ， 吃 了 蛋糕 。 = On Wednesday Anna arrives in Shanghai. When her mother sees her, she cries with happiness. That evening the whole family eats dinner and cake together.

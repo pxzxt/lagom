@@ -1,0 +1,986 @@
+# Format: lemma | english | kind | forms (comma) | sentence = translation ; sentence = translation
+# Words in sentences are separated by spaces; the app shows the sentence without them.
+# Nouns: kind "noun · 个" gives the measure word. *x* marks the target. ^x{gloss} marks a later word shown pale.
+# Names are always allowed: 安娜 王明 李华 小明 大卫 北京 上海 中国
+# Word ids are their position in this file: only ever add words at the end.
+
+@unit 你好！
+你好 | hello | greeting | 你好 | *你好* ， 安娜 ！ = Hello, Anna! ; *你好* ， 王明 ！ = Hello, Wang Ming!
+我 | I, me | pronoun | 我 | *我* ^是{am} 安娜 。 = I'm Anna.
+是 | be (am, is, are) | verb | 是 | 我 *是* 安娜 。 = I'm Anna. ; 我 *是* 王明 。 = I'm Wang Ming.
+你 | you | pronoun | 你 | *你* 是 王明 。 = You're Wang Ming. ; 我 是 安娜 ， *你* 是 王明 。 = I'm Anna, you're Wang Ming.
+吗 | (turns a sentence into a yes/no question) | particle | 吗 | 你 是 王明 *吗* ？ = Are you Wang Ming?
+不 | not, no | adverb | 不 | 我 *不* 是 王明 。 = I'm not Wang Ming. ; *不* ， 我 是 安娜 。 = No, I'm Anna.
+他 | he, him | pronoun | 他 | *他* 是 王明 。 = He's Wang Ming. ; *他* 是 王明 吗 ？ = Is he Wang Ming?
+她 | she, her | pronoun | 她 | *她* 是 安娜 。 = She's Anna.
+和 | and (between nouns) | word | 和 | 安娜 *和* 王明 。 = Anna and Wang Ming. ; 你 *和* 我 。 = You and me.
+对 | right, correct; yes; towards, to | adjective | 对 | *对* ， 我 是 安娜 。 = Yes, I'm Anna. ; 不 *对* 。 = That's not right.
+呢 | and …? (a follow-up question) | particle | 呢 | 我 是 安娜 ， 你 *呢* ？ = I'm Anna, and you?
+
+@unit 我们
+我们 | we, us | pronoun | 我们 | *我们* 是 安娜 和 王明 。 = We're Anna and Wang Ming.
+你们 | you (more than one) | pronoun | 你们 | *你们* 是 安娜 和 王明 吗 ？ = Are you Anna and Wang Ming?
+他们 | they, them | pronoun | 他们, 她们 | *他们* 是 王明 和 李华 。 = They're Wang Ming and Li Hua.
+谁 | who | pronoun | 谁 | 他 是 *谁* ？ = Who is he? ; *谁* 是 安娜 ？ = Who's Anna?
+这 | this | pronoun | 这 | *这* 是 安娜 。 = This is Anna.
+那 | that | pronoun | 那 | *那* 是 王明 。 = That's Wang Ming.
+也 | also, too | adverb | 也 | 我 *也* 是 。 = Me too. ; 她 *也* 是 安娜 。 = She's also called Anna.
+好 | good, well | adjective | 好 | *好* ！ = OK! ; 你 *好* 吗 ？ = How are you?
+很 | very | adverb | 很 | 我 *很* 好 。 = I'm very well.
+都 | all, both | adverb | 都 | 我们 *都* 很 好 。 = We're all well.
+谢谢 | thank you | greeting | 谢谢 | *谢谢* ！ = Thank you! ; 我 很 好 ， *谢谢* 。 = I'm well, thanks.
+
+@unit 我的家
+的 | ('s — shows who it belongs to) | particle | 的 | 安娜 *的* ^家{home} 。 = Anna's home.
+家 | home, family | noun · 个 | 家 | 这 是 我 的 *家* 。 = This is my home.
+妈妈 | mum | noun · 个 | 妈妈 | 这 是 我 的 *妈妈* 。 = This is my mum.
+爸爸 | dad | noun · 个 | 爸爸 | 他 是 我 的 *爸爸* 。 = He's my dad.
+儿子 | son | noun · 个 | 儿子 | 王明 是 安娜 的 *儿子* 。 = Wang Ming is Anna's son.
+女儿 | daughter | noun · 个 | 女儿 | 李华 是 安娜 的 *女儿* 。 = Li Hua is Anna's daughter.
+哥哥 | older brother | noun · 个 | 哥哥 | 他 是 我 的 *哥哥* 。 = He's my older brother.
+姐姐 | older sister | noun · 个 | 姐姐 | 她 是 我 的 *姐姐* 。 = She's my older sister.
+弟弟 | younger brother | noun · 个 | 弟弟 | 小明 是 我 的 *弟弟* 。 = Xiao Ming is my younger brother.
+妹妹 | younger sister | noun · 个 | 妹妹 | 她 是 你 的 *妹妹* 吗 ？ = Is she your younger sister?
+朋友 | friend | noun · 个 | 朋友 | 他 是 我 的 *朋友* 。 = He's my friend. ; 我们 是 *朋友* 。 = We're friends.
+
+@unit 有
+有 | have; there is | verb | 有 | 我 *有* 哥哥 。 = I have an older brother. ; 你 *有* 妹妹 吗 ？ = Do you have a younger sister?
+没有 | not have; there isn't | verb | 没有 | 我 *没有* 姐姐 。 = I don't have an older sister.
+一 | one; a | number | 一 | 我 有 *一* ^个{(measure word)} 哥哥 。 = I have one older brother.
+个 | (the most common measure word) | measure | 个 | 我 有 一 *个* 妹妹 。 = I have a younger sister.
+两 | two (of something) | number | 两 | 我 有 *两* 个 妹妹 。 = I have two younger sisters.
+人 | person, people | noun · 个 | 人 | 这 个 *人* 是 谁 ？ = Who is this person? ; 他 是 好 *人* 。 = He's a good person.
+狗 | dog | noun · 只 | 狗 | 我 有 *狗* 。 = I have a dog.
+猫 | cat | noun · 只 | 猫 | 你 有 *猫* 吗 ？ = Do you have a cat?
+孩子 | child | noun · 个 | 孩子 | 他们 有 两 个 *孩子* 。 = They have two children.
+名字 | name | noun · 个 | 名字 | 我 的 *名字* 是 安娜 。 = My name is Anna.
+叫 | be called; call | verb | 叫 | 我 *叫* 安娜 。 = My name is Anna. ; 他 *叫* 王明 。 = He's called Wang Ming.
+
+@unit 什么？
+什么 | what | pronoun | 什么 | 这 是 *什么* ？ = What's this? ; 你 叫 *什么* 名字 ？ = What's your name?
+在 | be at, be in; at | verb | 在 | 我 *在* 家 。 = I'm at home. ; 妈妈 *在* ^哪儿{where} ？ = Where's Mum?
+哪儿 | where | pronoun | 哪儿, 哪里 | 你 在 *哪儿* ？ = Where are you? ; 王明 在 *哪儿* ？ = Where's Wang Ming?
+这儿 | here | pronoun | 这儿, 这里 | 我 在 *这儿* 。 = I'm here.
+那儿 | there | pronoun | 那儿, 那里 | 他 在 *那儿* 。 = He's there.
+为什么 | why | pronoun | 为什么 | *为什么* ？ = Why? ; 你 *为什么* 在 这儿 ？ = Why are you here?
+几 | how many (small numbers) | pronoun | 几 | 你 有 *几* 个 孩子 ？ = How many children do you have?
+怎么 | how | pronoun | 怎么 | 这 个 *怎么* ^说{say} ？ = How do you say this?
+哪 | which | pronoun | 哪 | *哪* 个 ？ = Which one?
+
+@unit 吃饭
+吃 | eat | verb | 吃 | 你 *吃* 什么 ？ = What are you eating?
+喝 | drink | verb | 喝 | 你 *喝* 什么 ？ = What are you drinking?
+水 | water | noun · 杯 | 水 | 我 喝 *水* 。 = I drink water.
+茶 | tea | noun · 杯 | 茶 | 你 喝 *茶* 吗 ？ = Do you drink tea?
+咖啡 | coffee | noun · 杯 | 咖啡 | 我 不 喝 *咖啡* 。 = I don't drink coffee.
+要 | want; will | verb | 要 | 我 *要* 茶 。 = I want tea. ; 你 *要* 什么 ？ = What do you want?
+想 | would like to; think; miss | verb | 想 | 我 *想* 喝 水 。 = I'd like to drink some water.
+米饭 | (cooked) rice | noun · 碗 | 米饭 | 我 吃 *米饭* 。 = I eat rice.
+面包 | bread | noun · 个 | 面包 | 你 要 *面包* 吗 ？ = Do you want bread?
+肉 | meat | noun · 块 | 肉 | 我 不 吃 *肉* 。 = I don't eat meat.
+菜 | dish; vegetables | noun · 个 | 菜 | 这 个 *菜* 很 好 。 = This dish is very good.
+好吃 | tasty | adjective | 好吃 | 很 *好吃* ！ = Very tasty!
+饿 | hungry | adjective | 饿 | 我 很 *饿* 。 = I'm very hungry.
+渴 | thirsty | adjective | 渴 | 你 *渴* 吗 ？ = Are you thirsty?
+一点儿 | a little | adverb | 一点儿 | 我 要 *一点儿* 水 。 = I'd like a little water.
+
+@unit 数字
+三 | three | number | 三 | 我 有 *三* 个 孩子 。 = I have three children.
+四 | four | number | 四 | 这儿 有 *四* 个 人 。 = There are four people here.
+五 | five | number | 五 | 我 有 *五* 个 朋友 。 = I have five friends.
+六 | six | number | 六 | 那儿 有 *六* 个 孩子 。 = There are six children there.
+七 | seven | number | 七 | 这儿 有 *七* 个 人 。 = There are seven people here.
+八 | eight | number | 八 | 他 有 *八* 个 朋友 。 = He has eight friends.
+九 | nine | number | 九 | 那儿 有 *九* 个 人 。 = There are nine people there.
+十 | ten | number | 十 | 我 有 *十* 个 朋友 。 = I have ten friends.
+岁 | years old | measure | 岁 | 我 十 *岁* 。 = I'm ten. ; 你 几 *岁* ？ = How old are you? (to a child)
+多 | many, much; how (much) | adjective | 多 | 人 很 *多* 。 = There are lots of people. ; 你 *多* ^大{big} ？ = How old are you?
+大 | big; old (age) | adjective | 大 | 这 个 家 很 *大* 。 = This house is big. ; 你 多 *大* ？ = How old are you?
+小 | small, little; young | adjective | 小 | 我 的 家 很 *小* 。 = My home is small.
+
+@unit 今天
+今天 | today | noun | 今天 | 我 *今天* 在 家 。 = Today I'm at home.
+明天 | tomorrow | noun | 明天 | 你 *明天* 在 家 吗 ？ = Are you at home tomorrow?
+昨天 | yesterday | noun | 昨天 | *昨天* 我 在 北京 。 = Yesterday I was in Beijing.
+现在 | now | noun | 现在 | 你 *现在* 在 哪儿 ？ = Where are you now?
+早上 | morning | noun | 早上 | 我 *早上* 喝 茶 。 = I drink tea in the morning. ; *早上* 好 ！ = Good morning!
+晚上 | evening, night | noun | 晚上 | *晚上* 好 ！ = Good evening! ; 我 *晚上* 在 家 。 = I'm at home in the evening.
+天 | day; sky | noun | 天 | 我 在 北京 三 *天* 。 = I'm in Beijing for three days.
+年 | year | noun | 年 | 我 在 北京 两 *年* 。 = I've been in Beijing for two years.
+点 | o'clock; a little | measure | 点 | 现在 三 *点* 。 = It's three o'clock now. ; 现在 几 *点* ？ = What time is it now?
+星期 | week | noun · 个 | 星期 | 一 个 *星期* 有 七 天 。 = A week has seven days.
+
+@unit 去哪儿？
+去 | go | verb | 去 | 我 *去* 北京 。 = I'm going to Beijing. ; 你 *去* 哪儿 ？ = Where are you going?
+来 | come | verb | 来 | 你 *来* 吗 ？ = Are you coming? ; 他 明天 *来* 。 = He's coming tomorrow.
+学校 | school | noun · 个 | 学校 | 王明 在 *学校* 。 = Wang Ming is at school.
+工作 | work, job; to work | verb | 工作 | 我 在 北京 *工作* 。 = I work in Beijing. ; 我 去 *工作* 。 = I'm going to work.
+住 | live (somewhere) | verb | 住 | 我 *住* 在 上海 。 = I live in Shanghai. ; 你 *住* 在 哪儿 ？ = Where do you live?
+商店 | shop | noun · 个 | 商店 | 我 去 *商店* 。 = I'm going to the shop.
+车 | car, vehicle | noun · 辆 | 车 | 我 有 *车* 。 = I have a car.
+火车 | train | noun · 列 | 火车 | *火车* 在 那儿 。 = The train is there.
+坐 | sit; take (transport) | verb | 坐 | 我 *坐* 火车 去 北京 。 = I'm taking the train to Beijing.
+地铁 | underground, metro | noun · 条 | 地铁 | 我 坐 *地铁* 。 = I take the metro.
+公交车 | bus | noun · 辆 | 公交车 | 我 坐 *公交车* 去 学校 。 = I take the bus to school.
+跟 | with | word | 跟 | 我 *跟* 安娜 去 。 = I'm going with Anna.
+
+@unit 说中文
+说 | speak, say | verb | 说 | 你 *说* 什么 ？ = What are you saying?
+中文 | Chinese (language) | noun | 中文 | 我 说 *中文* 。 = I speak Chinese.
+英文 | English (language) | noun | 英文, 英语 | 他 说 *英文* 。 = He speaks English.
+会 | can (know how to); will | verb | 会 | 你 *会* 说 中文 吗 ？ = Can you speak Chinese? ; 我 不 *会* 。 = I can't.
+懂 | understand | verb | 懂 | 我 不 *懂* 。 = I don't understand.
+知道 | know | verb | 知道 | 我 不 *知道* 。 = I don't know. ; 你 *知道* 他 在 哪儿 吗 ？ = Do you know where he is?
+看 | look, watch, read | verb | 看 | *看* ！ = Look! ; 你 *看* 什么 ？ = What are you looking at?
+书 | book | noun · 本 | 书 | 这 是 我 的 *书* 。 = This is my book. ; 我 看 *书* 。 = I'm reading.
+字 | character, written word | noun · 个 | 字 | 这 个 *字* 是 什么 ？ = What's this character?
+写 | write | verb | 写 | 你 会 *写* 这 个 字 吗 ？ = Can you write this character?
+请 | please; invite | verb | 请 | *请* 喝 茶 。 = Please have some tea. ; *请* 说 中文 。 = Please speak Chinese.
+对不起 | sorry | greeting | 对不起 | *对不起* ！ = Sorry!
+没关系 | it doesn't matter | greeting | 没关系 | 对不起 ！ — *没关系* 。 = Sorry! – That's OK.
+再见 | goodbye | greeting | 再见 | *再见* ！ = Goodbye!
+再 | again | adverb | 再 | 请 *再* 说 。 = Please say it again.
+
+@unit 买东西
+买 | buy | verb | 买 | 我 去 商店 *买* ^东西{things} 。 = I'm going to the shop to buy things.
+东西 | thing, stuff | noun · 个 | 东西 | 你 买 什么 *东西* ？ = What are you buying?
+钱 | money | noun · 块 | 钱 | 我 没有 *钱* 。 = I don't have any money.
+块 | yuan (money); piece | measure | 块 | 十 *块* 钱 。 = Ten yuan.
+多少 | how much, how many | pronoun | 多少 | 这 个 *多少* 钱 ？ = How much is this?
+贵 | expensive | adjective | 贵 | 这 个 很 *贵* 。 = This is very expensive.
+便宜 | cheap | adjective | 便宜 | 这 个 很 *便宜* 。 = This is very cheap.
+卖 | sell | verb | 卖 | 他 *卖* 书 。 = He sells books.
+衣服 | clothes | noun · 件 | 衣服 | 我 想 买 *衣服* 。 = I'd like to buy clothes.
+件 | (measure word for clothes, matters) | measure | 件 | 这 *件* 衣服 很 贵 。 = This piece of clothing is expensive.
+喜欢 | like | verb | 喜欢 | 我 *喜欢* 茶 。 = I like tea. ; 你 *喜欢* 什么 ？ = What do you like?
+了 | (shows a change or a finished action) | particle | 了 | 我 买 *了* 书 。 = I bought a book. ; 他 来 *了* 。 = He's here (he has come).
+太 | too (much) | adverb | 太 | *太* 贵 了 ！ = It's too expensive! ; *太* 好 了 ！ = Great!
+
+@unit 颜色
+颜色 | colour | noun · 种 | 颜色 | 你 喜欢 什么 *颜色* ？ = What colour do you like?
+红 | red | adjective | 红, 红色 | 我 的 车 是 *红* 的 。 = My car is red. ; 我 喜欢 *红色* 。 = I like red.
+白 | white | adjective | 白, 白色 | 我 的 猫 是 *白* 的 。 = My cat is white.
+黑 | black; dark | adjective | 黑, 黑色 | 我 的 狗 是 *黑* 的 。 = My dog is black.
+蓝 | blue | adjective | 蓝, 蓝色 | 我 喜欢 *蓝色* 。 = I like blue.
+绿 | green | adjective | 绿, 绿色 | 这 件 衣服 是 *绿色* 的 。 = This piece of clothing is green.
+黄 | yellow | adjective | 黄, 黄色 | 这 个 是 *黄色* 的 。 = This one is yellow.
+只 | (measure word for animals); only | measure | 只 | 我 有 两 *只* 猫 。 = I have two cats. ; 我 *只* 有 一 个 弟弟 。 = I only have one younger brother.
+
+@unit 天气
+天气 | weather | noun · 种 | 天气 | 今天 *天气* 很 好 。 = The weather is nice today.
+冷 | cold | adjective | 冷 | 今天 很 *冷* 。 = It's very cold today.
+热 | hot | adjective | 热 | 今天 太 *热* 了 ！ = It's too hot today!
+下雨 | rain | verb | 下雨 | 今天 *下雨* 。 = It's raining today. ; 明天 会 *下雨* 吗 ？ = Will it rain tomorrow?
+下 | below; next; go down; (rain, snow) fall | verb | 下 | *下* ^雪{snow} 了 ！ = It's snowing! ; *下* 个 星期 。 = Next week.
+雪 | snow | noun · 场 | 雪 | 北京 下 *雪* 了 ！ = It's snowing in Beijing!
+太阳 | sun | noun · 个 | 太阳 | 今天 有 *太阳* 。 = It's sunny today.
+风 | wind | noun · 阵 | 风 | 今天 *风* 很 大 。 = It's very windy today.
+夏天 | summer | noun · 个 | 夏天 | *夏天* 很 热 。 = Summer is hot.
+冬天 | winter | noun · 个 | 冬天 | 北京 的 *冬天* 很 冷 。 = Winter in Beijing is cold.
+春天 | spring | noun · 个 | 春天 | 我 喜欢 *春天* 。 = I like spring.
+秋天 | autumn | noun · 个 | 秋天 | *秋天* 的 天气 很 好 。 = The weather in autumn is nice.
+海 | sea | noun · 片 | 海 | 我 喜欢 *海* 。 = I love the sea.
+
+@unit 看见
+看见 | see | verb | 看见 | 我 *看见* 王明 了 。 = I saw Wang Ming. ; 你 *看见* 我 的 书 了 吗 ？ = Have you seen my book?
+听 | listen; hear | verb | 听 | *听* ！ = Listen! ; 我 喜欢 *听* ^音乐{music} 。 = I like listening to music.
+找 | look for; find | verb | 找 | 你 *找* 什么 ？ = What are you looking for? ; 我 *找* 我 的 书 。 = I'm looking for my book.
+一下 | a moment, a bit (after a verb) | adverb | 一下 | 我 看 *一下* 。 = Let me have a look. ; 请 ^等{wait} *一下* 。 = Please wait a moment.
+等 | wait | verb | 等 | 我 *等* 你 。 = I'll wait for you. ; 请 *等* 一下 。 = Please wait a moment.
+拿 | take, hold | verb | 拿 | 我 *拿* 你 的 书 。 = I'll take your book.
+杯 | cup, glass (of) | measure | 杯 | 一 *杯* 茶 。 = A cup of tea. ; 我 要 两 *杯* 水 。 = I'd like two glasses of water.
+给 | give; for, to | verb | 给 | 请 *给* 我 一 杯 水 。 = Please give me a glass of water. ; 这 是 *给* 你 的 。 = This is for you.
+放 | put | verb | 放 | 书 *放* 在 那儿 。 = Put the book there.
+可以 | may, can (be allowed) | verb | 可以 | 我 *可以* 坐 这儿 吗 ？ = May I sit here? ; *可以* 。 = Sure.
+问 | ask | verb | 问 | 我 *问* 王明 。 = I'm asking Wang Ming. ; 我 可以 *问* 你 吗 ？ = May I ask you something?
+能 | can, be able to | verb | 能 | 你 *能* 来 吗 ？ = Can you come? ; 我 不 *能* 去 。 = I can't go.
+回答 | answer | verb | 回答 | 请 *回答* 。 = Please answer.
+
+@unit 我的房间
+房间 | room | noun · 个 | 房间 | 这 是 我 的 *房间* 。 = This is my room.
+厨房 | kitchen | noun · 个 | 厨房 | 妈妈 在 *厨房* 。 = Mum is in the kitchen.
+开 | open; drive; turn on | verb | 开 | 我 *开* 车 。 = I drive. ; 商店 *开* 了 。 = The shop is open.
+门 | door | noun · 扇 | 门 | 请 开 *门* 。 = Please open the door.
+关 | close; turn off | verb | 关 | 请 *关* 门 。 = Please close the door.
+窗户 | window | noun · 扇 | 窗户 | 请 开 *窗户* 。 = Please open the window.
+上 | on, above; go up; last | word | 上 | 书 在 ^桌子{table} *上* 。 = The book is on the table. ; *上* 个 星期 。 = Last week.
+桌子 | table, desk | noun · 张 | 桌子 | 书 在 *桌子* 上 。 = The book is on the table.
+椅子 | chair | noun · 把 | 椅子 | 这 是 我 的 *椅子* 。 = This is my chair.
+床 | bed | noun · 张 | 床 | 我 的 *床* 很 大 。 = My bed is big.
+洗手间 | toilet | noun · 个 | 洗手间 | *洗手间* 在 哪儿 ？ = Where's the toilet?
+钥匙 | key | noun · 把 | 钥匙 | 我 的 *钥匙* 在 哪儿 ？ = Where are my keys?
+睡觉 | sleep | verb | 睡觉 | 孩子 在 *睡觉* 。 = The child is sleeping. ; 我 去 *睡觉* 了 。 = I'm going to bed.
+里 | inside | word | 里, 里面, 里边 | 猫 在 房间 *里* 。 = The cat is in the room.
+
+@unit 每天
+时候 | time, moment (when) | noun · 个 | 时候 | 你 什么 *时候* 来 ？ = When are you coming? ; 我 小 的 *时候* 住 在 上海 。 = When I was little, I lived in Shanghai.
+起床 | get up | verb | 起床 | 我 早上 七 点 *起床* 。 = I get up at seven in the morning.
+洗 | wash | verb | 洗 | 我 在 *洗* 衣服 。 = I'm washing clothes.
+上班 | go to work | verb | 上班 | 爸爸 八 点 *上班* 。 = Dad starts work at eight.
+下班 | finish work | verb | 下班 | 你 几 点 *下班* ？ = What time do you finish work?
+回 | return, go back | verb | 回 | 我 明天 *回* 北京 。 = I'm going back to Beijing tomorrow.
+回家 | go home | verb | 回家 | 我 想 *回家* 。 = I want to go home. ; 你 几 点 *回家* ？ = What time are you going home?
+吃饭 | eat, have a meal | verb | 吃饭 | 你 *吃饭* 了 吗 ？ = Have you eaten? (a common greeting)
+中午 | noon | noun · 个 | 中午 | *中午* 我 在 学校 吃饭 。 = At noon I eat at school.
+下午 | afternoon | noun · 个 | 下午 | 今天 *下午* 我 去 商店 。 = This afternoon I'm going to the shop.
+上午 | morning (before noon) | noun · 个 | 上午 | 明天 *上午* 你 在 哪儿 ？ = Where will you be tomorrow morning?
+分 | minute (on the clock) | measure | 分 | 现在 八 点 十 *分* 。 = It's ten past eight.
+半 | half | number | 半 | 现在 七 点 *半* 。 = It's half past seven.
+每 | every | pronoun | 每 | 我 *每* 天 喝 咖啡 。 = I drink coffee every day.
+晚 | late | adjective | 晚 | 太 *晚* 了 ！ = It's too late! ; 对不起 ， 我 来 *晚* 了 。 = Sorry, I'm late.
+早 | early; morning! | adjective | 早 | *早* ！ = Morning! ; 今天 我 很 *早* 起床 。 = Today I got up very early.
+小时 | hour | noun · 个 | 小时 | 我 等 了 两 个 *小时* 。 = I waited for two hours.
+分钟 | minute (length of time) | noun · 个 | 分钟 | 请 等 五 *分钟* 。 = Please wait five minutes.
+
+@unit 身体
+身体 | body; health | noun · 个 | 身体 | 你 *身体* 好 吗 ？ = Are you well?
+头 | head | noun · 个 | 头 | 他 的 *头* 很 大 。 = His head is big.
+疼 | hurt, ache | adjective | 疼 | 我 头 *疼* 。 = My head hurts.
+手 | hand | noun · 只 | 手 | 请 洗 *手* 。 = Please wash your hands.
+眼睛 | eye | noun · 只 | 眼睛 | 她 的 *眼睛* 很 大 。 = Her eyes are big.
+脚 | foot | noun · 只 | 脚 | 我 的 *脚* 疼 。 = My foot hurts.
+累 | tired | adjective | 累 | 我 很 *累* 。 = I'm very tired. ; 你 *累* 吗 ？ = Are you tired?
+有点儿 | a bit (usually something unpleasant) | adverb | 有点儿 | 我 *有点儿* 累 。 = I'm a bit tired.
+休息 | rest | verb | 休息 | 我 想 *休息* 一下 。 = I'd like to rest a bit.
+吧 | (soft suggestion: let's…, …OK?) | particle | 吧 | 你 休息 一下 *吧* 。 = Have a rest. ; 我们 去 *吧* ！ = Let's go!
+走 | walk; leave | verb | 走 | 我们 *走* 吧 ！ = Let's go! ; 他 *走* 了 。 = He's left.
+出去 | go out | verb | 出去, 出来, 出 | 我 *出去* 一下 。 = I'm popping out for a moment.
+跑 | run | verb | 跑 | 孩子 在 *跑* 。 = The children are running.
+病 | illness; be ill | verb | 病 | 他 *病* 了 。 = He's ill.
+医生 | doctor | noun · 个 | 医生 | 我 妈妈 是 *医生* 。 = My mum is a doctor.
+医院 | hospital | noun · 家 | 医院 | 医生 在 *医院* 工作 。 = Doctors work in hospitals.
+舒服 | comfortable; feel well | adjective | 舒服 | 我 不 *舒服* 。 = I don't feel well. ; 这 个 椅子 很 *舒服* 。 = This chair is very comfortable.
+药 | medicine | noun · 种 | 药 | 请 吃 *药* 。 = Please take your medicine.
+感冒 | catch a cold; a cold | verb | 感冒 | 我 *感冒* 了 。 = I've caught a cold.
+发烧 | have a fever | verb | 发烧 | 孩子 *发烧* 了 。 = The child has a fever.
+咳嗽 | cough | verb | 咳嗽 | 我 *咳嗽* 。 = I have a cough.
+看病 | see a doctor | verb | 看病 | 我 去 医院 *看病* 。 = I'm going to the hospital to see a doctor.
+肚子 | belly | noun · 个 | 肚子 | 我 *肚子* 疼 。 = I have a stomach ache.
+
+@unit 玩儿
+玩 | play, have fun | verb | 玩, 玩儿 | 孩子 在 *玩* 。 = The children are playing. ; 你 想 去 北京 *玩* 吗 ？ = Would you like to visit Beijing?
+打 | hit; play (a ball game); make (a call) | verb | 打 | 我 喜欢 *打* ^篮球{basketball} 。 = I like playing basketball.
+球 | ball | noun · 个 | 球 | 我们 去 打 *球* 吧 ！ = Let's go and play ball!
+踢 | kick; play (football) | verb | 踢 | 他 每 天 *踢* 球 。 = He plays football every day.
+足球 | football | noun · 个 | 足球 | 你 喜欢 *足球* 吗 ？ = Do you like football?
+比赛 | match, competition | noun · 场 | 比赛 | 今天 晚上 有 足球 *比赛* 。 = There's a football match tonight.
+赢 | win | verb | 赢 | 我们 *赢* 了 ！ = We won!
+输 | lose | verb | 输 | 他们 *输* 了 。 = They lost.
+队 | team | noun · 个 | 队 | 你 喜欢 哪 个 *队* ？ = Which team do you like?
+跑步 | run, jog | verb | 跑步 | 我 每 天 早上 *跑步* 。 = I go running every morning.
+游泳 | swim | verb | 游泳 | 夏天 我 喜欢 *游泳* 。 = I like swimming in summer. ; 你 会 *游泳* 吗 ？ = Can you swim?
+唱歌 | sing | verb | 唱歌 | 她 很 喜欢 *唱歌* 。 = She loves singing.
+跳舞 | dance | verb | 跳舞 | 我 不 会 *跳舞* 。 = I can't dance.
+电影 | film | noun · 部 | 电影 | 我们 去 看 *电影* 吧 ！ = Let's go and see a film!
+电视 | television | noun · 台 | 电视 | 爸爸 在 看 *电视* 。 = Dad is watching TV.
+音乐 | music | noun · 种 | 音乐 | 我 喜欢 听 *音乐* 。 = I like listening to music.
+照片 | photo | noun · 张 | 照片 | 这 是 我 家 的 *照片* 。 = This is a photo of my family.
+张 | (measure word for flat things: photos, tables, beds) | measure | 张 | 一 *张* 照片 。 = A photo. ; 两 *张* 桌子 。 = Two tables.
+画 | draw, paint | verb | 画 | 孩子 在 *画* 猫 。 = The child is drawing a cat.
+手机 | mobile phone | noun · 个 | 手机 | 我 的 *手机* 在 哪儿 ？ = Where's my phone?
+电话 | telephone; phone call | noun · 个 | 电话 | 我 给 你 打 *电话* 。 = I'll call you.
+
+@unit 学中文
+学习 | study, learn | verb | 学习 | 我 在 *学习* 中文 。 = I'm learning Chinese.
+学 | learn | verb | 学 | 你 *学* 了 几 年 中文 ？ = How many years have you studied Chinese?
+学生 | student | noun · 个 | 学生 | 我 是 *学生* 。 = I'm a student.
+老师 | teacher | noun · 位 | 老师 | 我 的 *老师* 是 北京 人 。 = My teacher is from Beijing. ; *老师* 好 ！ = Hello, teacher!
+课 | class, lesson | noun · 节 | 课 | 今天 有 中文 *课* 。 = There's a Chinese lesson today.
+上课 | have class | verb | 上课 | 我们 八 点 *上课* 。 = Class starts at eight.
+问题 | question; problem | noun · 个 | 问题 | 我 有 一 个 *问题* 。 = I have a question.
+没 | not (did not); not have | adverb | 没 | 我 *没* 去 。 = I didn't go. ; *没* 问题 ！ = No problem!
+汉字 | Chinese character | noun · 个 | 汉字 | 我 会 写 十 个 *汉字* 。 = I can write ten characters.
+难 | difficult | adjective | 难 | 中文 很 *难* 吗 ？ = Is Chinese difficult?
+容易 | easy | adjective | 容易 | 这 个 字 很 *容易* 。 = This character is easy.
+练习 | practise | verb | 练习 | 我 每 天 *练习* 中文 。 = I practise Chinese every day.
+意思 | meaning | noun · 个 | 意思 | 这 个 字 是 什么 *意思* ？ = What does this character mean?
+词 | word | noun · 个 | 词 | 这 个 *词* 我 不 懂 。 = I don't understand this word.
+句子 | sentence | noun · 个 | 句子 | 请 写 一 个 *句子* 。 = Please write a sentence.
+考试 | exam | noun · 次 | 考试 | 明天 有 *考试* 。 = There's an exam tomorrow.
+次 | time (occurrence) | measure | 次 | 我 去 了 两 *次* 。 = I went twice. ; 请 再 说 一 *次* 。 = Please say it once more.
+慢 | slow | adjective | 慢 | 请 说 *慢* 一点儿 。 = Please speak a bit more slowly.
+快 | fast; quick | adjective | 快 | 火车 很 *快* 。 = The train is fast. ; *快* 来 ！ = Come quickly!
+
+@unit 在城里
+城市 | city | noun · 个 | 城市 | 上海 是 一 个 大 *城市* 。 = Shanghai is a big city.
+路 | road | noun · 条 | 路 | 这 是 什么 *路* ？ = What road is this?
+条 | (measure word for long things: roads, fish) | measure | 条 | 这 *条* 路 很 大 。 = This road is big.
+银行 | bank | noun · 家 | 银行 | *银行* 在 哪儿 ？ = Where's the bank?
+饭馆 | restaurant | noun · 家 | 饭馆 | 这 个 *饭馆* 很 好 。 = This restaurant is good.
+公园 | park | noun · 个 | 公园 | 我们 去 *公园* 吧 。 = Let's go to the park.
+机场 | airport | noun · 个 | 机场 | 我 去 *机场* 。 = I'm going to the airport.
+飞机 | plane | noun · 架 | 飞机 | 我 坐 *飞机* 去 上海 。 = I'm flying to Shanghai.
+出租车 | taxi | noun · 辆 | 出租车 | 我们 坐 *出租车* 吧 。 = Let's take a taxi.
+站 | station, stop | noun · 个 | 站 | 地铁 *站* 在 哪儿 ？ = Where's the metro station?
+远 | far | adjective | 远 | 学校 很 *远* 吗 ？ = Is the school far?
+近 | near | adjective | 近 | 商店 很 *近* 。 = The shop is close.
+离 | from (distance) | preposition | 离 | 我 家 *离* 学校 很 近 。 = My home is close to the school.
+左边 | left side | word | 左边, 左 | 银行 在 *左边* 。 = The bank is on the left.
+右边 | right side | word | 右边, 右 | 商店 在 *右边* 。 = The shop is on the right.
+前边 | front; ahead | word | 前边, 前面, 前 | 学校 在 *前边* 。 = The school is ahead. ; 三 天 *前* 。 = Three days ago.
+后边 | back; behind | word | 后边, 后面, 后 | 公园 在 学校 *后边* 。 = The park is behind the school.
+旁边 | beside, next to | word | 旁边 | 银行 在 商店 *旁边* 。 = The bank is next to the shop.
+一直 | straight on; all the time | adverb | 一直 | *一直* 走 。 = Go straight on.
+
+@unit 人
+男 | male; man | adjective | 男, 男人 | 那 个 *男人* 是 谁 ？ = Who is that man?
+女 | female; woman | adjective | 女, 女人 | 那 个 *女人* 是 我 的 老师 。 = That woman is my teacher.
+男孩 | boy | noun · 个 | 男孩, 男孩子 | 那 个 *男孩* 叫 小明 。 = That boy is called Xiaoming.
+女孩 | girl | noun · 个 | 女孩, 女孩子 | 这 个 *女孩* 很 小 。 = This girl is very little.
+老 | old | adjective | 老 | 我 的 狗 很 *老* 了 。 = My dog is old now.
+年轻 | young | adjective | 年轻 | 我 的 老师 很 *年轻* 。 = My teacher is young.
+先生 | Mr; sir; husband | noun · 位 | 先生 | 王 *先生* ， 你 好 ！ = Hello, Mr Wang!
+小姐 | Miss | noun · 位 | 小姐 | 李 *小姐* 是 我 的 朋友 。 = Miss Li is my friend.
+位 | (polite measure word for people) | measure | 位 | 这 *位* 是 王 老师 。 = This is Teacher Wang.
+同学 | classmate | noun · 个 | 同学 | 他 是 我 的 *同学* 。 = He's my classmate.
+同事 | colleague | noun · 个 | 同事 | 她 是 我 的 *同事* 。 = She's my colleague.
+丈夫 | husband | noun · 个 | 丈夫 | 她 的 *丈夫* 是 医生 。 = Her husband is a doctor.
+妻子 | wife | noun · 个 | 妻子 | 我 的 *妻子* 叫 安娜 。 = My wife is called Anna.
+爷爷 | grandpa (father's father) | noun · 个 | 爷爷 | *爷爷* 七 十 岁 了 。 = Grandpa is seventy.
+奶奶 | grandma (father's mother) | noun · 个 | 奶奶 | *奶奶* 在 厨房 。 = Grandma is in the kitchen.
+大家 | everyone | pronoun | 大家 | *大家* 好 ！ = Hello, everyone!
+自己 | oneself, by oneself | pronoun | 自己 | 我 *自己* 去 。 = I'll go by myself.
+别人 | other people | pronoun | 别人 | 这 是 *别人* 的 书 。 = This is someone else's book.
+
+@unit 日子
+二 | two (when counting) | number | 二 | 一 ， *二* ， 三 ， 四 。 = One, two, three, four.
+月 | month; moon | noun · 个 | 月 | 一 *月* 很 冷 。 = January is cold. ; 我 在 北京 住 了 三 个 *月* 。 = I lived in Beijing for three months.
+号 | day of the month; number | noun · 个 | 号 | 今天 几 *号* ？ = What's the date today?
+日 | day (written dates) | noun · 天 | 日 | 五 月 一 *日* 。 = The first of May.
+生日 | birthday | noun · 个 | 生日 | 你 的 *生日* 是 几 月 几 号 ？ = When is your birthday?
+快乐 | happy | adjective | 快乐 | 生日 *快乐* ！ = Happy birthday!
+今年 | this year | noun · 个 | 今年 | 我 *今年* 十 八 岁 。 = I'm eighteen this year.
+去年 | last year | noun · 个 | 去年 | *去年* 我 去 了 上海 。 = Last year I went to Shanghai.
+明年 | next year | noun · 个 | 明年 | *明年* 我 想 去 中国 。 = Next year I want to go to China.
+周末 | weekend | noun · 个 | 周末 | *周末* 你 去 哪儿 ？ = Where are you going at the weekend?
+以前 | before; in the past | noun | 以前 | *以前* 我 住 在 上海 。 = I used to live in Shanghai. ; 八 点 *以前* 。 = Before eight.
+以后 | after; later | noun | 以后 | 下班 *以后* 我 去 跑步 。 = After work I go running.
+已经 | already | adverb | 已经 | 他 *已经* 走 了 。 = He has already left.
+还 | still; also; else | adverb | 还 | 我 *还* 在 学校 。 = I'm still at school. ; 你 *还* 要 什么 ？ = What else would you like?
+刚 | just (a moment ago) | adverb | 刚, 刚才 | 我 *刚* 回家 。 = I've just got home.
+马上 | right away | adverb | 马上 | 我 *马上* 来 ！ = I'll be right there!
+最近 | recently, lately | adverb | 最近 | 你 *最近* 好 吗 ？ = How have you been lately?
+时间 | time | noun · 个 | 时间 | 你 有 *时间* 吗 ？ = Do you have time? ; 我 没有 *时间* 。 = I don't have time.
+
+@unit 早饭
+做 | do; make | verb | 做 | 你 在 *做* 什么 ？ = What are you doing? ; 妈妈 在 *做* 菜 。 = Mum is cooking.
+鸡蛋 | egg | noun · 个 | 鸡蛋 | 我 早上 吃 两 个 *鸡蛋* 。 = I eat two eggs in the morning.
+鱼 | fish | noun · 条 | 鱼 | 我 喜欢 吃 *鱼* 。 = I like eating fish.
+鸡 | chicken | noun · 只 | 鸡 | 我 不 吃 *鸡* 。 = I don't eat chicken.
+水果 | fruit | noun · 种 | 水果 | 我 每 天 吃 *水果* 。 = I eat fruit every day.
+苹果 | apple | noun · 个 | 苹果 | 一 个 *苹果* 多少 钱 ？ = How much is an apple?
+牛奶 | milk | noun · 杯 | 牛奶 | 我 要 一 杯 *牛奶* 。 = I'd like a glass of milk.
+面条 | noodles | noun · 碗 | 面条 | 我 想 吃 *面条* 。 = I'd like to eat noodles.
+饺子 | dumplings | noun · 个 | 饺子 | 奶奶 的 *饺子* 很 好吃 。 = Grandma's dumplings are delicious.
+早饭 | breakfast | noun · 顿 | 早饭 | 你 吃 *早饭* 了 吗 ？ = Have you had breakfast?
+午饭 | lunch | noun · 顿 | 午饭 | 我们 去 吃 *午饭* 吧 。 = Let's go and have lunch.
+晚饭 | dinner | noun · 顿 | 晚饭 | 我们 七 点 吃 *晚饭* 。 = We have dinner at seven.
+碗 | bowl | noun · 个 | 碗 | 我 要 一 *碗* 面条 。 = I'd like a bowl of noodles.
+筷子 | chopsticks | noun · 双 | 筷子 | 请 给 我 *筷子* 。 = Please give me chopsticks.
+用 | use | verb | 用 | 你 会 *用* 筷子 吗 ？ = Can you use chopsticks?
+甜 | sweet | adjective | 甜 | 这 个 苹果 很 *甜* 。 = This apple is sweet.
+辣 | spicy | adjective | 辣 | 这 个 菜 太 *辣* 了 ！ = This dish is too spicy!
+做饭 | cook | verb | 做饭 | 爸爸 会 *做饭* 。 = Dad can cook.
+菜单 | menu | noun · 个 | 菜单 | 请 给 我 *菜单* 。 = The menu, please.
+服务员 | waiter, waitress | noun · 个 | 服务员 | *服务员* ， 我 要 一 杯 茶 。 = Waiter, a cup of tea please.
+
+@unit 心情
+高兴 | glad, happy | adjective | 高兴 | 我 很 *高兴* 。 = I'm very happy.
+开心 | happy, cheerful | adjective | 开心 | 今天 我 很 *开心* ！ = I'm really happy today!
+紧张 | nervous | adjective | 紧张 | 我 很 *紧张* 。 = I'm very nervous.
+安静 | quiet | adjective | 安静 | 请 *安静* ！ = Quiet, please! ; 这儿 很 *安静* 。 = It's very quiet here.
+聊天 | chat | verb | 聊天 | 我们 在 *聊天* 。 = We're chatting.
+认识 | know (a person), meet | verb | 认识 | 我 *认识* 他 。 = I know him. ; 很 高兴 *认识* 你 。 = Nice to meet you.
+忙 | busy | adjective | 忙 | 你 *忙* 吗 ？ = Are you busy? ; 我 今天 很 *忙* 。 = I'm very busy today.
+怕 | be afraid of | verb | 怕 | 我 *怕* 狗 。 = I'm afraid of dogs.
+担心 | worry | verb | 担心 | 不 要 *担心* 。 = Don't worry.
+希望 | hope | verb | 希望 | 我 *希望* 明天 不 下雨 。 = I hope it won't rain tomorrow.
+觉得 | feel; think | verb | 觉得 | 我 *觉得* 中文 不 难 。 = I don't think Chinese is hard.
+怎么样 | how is it? how about…? | pronoun | 怎么样 | 你 的 工作 *怎么样* ？ = How's your work? ; 明天 去 公园 ， *怎么样* ？ = How about going to the park tomorrow?
+爱 | love | verb | 爱 | 我 *爱* 你 。 = I love you. ; 妈妈 很 *爱* 孩子 。 = Mum loves her children.
+笑 | laugh, smile | verb | 笑 | 你 为什么 *笑* ？ = Why are you laughing?
+哭 | cry | verb | 哭 | 孩子 在 *哭* 。 = The child is crying.
+生气 | angry | adjective | 生气 | 妈妈 *生气* 了 。 = Mum is angry.
+别 | don't | adverb | 别 | *别* 哭 ！ = Don't cry! ; *别* 担心 。 = Don't worry.
+啊 | ah, oh (makes a sentence warmer) | particle | 啊 | 好 *啊* ！ = OK! / Sure! ; 你 好 *啊* ！ = Hi there!
+真 | really, truly | adverb | 真 | 你 *真* 好 ！ = You're so kind! ; 今天 *真* 冷 。 = It's really cold today.
+非常 | extremely | adverb | 非常 | 我 *非常* 高兴 。 = I'm extremely happy.
+有意思 | interesting, fun | adjective | 有意思 | 这 个 电影 很 *有意思* 。 = This film is very interesting.
+没意思 | boring | adjective | 没意思 | 这 个 电影 *没意思* 。 = This film is boring.
+漂亮 | pretty, beautiful | adjective | 漂亮 | 你 的 衣服 很 *漂亮* 。 = Your clothes are pretty.
+
+@unit 因为…所以
+因为 | because | conjunction | 因为 | 我 不 去 ， *因为* 我 很 累 。 = I'm not going because I'm very tired.
+所以 | so, therefore | conjunction | 所以 | 今天 下雨 ， *所以* 我 不 去 公园 。 = It's raining today, so I'm not going to the park.
+但是 | but | conjunction | 但是 | 中文 很 难 ， *但是* 很 有意思 。 = Chinese is hard, but very interesting.
+可是 | but | conjunction | 可是 | 我 想 去 ， *可是* 我 没有 时间 。 = I want to go, but I don't have time.
+如果 | if | conjunction | 如果 | *如果* 明天 下雨 ， 我 不 去 。 = If it rains tomorrow, I won't go.
+就 | then; just; right away | adverb | 就 | 如果 你 累 ， *就* 休息 吧 。 = If you're tired, then rest. ; 我 *就* 来 ！ = I'm coming right now!
+还是 | or (in questions) | conjunction | 还是 | 你 要 茶 *还是* 咖啡 ？ = Would you like tea or coffee?
+或者 | or | conjunction | 或者 | 我 喝 茶 *或者* 咖啡 。 = I drink tea or coffee.
+然后 | then, afterwards | conjunction | 然后 | 我 起床 ， *然后* 喝 咖啡 。 = I get up, then I have coffee.
+先 | first | adverb | 先 | 你 *先* 走 吧 。 = You go first. ; 我 *先* 洗 手 ， 然后 吃饭 。 = First I wash my hands, then I eat.
+一起 | together | adverb | 一起 | 我们 *一起* 去 吧 ！ = Let's go together!
+一定 | certainly | adverb | 一定 | 我 *一定* 来 。 = I'll definitely come.
+最 | most | adverb | 最 | 我 *最* 喜欢 春天 。 = I like spring best.
+比 | than (compared to) | preposition | 比 | 我 *比* 你 大 。 = I'm older than you. ; 今天 *比* 昨天 冷 。 = Today is colder than yesterday.
+更 | even more | adverb | 更 | 明天 *更* 冷 。 = Tomorrow will be even colder.
+一样 | the same | adjective | 一样 | 我们 的 衣服 *一样* 。 = Our clothes are the same.
+又 | again (it already happened) | adverb | 又 | 他 *又* 来 了 ！ = He's here again!
+虽然 | although | conjunction | 虽然 | *虽然* 很 冷 ， 但是 我 很 高兴 。 = Although it's cold, I'm very happy.
+突然 | suddenly | adverb | 突然 | *突然* 下雨 了 。 = Suddenly it started raining.
+后来 | afterwards, later on | adverb | 后来 | *后来* 他 去 了 北京 。 = Later he went to Beijing.
+终于 | finally | adverb | 终于 | 你 *终于* 来 了 ！ = You've finally come!
+
+@unit 说得很好
+得 | (links a verb to how it is done) | particle | 得 | 你 说 *得* 很 好 ！ = You speak very well! ; 他 走 *得* 很 慢 。 = He walks slowly.
+过 | (have ever done); pass | particle | 过 | 我 去 *过* 北京 。 = I've been to Beijing. ; 你 吃 *过* 饺子 吗 ？ = Have you ever eaten dumplings?
+着 | (an ongoing state) | particle | 着 | 门 开 *着* 。 = The door is open. ; 他 坐 *着* 看 书 。 = He's sitting reading.
+正在 | in the middle of (doing) | adverb | 正在 | 我 *正在* 吃饭 。 = I'm eating right now.
+把 | (brings the object before the verb); measure word for chairs, keys | particle | 把 | 请 *把* 门 关 上 。 = Please close the door. ; 一 *把* 椅子 。 = A chair.
+被 | (passive: by) | particle | 被 | 我 的 书 *被* 他 拿 走 了 。 = My book was taken by him.
+从 | from | preposition | 从 | 我 *从* 上海 来 。 = I come from Shanghai.
+到 | arrive; to, until | verb | 到 | 我 *到* 了 ！ = I've arrived! ; 从 八 点 *到* 五 点 。 = From eight to five.
+往 | towards | preposition | 往 | *往* 左 走 。 = Go left.
+应该 | should | verb | 应该 | 你 *应该* 休息 。 = You should rest.
+可能 | maybe; possible | adverb | 可能 | 明天 *可能* 下雨 。 = It might rain tomorrow.
+需要 | need | verb | 需要 | 我 *需要* 你 。 = I need you. ; 你 *需要* 什么 ？ = What do you need?
+必须 | must | verb | 必须 | 我 *必须* 走 了 。 = I must go now.
+
+@unit 去旅游
+旅游 | travel (for fun) | verb | 旅游 | 我 喜欢 *旅游* 。 = I love travelling. ; 夏天 你 去 哪儿 *旅游* ？ = Where are you travelling this summer?
+国家 | country | noun · 个 | 国家 | 你 去 过 几 个 *国家* ？ = How many countries have you been to?
+中国人 | Chinese person | noun · 个 | 中国人 | 他 是 *中国人* 。 = He's Chinese.
+外国人 | foreigner | noun · 个 | 外国人, 外国 | 她 是 *外国人* 。 = She's a foreigner.
+英国 | Britain | noun | 英国, 英国人 | 我 是 *英国人* 。 = I'm British.
+美国 | America | noun | 美国, 美国人 | 他 去 过 *美国* 。 = He's been to America.
+法国 | France | noun | 法国, 法国人 | *法国* 很 漂亮 。 = France is beautiful.
+地方 | place | noun · 个 | 地方 | 这 个 *地方* 很 漂亮 。 = This place is beautiful.
+酒店 | hotel | noun · 家 | 酒店, 宾馆 | 我们 住 在 *酒店* 。 = We're staying in a hotel.
+票 | ticket | noun · 张 | 票 | 我 要 两 张 *票* 。 = I'd like two tickets.
+本 | (measure word for books) | measure | 本 | 一 *本* 书 。 = A book. ; 这 *本* 书 很 有意思 。 = This book is interesting.
+护照 | passport | noun · 本 | 护照 | 我 的 *护照* 在 哪儿 ？ = Where's my passport?
+行李 | luggage | noun · 件 | 行李 | 你 的 *行李* 很 大 。 = Your luggage is big.
+箱子 | box, suitcase | noun · 个 | 箱子 | 我 的 *箱子* 在 哪儿 ？ = Where's my suitcase?
+地图 | map | noun · 张 | 地图 | 你 有 *地图* 吗 ？ = Do you have a map?
+出发 | set off | verb | 出发 | 我们 几 点 *出发* ？ = What time do we set off?
+山 | mountain | noun · 座 | 山 | 那儿 有 很 多 *山* 。 = There are many mountains there.
+爬 | climb | verb | 爬 | 周末 我们 去 *爬* 山 。 = At the weekend we're going hiking.
+河 | river | noun · 条 | 河 | 这 条 *河* 很 大 。 = This river is big.
+湖 | lake | noun · 个 | 湖 | 我 家 旁边 有 一 个 *湖* 。 = There's a lake next to my home.
+外面 | outside | word | 外面, 外边, 外 | 孩子 在 *外面* 玩 。 = The children are playing outside.
+
+@unit 上班
+公司 | company | noun · 家 | 公司 | 我 在 一 个 *公司* 工作 。 = I work at a company.
+办公室 | office | noun · 个 | 办公室 | 老师 在 *办公室* 。 = The teacher is in the office.
+经理 | manager | noun · 个 | 经理 | 她 是 我们 的 *经理* 。 = She's our manager.
+面试 | interview | noun · 次 | 面试 | 我 明天 有 *面试* 。 = I have an interview tomorrow.
+经验 | experience | noun · 个 | 经验 | 你 有 *经验* 吗 ？ = Do you have experience?
+开会 | have a meeting | verb | 开会 | 我们 下午 *开会* 。 = We have a meeting this afternoon.
+工人 | worker | noun · 个 | 工人 | 他 爸爸 是 *工人* 。 = His dad is a worker.
+司机 | driver | noun · 个 | 司机 | 出租车 *司机* 很 忙 。 = Taxi drivers are very busy.
+警察 | police officer | noun · 个 | 警察 | 我 哥哥 是 *警察* 。 = My brother is a police officer.
+事 | matter, thing (to do) | noun · 件 | 事, 事情 | 你 有 什么 *事* ？ = What can I do for you? ; 我 今天 有 很 多 *事* 。 = I have a lot to do today.
+帮 | help | verb | 帮, 帮助 | 你 可以 *帮* 我 吗 ？ = Can you help me? ; 谢谢 你 的 *帮助* 。 = Thanks for your help.
+告诉 | tell | verb | 告诉 | 请 *告诉* 我 。 = Please tell me. ; 我 没 *告诉* 他 。 = I didn't tell him.
+送 | give (as a gift); see someone off | verb | 送 | 我 *送* 你 一 本 书 。 = I'll give you a book.
+礼物 | gift | noun · 件 | 礼物 | 谢谢 你 的 *礼物* ！ = Thank you for the gift!
+完 | finish | verb | 完 | 我 做 *完* 了 。 = I've finished. ; 你 吃 *完* 了 吗 ？ = Have you finished eating?
+开始 | start | verb | 开始 | 我们 *开始* 吧 ！ = Let's begin! ; 几 点 *开始* ？ = What time does it start?
+结束 | end | verb | 结束 | 课 *结束* 了 。 = The class is over.
+准备 | prepare; plan to | verb | 准备 | 我 在 *准备* 考试 。 = I'm preparing for an exam.
+电脑 | computer | noun · 台 | 电脑 | 我 用 *电脑* 工作 。 = I work on a computer.
+邮件 | email | noun · 封 | 邮件 | 我 给 你 写 *邮件* 。 = I'll write you an email.
+上网 | go online | verb | 上网 | 我 每 天 *上网* 。 = I go online every day.
+
+@unit 在家里
+房子 | house | noun · 个 | 房子 | 他们 的 *房子* 很 大 。 = Their house is big.
+楼 | building; floor | noun · 层 | 楼 | 我 住 在 三 *楼* 。 = I live on the third floor.
+层 | storey, floor | measure | 层 | 这 个 楼 有 十 *层* 。 = This building has ten floors.
+客厅 | living room | noun · 个 | 客厅 | 爸爸 在 *客厅* 看 电视 。 = Dad is watching TV in the living room.
+灯 | lamp, light | noun · 个 | 灯 | 请 开 *灯* 。 = Please turn on the light.
+冰箱 | fridge | noun · 台 | 冰箱 | 牛奶 在 *冰箱* 里 。 = The milk is in the fridge.
+沙发 | sofa | noun · 个 | 沙发 | 猫 在 *沙发* 上 睡觉 。 = The cat is sleeping on the sofa.
+干净 | clean | adjective | 干净 | 我 的 房间 很 *干净* 。 = My room is clean.
+脏 | dirty | adjective | 脏 | 你 的 手 很 *脏* 。 = Your hands are dirty.
+打扫 | clean (a room) | verb | 打扫 | 我 在 *打扫* 房间 。 = I'm cleaning the room.
+花 | flower | noun · 朵 | 花 | 她 喜欢 *花* 。 = She loves flowers.
+些 | some (for plurals) | measure | 些, 一些 | 我 要 *一些* 水果 。 = I'd like some fruit. ; 这 *些* 花 很 漂亮 。 = These flowers are pretty.
+空调 | air conditioner | noun · 台 | 空调 | 太 热 了 ， 请 开 *空调* 。 = It's too hot, please turn on the air conditioning.
+搬家 | move house | verb | 搬家 | 我们 明年 *搬家* 。 = We're moving house next year.
+邻居 | neighbour | noun · 个 | 邻居 | 我 的 *邻居* 很 好 。 = My neighbours are nice.
+
+@unit 动物
+动物 | animal | noun · 只 | 动物 | 你 喜欢 什么 *动物* ？ = What animals do you like?
+鸟 | bird | noun · 只 | 鸟 | 我 看见 一 只 *鸟* 。 = I saw a bird.
+树 | tree | noun · 棵 | 树 | 鸟 在 *树* 上 。 = The bird is in the tree.
+森林 | forest | noun · 片 | 森林 | *森林* 里 有 很 多 树 。 = There are lots of trees in the forest.
+马 | horse | noun · 匹 | 马 | 这 是 我 的 *马* 。 = This is my horse.
+骑 | ride | verb | 骑 | 你 会 *骑* 马 吗 ？ = Can you ride a horse?
+自行车 | bicycle | noun · 辆 | 自行车 | 我 的 *自行车* 是 红色 的 。 = My bike is red. ; 我 骑 *自行车* 上班 。 = I cycle to work.
+熊猫 | panda | noun · 只 | 熊猫 | 我 想 看 *熊猫* 。 = I want to see the pandas.
+可爱 | cute | adjective | 可爱 | 熊猫 很 *可爱* 。 = Pandas are cute.
+牛 | cow, ox | noun · 头 | 牛 | 那儿 有 很 多 *牛* 。 = There are lots of cows there.
+猪 | pig | noun · 头 | 猪 | 我 不 吃 *猪* 肉 。 = I don't eat pork.
+羊 | sheep | noun · 只 | 羊 | 山 上 有 *羊* 。 = There are sheep on the mountain.
+草 | grass | noun · 种 | 草 | 羊 吃 *草* 。 = Sheep eat grass.
+月亮 | moon | noun · 个 | 月亮 | 今天 晚上 的 *月亮* 很 大 。 = The moon is big tonight.
+星星 | star | noun · 颗 | 星星 | 天 上 有 很 多 *星星* 。 = There are many stars in the sky.
+空气 | air | noun · 种 | 空气 | 这儿 的 *空气* 很 好 。 = The air here is good.
+
+@unit 穿什么？
+穿 | wear, put on | verb | 穿 | 今天 很 冷 ， 你 *穿* 什么 ？ = It's cold today; what are you wearing?
+鞋 | shoe | noun · 双 | 鞋, 鞋子 | 我 想 买 *鞋* 。 = I want to buy shoes.
+双 | pair | measure | 双 | 一 *双* 鞋 。 = A pair of shoes. ; 一 *双* 筷子 。 = A pair of chopsticks.
+裤子 | trousers | noun · 条 | 裤子 | 这 条 *裤子* 太 大 了 。 = These trousers are too big.
+裙子 | skirt, dress | noun · 条 | 裙子 | 她 的 *裙子* 很 漂亮 。 = Her dress is pretty.
+帽子 | hat | noun · 顶 | 帽子 | 你 的 *帽子* 是 黑色 的 。 = Your hat is black.
+大衣 | coat | noun · 件 | 大衣 | 冬天 我 穿 *大衣* 。 = In winter I wear a coat.
+试 | try | verb | 试 | 我 可以 *试* 一下 吗 ？ = Can I try it on?
+合适 | suitable; fit well | adjective | 合适 | 这 件 衣服 很 *合适* 。 = This piece of clothing fits well.
+长 | long | adjective | 长 | 这 条 裤子 太 *长* 了 。 = These trousers are too long.
+短 | short | adjective | 短 | 这 条 裙子 很 *短* 。 = This skirt is short.
+新 | new | adjective | 新 | 这 是 我 的 *新* 手机 。 = This is my new phone.
+旧 | old (for things) | adjective | 旧 | 我 的 车 很 *旧* 了 。 = My car is old now.
+换 | change, exchange | verb | 换 | 我 可以 *换* 一 件 吗 ？ = Can I exchange it?
+付钱 | pay | verb | 付钱, 付 | 我 来 *付钱* 。 = I'll pay.
+超市 | supermarket | noun · 家 | 超市 | 我 去 *超市* 买 东西 。 = I'm going to the supermarket to buy things.
+
+@unit 一百，一千
+百 | hundred | number | 百 | 一 *百* 块 。 = A hundred yuan.
+千 | thousand | number | 千 | 两 *千* 人 。 = Two thousand people.
+万 | ten thousand | number | 万 | 一 *万* 块 钱 。 = Ten thousand yuan.
+零 | zero | number | 零 | 二 *零* 二 六 年 。 = The year 2026.
+第 | (makes ordinal numbers: first, second…) | prefix | 第 | 这 是 我 *第* 一 次 来 中国 。 = This is my first time in China.
+号码 | number (phone, room) | noun · 个 | 号码 | 你 的 电话 *号码* 是 多少 ？ = What's your phone number?
+一共 | altogether | adverb | 一共 | *一共* 多少 钱 ？ = How much altogether?
+差不多 | about, almost | adverb | 差不多 | 我们 *差不多* 一样 大 。 = We're about the same age.
+左右 | about, roughly | word | 左右 | 十 点 *左右* 。 = Around ten o'clock.
+少 | few, little | adjective | 少 | 人 很 *少* 。 = There are few people.
+够 | enough | adjective | 够 | 钱 不 *够* 。 = There isn't enough money. ; *够* 了 ！ = That's enough!
+
+@unit 进来！
+进 | enter, come in | verb | 进, 进来, 进去 | 请 *进* ！ = Come in! ; 他 *进来* 了 。 = He came in.
+起来 | get up; rise | verb | 起来 | 快 *起来* ！ = Get up, quick!
+飞 | fly | verb | 飞 | 鸟 在 *飞* 。 = The bird is flying.
+带 | bring, take along | verb | 带 | 你 *带* 护照 了 吗 ？ = Did you bring your passport?
+借 | borrow; lend | verb | 借 | 我 可以 *借* 你 的 书 吗 ？ = Can I borrow your book?
+记得 | remember | verb | 记得 | 你 *记得* 我 吗 ？ = Do you remember me?
+忘 | forget | verb | 忘, 忘记 | 我 *忘* 了 。 = I forgot. ; 别 *忘记* 你 的 钥匙 。 = Don't forget your keys.
+明白 | understand | verb | 明白 | 我 *明白* 了 。 = I understand now. ; 你 *明白* 吗 ？ = Do you understand?
+相信 | believe | verb | 相信 | 我 *相信* 你 。 = I believe you.
+决定 | decide | verb | 决定 | 我 *决定* 去 中国 。 = I've decided to go to China.
+同意 | agree | verb | 同意 | 我 *同意* 。 = I agree. ; 你 *同意* 吗 ？ = Do you agree?
+发现 | discover, notice | verb | 发现 | 我 *发现* 他 不 在 。 = I noticed he wasn't there.
+变 | change, become | verb | 变 | 天气 *变* 了 。 = The weather has changed.
+留 | stay; leave behind | verb | 留 | 你 *留* 在 这儿 吧 。 = Stay here.
+停 | stop; park | verb | 停 | 车 *停* 了 。 = The car stopped. ; 请 *停* 一下 。 = Please stop for a moment.
+接 | pick up; answer (the phone) | verb | 接 | 我 去 机场 *接* 你 。 = I'll pick you up at the airport. ; 他 没 *接* 电话 。 = He didn't answer the phone.
+见 | see, meet | verb | 见, 见面 | 明天 *见* ！ = See you tomorrow! ; 我们 在 哪儿 *见面* ？ = Where shall we meet?
+讲 | tell, explain | verb | 讲 | 爷爷 给 我 *讲* ^故事{a story} 。 = Grandpa tells me stories.
+故事 | story | noun · 个 | 故事 | 这 个 *故事* 很 有意思 。 = This story is interesting.
+
+@unit 高高的
+高 | tall, high | adjective | 高 | 我 哥哥 很 *高* 。 = My brother is tall.
+矮 | short (in height) | adjective | 矮 | 我 比 他 *矮* 。 = I'm shorter than him.
+胖 | fat | adjective | 胖 | 我 的 猫 很 *胖* 。 = My cat is fat.
+瘦 | thin | adjective | 瘦 | 她 很 *瘦* 。 = She's very thin.
+重 | heavy | adjective | 重 | 你 的 行李 很 *重* 。 = Your luggage is heavy.
+轻 | light (in weight) | adjective | 轻 | 这 个 很 *轻* 。 = This one is light.
+坏 | bad; broken | adjective | 坏 | 我 的 手机 *坏* 了 。 = My phone is broken.
+错 | wrong | adjective | 错 | 对不起 ， 我 *错* 了 。 = Sorry, I was wrong. ; 不 *错* ！ = Not bad!
+热闹 | lively, bustling | adjective | 热闹 | 北京 很 *热闹* 。 = Beijing is very lively.
+有名 | famous | adjective | 有名 | 这 个 饭馆 很 *有名* 。 = This restaurant is famous.
+重要 | important | adjective | 重要 | 这 个 很 *重要* 。 = This is important.
+简单 | simple | adjective | 简单 | 这 个 问题 很 *简单* 。 = This question is simple.
+方便 | convenient | adjective | 方便 | 坐 地铁 很 *方便* 。 = Taking the metro is convenient.
+奇怪 | strange | adjective | 奇怪 | 真 *奇怪* ！ = How strange!
+危险 | dangerous | adjective | 危险 | 这 条 路 很 *危险* 。 = This road is dangerous.
+清楚 | clear | adjective | 清楚 | 我 听 不 *清楚* 。 = I can't hear clearly.
+聪明 | clever | adjective | 聪明 | 你 的 孩子 很 *聪明* 。 = Your child is clever.
+认真 | serious, careful | adjective | 认真 | 她 学习 很 *认真* 。 = She studies hard.
+努力 | make an effort; hard-working | adjective | 努力 | 我 会 *努力* 。 = I'll do my best.
+
+@unit 上学
+大学 | university | noun · 所 | 大学 | 我 姐姐 在 *大学* 学习 。 = My sister studies at university.
+中学 | secondary school | noun · 所 | 中学 | 我 弟弟 上 *中学* 。 = My younger brother is at secondary school.
+小学 | primary school | noun · 所 | 小学 | 她 在 *小学* 工作 。 = She works at a primary school.
+教室 | classroom | noun · 个 | 教室 | 学生 在 *教室* 里 。 = The students are in the classroom.
+图书馆 | library | noun · 个 | 图书馆 | 我 去 *图书馆* 看 书 。 = I go to the library to read.
+作业 | homework | noun · 个 | 作业 | 你 做 完 *作业* 了 吗 ？ = Have you finished your homework?
+教 | teach | verb | 教 | 她 *教* 中文 。 = She teaches Chinese. ; 你 可以 *教* 我 吗 ？ = Can you teach me?
+读 | read (aloud); study | verb | 读 | 请 *读* 这 个 句子 。 = Please read this sentence.
+复习 | review, revise | verb | 复习 | 我 在 *复习* 。 = I'm revising.
+笔 | pen | noun · 支 | 笔 | 我 可以 用 你 的 *笔* 吗 ？ = Can I use your pen?
+纸 | paper | noun · 张 | 纸 | 请 给 我 一 张 *纸* 。 = Please give me a sheet of paper.
+本子 | notebook | noun · 个 | 本子 | 我 的 *本子* 在 桌子 上 。 = My notebook is on the table.
+知识 | knowledge | noun · 种 | 知识 | 书 里 有 很 多 *知识* 。 = Books hold a lot of knowledge.
+成绩 | grades, results | noun · 个 | 成绩 | 他 的 *成绩* 很 好 。 = His grades are good.
+答案 | answer (to a question) | noun · 个 | 答案 | 你 知道 *答案* 吗 ？ = Do you know the answer?
+例子 | example | noun · 个 | 例子 | 请 给 我 一 个 *例子* 。 = Please give me an example.
+种 | kind, type | measure | 种 | 这 *种* 水果 很 甜 。 = This kind of fruit is sweet.
+语言 | language | noun · 种 | 语言 | 你 会 说 几 种 *语言* ？ = How many languages do you speak?
+
+@unit 过节
+节日 | festival, holiday | noun · 个 | 节日 | 你 最 喜欢 什么 *节日* ？ = What's your favourite festival?
+春节 | Spring Festival (Chinese New Year) | noun · 个 | 春节 | *春节* 我 回家 。 = I go home for the Spring Festival.
+新年 | New Year | noun · 个 | 新年 | *新年* 快乐 ！ = Happy New Year!
+放假 | have time off | verb | 放假 | 我们 明天 *放假* 。 = We're off from tomorrow.
+晚会 | evening party | noun · 个 | 晚会 | 今天 晚上 有 *晚会* 。 = There's a party tonight.
+参加 | take part in | verb | 参加 | 你 *参加* 晚会 吗 ？ = Are you going to the party?
+请客 | treat (pay for others) | verb | 请客 | 今天 我 *请客* ！ = It's my treat today!
+客人 | guest | noun · 位 | 客人 | 今天 家 里 有 *客人* 。 = We have guests at home today.
+欢迎 | welcome | verb | 欢迎 | *欢迎* ！ = Welcome! ; *欢迎* 你 来 中国 ！ = Welcome to China!
+祝 | wish | verb | 祝 | *祝* 你 生日 快乐 ！ = Happy birthday to you!
+红包 | red envelope (money gift) | noun · 个 | 红包 | 奶奶 给 我 一 个 *红包* 。 = Grandma gave me a red envelope.
+蛋糕 | cake | noun · 个 | 蛋糕 | 生日 *蛋糕* 很 好吃 。 = The birthday cake is delicious.
+啤酒 | beer | noun · 瓶 | 啤酒 | 我 要 一 杯 *啤酒* 。 = I'd like a glass of beer.
+酒 | alcohol, wine | noun · 杯 | 酒 | 我 不 喝 *酒* 。 = I don't drink alcohol.
+干杯 | cheers | verb | 干杯 | *干杯* ！ = Cheers!
+热情 | warm, welcoming | adjective | 热情 | 中国人 很 *热情* 。 = Chinese people are very welcoming.
+客气 | polite; formal | adjective | 客气 | 不 *客气* ！ = You're welcome! ; 别 *客气* 。 = Don't stand on ceremony.
+
+@unit 怎么走？
+开车 | drive (a car) | verb | 开车 | 我 不 会 *开车* 。 = I can't drive.
+辆 | (measure word for vehicles) | measure | 辆 | 一 *辆* 车 。 = A car. ; 这 *辆* 自行车 很 新 。 = This bike is new.
+船 | boat | noun · 条 | 船 | 我们 坐 *船* 去 吧 。 = Let's take the boat.
+路口 | junction | noun · 个 | 路口 | 在 *路口* 往 右 走 。 = Turn right at the junction.
+马路 | street, road | noun · 条 | 马路 | 别 在 *马路* 上 玩 ！ = Don't play in the street!
+堵车 | traffic jam | verb | 堵车 | 今天 很 *堵车* 。 = The traffic is bad today.
+迟到 | be late | verb | 迟到 | 对不起 ， 我 *迟到* 了 。 = Sorry I'm late.
+附近 | nearby | noun | 附近 | *附近* 有 银行 吗 ？ = Is there a bank nearby?
+东边 | east | word | 东边, 东 | 学校 在 *东边* 。 = The school is to the east.
+西边 | west | word | 西边, 西 | 公园 在 *西边* 。 = The park is to the west.
+南边 | south | word | 南边, 南 | 我 家 在 城市 的 *南边* 。 = My home is in the south of the city.
+北边 | north | word | 北边, 北 | *北边* 很 冷 。 = The north is cold.
+中间 | middle, between | word | 中间 | 银行 在 两 个 商店 *中间* 。 = The bank is between two shops.
+对面 | opposite | word | 对面 | 超市 在 学校 *对面* 。 = The supermarket is opposite the school.
+拐 | turn | verb | 拐 | 往 左 *拐* 。 = Turn left.
+米 | metre | measure | 米 | 往 前 走 一 百 *米* 。 = Go straight ahead for 100 metres.
+公里 | kilometre | measure | 公里 | 机场 离 这儿 十 *公里* 。 = The airport is 10 km from here.
+
+@unit 喂？
+喂 | hello? (on the phone) | interjection | 喂 | *喂* ， 你 好 ！ = Hello? (on the phone)
+发 | send | verb | 发 | 我 给 你 *发* 邮件 。 = I'll send you an email.
+短信 | text message | noun · 条 | 短信 | 我 给 你 发 *短信* 。 = I'll text you.
+微信 | WeChat | noun | 微信 | 你 有 *微信* 吗 ？ = Do you have WeChat?
+照相 | take a photo | verb | 照相 | 我们 *照相* 吧 ！ = Let's take a photo!
+信 | letter | noun · 封 | 信 | 我 给 奶奶 写 *信* 。 = I'm writing a letter to grandma.
+消息 | news, message | noun · 个 | 消息 | 我 有 一 个 好 *消息* ！ = I've got good news!
+新闻 | the news | noun · 条 | 新闻 | 爸爸 在 看 *新闻* 。 = Dad is watching the news.
+报纸 | newspaper | noun · 份 | 报纸 | 爷爷 每 天 看 *报纸* 。 = Grandpa reads the newspaper every day.
+声音 | sound, voice | noun · 个 | 声音 | 我 听 不 见 你 的 *声音* 。 = I can't hear your voice.
+大声 | loudly | adverb | 大声 | 请 *大声* 说 。 = Please speak up.
+好听 | nice to listen to | adjective | 好听 | 这 个 音乐 很 *好听* 。 = This music sounds nice.
+好看 | good-looking; good (film, book) | adjective | 好看 | 这 个 电影 很 *好看* 。 = This film is good.
+好喝 | tasty (drinks) | adjective | 好喝 | 这 个 茶 很 *好喝* 。 = This tea is tasty.
+
+@unit 健康
+头发 | hair | noun · 根 | 头发 | 她 的 *头发* 很 长 。 = Her hair is long.
+脸 | face | noun · 张 | 脸 | 你 的 *脸* 很 红 。 = Your face is red.
+嘴 | mouth | noun · 张 | 嘴 | 他 的 *嘴* 很 大 。 = His mouth is big.
+耳朵 | ear | noun · 只 | 耳朵 | 猫 的 *耳朵* 很 小 。 = The cat's ears are small.
+鼻子 | nose | noun · 个 | 鼻子 | 我 的 *鼻子* 不 舒服 。 = My nose is bothering me.
+腿 | leg | noun · 条 | 腿 | 我 的 *腿* 很 累 。 = My legs are tired.
+牙 | tooth | noun · 颗 | 牙 | 我 *牙* 疼 。 = I have a toothache.
+刷牙 | brush your teeth | verb | 刷牙 | 我 每 天 早上 *刷牙* 。 = I brush my teeth every morning.
+洗澡 | shower, bathe | verb | 洗澡 | 我 晚上 *洗澡* 。 = I shower in the evening.
+运动 | sport, exercise | noun · 种 | 运动 | 你 喜欢 什么 *运动* ？ = What sports do you like? ; 我 每 天 *运动* 。 = I exercise every day.
+锻炼 | work out | verb | 锻炼 | 爷爷 每 天 早上 *锻炼* 身体 。 = Grandpa exercises every morning.
+健康 | healthy; health | adjective | 健康 | 祝 你 *健康* ！ = Wishing you good health! ; 吃 水果 很 *健康* 。 = Eating fruit is healthy.
+戴 | wear (glasses, hat) | verb | 戴 | 他 *戴* 帽子 。 = He's wearing a hat.
+眼镜 | glasses | noun · 副 | 眼镜 | 我 的 *眼镜* 在 哪儿 ？ = Where are my glasses?
+
+@unit 在饭馆
+点菜 | order (food) | verb | 点菜 | 我们 *点菜* 吧 。 = Let's order.
+饮料 | drink | noun · 种 | 饮料 | 你 要 什么 *饮料* ？ = What would you like to drink?
+果汁 | juice | noun · 杯 | 果汁 | 我 要 一 杯 *果汁* 。 = I'd like a glass of juice.
+汤 | soup | noun · 碗 | 汤 | 这 个 *汤* 很 好喝 。 = This soup is tasty.
+豆腐 | tofu | noun · 块 | 豆腐 | 我 很 喜欢 吃 *豆腐* 。 = I really like tofu.
+牛肉 | beef | noun · 块 | 牛肉 | 这 个 *牛肉* 很 好吃 。 = This beef is delicious.
+羊肉 | lamb | noun · 块 | 羊肉 | 北京 的 *羊肉* 很 有名 。 = Beijing's lamb is famous.
+包子 | steamed bun | noun · 个 | 包子 | 我 早上 吃 *包子* 。 = I eat steamed buns in the morning.
+糖 | sugar; sweets | noun · 块 | 糖 | 咖啡 里 不 要 *糖* 。 = No sugar in the coffee.
+盐 | salt | noun · 种 | 盐 | 菜 里 *盐* 太 多 了 。 = There's too much salt in the dish.
+酸 | sour | adjective | 酸 | 这 个 苹果 很 *酸* 。 = This apple is sour.
+咸 | salty | adjective | 咸 | 这 个 汤 太 *咸* 了 。 = This soup is too salty.
+香 | fragrant; smells good | adjective | 香 | 真 *香* ！ = It smells so good!
+饱 | full (after eating) | adjective | 饱 | 我 吃 *饱* 了 。 = I'm full.
+买单 | pay the bill | verb | 买单 | 服务员 ， *买单* ！ = Waiter, the bill please!
+打包 | take away (leftovers) | verb | 打包 | 这 个 可以 *打包* 吗 ？ = Can we take this away?
+瓶 | bottle | measure | 瓶 | 一 *瓶* 水 。 = A bottle of water. ; 两 *瓶* 啤酒 。 = Two bottles of beer.
+西瓜 | watermelon | noun · 个 | 西瓜 | 夏天 我 喜欢 吃 *西瓜* 。 = In summer I love eating watermelon.
+香蕉 | banana | noun · 根 | 香蕉 | 我 买 了 一些 *香蕉* 。 = I bought some bananas.
+
+@unit 钱
+卡 | card | noun · 张 | 卡 | 我 可以 用 *卡* 吗 ？ = Can I pay by card?
+现金 | cash | noun · 种 | 现金 | 我 没有 *现金* 。 = I don't have cash.
+元 | yuan (written) | measure | 元 | 一 百 *元* 。 = 100 yuan.
+毛 | ten cents (spoken) | measure | 毛 | 五 块 五 *毛* 。 = Five yuan fifty.
+找钱 | give change | verb | 找钱 | 我 给 你 *找钱* 。 = Here's your change.
+打折 | give a discount | verb | 打折 | 今天 *打折* 吗 ？ = Is there a discount today?
+价格 | price | noun · 个 | 价格 | 这 个 *价格* 不 错 。 = That's a good price.
+存 | save, deposit | verb | 存 | 我 想 *存* 钱 。 = I want to save money.
+换钱 | change money | verb | 换钱 | 我 想 *换钱* 。 = I'd like to change money.
+排队 | queue | verb | 排队 | 请 *排队* 。 = Please queue. ; 人 很 多 ， 我们 *排队* 吧 。 = Lots of people, let's queue.
+收 | receive, accept | verb | 收 | 你们 *收* 卡 吗 ？ = Do you take cards?
+免费 | free (of charge) | adjective | 免费 | 这 个 是 *免费* 的 。 = This is free.
+有钱 | rich | adjective | 有钱 | 他 很 *有钱* 。 = He's very rich.
+穷 | poor | adjective | 穷 | 他 以前 很 *穷* 。 = He used to be poor.
+挣钱 | earn money | verb | 挣钱 | 我 在 *挣钱* 。 = I'm earning money.
+
+@unit 常常
+常常 | often | adverb | 常常, 经常 | 我 *常常* 去 公园 。 = I often go to the park.
+有时候 | sometimes | adverb | 有时候 | 我 *有时候* 喝 咖啡 。 = Sometimes I drink coffee.
+总是 | always | adverb | 总是 | 他 *总是* 迟到 。 = He's always late.
+从来 | ever; never (with 不 or 没) | adverb | 从来 | 我 *从来* 没 去 过 上海 。 = I've never been to Shanghai.
+一会儿 | a little while | noun | 一会儿 | 请 等 *一会儿* 。 = Please wait a little while.
+将来 | the future | noun | 将来 | *将来* 我 想 住 在 中国 。 = In the future I'd like to live in China.
+过去 | the past | noun | 过去 | *过去* 我 很 忙 。 = In the past I was very busy.
+平时 | usually, normally | adverb | 平时 | 我 *平时* 七 点 起床 。 = I usually get up at seven.
+当然 | of course | adverb | 当然 | *当然* ！ = Of course! ; 我 *当然* 记得 你 。 = Of course I remember you.
+其实 | actually | adverb | 其实 | *其实* 我 不 喜欢 咖啡 。 = Actually, I don't like coffee.
+也许 | perhaps | adverb | 也许 | *也许* 他 不 来 了 。 = Perhaps he's not coming.
+特别 | especially | adverb | 特别 | 今天 *特别* 冷 。 = It's especially cold today.
+才 | only then; not until | adverb | 才 | 他 十 点 *才* 起床 。 = He didn't get up until ten.
+互相 | each other | adverb | 互相 | 我们 *互相* 帮助 。 = We help each other.
+
+@unit 家人和朋友
+男朋友 | boyfriend | noun · 个 | 男朋友 | 她 有 *男朋友* 吗 ？ = Does she have a boyfriend?
+女朋友 | girlfriend | noun · 个 | 女朋友 | 这 是 我 的 *女朋友* 。 = This is my girlfriend.
+结婚 | get married | verb | 结婚 | 他们 明年 *结婚* 。 = They're getting married next year.
+父母 | parents | noun | 父母 | 我 的 *父母* 住 在 上海 。 = My parents live in Shanghai.
+亲戚 | relative | noun · 个 | 亲戚 | 春节 我 去 看 *亲戚* 。 = At New Year I visit relatives.
+宝宝 | baby | noun · 个 | 宝宝 | *宝宝* 在 睡觉 。 = The baby is sleeping.
+叔叔 | uncle | noun · 个 | 叔叔 | *叔叔* 好 ！ = Hello, uncle!
+阿姨 | aunt; auntie (polite for women) | noun · 个 | 阿姨 | *阿姨* ， 谢谢 你 ！ = Thank you, auntie!
+关系 | relationship | noun · 种 | 关系 | 我们 的 *关系* 很 好 。 = We get on very well.
+照顾 | look after | verb | 照顾 | 我 *照顾* 奶奶 。 = I look after grandma.
+想念 | miss (someone) | verb | 想念 | 我 很 *想念* 你 。 = I miss you very much.
+约 | arrange (to meet) | verb | 约 | 我 *约* 了 朋友 。 = I've arranged to meet a friend.
+吵架 | quarrel | verb | 吵架 | 他们 又 *吵架* 了 。 = They've argued again.
+分手 | break up | verb | 分手 | 他们 *分手* 了 。 = They've broken up.
+陪 | keep someone company | verb | 陪 | 我 *陪* 你 去 。 = I'll go with you.
+介绍 | introduce | verb | 介绍 | 请 *介绍* 一下 你 自己 。 = Please introduce yourself.
+
+@unit 晴天
+晴天 | sunny day | noun · 个 | 晴天, 晴 | 今天 是 *晴天* 。 = Today is sunny.
+阴天 | overcast day | noun · 个 | 阴天, 阴 | 明天 *阴天* 。 = Tomorrow will be overcast.
+云 | cloud | noun · 朵 | 云 | 天 上 有 很 多 *云* 。 = There are many clouds in the sky.
+暖和 | warm | adjective | 暖和 | 今天 很 *暖和* 。 = It's warm today.
+凉快 | cool (pleasantly) | adjective | 凉快 | 秋天 很 *凉快* 。 = Autumn is pleasantly cool.
+度 | degree | measure | 度 | 今天 三 十 *度* 。 = It's thirty degrees today.
+刮风 | be windy | verb | 刮风 | 外面 在 *刮风* 。 = It's windy outside.
+雨 | rain | noun · 场 | 雨 | *雨* 很 大 。 = The rain is heavy.
+伞 | umbrella | noun · 把 | 伞 | 带 *伞* 吧 ， 可能 下雨 。 = Take an umbrella, it might rain.
+季节 | season | noun · 个 | 季节 | 你 最 喜欢 哪 个 *季节* ？ = Which season do you like best?
+农村 | countryside | noun | 农村 | 爷爷 住 在 *农村* 。 = Grandpa lives in the countryside.
+世界 | world | noun · 个 | 世界 | *世界* 很 大 。 = The world is big.
+环境 | environment | noun · 个 | 环境 | 这儿 的 *环境* 很 好 。 = The environment here is good.
+石头 | stone | noun · 块 | 石头 | 这 块 *石头* 很 重 。 = This stone is heavy.
+岛 | island | noun · 个 | 岛 | 我们 去 *岛* 上 玩 吧 。 = Let's go to the island.
+
+@unit 找工作
+当 | work as, be | verb | 当 | 我 想 *当* 老师 。 = I want to be a teacher.
+律师 | lawyer | noun · 个 | 律师 | 她 是 *律师* 。 = She's a lawyer.
+记者 | journalist | noun · 个 | 记者 | 我 哥哥 是 *记者* 。 = My brother is a journalist.
+护士 | nurse | noun · 个 | 护士 | 她 在 医院 当 *护士* 。 = She works as a nurse at the hospital.
+厨师 | chef | noun · 个 | 厨师 | 这 个 饭馆 的 *厨师* 很 有名 。 = This restaurant's chef is famous.
+老板 | boss | noun · 个 | 老板 | 我 的 *老板* 很 好 。 = My boss is nice.
+工资 | salary | noun · 份 | 工资 | 这 个 工作 *工资* 很 高 。 = This job pays well.
+加班 | work overtime | verb | 加班 | 今天 我 要 *加班* 。 = I have to work late today.
+辛苦 | hard, tiring | adjective | 辛苦 | 你 *辛苦* 了 ！ = Thanks for all your hard work!
+出差 | go on a business trip | verb | 出差 | 爸爸 去 上海 *出差* 了 。 = Dad has gone to Shanghai on business.
+计划 | plan | noun · 个 | 计划 | 你 有 什么 *计划* ？ = What are your plans?
+打算 | plan to | verb | 打算 | 我 *打算* 明年 去 中国 。 = I plan to go to China next year.
+机会 | chance, opportunity | noun · 个 | 机会 | 这 是 一 个 好 *机会* 。 = This is a good opportunity.
+成功 | succeed; success | verb | 成功 | 祝 你 *成功* ！ = I wish you success!
+会议 | meeting | noun · 个 | 会议 | *会议* 几 点 开始 ？ = What time does the meeting start?
+客户 | client | noun · 个 | 客户 | 今天 我 见 *客户* 。 = Today I'm seeing a client.
+放心 | rest assured, not worry | verb | 放心 | 你 *放心* 吧 ！ = Don't worry!
+
+@unit 文化
+书法 | calligraphy | noun · 种 | 书法 | 爷爷 喜欢 *书法* 。 = Grandpa likes calligraphy.
+弹 | play (piano, guitar) | verb | 弹 | 你 会 *弹* ^钢琴{piano} 吗 ？ = Can you play the piano?
+钢琴 | piano | noun · 台 | 钢琴 | 她 每 天 练习 *钢琴* 。 = She practises the piano every day.
+吉他 | guitar | noun · 把 | 吉他 | 我 哥哥 弹 *吉他* 。 = My brother plays the guitar.
+首 | (measure word for songs, poems) | measure | 首 | 这 *首* ^歌{song} 很 好听 。 = This song sounds nice.
+歌 | song | noun · 首 | 歌 | 你 喜欢 什么 *歌* ？ = What songs do you like?
+唱 | sing | verb | 唱 | 请 *唱* 一 首 歌 。 = Please sing a song.
+小说 | novel | noun · 本 | 小说 | 我 在 看 一 本 *小说* 。 = I'm reading a novel.
+游戏 | game | noun · 个 | 游戏 | 孩子 喜欢 玩 *游戏* 。 = Children love playing games.
+节目 | programme, show | noun · 个 | 节目 | 这 个 电视 *节目* 很 有意思 。 = This TV show is interesting.
+博物馆 | museum | noun · 个 | 博物馆 | 我们 去 *博物馆* 吧 。 = Let's go to the museum.
+文化 | culture | noun · 种 | 文化 | 我 喜欢 中国 *文化* 。 = I like Chinese culture.
+历史 | history | noun · 种 | 历史 | 北京 的 *历史* 很 长 。 = Beijing has a long history.
+艺术 | art | noun · 种 | 艺术 | 她 学习 *艺术* 。 = She studies art.
+感兴趣 | be interested | verb | 感兴趣 | 我 对 中文 很 *感兴趣* 。 = I'm very interested in Chinese.
+
+@unit 网上
+网上 | online | noun | 网上, 网 | 我 在 *网上* 买 东西 。 = I buy things online.
+密码 | password | noun · 个 | 密码 | 我 忘 了 *密码* 。 = I forgot the password.
+下载 | download | verb | 下载 | 我 *下载* 了 一 个 电影 。 = I downloaded a film.
+软件 | software, app | noun · 个 | 软件 | 这 个 *软件* 很 方便 。 = This app is convenient.
+有用 | useful | adjective | 有用 | 这 本 书 很 *有用* 。 = This book is useful.
+视频 | video | noun · 个 | 视频 | 我 在 看 *视频* 。 = I'm watching a video.
+充电 | charge (a battery) | verb | 充电 | 我 的 手机 要 *充电* 。 = My phone needs charging.
+打开 | open; turn on | verb | 打开 | 请 *打开* 窗户 。 = Please open the window.
+修 | repair | verb | 修 | 我 去 *修* 手机 。 = I'm getting my phone fixed.
+机器 | machine | noun · 台 | 机器 | 这 个 *机器* 坏 了 。 = This machine is broken.
+科学 | science | noun · 种 | 科学 | 我 喜欢 *科学* 。 = I like science.
+技术 | technology; skill | noun · 种 | 技术 | 他 的 *技术* 很 好 。 = He's very skilled.
+信息 | information | noun · 条 | 信息 | 网上 有 很 多 *信息* 。 = There's a lot of information online.
+网站 | website | noun · 个 | 网站 | 这 个 *网站* 很 有用 。 = This website is useful.
+
+@unit 好主意！
+办法 | way (to do it) | noun · 个 | 办法 | 我 有 一 个 *办法* 。 = I know a way. ; 没 *办法* 。 = There's nothing we can do.
+原因 | reason | noun · 个 | 原因 | 你 知道 *原因* 吗 ？ = Do you know the reason?
+结果 | result; in the end | noun · 个 | 结果 | *结果* 怎么样 ？ = How did it turn out?
+情况 | situation | noun · 个 | 情况 | 现在 *情况* 怎么样 ？ = What's the situation now?
+方法 | method | noun · 个 | 方法 | 这 个 *方法* 很 好 。 = This method is good.
+习惯 | habit; be used to | noun · 个 | 习惯 | 我 *习惯* 了 。 = I'm used to it. ; 这 是 一 个 好 *习惯* 。 = It's a good habit.
+看法 | view, opinion | noun · 个 | 看法 | 你 的 *看法* 是 什么 ？ = What's your view?
+意见 | opinion, suggestion | noun · 个 | 意见 | 你 有 什么 *意见* ？ = Any suggestions?
+主意 | idea | noun · 个 | 主意 | 好 *主意* ！ = Good idea!
+感觉 | feeling; feel | noun · 种 | 感觉 | 我 *感觉* 很 好 。 = I feel great.
+梦 | dream | noun · 个 | 梦 | 我 昨天 晚上 做 了 一 个 *梦* 。 = Last night I had a dream.
+理想 | ideal, life goal | noun · 个 | 理想 | 你 的 *理想* 是 什么 ？ = What's your dream in life?
+内容 | content | noun · 个 | 内容 | 这 本 书 的 *内容* 很 有意思 。 = The content of this book is interesting.
+部分 | part | noun · 个 | 部分 | 我 懂 了 一 *部分* 。 = I understood part of it.
+样子 | look, appearance | noun · 个 | 样子 | 他 的 *样子* 很 累 。 = He looks very tired.
+秘密 | secret | noun · 个 | 秘密 | 这 是 一 个 *秘密* 。 = It's a secret.
+区别 | difference | noun · 个 | 区别 | 这 两 个 字 有 什么 *区别* ？ = What's the difference between these two characters?
+
+@unit 小心！
+注意 | pay attention | verb | 注意 | 请 *注意* ！ = Attention, please!
+小心 | be careful | verb | 小心 | *小心* ！ = Careful! ; 开车 *小心* 。 = Drive carefully.
+安全 | safe; safety | adjective | 安全 | 这儿 很 *安全* 。 = It's safe here.
+检查 | check | verb | 检查 | 请 *检查* 一下 。 = Please check it.
+解决 | solve | verb | 解决 | 问题 *解决* 了 。 = The problem is solved.
+完成 | complete | verb | 完成 | 我 *完成* 了 作业 。 = I've completed my homework.
+选择 | choose; choice | verb | 选择 | 你 *选择* 哪 个 ？ = Which one do you choose?
+比较 | compare; fairly | verb | 比较 | 今天 *比较* 冷 。 = It's fairly cold today.
+提高 | improve, raise | verb | 提高 | 我 的 中文 *提高* 了 。 = My Chinese has improved.
+改变 | change | verb | 改变 | 他 *改变* 了 很 多 。 = He has changed a lot.
+解释 | explain | verb | 解释 | 请 你 *解释* 一下 。 = Please explain.
+讨论 | discuss | verb | 讨论 | 我们 *讨论* 一下 吧 。 = Let's discuss it.
+关心 | care about | verb | 关心 | 谢谢 你 的 *关心* 。 = Thank you for your concern.
+害怕 | be scared | verb | 害怕 | 别 *害怕* 。 = Don't be scared.
+放松 | relax | verb | 放松 | 你 *放松* 一下 吧 。 = Relax a bit.
+满意 | satisfied | adjective | 满意 | 你 *满意* 吗 ？ = Are you satisfied?
+失望 | disappointed | adjective | 失望 | 我 很 *失望* 。 = I'm very disappointed.
+激动 | excited | adjective | 激动 | 她 太 *激动* 了 。 = She's too excited.
+后悔 | regret | verb | 后悔 | 我 不 *后悔* 。 = I have no regrets.
+
+@unit 生活
+生活 | life; live | noun · 种 | 生活 | 北京 的 *生活* 怎么样 ？ = What's life like in Beijing?
+社会 | society | noun · 个 | 社会 | 这 是 一 个 *社会* 问题 。 = This is a social problem.
+人们 | people | noun | 人们 | *人们* 都 很 忙 。 = People are all very busy.
+年纪 | age | noun · 个 | 年纪 | 爷爷 *年纪* 大 了 。 = Grandpa is getting old.
+地址 | address | noun · 个 | 地址 | 你 的 *地址* 是 什么 ？ = What's your address?
+中心 | centre | noun · 个 | 中心 | 我 住 在 城市 *中心* 。 = I live in the city centre.
+广场 | square (plaza) | noun · 个 | 广场 | 晚上 很 多 人 在 *广场* 跳舞 。 = In the evening lots of people dance in the square.
+街 | street | noun · 条 | 街 | 这 条 *街* 很 热闹 。 = This street is lively.
+停车场 | car park | noun · 个 | 停车场 | *停车场* 在 哪儿 ？ = Where's the car park?
+洗衣机 | washing machine | noun · 台 | 洗衣机 | *洗衣机* 坏 了 。 = The washing machine is broken.
+台 | (measure word for machines) | measure | 台 | 一 *台* 电脑 。 = A computer.
+座 | (measure word for mountains, buildings, bridges) | measure | 座 | 那 *座* 山 很 高 。 = That mountain is high.
+桥 | bridge | noun · 座 | 桥 | 这 座 *桥* 很 有名 。 = This bridge is famous.
+周围 | surroundings, around | noun | 周围 | 我 家 *周围* 有 很 多 商店 。 = There are many shops around my home.
+份 | (measure word for portions, newspapers, jobs) | measure | 份 | 一 *份* 报纸 。 = A newspaper. ; 我 找 到 了 一 *份* 工作 。 = I found a job.
+厉害 | impressive; severe | adjective | 厉害 | 你 真 *厉害* ！ = You're amazing!
+帅 | handsome | adjective | 帅 | 他 很 *帅* 。 = He's handsome.
+美 | beautiful | adjective | 美 | 这儿 真 *美* ！ = It's so beautiful here!
+深 | deep; dark (colour) | adjective | 深 | 这 条 河 很 *深* 。 = This river is deep.
+圆 | round | adjective | 圆 | 今天 的 月亮 很 *圆* 。 = The moon is full tonight.
+
+@unit 越来越好
+而且 | and also, moreover | conjunction | 而且 | 这 个 饭馆 很 便宜 ， *而且* 很 好吃 。 = This restaurant is cheap and the food is good too.
+不但 | not only | conjunction | 不但 | 他 *不但* 会 说 中文 ， 而且 会 写 汉字 。 = He can not only speak Chinese but also write characters.
+只要 | as long as | conjunction | 只要 | *只要* 你 努力 ， 就 能 学 好 。 = As long as you work hard, you can learn it well.
+除了 | apart from | preposition | 除了 | *除了* 茶 ， 我 也 喜欢 咖啡 。 = Apart from tea, I also like coffee.
+关于 | about | preposition | 关于 | 这 是 一 本 *关于* 中国 的 书 。 = This is a book about China.
+为了 | in order to | preposition | 为了 | *为了* 学 中文 ， 他 去 了 北京 。 = He went to Beijing in order to learn Chinese.
+越来越 | more and more | adverb | 越来越 | 天气 *越来越* 冷 了 。 = The weather is getting colder and colder.
+一边 | while (doing two things) | adverb | 一边 | 他 *一边* 吃饭 ， 一边 看 电视 。 = He watches TV while he eats.
+要是 | if | conjunction | 要是 | *要是* 你 不 来 ， 我 就 走 了 。 = If you don't come, I'll leave.
+不过 | but, however | conjunction | 不过 | 我 想 去 ， *不过* 太 远 了 。 = I'd like to go, but it's too far.
+另外 | in addition | conjunction | 另外 | *另外* ， 我 还 要 一 杯 茶 。 = Also, I'd like a cup of tea.
+其他 | other | pronoun | 其他 | 你 还 有 *其他* 问题 吗 ？ = Do you have any other questions?
+每个人 | everyone | pronoun | 每个人 | *每个人* 都 有 梦 。 = Everyone has a dream.
+任何 | any | pronoun | 任何 | 我 没有 *任何* 问题 。 = I don't have any problems.
+所有 | all | pronoun | 所有 | *所有* 的 人 都 来 了 。 = Everyone came.
+差 | poor (quality); lacking | adjective | 差 | 我 的 中文 很 *差* 。 = My Chinese is poor.
+
+@unit 一路平安
+一路平安 | have a safe trip | phrase | 一路平安 | 祝 你 *一路平安* ！ = Have a safe trip!
+起飞 | take off | verb | 起飞 | 飞机 十 点 *起飞* 。 = The plane takes off at ten.
+到达 | arrive | verb | 到达 | 我们 晚上 *到达* 北京 。 = We arrive in Beijing in the evening.
+订 | book, reserve | verb | 订 | 我 *订* 了 酒店 。 = I've booked a hotel.
+房卡 | room key card | noun · 张 | 房卡 | 这 是 你 的 *房卡* 。 = Here's your key card.
+景色 | scenery | noun · 种 | 景色 | 这儿 的 *景色* 很 美 。 = The scenery here is beautiful.
+拍 | take (a photo) | verb | 拍 | 我 可以 *拍* 照片 吗 ？ = May I take a photo?
+导游 | tour guide | noun · 个 | 导游 | 我们 的 *导游* 很 热情 。 = Our tour guide is very friendly.
+迷路 | get lost | verb | 迷路 | 我 *迷路* 了 。 = I'm lost.
+签证 | visa | noun · 个 | 签证 | 我 需要 *签证* 吗 ？ = Do I need a visa?
+长城 | the Great Wall | noun | 长城 | 我 想 去 *长城* 。 = I want to go to the Great Wall.
+故宫 | the Forbidden City | noun | 故宫 | *故宫* 在 北京 。 = The Forbidden City is in Beijing.
+风景 | landscape | noun · 种 | 风景 | 我 喜欢 农村 的 *风景* 。 = I love the countryside scenery.
+纪念品 | souvenir | noun · 个 | 纪念品 | 我 买 了 一些 *纪念品* 。 = I bought some souvenirs.
+
+@unit 听懂了吗？
+听懂 | understand (what you hear) | verb | 听懂 | 你 *听懂* 了 吗 ？ = Did you understand?
+看懂 | understand (what you read) | verb | 看懂 | 我 *看懂* 了 这 个 句子 。 = I understood this sentence.
+找到 | find | verb | 找到 | 我 *找到* 钥匙 了 ！ = I found the keys!
+看到 | see | verb | 看到 | 我 *看到* 他 了 。 = I saw him.
+听到 | hear | verb | 听到 | 你 *听到* 了 吗 ？ = Did you hear that?
+学会 | learn (until you can) | verb | 学会 | 我 *学会* 了 游泳 。 = I've learnt to swim.
+做好 | get ready, finish properly | verb | 做好 | 菜 *做好* 了 。 = The food is ready.
+买到 | manage to buy | verb | 买到 | 我 没 *买到* 票 。 = I couldn't get a ticket.
+回来 | come back | verb | 回来 | 你 什么 时候 *回来* ？ = When are you coming back?
+回去 | go back | verb | 回去 | 我 明天 *回去* 。 = I'm going back tomorrow.
+上来 | come up | verb | 上来 | 请 *上来* ！ = Come on up!
+下来 | come down | verb | 下来 | 快 *下来* ！ = Come down, quick!
+过来 | come over | verb | 过来 | 你 *过来* 一下 。 = Come over here a moment.
+得到 | get, obtain | verb | 得到 | 他 *得到* 了 一 个 好 工作 。 = He got a good job.
+记住 | memorise | verb | 记住 | 请 *记住* 这 个 词 。 = Please remember this word.
+睡着 | fall asleep | verb | 睡着 | 孩子 *睡着* 了 。 = The child has fallen asleep.
+来不及 | not have enough time | verb | 来不及 | 快 走 ， *来不及* 了 ！ = Hurry, we're running out of time!
+看不见 | can't see | verb | 看不见 | 我 *看不见* 。 = I can't see.
+听不懂 | can't understand (by ear) | verb | 听不懂 | 对不起 ， 我 *听不懂* 。 = Sorry, I don't understand.
+
+@unit 开心
+包 | bag | noun · 个 | 包 | 我 的 *包* 在 哪儿 ？ = Where's my bag?
+水平 | level | noun · 个 | 水平 | 你 的 中文 *水平* 很 高 。 = Your Chinese is at a high level.
+年级 | year (at school) | noun · 个 | 年级 | 你 上 几 *年级* ？ = What year are you in?
+句 | (measure word for sentences) | measure | 句 | 我 只 会 说 几 *句* 中文 。 = I can only say a few sentences in Chinese.
+心 | heart | noun · 颗 | 心 | 她 的 *心* 很 好 。 = She has a kind heart.
+伤心 | sad, heartbroken | adjective | 伤心 | 别 *伤心* 。 = Don't be sad.
+难过 | sad, upset | adjective | 难过 | 我 很 *难过* 。 = I'm very sad.
+无聊 | bored; boring | adjective | 无聊 | 我 好 *无聊* 。 = I'm so bored.
+懒 | lazy | adjective | 懒 | 我 的 猫 很 *懒* 。 = My cat is lazy.
+害羞 | shy | adjective | 害羞 | 她 有点儿 *害羞* 。 = She's a bit shy.
+友好 | friendly | adjective | 友好 | 这儿 的 人 很 *友好* 。 = People here are friendly.
+性格 | personality | noun · 种 | 性格 | 他 的 *性格* 很 好 。 = He has a nice personality.
+爱好 | hobby | noun · 个 | 爱好 | 你 有 什么 *爱好* ？ = What are your hobbies?
+态度 | attitude | noun · 种 | 态度 | 他 的 *态度* 很 好 。 = He has a good attitude.
+笑话 | joke | noun · 个 | 笑话 | 他 讲 了 一 个 *笑话* 。 = He told a joke.
+礼貌 | manners; polite | noun · 种 | 礼貌 | 这 个 孩子 很 有 *礼貌* 。 = This child is very polite.
+
+@unit 做菜
+锅 | pot, wok | noun · 口 | 锅 | 菜 在 *锅* 里 。 = The food is in the wok.
+盘子 | plate | noun · 个 | 盘子 | 请 给 我 一 个 *盘子* 。 = Please give me a plate.
+刀 | knife | noun · 把 | 刀 | 小心 ， *刀* 很 快 。 = Careful, the knife is sharp.
+勺子 | spoon | noun · 个 | 勺子 | 我 要 一 个 *勺子* 。 = I need a spoon.
+油 | oil | noun · 种 | 油 | 菜 里 *油* 太 多 了 。 = There's too much oil in the dish.
+炒 | stir-fry | verb | 炒 | 妈妈 在 *炒* 菜 。 = Mum is stir-frying vegetables.
+烤 | roast, bake | verb | 烤 | 我 会 *烤* 面包 。 = I can bake bread.
+煮 | boil | verb | 煮 | 我 在 *煮* 面条 。 = I'm boiling noodles.
+切 | cut | verb | 切 | 请 *切* 一下 肉 。 = Please cut the meat.
+尝 | taste | verb | 尝 | 你 *尝* 一下 ！ = Have a taste!
+味道 | taste, flavour | noun · 种 | 味道 | 这 个 菜 的 *味道* 很 好 。 = This dish tastes good.
+新鲜 | fresh | adjective | 新鲜 | 这 些 水果 很 *新鲜* 。 = This fruit is fresh.
+葡萄 | grape | noun · 串 | 葡萄 | 我 喜欢 吃 *葡萄* 。 = I like grapes.
+橙子 | orange | noun · 个 | 橙子 | 我 买 了 三 个 *橙子* 。 = I bought three oranges.
+土豆 | potato | noun · 个 | 土豆 | 我 喜欢 吃 *土豆* 。 = I like potatoes.
+冰 | ice | noun · 块 | 冰 | 我 的 水 里 不 要 *冰* 。 = No ice in my water.

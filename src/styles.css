@@ -194,7 +194,7 @@ a { color: var(--falu); text-underline-offset: 3px; }
 /* Russian letters: memory hooks and fading Latin help */
 .abc-hook { margin: 10px auto 0; max-width: 34ch; font-size: 18px; line-height: 1.45; color: var(--ink-2); }
 .abc-latin { margin-top: 6px; font-size: 20px; color: var(--muted); letter-spacing: .04em; }
-.latin-hint { display: block; color: var(--muted); font-style: italic; letter-spacing: .01em; line-height: 1.35; }
+.latin-hint { display: block; color: var(--muted); font-style: italic; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .01em; line-height: 1.35; }
 .gloss-latin { display: block; font-size: 13px; opacity: .75; margin: 1px 0 3px; }
 .cyr-key { position: relative; }
 .cyr-hint { position: absolute; bottom: 2px; left: 0; right: 0; font-size: 10px; line-height: 1; color: var(--muted); font-family: var(--sans, system-ui); }
@@ -241,3 +241,10 @@ a { color: var(--falu); text-underline-offset: 3px; }
 .w-tap { padding: 5px 0; margin: -5px 0; }
 /* Path on phone */
 @media (max-width: 700px) { .step-bar { display: none; } .step-head { gap: 12px; } }
+
+/* Chinese: system Chinese fonts, pinyin above characters */
+:lang(zh), .sv:lang(zh) { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", var(--sans, system-ui), sans-serif; letter-spacing: 0; }
+ruby { ruby-position: over; ruby-align: center; white-space: nowrap; }
+rt { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; font-size: 0.42em; font-weight: 500; color: var(--muted); letter-spacing: 0; line-height: 1.1; padding: 0 0.18em; }
+.tile rt { font-size: 0.55em; }
+p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }

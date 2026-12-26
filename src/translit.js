@@ -21,5 +21,9 @@ export function needsHint(text) {
   for (const ch of text.toLowerCase()) if (ch in T && !learned.has(ch)) return true;
   return false;
 }
-export const hint = (text) => (needsHint(text) ? latin(text) : '');
+// Chinese: pinyin for a word, while the setting is on
+let py = null;
+export const setPinyin = (m) => { py = m; };
+export const pyOf = (t) => (py && t && py[t]) || '';
+export const hint = (text) => (py ? pyOf(text) : needsHint(text) ? latin(text) : '');
 export const letterHint = (ch) => (learned && ch in T && !learned.has(ch) ? T[ch] || '·' : '');

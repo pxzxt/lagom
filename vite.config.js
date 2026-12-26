@@ -13,7 +13,7 @@ export default defineConfig({
       manifest: {
         name: 'Lagom — learn languages',
         short_name: 'Lagom',
-        description: 'Learn to read and write Swedish, Russian, French, Italian or Spanish, offline.',
+        description: 'Learn to read and write Swedish, Russian, French, Italian, Spanish or Chinese, offline.',
         start_url: './',
         scope: './',
         display: 'standalone',
