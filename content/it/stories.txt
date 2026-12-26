@@ -153,7 +153,7 @@ La mattina mette un bel vestito. È un po' nervosa. = In the morning she puts on
 – E qual è il suo scopo? – Imparare e crescere. = "And what's your aim?" "To learn and grow."
 Due giorni dopo la direttrice telefona: – Comincia lunedì! = Two days later the manager phones: "You start on Monday!"
 
-@story long-it1 | Una nuova vita a Milano | 75 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
+@story long-it1 | Una nuova vita a Milano | 105 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
 Giulia ha trenta anni. Abitava in un piccolo paese in campagna. = Giulia is thirty. She used to live in a small village in the countryside.
 In primavera ha trovato un nuovo lavoro a Milano, ed è partita ad agosto. = In spring she found a new job in Milan, and she left in August.
 Il suo appartamento è piccolo ma luminoso, ed è vicino al centro. = Her flat is small but bright, and it's near the centre.
@@ -165,7 +165,7 @@ Sofia le ha mostrato la città: i bar, i parchi e un piccolo ristorante vicino a
 Adesso Giulia ha molti amici, e la sua nuova vita le piace. = Now Giulia has many friends, and she likes her new life.
 – Mi manca la mia famiglia, dice, ma adesso casa mia è qui. = "I miss my family," she says, "but now my home is here."
 
-@story long-it2 | Un giorno d'inverno | 75 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
+@story long-it2 | Un giorno d'inverno | 105 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
 È gennaio. Sono le sette, e fuori è ancora buio. = It's January. It's seven o'clock, and outside it's still dark.
 Paolo si sveglia e guarda dalla finestra. Tutto è bianco. Ha nevicato tutta la notte. = Paolo wakes up and looks out of the window. Everything is white. It snowed all night.
 Beve un caffè, mangia un po' di pane e mette il cappotto. = He drinks a coffee, eats some bread and puts on his coat.
@@ -177,7 +177,7 @@ Sull'autobus una signora anziana è seduta accanto a lui. Sorride e dice: – Ch
 Paolo guarda dalla finestra. Il sole ^sorge{rises}, e la neve ^brilla{shines} su tutta la città. = Paolo looks out of the window. The sun is rising, and the snow shines over the whole city.
 – Sì, dice. È vero, è bello. = "Yes," he says. "It's true, it's beautiful."
 
-@story long-it3 | L'estate dai nonni | 75 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
+@story long-it3 | L'estate dai nonni | 105 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
 Ogni estate la famiglia va dai nonni, in campagna. = Every summer the family goes to the grandparents' house in the countryside.
 La casa è vicino a un lago, lontano dalla città. È tranquillo, e l'aria è fresca. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
 La mattina i bambini aiutano la nonna in giardino. = In the morning the children help their grandmother in the garden.
@@ -188,7 +188,7 @@ D'estate fa buio molto tardi. Alle dieci di sera il cielo è ancora blu. = In su
 I bambini non vogliono dormire. Guardano le stelle con il nonno. = The children don't want to sleep. They look at the stars with their grandfather.
 – È il momento più bello dell'anno! dice Giulia. = "It's the best time of the year!" says Giulia.
 
-@story long-it4 | Una telefonata importante | 75 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
+@story long-it4 | Una telefonata importante | 105 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
 Marco lavora nello stesso ufficio da cinque anni. = Marco has worked in the same office for five years.
 Gli piace il suo lavoro, ma è spesso stanco. = He likes his job, but he's often tired.
 Venerdì è il compleanno di sua figlia, e vuole restare a casa con lei. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
@@ -199,3 +199,46 @@ Mercoledì telefona al suo capo. = On Wednesday he phones his boss.
 Il capo non dice niente per un momento. Marco è nervoso. = The boss says nothing for a moment. Marco is nervous.
 – D'accordo, dice alla fine. La famiglia è importante. Tanti auguri a lei! = "All right," he says at last. "Family is important. Best wishes to her!"
 Marco è molto contento. Venerdì fa una torta con sua figlia. = Marco is very happy. On Friday he makes a cake with his daughter.
+
+@story b1-jobb | Un nuovo lavoro | 97 | Why does Sofia get the job? | She has experience and stays calm | She knows the boss | She was the only candidate
+Sofia è disoccupata da quattro mesi. Ogni mattina legge gli ^annunci{ads} su internet e manda la sua candidatura. È difficile, ma non vuole smettere. = Sofia has been unemployed for four months. Every morning she reads the ads online and sends her application. It's hard, but she doesn't want to stop.
+Un giorno ^squilla{rings} il telefono. È un'azienda di Milano. Vogliono ^vederla{to see her} per un colloquio venerdì. Sofia è contenta e un po' nervosa. = One day the phone rings. It's a company in Milan. They want to see her for an interview on Friday. Sofia is happy and a bit nervous.
+Il giovedì si prepara. Legge tutto sull'azienda e prova le risposte. Il suo ragazzo le fa delle domande e lei risponde nel modo più chiaro possibile. = On Thursday she prepares. She reads everything about the company and practises her answers. Her boyfriend asks her questions and she answers as clearly as possible.
+Al colloquio la direttrice è gentile. Le chiede della sua esperienza e di come gestisce lo ^stress{stress}. Sofia parla del suo vecchio lavoro e di un progetto difficile. = At the interview the manager is kind. She asks about her experience and how she handles stress. Sofia talks about her old job and a difficult project.
+– Lei sembra calma e responsabile, dice la direttrice. È proprio quello che cerchiamo. = "You seem calm and responsible," says the manager. "That's exactly what we're looking for."
+Lunedì Sofia riceve un'^e-mail{email}. Le offrono il lavoro, a tempo pieno! Firma il contratto la stessa settimana. Finalmente! = On Monday Sofia receives an email. They're offering her the job, full-time! She signs the contract the same week. At last!
+
+@story b1-storm | La tempesta | 98 | What happens at the end? | The power comes back | They go to a hotel | The house is damaged
+Ieri sera è arrivata una forte tempesta. Il vento era fortissimo e ha piovuto tutta la notte. Improvvisamente è andata via la corrente. = Last night a strong storm arrived. The wind was very strong and it rained all night. Suddenly the power went off.
+La casa era completamente buia. I bambini avevano paura, ma il papà ha trovato delle ^candele{candles}. Ci siamo seduti in cucina e abbiamo ascoltato la radio. = The house was completely dark. The children were scared, but Dad found some candles. We sat in the kitchen and listened to the radio.
+Secondo le notizie, molti alberi erano caduti sulle strade e i treni erano cancellati. = According to the news, many trees had fallen on the roads and the trains were cancelled.
+Non potevamo cucinare, così abbiamo mangiato pane e formaggio. Poi abbiamo giocato a carte. In realtà era abbastanza bello. = We couldn't cook, so we ate bread and cheese. Then we played cards. Actually it was quite nice.
+La mattina la tempesta era finita. Alle sette è tornata la corrente e tutti hanno ^applaudito{clapped}. = In the morning the storm was over. At seven the power came back and everyone clapped.
+
+@story b1-tjuv | La bici scomparsa | 97 | Where is the bike in the end? | Behind the school | At the police station | In a shop
+Lunedì mattina, quando Luca voleva andare a scuola in bici, la bici non c'era più. Ha cercato ovunque, ma niente. Qualcuno l'aveva rubata. = On Monday morning, when Luca wanted to cycle to school, the bike wasn't there anymore. He looked everywhere, but nothing. Someone had stolen it.
+Sua madre ha detto: – Dobbiamo denunciare il furto alla polizia. Così sono andati alla stazione di polizia e hanno spiegato cosa era successo. = His mother said: "We have to report the theft to the police." So they went to the police station and explained what had happened.
+La poliziotta era gentile ma ^onesta{honest}: – Purtroppo è ^raro{rare} ^ritrovare{to find again} le bici rubate. = The policewoman was kind but honest: "Unfortunately it's rare to find stolen bikes."
+Luca è stato triste tutta la settimana. Doveva andare a scuola a piedi e ci metteva il ^doppio{double} del tempo. = Luca was sad all week. He had to walk to school and it took him twice as long.
+Ma venerdì è successo qualcosa. Una vicina ha telefonato: – Credo di aver visto la tua bici dietro la scuola! Luca è corso lì, ed ^eccola{there it was}, un po' sporca ma intera. = But on Friday something happened. A neighbour called: "I think I've seen your bike behind the school!" Luca ran there, and there it was, a bit dirty but in one piece.
+
+@story b1-miljo | Meno plastica | 84 | What does the family stop buying? | Water in plastic bottles | Meat | Newspapers
+La famiglia Rossi ha deciso di vivere in modo più ^ecologico{ecological}. Tutto è cominciato quando la figlia Giulia è tornata da scuola e ha parlato del clima. = The Rossi family has decided to live in a more ecological way. It all started when their daughter Giulia came home from school and talked about the climate.
+– Usiamo troppa plastica, ha detto. Fa male al mare e agli animali. = "We use too much plastic," she said. "It harms the sea and the animals."
+I genitori erano d'accordo. Adesso riciclano tutto: carta, vetro e metallo. Non comprano più acqua in bottiglie di plastica e bevono l'acqua del ^rubinetto{tap}. = Her parents agreed. Now they recycle everything: paper, glass and metal. They no longer buy water in plastic bottles and drink tap water.
+Il papà va al lavoro in bici invece di prendere la macchina. – Fa bene all'ambiente e alla salute, dice. = Dad cycles to work instead of taking the car. "It's good for the environment and for my health," he says.
+Non è sempre facile cambiare le proprie ^abitudini{habits}. Ma Giulia è ^orgogliosa{proud}: – Se tutti contribuiscono un po', possiamo cambiare molto. = It isn't always easy to change your habits. But Giulia is proud: "If everyone contributes a little, we can change a lot."
+
+@story b1-resa | Volo cancellato! | 98 | How do they finally get to Paris? | By train the next day | By car | By bus
+Marco e Anna dovevano partire per Parigi in vacanza. Sono arrivati presto all'aeroporto e hanno fatto il ^check-in{check-in}. = Marco and Anna were supposed to leave for Paris on holiday. They arrived early at the airport and checked in.
+Ma sullo schermo c'era scritto: "Cancellato". Un problema con l'aereo, ha detto il personale. Cento ^passeggeri{passengers} sono rimasti senza ^volo{flight}. = But on the screen it said: "Cancelled". A problem with the plane, said the staff. A hundred passengers were left without a flight.
+C'era una lunga ^fila{queue}. Alcune persone si ^lamentavano{complained} ad alta voce. Marco era arrabbiato, ma Anna era calma: – Non serve a niente ^arrabbiarsi{getting angry}. = There was a long queue. Some people were complaining loudly. Marco was angry, but Anna was calm: "There's no point getting angry."
+Alla fine hanno ricevuto un'offerta: un albergo per la notte e un treno per Parigi la mattina dopo. Hanno accettato. = In the end they got an offer: a hotel for the night and a train to Paris the next morning. They accepted.
+Il viaggio in treno è stato lungo, ma la vista era fantastica. Quando sono finalmente arrivati, Marco ha detto: – Questo è stato quasi meglio dell'aereo! = The train journey was long, but the view was fantastic. When they finally arrived, Marco said: "This was almost better than the plane!"
+
+@story b1-hus | La vecchia casa | 101 | What do they find in the wall? | Old letters | Money | A cat
+Paolo e sua moglie hanno comprato una vecchia casa in campagna. Era economica, ma c'era molto da fare. Il ^tetto{roof} era rotto e le ^pareti{walls} erano brutte. = Paolo and his wife bought an old house in the countryside. It was cheap, but there was a lot to do. The roof was broken and the walls were ugly.
+Hanno lavorato tutta l'estate. Hanno dipinto le ^pareti{walls}, cambiato le finestre e messo un ^pavimento{floor} nuovo. I vicini venivano spesso ad aiutare. = They worked all summer. They painted the walls, changed the windows and put in a new floor. The neighbours often came to help.
+Un giorno, mentre Paolo ^toglieva{was removing} un vecchio muro, ha scoperto qualcosa: una scatola con delle vecchie lettere. Erano state scritte quasi cento anni fa. = One day, while Paolo was removing an old wall, he discovered something: a box of old letters. They had been written almost a hundred years ago.
+Le lettere erano di un giovane che era partito per l'America. Scriveva della sua nuova vita e di quanto gli mancava la famiglia. = The letters were from a young man who had left for America. He wrote about his new life and how much he missed his family.
+Paolo e sua moglie hanno letto le lettere tutta la sera. – Questa casa ha una storia, ha detto lei. Adesso tocca a noi ^creare{to create} nuovi ricordi. = Paolo and his wife read the letters all evening. "This house has a history," she said. "Now it's our turn to create new memories."

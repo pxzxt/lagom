@@ -16,7 +16,7 @@ const NAMES_BY = {
   sv: ['anna', 'erik', 'sara', 'lars', 'maja', 'johan', 'stockholm', 'sverige', 'göteborg', 'lina', 'oskar', 'malmö', 'uppsala', 'norge', 'leo', 'ella', 'jonas', 'saras', 'rom', 'amerika', 'nyström', 'tom', 'england', 'elins', 'elin', 'ahmed', 'maria', 'oskars', 'toms', 'linas', 'sveriges', 'afrika', 'europa', 'emma', 'johan', 'karin', 'alva'],
   ru: ['анна', 'анны', 'анне', 'анну', 'анной', 'иван', 'ивана', 'ивану', 'иваном', 'иване', 'маша', 'маши', 'маше', 'машу', 'машей', 'саша', 'саши', 'саше', 'сашу', 'сашей', 'олег', 'олега', 'олегу', 'олегом', 'олеге', 'катя', 'кати', 'кате', 'катю', 'катей', 'москва', 'москвы', 'москве', 'москву', 'москвой', 'петербург', 'петербурга', 'петербурге', 'петербургу', 'россия', 'россии', 'россию'],
   fr: ['anna', 'paul', 'marie', 'léa', 'thomas', 'julie', 'paris', 'lyon', 'france', 'marseille'],
-  it: ['anna', 'marco', 'giulia', 'luca', 'sofia', 'paolo', 'roma', 'milano', 'italia', 'napoli', 'firenze'],
+  it: ['anna', 'marco', 'giulia', 'luca', 'sofia', 'paolo', 'roma', 'milano', 'italia', 'napoli', 'firenze', 'parigi', 'america', 'rossi'],
   zh: ['安娜', '王明', '李华', '小明', '大卫', '北京', '上海', '中国', '王', '李'],
   es: ['anna', 'carlos', 'lucía', 'pablo', 'elena', 'javier', 'madrid', 'españa', 'barcelona', 'sevilla', 'méxico'],
 };
