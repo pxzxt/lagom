@@ -72,7 +72,7 @@ export const LANGS = {
 
 const KEY = 'lagom-lang';
 export function savedLang() {
-  try { const l = localStorage.getItem(KEY); return LANGS[l] ? l : null; } catch (e) { return null; }
+  try { const l = localStorage.getItem(KEY); return LANGS[l] || (l && l.startsWith('k:')) ? l : null; } catch (e) { return null; }
 }
 export function saveLang(l) { try { localStorage.setItem(KEY, l); } catch (e) {} }
 

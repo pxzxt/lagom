@@ -1,0 +1,119 @@
+# Culture générale. Lines:
+#   date | year (negative = BC) | event | explanation
+#   fact | question | answer | wrong | wrong | wrong | explanation
+@module culture | Culture générale | Les dates, les lieux, la science et les grandes œuvres qui reviennent partout.
+
+@deck histoire | Histoire : les dates clés
+date | -3200 | Invention de l'écriture en Mésopotamie | Les Sumériens notent d'abord des comptes sur des tablettes d'argile : c'est le début de l'Histoire au sens strict.
+date | -2560 | Construction de la grande pyramide de Khéops | Seule des sept merveilles du monde antique encore debout.
+date | -776 | Premiers Jeux olympiques antiques | Organisés à Olympie, en Grèce, tous les quatre ans pendant plus de mille ans.
+date | -753 | Fondation légendaire de Rome | Selon la légende, par Romulus. La ville deviendra le cœur d'un immense empire.
+date | -508 | Naissance de la démocratie à Athènes | Les réformes de Clisthène donnent le pouvoir aux citoyens réunis en assemblée.
+date | -323 | Mort d'Alexandre le Grand | Son empire allait de la Grèce à l'Inde ; il meurt à Babylone à 32 ans.
+date | -44 | Assassinat de Jules César | Poignardé au Sénat le 15 mars (les ides de mars). Rome deviendra ensuite un empire.
+date | 476 | Chute de l'Empire romain d'Occident | Date habituelle de la fin de l'Antiquité et du début du Moyen Âge.
+date | 622 | L'Hégire, départ de Mahomet vers Médine | Point de départ du calendrier musulman.
+date | 800 | Couronnement de Charlemagne comme empereur | À Rome, par le pape, le jour de Noël.
+date | 1066 | Bataille d'Hastings, conquête normande de l'Angleterre | Guillaume le Conquérant devient roi d'Angleterre ; le français marque la langue anglaise.
+date | 1215 | Signature de la Magna Carta en Angleterre | Le roi accepte que son pouvoir soit limité par la loi : un texte fondateur des libertés.
+date | 1347 | Arrivée de la peste noire en Europe | L'épidémie tue environ un tiers de la population européenne en quelques années.
+date | 1453 | Prise de Constantinople par les Ottomans | Fin de l'Empire byzantin ; souvent choisie comme fin du Moyen Âge.
+date | 1455 | Première Bible imprimée par Gutenberg | L'imprimerie à caractères mobiles fait circuler les idées comme jamais.
+date | 1492 | Christophe Colomb atteint l'Amérique | Le début des échanges, et des conquêtes, entre l'Europe et les Amériques.
+date | 1517 | Martin Luther publie ses 95 thèses | Début de la Réforme protestante.
+date | 1543 | Copernic place le Soleil au centre | La Terre n'est plus le centre de l'univers : une révolution scientifique.
+date | 1648 | Traités de Westphalie | Fin de la guerre de Trente Ans ; naissance de l'idée d'États souverains.
+date | 1687 | Newton publie les lois de la gravitation | Ses « Principia » expliquent par les mêmes lois la chute d'une pomme et le mouvement des planètes.
+date | 1769 | Brevet de la machine à vapeur de James Watt | Le moteur de la révolution industrielle.
+date | 1776 | Déclaration d'indépendance des États-Unis | Le 4 juillet, les treize colonies se séparent de la Grande-Bretagne.
+date | 1789 | Prise de la Bastille, début de la Révolution française | Le 14 juillet. Fin de la monarchie absolue et Déclaration des droits de l'homme la même année.
+date | 1804 | Napoléon se fait sacrer empereur | Il crée aussi le Code civil, encore à la base du droit de nombreux pays.
+date | 1815 | Bataille de Waterloo | Défaite finale de Napoléon, exilé ensuite à Sainte-Hélène.
+date | 1848 | Abolition définitive de l'esclavage en France | La même année, des révolutions éclatent dans toute l'Europe : le « printemps des peuples ».
+date | 1859 | Darwin publie « L'Origine des espèces » | La théorie de l'évolution par la sélection naturelle.
+date | 1869 | Ouverture du canal de Suez | Il relie la Méditerranée à la mer Rouge et raccourcit la route vers l'Asie.
+date | 1903 | Premier vol motorisé des frères Wright | 12 secondes et 37 mètres, aux États-Unis.
+date | 1914 | Début de la Première Guerre mondiale | Déclenchée après l'assassinat de l'archiduc François-Ferdinand à Sarajevo.
+date | 1917 | Révolution russe | Les bolcheviks de Lénine prennent le pouvoir ; l'URSS naît en 1922.
+date | 1918 | Fin de la Première Guerre mondiale | L'armistice est signé le 11 novembre.
+date | 1929 | Krach de la Bourse de New York | Début de la Grande Dépression.
+date | 1939 | Début de la Seconde Guerre mondiale | L'Allemagne envahit la Pologne le 1er septembre.
+date | 1945 | Fin de la Seconde Guerre mondiale et création de l'ONU | Capitulation de l'Allemagne en mai, du Japon en septembre.
+date | 1948 | Déclaration universelle des droits de l'homme | Adoptée par l'ONU à Paris.
+date | 1957 | Lancement de Spoutnik, premier satellite artificiel | Par l'URSS : début de la course à l'espace.
+date | 1969 | Premiers pas de l'homme sur la Lune | Neil Armstrong et Buzz Aldrin, mission Apollo 11.
+date | 1989 | Chute du mur de Berlin | Le 9 novembre ; l'Allemagne est réunifiée l'année suivante.
+date | 1991 | Fin de l'URSS | L'Union soviétique se divise en quinze pays.
+date | 2001 | Attentats du 11 septembre aux États-Unis | Contre le World Trade Center à New York et le Pentagone.
+date | 2007 | Présentation du premier iPhone | Le début de l'ère du smartphone.
+date | 2008 | Crise financière mondiale | Partie des prêts immobiliers à risque aux États-Unis.
+
+@deck geo | Géographie
+fact | Quelle est la capitale de l'Australie ? | Canberra | Sydney | Melbourne | Perth | Canberra a été construite comme compromis entre Sydney et Melbourne.
+fact | Quelle est la capitale du Canada ? | Ottawa | Toronto | Montréal | Vancouver | Ottawa est à la frontière entre l'Ontario anglophone et le Québec francophone.
+fact | Quelle est la capitale du Brésil ? | Brasília | Rio de Janeiro | São Paulo | Salvador | Brasília a été construite de zéro et inaugurée en 1960.
+fact | Quelle est la capitale de la Turquie ? | Ankara | Istanbul | Izmir | Antalya | Istanbul est la plus grande ville, mais la capitale est Ankara depuis 1923.
+fact | Quelle ville est le siège du gouvernement suisse ? | Berne | Zurich | Genève | Lausanne | La Suisse n'a pas officiellement de capitale : Berne est la « ville fédérale ».
+fact | Quelle est la capitale du Maroc ? | Rabat | Casablanca | Marrakech | Fès | Casablanca est la plus grande ville du pays.
+fact | Quelle est la capitale du Nigeria ? | Abuja | Lagos | Kano | Ibadan | Abuja a remplacé Lagos en 1991.
+fact | Quelle est la capitale de la Nouvelle-Zélande ? | Wellington | Auckland | Christchurch | Queenstown | Auckland est plus grande, mais Wellington est la capitale.
+fact | Quelle est la capitale du Vietnam ? | Hanoï | Hô Chi Minh-Ville | Hué | Da Nang | Hô Chi Minh-Ville (ex-Saïgon) est la plus grande ville.
+fact | Quelle est la capitale du Pakistan ? | Islamabad | Karachi | Lahore | Peshawar | Islamabad a été construite dans les années 1960.
+fact | Quelle est la capitale de l'Inde ? | New Delhi | Bombay | Calcutta | Bangalore | New Delhi fait partie de l'agglomération de Delhi.
+fact | Quelle est la capitale de la Pologne ? | Varsovie | Cracovie | Gdańsk | Wrocław | Cracovie était l'ancienne capitale royale.
+fact | Quel est le plus grand pays du monde par la superficie ? | La Russie | Le Canada | La Chine | Les États-Unis | Environ 17 millions de km², presque deux fois le Canada.
+fact | Quel est le plus petit pays du monde ? | Le Vatican | Monaco | Saint-Marin | Le Liechtenstein | Moins d'un demi-kilomètre carré, au cœur de Rome.
+fact | Quelle est la plus haute montagne du monde ? | L'Everest | Le K2 | Le Mont Blanc | Le Kilimandjaro | Environ 8 849 m, à la frontière du Népal et de la Chine.
+fact | Quel est le plus grand océan ? | Le Pacifique | L'Atlantique | L'Indien | L'Arctique | Il couvre environ un tiers de la surface de la Terre.
+fact | Quel est le plus grand désert chaud du monde ? | Le Sahara | Le désert de Gobi | Le Kalahari | L'Atacama | Les déserts froids de l'Antarctique et de l'Arctique sont encore plus grands.
+fact | Quel est le continent le plus peuplé ? | L'Asie | L'Afrique | L'Europe | L'Amérique | Plus de la moitié de l'humanité vit en Asie.
+fact | Quel est le plus long fleuve d'Europe ? | La Volga | Le Danube | Le Rhin | La Loire | Environ 3 500 km, entièrement en Russie.
+fact | Quelle est la hauteur approximative du Mont Blanc ? | Environ 4 800 m | Environ 3 800 m | Environ 5 800 m | Environ 2 800 m | Le plus haut sommet des Alpes, entre la France et l'Italie.
+fact | Quel fleuve traverse Le Caire ? | Le Nil | Le Tigre | L'Euphrate | Le Jourdain | Le Nil a permis à la civilisation égyptienne de naître dans le désert.
+fact | Quel pays a la forme d'une botte ? | L'Italie | La Grèce | Le Portugal | La Croatie | La « botte » italienne, avec la Sicile au bout.
+fact | Dans quel pays se trouve le Machu Picchu ? | Au Pérou | Au Mexique | En Bolivie | Au Chili | Cité inca du XVe siècle, dans les Andes.
+fact | Quelle mer sépare l'Europe de l'Afrique ? | La Méditerranée | La mer Noire | La mer Rouge | La mer Baltique | Au détroit de Gibraltar, les deux continents ne sont qu'à 14 km.
+
+@deck sciences | Sciences
+fact | Combien de planètes compte le système solaire ? | 8 | 7 | 9 | 10 | Depuis 2006, Pluton est classée « planète naine ».
+fact | Quelle est la plus grosse planète du système solaire ? | Jupiter | Saturne | Neptune | La Terre | Plus de 1 300 Terres pourraient y tenir.
+fact | Quelle planète est la plus proche du Soleil ? | Mercure | Vénus | Mars | La Terre | Une année y dure seulement 88 jours.
+fact | Quelle est la vitesse de la lumière, environ ? | 300 000 km par seconde | 300 km par seconde | 30 000 km par heure | 3 millions de km par seconde | La lumière du Soleil met environ 8 minutes pour nous atteindre.
+fact | Quel âge a l'univers, environ ? | 13,8 milliards d'années | 4,5 milliards d'années | 1 milliard d'années | 100 milliards d'années | La Terre, elle, a environ 4,5 milliards d'années.
+fact | Quel gaz est le plus abondant dans l'air ? | L'azote | L'oxygène | Le dioxyde de carbone | L'hydrogène | Environ 78 % d'azote et 21 % d'oxygène.
+fact | Quelle est la formule chimique de l'eau ? | H₂O | CO₂ | O₂ | NaCl | Deux atomes d'hydrogène et un d'oxygène.
+fact | Quel est le symbole chimique de l'or ? | Au | Ag | Or | Fe | Du latin « aurum ». Ag est l'argent, Fe le fer.
+fact | Combien d'os compte le corps d'un adulte ? | 206 | 106 | 306 | 156 | Un bébé en a davantage : certains se soudent en grandissant.
+fact | Quel est le plus grand organe du corps humain ? | La peau | Le foie | Le cerveau | Les poumons | Environ 2 m² chez un adulte.
+fact | À quoi servent surtout les mitochondries ? | À produire l'énergie des cellules | À stocker l'ADN | À digérer | À transporter l'oxygène | On les appelle souvent les « centrales électriques » de la cellule.
+fact | Que produisent les plantes grâce à la photosynthèse ? | De l'oxygène et du sucre | Du dioxyde de carbone | De l'azote | De l'eau salée | À partir de lumière, d'eau et de dioxyde de carbone.
+fact | À quelle température l'eau bout-elle au niveau de la mer ? | 100 °C | 90 °C | 120 °C | 80 °C | En montagne, l'eau bout à une température plus basse.
+fact | Qui a découvert la pénicilline ? | Alexander Fleming | Louis Pasteur | Marie Curie | Robert Koch | En 1928, presque par hasard : le premier antibiotique.
+fact | Qui a mis au point le vaccin contre la rage ? | Louis Pasteur | Edward Jenner | Alexander Fleming | Claude Bernard | En 1885, sur un jeune garçon mordu par un chien.
+fact | Quelle scientifique a reçu deux prix Nobel dans deux sciences différentes ? | Marie Curie | Rosalind Franklin | Ada Lovelace | Lise Meitner | Physique en 1903, chimie en 1911.
+fact | Qui a formulé E = mc² ? | Albert Einstein | Isaac Newton | Niels Bohr | Stephen Hawking | Masse et énergie sont deux formes de la même chose.
+fact | Que signifie ADN ? | Acide désoxyribonucléique | Atome de nitrogène | Acide de nutrition | Agent de défense naturelle | La molécule qui porte l'information génétique.
+fact | Quel groupe sanguin est le donneur universel ? | O négatif | AB positif | A positif | B négatif | Il peut être donné en urgence à presque tout le monde.
+fact | Combien de fois le cœur bat-il par jour, environ ? | 100 000 fois | 10 000 fois | 1 million de fois | 1 000 fois | Environ 70 battements par minute au repos.
+
+@deck oeuvres | Œuvres et idées
+fact | Qui a peint La Joconde ? | Léonard de Vinci | Michel-Ange | Raphaël | Botticelli | Elle est exposée au musée du Louvre, à Paris.
+fact | Qui a peint Guernica ? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco Goya | En 1937, contre le bombardement d'une ville basque.
+fact | Qui a peint La Nuit étoilée ? | Vincent van Gogh | Claude Monet | Paul Cézanne | Paul Gauguin | En 1889, depuis sa chambre à Saint-Rémy-de-Provence.
+fact | Qui a peint le plafond de la chapelle Sixtine ? | Michel-Ange | Léonard de Vinci | Raphaël | Le Caravage | Entre 1508 et 1512, au Vatican.
+fact | Quel tableau de Monet a donné son nom à l'impressionnisme ? | Impression, soleil levant | Les Nymphéas | La Gare Saint-Lazare | Les Coquelicots | Un critique s'en est moqué en 1874… et le nom est resté.
+fact | Qui a écrit Les Misérables ? | Victor Hugo | Émile Zola | Alexandre Dumas | Honoré de Balzac | Publié en 1862, avec Jean Valjean et Cosette.
+fact | Qui a écrit Hamlet ? | William Shakespeare | Molière | Charles Dickens | Christopher Marlowe | « Être ou ne pas être, telle est la question. »
+fact | Qui a écrit Don Quichotte ? | Miguel de Cervantès | Lope de Vega | Gabriel García Márquez | Federico García Lorca | Souvent considéré comme le premier roman moderne.
+fact | Qui a écrit 1984 ? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells | « Big Brother vous regarde » : un roman sur la surveillance totale.
+fact | Qui a écrit Le Petit Prince ? | Antoine de Saint-Exupéry | Jules Verne | Albert Camus | Victor Hugo | « On ne voit bien qu'avec le cœur. »
+fact | À qui attribue-t-on l'Iliade et l'Odyssée ? | Homère | Virgile | Sophocle | Platon | Les grands récits de la guerre de Troie et du retour d'Ulysse.
+fact | Qui a composé la Neuvième Symphonie et son « Hymne à la joie » ? | Ludwig van Beethoven | Wolfgang Amadeus Mozart | Johann Sebastian Bach | Frédéric Chopin | L'Hymne à la joie est devenu l'hymne de l'Union européenne.
+fact | Qui a écrit « Je pense, donc je suis » ? | René Descartes | Blaise Pascal | Voltaire | Jean-Paul Sartre | On peut douter de tout, sauf du fait qu'on est en train de penser.
+fact | Quel philosophe a imaginé l'allégorie de la caverne ? | Platon | Aristote | Socrate | Épicure | Des prisonniers prennent des ombres pour la réalité.
+fact | Quel philosophe grec n'a rien écrit et a été condamné à boire la ciguë ? | Socrate | Platon | Aristote | Diogène | On le connaît par les écrits de son élève Platon.
+fact | Qui a écrit Le Prince, un livre sur le pouvoir ? | Nicolas Machiavel | Thomas Hobbes | Jean-Jacques Rousseau | Montesquieu | D'où l'adjectif « machiavélique ».
+fact | Qui a parlé de la « main invisible » du marché ? | Adam Smith | Karl Marx | John Maynard Keynes | David Ricardo | Dans « La Richesse des nations », en 1776.
+fact | Qui a écrit Le Deuxième Sexe ? | Simone de Beauvoir | Simone Weil | Virginia Woolf | George Sand | « On ne naît pas femme, on le devient. » (1949)
+fact | Qui a fondé la psychanalyse ? | Sigmund Freud | Carl Jung | Jean Piaget | Ivan Pavlov | Il s'intéresse à l'inconscient et aux rêves.
+fact | Qui a écrit Le Contrat social ? | Jean-Jacques Rousseau | Voltaire | Montesquieu | Diderot | En 1762 : le pouvoir vient du peuple.

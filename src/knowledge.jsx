@@ -1,0 +1,362 @@
+// Beyond languages: general knowledge, critical thinking… The same memory science as the languages:
+// each fact is first met, then recalled in different ways, then comes back just before it would be forgotten.
+import { useState, useEffect, useMemo, useRef } from 'preact/hooks';
+import { get, set } from 'idb-keyval';
+import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
+import { Icon } from './ui.jsx';
+import INDEX from './know-index.json';
+
+export const MODULES = INDEX;
+const files = import.meta.glob('./know-*.json');
+const KEY = (id) => `lagom-know-${id}`;
+const DAY = 86400000;
+const today = (d = new Date()) => d.toLocaleDateString('sv-SE');
+const scheduler = fsrs(generatorParameters({ request_retention: 0.9, enable_fuzz: true, enable_short_term: false, maximum_interval: 365 }));
+const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
+const empty = () => ({ v: 1, cards: {}, introduced: [], days: {}, settings: { newPerDay: 12 }, created: Date.now() });
+
+export async function loadModule(id) {
+  const f = files[`./know-${id}.json`];
+  return f ? (await f()).default : null;
+}
+export function knowProgress(id) { try { return (JSON.parse(localStorage.getItem(KEY(id) + '-mirror')) || {}).introduced?.length || 0; } catch (e) { return 0; } }
+async function loadState(id) {
+  let s = null;
+  try { s = await get(KEY(id)); } catch (e) {}
+  if (!s) try { s = JSON.parse(localStorage.getItem(KEY(id) + '-mirror')); } catch (e) {}
+  return { ...empty(), ...(s || {}) };
+}
+function saveState(id, s) {
+  try { set(KEY(id), s); } catch (e) {}
+  try { localStorage.setItem(KEY(id) + '-mirror', JSON.stringify(s)); } catch (e) {}
+}
+const revive = (c) => ({ ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined });
+function grade(s, id, rating) {
+  const now = new Date();
+  const prev = s.cards[id] ? revive(s.cards[id]) : createEmptyCard(now);
+  const { card } = scheduler.next(prev, now, rating);
+  return { ...s, cards: { ...s.cards, [id]: { ...card, due: card.due.getTime(), last_review: now.getTime() } } };
+}
+const addDay = (s, f) => { const k = today(); const d = s.days[k] || { right: 0, total: 0, fresh: 0, ms: 0 }; return { ...s, days: { ...s.days, [k]: { ...d, ...f(d) } } }; };
+const strengthOf = (c) => (!c ? 'new' : c.stability >= 21 ? 'solid' : c.state === State.Relearning || (c.lapses > 0 && c.stability < 3) ? 'fragile' : 'settling');
+
+// ---------- building a session ----------
+function nextFresh(mod, s, n) {
+  const intro = new Set(s.introduced);
+  const known = new Set(mod.cards.filter((c) => intro.has(c.id) && c.type === 'concept').map((c) => c.name));
+  const byDeck = mod.decks.map((d) => mod.cards.filter((c) => c.deck === d.id && !intro.has(c.id) && (c.type !== 'case' || known.has(c.answer))));
+  const out = [];
+  // take cards from each deck in turn, so a session mixes subjects (interleaving)
+  for (let k = 0; out.length < n && byDeck.some((l) => l.length); k = (k + 1) % byDeck.length) {
+    const c = byDeck[k].shift(); if (c) { out.push(c); if (c.type === 'concept') known.add(c.name); }
+  }
+  return out;
+}
+function testFor(mod, s, c, review) {
+  if (c.type === 'date') return { kind: Math.random() < 0.5 && s.introduced.filter((id) => byId(mod)[id]?.type === 'date').length > 3 ? 'order' : 'year', id: c.id };
+  if (c.type === 'fact') return { kind: review && s.cards[c.id] && s.cards[c.id].reps >= 2 && Math.random() < 0.6 ? 'recall' : 'mc', id: c.id };
+  if (c.type === 'concept') return { kind: 'name', id: c.id };
+  return { kind: 'case', id: c.id };
+}
+const idx = new WeakMap();
+function byId(mod) { if (!idx.has(mod)) idx.set(mod, Object.fromEntries(mod.cards.map((c) => [c.id, c]))); return idx.get(mod); }
+function freshLeft(s) { const d = s.days[today()]; return Math.max(0, s.settings.newPerDay - ((d && d.fresh) || 0)); }
+function dueIds(s) { const now = Date.now(); return s.introduced.filter((id) => s.cards[id] && s.cards[id].due <= now).sort((a, b) => s.cards[a].due - s.cards[b].due); }
+
+export function buildKnowSession(mod, s, { extra = 0 } = {}) {
+  const B = byId(mod);
+  const due = dueIds(s).filter((id) => B[id]).slice(0, 15);
+  const fresh = nextFresh(mod, s, extra || Math.min(6, freshLeft(s)));
+  const reviews = shuffle(due).map((id) => testFor(mod, s, B[id], true));
+  const items = [];
+  let r = 0;
+  fresh.forEach((c) => {
+    if (c.type === 'case') items.push({ kind: 'case', id: c.id, first: true });
+    else items.push({ kind: 'learn', id: c.id });
+    for (let k = 0; k < 2 && r < reviews.length; k++) items.push(reviews[r++]);
+  });
+  // each new card is recalled once after the others were met, then once more at the end
+  fresh.filter((c) => c.type !== 'case').forEach((c, i) => { items.push(testFor(mod, s, c, false)); if (r < reviews.length && i % 2) items.push(reviews[r++]); });
+  while (r < reviews.length) items.push(reviews[r++]);
+  shuffle(fresh.filter((c) => c.type !== 'case')).forEach((c) => items.push({ ...testFor(mod, s, c, false), retry: true }));
+  return { items, fresh: fresh.map((c) => c.id), startedAt: Date.now() };
+}
+
+// ---------- screens ----------
+function Bar({ done, total, onExit }) {
+  return (
+    <header class="sbar">
+      <button class="icon-btn" aria-label="Arrêter" onClick={onExit}>{Icon.close}</button>
+      <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax={total} aria-valuenow={done}><div style={{ width: `${Math.max(2, (done / Math.max(total, 1)) * 100)}%` }} /></div>
+      <span class="num" style="font-size:14px;color:var(--muted)">{Math.min(done + 1, total)} / {total}</span>
+    </header>
+  );
+}
+
+function Choices({ options, right, onPick, picked, render = (o) => o }) {
+  return (
+    <div style="margin-top:20px;display:flex;flex-direction:column;gap:10px;width:100%;max-width:620px">
+      {options.map((o) => (
+        <button class={'choice' + (picked !== null && o === right ? ' right' : picked === o && o !== right ? ' wrong' : '')} disabled={picked !== null} onClick={() => onPick(o)} style="text-align:left">{render(o)}</button>
+      ))}
+    </div>
+  );
+}
+const Next = ({ onNext, label = 'Continuer' }) => <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>{label} {Icon.arrow}</button>;
+const Note = ({ children, ok }) => <div class="rise know-note" style={ok === false ? 'border-color:var(--wrong-soft)' : ''}>{children}</div>;
+const yearText = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
+
+function Learn({ c, mod, onNext }) {
+  const deck = mod.decks.find((d) => d.id === c.deck);
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Nouveau · {deck ? deck.title : ''}</p>
+      {c.type === 'date' && <><p class="know-year">{Math.abs(c.year)}{c.year < 0 && <span class="know-era">av. J.-C.</span>}</p><h1 class="know-big">{c.event}</h1>{c.note && <p class="know-sub">{c.note}</p>}</>}
+      {c.type === 'fact' && <><h1 class="know-q">{c.q}</h1><p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
+      {c.type === 'concept' && <>
+        <h1 class="know-big">{c.name}</h1>
+        <p class="know-sub" style="font-size:20px;color:var(--ink)">{c.def}</p>
+        {c.ex && <p class="know-sub"><strong>Exemple :</strong> {c.ex}</p>}
+        {c.tip && <p class="know-sub"><strong>Pour s'en protéger :</strong> {c.tip}</p>}
+      </>}
+      <p style="margin:18px 0 0;font-size:14px;color:var(--muted)">Prends quelques secondes pour te le représenter. On te le redemandera dans un instant.</p>
+      <Next onNext={onNext} label="J'ai retenu" />
+    </div>
+  );
+}
+
+function MC({ c, onAnswer, onNext }) {
+  const options = useMemo(() => shuffle([c.a, ...c.wrong]), [c]);
+  const [p, setP] = useState(null);
+  return (
+    <div class="stage know-stage">
+      <h1 class="know-q">{c.q}</h1>
+      <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong'); }} />
+      {p !== null && <Note ok={p === c.a}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
+      {p !== null && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
+function Recall({ c, onAnswer, onNext }) {
+  const [shown, setShown] = useState(false);
+  const [done, setDone] = useState(false);
+  const rate = (r) => { setDone(true); onAnswer(r); onNext(); };
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">De mémoire</p>
+      <h1 class="know-q">{c.q}</h1>
+      {!shown ? <>
+        <p style="margin:14px 0 0;font-size:15px;color:var(--muted)">Dis la réponse dans ta tête avant de regarder : c'est cet effort qui fixe le souvenir.</p>
+        <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={() => setShown(true)}>Voir la réponse</button>
+      </> : <>
+        <p class="know-answer rise">{c.a}</p>
+        {c.note && <p class="know-sub">{c.note}</p>}
+        <div style="margin-top:auto;display:flex;gap:10px;width:100%;max-width:640px;flex-wrap:wrap">
+          <button class="btn btn-ghost" style="flex:1" disabled={done} onClick={() => rate('wrong')}>Je ne savais pas</button>
+          <button class="btn btn-ghost" style="flex:1" disabled={done} onClick={() => rate('close')}>À moitié</button>
+          <button class="btn btn-primary" style="flex:1" disabled={done} onClick={() => rate('right')}>Je savais</button>
+        </div>
+      </>}
+    </div>
+  );
+}
+
+function Year({ c, mod, onAnswer, onNext }) {
+  const options = useMemo(() => {
+    const others = [...new Set(mod.cards.filter((x) => x.type === 'date' && x.year !== c.year).map((x) => x.year))].sort((a, b) => Math.abs(a - c.year) - Math.abs(b - c.year)).slice(0, 6);
+    return shuffle([c.year, ...shuffle(others).slice(0, 3)]);
+  }, [c]);
+  const [p, setP] = useState(null);
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">En quelle année ?</p>
+      <h1 class="know-q">{c.event}</h1>
+      <Choices options={options} right={c.year} picked={p} render={yearText} onPick={(o) => { setP(o); onAnswer(o === c.year ? 'right' : 'wrong'); }} />
+      {p !== null && <Note ok={p === c.year}><strong>{yearText(c.year)}.</strong> {c.note}</Note>}
+      {p !== null && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
+function Order({ c, mod, s, onAnswer, onNext }) {
+  const other = useMemo(() => {
+    const B = byId(mod);
+    const pool = s.introduced.map((id) => B[id]).filter((x) => x && x.type === 'date' && x.year !== c.year);
+    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;
+  }, [c]);
+  const pair = useMemo(() => (other ? shuffle([c, other]) : [c]), [c, other]);
+  const [p, setP] = useState(null);
+  if (!other) return <Year c={c} mod={mod} onAnswer={onAnswer} onNext={onNext} />;
+  const first = c.year < other.year ? c : other;
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Sur la frise</p>
+      <h1 class="know-q">Lequel est arrivé en premier ?</h1>
+      <Choices options={pair} right={first} picked={p} render={(x) => <span>{x.event}{p !== null && <span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{yearText(x.year)}</span>}</span>} onPick={(o) => { setP(o); onAnswer(o === first ? 'right' : 'wrong'); }} />
+      {p !== null && <Note ok={p === first}><strong>{p === first ? 'Bien placé.' : 'Pas tout à fait.'}</strong> {yearText(first.year)}, puis {yearText((first === c ? other : c).year)}.</Note>}
+      {p !== null && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
+function conceptOptions(mod, s, right, deckFirst) {
+  const all = mod.cards.filter((x) => x.type === 'concept' && x.name !== right.name);
+  const intro = new Set(s.introduced);
+  const pool = [...shuffle(all.filter((x) => intro.has(x.id) && (!deckFirst || x.deck === right.deck))), ...shuffle(all)];
+  const names = [];
+  for (const x of pool) { if (!names.includes(x.name)) names.push(x.name); if (names.length >= 3) break; }
+  return shuffle([right.name, ...names]);
+}
+
+function NameIt({ c, mod, s, onAnswer, onNext }) {
+  const options = useMemo(() => conceptOptions(mod, s, c, true), [c]);
+  const [p, setP] = useState(null);
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Comment ça s'appelle ?</p>
+      <h1 class="know-q" style="font-size:24px">{c.def}</h1>
+      {c.ex && <p class="know-sub">Exemple : {c.ex}</p>}
+      <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong'); }} />
+      {p !== null && <Note ok={p === c.name}><strong>{c.name}.</strong> {c.tip && <>Pour s'en protéger : {c.tip}</>}</Note>}
+      {p !== null && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
+function Case({ c, mod, s, onAnswer, onNext }) {
+  const concept = mod.cards.find((x) => x.type === 'concept' && x.name === c.answer);
+  const options = useMemo(() => conceptOptions(mod, s, concept, false), [c]);
+  const [p, setP] = useState(null);
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Quel est le piège ?</p>
+      <h1 class="know-q" style="font-size:24px;line-height:1.45">{c.text}</h1>
+      <Choices options={options} right={c.answer} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.answer ? 'right' : 'wrong'); }} />
+      {p !== null && <Note ok={p === c.answer}><strong>{c.answer}.</strong> {c.note} {concept && <span style="display:block;margin-top:6px;color:var(--muted)">{concept.def}</span>}</Note>}
+      {p !== null && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
+function Session({ mod, s, setS, session, onEnd }) {
+  const [i, setI] = useState(0);
+  const [queue, setQueue] = useState(session.items);
+  const [stats, setStats] = useState({ right: 0, total: 0 });
+  const graded = useRef(new Set());
+  const last = useRef(Date.now());
+  const B = byId(mod);
+  const item = queue[i];
+  const c = item && B[item.id];
+  const next = () => {
+    const now = Date.now(); const d = Math.min(90000, now - last.current); last.current = now;
+    setS((x) => addDay(x, (dd) => ({ ms: (dd.ms || 0) + d })));
+    if (i + 1 < queue.length) setI(i + 1); else onEnd(stats);
+  };
+  const introduce = () => {
+    setS((x) => (x.introduced.includes(item.id) ? x : addDay({ ...x, introduced: [...x.introduced, item.id] }, (d) => ({ fresh: (d.fresh || 0) + 1 }))));
+    next();
+  };
+  const answer = (r) => {
+    setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 }));
+    const id = item.id;
+    if (item.first) setS((x) => (x.introduced.includes(id) ? x : addDay({ ...x, introduced: [...x.introduced, id] }, (d) => ({ fresh: (d.fresh || 0) + 1 }))));
+    if (!item.retry && !graded.current.has(id)) {
+      graded.current.add(id);
+      const rating = r === 'wrong' ? Rating.Again : r === 'close' ? Rating.Hard : Rating.Good;
+      setS((x) => addDay(grade(x, id, rating), (d) => ({ right: d.right + (r === 'wrong' ? 0 : 1), total: d.total + 1 })));
+    }
+    // a miss comes back a few cards later, in another form
+    if (r === 'wrong' && !item.retry) setQueue((q) => { const n = [...q]; n.splice(Math.min(i + 4, n.length), 0, { ...testFor(mod, s, c, false), kind: c.type === 'fact' ? 'mc' : testFor(mod, s, c, false).kind, retry: true }); return n; });
+  };
+  if (!c) return null;
+  const p = { c, mod, s, onAnswer: answer, onNext: next };
+  return (
+    <div class="session">
+      <Bar done={i} total={queue.length} onExit={() => onEnd(stats, true)} />
+      {item.kind === 'learn' ? <Learn key={i} {...p} onNext={introduce} />
+        : item.kind === 'mc' ? <MC key={i} {...p} /> : item.kind === 'recall' ? <Recall key={i} {...p} />
+        : item.kind === 'year' ? <Year key={i} {...p} /> : item.kind === 'order' ? <Order key={i} {...p} />
+        : item.kind === 'name' ? <NameIt key={i} {...p} /> : <Case key={i} {...p} />}
+    </div>
+  );
+}
+
+function streak(s) {
+  let n = 0, t = Date.now();
+  if (!s.days[today(new Date(t))]) t -= DAY;
+  for (let k = 0; k < 2000 && s.days[today(new Date(t))]; k++, t -= DAY) n++;
+  return n;
+}
+
+function Home({ mod, s, start, extra, onSwitch }) {
+  const due = dueIds(s).length;
+  const left = Math.min(freshLeft(s), mod.cards.length - s.introduced.length);
+  const intro = new Set(s.introduced);
+  const st = streak(s);
+  const d = s.days[today()] || {};
+  return (
+    <main class="page know-home">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <p style="margin:0;font-size:14px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.06em">Lagom · au-delà des langues</p>
+        <button class="btn btn-ghost btn-small" onClick={onSwitch}>Changer de matière</button>
+      </div>
+      <h1 style="margin:14px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{mod.title}</h1>
+      <p style="margin:10px 0 0;font-size:18px;color:var(--ink-2);max-width:56ch;line-height:1.5">{mod.blurb}</p>
+      <div class="know-panel">
+        <div class="know-stat"><strong class="num">{due}</strong><span>à revoir</span></div>
+        <div class="know-stat"><strong class="num">{left}</strong><span>nouvelles aujourd'hui</span></div>
+        <div class="know-stat"><strong class="num">{Math.round((d.ms || 0) / 60000)}</strong><span>min aujourd'hui</span></div>
+        {st > 1 && <div class="know-stat"><strong class="num">{st}</strong><span>jours d'affilée</span></div>}
+      </div>
+      {due || left ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={start}>Commencer {Icon.arrow}</button>
+        : intro.size < mod.cards.length ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={extra}>C'est fait pour aujourd'hui · 6 de plus {Icon.arrow}</button>
+        : <p style="margin:20px 0 0;font-size:16px">Tout est appris. Les révisions reviendront au bon moment.</p>}
+      <p style="margin:12px 0 0;font-size:14px;color:var(--muted);max-width:60ch;line-height:1.5">Chaque carte revient juste avant que tu l'oublies. Se forcer à retrouver la réponse, plutôt que la relire, est ce qui fixe le mieux les souvenirs.</p>
+      <h2 style="margin:36px 0 0;font-size:20px">Les thèmes</h2>
+      <ul class="know-decks">
+        {mod.decks.map((dk) => {
+          const cs = mod.cards.filter((c) => c.deck === dk.id);
+          const k = cs.filter((c) => intro.has(c.id)).length;
+          const solid = cs.filter((c) => strengthOf(s.cards[c.id]) === 'solid').length;
+          return (
+            <li class="paper">
+              <span style="font-size:18px;font-weight:600">{dk.title}</span>
+              <span style="font-size:14px;color:var(--muted)">{k} / {cs.length} vues{solid ? ` · ${solid} solides` : ''}</span>
+              <div aria-hidden="true" style="margin-top:8px;height:4px;border-radius:2px;background:var(--line)"><div style={{ width: `${(k / cs.length) * 100}%`, height: '100%', borderRadius: 2, background: 'var(--sage)' }} /></div>
+            </li>
+          );
+        })}
+      </ul>
+    </main>
+  );
+}
+
+function End({ stats, onAgain, onHome }) {
+  return (
+    <div class="session"><div class="stage know-stage" style="text-align:left">
+      <h1 class="know-big">Bien joué.</h1>
+      <p style="margin:12px 0 0;font-size:19px;color:var(--muted)">{stats.right} sur {stats.total} justes. Ce que tu as raté reviendra bientôt, sous une autre forme.</p>
+      <div style="margin-top:auto;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-ghost" style="min-width:200px" onClick={onHome}>Arrêter pour aujourd'hui</button>
+        <button class="btn btn-primary" style="min-width:260px" onClick={onAgain}>Une autre série {Icon.arrow}</button>
+      </div>
+    </div></div>
+  );
+}
+
+export function KnowledgeApp({ id, onSwitch }) {
+  const [mod, setMod] = useState(null);
+  const [s, setRaw] = useState(null);
+  const [session, setSession] = useState(null);
+  const [end, setEnd] = useState(null);
+  const [n, setN] = useState(0);
+  const ref = useRef(null);
+  useEffect(() => { Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); ref.current = st; setRaw(st); }); }, [id]);
+  const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
+  if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
+  const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, opts)); setN((k) => k + 1); };
+  if (end) return <End stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
+  if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
+  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} onSwitch={onSwitch} />;
+}

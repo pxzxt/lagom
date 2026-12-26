@@ -1,0 +1,71 @@
+# Pensée critique. Lines:
+#   concept | name | definition | example | how to guard against it
+#   case | situation | concept name (must exist in this module) | explanation
+@module pensee | Pensée critique | Les pièges de l'esprit, les arguments trompeurs et les chiffres qui induisent en erreur.
+
+@deck biais | Biais cognitifs
+concept | Biais de confirmation | Chercher, remarquer et retenir surtout ce qui confirme ce que l'on pense déjà. | On lit seulement les articles qui vont dans notre sens. | Chercher activement des arguments contraires.
+concept | Effet d'ancrage | Se laisser influencer par le premier chiffre entendu, même s'il n'a aucun rapport. | Un prix « barré » à 200 € fait paraître 120 € bon marché. | Se demander quelle serait sa propre estimation sans ce premier chiffre.
+concept | Biais de disponibilité | Juger qu'une chose est fréquente parce qu'on s'en souvient facilement. | Avoir peur de l'avion après des images d'accident, alors que la voiture est bien plus risquée. | Chercher les vraies statistiques.
+concept | Effet de halo | Une qualité visible (beauté, charisme) fait croire que la personne a aussi d'autres qualités. | Penser qu'un candidat élégant est forcément compétent. | Juger chaque qualité séparément.
+concept | Effet Dunning-Kruger | Quand on débute dans un domaine, on a tendance à surestimer ce qu'on sait. | Après une vidéo de dix minutes, se croire expert en économie. | Se demander : « Qu'est-ce que je ne sais pas encore ? »
+concept | Biais du survivant | Ne regarder que ceux qui ont réussi et oublier tous ceux qui ont échoué. | « Il a arrêté ses études et il est devenu milliardaire » : on ne parle pas des milliers d'autres. | Se demander où sont ceux qu'on ne voit pas.
+concept | Coûts irrécupérables | Continuer quelque chose parce qu'on y a déjà investi, même si ça ne vaut plus la peine. | Rester jusqu'au bout d'un film nul parce qu'on a payé la place. | Décider en regardant seulement l'avenir.
+concept | Effet de cadrage | La même information fait un autre effet selon la façon dont elle est présentée. | « 90 % de survie » rassure plus que « 10 % de mortalité ». | Reformuler l'information dans l'autre sens.
+concept | Biais rétrospectif | Après coup, croire qu'on « savait depuis le début » ce qui allait arriver. | « C'était évident que ce couple allait divorcer ! » | Noter ses prévisions avant de connaître le résultat.
+concept | Aversion à la perte | Perdre quelque chose fait plus mal que gagner la même chose ne fait plaisir. | Refuser un pari équitable par peur de perdre. | Comparer gains et pertes avec les mêmes chiffres.
+concept | Conformisme | Penser ou agir comme le groupe, pour ne pas se sentir à part. | Donner une réponse fausse parce que tout le monde l'a donnée avant nous. | Se faire son avis avant d'écouter les autres.
+concept | Biais d'autorité | Croire quelqu'un surtout parce qu'il a un titre ou un statut. | Croire un acteur en blouse blanche dans une publicité. | Se demander si la personne est experte de ce sujet précis.
+concept | Erreur fondamentale d'attribution | Expliquer le comportement des autres par leur caractère, et le nôtre par les circonstances. | « Il est en retard parce qu'il est désorganisé ; moi, c'était les bouchons. » | Se demander quelles circonstances pourraient l'expliquer.
+concept | Erreur du joueur | Croire qu'un événement au hasard devient plus probable parce qu'il n'est pas arrivé depuis longtemps. | « Rouge est sorti cinq fois, noir va forcément sortir. » | Se rappeler que le hasard n'a pas de mémoire.
+concept | Biais d'optimisme | Croire que les malheurs arrivent plutôt aux autres. | Ne pas mettre sa ceinture « parce qu'il ne m'arrivera rien ». | Regarder les statistiques qui nous concernent.
+concept | Biais du statu quo | Préférer que rien ne change, même quand le changement serait meilleur. | Garder un abonnement cher simplement parce qu'on l'a déjà. | Imaginer qu'on part de zéro : choisirait-on la même chose ?
+
+@deck sophismes | Arguments trompeurs
+concept | Homme de paille | Déformer l'argument de l'autre pour l'attaquer plus facilement. | « Tu veux moins de voitures en ville ? Donc tu veux qu'on retourne à l'âge de pierre ! » | Reformuler l'argument de l'autre avant d'y répondre.
+concept | Attaque personnelle | Attaquer la personne au lieu de répondre à son argument. | « Tu ne peux pas parler d'écologie, tu as une voiture. » | Revenir à la question : l'argument est-il vrai ou faux ?
+concept | Faux dilemme | Présenter seulement deux choix alors qu'il en existe d'autres. | « Soit tu es avec nous, soit tu es contre nous. » | Chercher une troisième option.
+concept | Pente glissante | Affirmer qu'un petit pas mènera forcément à une catastrophe, sans le prouver. | « Si on autorise les jeux vidéo, bientôt les enfants ne liront plus jamais. » | Demander la preuve de chaque étape.
+concept | Appel à la popularité | Dire qu'une chose est vraie ou bonne parce que beaucoup de gens y croient. | « Des millions de personnes l'utilisent, c'est forcément efficace. » | Se rappeler que le nombre ne fait pas la vérité.
+concept | Appel à la tradition | Dire qu'une chose est bonne parce qu'on l'a toujours faite ainsi. | « On a toujours fait comme ça, pourquoi changer ? » | Se demander si les raisons d'origine existent encore.
+concept | Généralisation hâtive | Tirer une règle générale à partir de très peu de cas. | « Deux de mes clients ont payé en retard : les clients ne paient jamais à l'heure. » | Se demander combien de cas on a vraiment vus.
+concept | Raisonnement circulaire | Utiliser comme preuve ce qu'on veut justement démontrer. | « Ce livre dit la vérité, car il est écrit dans le livre qu'il dit la vérité. » | Chercher une preuve indépendante.
+concept | Appel à l'émotion | Chercher à convaincre en jouant sur la peur, la pitié ou la colère plutôt que sur des faits. | Une publicité qui montre des enfants en pleurs pour vendre une alarme. | Se demander quels sont les faits derrière l'émotion.
+concept | Corrélation n'est pas causalité | Croire que si deux choses arrivent ensemble, l'une cause forcément l'autre. | Les ventes de glaces et les noyades augmentent ensemble… à cause de la chaleur. | Chercher une troisième cause commune.
+concept | Renversement de la charge de la preuve | Demander aux autres de prouver qu'on a tort, au lieu de prouver qu'on a raison. | « Prouve-moi que les fantômes n'existent pas ! » | Rappeler que c'est à celui qui affirme de prouver.
+concept | Appel à la nature | Dire qu'une chose est bonne parce qu'elle est naturelle, ou mauvaise parce qu'elle ne l'est pas. | « C'est naturel, donc sans danger. » | Se rappeler que de nombreux poisons sont naturels.
+concept | Et toi alors ? | Répondre à une critique en accusant l'autre de faire pareil. | « Tu me reproches de mentir ? Mais toi aussi tu mens ! » | Ramener la discussion au sujet de départ.
+
+@deck chiffres | Les chiffres qui trompent
+concept | Risque relatif et risque absolu | « Le risque double » peut vouloir dire passer de 1 sur 10 000 à 2 sur 10 000. | « Ce produit double le risque de maladie » : le risque reste minuscule. | Toujours demander : « Combien de personnes sur combien ? »
+concept | Moyenne ou médiane | La moyenne peut être tirée par quelques valeurs extrêmes ; la médiane coupe le groupe en deux moitiés. | Si un milliardaire entre dans un café, le revenu moyen explose, mais pas le revenu médian. | Demander la médiane quand on parle de salaires ou de prix.
+concept | Petit échantillon | Un résultat tiré de très peu de cas peut être dû au hasard. | « Dans notre étude sur 12 personnes, le produit marche à 100 %. » | Regarder combien de personnes ont été étudiées.
+concept | Pourcentage et points de pourcentage | Passer de 10 % à 15 %, c'est +5 points, mais +50 %. | Un parti qui passe de 2 % à 4 % des voix « double » son score. | Vérifier de quel pourcentage on parle.
+concept | Oubli du taux de base | Oublier à quel point une chose est rare au départ quand on interprète un résultat. | Un test fiable à 99 % pour une maladie très rare donne surtout… des faux positifs. | Se demander combien de cas il y a dans la population.
+concept | Graphique trompeur | Un axe qui ne commence pas à zéro peut faire paraître énorme une petite différence. | Une barre deux fois plus haute pour une différence de 2 %. | Regarder les chiffres sur les axes.
+
+@deck cas | Repérer le piège
+case | Léa est convaincue que son horoscope est juste. Elle se souvient des jours où il avait raison et oublie les autres. | Biais de confirmation | Elle ne retient que ce qui confirme son idée de départ.
+case | Un vendeur annonce d'abord une voiture à 30 000 €, puis propose « exceptionnellement » 24 000 €. Le client trouve que c'est une affaire. | Effet d'ancrage | Le premier prix sert de point de repère, même s'il était artificiel.
+case | Après avoir vu plusieurs reportages sur des requins, Tom refuse de se baigner. Pourtant, les accidents de requin sont extrêmement rares. | Biais de disponibilité | Des images marquantes font paraître un risque plus fréquent qu'il ne l'est.
+case | « Ces cinq entrepreneurs ont quitté l'école et sont devenus riches. L'école ne sert donc à rien. » | Biais du survivant | On oublie tous ceux qui ont quitté l'école et n'ont pas réussi.
+case | Marc a déjà mis 3 000 € dans une vieille voiture qui tombe toujours en panne. Il dépense encore 1 000 € « pour ne pas avoir payé tout ça pour rien ». | Coûts irrécupérables | L'argent déjà dépensé est perdu quoi qu'il arrive ; seul l'avenir compte.
+case | Un yaourt est présenté comme « 95 % sans matière grasse » plutôt que « contient 5 % de matière grasse ». | Effet de cadrage | C'est la même information, mais présentée de façon plus séduisante.
+case | Au casino, Julie voit que le noir est sorti six fois de suite. Elle mise tout sur le rouge : « Ça ne peut pas durer ! » | Erreur du joueur | Chaque tirage est indépendant : la roue ne se souvient pas des tirages précédents.
+case | « Les écologistes veulent qu'on vive tous dans des grottes sans électricité. » | Homme de paille | On caricature la position des autres pour la rendre ridicule.
+case | « Pourquoi écouter ce que dit cette chercheuse sur le climat ? Elle a raté son permis de conduire trois fois. » | Attaque personnelle | Son permis n'a aucun rapport avec la qualité de ses recherches.
+case | « Soit on interdit complètement les voitures, soit on accepte la pollution. » | Faux dilemme | Il existe beaucoup de solutions entre les deux.
+case | « Si on laisse les élèves utiliser une calculatrice, bientôt plus personne ne saura compter, et l'économie s'effondrera. » | Pente glissante | Chaque étape de cette chaîne catastrophique n'est pas prouvée.
+case | « Ce restaurant doit être excellent : il y a toujours une énorme file d'attente. » | Appel à la popularité | Une foule n'est pas une preuve de qualité (même si c'est un indice).
+case | « Dans les villes où il y a plus de pompiers, il y a plus d'incendies. Les pompiers causent donc les incendies. » | Corrélation n'est pas causalité | Les grandes villes ont à la fois plus de pompiers et plus d'incendies.
+case | « Ce remède est 100 % naturel, il ne peut donc pas avoir d'effets secondaires. » | Appel à la nature | Naturel ne veut pas dire sans danger.
+case | Un article titre : « Manger de la viande rouge augmente le risque de cancer de 18 % ! » sans dire quel est le risque de départ. | Risque relatif et risque absolu | 18 % de plus d'un petit risque reste un petit risque : il faut connaître le chiffre de départ.
+case | Dans une entreprise, le salaire moyen est de 8 000 € par mois, mais la plupart des employés gagnent 2 500 €. | Moyenne ou médiane | Quelques très gros salaires tirent la moyenne vers le haut.
+case | Une publicité affirme : « Testé sur 10 personnes : 9 sont satisfaites ! » | Petit échantillon | Dix personnes, c'est beaucoup trop peu pour conclure.
+case | Après la victoire de son équipe, Ahmed déclare : « Je l'avais dit, c'était évident ! » Pourtant, la veille, il hésitait. | Biais rétrospectif | Après coup, l'issue semble avoir été prévisible.
+case | « Ce dentifrice est recommandé par un ancien champion olympique. » | Biais d'autorité | Un champion de sport n'est pas un expert en santé dentaire.
+case | Paul garde le même forfait téléphonique cher depuis dix ans, alors que des offres moins chères existent. | Biais du statu quo | Changer demande un effort, alors on garde ce qu'on a.
+case | « Tu me dis de fumer moins ? Mais ton père fume bien, lui ! » | Et toi alors ? | Le comportement des autres ne répond pas à la critique.
+case | Lors d'une réunion, tout le monde soutient un projet. Sophie a des doutes, mais elle vote pour, comme les autres. | Conformisme | La pression du groupe passe avant son propre jugement.
+case | Un test de dépistage est fiable à 99 %, mais la maladie ne touche qu'une personne sur 10 000. Un test positif est donc le plus souvent une erreur. | Oubli du taux de base | Comme la maladie est très rare, les faux positifs sont bien plus nombreux que les vrais.
+case | Un graphique montre deux barres : l'une semble deux fois plus haute que l'autre, mais l'axe commence à 95 %. | Graphique trompeur | La différence réelle est minuscule ; c'est l'axe qui l'agrandit.

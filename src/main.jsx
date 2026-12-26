@@ -17,6 +17,7 @@ import { setSpeakingPref } from './speech.js';
 import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content, buildTough, setHooks, buildTones, buildWriting } from './engine.js';
 import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
+import { KnowledgeApp } from './knowledge.jsx';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
@@ -111,6 +112,13 @@ async function boot() {
   let code = savedLang();
   if (!code && hasSwedishProgress()) { code = 'sv'; saveLang('sv'); }
   if (!code) { render(<LanguagePicker progress={{}} />, root); return; }
+  // a knowledge module (general knowledge, critical thinking…) instead of a language
+  if (code.startsWith('k:')) {
+    document.documentElement.lang = 'fr';
+    const Switch = () => { const [pick, setPick] = useState(false); return pick ? <LanguagePicker current={code} progress={progressByLang(Object.values(LANGS))} onClose={() => setPick(false)} /> : <KnowledgeApp id={code.slice(2)} onSwitch={() => setPick(true)} />; };
+    render(<Switch />, root);
+    return;
+  }
   useLangMeta(code);
   document.documentElement.lang = 'en';
   await loadContent(code);

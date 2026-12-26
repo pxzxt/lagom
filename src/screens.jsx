@@ -6,6 +6,7 @@ import { L, LANGS, saveLang } from './lang.js';
 import { acc, accText, setStressShown, setAloud } from './accent.js';
 import { canRecognise, setSpeakingPref } from './speech.js';
 import { DialogueList } from './dialogue.jsx';
+import { MODULES, knowProgress } from './knowledge.jsx';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile, mergeStates } from './store.js';
 
@@ -341,7 +342,7 @@ export function Words({ state, setState, practise, go, tough }) {
             }} />
           </div>
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.5 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 5.0 · Swedish, Russian, French, Italian, Spanish and Chinese, plus general knowledge and critical thinking, each with its own progress.</p>
         </div>
       </aside>
     </main>
@@ -525,6 +526,20 @@ export function LanguagePicker({ current, onClose, progress = {} }) {
               <span style="font-size:14px;font-weight:600;color:var(--sage-deep)">{l.code === current ? 'Learning now' : progress[l.code] ? 'Continue' : 'Start'}</span>
             </button>
           ))}
+        </div>
+        <h2 style="margin:40px 0 0;font-size:22px;letter-spacing:-0.01em">Beyond languages <span style="font-weight:400;color:var(--muted);font-size:16px">· in French</span></h2>
+        <p style="margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--ink-2);max-width:56ch">The same memory science, for knowledge that serves everywhere.</p>
+        <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+          {MODULES.map((m) => { const k = 'k:' + m.id; const n = knowProgress(m.id); return (
+            <button class={'paper lang-card' + (k === current ? ' on' : '')} onClick={() => pick(k)}>
+              <span class="know-badge" aria-hidden="true">{m.id === 'culture' ? '✦' : m.id === 'pensee' ? '?' : '•'}</span>
+              <span style="flex:1;text-align:left">
+                <span lang="fr" style="display:block;font-family:var(--serif);font-size:24px;font-weight:600">{m.title}</span>
+                <span lang="fr" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{m.blurb}{n ? ` · ${n} cartes vues` : ''}</span>
+              </span>
+              <span style="font-size:14px;font-weight:600;color:var(--sage-deep)">{k === current ? 'Now' : n ? 'Continue' : 'Start'}</span>
+            </button>
+          ); })}
         </div>
       </div>
     </main>

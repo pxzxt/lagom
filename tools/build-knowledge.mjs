@@ -1,0 +1,44 @@
+// Builds the knowledge modules (general knowledge, critical thinking…) from content/knowledge/*.txt
+// into src/know-<id>.json. Card ids come from their text, so reordering cards keeps progress.
+// usage: node tools/build-knowledge.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const here = path.dirname(new URL(import.meta.url).pathname);
+const dir = path.join(here, '..', 'content', 'knowledge');
+const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 8);
+let failed = false;
+const index = [];
+for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
+  const mod = { id: '', title: '', blurb: '', decks: [], cards: [] };
+  let deck = null;
+  const errors = [];
+  fs.readFileSync(path.join(dir, file), 'utf8').split('\n').forEach((raw, n) => {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) return;
+    const p = line.split('|').map((x) => x.trim());
+    const where = `${file}:${n + 1}`;
+    if (p[0].startsWith('@module')) { mod.id = p[0].slice(8).trim(); mod.title = p[1]; mod.blurb = p[2] || ''; return; }
+    if (p[0].startsWith('@deck')) { deck = { id: p[0].slice(6).trim(), title: p[1] }; mod.decks.push(deck); return; }
+    if (!deck) { errors.push(`${where}: card before any @deck`); return; }
+    const t = p[0];
+    let c;
+    if (t === 'date') { const year = Number(p[1]); if (!Number.isFinite(year) || !p[2]) errors.push(`${where}: date needs year | event`); c = { type: 'date', year, event: p[2], note: p[3] || '' }; }
+    else if (t === 'fact') { if (p.length < 6) errors.push(`${where}: fact needs question | answer | 3 wrong answers`); c = { type: 'fact', q: p[1], a: p[2], wrong: p.slice(3, 6), note: p[6] || '' }; }
+    else if (t === 'concept') { c = { type: 'concept', name: p[1], def: p[2], ex: p[3] || '', tip: p[4] || '' }; if (!p[2]) errors.push(`${where}: concept needs a definition`); }
+    else if (t === 'case') { c = { type: 'case', text: p[1], answer: p[2], note: p[3] || '' }; }
+    else { errors.push(`${where}: unknown line type "${t}"`); return; }
+    c.deck = deck.id;
+    c.id = `${deck.id}-${hash(c.event || c.q || c.name || c.text)}`;
+    mod.cards.push(c);
+  });
+  const names = new Set(mod.cards.filter((c) => c.type === 'concept').map((c) => c.name));
+  mod.cards.filter((c) => c.type === 'case').forEach((c) => { if (!names.has(c.answer)) errors.push(`${file}: case answer "${c.answer}" is not a concept name`); });
+  const ids = new Set(); mod.cards.forEach((c) => { if (ids.has(c.id)) errors.push(`${file}: duplicate card ${c.id}`); ids.add(c.id); });
+  if (errors.length) { console.error(errors.join('\n')); failed = true; continue; }
+  fs.writeFileSync(path.join(here, '..', 'src', `know-${mod.id}.json`), JSON.stringify(mod));
+  index.push({ id: mod.id, title: mod.title, blurb: mod.blurb, count: mod.cards.length });
+  console.log(`OK [${mod.id}]: ${mod.cards.length} cards in ${mod.decks.length} decks`);
+}
+fs.writeFileSync(path.join(here, '..', 'src', 'know-index.json'), JSON.stringify(index));
+if (failed) process.exit(1);

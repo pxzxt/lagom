@@ -25,6 +25,8 @@ jobs:
       - run: npm ci
       - name: Build content (every sentence checked)
         run: for l in sv ru fr it es zh; do node content/build-content.mjs $l; done
+      - name: Build knowledge modules
+        run: node tools/build-knowledge.mjs
       - name: List texts to voice
         run: for l in sv ru fr it es zh; do node tools/audio-texts.mjs $l; done
       - name: Restore voice clips from earlier runs
