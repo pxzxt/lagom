@@ -134,6 +134,41 @@ for (const raw of fs.readFileSync(path.join(dir, 'stories.txt'), 'utf8').split('
   const segs = segment(sv.trim()).map((s) => (s.kind === 'word' ? resolve(s, knownMax, `story ${cur.id}`) : s));
   cur.paras.push({ segs, en: (en || '').trim() });
 }
+// ---- dialogues: you take part. "A:" lines are the other person; "> right = en || wrong = en || wrong = en" is your turn.
+const dialogues = [];
+const dFile = path.join(dir, 'dialogues.txt');
+if (fs.existsSync(dFile)) {
+  let d = null;
+  const seg = (t, where) => segment(t.trim()).map((s) => (s.kind === 'word' ? resolve(s, words.length, where) : s));
+  for (const raw of fs.readFileSync(dFile, 'utf8').split('\n')) {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) continue;
+    if (line.startsWith('@dialogue')) {
+      const [id, title, setting, partner] = line.slice(10).split('|').map((x) => x.trim());
+      d = { id, title, setting, partner: partner || '', lines: [] };
+      dialogues.push(d);
+      continue;
+    }
+    const where = `dialogue ${d.id}`;
+    if (line.startsWith('>')) {
+      const opts = line.slice(1).split(' || ').map((o) => { const [t, en] = o.split(' = '); return { segs: seg(t, where), en: (en || '').trim() }; });
+      if (opts.length < 2) errors.push(`${where}: your turn needs a right answer and at least one wrong one`);
+      d.lines.push({ who: 'you', segs: opts[0].segs, en: opts[0].en, options: opts });
+    } else {
+      const m = line.match(/^([^:]{1,24}):\s*(.*)$/);
+      if (!m) { errors.push(`${where}: line must start with "Name:" or ">"`); continue; }
+      const [t, en] = m[2].split(' = ');
+      d.lines.push({ who: 'them', name: m[1].trim(), segs: seg(t, where), en: (en || '').trim() });
+    }
+  }
+  // which unit makes every (non-pale) word of the dialogue known
+  const unitOf = new Map(); units.forEach((u, i) => u.words.forEach((w) => unitOf.set(w, i + 1)));
+  for (const dd of dialogues) {
+    const ws = dd.lines.flatMap((l) => (l.options ? l.options.flatMap((o) => o.segs) : l.segs)).filter((x) => x.kind === 'word' && !x.pale && !x.name && x.w !== undefined);
+    dd.after = ws.reduce((a, x) => Math.max(a, unitOf.get(x.w) || 0), 0);
+  }
+}
+
 for (const s of stories) {
   const ws = s.paras.flatMap((p) => p.segs.filter((x) => x.kind === 'word'));
   s.wordCount = ws.length;
@@ -168,7 +203,7 @@ if (fs.existsSync(pairFile)) {
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
-const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, freqTotal };
+const out = { words, units: units.map((u) => ({ title: u.title, words: u.words })), stories, dialogues, freqTotal };
 if (lang === 'ru') {
   // which vowel is stressed in each form shown to the learner (one-vowel words and ё need no mark)
   const VOW = /[аеёиоуыэюя]/g;
@@ -180,6 +215,7 @@ if (lang === 'ru') {
   };
   for (const w of out.words) { note(w.lemma); w.forms.forEach(note); w.ex.forEach((e) => e.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
   for (const st of out.stories) st.paras.forEach((p) => p.segs.forEach((x) => x.kind === 'word' && note(x.t)));
+  for (const d of out.dialogues) d.lines.forEach((l) => (l.options || [l]).forEach((o) => o.segs.forEach((x) => x.kind === 'word' && note(x.t))));
   out.stress = stress;
   if (missing.size) console.log(`stress missing for ${missing.size} forms: ${[...missing].join(' ')}`);
 }
@@ -188,6 +224,7 @@ if (lang === 'zh') {
   const squeeze = (segs) => segs.forEach((x) => { if (x.kind !== 'word') x.t = x.t.replace(/\s+/g, ''); });
   for (const w of out.words) w.ex.forEach((e) => squeeze(e.segs));
   for (const st of out.stories) { st.paras.forEach((p) => squeeze(p.segs)); st.title = st.title.replace(/\s+/g, ''); }
+  for (const d of out.dialogues) { d.title = d.title.replace(/\s+/g, ''); d.lines.forEach((l) => (l.options || [l]).forEach((o) => squeeze(o.segs))); }
   // pinyin for every word shown (data/zh_pinyin.tsv from tools/make-zh-pinyin.py, fixes in content/zh/pinyin.txt)
   const pyMap = new Map();
   const pyFile = path.join(here, '..', 'data', 'zh_pinyin.tsv');
@@ -198,10 +235,11 @@ if (lang === 'zh') {
   const note = (t) => { if (!/\p{Script=Han}/u.test(t) || pinyin[t]) return; if (pyMap.has(t)) pinyin[t] = pyMap.get(t); else missing.add(t); };
   for (const w of out.words) { note(w.lemma); w.forms.forEach(note); w.ex.forEach((e) => e.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
   for (const st of out.stories) { note(st.title); st.paras.forEach((p) => p.segs.forEach((x) => x.kind === 'word' && note(x.t))); }
+  for (const d of out.dialogues) { note(d.title); d.lines.forEach((l) => (l.options || [l]).forEach((o) => o.segs.forEach((x) => x.kind === 'word' && note(x.t)))); }
   out.pinyin = pinyin;
   if (missing.size) console.log(`pinyin missing for ${missing.size} words (run tools/make-zh-pinyin.py): ${[...missing].slice(0, 30).join(' ')}`);
 }
 fs.writeFileSync(OUT, JSON.stringify(out));
 const cover = words.reduce((a, w) => a + w.count, 0) / freqTotal;
-console.log(`OK [${lang}]: ${words.length} words, ${units.length} units, ${stories.length} stories. All known = ${(cover * 100).toFixed(1)} % of everyday words.`);
+console.log(`OK [${lang}]: ${words.length} words, ${units.length} units, ${stories.length} stories, ${dialogues.length} dialogues. All known = ${(cover * 100).toFixed(1)} % of everyday words.`);
 for (const s of stories) console.log(`  story ${s.id}: ${s.wordCount} words, ${s.paleCount} new (${((1 - s.paleCount / s.wordCount) * 100).toFixed(1)} % known)`);

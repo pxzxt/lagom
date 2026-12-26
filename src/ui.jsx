@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'preact/hooks';
-import { hint, pyOf } from './translit.js';
+import { hint, pyOf, pyIn } from './translit.js';
 import { aloudOn } from './accent.js';
 import { L } from './lang.js';
 import { acc } from './accent.js';
@@ -60,9 +60,10 @@ export function showGloss(el, lemma, en) {
 
 // Swedish text. known: Set of word ids the learner knows. hideTarget: render an input slot instead.
 // A word with its pinyin above it (Chinese), otherwise the word as usual
-export const rb = (t) => { const p = pyOf(t); return p ? <ruby>{t}<rt>{p}</rt></ruby> : acc(t); };
+export const rb = (t, next) => { const p = next ? pyIn(t, next) : pyOf(t); return p ? <ruby>{t}<rt>{p}</rt></ruby> : acc(t); };
 
 export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }) {
+  const nextWord = (i) => { for (let k = i + 1; k < segs.length; k++) { if (segs[k].kind === 'word') return segs[k].t; if (segs[k].t.trim()) return null; } return null; };
   return segs.map((s, i) => {
     if (s.kind === 'sep') return s.t;
     if (s.target && slot) return <span key={i}>{slot}</span>;
@@ -75,11 +76,11 @@ export function Sv({ segs, known, highlight, slot, tappable = true, inkTargets }
     const lemma = s.w !== undefined ? words[s.w].lemma : s.t;
     const pw = s.w !== undefined && words[s.w].pair !== undefined ? words[words[s.w].pair] : null;
     const en = (s.gloss || (s.w !== undefined ? words[s.w].en : '')) + (pw && !s.gloss ? ` · pair: ${pw.lemma}` : '');
-    if (!tappable || s.name || !en) return <span key={i} class={cls} style={inkTargets && s.target ? { animationDelay: `${300 + (inkTargets.delay || 0)}ms` } : null}>{rb(s.t)}</span>;
+    if (!tappable || s.name || !en) return <span key={i} class={cls} style={inkTargets && s.target ? { animationDelay: `${300 + (inkTargets.delay || 0)}ms` } : null}>{rb(s.t, nextWord(i))}</span>;
     return (
       <span key={i} class={cls + ' w-tap'} role="button" tabIndex={0} aria-label={`${s.t}: ${en}`}
         onClick={(e) => showGloss(e.currentTarget, lemma, en)}
-        onKeyDown={(e) => { if (e.key === 'Enter') showGloss(e.currentTarget, lemma, en); }}>{rb(s.t)}</span>
+        onKeyDown={(e) => { if (e.key === 'Enter') showGloss(e.currentTarget, lemma, en); }}>{rb(s.t, nextWord(i))}</span>
     );
   });
 }

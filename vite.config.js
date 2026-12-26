@@ -30,10 +30,14 @@ export default defineConfig({
         // the app itself is saved on install; voice clips are saved per language in the background
         // fonts: modern woff2 only, and only the latin and cyrillic subsets the three languages use
         globPatterns: ['**/*.{js,css,html,png,woff2,json}'],
-        globIgnores: ['audio/**', '**/*-vietnamese-*', '**/*-latin-ext-*', '**/*-cyrillic-ext-*', '**/*-greek-*'],
+        globIgnores: ['audio/**', 'strokes/**', '**/*-vietnamese-*', '**/*-latin-ext-*', '**/*-cyrillic-ext-*', '**/*-greek-*'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [{
+          urlPattern: ({ url }) => url.pathname.includes('/strokes/'),
+          handler: 'CacheFirst',
+          options: { cacheName: 'lagom-strokes', cacheableResponse: { statuses: [0, 200] } },
+        }, {
           urlPattern: ({ url }) => url.pathname.includes('/audio/'),
           handler: 'CacheFirst',
           options: { cacheName: 'lagom-audio', rangeRequests: true, cacheableResponse: { statuses: [0, 200] } },

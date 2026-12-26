@@ -1,3 +1,4 @@
+import { pyOf } from './translit.js';
 import { speakingReady } from './speech.js';
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
 import { hasPicture } from './pictures.js';
@@ -298,6 +299,10 @@ export function buildRound(state, { extra = 0, voice = false, short = false, bus
     items.splice(Math.floor(items.length * 0.6), 0, { type: 'listen', w: id, ex: pickExample(id) });
   }
   if (speakingReady(state)) addSpeaking(state, items, short || busy ? 1 : 2);
+  // Chinese: write two of today's new characters stroke by stroke
+  if (L.code === 'zh' && !busy) {
+    fresh.filter(traceable).slice(0, short ? 1 : 2).forEach((id, k) => items.splice(Math.min(items.length, Math.floor(items.length * (k ? 0.8 : 0.55))), 0, { type: 'trace', w: id }));
+  }
   return { mode: 'learn', items, fresh, startedAt: Date.now() };
 }
 
@@ -409,14 +414,32 @@ export function addDay(state, patch) {
   return { ...state, days: { ...state.days, [k]: { ...d, ...patch(d) } } };
 }
 
+const practised = (d) => !!d && ((d.total || 0) > 0 || (d.ms || 0) > 60000 || (d.newWords || []).length > 0);
+// Days in a row with practice. One rest day per 7 days doesn't break it, and today doesn't count against you yet.
 export function streakDays(state) {
-  let n = 0;
-  for (let t = Date.now(); ; t -= DAY) {
-    const d = state.days[today(new Date(t))];
-    if (d && d.total > 0) n++;
-    else if (n > 0 || t < Date.now() - DAY) break;
+  let n = 0, gaps = [], t = Date.now();
+  if (!practised(state.days[today(new Date(t))])) t -= DAY;
+  for (let k = 0; k < 2000; k++, t -= DAY) {
+    if (practised(state.days[today(new Date(t))])) { n++; continue; }
+    gaps = gaps.filter((g) => g - k < 7);
+    if (n === 0 || gaps.length) break;
+    gaps.push(k);
   }
   return n;
+}
+// Monday-first week: { days: [{ key, done, isToday, future }], minutes, words, right, total }
+export function weekStats(state, back = 0) {
+  const now = new Date(); const dow = (now.getDay() + 6) % 7;
+  const mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() - dow - back * 7);
+  const out = { days: [], minutes: 0, words: 0, right: 0, total: 0, active: 0, key: today(mon) };
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i); const key = today(d); const x = state.days[key];
+    const done = practised(x);
+    out.days.push({ key, done, isToday: key === today(), future: d > now && key !== today() });
+    if (x) { out.minutes += Math.round((x.ms || 0) / 60000); out.words += (x.newWords || []).length; out.right += x.right || 0; out.total += x.total || 0; }
+    if (done) out.active++;
+  }
+  return out;
 }
 
 // ---------- words you struggle with ----------
@@ -487,4 +510,18 @@ export function buildTough(state, { size = 8 } = {}) {
   // spaced: the last check of each word comes after the others
   shuffle(ids).forEach((id) => recall.push({ type: hasPicture(words[id].pic) ? 'picture' : 'meaning', w: id, ex: pickExample(id), practice: true, tough: true, final: true }));
   return { mode: 'tough', items: [...items, ...recall], fresh: [], startedAt: Date.now() };
+}
+
+// ---------- Chinese: tones and characters ----------
+export const traceable = (id) => { const l = words[id].lemma; return l.length <= 2 && /^[\u3400-\u9fff]+$/.test(l); };
+export const toneable = (id) => { const p = pyOf(words[id].lemma); return !!p && /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(p) && [...words[id].lemma].length <= 3; };
+// A 3-minute ear-training session on the tones of words you already know.
+export function buildTones(state, { size = 14 } = {}) {
+  const ids = shuffle(state.introduced.filter(toneable)).slice(0, size);
+  return { mode: 'tones', items: ids.map((id) => ({ type: 'tone', w: id, practice: true })), fresh: [], startedAt: Date.now() };
+}
+// Write characters you know, weakest first.
+export function buildWriting(state, { size = 8 } = {}) {
+  const ids = state.introduced.filter(traceable).map((id) => ({ id, s: (state.cards[id] ? 1 / (1 + state.cards[id].stability) : 1) + Math.random() * 0.3 })).sort((a, b) => b.s - a.s).slice(0, size).map((x) => x.id);
+  return { mode: 'writing', items: ids.map((id) => ({ type: 'trace', w: id, practice: true })), fresh: [], startedAt: Date.now() };
 }

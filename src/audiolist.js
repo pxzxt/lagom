@@ -13,6 +13,10 @@ export function audioTexts(c, notes = [], extra = []) {
     texts.add(join(p.segs));
     p.segs.filter((x) => x.kind === 'word').forEach((x) => texts.add(x.t));
   });
+  for (const d of c.dialogues || []) d.lines.forEach((l) => (l.options || [l]).forEach((o) => {
+    texts.add(join(o.segs));
+    o.segs.filter((x) => x.kind === 'word').forEach((x) => texts.add(x.t));
+  }));
   for (const n of notes) n.ex.forEach(([sv]) => texts.add(sv.replace(/\*/g, '').replace(/→/g, ',')));
   extra.forEach((t) => texts.add(t));
   const list = [...texts].map((t) => sayText(t)).filter(Boolean);

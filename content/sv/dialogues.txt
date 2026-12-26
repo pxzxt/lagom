@@ -1,0 +1,56 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+@dialogue kafe | På kaféet | You're in a café. Order something to drink. | Café
+Barista: Hej! Vad vill du ha? = Hi! What would you like?
+> En kaffe, tack. = A coffee, please. || Jag bor i Stockholm. = I live in Stockholm. || Klockan är sex. = It's six o'clock.
+Barista: Med mjölk? = With milk?
+> Ja, gärna. = Yes, please. || Nej, jag heter Anna. = No, my name is Anna. || Han är min bror. = He's my brother.
+Barista: Vill du ha något att äta också? = Would you like something to eat too?
+> Nej tack, bara kaffe. = No thanks, just coffee. || Jag är trött i dag. = I'm tired today. || Var är tåget? = Where is the train?
+Barista: Det blir trettio kronor. = That's thirty kronor.
+> Varsågod. = Here you are. || God natt! = Good night! || Jag förstår inte svenska. = I don't understand Swedish.
+Barista: Tack så mycket! Ha en bra dag! = Thank you very much! Have a good day!
+
+@dialogue ny-van | En ny vän | At a party, someone starts talking to you. | Erik
+Erik: Hej! Jag heter Erik. Vad heter du? = Hi! I'm Erik. What's your name?
+> Hej! Jag heter ^Anton{a name}. = Hi! My name is Anton. || Det är kallt i dag. = It's cold today. || Jag vill ha en kaffe. = I'd like a coffee.
+Erik: Trevligt! Var kommer du ifrån? = Nice to meet you! Where are you from?
+> Jag kommer från ^Frankrike{France}. = I'm from France. || Jag är tjugo år. = I'm twenty. || Klockan är åtta. = It's eight o'clock.
+Erik: Vad gör du i Sverige? = What are you doing in Sweden?
+> Jag arbetar här och lär mig svenska. = I work here and I'm learning Swedish. || Jag har två katter. = I have two cats. || Maten är god. = The food is good.
+Erik: Du pratar bra svenska! = You speak good Swedish!
+> Tack, men jag lär mig fortfarande. = Thanks, but I'm still learning. || Nej, jag är inte hungrig. = No, I'm not hungry. || Bussen är sen. = The bus is late.
+Erik: Vill du ses igen nästa vecka? = Would you like to meet again next week?
+> Ja, gärna! = Yes, I'd love to! || Det regnar. = It's raining. || Jag heter Erik. = My name is Erik.
+
+@dialogue vagen | Var ligger stationen? | You're lost in town. Ask someone the way to the station. | A woman
+Kvinna: Hej, kan jag hjälpa dig? = Hi, can I help you?
+> Ja, var ligger stationen? = Yes, where is the station? || Jag är hungrig. = I'm hungry. || Jag har en hund. = I have a dog.
+Kvinna: Gå ^rakt{straight} fram och sedan till vänster. = Go straight ahead and then left.
+> Är det långt? = Is it far? || Jag gillar kaffe. = I like coffee. || Det är min mamma. = That's my mum.
+Kvinna: Nej, det tar bara fem minuter. = No, it only takes five minutes.
+> Tack så mycket! = Thank you very much! || God morgon! = Good morning! || Jag är inte trött. = I'm not tired.
+Kvinna: Ingen ^orsak{reason}. Lycka till! = You're welcome. Good luck!
+
+@dialogue affaren | I affären | You're shopping for a jacket. | Shop assistant
+Expedit: Hej! Kan jag hjälpa dig med något? = Hi! Can I help you with anything?
+> Ja, jag letar efter en jacka. = Yes, I'm looking for a jacket. || Jag bor här. = I live here. || Det är söndag. = It's Sunday.
+Expedit: Vilken färg vill du ha? = What colour would you like?
+> En blå, tack. = A blue one, please. || Klockan tre. = At three o'clock. || Jag är trettio år. = I'm thirty.
+Expedit: Här är en blå jacka. Vill du prova den? = Here's a blue jacket. Would you like to try it on?
+> Ja, gärna. Vad kostar den? = Yes, please. How much is it? || Nej, jag har ingen bil. = No, I don't have a car. || Jag äter fisk. = I eat fish.
+Expedit: Den kostar ^sexhundra{six hundred} kronor. = It costs six hundred kronor.
+> Den är lite dyr, men jag tar den. = It's a bit expensive, but I'll take it. || Han heter Erik. = His name is Erik. || Det är varmt i dag. = It's warm today.
+Expedit: Toppen! Kortet här, tack. = Great! Card here, please.
+
+@dialogue telefon | Ska vi ses? | Your friend Sara calls you about the weekend. | Sara
+Sara: Hej! Vad gör du på lördag? = Hi! What are you doing on Saturday?
+> Inget särskilt. Varför? = Nothing special. Why? || Jag heter Sara. = My name is Sara. || Det är en katt. = It's a cat.
+Sara: Vill du gå på ^bio{cinema} med mig? = Would you like to go to the cinema with me?
+> Ja, gärna! Vilken tid? = Yes, I'd love to! What time? || Nej, jag är från Sverige. = No, I'm from Sweden. || Jag dricker te. = I drink tea.
+Sara: Klockan sju. Vi kan äta innan. = At seven. We can eat first.
+> Bra idé. Var ska vi ses? = Good idea. Where shall we meet? || Jag har ont i huvudet. = I have a headache. || Bussen är röd. = The bus is red.
+Sara: Vid stationen, halv sex. = At the station, half past five.
+> Perfekt. Vi ses på lördag! = Perfect. See you on Saturday! || Jag förstår inte. = I don't understand. || Det regnar inte. = It's not raining.
+Sara: Ha det bra! = Take care!

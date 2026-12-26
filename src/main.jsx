@@ -14,7 +14,9 @@ registerSW({
   },
 });
 import { setSpeakingPref } from './speech.js';
-import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content, buildTough, setHooks } from './engine.js';
+import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content, buildTough, setHooks, buildTones, buildWriting } from './engine.js';
+import { prefetchStrokes } from './zh-extra.jsx';
+import { Dialogue } from './dialogue.jsx';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
@@ -31,13 +33,14 @@ function App() {
   const [route, setRoute] = useState('today');
   const [session, setSession] = useState(null);
   const [reading, setReading] = useState(null);
+  const [talking, setTalking] = useState(null);
   const ref = useRef(null);
   const voice = true; // the built-in voice is always there
   const [round, setRound] = useState(0);
   const [abc, setAbc] = useState(null); // Russian alphabet part being learnt
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); }); }, []);
+  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); if (L.code === 'zh') prefetchStrokes(s.introduced); }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;
@@ -69,6 +72,16 @@ function App() {
       onPractice={() => open(buildPractice(ref.current, { voice }))}
       onLearnUnit={learnUnit} /><GlossLayer /></>;
   }
+  if (talking) {
+    const known = new Set(state.introduced);
+    return (
+      <div class="session">
+        <header class="sbar"><button class="icon-btn" aria-label="Back to stories" onClick={() => setTalking(null)}>{Icon.back}</button></header>
+        <Dialogue key={talking.id} d={talking} known={known} onDone={() => { setState((s) => ({ ...s, dialoguesDone: [...new Set([...(s.dialoguesDone || []), talking.id])] })); setTalking(null); }} />
+        <GlossLayer />
+      </div>
+    );
+  }
   if (reading) {
     const known = new Set(state.introduced);
     return (
@@ -82,10 +95,10 @@ function App() {
   return (
     <div class="shell">
       <Rail route={route} go={setRoute} />
-      {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} />}
+      {route === 'today' && <Today state={state} setState={setState} go={setRoute} alphabet={alphabet} start={() => open(buildRound(state, { voice, short: isPhone() }))} startBusy={() => open(buildRound(state, { voice, busy: true }))} startExtra={() => open(buildRound(state, { voice, extra: 10 }))} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} tones={() => open(buildTones(state))} writing={() => open(buildWriting(state))} />}
       {route === 'lang' && <LanguagePicker current={L.code} progress={progressByLang(Object.values(LANGS))} onClose={() => setRoute('today')} />}
       {route === 'path' && <Path state={state} setState={setState} learnUnit={learnUnit} check={check} />}
-      {route === 'stories' && <Stories state={state} read={setReading} />}
+      {route === 'stories' && <Stories state={state} read={setReading} talk={setTalking} />}
       {route === 'words' && <Words state={state} setState={setState} go={setRoute} practise={() => open(buildPractice(state, { voice }))} tough={() => open(buildTough(state))} />}
       <GlossLayer />
     </div>

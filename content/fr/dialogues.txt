@@ -1,0 +1,56 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+@dialogue kafe | Au café | You're in a café. Order something to drink. | Waiter
+Serveur : Bonjour ! Qu'est-ce que vous voulez ? = Hello! What would you like?
+> Un café, s'il vous plaît. = A coffee, please. || J'habite à Paris. = I live in Paris. || Il est six heures. = It's six o'clock.
+Serveur : Avec du lait ? = With milk?
+> Oui, merci. = Yes, thank you. || Non, je m'appelle Anna. = No, my name is Anna. || C'est mon frère. = That's my brother.
+Serveur : Vous voulez manger quelque chose aussi ? = Would you like something to eat too?
+> Non merci, ^juste{just} un café. = No thanks, just a coffee. || Je suis fatigué aujourd'hui. = I'm tired today. || Où est le train ? = Where is the train?
+Serveur : Ça fait trois euros. = That's three euros.
+> ^Voilà{here you are}. = Here you are. || Bonne nuit ! = Good night! || Je ne comprends pas le français. = I don't understand French.
+Serveur : Merci beaucoup ! Bonne journée ! = Thank you very much! Have a good day!
+
+@dialogue ny-van | Un nouvel ami | At a party, someone starts talking to you. | Paul
+Paul : Salut ! Je m'appelle Paul. Et toi ? = Hi! I'm Paul. And you?
+> Salut ! Moi, c'est ^Anton{a name}. = Hi! I'm Anton. || Il fait froid aujourd'hui. = It's cold today. || Je voudrais un café. = I'd like a coffee.
+Paul : ^Enchanté{nice to meet you} ! Tu viens d'où ? = Nice to meet you! Where are you from?
+> Je viens de ^Suède{Sweden}. = I'm from Sweden. || J'ai vingt ans. = I'm twenty. || Il est huit heures. = It's eight o'clock.
+Paul : Qu'est-ce que tu fais en France ? = What are you doing in France?
+> Je travaille ici et j'apprends le français. = I work here and I'm learning French. || J'ai deux chats. = I have two cats. || Le repas est bon. = The meal is good.
+Paul : Tu parles bien français ! = You speak good French!
+> Merci, mais j'apprends encore. = Thanks, but I'm still learning. || Non, je n'ai pas faim. = No, I'm not hungry. || Le bus est en retard. = The bus is late.
+Paul : On se ^revoit{see again} la semaine prochaine ? = Shall we meet again next week?
+> Oui, avec ^plaisir{pleasure} ! = Yes, with pleasure! || Il pleut. = It's raining. || Je m'appelle Paul. = My name is Paul.
+
+@dialogue vagen | Où est la gare ? | You're lost in town. Ask someone the way to the station. | A woman
+Une femme : Bonjour, je peux vous aider ? = Hello, can I help you?
+> Oui, où est la gare, s'il vous plaît ? = Yes, where is the station, please? || J'ai faim. = I'm hungry. || J'ai un chien. = I have a dog.
+Une femme : Allez tout droit, puis à gauche. = Go straight on, then left.
+> C'est loin ? = Is it far? || J'aime le café. = I like coffee. || C'est ma mère. = That's my mother.
+Une femme : Non, c'est à cinq minutes. = No, it's five minutes away.
+> Merci beaucoup ! = Thank you very much! || Bonjour ! = Hello! || Je ne suis pas fatigué. = I'm not tired.
+Une femme : De rien. Bonne journée ! = You're welcome. Have a good day!
+
+@dialogue affaren | Dans le magasin | You're shopping for a jacket. | Shop assistant
+Vendeuse : Bonjour ! Je peux vous aider ? = Hello! Can I help you?
+> Oui, je cherche une ^veste{jacket}. = Yes, I'm looking for a jacket. || J'habite ici. = I live here. || C'est dimanche. = It's Sunday.
+Vendeuse : Vous voulez quelle couleur ? = What colour would you like?
+> Bleue, s'il vous plaît. = Blue, please. || À trois heures. = At three o'clock. || J'ai trente ans. = I'm thirty.
+Vendeuse : ^Voici{here is} une ^veste{jacket} bleue. Vous voulez l'essayer ? = Here's a blue jacket. Would you like to try it on?
+> Oui. Elle coûte combien ? = Yes. How much is it? || Non, je n'ai pas de voiture. = No, I don't have a car. || Je mange du poisson. = I eat fish.
+Vendeuse : Elle coûte soixante euros. = It costs sixty euros.
+> C'est un peu cher, mais je la prends. = It's a bit expensive, but I'll take it. || Il s'appelle Paul. = His name is Paul. || Il fait chaud aujourd'hui. = It's hot today.
+Vendeuse : Parfait ! Vous payez par carte ? = Perfect! Are you paying by card?
+
+@dialogue telefon | On se voit ? | Your friend Claire calls you about the weekend. | Claire
+Claire : Salut ! Tu fais quoi samedi ? = Hi! What are you doing on Saturday?
+> Rien de spécial. Pourquoi ? = Nothing special. Why? || Je m'appelle Claire. = My name is Claire. || C'est un chat. = It's a cat.
+Claire : Tu veux aller au cinéma avec moi ? = Do you want to go to the cinema with me?
+> Oui, avec ^plaisir{pleasure} ! À quelle heure ? = Yes, I'd love to! What time? || Non, je viens de France. = No, I'm from France. || Je bois du thé. = I drink tea.
+Claire : À sept heures. On peut manger avant. = At seven. We can eat before.
+> Bonne idée. On se ^retrouve{meet} où ? = Good idea. Where shall we meet? || J'ai mal à la tête. = I have a headache. || Le bus est rouge. = The bus is red.
+Claire : Devant la gare, à six heures. = In front of the station, at six.
+> Parfait. À samedi ! = Perfect. See you Saturday! || Je ne comprends pas. = I don't understand. || Il ne pleut pas. = It's not raining.
+Claire : Salut, à samedi ! = Bye, see you Saturday!

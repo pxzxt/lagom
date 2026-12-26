@@ -1,0 +1,57 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+
+@dialogue kafe | Al bar | You're in a café. Order something to drink. | Barista
+Barista: Buongiorno! Cosa prende? = Good morning! What will you have?
+> Un caffè, per favore. = A coffee, please. || Abito a Roma. = I live in Rome. || Sono le sei. = It's six o'clock.
+Barista: Con il latte? = With milk?
+> Sì, grazie. = Yes, thank you. || No, mi chiamo Anna. = No, my name is Anna. || È mio fratello. = He's my brother.
+Barista: Vuole anche qualcosa da mangiare? = Would you also like something to eat?
+> No grazie, solo un caffè. = No thanks, just a coffee. || Oggi sono stanco. = I'm tired today. || Dov'è il treno? = Where is the train?
+Barista: Sono due euro. = That's two euros.
+> Ecco. = Here you are. || ^Buonanotte{good night}! = Good night! || Non capisco l'italiano. = I don't understand Italian.
+Barista: Grazie mille! Buona giornata! = Thanks a lot! Have a nice day!
+
+@dialogue ny-van | Un nuovo amico | At a party, someone starts talking to you. | Marco
+Marco: Ciao! Mi chiamo Marco. E tu? = Hi! I'm Marco. And you?
+> Ciao! Mi chiamo ^Anton{a name}. = Hi! My name is Anton. || Oggi fa freddo. = It's cold today. || Vorrei un caffè. = I'd like a coffee.
+Marco: Piacere! Di dove sei? = Nice to meet you! Where are you from?
+> Sono ^svedese{Swedish}. = I'm Swedish. || Ho venti anni. = I'm twenty. || Sono le otto. = It's eight o'clock.
+Marco: Cosa fai in Italia? = What are you doing in Italy?
+> Lavoro qui e studio l'italiano. = I work here and I'm studying Italian. || Ho due gatti. = I have two cats. || Il pranzo è buono. = Lunch is good.
+Marco: Parli bene l'italiano! = You speak Italian well!
+> Grazie, ma sto ancora ^imparando{learning}. = Thanks, but I'm still learning. || No, non ho fame. = No, I'm not hungry. || L'autobus è in ritardo. = The bus is late.
+Marco: Ci vediamo la settimana prossima? = Shall we meet next week?
+> Sì, ^volentieri{gladly}! = Yes, gladly! || Piove. = It's raining. || Mi chiamo Marco. = My name is Marco.
+
+@dialogue vagen | Dov'è la stazione? | You're lost in town. Ask someone the way to the station. | A woman
+Signora: Buongiorno, posso ^aiutarla{help you}? = Good morning, can I help you?
+> Sì, dov'è la stazione, per favore? = Yes, where is the station, please? || Ho fame. = I'm hungry. || Ho un cane. = I have a dog.
+Signora: ^Vada{go} sempre dritto, poi a sinistra. = Go straight on, then left.
+> È lontano? = Is it far? || Mi piace il caffè. = I like coffee. || È mia madre. = That's my mother.
+Signora: No, sono cinque minuti. = No, it's five minutes.
+> Grazie mille! = Thanks a lot! || Buongiorno! = Good morning! || Non sono stanco. = I'm not tired.
+Signora: Prego. Buona giornata! = You're welcome. Have a nice day!
+
+@dialogue affaren | In negozio | You're shopping for a jacket. | Shop assistant
+Commessa: Buongiorno! Posso ^aiutarla{help you}? = Good morning! Can I help you?
+> Sì, cerco una giacca. = Yes, I'm looking for a jacket. || Abito qui. = I live here. || È domenica. = It's Sunday.
+Commessa: Di che colore? = What colour?
+> Blu, per favore. = Blue, please. || Alle tre. = At three. || Ho trenta anni. = I'm thirty.
+Commessa: Ecco una giacca blu. La vuole provare? = Here's a blue jacket. Would you like to try it on?
+> Sì. Quanto costa? = Yes. How much is it? || No, non ho la macchina. = No, I don't have a car. || Mangio il pesce. = I eat fish.
+Commessa: Costa ^sessanta{sixty} euro. = It costs sixty euros.
+> È un po' cara, ma la prendo. = It's a bit expensive, but I'll take it. || Si chiama Marco. = His name is Marco. || Oggi fa caldo. = It's hot today.
+Commessa: Perfetto! Paga con la carta? = Perfect! Are you paying by card?
+
+@dialogue telefon | Ci vediamo? | Your friend Giulia calls you about the weekend. | Giulia
+Giulia: Ciao! Cosa fai sabato? = Hi! What are you doing on Saturday?
+> Niente di speciale. Perché? = Nothing special. Why? || Mi chiamo Giulia. = My name is Giulia. || È un gatto. = It's a cat.
+Giulia: Vuoi andare al cinema con me? = Do you want to go to the cinema with me?
+> Sì, ^volentieri{gladly}! A che ora? = Yes, gladly! What time? || No, sono italiano. = No, I'm Italian. || Bevo il tè. = I drink tea.
+Giulia: Alle sette. Possiamo mangiare prima. = At seven. We can eat first.
+> Buona idea. Dove ci vediamo? = Good idea. Where shall we meet? || Ho mal di testa. = I have a headache. || L'autobus è rosso. = The bus is red.
+Giulia: Davanti alla stazione, alle sei. = In front of the station, at six.
+> Perfetto. A sabato! = Perfect. See you Saturday! || Non capisco. = I don't understand. || Non piove. = It's not raining.
+Giulia: Ciao, a sabato! = Bye, see you Saturday!

@@ -6,6 +6,7 @@ import { L } from './lang.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
 import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb } from './ui.jsx';
+import { ToneItem, TraceItem } from './zh-extra.jsx';
 import { recognise, compare, speechErrorText, blockSpeaking, micAvailable } from './speech.js';
 
 const shuffle = (a) => { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
@@ -879,7 +880,7 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
   const moreNew = Math.min(10, Math.max(0, goal - learned), nextNewWords(state, 99).length);
   const hasNext = moreNew > 0 || due > 0;
   const mins = Math.max(1, Math.round((Date.now() - session.startedAt) / 60000));
-  const practice = session.mode === 'practice' || session.mode === 'tough';
+  const practice = ['practice', 'tough', 'tones', 'writing'].includes(session.mode);
   const title = practice ? L.goodPractice : fresh.length ? L.more(fresh.length) : L.goodWork;
   const gain = Math.round(after * 100) - Math.round(before * 100);
   // ignore taps for a moment so a quick double tap on the last answer can't skip this screen
@@ -964,6 +965,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   const missedHere = useRef(new Set());
   const answer = (r, hint, picked) => {
     const key = item.w;
+    if (item.type === 'tone') { setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 })); return; }
     if (r === 'wrong' && !item.check) { const first = !missedHere.current.has(key); missedHere.current.add(key); setState((s) => noteMiss(s, key, picked, first)); }
     // a tough word recalled cleanly all through its session counts as fixed
     if (item.final && r !== 'wrong' && !missedHere.current.has(key)) setState((s) => fixTough(s, key));
@@ -989,7 +991,7 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
   };
 
   const total = queue.length + (story ? 1 : 0);
-  const label = session.mode === 'tough' ? `Tough words · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'check' ? `Quick check · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
+  const label = session.mode === 'tones' ? `Tones · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'writing' ? `Writing · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'tough' ? `Tough words · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'practice' ? `Practice · ${Math.min(i + 1, queue.length)} of ${queue.length}` : session.mode === 'check' ? `Quick check · ${Math.min(i + 1, queue.length)} of ${queue.length}` : `${Math.min(i + 1, total)} of ${total}`;
 
   return (
     <div class="session">
@@ -1005,6 +1007,8 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />
           : item.type === 'gcheck' ? <GramCheck key={i} item={item} onNext={next} />
+          : item.type === 'tone' ? <ToneItem key={i} item={item} onAnswer={answer} onNext={next} />
+          : item.type === 'trace' ? <TraceItem key={i} item={item} onNext={next} />
           : item.type === 'tough' ? <Tough key={i} item={item} known={known} state={state} setState={setState} onNext={next} />
           : item.type === 'picture' ? <Picture key={i} item={item} known={known} onAnswer={answer} onNext={next} />
           : item.type === 'translate' ? <Translate key={i} item={item} known={known} onAnswer={answer} onNext={next} />

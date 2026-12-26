@@ -1,0 +1,60 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+# Chinese: separate words with spaces, as in words.txt.
+
+@dialogue kafe | 在 咖啡馆 | You're in a café. Order something to drink. | Waiter
+服务员: 你好 ！ 你 要 什么 ？ = Hello! What would you like?
+> 我 要 一 杯 咖啡 ， 谢谢 。 = A coffee, please. || 我 住 在 北京 。 = I live in Beijing. || 现在 六 点 。 = It's six o'clock.
+服务员: 要 牛奶 吗 ？ = Would you like milk?
+> 要 一点儿 ， 谢谢 。 = A little, thanks. || 不 ， 我 叫 安娜 。 = No, my name is Anna. || 他 是 我 哥哥 。 = He's my older brother.
+服务员: 你 还 要 吃 什么 吗 ？ = Would you like something to eat too?
+> 不 要 了 ， 谢谢 。 = No more, thanks. || 我 今天 很 累 。 = I'm tired today. || 火车 在 哪儿 ？ = Where is the train?
+服务员: 一共 三 十 块 。 = Thirty yuan altogether.
+> 可以 用 手机 付钱 吗 ？ = Can I pay with my phone? || ^晚安{good night} ！ = Good night! || 我 不 会 说 中文 。 = I can't speak Chinese.
+服务员: 可以 。 谢谢 ！ 再见 ！ = Sure. Thank you! Goodbye!
+
+@dialogue ny-van | 认识 新 朋友 | At a party, someone starts talking to you. | Wang Ming
+王明: 你好 ！ 我 叫 王明 。 你 叫 什么 名字 ？ = Hi! I'm Wang Ming. What's your name?
+> 你好 ！ 我 叫 大卫 。 = Hi! My name is David. || 今天 很 冷 。 = It's cold today. || 我 要 一 杯 咖啡 。 = I'd like a coffee.
+王明: 很 高兴 认识 你 ！ 你 是 哪 ^国{country} 人 ？ = Nice to meet you! Which country are you from?
+> 我 是 英国人 。 = I'm British. || 我 二 十 岁 。 = I'm twenty. || 现在 八 点 。 = It's eight o'clock.
+王明: 你 在 中国 做 什么 ？ = What are you doing in China?
+> 我 在 这儿 工作 ， 也 学习 中文 。 = I work here and I'm also learning Chinese. || 我 有 两 只 猫 。 = I have two cats. || 菜 很 好吃 。 = The food is delicious.
+王明: 你 的 中文 说 得 很 好 ！ = Your Chinese is very good!
+> 谢谢 ， 我 还 在 学 。 = Thanks, I'm still learning. || 不 ， 我 不 饿 。 = No, I'm not hungry. || 公交车 来 晚 了 。 = The bus is late.
+王明: 下 个 星期 我们 再 见面 ， 好 吗 ？ = Shall we meet again next week?
+> 好 啊 ！ = Sure! || 下雨 了 。 = It's raining. || 我 叫 王明 。 = My name is Wang Ming.
+
+@dialogue vagen | 火车 站 在 哪儿 ？ | You're lost in town. Ask someone the way to the station. | A woman
+阿姨: 你好 ， 你 需要 帮助 吗 ？ = Hello, do you need help?
+> 你好 ， ^请问{excuse me} 火车 站 在 哪儿 ？ = Hello, excuse me, where is the train station? || 我 很 饿 。 = I'm very hungry. || 我 有 一 只 狗 。 = I have a dog.
+阿姨: 一直 往 前 走 ， 然后 往 左 拐 。 = Go straight ahead, then turn left.
+> 远 不 远 ？ = Is it far? || 我 喜欢 咖啡 。 = I like coffee. || 这 是 我 妈妈 。 = This is my mum.
+阿姨: 不 远 ， 走 五 分钟 就 到 了 。 = Not far, it's a five-minute walk.
+> 太 谢谢 你 了 ！ = Thank you so much! || 早上 好 ！ = Good morning! || 我 不 累 。 = I'm not tired.
+阿姨: 不 客气 ！ = You're welcome!
+
+@dialogue affaren | 买 衣服 | You're shopping for a coat. | Shop assistant
+服务员: 欢迎 ！ 你 想 买 什么 ？ = Welcome! What would you like to buy?
+> 我 想 买 一 件 大衣 。 = I'd like to buy a coat. || 我 住 在 这儿 。 = I live here. || 今天 是 星期 天 。 = Today is Sunday.
+服务员: 你 喜欢 什么 颜色 ？ = What colour do you like?
+> 蓝色 的 。 = A blue one. || 三 点 。 = Three o'clock. || 我 三 十 岁 。 = I'm thirty.
+服务员: 这 件 是 蓝色 的 。 你 试 一下 吧 ！ = This one is blue. Try it on!
+> 好 。 这 件 多少 钱 ？ = OK. How much is this one? || 不 ， 我 没有 车 。 = No, I don't have a car. || 我 吃 鱼 。 = I eat fish.
+服务员: 五 百 块 。 = Five hundred yuan.
+> 有点儿 贵 ， 能 便宜 一点儿 吗 ？ = It's a bit expensive, can it be a little cheaper? || 他 叫 王明 。 = His name is Wang Ming. || 今天 很 热 。 = It's hot today.
+服务员: 好 吧 ， 四 百 五 十 块 。 = All right, four hundred and fifty yuan.
+> 好 ， 我 买 了 。 = OK, I'll take it. || 我 听 不 懂 。 = I don't understand. || 明天 下雨 。 = It'll rain tomorrow.
+服务员: 谢谢 ！ 欢迎 再 来 ！ = Thank you! Come again!
+
+@dialogue telefon | 周末 见 ！ | Your friend Li Hua calls you about the weekend. | Li Hua
+李华: 喂 ， 你好 ！ 星期 六 你 有 时间 吗 ？ = Hello! Are you free on Saturday?
+> 有 时间 。 怎么 了 ？ = Yes, I'm free. What's up? || 我 叫 李华 。 = My name is Li Hua. || 这 是 一 只 猫 。 = This is a cat.
+李华: 我们 一起 去 看 电影 ， 怎么样 ？ = How about we go and see a film together?
+> 好 啊 ！ 几 点 ？ = Great! What time? || 不 ， 我 是 中国人 。 = No, I'm Chinese. || 我 喝 茶 。 = I drink tea.
+李华: 晚上 七 点 。 我们 先 吃 晚饭 吧 。 = Seven in the evening. Let's have dinner first.
+> 好 主意 ！ 我们 在 哪儿 见面 ？ = Good idea! Where shall we meet? || 我 头 疼 。 = I have a headache. || 公交车 是 红色 的 。 = The bus is red.
+李华: 六 点 在 地铁 站 见 。 = Six o'clock at the metro station.
+> 好 的 ， 星期 六 见 ！ = OK, see you Saturday! || 我 不 懂 。 = I don't understand. || 没有 下雨 。 = It's not raining.
+李华: 再见 ！ = Bye!

@@ -1,0 +1,57 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+
+@dialogue kafe | En la cafetería | You're in a café. Order something to drink. | Waiter
+Camarero: ¡Hola! ¿Qué quieres tomar? = Hi! What would you like?
+> Un café, por favor. = A coffee, please. || Vivo en Madrid. = I live in Madrid. || Son las seis. = It's six o'clock.
+Camarero: ¿Con leche? = With milk?
+> Sí, gracias. = Yes, thank you. || No, me llamo ^Ana{a name}. = No, my name is Ana. || Es mi hermano. = He's my brother.
+Camarero: ¿Quieres comer algo también? = Would you like something to eat too?
+> No, gracias, solo un café. = No thanks, just a coffee. || Hoy estoy cansado. = I'm tired today. || ¿Dónde está el tren? = Where is the train?
+Camarero: Son dos euros. = That's two euros.
+> Aquí tienes. = Here you are. || ¡Buenas noches! = Good night! || No entiendo español. = I don't understand Spanish.
+Camarero: ¡Muchas gracias! ¡Buen día! = Thank you very much! Have a good day!
+
+@dialogue ny-van | Un nuevo amigo | At a party, someone starts talking to you. | Carlos
+Carlos: ¡Hola! Me llamo Carlos. ¿Y tú? = Hi! I'm Carlos. And you?
+> ¡Hola! Me llamo ^Anton{a name}. = Hi! My name is Anton. || Hoy hace frío. = It's cold today. || Quiero un café. = I'd like a coffee.
+Carlos: ¡^Encantado{nice to meet you}! ¿De dónde eres? = Nice to meet you! Where are you from?
+> Soy de ^Suecia{Sweden}. = I'm from Sweden. || Tengo veinte años. = I'm twenty. || Son las ocho. = It's eight o'clock.
+Carlos: ¿Qué haces en España? = What are you doing in Spain?
+> Trabajo aquí y aprendo español. = I work here and I'm learning Spanish. || Tengo dos gatos. = I have two cats. || La comida está buena. = The food is good.
+Carlos: ¡Hablas muy bien español! = You speak Spanish very well!
+> Gracias, pero todavía estoy ^aprendiendo{learning}. = Thanks, but I'm still learning. || No, no tengo hambre. = No, I'm not hungry. || El autobús llega tarde. = The bus is late.
+Carlos: ¿Nos vemos la semana que viene? = Shall we meet next week?
+> ¡Sí, claro! = Yes, of course! || Llueve. = It's raining. || Me llamo Carlos. = My name is Carlos.
+
+@dialogue vagen | ¿Dónde está la estación? | You're lost in town. Ask someone the way to the station. | A woman
+Señora: Hola, ¿te puedo ayudar? = Hi, can I help you?
+> Sí, ¿dónde está la estación? = Yes, where is the station? || Tengo hambre. = I'm hungry. || Tengo un perro. = I have a dog.
+Señora: Sigue todo recto y luego a la izquierda. = Go straight on and then left.
+> ¿Está lejos? = Is it far? || Me gusta el café. = I like coffee. || Es mi madre. = That's my mother.
+Señora: No, está a cinco minutos. = No, it's five minutes away.
+> ¡Muchas gracias! = Thank you very much! || ¡Buenos días! = Good morning! || No estoy cansado. = I'm not tired.
+Señora: De nada. ¡Buen día! = You're welcome. Have a good day!
+
+@dialogue affaren | En la tienda | You're shopping for a jacket. | Shop assistant
+Dependienta: ¡Hola! ¿Te puedo ayudar? = Hi! Can I help you?
+> Sí, busco una chaqueta. = Yes, I'm looking for a jacket. || Vivo aquí. = I live here. || Es domingo. = It's Sunday.
+Dependienta: ¿De qué color? = What colour?
+> Azul, por favor. = Blue, please. || A las tres. = At three. || Tengo treinta años. = I'm thirty.
+Dependienta: Aquí tienes una chaqueta azul. ¿Te la quieres probar? = Here's a blue jacket. Do you want to try it on?
+> Sí. ¿Cuánto cuesta? = Yes. How much is it? || No, no tengo coche. = No, I don't have a car. || Como pescado. = I eat fish.
+Dependienta: Cuesta ^sesenta{sixty} euros. = It costs sixty euros.
+> Es un poco cara, pero me la llevo. = It's a bit expensive, but I'll take it. || Se llama Carlos. = His name is Carlos. || Hoy hace calor. = It's hot today.
+Dependienta: ¡Perfecto! ¿Pagas con tarjeta? = Perfect! Are you paying by card?
+
+@dialogue telefon | ¿Quedamos? | Your friend Lucía calls you about the weekend. | Lucía
+Lucía: ¡Hola! ¿Qué haces el sábado? = Hi! What are you doing on Saturday?
+> Nada especial. ¿Por qué? = Nothing special. Why? || Me llamo Lucía. = My name is Lucía. || Es un gato. = It's a cat.
+Lucía: ¿Quieres ir al cine conmigo? = Do you want to go to the cinema with me?
+> ¡Sí, claro! ¿A qué hora? = Yes, of course! What time? || No, soy de España. = No, I'm from Spain. || Bebo té. = I drink tea.
+Lucía: A las siete. Podemos cenar antes. = At seven. We can have dinner first.
+> Buena idea. ¿Dónde quedamos? = Good idea. Where shall we meet? || Me duele la cabeza. = I have a headache. || El autobús es rojo. = The bus is red.
+Lucía: Delante de la estación, a las seis. = In front of the station, at six.
+> Perfecto. ¡Hasta el sábado! = Perfect. See you Saturday! || No entiendo. = I don't understand. || No llueve. = It's not raining.
+Lucía: ¡Hasta el sábado! = See you Saturday!

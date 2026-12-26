@@ -1,10 +1,11 @@
 import { useState, useMemo, useRef, useEffect } from 'preact/hooks';
-import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, roundSize, minutesToday, DAILY_MINUTES, stepsOf, unitProgress, markKnown , toughWords } from './engine.js';
+import { content, words, dueWords, newLeftToday, nextNewWords, coverage, levelInfo, LEVELS, strength, unlockedStories, today, newToday, ROUND_NEW, ROUND_REVIEWS, BACKLOG, roundSize, minutesToday, DAILY_MINUTES, stepsOf, unitProgress, markKnown , toughWords , weekStats, streakDays } from './engine.js';
 import { hasPicture, pictureSvg } from './pictures.js';
 import { notes } from './grammar.js';
 import { L, LANGS, saveLang } from './lang.js';
 import { acc, accText, setStressShown, setAloud } from './accent.js';
 import { canRecognise, setSpeakingPref } from './speech.js';
+import { DialogueList } from './dialogue.jsx';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile } from './store.js';
 
@@ -34,7 +35,7 @@ function Legend() {
   );
 }
 
-export function Today({ state, setState, start, startBusy, startExtra, practise, go, alphabet, tough }) {
+export function Today({ state, setState, start, startBusy, startExtra, practise, go, alphabet, tough, tones, writing }) {
   const toughN = toughWords(state).length;
   const [pushOn, setPushOn] = useState(false);
   const known = useMemo(() => new Set(state.introduced), [state.introduced]);
@@ -62,6 +63,7 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
     <main class="page" style="display:flex;flex-wrap:wrap;gap:32px 40px">
       {alphabet && <AlphabetCard state={state} {...alphabet} />}
       <Safekeeping state={state} setState={setState} />
+      <WeekRecap state={state} setState={setState} />
       <div class="today-main" style="flex:1.55 1 440px;min-width:0;display:flex;flex-direction:column">
         <div class="today-hello">
         <h1 lang={L.code} style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
@@ -106,6 +108,12 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
         )}
         {due > BACKLOG && <p style="margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--saffron-ink)">{due} words are waiting. Rounds now bring 5 new words instead of 10 until the pile is smaller — recalling what you have is worth more right now.</p>}
         {state.focus !== null && state.focus !== undefined && unitProgress(state, state.focus).known < unitProgress(state, state.focus).total && <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">Next new words come from <strong style="color:var(--ink)">{content.units[state.focus].title}</strong>. <button class="link-btn" style="font-size:14px;padding:0" onClick={() => go('path')}>Change</button></p>}
+        {L.code === 'zh' && state.introduced.length >= 10 && (
+          <div class="zh-extras">
+            <button class="zh-extra" onClick={tones}><strong>Tones</strong><span>Train your ear · 3 min</span></button>
+            <button class="zh-extra" onClick={writing}><strong>写 Write</strong><span>Characters stroke by stroke</span></button>
+          </div>
+        )}
         {toughN >= 3 && <button class="tough-call" onClick={tough}><strong>{toughN} tough words</strong><span>A 5-minute session to fix the words you keep missing</span>{Icon.arrow}</button>}
         <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:10px">
           {!doneToday && !tired && <button class="link-btn" onClick={startBusy}>Busy day? 5 minutes</button>}
@@ -113,6 +121,7 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
           <button class="link-btn" onClick={() => go('path')}>Skip what you know</button>
         </div>
 
+        <WeekCard state={state} />
         <div style="margin-top:auto;padding-top:24px">
           <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--muted)"><span>On the way to <strong style="color:var(--ink);font-weight:600">{lvl.next.name}</strong></span><span class="num">{state.introduced.length} / {lvl.next.words.toLocaleString('en').replace(',', ' ')} words</span></div>
           <div aria-hidden="true" style="height:4px;border-radius:2px;background:var(--line);margin-top:10px"><div style={{ width: `${Math.max(1.5, lvl.progress * 100)}%`, height: '100%', borderRadius: 2, background: 'var(--sage)' }} /></div>
@@ -123,7 +132,42 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
   );
 }
 
-export function Stories({ state, read }) {
+// This week at a glance: days practised (goal 5 of 7), streak, minutes and new words.
+function WeekCard({ state }) {
+  const w = weekStats(state), streak = streakDays(state), goal = state.settings.weekGoal || 5;
+  const letters = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+  return (
+    <div class="week-card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <span style="font-size:14px;font-weight:600">This week · {w.active} of {goal} days</span>
+        {streak > 1 && <span style="font-size:13px;color:var(--saffron-ink);font-weight:600">{streak}-day streak</span>}
+      </div>
+      <div class="week-dots" role="img" aria-label={`Practised ${w.active} days this week`}>
+        {w.days.map((d, i) => <span class={'wd' + (d.done ? ' done' : '') + (d.isToday ? ' today' : '') + (d.future ? ' future' : '')}><i>{letters[i]}</i></span>)}
+      </div>
+      <p style="margin:8px 0 0;font-size:13px;color:var(--muted)">{w.minutes} min · {w.words} new words{w.total ? ` · ${Math.round((w.right / w.total) * 100)} % right` : ''}{w.active >= goal ? ' · weekly goal reached' : ''}</p>
+    </div>
+  );
+}
+
+// Monday: what last week brought, once.
+export function WeekRecap({ state, setState }) {
+  const last = weekStats(state, 1);
+  const now = weekStats(state);
+  if (state.recapSeen === now.key || !last.active || state.introduced.length === 0) return null;
+  const close = () => setState((s) => ({ ...s, recapSeen: now.key }));
+  return (
+    <section class="recap rise" aria-label="Last week">
+      <div style="flex:1;min-width:0">
+        <p style="margin:0;font-size:13px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.06em">Last week</p>
+        <p style="margin:4px 0 0;font-size:18px;line-height:1.45"><strong>{last.words}</strong> new words, <strong>{last.minutes}</strong> minutes over <strong>{last.active}</strong> day{last.active === 1 ? '' : 's'}{last.total ? <>, <strong>{Math.round((last.right / last.total) * 100)} %</strong> right</> : ''}. {last.active >= (state.settings.weekGoal || 5) ? 'Goal reached — that is how memories stick.' : 'Short daily sessions beat long ones: aim for 5 days this week.'}</p>
+      </div>
+      <button class="btn btn-ghost btn-small" onClick={close}>Got it</button>
+    </section>
+  );
+}
+
+export function Stories({ state, read, talk }) {
   const open = new Set(unlockedStories(state).map((s) => s.id));
   const known = new Set(state.introduced);
   return (
@@ -146,6 +190,7 @@ export function Stories({ state, read }) {
           );
         })}
       </ul>
+      <DialogueList state={state} open={talk} />
     </main>
   );
 }
@@ -281,7 +326,7 @@ export function Words({ state, setState, practise, go, tough }) {
             e.currentTarget.value = '';
           }} />
           {msg && <p role="status" style="margin:4px 0 0;font-size:14px;line-height:1.45;color:var(--sage-deep)">{msg}</p>}
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.3 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
+          <p style="margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--muted)">Saved on this iPad after every answer. Keep a copy in Files now and then, in case the iPad is reset. Version 4.4 · Swedish, Russian, French, Italian, Spanish and Chinese, each with its own progress.</p>
         </div>
       </aside>
     </main>

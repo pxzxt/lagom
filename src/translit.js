@@ -25,5 +25,23 @@ export function needsHint(text) {
 let py = null;
 export const setPinyin = (m) => { py = m; };
 export const pyOf = (t) => (py && t && py[t]) || '';
+// tone of the first syllable of a pinyin string (1-4, 5 = neutral)
+const TONES = { 1: 'āēīōūǖ', 2: 'áéíóúǘ', 3: 'ǎěǐǒǔǚ', 4: 'àèìòùǜ' };
+function firstTone(p) {
+  const syl = p.split(/[ ']/)[0];
+  // the first marked vowel tells the tone of the first syllable when it comes before the next syllable's start
+  for (const ch of syl) for (const k in TONES) if (TONES[k].includes(ch)) return +k;
+  return 5;
+}
+// 一 and 不 change tone with the word after them: 一个 yí ge, 一天 yì tiān, 不是 bú shì.
+export function pyIn(t, next) {
+  const p = pyOf(t);
+  if (!p || !next || (t !== '一' && t !== '不')) return p;
+  const nt = firstTone(pyOf(next) || '');
+  if (t === '不') return nt === 4 ? 'bú' : p;
+  if (nt === 4 || (next === '个' )) return 'yí';
+  if (nt >= 1 && nt <= 3) return 'yì';
+  return p;
+}
 export const hint = (text) => (py ? pyOf(text) : needsHint(text) ? latin(text) : '');
 export const letterHint = (ch) => (learned && ch in T && !learned.has(ch) ? T[ch] || '·' : '');

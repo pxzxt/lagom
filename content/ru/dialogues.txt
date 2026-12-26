@@ -1,0 +1,57 @@
+# Conversations. "@dialogue id | title | setting (English) | who you talk to"
+# "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
+
+
+@dialogue kafe | В кафе | You're in a café. Order something to drink. | Waitress
+Официантка: Здравствуйте! Что вы хотите? = Hello! What would you like?
+> Кофе, пожалуйста. = A coffee, please. || Я живу в Москве. = I live in Moscow. || Сейчас шесть часов. = It's six o'clock.
+Официантка: С молоком? = With milk?
+> Да, спасибо. = Yes, thank you. || Нет, меня зовут Анна. = No, my name is Anna. || Это мой брат. = This is my brother.
+Официантка: Хотите что-нибудь ^поесть{to eat}? = Would you like something to eat?
+> Нет, спасибо, только кофе. = No thanks, just coffee. || Сегодня я устал. = I'm tired today. || Где поезд? = Where is the train?
+Официантка: ^Двести{two hundred} рублей. = Two hundred roubles.
+> Вот, пожалуйста. = Here you are. || Спокойной ночи! = Good night! || Я не понимаю по-русски. = I don't understand Russian.
+Официантка: Спасибо! Хорошего дня! = Thank you! Have a good day!
+
+@dialogue ny-van | Новый друг | At a party, someone starts talking to you. | Ivan
+Иван: Привет! Меня зовут Иван. А тебя? = Hi! I'm Ivan. And you?
+> Привет! Меня зовут ^Антон{a name}. = Hi! My name is Anton. || Сегодня холодно. = It's cold today. || Я хочу кофе. = I want a coffee.
+Иван: Очень приятно! Откуда ты? = Nice to meet you! Where are you from?
+> Я из ^Франции{France}. = I'm from France. || Мне двадцать лет. = I'm twenty. || Сейчас восемь часов. = It's eight o'clock.
+Иван: Что ты делаешь в Москве? = What are you doing in Moscow?
+> Я работаю здесь и учу русский язык. = I work here and I'm learning Russian. || У меня две кошки. = I have two cats. || Обед вкусный. = Lunch is tasty.
+Иван: Ты хорошо говоришь по-русски! = You speak Russian well!
+> Спасибо, но я ещё учусь. = Thanks, but I'm still learning. || Нет, я не голоден. = No, I'm not hungry. || Автобус опаздывает. = The bus is late.
+Иван: ^Увидимся{shall we see each other} на следующей неделе? = Shall we meet next week?
+> Да, конечно! = Yes, of course! || Идёт дождь. = It's raining. || Меня зовут Иван. = My name is Ivan.
+
+@dialogue vagen | Где вокзал? | You're lost in town. Ask someone the way to the station. | A woman
+Женщина: Здравствуйте! Вам помочь? = Hello! Can I help you?
+> Да, ^скажите{tell (me)}, пожалуйста, где вокзал? = Yes, tell me please, where is the station? || Я голоден. = I'm hungry. || У меня есть собака. = I have a dog.
+Женщина: Идите прямо, потом налево. = Go straight on, then left.
+> Это далеко? = Is it far? || Я люблю кофе. = I love coffee. || Это моя мама. = This is my mum.
+Женщина: Нет, пять минут ^пешком{on foot}. = No, five minutes on foot.
+> Большое спасибо! = Thank you very much! || Доброе утро! = Good morning! || Я не устал. = I'm not tired.
+Женщина: Пожалуйста. Всего хорошего! = You're welcome. All the best!
+
+@dialogue affaren | В магазине | You're shopping for a jacket. | Shop assistant
+Продавщица: Здравствуйте! Вам помочь? = Hello! Can I help you?
+> Да, я ищу куртку. = Yes, I'm looking for a jacket. || Я живу здесь. = I live here. || Сегодня воскресенье. = Today is Sunday.
+Продавщица: Какого цвета? = What colour?
+> Синюю, пожалуйста. = A blue one, please. || В три часа. = At three o'clock. || Мне тридцать лет. = I'm thirty.
+Продавщица: Вот синяя куртка. Хотите примерить? = Here's a blue jacket. Would you like to try it on?
+> Да. Сколько она стоит? = Yes. How much does it cost? || Нет, у меня нет машины. = No, I don't have a car. || Я ем рыбу. = I eat fish.
+Продавщица: Пять тысяч рублей. = Five thousand roubles.
+> Дорого, но я её возьму. = It's expensive, but I'll take it. || Его зовут Иван. = His name is Ivan. || Сегодня жарко. = It's hot today.
+Продавщица: Отлично! Платите картой? = Great! Are you paying by card?
+
+@dialogue telefon | Встретимся? | Your friend Masha calls you about the weekend. | Masha
+Маша: Привет! Что ты делаешь в субботу? = Hi! What are you doing on Saturday?
+> Ничего ^особенного{special}. А что? = Nothing special. Why? || Меня зовут Маша. = My name is Masha. || Это кошка. = It's a cat.
+Маша: Хочешь пойти в кино? = Do you want to go to the cinema?
+> Да, с ^удовольствием{pleasure}! Во сколько? = Yes, with pleasure! What time? || Нет, я из России. = No, I'm from Russia. || Я пью чай. = I drink tea.
+Маша: В семь. Можно ^поужинать{have dinner} до кино. = At seven. We could have dinner before the film.
+> Хорошая идея. Где ^встретимся{shall we meet}? = Good idea. Where shall we meet? || У меня болит голова. = I have a headache. || Автобус красный. = The bus is red.
+Маша: У метро, в шесть. = By the metro, at six.
+> Отлично. До субботы! = Great. See you Saturday! || Я не понимаю. = I don't understand. || Дождя нет. = There's no rain.
+Маша: Пока! До субботы! = Bye! See you Saturday!
