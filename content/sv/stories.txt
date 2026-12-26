@@ -147,7 +147,7 @@ På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In th
 Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
 – Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
 
-@story long-sv1 | Ett nytt liv i Göteborg | 141 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
+@story long-sv1 | Ett nytt liv i Göteborg | 162 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
 Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
 I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
 Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
@@ -160,7 +160,7 @@ I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvin
 Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
 – Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
 
-@story long-sv2 | En vinterdag | 141 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
+@story long-sv2 | En vinterdag | 162 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
 Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
 Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
 Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
@@ -172,7 +172,7 @@ På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken
 Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
 – Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
 
-@story long-sv3 | Midsommar hos mormor | 141 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
+@story long-sv3 | Midsommar hos mormor | 162 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
 Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
 Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
 På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
@@ -183,7 +183,7 @@ Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust
 Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
 – Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
 
-@story long-sv4 | Ett viktigt samtal | 141 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
+@story long-sv4 | Ett viktigt samtal | 162 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
 Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
 Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
 Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
@@ -267,3 +267,24 @@ Han fick gå till jobbet. På vägen märkte han saker han aldrig hade sett för
 På jobbet var det tyst runt honom. Han pratade med kollegorna i stället för att titta på skärmen. Det var faktiskt ganska trevligt. = At work it was quiet around him. He talked to his colleagues instead of looking at the screen. It was actually quite nice.
 När han kom hem på kvällen öppnade han frysen för att ta glass. Där låg mobilen, ^iskall{ice-cold}, bredvid glassen. Han skrattade högt. = When he got home in the evening he opened the freezer to get some ice cream. There was the phone, ice cold, next to the ice cream. He laughed out loud.
 Efter den dagen bestämde Oskar att ha en ^mobilfri{phone-free} kväll varje vecka. – Ibland är det skönt att vara ^offline{offline}, säger han. = After that day Oskar decided to have a phone-free evening every week. "Sometimes it's nice to be offline," he says.
+
+@story b2-vittne | Vittnet | 159 | What helps the police find the robber? | Emma's description of his jacket | A camera | His car
+En tisdag eftermiddag stod Emma i kö på banken när en man plötsligt ropade: – Ingen ^rör{moves} sig! Han hade en svart mössa och en röd jacka. = One Tuesday afternoon Emma was standing in the queue at the bank when a man suddenly shouted: "Nobody move!" He had a black hat and a red jacket.
+Det blev helt tyst. Mannen tog pengarna från ^kassan{the till} och sprang ut genom dörren. Hela rånet tog mindre än två minuter. = It went completely silent. The man took the money from the till and ran out of the door. The whole robbery took less than two minutes.
+Emma skakade, men hon försökte komma ihåg allt. När polisen kom beskrev hon mannen noga: hans ^längd{height}, hans röst och den röda jackan med en vit ^logga{logo} på ryggen. = Emma was shaking, but she tried to remember everything. When the police came, she described the man carefully: his height, his voice and the red jacket with a white logo on the back.
+Två dagar senare ringde polisen. De hade gripit en misstänkt, och han hade en röd jacka med en vit ^logga{logo}. Emma fick vittna i ^rätten{court}. = Two days later the police called. They had arrested a suspect, and he had a red jacket with a white logo. Emma had to testify in court.
+Mannen dömdes till fängelse. Efteråt sa åklagaren till Emma: – Utan din ^beskrivning{description} hade vi aldrig hittat honom. Tack för din insats. = The man was sentenced to prison. Afterwards the prosecutor said to Emma: "Without your description we'd never have found him. Thank you for your help."
+
+@story b2-skargard | En helg i skärgården | 153 | Why do they stay an extra night? | The ferry is cancelled because of the storm | They miss the ferry | They love the island
+Lars och hans sambo tog färjan ut i skärgården en fredag i augusti. De hade hyrt en liten ^stuga{cottage} på en ö utan bilar och utan butiker. = Lars and his partner took the ferry out into the archipelago one Friday in August. They had rented a small cottage on an island without cars and without shops.
+Ön var fantastisk. De ^badade{swam} i havet, grillade fisk och satt på klipporna och tittade på ^solnedgången{the sunset}. Mobilerna låg i en låda. = The island was fantastic. They swam in the sea, grilled fish and sat on the rocks watching the sunset. The phones were in a drawer.
+På söndagen skulle de åka hem. Men vädret försämrades snabbt. Det blev storm, och vågorna var flera meter höga. = On Sunday they were going to go home. But the weather got worse quickly. A storm came, and the waves were several metres high.
+– Färjan är inställd i dag, sa en granne. Det är för farligt. Lars ringde till jobbet och förklarade situationen. Hans chef var ^förstående{understanding}. = "The ferry is cancelled today," said a neighbour. "It's too dangerous." Lars called work and explained the situation. His boss was understanding.
+De stannade en natt till. Stormen ^ven{howled} runt ^stugan{the cottage}, men inne var det varmt och mysigt. – Det här är den bästa helgen på ^länge{a long time}, sa hans sambo. = They stayed one more night. The storm howled around the cottage, but inside it was warm and cosy. "This is the best weekend in a long time," said his partner.
+
+@story b2-utbrand | För mycket | 154 | What helps Johan feel better? | Rest, walks and shorter days | A new job | A holiday abroad
+Johan var en ^ambitiös{ambitious} ingenjör. Han jobbade övertid nästan varje kväll och svarade på mejl även på helgerna. Han trodde att han klarade allt. = Johan was an ambitious engineer. He worked overtime almost every evening and answered emails even at weekends. He thought he could handle everything.
+Men en morgon kunde han inte gå upp ur sängen. Han var helt slut, både fysiskt och psykiskt. Läkaren sa att han var utbränd och ^sjukskrev{put on sick leave} honom. = But one morning he couldn't get out of bed. He was completely exhausted, both physically and mentally. The doctor said he was burnt out and put him on sick leave.
+De första veckorna sov han mycket. Han hade svårt att ^koncentrera{concentrate} sig och kände ångest över jobbet. Han började träffa en psykolog. = The first weeks he slept a lot. He found it hard to concentrate and felt anxious about work. He started seeing a psychologist.
+Sakta blev det bättre. Han tog långa promenader i skogen varje dag och lärde sig att säga nej. Återhämtningen tog flera månader. = Slowly it got better. He took long walks in the forest every day and learned to say no. The recovery took several months.
+När han kom tillbaka till jobbet började han på ^halvtid{half-time}. Han prioriterar nu ^annorlunda{differently}. – Hälsan är ^viktigare{more important} än någon deadline, säger han. = When he came back to work he started part-time. He now prioritises differently. "Health is more important than any deadline," he says.

@@ -84,7 +84,7 @@ på | on, at | word | på | Han är *på* ^jobbet. = He's at work. ; Vi är *på
 jobb | job, work | noun · ett | jobb, jobbet, jobben | Jag har ett bra *jobb*. = I have a good job. ; Hon är på *jobbet*. = She's at work.
 tid | time | noun · en | tid, tiden, tider | Jag har inte *tid*. = I don't have time. ; Vi har *tid* nu. = We have time now.
 hinna | have time to, manage to | verb | hinner, hinna, hann, hunnit | Jag *hinner* inte. = I won't have time. ; *Hann* du? = Did you make it?
-år | year | noun · ett | år, året, åren, årets | Det är ett bra *år*. = It's a good year.
+år | year | noun · ett | år, året, åren, årets, års | Det är ett bra *år*. = It's a good year.
 morgon | morning; i morgon = tomorrow | noun · en | morgon, morgonen, morgnar | Det är *morgon*. = It's morning. ; Han kommer i *morgon*. = He's coming tomorrow.
 kväll | evening | noun · en | kväll, kvällen, kvällar, kvällarna | Vad gör du i *kväll*? = What are you doing tonight?
 alltid | always | adverb | alltid | Han är *alltid* här. = He's always here.
@@ -195,7 +195,7 @@ städa | clean, tidy | verb | städar, städa, städade | Vi *städar* huset. = 
 
 @unit Veckan
 vecka | week | noun · en | vecka, veckan, veckor, veckorna | Hon är här en *vecka*. = She's here for a week. ; Hur var *veckan*? = How was the week?
-helg | weekend | noun · en | helg, helgen, helger | Vad gör du i *helgen*? = What are you doing this weekend?
+helg | weekend | noun · en | helg, helgen, helger, helgerna | Vad gör du i *helgen*? = What are you doing this weekend?
 igår | yesterday | adverb | igår | Var var du *igår*? = Where were you yesterday? ; Hon kom hem *igår*. = She came home yesterday.
 jobba | work | verb | jobbar, jobba, jobbade, jobbat | Jag *jobbar* i Stockholm. = I work in Stockholm.
 måndag | Monday | noun · en | måndag, måndagen | Jag jobbar på *måndag*. = I'm working on Monday.
@@ -262,7 +262,7 @@ sjuk | ill, sick | adjective | sjuk, sjukt, sjuka | Jag är *sjuk* i dag. = I'm 
 läkare | doctor | noun · en | läkare, läkaren | Hon är *läkare*. = She's a doctor. ; Du måste till *läkaren*. = You have to see the doctor.
 frisk | healthy, well | adjective | frisk, friskt, friska | Nu är jag *frisk* igen. = Now I'm well again.
 vila | rest | verb | vilar, vila, vilade | Du måste *vila*. = You need to rest.
-promenad | walk | noun · en | promenad, promenaden | Ska vi ta en *promenad*? = Shall we go for a walk?
+promenad | walk | noun · en | promenad, promenaden, promenader | Ska vi ta en *promenad*? = Shall we go for a walk?
 springa | run | verb | springer, springa, sprang, sprungit | Hon *springer* på morgonen. = She runs in the morning.
 
 @unit Små ord som binder
@@ -426,7 +426,7 @@ park | park | noun · en | park, parken, parker, parkerna | Vi tar en promenad i
 skog | forest, woods | noun · en | skog, skogen, skogar | Vi går i *skogen*. = We're walking in the forest.
 sjö | lake | noun · en | sjö, sjön, sjöar | Sverige har många *sjöar*. = Sweden has many lakes.
 hav | sea | noun · ett | hav, havet, haven | Huset ligger nära *havet*. = The house is near the sea.
-land | country; land | noun · ett | land, landet, länder | Sverige är ett stort *land*. = Sweden is a big country. ; Vi bor på *landet*. = We live in the countryside.
+land | country; land | noun · ett | land, landet, länder, länderna | Sverige är ett stort *land*. = Sweden is a big country. ; Vi bor på *landet*. = We live in the countryside.
 värld | world | noun · en | värld, världen | Hon vill se *världen*. = She wants to see the world.
 ö | island | noun · en | ö, ön, öar | Vi bor på en *ö*. = We live on an island.
 plats | place, seat | noun · en | plats, platsen, platser | Det är en fin *plats*. = It's a nice place.
@@ -710,7 +710,7 @@ kolla | check, look | verb | kollar, kolla, kollade, kollat | *Kolla* här! = Lo
 följa | follow; go with | verb | följer, följa, följde, följ | *Följ* mig! = Follow me!
 fortsätta | continue | verb | fortsätter, fortsätta, fortsatte, fortsätt | *Fortsätt*! = Keep going! ; Vi *fortsätter* imorgon. = We'll continue tomorrow.
 låna | borrow; lend | verb | lånar, låna, lånade | Kan jag *låna* din penna? = Can I borrow your pen?
-hyra | rent | verb | hyr, hyra, hyrde | Vi *hyr* en lägenhet. = We rent a flat.
+hyra | rent | verb | hyr, hyra, hyrde, hyrt | Vi *hyr* en lägenhet. = We rent a flat.
 spara | save | verb | sparar, spara, sparade | Jag *sparar* pengar. = I'm saving money.
 äga | own | verb | äger, äga, ägde | Vem *äger* bilen? = Who owns the car?
 lyckas | succeed, manage | verb | lyckas, lyckades | Jag *lyckades*! = I did it! ; Du *lyckas* säkert. = You'll surely manage.
@@ -1482,7 +1482,7 @@ omedelbart | immediately | adverb | omedelbart | Kom hit *omedelbart*! = Come he
 bråttom | in a hurry | adverb | bråttom | Jag har *bråttom*. = I'm in a hurry.
 
 @unit Vanliga ord 3
-ställa | put, place (upright) | verb | ställa, ställer, ställde, ställt |  Får jag *ställa* en fråga? = May I ask a question?
+ställa | put, place (upright) | verb | ställa, ställer, ställde, ställt, ställ |  Får jag *ställa* en fråga? = May I ask a question?
 låtsas | pretend | verb | låtsas, låtsades | Han *låtsas* sova. = He's pretending to sleep.
 leda | lead | verb | leda, leder, ledde, lett | Vägen *leder* till sjön. = The road leads to the lake.
 ledare | leader | noun · en | ledare, ledaren | Hon är en bra *ledare*. = She's a good leader.
@@ -1920,7 +1920,7 @@ dal | valley | noun · en | dal, dalen | Byn ligger i en *dal*. = The village li
 älv | river (large) | noun · en | älv, älven, älvar | *Älven* ^rinner{runs} genom staden. = The river runs through the town.
 våg | wave; scales | noun · en | våg, vågen, vågor, vågorna | *Vågorna* är höga i dag. = The waves are high today.
 sand | sand | noun · en | sand, sanden | Barnen leker i *sanden*. = The children play in the sand.
-klippa | cliff, rock; cut | noun · en | klippa, klippan, klippor | Vi satt på en *klippa* vid havet. = We sat on a rock by the sea.
+klippa | cliff, rock; cut | noun · en | klippa, klippan, klippor, klipporna | Vi satt på en *klippa* vid havet. = We sat on a rock by the sea.
 äng | meadow | noun · en | äng, ängen, ängar | Korna står på *ängen*. = The cows stand in the meadow.
 mark | ground, land | noun · en | mark, marken | *Marken* är ^blöt{wet} efter regnet. = The ground is wet after the rain.
 jord | earth, soil | noun · en | jord, jorden | *Jorden* ^snurrar{turns} runt solen. = The Earth goes round the sun.
@@ -1962,3 +1962,231 @@ handled | wrist | noun · en | handled, handleden | Hon bröt *handleden*. = She
 tumme | thumb | noun · en | tumme, tummen, tummar, tummen | Visa *tummen*! = Show your thumb!
 nagel | nail (finger) | noun · en | nagel, nageln, naglar, naglarna | Jag ^klipper{cut} *naglarna*. = I'm cutting my nails.
 höft | hip | noun · en | höft, höften | Mormor har ont i *höften*. = Grandma's hip hurts.
+
+@unit Myndigheter
+myndighet | authority, agency | noun · en | myndighet, myndigheten, myndigheter | Kontakta *myndigheten* för mer information. = Contact the authority for more information.
+blankett | form | noun · en | blankett, blanketten, blanketter | Fyll i *blanketten*, tack. = Fill in the form, please.
+intyg | certificate | noun · ett | intyg, intyget | Du behöver ett *intyg* från läkaren. = You need a certificate from the doctor.
+personnummer | personal ID number | noun · ett | personnummer, personnumret | Vad är ditt *personnummer*? = What's your personal ID number?
+försäkring | insurance | noun · en | försäkring, försäkringen, försäkringar | Har du *försäkring* för bilen? = Do you have insurance for the car?
+avgift | fee, charge | noun · en | avgift, avgiften, avgifter | Det kostar en liten *avgift*. = There's a small fee.
+bidrag | allowance, grant | noun · ett | bidrag, bidraget | Familjen får *bidrag* för barnen. = The family gets an allowance for the children.
+sjukskriven | on sick leave | adjective | sjukskriven, sjukskrivet, sjukskrivna | Hon är *sjukskriven* i två veckor. = She's on sick leave for two weeks.
+föräldraledig | on parental leave | adjective | föräldraledig, föräldraledigt, föräldralediga | Han är *föräldraledig* med sin dotter. = He's on parental leave with his daughter.
+
+@unit Arbetsliv 3
+arbetsmiljö | working environment | noun · en | arbetsmiljö, arbetsmiljön | Vi har en bra *arbetsmiljö*. = We have a good working environment.
+flexibel | flexible | adjective | flexibel, flexibelt, flexibla | Schemat är *flexibelt*. = The schedule is flexible.
+arbetstid | working hours | noun · en | arbetstid, arbetstiden, arbetstider | Jag har flexibel *arbetstid*. = I have flexible working hours.
+övertid | overtime | noun · en | övertid | Jag jobbade *övertid* i går. = I worked overtime yesterday.
+distans | distance; remote | noun · en | distans, distansen | Jag jobbar på *distans* två dagar i veckan. = I work remotely two days a week.
+konferens | conference | noun · en | konferens, konferensen, konferenser | Hon åker på en *konferens* i Malmö. = She's going to a conference in Malmö.
+protokoll | minutes, record | noun · ett | protokoll, protokollet | Vem skriver *protokollet*? = Who's taking the minutes?
+prioritera | prioritise | verb | prioritera, prioriterar, prioriterade, prioriterat | Vi måste *prioritera* det ^viktigaste{most important}. = We have to prioritise what matters most.
+delegera | delegate | verb | delegera, delegerar, delegerade, delegerat | En bra chef kan *delegera*. = A good boss can delegate.
+deadline | deadline | noun · en | deadline, deadlinen | *Deadlinen* är på fredag. = The deadline is on Friday.
+uppföljning | follow-up | noun · en | uppföljning, uppföljningen | Vi har en *uppföljning* nästa månad. = We'll have a follow-up next month.
+
+@unit Teknik och vetenskap
+uppfinning | invention | noun · en | uppfinning, uppfinningen, uppfinningar | Telefonen är en viktig *uppfinning*. = The telephone is an important invention.
+robot | robot | noun · en | robot, roboten, robotar | *Roboten* städar golvet. = The robot cleans the floor.
+batteri | battery | noun · ett | batteri, batteriet, batterier | *Batteriet* är slut. = The battery is dead.
+elektrisk | electric | adjective | elektrisk, elektriskt, elektriska | Han köpte en *elektrisk* bil. = He bought an electric car.
+solenergi | solar energy | noun · en | solenergi, solenergin | Huset använder *solenergi*. = The house uses solar energy.
+vindkraft | wind power | noun · en | vindkraft, vindkraften | Sverige ^satsar{invests} på *vindkraft*. = Sweden is investing in wind power.
+programvara | software | noun · en | programvara, programvaran | Du måste ^installera{install} ny *programvara*. = You have to install new software.
+planet | planet | noun · en | planet, planeten, planeter | Jorden är en *planet*. = The Earth is a planet.
+universum | universe | noun · ett | universum | *Universum* är ^oändligt{infinitely} stort. = The universe is infinitely large.
+atmosfär | atmosphere | noun · en | atmosfär, atmosfären | Det var en ^härlig{lovely} *atmosfär* på festen. = There was a lovely atmosphere at the party.
+art | species | noun · en | art, arten, arter | Många *arter* är ^hotade{threatened}. = Many species are threatened.
+
+@unit Kultur 3
+roman | novel | noun · en | roman, romanen, romaner | Hon skriver på en ny *roman*. = She's writing a new novel.
+dikt | poem | noun · en | dikt, dikten, dikter | Han läste en *dikt* högt. = He read a poem aloud.
+skådespelare | actor | noun · en | skådespelare, skådespelaren | Hon är en känd *skådespelare*. = She's a famous actor.
+regissör | director | noun · en | regissör, regissören | *Regissören* vann ett pris. = The director won a prize.
+föreställning | performance, show | noun · en | föreställning, föreställningen | *Föreställningen* börjar klockan åtta. = The show starts at eight.
+recension | review | noun · en | recension, recensionen, recensioner | Filmen fick bra *recensioner*. = The film got good reviews.
+scen | stage; scene | noun · en | scen, scenen | ^Bandet{the band} kommer upp på *scenen*. = The band comes on stage.
+orkester | orchestra | noun · en | orkester, orkestern | *Orkestern* spelar i kväll. = The orchestra is playing tonight.
+instrument | instrument | noun · ett | instrument, instrumentet | Spelar du något *instrument*? = Do you play an instrument?
+gitarr | guitar | noun · en | gitarr, gitarren | Han spelar *gitarr* varje kväll. = He plays guitar every evening.
+piano | piano | noun · ett | piano, pianot | Hon har spelat *piano* i tio år. = She has played the piano for ten years.
+
+@unit Må bra inombords
+oro | worry, anxiety | noun · en | oro, oron | Hon kände en stor *oro*. = She felt a great deal of worry.
+ångest | anxiety | noun · en | ångest, ångesten | Han har *ångest* för provet. = He's anxious about the exam.
+återhämtning | recovery | noun · en | återhämtning, återhämtningen | Kroppen behöver *återhämtning*. = The body needs recovery.
+utbränd | burnt out | adjective | utbränd, utbränt, utbrända | Han blev *utbränd* av jobbet. = He got burnt out from work.
+psykolog | psychologist | noun · en | psykolog, psykologen | Hon pratar med en *psykolog*. = She talks to a psychologist.
+terapi | therapy | noun · en | terapi, terapin | *Terapi* kan hjälpa. = Therapy can help.
+
+@unit Att uppnå
+uppnå | achieve, reach | verb | uppnå, uppnår, uppnådde, uppnått | Vi har *uppnått* vårt mål. = We've reached our goal.
+åstadkomma | achieve, bring about | verb | åstadkomma, åstadkommer, åstadkom, åstadkommit | Tillsammans kan vi *åstadkomma* mycket. = Together we can achieve a lot.
+tillämpa | apply | verb | tillämpa, tillämpar, tillämpade, tillämpat | Nu ska vi *tillämpa* regeln. = Now we'll apply the rule.
+utnyttja | use, take advantage of | verb | utnyttja, utnyttjar, utnyttjade, utnyttjat | *Utnyttja* tiden väl! = Use the time well!
+utvärdera | evaluate | verb | utvärdera, utvärderar, utvärderade, utvärderat | Vi *utvärderar* kursen efteråt. = We evaluate the course afterwards.
+åtgärda | fix, deal with | verb | åtgärda, åtgärdar, åtgärdade, åtgärdat | Felet är *åtgärdat*. = The fault has been fixed.
+fastställa | establish, set | verb | fastställa, fastställer, fastställde, fastställt | ^Datumet{the date} är inte *fastställt* än. = The date hasn't been set yet.
+förespråka | advocate | verb | förespråka, förespråkar, förespråkade, förespråkat | Hon *förespråkar* ^kortare{shorter} ^arbetsdagar{working days}. = She advocates shorter working days.
+sannolikt | probably, likely | adverb | sannolikt | Det blir *sannolikt* regn. = It will probably rain.
+betydligt | considerably | adverb | betydligt | Det är *betydligt* ^billigare{cheaper}. = It's considerably cheaper.
+avsevärt | considerably | adverb | avsevärt | Priserna har ökat *avsevärt*. = Prices have increased considerably.
+huvudsakligen | mainly | adverb | huvudsakligen | Vi äter *huvudsakligen* fisk. = We mainly eat fish.
+delvis | partly | adverb | delvis | Du har *delvis* rätt. = You're partly right.
+fullständigt | completely | adverb | fullständigt | Jag håller *fullständigt* med. = I completely agree.
+relativt | relatively | adverb | relativt | Det är *relativt* enkelt. = It's relatively easy.
+
+@unit Kollektivtrafik
+kollektivtrafik | public transport | noun · en | kollektivtrafik, kollektivtrafiken | Jag åker *kollektivtrafik* till jobbet. = I take public transport to work.
+pendla | commute | verb | pendla, pendlar, pendlade, pendlat | Han *pendlar* till Stockholm varje dag. = He commutes to Stockholm every day.
+pendeltåg | commuter train | noun · ett | pendeltåg, pendeltåget | *Pendeltåget* är försenat. = The commuter train is late.
+spårvagn | tram | noun · en | spårvagn, spårvagnen, spårvagnar | Ta *spårvagnen* till ^centrum{the centre}. = Take the tram to the centre.
+färja | ferry | noun · en | färja, färjan, färjor | Vi tar *färjan* till ön. = We take the ferry to the island.
+hållplats | stop (bus, tram) | noun · en | hållplats, hållplatsen | Gå av vid nästa *hållplats*. = Get off at the next stop.
+resekort | travel card | noun · ett | resekort, resekortet | Jag laddar mitt *resekort*. = I'm topping up my travel card.
+tidtabell | timetable | noun · en | tidtabell, tidtabellen | Kolla *tidtabellen* på nätet. = Check the timetable online.
+
+@unit Utbildning 3
+grundskola | compulsory school | noun · en | grundskola, grundskolan | Barnen går i *grundskolan* i nio år. = Children go to compulsory school for nine years.
+gymnasium | upper secondary school | noun · ett | gymnasium, gymnasiet | Min dotter börjar *gymnasiet* i höst. = My daughter starts upper secondary school this autumn.
+förskola | preschool | noun · en | förskola, förskolan | Vi lämnar barnen på *förskolan*. = We drop the children off at preschool.
+rektor | head teacher | noun · en | rektor, rektorn | *Rektorn* vill prata med dig. = The head teacher wants to talk to you.
+rast | break (at school) | noun · en | rast, rasten | Barnen leker ute på *rasten*. = The children play outside at break.
+uppsats | essay | noun · en | uppsats, uppsatsen, uppsatser | Jag skriver en *uppsats* om klimatet. = I'm writing an essay about the climate.
+föreläsning | lecture | noun · en | föreläsning, föreläsningen | *Föreläsningen* var intressant. = The lecture was interesting.
+studielån | student loan | noun · ett | studielån, studielånet | Hon betalar fortfarande av sitt *studielån*. = She's still paying off her student loan.
+
+@unit I affären 2
+returnera | return | verb | returnera, returnerar, returnerade, returnerat | Kan jag *returnera* tröjan? = Can I return the jumper?
+garanti | guarantee, warranty | noun · en | garanti, garantin | Det är två års *garanti*. = There's a two-year guarantee.
+provhytt | fitting room | noun · en | provhytt, provhytten, provhytterna | *Provhytterna* är där borta. = The fitting rooms are over there.
+
+@unit Väderprognos
+prognos | forecast | noun · en | prognos, prognosen | Enligt *prognosen* blir det sol. = According to the forecast it'll be sunny.
+molnig | cloudy | adjective | molnig, molnigt, molniga | Det är *molnigt* i dag. = It's cloudy today.
+solig | sunny | adjective | solig, soligt, soliga | Det blir en *solig* helg. = It'll be a sunny weekend.
+regnig | rainy | adjective | regnig, regnigt, regniga | Det var en *regnig* sommar. = It was a rainy summer.
+blåsig | windy | adjective | blåsig, blåsigt, blåsiga | Det är *blåsigt* vid havet. = It's windy by the sea.
+halka | slippery roads, ice | noun · en | halka, halkan | Det är *halka* på vägarna. = The roads are icy.
+värmebölja | heatwave | noun · en | värmebölja, värmeböljan | Hela landet har en *värmebölja*. = The whole country has a heatwave.
+torka | drought; dry | noun · en | torka, torkan | *Torkan* är ett problem för ^bönderna{the farmers}. = The drought is a problem for the farmers.
+
+@unit Kärlek och konflikter
+svartsjuk | jealous | adjective | svartsjuk, svartsjukt, svartsjuka | Han är *svartsjuk* på hennes vänner. = He's jealous of her friends.
+kompromiss | compromise | noun · en | kompromiss, kompromissen | Vi hittade en *kompromiss*. = We found a compromise.
+försonas | make up, reconcile | verb | försonas, försonades | De *försonades* efter ^grälet{the quarrel}. = They made up after the quarrel.
+stötta | support | verb | stötta, stöttar, stöttade, stöttat | Mina vänner *stöttar* mig. = My friends support me.
+umgås | spend time together | verb | umgås, umgicks | Vi *umgås* ofta på helgerna. = We often hang out at weekends.
+dejta | date | verb | dejta, dejtar, dejtade, dejtat | De har *dejtat* i ett år. = They've been dating for a year.
+förlova sig | get engaged | verb | förlova, förlovade, förlovad, förlovning, förlovat | De har *förlovat* sig! = They've got engaged!
+skilsmässa | divorce | noun · en | skilsmässa, skilsmässan | *Skilsmässan* var svår för barnen. = The divorce was hard for the children.
+
+@unit I köket 2
+ingrediens | ingredient | noun · en | ingrediens, ingrediensen, ingredienser | Vilka *ingredienser* behöver vi? = What ingredients do we need?
+tillsätta | add | verb | tillsätta, tillsätter, tillsatte, tillsatt, tillsätt | *Tillsätt* lite salt. = Add a little salt.
+blanda | mix | verb | blanda, blandar, blandade, blandat | *Blanda* mjöl och socker. = Mix flour and sugar.
+skala | peel | verb | skala, skalar, skalade, skalat | Kan du *skala* potatisen? = Can you peel the potatoes?
+hacka | chop | verb | hacka, hackar, hackade, hackat | *Hacka* ^löken{the onion} fint. = Chop the onion finely.
+grilla | barbecue, grill | verb | grilla, grillar, grillade, grillat | Vi *grillar* i trädgården. = We're having a barbecue in the garden.
+baka | bake | verb | baka, bakar, bakade, bakat | Mormor *bakar* bröd varje söndag. = Grandma bakes bread every Sunday.
+kryddig | spicy | adjective | kryddig, kryddigt, kryddiga | Maten är lite för *kryddig*. = The food is a bit too spicy.
+mild | mild | adjective | mild, milt, milda | Jag vill ha en *mild* ^sås{sauce}. = I'd like a mild sauce.
+
+@unit Yrken 2
+elektriker | electrician | noun · en | elektriker, elektrikern | Vi behöver en *elektriker*. = We need an electrician.
+snickare | carpenter | noun · en | snickare, snickaren | *Snickaren* bygger ett nytt kök. = The carpenter is building a new kitchen.
+rörmokare | plumber | noun · en | rörmokare, rörmokaren | Ring en *rörmokare*, kranen läcker! = Call a plumber, the tap is leaking!
+frisör | hairdresser | noun · en | frisör, frisören | Jag har en tid hos *frisören*. = I have an appointment at the hairdresser's.
+städare | cleaner | noun · en | städare, städaren | Hon jobbar som *städare*. = She works as a cleaner.
+sjuksköterska | nurse | noun · en | sjuksköterska, sjuksköterskan, sjuksköterskor | *Sjuksköterskan* tar ditt blod. = The nurse takes your blood.
+programmerare | programmer | noun · en | programmerare, programmeraren | Han jobbar som *programmerare*. = He works as a programmer.
+ingenjör | engineer | noun · en | ingenjör, ingenjören, ingenjörer | Min bror är *ingenjör*. = My brother is an engineer.
+arkitekt | architect | noun · en | arkitekt, arkitekten | *Arkitekten* ritade huset. = The architect designed the house.
+journalist | journalist | noun · en | journalist, journalisten, journalister | Hon är *journalist* på en tidning. = She's a journalist at a newspaper.
+fotograf | photographer | noun · en | fotograf, fotografen | *Fotografen* tog bilder på bröllopet. = The photographer took pictures at the wedding.
+konstnär | artist | noun · en | konstnär, konstnären, konstnärer | Han är en känd *konstnär*. = He's a famous artist.
+bonde | farmer | noun · en | bonde, bonden, bönder, bönderna | *Bonden* har många kor. = The farmer has many cows.
+ekonom | economist; accountant | noun · en | ekonom, ekonomen | Hon jobbar som *ekonom*. = She works as an accountant.
+
+@unit Kläder 2
+kostym | suit | noun · en | kostym, kostymen | Han har *kostym* på bröllopet. = He wears a suit at the wedding.
+kjol | skirt | noun · en | kjol, kjolen, kjolar | Hon köpte en ny *kjol*. = She bought a new skirt.
+slips | tie | noun · en | slips, slipsen | Måste jag ha *slips*? = Do I have to wear a tie?
+halsduk | scarf | noun · en | halsduk, halsduken | Ta på dig *halsduken*, det är kallt. = Put on your scarf, it's cold.
+stövlar | boots | noun · plural | stövel, stövlar, stövlarna | Ta på *stövlarna*, det är blött ute. = Put your boots on, it's wet outside.
+sandaler | sandals | noun · plural | sandal, sandaler, sandalerna | På sommaren har jag *sandaler*. = In summer I wear sandals.
+smycke | piece of jewellery | noun · ett | smycke, smycket, smycken | Hon har många fina *smycken*. = She has lots of nice jewellery.
+halsband | necklace | noun · ett | halsband, halsbandet | Det är ett *halsband* från min mormor. = It's a necklace from my grandmother.
+örhänge | earring | noun · ett | örhänge, örhänget, örhängen | Jag har tappat ett *örhänge*. = I've lost an earring.
+
+@unit Runt huset
+tvättstuga | laundry room | noun · en | tvättstuga, tvättstugan | Jag har bokat *tvättstugan* på lördag. = I've booked the laundry room for Saturday.
+förråd | storeroom | noun · ett | förråd, förrådet | Cyklarna står i *förrådet*. = The bikes are in the storeroom.
+garage | garage | noun · ett | garage, garaget | Bilen står i *garaget*. = The car is in the garage.
+staket | fence | noun · ett | staket, staketet | Vi målar *staketet* vitt. = We're painting the fence white.
+brevlåda | letterbox | noun · en | brevlåda, brevlådan | Det ligger ett brev i *brevlådan*. = There's a letter in the letterbox.
+hall | hall | noun · en | hall, hallen | Ställ skorna i *hallen*. = Leave your shoes in the hall.
+korridor | corridor | noun · en | korridor, korridoren | Hans kontor ligger ^längst{furthest} bort i *korridoren*. = His office is at the far end of the corridor.
+
+@unit Framgång och motgång
+framgång | success | noun · en | framgång, framgången, framgångar | Filmen blev en stor *framgång*. = The film was a big success.
+misslyckande | failure | noun · ett | misslyckande, misslyckandet | Ett *misslyckande* är inte slutet. = A failure isn't the end.
+utmaning | challenge | noun · en | utmaning, utmaningen, utmaningar | Det är en stor *utmaning*. = It's a big challenge.
+hinder | obstacle | noun · ett | hinder, hindret | Det finns många *hinder* på vägen. = There are many obstacles on the way.
+svårighet | difficulty | noun · en | svårighet, svårigheten, svårigheter | Han har *svårigheter* med ^matte{maths}. = He has difficulties with maths.
+ambition | ambition | noun · en | ambition, ambitionen, ambitioner | Hon har stora *ambitioner*. = She has big ambitions.
+prestation | performance, achievement | noun · en | prestation, prestationen | Det var en fantastisk *prestation*. = It was a fantastic achievement.
+avsikt | intention | noun · en | avsikt, avsikten | Det var inte min *avsikt*. = That wasn't my intention.
+motiv | motive; subject | noun · ett | motiv, motivet | Vad var *motivet*? = What was the motive?
+drivkraft | driving force | noun · en | drivkraft, drivkraften | ^Nyfikenhet{curiosity} är min *drivkraft*. = Curiosity is my driving force.
+
+@unit Politik
+val | election; choice | noun · ett | val, valet | *Valet* är i september. = The election is in September. ; Du har inget *val*. = You have no choice.
+parti | party (political) | noun · ett | parti, partiet, partier | Vilket *parti* röstar du på? = Which party do you vote for?
+riksdag | parliament (Sweden) | noun · en | riksdag, riksdagen | *Riksdagen* ^beslutade{decided} om en ny lag. = Parliament decided on a new law.
+minister | minister | noun · en | minister, ministern | *Ministern* svarade på frågor. = The minister answered questions.
+statsminister | prime minister | noun · en | statsminister, statsministern | *Statsministern* höll ett ^tal{speech}. = The prime minister gave a speech.
+kung | king | noun · en | kung, kungen | Sverige har en *kung*. = Sweden has a king.
+debatt | debate | noun · en | debatt, debatten, debatter | Det blev en ^livlig{lively} *debatt*. = There was a lively debate.
+demonstration | demonstration | noun · en | demonstration, demonstrationen | ^Tusentals{thousands of} människor deltog i *demonstrationen*. = Thousands of people took part in the demonstration.
+protestera | protest | verb | protestera, protesterar, protesterade, protesterat | Studenterna *protesterar* mot ^höjda{higher} avgifter. = The students are protesting against higher fees.
+folkomröstning | referendum | noun · en | folkomröstning, folkomröstningen | Det blir en *folkomröstning* om frågan. = There will be a referendum on the question.
+
+@unit Lag och rätt
+rån | robbery | noun · ett | rån, rånet | Det var ett *rån* mot banken. = There was a bank robbery.
+döma | sentence, judge | verb | döma, dömer, dömde, dömt, dömdes | Han *dömdes* till två års fängelse. = He was sentenced to two years in prison.
+bedrägeri | fraud | noun · ett | bedrägeri, bedrägeriet | Han dömdes för *bedrägeri*. = He was convicted of fraud.
+advokat | lawyer | noun · en | advokat, advokaten | Jag vill prata med min *advokat*. = I want to talk to my lawyer.
+åklagare | prosecutor | noun · en | åklagare, åklagaren | *Åklagaren* har inga bevis. = The prosecutor has no evidence.
+oskyldig | innocent | adjective | oskyldig, oskyldigt, oskyldiga | Han säger att han är *oskyldig*. = He says he's innocent.
+vittna | testify, witness | verb | vittna, vittnar, vittnade, vittnat | Hon *vittnade* i ^rätten{court}. = She testified in court.
+
+@unit På sjukhuset
+allergi | allergy | noun · en | allergi, allergin, allergier, allergisk | Har du några *allergier*? = Do you have any allergies? ; Jag är *allergisk* mot ^nötter{nuts}. = I'm allergic to nuts.
+vaccin | vaccine | noun · ett | vaccin, vaccinet, vaccinera | Har du fått *vaccinet*? = Have you had the vaccine?
+blodtryck | blood pressure | noun · ett | blodtryck, blodtrycket | Läkaren ^mätte{measured} mitt *blodtryck*. = The doctor measured my blood pressure.
+operation | operation | noun · en | operation, operationen | *Operationen* gick bra. = The operation went well.
+operera | operate | verb | operera, opererar, opererade, opererat, opereras | Hon måste *opereras*. = She has to have an operation.
+besökstid | visiting hours | noun · en | besökstid, besökstiden | *Besökstiden* är mellan två och fem. = Visiting hours are between two and five.
+
+@unit Små djur
+ekorre | squirrel | noun · en | ekorre, ekorren, ekorrar | En *ekorre* hoppade i trädet. = A squirrel jumped in the tree.
+hare | hare | noun · en | hare, haren, harar | Vi såg en *hare* på ^fältet{the field}. = We saw a hare in the field.
+igelkott | hedgehog | noun · en | igelkott, igelkotten | En *igelkott* bor i trädgården. = A hedgehog lives in the garden.
+orm | snake | noun · en | orm, ormen, ormar | Hon är rädd för *ormar*. = She's afraid of snakes.
+spindel | spider | noun · en | spindel, spindeln, spindlar | Det finns en *spindel* i badrummet! = There's a spider in the bathroom!
+fjäril | butterfly | noun · en | fjäril, fjärilen, fjärilar | En vacker *fjäril* satt på blomman. = A beautiful butterfly sat on the flower.
+bi | bee | noun · ett | bi, biet, bin, bina | *Bina* gör ^honung{honey}. = Bees make honey.
+myra | ant | noun · en | myra, myran, myror | Det är *myror* i köket. = There are ants in the kitchen.
+
+@unit Världen
+kontinent | continent | noun · en | kontinent, kontinenten | Afrika är en stor *kontinent*. = Africa is a big continent.
+gräns | border, limit | noun · en | gräns, gränsen, gränser | Vi körde över *gränsen* till Norge. = We drove across the border to Norway.
+region | region | noun · en | region, regionen, regioner | Det regnar mycket i den här *regionen*. = It rains a lot in this region.
+landsbygd | countryside | noun · en | landsbygd, landsbygden | Hon växte upp på *landsbygden*. = She grew up in the countryside.
+huvudstad | capital | noun · en | huvudstad, huvudstaden | Stockholm är Sveriges *huvudstad*. = Stockholm is Sweden's capital.
+nordisk | Nordic | adjective | nordisk, nordiskt, nordiska | De *nordiska* länderna samarbetar. = The Nordic countries cooperate.
+anlända | arrive | verb | anlända, anländer, anlände, anlänt | Tåget *anländer* klockan sex. = The train arrives at six.
+avboka | cancel (a booking) | verb | avboka, avbokar, avbokade, avbokat | Jag måste *avboka* tiden. = I have to cancel the appointment.
