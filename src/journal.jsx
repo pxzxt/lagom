@@ -97,3 +97,28 @@ export function MyData() {
     </section>
   );
 }
+
+// « Ton empreinte d'apprentissage » (tâche 1f) : ce que tes propres données disent de ta façon d'apprendre
+import { footprint, readFootprintInput, WHY_LABEL } from './footprint.js';
+import { DOM_FR } from './life.js';
+const Few = ({ n }) => <em class="fp-few">Pas encore assez de données ({n}).</em>;
+export function Footprint() {
+  const f = footprint(readFootprintInput());
+  if (!f.answers && !f.speed.length) return null;
+  const c = f.confidence, b = f.brakes;
+  return (
+    <section class="paper sh-box fp" id="empreinte">
+      <h2 class="sh-h2">Ton empreinte d’apprentissage</h2>
+      <p class="sh-note" style="margin-top:0">Calculée sur cet appareil à partir de ce que tu fais. Plus tu pratiques, plus elle est juste.</p>
+      <dl class="fp-list">
+        <div><dt>Vitesse</dt><dd>{f.speed.some((s) => s.ok) ? f.speed.filter((s) => s.ok).map((s) => `${s.name} : ${String(s.reps).replace('.', ',')} révisions pour qu’une carte tienne une semaine`).join(' · ') : <Few n={f.speed.reduce((a, s) => a + s.stable, 0)} />}</dd></div>
+        <div><dt>Ta mémoire</dt><dd>{f.forget.ok ? `En général, une carte tient ${String(f.forget.days).replace('.', ',')} jour${f.forget.days > 1 ? 's' : ''} avant de devoir revenir ; ${f.forget.lapses} % ont déjà été oubliées une fois.` : <Few n={f.forget.n} />}</dd></div>
+        <div><dt>Tes meilleures heures</dt><dd>{f.hours.ok ? `${f.hours.best.label[0].toUpperCase() + f.hours.best.label.slice(1)} : ${f.hours.best.rate} % de réussite (${f.hours.parts.map((p) => `${p.label} ${p.rate} %`).join(', ')}).` : <Few n={f.hours.n} />}</dd></div>
+        <div><dt>Tes confusions</dt><dd>{f.confusions.ok ? f.confusions.list.map((x) => `${x.k} (${x.v})`).join(' · ') : <Few n={f.confusions.n} />}</dd></div>
+        <div><dt>Confiance</dt><dd>{c.ok ? `Quand tu te dis sûr, tu as raison ${c.levels[0].rate} % du temps${c.levels[1].n ? ` ; hésitant : ${c.levels[1].rate} %` : ''}.${c.overconfident ? ' Prends une seconde de plus avant de répondre.' : ''}` : <Few n={c.n} />}</dd></div>
+        <div><dt>Tes freins</dt><dd>{b.ok ? `Tu passes surtout parce que c’est ${b.why.map((x) => WHY_LABEL[x.k] || x.k).join(', puis ')}.` : <Few n={b.n} />}{b.quitOk && b.quits ? ` Quand tu arrêtes une séance, c’est vers ${b.quitAt} % du chemin.` : ''}</dd></div>
+        <div><dt>Ce qui t’attire</dt><dd>{f.interests.ok ? [f.interests.doms.length ? `tu finis surtout : ${f.interests.doms.map((x) => DOM_FR[x.k] || x.k).join(', ')}` : '', f.interests.more.length ? `tu veux en savoir plus sur : ${f.interests.more.map((x) => x.label).join(', ')}` : ''].filter(Boolean).join(' ; ') : <Few n={f.interests.n} />}</dd></div>
+      </dl>
+    </section>
+  );
+}

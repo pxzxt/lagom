@@ -29,3 +29,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Reste : l'événement `transfer` et `urge` sont prévus dans le schéma mais seront émis par les tâches 1d/5 (plans, défis réels) et l'interception.
 - 00:40 → 00:50, deuxième fusion : la 1b (moteur v2) et 558cd9a (statistiques « minimum anonyme par défaut ») sont arrivées. Conflits BACKLOG/JOURNAL/QUESTIONS résolus en gardant tout. Le minimum part désormais **sans accord** : signalé en tête de QUESTIONS.md, code laissé tel quel (RUN.md : « ne pas le supprimer »). Textes de Moi rendus exacts (« Rien n’est envoyé » seulement si « Rien » est choisi). `engine2ui.py` protégé comme les autres tests. `__pycache__` retiré du dépôt et ignoré. Relancés sur le code fusionné : shell, auto, journal, journal_lang, engine2ui, learnq, know quotidien : errors [] ; country.mjs exit 0 ; engine2.mjs errors [].
 
+## 29/12/2026 00:45 → 00:53 — tâche 1f : empreinte d'apprentissage + Atlas
+- Choix : la première tâche libre était la 1b3, mais elle doit être comparée à la 1b2, en cours dans une autre session sur les mêmes fichiers (moteur, simulation) : prise de la 1f à la place, qui s'appuie sur les données de la tâche 1.
+- Fait : `src/footprint.js`, section « Ton empreinte d'apprentissage » dans Moi, `src/atlas.js` (tranches, seuil 50, rien n'est envoyé), `night/ATLAS-SCHEMA.md`.
+- Exécuté : build OK ; `tools/tests/footprint.py` (nouveau) fails [] errors [] ; `tools/tests/atlas.mjs` (nouveau) errors [] ; shell, journal, auto, learnq, know quotidien : errors [] ; country.mjs exit 0. Première capture : « Swedish », « pensee » et « 5.5 » corrigés en « Suédois », « Pensée critique », « 5,5 ».
+- Reste : l'empreinte ne lit pas encore les cartes de l'app Corps (volontairement : rien du corps ici).
+

@@ -13,7 +13,7 @@ import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
 import { KnowledgeApp, MODULES } from './knowledge.jsx';
 import { TrainingApp } from './training.jsx';
-import { Feeling, SkipWhy, askSkipWhy, MyData } from './journal.jsx';
+import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
 
 const sv = (p) => <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{p}</svg>;
@@ -561,6 +561,7 @@ function Me({ profile, setProfile }) {
       <button class="paper sh-row" onClick={() => setEditing(true)}>
         <span><strong>Mon profil</strong><em>{[profile.name, `${profile.wake}–${profile.sleep}`, `${profile.goals.length} objectif${profile.goals.length > 1 ? 's' : ''}`, profile.material.length ? profile.material.map((m) => MATERIAL.find((x) => x[0] === m)?.[1]).join(', ') : 'sans matériel'].join(' · ')}</em></span>{IC.right}
       </button>
+      <Footprint />
       <MyData />
       <section class="paper sh-box">
         <h2 class="sh-h2">Calendrier et données</h2>
