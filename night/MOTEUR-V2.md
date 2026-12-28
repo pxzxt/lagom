@@ -64,3 +64,17 @@ Comparer **v1** (`suggest()` actuel) et **v2** sur : taux d'acceptation, ressent
 ## 9. Garde-fous
 
 Les filtres de l'étape 2 sont absolus. L'humeur et les données de corps ne quittent jamais l'appareil et ne sont jamais agrégées. Le moteur ne cherche jamais à augmenter le temps passé dans l'app : il n'optimise que l'acceptation, la complétion, le ressenti et le bénéfice.
+
+## 10. Niveau supérieur (tâche 1b2, après que la v2 a battu la v1 en simulation)
+
+Lagom devient une **intervention adaptative « juste à temps »** (cadre JITAI de la recherche en santé mobile : moments de décision, variables de contexte, options, règles de décision, résultat immédiat et résultat à long terme).
+
+1. **Prédire le moment de l'envie.** Modèle horaire sur l'appareil : comptes d'ouvertures et d'envies par heure × jour de semaine, lissés (noyau gaussien de 1 h) et oubliés progressivement. On connaît ainsi les 2 pics de vulnérabilité de la journée. Le seul rappel du jour (option, exporté au calendrier tant que l'app n'est pas native) est placé 10 minutes avant le pic, avec la proposition déjà prête.
+2. **Micro-randomisation sur soi.** À 10 % des moments de décision, le moteur tire au hasard entre deux variantes (ex. : raison affichée ou non, activité courte ou longue, nouveauté ou habitude) et mesure l'effet réel sur « fait » et « content ». Les effets estimés (différence de moyennes pondérée, avec intervalle) ajustent les poids du score pour cette personne. C'est la méthode des essais micro-randomisés (HeartSteps) appliquée en continu, localement.
+3. **Règle des 85 %.** Pour les langues et les savoirs, viser environ 85 % de réussite récente : au-dessus de 92 % sur les 20 derniers exercices, passer à des formats plus difficiles (rappel écrit, phrase à construire, moins d'indices) ; sous 75 %, revenir à des choix multiples et des indices. Pour le corps, ajuster volume et difficulté selon l'effort ressenti déclaré.
+4. **Enchaînements.** Modèle de transition `P(domaine suivant | dernier domaine, écart en minutes)` : si après la salle tu lis souvent, Lagom propose la lecture juste après. Les enchaînements adoptés deviennent des routines proposées en un geste.
+5. **Valeur à long terme.** Ajouter au score un terme « fait revenir avec plaisir » : pour chaque type d'activité, la probabilité de revenir le lendemain avec un ressenti ≥ 4 après l'avoir faite. Le moteur préfère ce qui construit l'habitude, pas ce qui plaît une seule fois.
+6. **Démarrage à froid.** 8 profils types (définis à partir des réponses du profil : objectifs, âge, situation, rythme, humeur fréquente) donnent les valeurs de départ des probabilités, remplacées par les données réelles dès 10 événements.
+7. **Satiété.** Chaque domaine a une courbe de lassitude dans la journée (rendement décroissant après 2 activités du même domaine), apprise sur le ressenti.
+
+Validation : la même simulation que l'étape 8, avec en plus des envies à heures fixes cachées et une lassitude cachée ; le niveau supérieur doit battre la v2 sur l'acceptation au moment des pics et sur le ressenti à 30 jours.
