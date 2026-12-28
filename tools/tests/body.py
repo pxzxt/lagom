@@ -1,0 +1,30 @@
+import re
+from playwright.sync_api import sync_playwright
+errors=[]
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-gl=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
+    for (w,h,tag) in [(1180,820,'pad'),(390,844,'phone')]:
+        ctx=b.new_context(viewport={'width':w,'height':h}, service_workers='block'); pg=ctx.new_page(); pg.on('pageerror', lambda e: errors.append(str(e)))
+        pg.goto('http://localhost:4173/'); pg.wait_for_timeout(400)
+        pg.evaluate("() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','t:muscu'); }"); pg.reload(); pg.wait_for_timeout(1500)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-0.png', full_page=True)
+        pg.get_by_role('button', name=re.compile('mal ou')).click()
+        pg.evaluate("() => document.querySelector('.bx-face.front path[data-muscle-id=\"trapezius\"]').dispatchEvent(new MouseEvent('click',{bubbles:true}))"); pg.wait_for_timeout(1500)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-neck.png', full_page=True)
+        pg.get_by_role('button', name=re.compile('Tourner')).click(); pg.wait_for_timeout(1000)
+        pg.evaluate("() => document.querySelector('.bx-face.back path[data-muscle-id=\"upper_back\"]').dispatchEvent(new MouseEvent('click',{bubbles:true}))"); pg.wait_for_timeout(1500)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-back.png')
+        print(tag, 'cards', pg.locator('.bx-out .tr-ex').count(), pg.locator('.bx-out h2').inner_text())
+        pg.get_by_role('button', name=re.compile('muscler')).click(); pg.wait_for_timeout(1200)
+        print(tag, 'train cards', pg.locator('.bx-out .tr-ex').count())
+        pg.get_by_role('button', name=re.compile('mal ou')).click(); pg.wait_for_timeout(500)
+        pg.locator('.bx-out .tr-ex').first.click(); pg.wait_for_timeout(1200)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-ex.png', full_page=True)
+        pg.get_by_role('button', name=re.compile('Retour au corps')).click(); pg.wait_for_timeout(500)
+        pg.get_by_role('button', name=re.compile('Tourner')).click(); pg.wait_for_timeout(900)
+        pg.evaluate("() => document.querySelector('.bx-face.front path[data-muscle-id=\"trapezius\"]').dispatchEvent(new MouseEvent('click',{bubbles:true}))"); pg.wait_for_timeout(800)
+        pg.get_by_role('button', name=re.compile('routine complète')).click(); pg.wait_for_timeout(600)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-prog.png', full_page=True)
+        pg.locator('.tr-day').first.get_by_role('button', name=re.compile('Commencer')).click(); pg.wait_for_timeout(1200)
+        pg.screenshot(path=f'/tmp/shots/bx-{tag}-run.png')
+print('errors', errors)

@@ -1,0 +1,50 @@
+# Lagom — travail de nuit : mode d'emploi d'une session
+
+Tu es une session de travail autonome sur Lagom (app web Preact + Vite, PWA hors ligne, dépôt `pxzxt/lagom`, en ligne sur https://pxzxt.github.io/lagom/). Le fondateur, Tyvan, dort. Tu avances au maximum, sans rien casser.
+
+## Règles
+
+- Lis `night/BACKLOG.md`. Prends la **première tâche `[ ]`** (non commencée). Si une tâche est marquée `[~]` avec une heure de début de moins de 50 minutes, une autre session travaille dessus : prends la suivante.
+- Avant de coder, marque ta tâche `[~] (début HH:MM)`, commit et push tout de suite (c'est le verrou).
+- Une tâche par session, deux si la première est finie en moins de 25 minutes.
+- Interface en français, tutoiement, ton de mentor bienveillant, pas de jargon. Style visuel existant (fond pierre, papier, rouge brique, sauge, Schibsted Grotesk + Newsreader).
+- Ne jamais perdre les progrès des utilisateurs (localStorage / IndexedDB) : toute migration garde les anciennes clés.
+- Lignes rouges : aucune donnée envoyée sur un serveur ; aucune donnée de corps hors de l'appareil ; pas de fil infini, pas de série qui punit, pas de classement public, pas de notification culpabilisante ; aucun chiffre de santé, finances ou sécurité sans source officielle vérifiée (cherche et cite-la dans le code en commentaire).
+- Décisions techniques réversibles : prends-les seul. Si une tâche demande une décision du fondateur, note la question dans `night/QUESTIONS.md` et passe à la suivante.
+
+## Démarrer
+
+```
+npm ci
+mkdir -p /tmp/shots
+npx vite build && (setsid nohup npx vite preview --port 4173 >/tmp/prev.log 2>&1 &) && sleep 3
+```
+
+Le build CI ne reconstruit que le suédois (`node content/build-content.mjs data/sv_50k.txt`) ; les autres JSON de langue sont commités. Les modules de savoir sont dans `src/know-*.json`, le moteur dans `src/life.js`, l'écran principal dans `src/shell.jsx`, les défis dans `src/challenges.js`, le pays dans `src/country.js`.
+
+## Tester (obligatoire avant chaque push)
+
+Depuis la racine du dépôt (Chrome : `/usr/bin/google-chrome`, Playwright Python installé) :
+
+```
+python3 tools/tests/shell.py      # doit finir par errors []
+python3 tools/tests/auto.py       # doit finir par errors []
+python3 tools/tests/know.py quotidien
+python3 tools/tests/learnq.py
+node tools/tests/country.mjs
+```
+
+Ajoute un test Playwright pour ce que tu construis (dans `tools/tests/`), regarde au moins une capture d'écran (iPad 1180×820 et téléphone 390×844), et corrige ce qui est laid ou cassé.
+
+## Publier
+
+```
+git add -A && git commit -m "<tâche> : <résumé>" && git push
+sleep 130 && gh run list -L 1     # doit afficher completed success
+```
+
+Puis dans `night/BACKLOG.md` : passe la tâche à `[x]`, ajoute une ligne « Fait : … · Vérifié : … · Run : <id> ». Ajoute une entrée datée dans `night/JOURNAL.md` (ce qui a été réellement exécuté, les tests passés, ce qui reste). Commit + push.
+
+## Fin de session
+
+Écris à Tyvan un message court en français : la tâche faite, ce qui a été vérifié (avec les preuves), le lien du site, et la prochaine tâche. N'écris jamais « terminé » ou « testé » sans l'avoir fait.
