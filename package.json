@@ -19,6 +19,7 @@
     "hanzi-writer": "^3.7.3",
     "idb-keyval": "^6.3.0",
     "preact": "^11.3.0",
+    "three": "^0.170.0",
     "ts-fsrs": "^5.4.2"
   },
   "devDependencies": {

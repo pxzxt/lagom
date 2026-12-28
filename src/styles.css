@@ -399,3 +399,10 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 @media (min-width: 860px) { .tr-body { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; } .tr-right { padding-top: 24px; } }
 @media (min-width: 860px) { .tr-workout .demo { max-width: 460px; } }
 @media (max-width: 520px) { .tr-step-btn { width: 42px; height: 46px; font-size: 22px; } .tr-step-val { min-width: 62px; font-size: 24px; } .tr-inputs { gap: 8px; flex-wrap: nowrap; } }
+.demo3d-stage { position: relative; border-radius: 16px; overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, #eef0ea 70%, #e3e6df 100%); border: 1px solid var(--line-2); touch-action: none; }
+.demo3d-canvas canvas { display: block; width: 100% !important; height: auto !important; }
+.demo3d-mark { position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--falu); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; pointer-events: none; box-shadow: 0 2px 6px rgba(0,0,0,.18); }
+.demo3d-hint { position: absolute; right: 10px; bottom: 8px; font-size: 11px; color: var(--muted); pointer-events: none; }
+.demo3d-legend { margin-top: 6px; font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.demo3d-legend .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.demo3d-legend .hot { background: #c2412d; }

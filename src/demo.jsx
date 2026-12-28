@@ -10,11 +10,11 @@ const rad = (d) => (d * Math.PI) / 180;
 const down = (a, len) => [Math.sin(rad(a)) * len, Math.cos(rad(a)) * len];   // angle from "pointing down"
 const up = (a, len) => [Math.sin(rad(a)) * len, -Math.cos(rad(a)) * len];    // angle from "pointing up"
 const add = (p, v) => [p[0] + v[0], p[1] + v[1]];
-const lerp = (a, b, k) => (typeof a === 'number' ? a + (b - a) * k : Array.isArray(a) ? a.map((x, i) => lerp(x, b[i], k)) : a);
-const mix = (f, g, k) => { const o = {}; for (const key of Object.keys(f)) o[key] = g[key] === undefined ? f[key] : lerp(f[key], g[key], k); return o; };
-const ease = (k) => 0.5 - Math.cos(Math.PI * k) / 2;
+export const lerp = (a, b, k) => (typeof a === 'number' ? a + (b - a) * k : Array.isArray(a) ? a.map((x, i) => lerp(x, b[i], k)) : a);
+export const mix = (f, g, k) => { const o = {}; for (const key of Object.keys(f)) o[key] = g[key] === undefined ? f[key] : lerp(f[key], g[key], k); return o; };
+export const ease = (k) => 0.5 - Math.cos(Math.PI * k) / 2;
 
-function sideJoints(p) {
+export function sideJoints(p) {
   const leg = p.l, leg2 = p.l2 || p.l;
   let hip = p.hip;
   if (p.foot) hip = add(add(p.foot, down(leg[1], -L.sh)), down(leg[0], -L.th));
@@ -62,7 +62,7 @@ function Side({ p, props }) {
   return { out, j };
 }
 
-function frontJoints(p) {
+export function frontJoints(p) {
   const hip = [120, 118], shoulderY = 66, sw = 18;
   const head = [120, 46];
   const sL = [120 - sw, shoulderY], sR = [120 + sw, shoulderY];
@@ -95,7 +95,7 @@ function Front({ p, props }) {
   return { out, j };
 }
 
-function topJoints(p) {
+export function topJoints(p) {
   const c = [120, 100];
   const sR = [150, 100], elbow = [154, 128];
   const fa = p.fa === undefined ? 90 : p.fa;

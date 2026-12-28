@@ -5,6 +5,10 @@ import { get, set } from 'idb-keyval';
 import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
 import { Icon } from './ui.jsx';
 import { Demo } from './demo.jsx';
+import { lazy, Suspense } from 'preact/compat';
+const Demo3D = lazy(() => import('./demo3d.jsx').then((m) => ({ default: m.Demo3D })));
+const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+const Move = ({ id }) => (webgl ? <Suspense fallback={<Demo id={id} />}><Demo3D key={id} id={id} /></Suspense> : <Demo key={id} id={id} />);
 
 const KEY = 'lagom-training';
 const empty = () => ({ v: 1, log: [], next: {} });
@@ -166,7 +170,7 @@ function Workout({ s, prog, day, onEnd }) {
         <h1 class="know-big" style="text-align:center">{ex.name}</h1>
         <div class="tr-body">
           <div class="tr-left">
-            <Demo key={slot.ex} id={slot.ex} />
+            <Move id={slot.ex} />
             <HowTo ex={ex} open={false} />
           </div>
           <div class="tr-right">
@@ -236,7 +240,7 @@ function Program({ s, prog, onStart, onBack }) {
 function Library() {
   const [q, setQ] = useState(null);
   const groups = [['Épaule (stabilité et mobilité)', (e) => e.shoulder], ['Salle et maison', (e) => !e.shoulder]];
-  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Demo key={q} id={q} /><HowTo ex={EX[q]} open /></main>;
+  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Move id={q} /><HowTo ex={EX[q]} open /></main>;
   return (
     <div>{groups.map(([t, f]) => <section style="margin-top:18px"><h2 class="tr-h2">{t}</h2><div class="tr-grid">{Object.entries(EX).filter(([, e]) => f(e)).map(([id, e]) => <button class="paper tr-ex" onClick={() => setQ(id)}><strong>{e.name}</strong><span>{e.muscles}</span></button>)}</div></section>)}</div>
   );
