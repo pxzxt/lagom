@@ -17,8 +17,9 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
     const line = raw.trim();
     if (!line || line.startsWith('#')) return;
     let p = line.split('|').map((x) => x.trim());
-    const imgField = p.find((x) => x.startsWith('img='));
-    p = p.filter((x) => !x.startsWith('img='));
+    const field = (k) => { const f = p.find((x) => x.startsWith(k + '=')); return f ? f.slice(k.length + 1) : undefined; };
+    const imgField = field('img'), svgField = field('svg'), creditField = field('credit');
+    p = p.filter((x) => !/^(img|svg|credit)=/.test(x));
     const where = `${file}:${n + 1}`;
     if (p[0].startsWith('@module')) { mod.id = p[0].slice(8).trim(); mod.title = p[1]; mod.blurb = p[2] || ''; if (p[3]) mod.tipLabel = p[3]; return; }
     if (p[0].startsWith('@deck')) { const id = p[0].slice(6).trim(); deck = mod.decks.find((d) => d.id === id); if (!deck) { deck = { id, title: p[1] }; mod.decks.push(deck); } return; }
@@ -32,8 +33,11 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
     else if (t === 'case') { c = { type: 'case', text: p[1], answer: p[2], note: p[3] || '' }; }
     else { errors.push(`${where}: unknown line type "${t}"`); return; }
     c.deck = deck.id;
-    if (imgField) c.img = imgField.slice(4);
-    c.id = `${deck.id}-${hash((c.event || c.q || c.name || c.text) + (c.img || ''))}`;
+    if (imgField) c.img = imgField;
+    if (svgField) { c.svg = svgField; if (!fs.existsSync(path.join(here, '..', 'public/know', svgField + '.svg'))) errors.push(`${where}: missing public/know/${svgField}.svg`); }
+    if (creditField) c.credit = creditField;
+    // a picture only changes a card's identity for picture questions (several share the same question)
+    c.id = `${deck.id}-${hash((c.event || c.q || c.name || c.text) + (c.type === 'fact' ? c.img || '' : ''))}`;
     mod.cards.push(c);
   });
   const names = new Set(mod.cards.filter((c) => c.type === 'concept').map((c) => c.name));

@@ -111,13 +111,15 @@ export function prefetchImages(mod) {
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
   mod.cards.filter((c) => c.img).forEach((c, k) => setTimeout(() => fetch(imgUrl(c.img), { mode: 'no-cors' }).catch(() => {}), k * 150));
 }
+// a drawing made for Lagom (public/know/*.svg, works offline) or a Wikimedia picture with its credit
 function Pic({ c }) {
   const [bad, setBad] = useState(false);
+  if (c.svg) return <figure class="know-pic know-svg"><img src={`${import.meta.env.BASE_URL}know/${c.svg}.svg`} alt="" /></figure>;
   if (!c.img || bad) return null;
   return (
     <figure class="know-pic">
       <img src={imgUrl(c.img)} alt="" loading="eager" onError={() => setBad(true)} />
-      <figcaption>Domaine public · Wikimedia Commons</figcaption>
+      <figcaption>{c.credit || 'Domaine public · Wikimedia Commons'}</figcaption>
     </figure>
   );
 }
@@ -132,12 +134,14 @@ function Learn({ c, mod, onNext }) {
       {c.type === 'date' && <><p class="know-year">{Math.abs(c.year)}{c.year < 0 && <span class="know-era">av. J.-C.</span>}</p><h1 class="know-big">{c.event}</h1>{c.note && <p class="know-sub">{c.note}</p>}</>}
       {c.type === 'fact' && <><Pic c={c} /><h1 class="know-q">{c.q}</h1><p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
       {c.type === 'concept' && <>
+        <Pic c={c} />
         <h1 class="know-big">{c.name}</h1>
         <p class="know-sub" style="font-size:20px;color:var(--ink)">{c.def}</p>
         {c.ex && <p class="know-sub"><strong>Exemple :</strong> {c.ex}</p>}
         {c.tip && <p class="know-sub"><strong>{mod.tipLabel || "Pour s'en protéger"} :</strong> {c.tip}</p>}
       </>}
       {c.type === 'steps' && <>
+        <Pic c={c} />
         <h1 class="know-big">{c.name}</h1>
         <ol class="know-steps">{c.steps.map((x) => <li>{x}</li>)}</ol>
         {c.note && <p class="know-sub">{c.note}</p>}
@@ -153,7 +157,7 @@ function MC({ c, onAnswer, onNext }) {
   const [p, setP] = useState(null);
   return (
     <div class="stage know-stage">
-      <Pic c={c} />
+      {(c.img || p !== null) && <Pic c={c} />}
       <h1 class="know-q">{c.q}</h1>
       <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong'); }} />
       {p !== null && <Note ok={p === c.a}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
@@ -169,7 +173,7 @@ function Recall({ c, onAnswer, onNext }) {
   return (
     <div class="stage know-stage">
       <p class="know-kicker">De mémoire</p>
-      <Pic c={c} />
+      {(c.img || shown) && <Pic c={c} />}
       <h1 class="know-q">{c.q}</h1>
       {!shown ? <>
         <p style="margin:14px 0 0;font-size:15px;color:var(--muted)">Dis la réponse dans ta tête avant de regarder : c'est cet effort qui fixe le souvenir.</p>
@@ -264,6 +268,7 @@ function NameIt({ c, mod, s, onAnswer, onNext }) {
   return (
     <div class="stage know-stage">
       <p class="know-kicker">Comment ça s'appelle ?</p>
+      {c.img && <Pic c={c} />}
       <h1 class="know-q" style="font-size:24px">{c.def}</h1>
       {c.ex && <p class="know-sub">Exemple : {c.ex}</p>}
       <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong'); }} />
