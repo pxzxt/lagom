@@ -13,6 +13,10 @@ Tu es une session de travail autonome sur Lagom (app web Preact + Vite, PWA hors
 - Lignes rouges : aucune donnée envoyée sur un serveur ; aucune donnée de corps hors de l'appareil ; pas de fil infini, pas de série qui punit, pas de notification culpabilisante ; les classements sont optionnels, sous pseudo, entre amis ou par ligue de niveau, avec des points plafonnés à 60 minutes par jour ; aucun faux concurrent ; aucun chiffre de santé, finances ou sécurité sans source officielle vérifiée (cherche et cite-la dans le code en commentaire).
 - Décisions techniques réversibles : prends-les seul. Si une tâche demande une décision du fondateur, note la question dans `night/QUESTIONS.md` et passe à la suivante.
 
+## Principe directeur
+
+Lagom ne montre pas tout d'un coup : les nouveautés s'ouvrent petit à petit, choisies par l'algorithme (tâche 0, `src/unlock.js`). Chaque fonctionnalité que tu ajoutes passe par ce déverrouillage progressif.
+
 ## Démarrer
 
 ```
