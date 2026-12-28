@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { MuscleMap as RichMap } from 'js-rich-body-highlighter';
 import { TARGET, EX, ZONES } from './training-data.js';
+import { zoneFact } from './anecdotes.js';
 
 const BODY = { front: `${import.meta.env.BASE_URL}body/male-front-dark.webp`, back: `${import.meta.env.BASE_URL}body/male-back-dark.webp` };
 const GROUPS = {
@@ -146,6 +147,7 @@ export function BodyExplorer({ onOpen, onProg }) {
       </div>
       {z && <div class="bx-out rise">
         <h2 class="tr-h2">{z.name}</h2>
+        {zoneFact(sel) && <aside class="tr-fact" style="margin:0 0 14px"><strong>Le savais-tu ?</strong> {zoneFact(sel)}</aside>}
         {mode === 'pain' && <p class="tr-blurb">D’abord relâcher en douceur, puis renforcer : c’est le renforcement qui empêche la douleur de revenir. Une tension agréable, jamais une douleur vive.</p>}
         {prog && <button class="btn btn-primary bx-prog" onClick={() => onProg(prog)}>Lancer la routine complète →</button>}
         <div class="tr-grid">{list.map(([id, tag]) => <button class="paper tr-ex" onClick={() => onOpen(id)}><MuscleMap id={id} compact /><strong>{EX[id].name}</strong><span>{tag} · {EX[id].place === 'both' ? 'salle ou maison' : EX[id].place}</span></button>)}</div>

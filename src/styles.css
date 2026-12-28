@@ -623,3 +623,6 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
   .sh-row-add input { grid-column: 1 / -1; }
   .sh-row-add .btn { grid-column: auto; }
 }
+.tr-fact { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--saffron-soft); color: var(--ink); font-size: 15px; line-height: 1.5; text-align: left; max-width: 640px; }
+.tr-fact strong { color: var(--saffron-ink); }
+.tr-rest .tr-fact { margin-top: 22px; }

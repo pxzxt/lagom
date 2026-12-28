@@ -6,6 +6,7 @@ import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
 import { Icon } from './ui.jsx';
 import { Demo, hasDemo } from './demo.jsx';
 import { MuscleMap, Tile, MUSCLE_GROUPS, exercisesFor, BodyExplorer } from './musclemap.jsx';
+import { factFor, factsFor, trainingFact } from './anecdotes.js';
 import { lazy, Suspense } from 'preact/compat';
 const Demo3D = lazy(() => import('./demo3d.jsx').then((m) => ({ default: m.Demo3D })));
 const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
@@ -80,6 +81,12 @@ function Stepper({ value, onChange, step, label, unit }) {
     </div>
   );
 }
+// « Le savais-tu ? » : a fact about the exercise or the muscles it works
+export function Fact({ text, label = 'Le savais-tu ?' }) {
+  if (!text) return null;
+  return <aside class="tr-fact"><strong>{label}</strong> {text}</aside>;
+}
+
 function HowTo({ ex, open }) {
   const [o, setO] = useState(!!open);
   return (
@@ -94,14 +101,16 @@ function HowTo({ ex, open }) {
 }
 
 // ---------- the workout ----------
-function Rest({ secs, next, onDone }) {
+function Rest({ secs, next, nextId, onDone }) {
   const [left, add] = useCountdown(secs, () => {});
+  const [fact] = useState(() => (nextId ? factFor(nextId, String(Date.now() >> 16)) : trainingFact(String(Date.now()))));
   return (
     <div class="stage know-stage tr-rest">
       <p class="know-kicker">Repos</p>
       <p class="tr-big num">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</p>
       <div style="display:flex;gap:10px"><button class="btn btn-ghost" onClick={() => add(-15)}>−15 s</button><button class="btn btn-ghost" onClick={() => add(15)}>+15 s</button></div>
       {next && <p class="know-sub" style="margin-top:24px">Ensuite : <strong>{next}</strong></p>}
+      <Fact text={fact} />
       <Btn onClick={onDone} style="margin-top:auto;width:100%;max-width:540px">{left > 0 ? 'Passer le repos' : 'C’est reparti'} {Icon.arrow}</Btn>
     </div>
   );
@@ -147,7 +156,7 @@ function Workout({ s, prog, day, onEnd }) {
     const ni = more ? i : i + 1;
     if (!more && ni >= q.length) return finish(q);
     const rest = sl.rest || (sl.secs ? 20 : 60);
-    setResting({ secs: rest, next: nextName(q, ni), then: () => { setI(ni); setResting(null); } });
+    setResting({ secs: rest, next: nextName(q, ni), nextId: q[ni]?.ex, then: () => { setI(ni); setResting(null); } });
   };
   const skip = () => { // the exercise comes back at the end (machine taken, not ready yet…)
     if (i === queue.length - 1) { const q = [...queue]; return finish(q); }
@@ -155,7 +164,7 @@ function Workout({ s, prog, day, onEnd }) {
   };
   const replace = (alt) => { setQueue(queue.map((x, k) => (k === i ? { ...x, ex: alt } : x))); setSwap(false); };
 
-  if (resting) return <Rest secs={resting.secs} next={resting.next} onDone={resting.then} />;
+  if (resting) return <Rest secs={resting.secs} next={resting.next} nextId={resting.nextId} onDone={resting.then} />;
   if (!slot) return null;
   const setNo = slot.done.length + 1;
   return (
@@ -190,6 +199,7 @@ function Workout({ s, prog, day, onEnd }) {
               {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>{ex.place === 'salle' ? 'Machine prise ? Remplacer' : 'Remplacer cet exercice'}</button>
                 : <div class="tr-alts">{ex.alt.map((a) => <button class="choice" onClick={() => replace(a)}>{EX[a].name}</button>)}</div>}
             </div>}
+            <Fact text={factFor(slot.ex, 'set')} />
             <MuscleMap id={slot.ex} />
           </div>
         </div>
@@ -242,7 +252,7 @@ function Program({ s, prog, onStart, onBack }) {
 function Library() {
   const [q, setQ] = useState(null);
   const [grp, setGrp] = useState(null);
-  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Retour</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Move id={q} /><MuscleMap id={q} /><HowTo ex={EX[q]} open /></main>;
+  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Retour</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Move id={q} /><MuscleMap id={q} /><HowTo ex={EX[q]} open />{factsFor(q).map((f) => <Fact text={f} />)}</main>;
   if (grp) {
     const list = exercisesFor(grp[2]);
     return (
@@ -287,7 +297,7 @@ export function TrainingApp({ onSwitch }) {
     setDone(entry);
   }} /></div>;
   if (prog) return <div class="tr-shell"><Program s={s} prog={prog} onBack={() => setProg(null)} onStart={(day) => setRun({ prog, day, n: Date.now() })} /></div>;
-  if (exq) return <div class="tr-shell"><main class="tr-page rise"><button class="link-btn" onClick={() => setExq(null)}>← Retour au corps</button><h1 class="tr-h1">{EX[exq].name}</h1><p class="tr-meta">{EX[exq].muscles} · {EX[exq].place === 'both' ? 'salle ou maison' : EX[exq].place}</p><Move id={exq} /><MuscleMap id={exq} /><HowTo ex={EX[exq]} open /></main></div>;
+  if (exq) return <div class="tr-shell"><main class="tr-page rise"><button class="link-btn" onClick={() => setExq(null)}>← Retour au corps</button><h1 class="tr-h1">{EX[exq].name}</h1><p class="tr-meta">{EX[exq].muscles} · {EX[exq].place === 'both' ? 'salle ou maison' : EX[exq].place}</p><Move id={exq} /><MuscleMap id={exq} /><HowTo ex={EX[exq]} open />{factsFor(exq).map((f) => <Fact text={f} />)}</main></div>;
   const week = s.log.filter((e) => (Date.now() - new Date(e.date + 'T12:00:00')) / 864e5 < 7).length;
   return (
     <div class="tr-shell">
