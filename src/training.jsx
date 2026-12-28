@@ -81,7 +81,7 @@ function Stepper({ value, onChange, step, label, unit }) {
     </div>
   );
 }
-const PROG_ICON = { epaule: '🎯', nuque: '🧘', souplesse: '🤸', sm5: '⚡', sm10: '🏃', sm20: '🔥', salle3: '🏋️', salle4: '🏋️', maison: '🏠' };
+const PROG_ICON = { matin: '🌅', soir: '🌙', pause: '💻', epaule: '🎯', nuque: '🧘', souplesse: '🤸', sm5: '⚡', sm10: '🏃', sm20: '🔥', salle3: '🏋️', salle4: '🏋️', maison: '🏠' };
 
 // « Le savais-tu ? » : a fact about the exercise or the muscles it works
 export function Fact({ text, label = 'Le savais-tu ?' }) {

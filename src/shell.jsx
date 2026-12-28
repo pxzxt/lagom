@@ -120,7 +120,7 @@ function Active({ a, onEnd }) {
 }
 
 const LIFE_ICON = [[/livre|lire|lecture/i, '📖'], [/march|promen|dehors/i, '🚶'], [/cuisin|recette|repas/i, '🍳'], [/appel|écri(s|re) à|message/i, '📞'], [/dessin|croquis/i, '✏️'], [/musique|album|écoute/i, '🎧'], [/rang|tri|ménage/i, '🧹'], [/médit|respir|calme/i, '🧘'], [/podcast/i, '🎙️'], [/journal|note/i, '📝']];
-const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return LANG_FLAG[k.code]; if (k.kind === 'know') return KNOW_ICON[k.id] || '💡'; if (k.kind === 'prog') return /nuque|soupl|etir|mobil/i.test(k.id) ? '🧘' : '💪'; const m = LIFE_ICON.find(([r]) => r.test(a.title)); return m ? m[1] : '✨'; };
+const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return LANG_FLAG[k.code]; if (k.kind === 'know') return KNOW_ICON[k.id] || '💡'; if (k.kind === 'prog') return { matin: '🌅', soir: '🌙', pause: '💻' }[k.id] || (/nuque|soupl|etir|mobil/i.test(k.id) ? '🧘' : '💪'); const m = LIFE_ICON.find(([r]) => r.test(a.title)); return m ? m[1] : '✨'; };
 function Card({ a, onDo, onSkip }) {
   return (
     <article class="paper sh-card">

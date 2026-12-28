@@ -222,6 +222,9 @@ export function catalog(profile) {
   const tr = trainingState();
   const trainedToday = tr.log.some((e) => e.date === today());
   const zones = new Set(profile.zones || []);
+  out.push({ id: 'c:matin', title: 'Matin : réveiller les épaules', why: 'L’ange dos au mur et 5 mouvements', min: progMin('matin'), dom: 'corps', energy: 1, places: ['maison', 'salle', 'bureau'], screen: true, action: { kind: 'prog', id: 'matin' }, morning: true });
+  out.push({ id: 'c:soir', title: 'Soir : relâcher les épaules', why: 'Nuque et omoplates, puis respiration lente', min: progMin('soir'), dom: 'corps', energy: 1, places: ['maison'], screen: true, action: { kind: 'prog', id: 'soir' }, evening: true });
+  out.push({ id: 'c:pause', title: 'Pause bureau : 2 minutes', why: 'La nuque déteste l’immobilité', min: 2, dom: 'corps', energy: 1, places: ['bureau', 'maison', 'transports'], screen: true, action: { kind: 'prog', id: 'pause' }, daytime: true });
   out.push({ id: 'c:nuque', title: 'Routine nuque et haut du dos', why: zones.has('nuque') ? 'Ta zone sensible' : 'Relâcher puis renforcer', min: progMin('nuque'), dom: 'corps', energy: 1, places: ['maison', 'bureau', 'salle'], screen: true, action: { kind: 'prog', id: 'nuque' }, zone: 'nuque' });
   out.push({ id: 'c:souplesse', title: 'Souplesse : tout le corps', why: 'Douze étirements doux', min: progMin('souplesse'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'souplesse' }, evening: true });
   if (zones.has('epaule')) out.push({ id: 'c:epaule', title: 'Routine épaule', why: 'Stabilité et mobilité', min: progMin('epaule'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'epaule' }, zone: 'epaule' });
@@ -299,6 +302,9 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     if ((part === 'aprem' || part === 'soir') && a.dom === 'corps' && a.energy >= 2) s += 0.9;
     if (part === 'nuit') { if (a.evening || a.id === 'v:lire' || a.id === 'v:respire' || a.id === 'v:journal') s += 1; if (a.energy >= 2) s -= 1.5; if (a.screen) s -= 0.4; }
     if (part === 'soir' && a.evening) s += 0.6;
+    if (a.morning) s += part === 'matin' ? 1.6 : -1.5;
+    if (a.id === 'c:soir') s += part === 'soir' || part === 'nuit' ? 2 : -1.5;
+    if (a.daytime) s += (part === 'midi' || part === 'aprem') && (place === 'bureau' || (profile.zones || []).includes('nuque')) ? 1 : part === 'matin' || part === 'nuit' ? -1 : 0;
     if (energy === 1 && a.energy === 1) s += 0.3;
     if (energy === 3 && a.energy === 3) s += 0.8;
     // fill the time well: an activity close to the available time is better
