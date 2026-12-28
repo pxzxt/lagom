@@ -10,7 +10,7 @@ Tu es une session de travail autonome sur Lagom (app web Preact + Vite, PWA hors
 - **Ne perds pas de temps :** `npm ci` une seule fois ; le serveur de prévisualisation reste lancé (relance juste `npx vite build`, 1 seconde) ; pas d'exploration inutile du code, va directement aux fichiers cités dans la tâche ; ne relis pas des fichiers entiers quand `grep -n` suffit ; pas d'attente de déploiement après chaque tâche (voir Publier).
 - Interface en français, tutoiement, ton de mentor bienveillant, pas de jargon. Style visuel existant (fond pierre, papier, rouge brique, sauge, Schibsted Grotesk + Newsreader).
 - Ne jamais perdre les progrès des utilisateurs (localStorage / IndexedDB) : toute migration garde les anciennes clés.
-- Lignes rouges : aucune donnée envoyée sur un serveur ; aucune donnée de corps hors de l'appareil ; pas de fil infini, pas de série qui punit, pas de classement public, pas de notification culpabilisante ; aucun chiffre de santé, finances ou sécurité sans source officielle vérifiée (cherche et cite-la dans le code en commentaire).
+- Lignes rouges : aucune donnée envoyée sur un serveur ; aucune donnée de corps hors de l'appareil ; pas de fil infini, pas de série qui punit, pas de notification culpabilisante ; les classements sont optionnels, sous pseudo, entre amis ou par ligue de niveau, avec des points plafonnés à 60 minutes par jour ; aucun faux concurrent ; aucun chiffre de santé, finances ou sécurité sans source officielle vérifiée (cherche et cite-la dans le code en commentaire).
 - Décisions techniques réversibles : prends-les seul. Si une tâche demande une décision du fondateur, note la question dans `night/QUESTIONS.md` et passe à la suivante.
 
 ## Démarrer
