@@ -5,6 +5,9 @@ import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
 import { CHALLENGES, CH_ICON } from './challenges.js';
 import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
+import { rank as rankV2, rng as rngV2, partOf as partOfV2, understood as understoodV2, MOODS } from './engine2/index.js';
+export { MOODS };
+export { TUNE as ENGINE2_TUNE } from './engine2/index.js';
 
 // ---------- stockage ----------
 const read = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
@@ -211,7 +214,7 @@ export function catalog(profile) {
   for (const l of langStatus()) {
     const wanted = (profile.langs || []).includes(l.code);
     if (!l.known && !wanted) continue;
-    if (l.due) out.push({ id: `l:rev:${l.code}`, title: `Réviser ${theLang(l.name)}`, why: `${l.due} mot${l.due > 1 ? 's' : ''} à revoir`, min: Math.min(15, Math.max(4, Math.ceil(l.due / 4))), dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau', 'dehors'], screen: true, due: 2, action: { kind: 'lang', code: l.code, start: 'round' } });
+    if (l.due) out.push({ id: `l:rev:${l.code}`, title: `Réviser ${theLang(l.name)}`, why: `${l.due} mot${l.due > 1 ? 's' : ''} à revoir`, min: Math.min(15, Math.max(4, Math.ceil(l.due / 4))), dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau', 'dehors'], screen: true, due: 2, dueN: l.due, action: { kind: 'lang', code: l.code, start: 'round' } });
     out.push({ id: `l:new:${l.code}`, title: l.known ? `Nouveaux mots en ${l.name}` : `Commencer ${theLang(l.name)}`, why: l.known ? `${l.known} mots appris` : 'Les mots les plus utiles d’abord', min: 8, dom: 'langue', energy: 2, places: ['maison', 'transports', 'bureau'], screen: true, action: { kind: 'lang', code: l.code, start: 'round' } });
     if (l.due) out.push({ id: `l:q3:${l.code}`, title: `3 minutes de ${l.name}`, why: 'Révisions express, juste ce qui est dû', min: 3, dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau', 'dehors'], screen: true, action: { kind: 'lang', code: l.code, start: 'quick3' } });
     if (l.known) out.push({ id: `l:q5:${l.code}`, title: `5 minutes de ${l.name}`, why: '3 mots nouveaux et quelques révisions', min: 5, dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau'], screen: true, action: { kind: 'lang', code: l.code, start: 'quick5' } });
@@ -219,7 +222,7 @@ export function catalog(profile) {
   }
   // savoirs
   for (const m of knowStatus()) {
-    if (m.due) out.push({ id: `k:rev:${m.id}`, title: `Réviser : ${m.title}`, why: `${m.due} carte${m.due > 1 ? 's' : ''} à revoir`, goal: KNOW_GOAL[m.id], min: Math.min(12, Math.max(3, Math.ceil(m.due / 3))), dom: 'savoir', energy: 1, places: ALL, screen: true, due: 2, action: { kind: 'know', id: m.id } });
+    if (m.due) out.push({ id: `k:rev:${m.id}`, title: `Réviser : ${m.title}`, why: `${m.due} carte${m.due > 1 ? 's' : ''} à revoir`, goal: KNOW_GOAL[m.id], min: Math.min(12, Math.max(3, Math.ceil(m.due / 3))), dom: 'savoir', energy: 1, places: ALL, screen: true, due: 2, dueN: m.due, action: { kind: 'know', id: m.id } });
     out.push({ id: `k:new:${m.id}`, title: m.seen ? `6 nouvelles cartes : ${m.title}` : `Découvrir : ${m.title}`, why: m.seen ? `${m.seen} cartes vues` : 'Un nouveau domaine', min: 6, dom: 'savoir', energy: 1, places: ALL, screen: true, action: { kind: 'know', id: m.id }, like: m.id === 'montagne' ? 'montagne' : undefined, goal: KNOW_GOAL[m.id] });
   }
   // corps
@@ -278,8 +281,44 @@ function syncCompletions(profile) {
 const GOAL_DOM = { culture: 'savoir', forme: 'corps', langues: 'langue', social: 'vie', orga: 'vie', skills: 'savoir', calme: 'vie' };
 function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; }
 
-export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exclude = [], count = 3, hour = new Date().getHours() }) {
+// moteur v2 (night/MOTEUR-V2.md) : mêmes filtres durs, puis apprentissage, exploration et explication
+export const engineOf = (profile) => profile.engine || ENGINE_DEFAULT;
+export const ENGINE_DEFAULT = 'v1';
+function suggestV2({ profile, place, energy, avail, exclude, count, hour, mood }) {
+  const started = startedToday();
+  const all = loadEvents();
+  const t0 = dayStart();
+  const doneToday = new Set(all.filter((e) => e.type === 'do' && e.t >= t0).map((e) => e.id));
+  const refused = new Set(all.filter((e) => e.type === 'challenge-no' || e.type === 'not-for-me').map((e) => e.id));
+  const minutesToday = all.filter((e) => e.type === 'do' && e.t >= t0).reduce((m, e) => m + (e.min || 0), 0);
+  const cands = [];
+  for (const a of catalog(profile)) {
+    if (exclude.includes(a.id) || doneToday.has(a.id) || refused.has(a.id)) continue;
+    if (a.min > avail || !a.places.includes(place) || a.energy > energy) continue;
+    if (minutesToday >= 30 && a.screen && !a.evening) continue; // après 30 min : hors écran ou clôture
+    if (started.has(a.id)) { a.progress = progressOf(a); a.started = true; }
+    cands.push(a);
+  }
+  const now = Date.now();
+  const ctx = { t: now, part: partOfV2(hour), place, energy, mood: mood || null, free_min: avail, minutes_today: minutesToday, goals: profile.goals || [] };
+  const seed = Math.floor(hash(today() + hour + place + energy + (mood || '') + exclude.join()) * 4294967296);
+  return rankV2(cands, withMood(all.filter((e) => now - e.t < 120 * 864e5)), ctx, { count, random: rngV2(seed) });
+}
+export function understood(profile) { return understoodV2(catalog(profile), withMood(loadEvents())); }
+// l'humeur : jamais dans lagom-events (règle de night/MOTEUR-V2.md §9 : elle ne quitte jamais l'appareil).
+// Elle a sa propre clé locale ; le moteur la relie aux événements ici, sur l'appareil.
+const MOOD_KEY = 'lagom-mood';
+export function saveMood(mood) { const l = read(MOOD_KEY, []); l.push({ t: Date.now(), mood: mood || null }); write(MOOD_KEY, l.slice(-500)); }
+export function currentMood() { const l = read(MOOD_KEY, []); const x = l[l.length - 1]; return x && Date.now() - x.t < 3 * 3600e3 ? x.mood : null; }
+function withMood(ev) {
+  const l = read(MOOD_KEY, []); if (!l.length) return ev;
+  let i = -1;
+  return ev.map((e) => { while (i < l.length - 1 && l[i + 1].t <= e.t) i++; const m = l[i]; return m && m.mood && e.t - m.t < 3 * 3600e3 && !e.mood ? { ...e, mood: m.mood } : e; });
+}
+
+export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exclude = [], count = 3, hour = new Date().getHours(), mood = null }) {
   syncCompletions(profile);
+  if (engineOf(profile) === 'v2') return suggestV2({ profile, place, energy, avail, exclude, count, hour, mood });
   const started = startedToday();
   const goals = new Set(profile.goals || []), likes = new Set(profile.likes || []);
   const wantDom = new Set([...goals].map((g) => GOAL_DOM[g]));

@@ -1,0 +1,23 @@
+{
+  "utilisateurs": 200,
+  "jours": 30,
+  "v1": {
+    "acceptation": 0.5283669702562861,
+    "acceptation_7_derniers_jours": 0.5329153605015674,
+    "ressenti": 4.165541452876046,
+    "activites_differentes": 15.365,
+    "domaines_differents": 3.27,
+    "regret": 0.1636082184666469
+  },
+  "v2": {
+    "acceptation": 0.6413204635541166,
+    "acceptation_7_derniers_jours": 0.6692789968652038,
+    "ressenti": 4.244408500195214,
+    "activites_differentes": 12.82,
+    "domaines_differents": 3.21,
+    "regret": 0.059841702033850114
+  },
+  "gain_acceptation": 0.2137784904363762,
+  "brancher_v2": false,
+  "secondes": 104.163
+}

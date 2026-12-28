@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, nextLearnQ, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
   today, addDays, parseDay, ymd, toMin, fromMin, nowMin, longDate, fmtDur, DAYS, MONTHS, tasksOn, freeSlots, currentSlot, exportIcs,
-  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
+  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, MOODS, saveMood, currentMood, engineOf, understood, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
 } from './life.js';
 import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
@@ -127,7 +127,9 @@ function Card({ a, onDo, onSkip }) {
   return (
     <article class="paper sh-card">
       <div class="sh-card-row"><span class="sh-card-i" aria-hidden="true">{cardIcon(a)}</span><div class="sh-card-main"><h3 class="sh-card-title">{a.title}</h3><span class="sh-card-meta num">{fmtDur(a.min)}{a.screen ? '' : ' · sans écran'}</span></div></div>
+      {a.isNew && <span class="sh-new">Nouveau pour toi</span>}
       <p class="sh-why">{a.why}</p>
+      {a.reason && <p class="sh-reason">{a.reason}</p>}
       {a.progress && <div class="sh-prog" role="progressbar" aria-valuemin="0" aria-valuemax={a.progress.total} aria-valuenow={a.progress.n} aria-label="Avancement"><i style={`width:${Math.round((a.progress.n / a.progress.total) * 100)}%`} /><span class="num">{a.progress.total > 1 ? `${a.progress.n} / ${a.progress.total}` : 'Commencée'}</span></div>}
       <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button></div>
     </article>
@@ -263,10 +265,12 @@ function Now({ profile, setProfile, go, setTab }) {
   const [editCk, setEditCk] = useState(false);
   const [place, setPlace] = useState(ck?.place || 'maison');
   const [energy, setEnergy] = useState(ck?.energy || 2);
+  const [mood, setMood0] = useState(() => currentMood());
+  const setMood = (v) => { const m = v === mood ? null : v; setMood0(m); saveMood(m); };
   const [avail, setAvail] = useState(() => (slot?.now ? Math.max(5, snapAvail(Math.min(slot.to - slot.from, 120))) : 30));
   const [skipped, setSkipped] = useState([]);
   const [active, setActive] = useActive();
-  const list = useMemo(() => suggest({ profile, place, energy, avail, exclude: skipped }), [place, energy, avail, skipped.join()]);
+  const list = useMemo(() => suggest({ profile, place, energy, avail, exclude: skipped, mood }), [place, energy, avail, mood, skipped.join()]);
   const shown = useRef(new Set());
   useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom }); } }, [list]);
   const ctx = { place, energy };
@@ -280,10 +284,11 @@ function Now({ profile, setProfile, go, setTab }) {
       <p class="sh-kicker">{longDate(today())}</p>
       <h1 class="sh-h1">{hello()}{profile.name ? `, ${profile.name}` : ''}.</h1>
       <p class="sh-lead">{slot?.now ? <>Tu es libre jusqu’à <strong class="num">{fromMin(slot.to)}</strong>. Voilà ce qui vaut le coup.</> : slot ? <>Prochain temps libre à <strong class="num">{fromMin(slot.from)}</strong>. Si tu as un moment quand même :</> : 'Ta journée est pleine. Si tu as un moment quand même :'}</p>
-      {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}</span><em>Modifier</em></button>}
+      {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
       {editCk && <div class="sh-checkin">
         <div><span class="sh-label">Où es-tu ?</span><Chips label="Où es-tu" options={PLACES} value={place} onChange={(v) => { setPlace(v); saveCheckin({ place: v, energy }); }} /></div>
         <div><span class="sh-label">Ton énergie</span><Chips label="Énergie" options={ENERGY} value={energy} onChange={(v) => { setEnergy(v); saveCheckin({ place, energy: v }); }} /></div>
+        <div><span class="sh-label">Ton humeur <em class="sh-opt">(facultatif, reste sur l’appareil)</em></span><Chips label="Humeur" options={MOODS} value={mood} onChange={setMood} /></div>
         <div><span class="sh-label">Temps devant toi</span><Chips label="Temps disponible" options={AVAIL} value={avail} onChange={setAvail} /></div>
         <button class="btn btn-dark btn-small" style="justify-self:start;margin-top:12px" onClick={() => { saveCheckin({ place, energy }); setEditCk(false); }}>OK</button>
       </div>}
@@ -472,6 +477,24 @@ function Learn({ know, setKnow, go }) {
 }
 
 // ---------- Moi ----------
+// moteur de propositions : la v2 apprend de ce que tu fais (night/MOTEUR-V2.md) ; en essai tant que la simulation ne la valide pas
+function EngineBox({ profile, set }) {
+  const v2 = engineOf(profile) === 'v2';
+  const u = v2 ? understood(profile) : null;
+  return (
+    <section class="paper sh-box sh-engine"><h2 class="sh-h2">Les propositions</h2>
+      <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
+      <p class="sh-note" style="margin:6px 0 0">{v2 ? 'Lagom apprend ce que tu fais, quand, et ce qui te fait du bien selon ton humeur. Tout reste sur cet appareil.' : 'Les propositions suivent ton profil et ce que tu fais souvent.'}</p>
+      {u && <div class="sh-understood"><h3 class="sh-h3">Ce que Lagom a compris de toi</h3>
+        {!u.top.length && !u.parts.length && !u.moods.length && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
+        {u.top.length > 0 && <p>Ce que tu choisis le plus : {u.top.join(', ')}.</p>}
+        {u.parts.length > 0 && <p>Tu es le plus actif {u.parts.join(' et ')}.</p>}
+        {u.moods.map((m) => <p>Quand tu es {m.mood} : {m.title.toLowerCase()} te fait du bien.</p>)}
+      </div>}
+    </section>
+  );
+}
+
 function Me({ profile, setProfile }) {
   const [editing, setEditing] = useState(false);
   const set = (k) => (v) => { const p = { ...profile, [k]: v }; saveProfile(p); setProfile(p); };
@@ -499,6 +522,7 @@ function Me({ profile, setProfile }) {
       <section class="paper sh-box"><h2 class="sh-h2">Ce que tu aimes</h2><Chips label="Goûts" multi options={LIKES} value={profile.likes} onChange={set('likes')} /></section>
       <section class="paper sh-box"><h2 class="sh-h2">Matériel de sport</h2><Chips label="Matériel" multi options={MATERIAL} value={profile.material} onChange={set('material')} /></section>
       <section class="paper sh-box"><h2 class="sh-h2">Langues</h2><Chips label="Langues" multi options={langStatus().map((l) => [l.code, l.name[0].toUpperCase() + l.name.slice(1)])} value={profile.langs} onChange={set('langs')} /></section>
+      <EngineBox profile={profile} set={set} />
       <section class="paper sh-box"><h2 class="sh-h2">Zones à ménager</h2><p class="sh-note" style="margin:-4px 0 10px">Reste sur cet appareil.</p><Chips label="Zones" multi options={ZONES} value={profile.zones} onChange={set('zones')} /></section>
     </main>
   );

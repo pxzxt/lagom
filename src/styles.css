@@ -471,6 +471,12 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sh-dur { font-size: 14px; color: var(--muted); font-weight: 600; }
 .sh-card-title { margin: 14px 0 0; font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; }
 .sh-why { margin: 6px 0 16px; font-size: 15px; color: var(--ink-2); line-height: 1.45; flex: 1; }
+.sh-why + .sh-reason, .sh-reason { margin: -10px 0 14px; font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--sage-deep); line-height: 1.4; }
+.sh-new { display: inline-block; align-self: flex-start; margin: 8px 0 0; padding: 3px 10px; border-radius: 999px; background: var(--sage-soft); color: var(--sage-deep); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+.sh-opt { font-style: normal; font-weight: 400; color: var(--muted); text-transform: none; letter-spacing: 0; }
+.sh-understood { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.sh-understood p { margin: 4px 0; font-size: 15px; color: var(--ink-2); }
+.sh-h3 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
 .sh-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .sh-active { margin-top: 22px; padding: 20px; border: 2px solid var(--falu); }
 .sh-title { margin: 6px 0 0; font-size: 22px; }
