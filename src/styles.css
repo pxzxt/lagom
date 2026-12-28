@@ -407,13 +407,22 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .demo3d-legend .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .demo3d-legend .hot { background: #c2412d; }
 /* muscle map */
-.mm { margin-top: 12px; padding: 12px 14px; border-radius: 16px; background: var(--paper); border: 1px solid var(--line-2); }
-.mm-pair { display: flex; justify-content: center; gap: 18px; }
-.mm-pair figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
-.mm-body { height: 210px; width: auto; }
-.mm.compact .mm-body { height: 120px; }
-.mm-pair figcaption { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 2px; }
-.mm-legend { margin-top: 8px; font-size: 14px; line-height: 1.5; }
-.mm-legend p { margin: 2px 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mm { margin-top: 12px; }
+.mm-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.mm-tile { margin: 0; position: relative; border-radius: 16px; overflow: hidden; background: #111311; }
+.mm-tile svg { display: block; width: 100% !important; height: auto !important; aspect-ratio: 1; }
+.mm-host { line-height: 0; }
+.mm-tile figcaption { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: #C9CCC4; text-transform: uppercase; letter-spacing: 0.1em; }
+.mm.compact .mm-pair { grid-template-columns: 1fr; }
+.mm.compact .mm-tile { border-radius: 12px; }
+.mm-legend { margin-top: 10px; font-size: 14px; line-height: 1.5; }
+.mm-legend p { margin: 3px 0; }
+.mm-legend .sw { margin-right: 8px; vertical-align: -1px; }
 .mm-legend .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
-.mm-legend .sw.p { background: #C2412D; } .mm-legend .sw.s { background: #EDA27B; }
+.mm-legend .sw.p { background: #E2482A; } .mm-legend .sw.s { background: #F0A08C; }
+
+.mg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (min-width: 760px) { .mg-grid { grid-template-columns: repeat(4, 1fr); } }
+.mg-card { border: 0; padding: 0; background: #111311; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; color: #F3F3EF; font-weight: 600; font-size: 15px; }
+.mg-card .mm-tile { border-radius: 0; }
+.mg-card > span { padding: 4px 0 12px; text-align: center; }

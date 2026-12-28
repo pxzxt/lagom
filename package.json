@@ -18,6 +18,7 @@
     "@fontsource/schibsted-grotesk": "^5.3.1",
     "hanzi-writer": "^3.7.3",
     "idb-keyval": "^6.3.0",
+    "js-rich-body-highlighter": "^0.1.1",
     "preact": "^11.3.0",
     "three": "^0.170.0",
     "ts-fsrs": "^5.4.2"
