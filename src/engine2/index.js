@@ -158,6 +158,7 @@ export function explain(a, s, ctx) {
   else if (ctx.mood && s.hum >= 0.75) cand.push([s.parts.humeur, `Bon choix quand on est ${MOOD_FR[ctx.mood]}`]);
   if (s.fa.ratio.part >= 1.3) cand.push([s.fa.ratio.part - 0.5, `Tu le fais souvent ${PART_FR[ctx.part]}`]);
   if (s.parts.but >= 1) cand.push([0.6, 'Ça sert ton objectif']);
+  if (s.why2) cand.push([0.9, s.why2]);
   cand.sort((x, y) => y[0] - x[0]);
   return cand[0]?.[1] || null;
 }
@@ -175,10 +176,12 @@ const tagsOf = (a) => [a.tag, a.like, a.goal].filter(Boolean);
 // ---------- sélection des propositions ----------
 // cands : activités qui passent les filtres durs ; ctx : { t, part, place, energy, mood, free_min, minutes_today, goals } ;
 // renvoie les activités choisies avec { score, reason, slot: best|other|explore, isNew }
-export function rank(cands, events, ctx, { count = 3, random = Math.random, weights = TUNE.w || W0, model } = {}) {
+export function rank(cands, events, ctx, { count = 3, random = Math.random, weights = TUNE.w || W0, model, adjust } = {}) {
   const M = model || learn(events, ctx.t);
   const c = { ...ctx, recent: M.recent };
-  const scored = cands.map((a) => { const s = scoreOne(M, a, c, weights); return { ...a, score: s.score, _s: s }; }).sort((x, y) => y.score - x.score);
+  // niveau supérieur (level2.js) : multiplicateur et bonus optionnels, donnés par l'appelant
+  if (adjust) { const d0 = new Date(ctx.t); d0.setHours(0, 0, 0, 0); c.doneTodayDoms = {}; for (const r of M.recent) if (r.t >= +d0) c.doneTodayDoms[r.dom] = (c.doneTodayDoms[r.dom] || 0) + 1; c.lastDone = M.recent[M.recent.length - 1] || null; }
+  const scored = cands.map((a) => { const s = scoreOne(M, a, c, weights); let score = s.score; if (adjust) { const j = adjust(a, c); score = score * j.mul + j.add; s.why2 = j.why; } return { ...a, score, _s: s }; }).sort((x, y) => y.score - x.score);
   if (!scored.length) return [];
   const pick = [];
   const take = (a, slot) => { const r = explain(a, a._s, c); pick.push({ ...a, slot, reason: r || undefined }); };

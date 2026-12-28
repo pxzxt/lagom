@@ -38,18 +38,21 @@ function makeUser(u) {
   const profile = { ...L.DEFAULT_PROFILE, name: 'Sim', done: true, goals, langs: r() < 0.6 ? ['sv'] : [], material: r() < 0.3 ? ['salle'] : [], likes: r() < 0.5 ? ['lecture', 'dehors'] : ['musique'], zones: [] };
   const fatigueK = 0.5 + r();
   const peak = PARTS[Math.floor(r() * PARTS.length)];
+  // envies à heures fixes cachées (2 pics) et lassitude cachée par domaine (tâche 1b2)
+  const peakH = [8 + Math.floor(r() * 5), 17 + Math.floor(r() * 6)];
+  const lassK = 0.2 + 0.8 * r();
   // contextes, identiques pour les deux moteurs
   const days = [];
   for (let d = 0; d < DAYS; d++) {
     const n = 3 + Math.floor(r() * 6), opens = [];
     for (let i = 0; i < n; i++) {
-      let h = 7 + Math.floor(r() * 16); if (r() < 0.3) h = { matin: 8, midi: 12, aprem: 16, soir: 19, nuit: 22 }[peak];
-      opens.push({ h, m: Math.floor(r() * 60), place: pickW(r, [['maison', 5], ['bureau', 2], ['transports', 1.5], ['dehors', 1], ['salle', profile.material.includes('salle') ? 1 : 0.01]]), energy: 1 + Math.floor(r() * 3), mood: MOODS[Math.floor(r() * 6)], avail: [5, 10, 15, 30, 60][Math.floor(r() * 5)], u: [r(), r(), r(), r(), r(), r()] });
+      let h = 7 + Math.floor(r() * 16); let atPeak = false; if (r() < 0.35) { h = peakH[Math.floor(r() * 2)]; atPeak = true; }
+      opens.push({ atPeak, h, m: Math.floor(r() * 60), place: pickW(r, [['maison', 5], ['bureau', 2], ['transports', 1.5], ['dehors', 1], ['salle', profile.material.includes('salle') ? 1 : 0.01]]), energy: 1 + Math.floor(r() * 3), mood: MOODS[Math.floor(r() * 6)], avail: [5, 10, 15, 30, 60][Math.floor(r() * 5)], u: [r(), r(), r(), r(), r(), r()] });
     }
     opens.sort((a, b) => a.h * 60 + a.m - (b.h * 60 + b.m));
     days.push(opens);
   }
-  const util = (a, o, minutesToday) => aff[a.dom] + actAff(a.id) + partAff[a.dom][partOf(o.h)] + moodDom[o.mood][a.dom] + (COMMON[o.mood]?.test(a.id) ? 0.9 * moodSens : 0) - (a.screen && minutesToday > 30 ? fatigueK : 0);
+  const util = (a, o, minutesToday, domToday = {}) => (o.atPeak ? 0.4 : 0) - lassK * Math.max(0, (domToday[a.dom] || 0) - 1) + aff[a.dom] + actAff(a.id) + partAff[a.dom][partOf(o.h)] + moodDom[o.mood][a.dom] + (COMMON[o.mood]?.test(a.id) ? 0.9 * moodSens : 0) - (a.screen && minutesToday > 30 ? fatigueK : 0);
   return { profile, days, util };
 }
 
@@ -58,7 +61,7 @@ function feasible(profile, o, doneToday) {
 }
 
 function run(engine) {
-  const tot = { opens: 0, acc: 0, feel: 0, nFeel: 0, regret: 0, ids: 0, doms: 0, accLate: 0, opensLate: 0 };
+  const tot = { opens: 0, acc: 0, feel: 0, nFeel: 0, regret: 0, ids: 0, doms: 0, accLate: 0, opensLate: 0, opensPeak: 0, accPeak: 0, feelLate: 0, nFeelLate: 0 };
   for (let u = 0; u < N_USERS; u++) {
     store.clear();
     const U = makeUser(u); const profile = { ...U.profile, engine };
@@ -67,13 +70,13 @@ function run(engine) {
     const ev = [];
     const push = (e) => { ev.push(e); localStorage.setItem('lagom-events', JSON.stringify(ev.slice(-3000))); };
     for (let d = 0; d < DAYS; d++) {
-      let minutesToday = 0; const doneToday = new Set();
+      let minutesToday = 0; const doneToday = new Set(); const domToday = {};
       for (const o of U.days[d]) {
         NOW = new RealDate(2027, 0, 4 + d, o.h, o.m).getTime();
         const list = L.suggest({ profile, place: o.place, energy: o.energy, avail: o.avail, hour: o.h, mood: o.mood });
-        tot.opens++; if (d >= DAYS - 7) tot.opensLate++;
+        tot.opens++; if (d >= DAYS - 7) tot.opensLate++; if (o.atPeak) tot.opensPeak++;
         const all = feasible(profile, o, doneToday);
-        const p = (a) => sig(U.util(a, o, minutesToday) - BAR);
+        const p = (a) => sig(U.util(a, o, minutesToday, domToday) - BAR);
         const best = Math.max(0, ...all.map(p));
         const ps = list.map((a, i) => p(a) * [1, 0.85, 0.7][i]);
         tot.regret += best - Math.max(0, ...list.map(p));
@@ -81,15 +84,16 @@ function run(engine) {
         const pNone = ps.reduce((x, q) => x * (1 - q), 1);
         if (o.u[0] < 1 - pNone) {
           let x = o.u[1] * ps.reduce((s, q) => s + q, 0), i = 0; while (i < ps.length - 1 && (x -= ps[i]) > 0) i++;
-          const a = list[i]; tot.acc++; if (d >= DAYS - 7) tot.accLate++;
+          const a = list[i]; tot.acc++; if (d >= DAYS - 7) tot.accLate++; if (o.atPeak) tot.accPeak++;
           const ctx = { place: o.place, energy: o.energy, mood: o.mood };
           push({ t: NOW, type: 'start', id: a.id, dom: a.dom, min: a.min, ...ctx });
           NOW += a.min * 6e4;
           if (o.u[2] < 0.85) {
             push({ t: NOW, type: 'do', id: a.id, dom: a.dom, min: a.min, ...ctx }); doneToday.add(a.id); ids.add(a.id); doms.add(a.dom);
             if (a.screen) minutesToday += a.min;
-            const f = Math.max(1, Math.min(5, Math.round(3 + 1.5 * Math.tanh(0.8 * U.util(a, o, minutesToday)) + 0.7 * normal(rng(Math.floor(o.u[3] * 1e9))))));
-            tot.feel += f; tot.nFeel++;
+            domToday[a.dom] = (domToday[a.dom] || 0) + 1;
+            const f = Math.max(1, Math.min(5, Math.round(3 + 1.5 * Math.tanh(0.8 * U.util(a, o, minutesToday, domToday)) + 0.7 * normal(rng(Math.floor(o.u[3] * 1e9))))));
+            tot.feel += f; tot.nFeel++; if (d >= DAYS - 7) { tot.feelLate += f; tot.nFeelLate++; }
             if (o.u[4] < 0.6) push({ t: NOW, type: 'feeling', id: a.id, dom: a.dom, feeling: f, mood: o.mood });
           } else push({ t: NOW, type: 'stop', id: a.id, dom: a.dom });
           const others = list.filter((b) => b !== a); if (others.length && o.u[5] < 0.25) push({ t: NOW, type: 'skip', id: others[0].id, dom: others[0].dom, place: o.place, energy: o.energy });
@@ -98,7 +102,7 @@ function run(engine) {
     }
     tot.ids += ids.size; tot.doms += doms.size;
   }
-  return { acceptation: tot.acc / tot.opens, acceptation_7_derniers_jours: tot.accLate / tot.opensLate, ressenti: tot.feel / tot.nFeel, activites_differentes: tot.ids / N_USERS, domaines_differents: tot.doms / N_USERS, regret: tot.regret / tot.opens };
+  return { acceptation: tot.acc / tot.opens, acceptation_7_derniers_jours: tot.accLate / tot.opensLate, ressenti: tot.feel / tot.nFeel, ressenti_7_derniers_jours: tot.feelLate / tot.nFeelLate, acceptation_aux_pics: tot.accPeak / tot.opensPeak, activites_differentes: tot.ids / N_USERS, domaines_differents: tot.doms / N_USERS, regret: tot.regret / tot.opens };
 }
 
 const t0 = RealDate.now();
@@ -111,6 +115,16 @@ if (process.argv.includes('--grid')) {
     Object.assign(L.ENGINE2_TUNE, base, { alpha, rep, fill, w: { but: 1.0, du: 1.2, transfert: 0.6, seance: 1.0, humeur } });
     const v2 = run('v2'); console.log(JSON.stringify({ alpha, rep, fill, humeur, gain: +(v2.acceptation / v1.acceptation - 1).toFixed(3), ressenti: +v2.ressenti.toFixed(3), domaines: v2.domaines_differents, regret: +v2.regret.toFixed(3) }));
   }
+  process.exit(0);
+}
+if (process.argv.includes('--v3')) {
+  // tâche 1b2 : le niveau supérieur doit battre la v2 à l'acceptation aux pics et au ressenti à 30 jours
+  if (process.env.SIM_TUNE3) Object.assign(L.ENGINE3_TUNE, JSON.parse(process.env.SIM_TUNE3));
+  const v2 = run('v2'), v3 = run('v3');
+  const ok3 = v3.acceptation_aux_pics > v2.acceptation_aux_pics && v3.ressenti_7_derniers_jours >= v2.ressenti_7_derniers_jours;
+  const res3 = { utilisateurs: N_USERS, jours: DAYS, v2, v3, v3_bat_v2: ok3, secondes: (RealDate.now() - t0) / 1000 };
+  console.log(JSON.stringify(res3, null, 2));
+  if (WRITE) writeFileSync(new URL('./last-result-v3.json', import.meta.url), JSON.stringify(res3, null, 2) + '\n');
   process.exit(0);
 }
 const v1 = run(undefined), v2 = run('v2');

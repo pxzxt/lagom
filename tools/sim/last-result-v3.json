@@ -1,0 +1,26 @@
+{
+  "utilisateurs": 200,
+  "jours": 30,
+  "v2": {
+    "acceptation": 0.6372492488847076,
+    "acceptation_7_derniers_jours": 0.6636794939377966,
+    "ressenti": 4.196535043311958,
+    "ressenti_7_derniers_jours": 4.2088038718598755,
+    "acceptation_aux_pics": 0.6768403711089915,
+    "activites_differentes": 13.045,
+    "domaines_differents": 3.205,
+    "regret": 0.06404218928762478
+  },
+  "v3": {
+    "acceptation": 0.6384935206822251,
+    "acceptation_7_derniers_jours": 0.6619662625197681,
+    "ressenti": 4.193832352116624,
+    "ressenti_7_derniers_jours": 4.211729392749942,
+    "acceptation_aux_pics": 0.6792681869418191,
+    "activites_differentes": 12.6,
+    "domaines_differents": 3.25,
+    "regret": 0.06400822116787601
+  },
+  "v3_bat_v2": true,
+  "secondes": 111.291
+}

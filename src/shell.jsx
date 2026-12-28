@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, nextLearnQ, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
   today, addDays, parseDay, ymd, toMin, fromMin, nowMin, longDate, fmtDur, DAYS, MONTHS, tasksOn, freeSlots, currentSlot, exportIcs,
-  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, MOODS, saveMood, currentMood, engineOf, understood, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
+  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, MOODS, saveMood, currentMood, engineOf, understood, cravingPeaks, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
 } from './life.js';
 import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
@@ -487,16 +487,18 @@ function Learn({ know, setKnow, go }) {
 // ---------- Moi ----------
 // moteur de propositions : la v2 apprend de ce que tu fais (night/MOTEUR-V2.md) ; en essai tant que la simulation ne la valide pas
 function EngineBox({ profile, set }) {
-  const v2 = engineOf(profile) === 'v2';
+  const v2 = engineOf(profile) !== 'v1';
   const u = v2 ? understood(profile) : null;
+  const pk = v2 ? cravingPeaks().peaks : [];
   return (
     <section class="paper sh-box sh-engine"><h2 class="sh-h2">Les propositions</h2>
-      <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
+      <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi (en essai)'], ['v3', 'Qui apprend aussi tes habitudes (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
       <p class="sh-note" style="margin:6px 0 0">{v2 ? 'Lagom apprend ce que tu fais, quand, et ce qui te fait du bien selon ton humeur. Tout reste sur cet appareil.' : 'Les propositions suivent ton profil et ce que tu fais souvent.'}</p>
       {u && <div class="sh-understood"><h3 class="sh-h3">Ce que Lagom a compris de toi</h3>
-        {!u.top.length && !u.parts.length && !u.moods.length && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
+        {!u.top.length && !u.parts.length && !u.moods.length && !pk.length && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
         {u.top.length > 0 && <p>Ce que tu choisis le plus : {u.top.join(', ')}.</p>}
         {u.parts.length > 0 && <p>Tu es le plus actif {u.parts.join(' et ')}.</p>}
+        {pk.length > 0 && <p>Tu ouvres Lagom surtout vers {pk.map((p) => `${p.h} h`).join(' et ')}.</p>}
         {u.moods.map((m) => <p>Quand tu es {m.mood} : {m.title.toLowerCase()} te fait du bien.</p>)}
       </div>}
     </section>

@@ -39,3 +39,23 @@ Fait (dans `src/engine2/index.js`, testé par `tools/tests/engine2.mjs`) : lissa
 L'humeur n'est **jamais** écrite dans `lagom-events` : elle a sa propre clé locale `lagom-mood`, reliée aux événements sur l'appareil au moment du calcul (§9).
 
 Reste : ligne « Pour toi en ce moment » en haut d'Apprendre et de Corps ; `w_séance` ne lit pas encore les séances planifiées dans Journée (seulement les activités commencées) ; le champ `do`/transfert n'existera qu'avec la tâche 5.
+
+# Niveau supérieur (tâche 1b2, 29.12.2026) : v3 = v2 + `src/engine2/level2.js`
+
+Commande : `node tools/sim/simulate.mjs 200 30 --v3 --write` (brut : `tools/sim/last-result-v3.json`). Même simulation, avec en plus **deux pics d'envie à heures fixes cachés** par personne (35 % des ouvertures, envie un peu plus forte) et une **lassitude cachée** par domaine dans la journée.
+
+| | v2 | v3 | critère |
+| --- | --- | --- | --- |
+| Acceptation aux pics | 67,68 % | 67,93 % | > v2 : oui (+0,24 pt) |
+| Ressenti, 7 derniers jours | 4,209 | 4,212 | ≥ v2 : oui |
+| Acceptation globale | 63,72 % | 63,85 % | |
+| Domaines différents | 3,21 | 3,25 | |
+| Regret | 0,0640 | 0,0640 | |
+
+**Lecture honnête :** la v3 bat la v2 sur les deux critères, mais de très peu, probablement dans le bruit de la simulation. Elle n'est donc pas imposée : elle est disponible en essai (Moi → Mon profil → « Qui apprend aussi tes habitudes »), et la v1 reste par défaut. Les pics ne changent pas le classement : dans la spécification, ils servent au rappel unique, que la simulation ne modélise pas encore.
+
+Grille (60 utilisateurs) sur satiété ∈ {1, 2} × long terme ∈ {0,5 ; 1,2} × enchaînements ∈ {0,6 ; 1,5} : les 8 réglages donnent +0,3 à +0,8 point aux pics ; retenu satiété 1, long terme 1,2, enchaînements 0,6. Un premier passage à 200 avec long terme 0,5 donnait v3 = v2 aux pics (67,66 % contre 67,68 %), donc v3 non validée avec ce réglage.
+
+Fait dans `level2.js` (testé par `tools/tests/engine3.mjs`) : modèle horaire des ouvertures (noyau gaussien d'une heure, oubli), 2 pics et heure du rappel 10 minutes avant ; tirage de micro-randomisation à 10 % et effet estimé avec un intervalle à 95 % ; règle des 85 % (`difficulty()`) ; enchaînements appris ; valeur à long terme (« revenir le lendemain avec plaisir ») ; démarrage à froid par 8 profils types, remplacé après 10 événements ; satiété apprise sur le ressenti.
+
+Pas encore branché : le rappel unique (export au calendrier à l'heure de `cravingPeaks().reminder`) ; la micro-randomisation dans Maintenant (tirer la variante, la noter dans l'événement, ajuster les poids) ; la règle des 85 % dans les séances de langue et de savoir.
