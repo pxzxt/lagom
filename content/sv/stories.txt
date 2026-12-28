@@ -1,304 +1,304 @@
 # @story id | title | unlocked after unit N (1-based) | question | right answer | wrong | wrong
 # Paragraph lines: Swedish = English. ^word{gloss} = new word shown pale.
 
-@story maja | God morgon, Maja | 10 | Why doesn't Erik eat breakfast? | He doesn't have time | He isn't hungry | There is no food
-Det är morgon. Klockan är sex. Maja vaknar. Det är mörkt och kallt ute, men det är varmt i huset. = It's morning. It's six o'clock. Maja wakes up. It's dark and cold outside, but it's warm in the house.
-Erik sover. Barnen sover också. Maja går till ^köket och dricker en kopp kaffe. Kaffet är varmt och gott. = Erik is asleep. The children are asleep too. Maja goes to the kitchen and drinks a cup of coffee. The coffee is hot and good.
-Sedan kommer Erik. – Hej, säger han. Hur mår du? = Then Erik comes. "Hi," he says. "How are you?"
-– Bra, tack. Vill du ha kaffe? = "Fine, thanks. Would you like some coffee?"
-– Ja tack. Men jag hinner inte äta frukost. Jag ska till jobbet. = "Yes please. But I don't have time to eat breakfast. I have to go to work."
-– Nu? Klockan är bara sex! = "Now? It's only six!"
-– Ja, jag vet. Men jag har inte tid. = "Yes, I know. But I don't have time."
-Erik dricker lite kaffe och går. Det är tyst i huset. Maja ^ler. Bra, tycker hon. = Erik drinks a little coffee and leaves. It's quiet in the house. Maja smiles. Good, she thinks.
+@story maja | God morgon, Maja | 10 | Pourquoi Erik ne prend-il pas de petit-déjeuner ? | Il n'a pas le temps | Il n'a pas faim | Il n'y a rien à manger
+Det är morgon. Klockan är sex. Maja vaknar. Det är mörkt och kallt ute, men det är varmt i huset. = C'est le matin. Il est six heures. Maja se réveille. Dehors il fait noir et froid, mais il fait chaud dans la maison.
+Erik sover. Barnen sover också. Maja går till ^köket och dricker en kopp kaffe. Kaffet är varmt och gott. = Erik dort. Les enfants dorment aussi. Maja va dans la cuisine et boit une tasse de café. Le café est chaud et bon.
+Sedan kommer Erik. – Hej, säger han. Hur mår du? = Puis Erik arrive. « Salut, dit-il. Ça va ? »
+– Bra, tack. Vill du ha kaffe? = « Bien, merci. Tu veux un café ? »
+– Ja tack. Men jag hinner inte äta frukost. Jag ska till jobbet. = « Oui, volontiers. Mais je n'ai pas le temps de prendre le petit-déjeuner. Je dois aller au travail. »
+– Nu? Klockan är bara sex! = « Maintenant ? Il n'est que six heures ! »
+– Ja, jag vet. Men jag har inte tid. = « Oui, je sais. Mais je n'ai pas le temps. »
+Erik dricker lite kaffe och går. Det är tyst i huset. Maja ^ler. Bra, tycker hon. = Erik boit un peu de café et part. La maison est calme. Maja sourit. Bien, pense-t-elle.
 
-@story kall | En kall morgon | 12 | What does Anna have for breakfast? | Only a cup of coffee | Bread and coffee | Nothing at all
-Det är en kall morgon. Anna vaknar klockan sex, men hon vill inte gå ^upp{up}. = It's a cold morning. Anna wakes up at six, but she doesn't want to get up.
-Hon tar på sig en tjock tröja och går till köket. Hon hinner inte äta frukost, så hon dricker bara en kopp kaffe. = She puts on a thick sweater and goes to the kitchen. She doesn't have time to eat breakfast, so she just drinks a cup of coffee.
-Ute är det mörkt och tyst. Snön knarrar under skorna. = Outside it's dark and quiet. The snow crunches under her shoes.
-Anna tar bussen. På bussen sitter en gammal man. Han läser ^tidningen{the newspaper}. = Anna takes the bus. On the bus an old man is sitting. He's reading the newspaper.
-– God morgon, säger han och ler. Anna ler också. = "Good morning," he says, smiling. Anna smiles too.
-Plötsligt känns morgonen lite varmare. = Suddenly the morning feels a little warmer.
+@story kall | En kall morgon | 12 | Que mange Anna au petit-déjeuner ? | Juste une tasse de café | Du pain et du café | Rien du tout
+Det är en kall morgon. Anna vaknar klockan sex, men hon vill inte gå ^upp{en haut}. = C'est un matin froid. Anna se réveille à six heures, mais elle ne veut pas se lever.
+Hon tar på sig en tjock tröja och går till köket. Hon hinner inte äta frukost, så hon dricker bara en kopp kaffe. = Elle met un pull épais et va dans la cuisine. Elle n'a pas le temps de prendre un petit-déjeuner, alors elle boit juste une tasse de café.
+Ute är det mörkt och tyst. Snön knarrar under skorna. = Dehors, il fait noir et calme. La neige crisse sous ses chaussures.
+Anna tar bussen. På bussen sitter en gammal man. Han läser ^tidningen{le journal}. = Anna prend le bus. Dans le bus, un vieil homme est assis. Il lit le journal.
+– God morgon, säger han och ler. Anna ler också. = « Bonjour », dit-il en souriant. Anna sourit aussi.
+Plötsligt känns morgonen lite varmare. = Soudain, la matinée paraît un peu plus douce.
 
-@story familj | Min familj | 16 | Where does Johan's family live? | In a small flat in Gothenburg | In a big house in Stockholm | In a small house by the sea
-Jag heter Johan och jag bor i Göteborg med min familj. Vi bor i en liten lägenhet med tre rum. = My name is Johan and I live in Gothenburg with my family. We live in a small flat with three rooms.
-Min ^fru{wife} heter Sara. Hon är glad och hon ler mycket. Vi har två barn, Maja och Lars. = My wife is called Sara. She's cheerful and smiles a lot. We have two children, Maja and Lars.
-På måndag vill barnen inte vakna och jag vill inte gå till jobbet. = On Monday the kids don't want to wake up and I don't want to go to work.
-Men på fredag är vi glada. Vi fikar i köket och vi städar inte. = But on Friday we're happy. We have a fika in the kitchen and we don't clean.
-I helgen vaknar vi sent. Sedan äter vi en stor frukost och går ut. Jag älskar min familj. = At the weekend we wake up late. Then we eat a big breakfast and go out. I love my family.
+@story familj | Min familj | 16 | Où habite la famille de Johan ? | Dans un petit appartement à Göteborg | Dans une grande maison à Stockholm | Dans une petite maison au bord de la mer
+Jag heter Johan och jag bor i Göteborg med min familj. Vi bor i en liten lägenhet med tre rum. = Je m'appelle Johan et j'habite à Göteborg avec ma famille. Nous vivons dans un petit trois-pièces.
+Min ^fru{épouse, femme} heter Sara. Hon är glad och hon ler mycket. Vi har två barn, Maja och Lars. = Ma femme s'appelle Sara. Elle est joyeuse et sourit beaucoup. Nous avons deux enfants, Maja et Lars.
+På måndag vill barnen inte vakna och jag vill inte gå till jobbet. = Le lundi, les enfants ne veulent pas se réveiller et moi je ne veux pas aller au travail.
+Men på fredag är vi glada. Vi fikar i köket och vi städar inte. = Mais le vendredi, on est contents. On fait la fika dans la cuisine et on ne fait pas le ménage.
+I helgen vaknar vi sent. Sedan äter vi en stor frukost och går ut. Jag älskar min familj. = Le week-end, on se réveille tard. Puis on prend un grand petit-déjeuner et on sort. J'aime ma famille.
 
-@story vader | Vädret i Sverige | 18 | What is a Swedish winter like? | Long and dark | Short and warm | Light and rainy
-I Sverige är vintern lång och mörk. Det snöar och det blåser, och det är ofta många ^minusgrader{degrees below zero}. = In Sweden the winter is long and dark. It snows and it's windy, and it's often many degrees below zero.
-Klockan tre är det redan mörkt ute. Alla vill bara sova. = At three o'clock it's already dark outside. Everyone just wants to sleep.
-Men på sommaren är det ljust. Det är ljust klockan tre på morgonen och det är ljust sent på kvällen. = But in summer it's light. It's light at three in the morning and it's light late in the evening.
-Alla är ute och alla är glada. Vi äter ute och vi fikar i solen. = Everyone is outside and everyone is happy. We eat outside and have fika in the sun.
-Sedan kommer regnet, och sedan kommer vintern igen. = Then the rain comes, and then winter comes again.
+@story vader | Vädret i Sverige | 18 | Comment est un hiver suédois ? | Long et sombre | Court et chaud | Lumineux et pluvieux
+I Sverige är vintern lång och mörk. Det snöar och det blåser, och det är ofta många ^minusgrader{degrés en dessous de zéro}. = En Suède, l'hiver est long et sombre. Il neige, il y a du vent, et il fait souvent bien en dessous de zéro.
+Klockan tre är det redan mörkt ute. Alla vill bara sova. = À trois heures, il fait déjà nuit dehors. Tout le monde n'a qu'une envie : dormir.
+Men på sommaren är det ljust. Det är ljust klockan tre på morgonen och det är ljust sent på kvällen. = Mais en été, il fait jour. Il fait jour à trois heures du matin et il fait jour tard le soir.
+Alla är ute och alla är glada. Vi äter ute och vi fikar i solen. = Tout le monde est dehors et tout le monde est heureux. On mange dehors et on fait la fika au soleil.
+Sedan kommer regnet, och sedan kommer vintern igen. = Puis la pluie arrive, et l'hiver revient.
 
-@story tag | På stationen | 22 | Who has the tickets? | Anna | Erik | No one, they buy new ones
-Anna och Erik ska resa till Göteborg. De ska ta tåget. Klockan är sex och det är mörkt och kallt. = Anna and Erik are travelling to Gothenburg. They're taking the train. It's six o'clock and it's dark and cold.
-Erik har biljetterna. Men på stationen hittar han dem inte. = Erik has the tickets. But at the station he can't find them.
-– Var är biljetterna? säger han. De är inte här! Han är inte glad. = "Where are the tickets?" he says. "They're not here!" He isn't happy.
-– Vänta, säger Anna och ler. Hon har biljetterna i ^fickan{her pocket}. = "Wait," says Anna, smiling. She has the tickets in her pocket.
-– Förlåt, säger Erik. Jag är så trött. = "Sorry," says Erik. "I'm so tired."
-Tåget kommer. De sitter vid fönstret och dricker kaffe. Ute är det snö. Efter tre ^timmar{hours} är de framme. = The train comes. They sit by the window and drink coffee. Outside there's snow. After three hours they've arrived.
+@story tag | På stationen | 22 | Qui a les billets ? | Anna | Erik | Personne, ils en achètent des neuves
+Anna och Erik ska resa till Göteborg. De ska ta tåget. Klockan är sex och det är mörkt och kallt. = Anna et Erik partent à Göteborg. Ils prennent le train. Il est six heures, il fait noir et froid.
+Erik har biljetterna. Men på stationen hittar han dem inte. = Erik a les billets. Mais à la gare, il ne les trouve pas.
+– Var är biljetterna? säger han. De är inte här! Han är inte glad. = « Où sont les billets ? dit-il. Ils ne sont pas là ! » Il n'est pas content.
+– Vänta, säger Anna och ler. Hon har biljetterna i ^fickan{sa poche (à elle)}. = « Attends », dit Anna en souriant. Elle a les billets dans sa poche.
+– Förlåt, säger Erik. Jag är så trött. = « Désolé, dit Erik. Je suis tellement fatigué. »
+Tåget kommer. De sitter vid fönstret och dricker kaffe. Ute är det snö. Efter tre ^timmar{heures} är de framme. = Le train arrive. Ils s'assoient près de la fenêtre et boivent un café. Dehors, il y a de la neige. Au bout de trois heures, ils sont arrivés.
 
-@story svenska | Svenska är svårt | 24 | What helps Lars? | Reading a little every day and asking Maja | Watching films all night | Nothing helps him
-Lars lär sig svenska. Han tycker att det är svårt. Det är så många ord! = Lars is learning Swedish. He thinks it's difficult. There are so many words!
-Han glömmer orden och han minns inte meningarna. Men han försöker igen. = He forgets the words and he doesn't remember the sentences. But he tries again.
-Han läser lite på morgonen och han skriver nya ord på kvällen. = He reads a little in the morning and he writes new words in the evening.
-– Kan du hjälpa mig? frågar han Maja. – Ja, säger hon. Fråga mig, så svarar jag. = "Can you help me?" he asks Maja. "Yes," she says. "Ask me and I'll answer."
-Efter en vecka förstår Lars lite ^mer{more}. Det är inte lätt, men det känns bra. = After a week Lars understands a little more. It's not easy, but it feels good.
-Och en dag börjar han läsa en bok på svenska. = And one day he starts reading a book in Swedish.
+@story svenska | Svenska är svårt | 24 | Qu'est-ce qui aide Lars ? | Lire un peu chaque jour et demander à Maja | Regarder des films toute la nuit | Rien ne l'aide
+Lars lär sig svenska. Han tycker att det är svårt. Det är så många ord! = Lars apprend le suédois. Il trouve ça difficile. Il y a tellement de mots !
+Han glömmer orden och han minns inte meningarna. Men han försöker igen. = Il oublie les mots et ne se souvient pas des phrases. Mais il réessaie.
+Han läser lite på morgonen och han skriver nya ord på kvällen. = Il lit un peu le matin et il écrit les nouveaux mots le soir.
+– Kan du hjälpa mig? frågar han Maja. – Ja, säger hon. Fråga mig, så svarar jag. = « Tu peux m'aider ? » demande-t-il à Maja. « Oui, dit-elle. Pose-moi tes questions et je réponds. »
+Efter en vecka förstår Lars lite ^mer{plus}. Det är inte lätt, men det känns bra. = Au bout d'une semaine, Lars comprend un peu mieux. Ce n'est pas facile, mais ça fait du bien.
+Och en dag börjar han läsa en bok på svenska. = Et un jour, il commence à lire un livre en suédois.
 
-@story middag | Middag hos Anna | 31 | What does Anna cook? | Fish | Meat | Nothing, they go out to eat
-Det är fredag. Erik och Sara kommer till Anna klockan sju. Anna lagar mat i köket. = It's Friday. Erik and Sara come to Anna's at seven. Anna is cooking in the kitchen.
-– Hej! Kom in! säger Anna. Vill ni ha något att dricka? = "Hi! Come in!" says Anna. "Would you like something to drink?"
-– Ja tack, en öl, säger Erik. Sara vill ha te. = "Yes please, a beer," says Erik. Sara wants tea.
-Anna lagar fisk med ägg och bröd. Det är mycket mat på bordet. Alla äter och pratar länge. = Anna makes fish with eggs and bread. There's a lot of food on the table. Everyone eats and talks for a long time.
-– Maten är så god! säger Sara. Hur gör du? – Jag lärde mig av mamma, säger Anna och ler. = "The food is so good!" says Sara. "How do you do it?" "I learned from Mum," says Anna, smiling.
-Sent på kvällen går Erik och Sara hem. Det var en bra kväll. = Late in the evening Erik and Sara go home. It was a good evening.
+@story middag | Middag hos Anna | 31 | Que cuisine Anna ? | Poisson | Viande | Rien, ils vont manger dehors
+Det är fredag. Erik och Sara kommer till Anna klockan sju. Anna lagar mat i köket. = C'est vendredi. Erik et Sara viennent chez Anna à sept heures. Anna cuisine dans la cuisine.
+– Hej! Kom in! säger Anna. Vill ni ha något att dricka? = « Salut ! Entre ! dit Anna. Tu veux boire quelque chose ? »
+– Ja tack, en öl, säger Erik. Sara vill ha te. = « Oui, une bière, s'il te plaît », dit Erik. Sara veut un thé.
+Anna lagar fisk med ägg och bröd. Det är mycket mat på bordet. Alla äter och pratar länge. = Anna prépare du poisson avec des œufs et du pain. Il y a beaucoup à manger sur la table. Tout le monde mange et parle longtemps.
+– Maten är så god! säger Sara. Hur gör du? – Jag lärde mig av mamma, säger Anna och ler. = « C'est tellement bon ! dit Sara. Comment tu fais ? » « J'ai appris avec maman », dit Anna en souriant.
+Sent på kvällen går Erik och Sara hem. Det var en bra kväll. = Tard dans la soirée, Erik et Sara rentrent chez eux. C'était une bonne soirée.
 
-@story parken | En dag i parken | 38 | How do they get to the park? | By bike | By bus | On foot
-Det är helg och solen är ute. Maja och Lars cyklar till parken med sin pappa. = It's the weekend and the sun is out. Maja and Lars cycle to the park with their dad.
-I parken leker många barn. Några spelar musik och några dansar. = In the park lots of children are playing. Some play music and some dance.
-Lars vill simma i sjön, men vattnet är kallt. = Lars wants to swim in the lake, but the water is cold.
-Pappa köper ^glass{ice cream} till barnen. Maja tar en röd och Lars tar en gul. = Dad buys ice cream for the children. Maja takes a red one and Lars a yellow one.
-– Det här är den bästa dagen, säger Maja. = "This is the best day," says Maja.
-Hemma sover barnen direkt. = At home the children fall asleep straight away.
+@story parken | En dag i parken | 38 | Comment vont-ils au parc ? | À vélo | En bus | À pied
+Det är helg och solen är ute. Maja och Lars cyklar till parken med sin pappa. = C'est le week-end et le soleil brille. Maja et Lars vont au parc à vélo avec leur papa.
+I parken leker många barn. Några spelar musik och några dansar. = Dans le parc, beaucoup d'enfants jouent. Certains font de la musique, d'autres dansent.
+Lars vill simma i sjön, men vattnet är kallt. = Lars veut se baigner dans le lac, mais l'eau est froide.
+Pappa köper ^glass{glace (dessert)} till barnen. Maja tar en röd och Lars tar en gul. = Papa achète des glaces aux enfants. Maja en prend une rouge et Lars une jaune.
+– Det här är den bästa dagen, säger Maja. = « C'est le plus beau jour », dit Maja.
+Hemma sover barnen direkt. = À la maison, les enfants s'endorment tout de suite.
 
-@story flytta | Vi flyttar | 43 | Why do they move? | They need more space | The flat is too expensive | Johan has a new job
-Johan och Sara ska flytta. De har bott i en liten lägenhet i fem år. Nu behöver de mer plats, för de har två barn och en hund. = Johan and Sara are going to move. They've lived in a small flat for five years. Now they need more space, because they have two children and a dog.
-De hittar ett gammalt hus på landet, nära en sjö. Huset har fyra rum och det finns många träd. = They find an old house in the countryside, near a lake. The house has four rooms and there are lots of trees.
-– Det är dyrt, säger Johan. – Ja, men det är så vackert, säger Sara. = "It's expensive," says Johan. "Yes, but it's so beautiful," says Sara.
-De köper huset. Först är det svårt: allt är gammalt och mycket fungerar inte. = They buy the house. At first it's hard: everything is old and a lot doesn't work.
-Men de lagar det som är fel, och efter en månad känns huset som deras hem. = But they fix what's wrong, and after a month the house feels like their home.
-Barnen simmar i sjön och hunden springer i skogen. Alla är glada. = The children swim in the lake and the dog runs in the forest. Everyone is happy.
+@story flytta | Vi flyttar | 43 | Pourquoi déménagent-ils ? | Il leur faut plus de place | L'appartement est trop cher | Johan a un nouveau travail
+Johan och Sara ska flytta. De har bott i en liten lägenhet i fem år. Nu behöver de mer plats, för de har två barn och en hund. = Johan et Sara vont déménager. Ils vivent depuis cinq ans dans un petit appartement. Maintenant, il leur faut plus de place, car ils ont deux enfants et un chien.
+De hittar ett gammalt hus på landet, nära en sjö. Huset har fyra rum och det finns många träd. = Ils trouvent une vieille maison à la campagne, près d'un lac. La maison a quatre pièces et il y a beaucoup d'arbres.
+– Det är dyrt, säger Johan. – Ja, men det är så vackert, säger Sara. = « C'est cher, dit Johan. Oui, mais c'est tellement beau », dit Sara.
+De köper huset. Först är det svårt: allt är gammalt och mycket fungerar inte. = Ils achètent la maison. Au début, c'est dur : tout est vieux et beaucoup de choses ne marchent pas.
+Men de lagar det som är fel, och efter en månad känns huset som deras hem. = Mais ils réparent ce qui ne va pas, et au bout d'un mois, la maison est vraiment devenue la leur.
+Barnen simmar i sjön och hunden springer i skogen. Alla är glada. = Les enfants se baignent dans le lac et le chien court dans la forêt. Tout le monde est heureux.
 
-@story jobb | Första dagen | 45 | When do they have fika? | At three | At nine | They don't have fika
-I dag börjar Sara på ett nytt jobb. Hon är lite rädd. = Today Sara starts a new job. She's a little scared.
-Hon vaknar tidigt, äter frukost och tar bussen till kontoret. = She wakes up early, eats breakfast and takes the bus to the office.
-Hennes chef heter Lars. Han är snäll och visar henne kontoret. = Her boss is called Lars. He's kind and shows her the office.
-– Här är ditt rum, och här är köket. Vi fikar klockan tre, säger han. = "Here's your room, and here's the kitchen. We have fika at three," he says.
-Sara träffar sina nya kollegor. Alla säger hej och frågar vad hon heter. = Sara meets her new colleagues. Everyone says hi and asks her name.
-Hon har mycket att lära sig, men det känns bra. På kvällen ringer hon sin mamma. = She has a lot to learn, but it feels good. In the evening she calls her mum.
-– Hur var det? frågar mamma. – Riktigt bra, säger Sara. Jag tror att jag kommer att gilla det här. = "How was it?" asks Mum. "Really good," says Sara. "I think I'm going to like it."
+@story jobb | Första dagen | 45 | Quand font-ils la fika ? | À trois heures | À neuf heures | Ils ne font pas de fika
+I dag börjar Sara på ett nytt jobb. Hon är lite rädd. = Aujourd'hui, Sara commence un nouveau travail. Elle a un peu peur.
+Hon vaknar tidigt, äter frukost och tar bussen till kontoret. = Elle se réveille tôt, prend son petit-déjeuner et prend le bus jusqu'au bureau.
+Hennes chef heter Lars. Han är snäll och visar henne kontoret. = Son patron s'appelle Lars. Il est gentil et lui fait visiter le bureau.
+– Här är ditt rum, och här är köket. Vi fikar klockan tre, säger han. = « Voici ta chambre, et voici la cuisine. On fait la fika à trois heures », dit-il.
+Sara träffar sina nya kollegor. Alla säger hej och frågar vad hon heter. = Sara rencontre ses nouveaux collègues. Tout le monde lui dit bonjour et lui demande son prénom.
+Hon har mycket att lära sig, men det känns bra. På kvällen ringer hon sin mamma. = Elle a beaucoup à apprendre, mais ça fait du bien. Le soir, elle appelle sa maman.
+– Hur var det? frågar mamma. – Riktigt bra, säger Sara. Jag tror att jag kommer att gilla det här. = « Alors, c'était comment ? » demande maman. « Vraiment bien, dit Sara. Je crois que ça va me plaire. »
 
-@story nycklar | Var är nycklarna? | 55 | Where were the keys? | In the door | In the fridge | Under the bed
-Det är måndag morgon och Erik är sen. Han letar efter sina nycklar. = It's Monday morning and Erik is late. He's looking for his keys.
-De är inte på bordet, inte i jackan och inte i väskan. = They're not on the table, not in his jacket and not in his bag.
-– Har du sett mina nycklar? frågar han Anna. – Nej, säger Anna. Har du kollat i köket? = "Have you seen my keys?" he asks Anna. "No," says Anna. "Have you checked the kitchen?"
-Erik letar överallt: under sängen, bakom dörren, i kylskåpet. = Erik looks everywhere: under the bed, behind the door, in the fridge.
-Klockan är redan åtta. Han måste gå nu, annars kommer han för sent. = It's already eight. He has to go now, or he'll be late.
-Plötsligt skrattar Anna. – Titta, säger hon. De sitter i dörren! = Suddenly Anna laughs. "Look," she says. "They're in the door!"
-Erik skrattar också. – Tack, säger han, och springer till bussen. = Erik laughs too. "Thanks," he says, and runs to the bus.
+@story nycklar | Var är nycklarna? | 55 | Où étaient les clés ? | Dans la porte | Dans le frigo | Sous le lit
+Det är måndag morgon och Erik är sen. Han letar efter sina nycklar. = C'est lundi matin et Erik est en retard. Il cherche ses clés.
+De är inte på bordet, inte i jackan och inte i väskan. = Elles ne sont ni sur la table, ni dans sa veste, ni dans son sac.
+– Har du sett mina nycklar? frågar han Anna. – Nej, säger Anna. Har du kollat i köket? = « Tu as vu mes clés ? » demande-t-il à Anna. « Non, dit Anna. Tu as regardé dans la cuisine ? »
+Erik letar överallt: under sängen, bakom dörren, i kylskåpet. = Erik cherche partout : sous le lit, derrière la porte, dans le frigo.
+Klockan är redan åtta. Han måste gå nu, annars kommer han för sent. = Il est déjà huit heures. Il doit partir maintenant, sinon il sera en retard.
+Plötsligt skrattar Anna. – Titta, säger hon. De sitter i dörren! = Soudain, Anna rit. « Regarde, dit-elle. Elles sont sur la porte ! »
+Erik skrattar också. – Tack, säger han, och springer till bussen. = Erik rit aussi. « Merci », dit-il, et il court vers le bus.
 
-@story midsommar | Midsommar | 54 | What do people dance around? | The maypole | A tree in the forest | The church
-I Sverige är midsommar en stor fest. Den är på sommaren, när det är ljust hela natten. = In Sweden, Midsummer is a big celebration. It's in summer, when it's light all night.
-Många reser ut på landet. Vi äter fisk och ^jordgubbar{strawberries}, och vi dricker öl. = Many people travel to the countryside. We eat fish and strawberries, and we drink beer.
-Sedan dansar alla runt ^midsommarstången{the maypole}. Barnen har blommor i håret. = Then everyone dances around the maypole. The children have flowers in their hair.
-Det är roligt, och ingen vill gå och lägga sig. = It's fun, and nobody wants to go to bed.
-Klockan tre på natten är det fortfarande ljust. = At three in the morning it's still light.
+@story midsommar | Midsommar | 54 | Autour de quoi les gens dansent-ils ? | Le mât de la Saint-Jean | Un arbre dans la forêt | L'église
+I Sverige är midsommar en stor fest. Den är på sommaren, när det är ljust hela natten. = En Suède, la Saint-Jean est une grande fête. C'est en été, quand il fait jour toute la nuit.
+Många reser ut på landet. Vi äter fisk och ^jordgubbar{fraises}, och vi dricker öl. = Beaucoup de gens partent à la campagne. On mange du poisson et des fraises, et on boit de la bière.
+Sedan dansar alla runt ^midsommarstången{le mât de la Saint-Jean}. Barnen har blommor i håret. = Ensuite, tout le monde danse autour du mât. Les enfants ont des fleurs dans les cheveux.
+Det är roligt, och ingen vill gå och lägga sig. = C'est amusant, et personne ne veut aller se coucher.
+Klockan tre på natten är det fortfarande ljust. = À trois heures du matin, il fait encore jour.
 
-@story mat | Fredag kväll | 68 | What do they have for dessert? | Ice cream | Cake | Fruit
-Det är fredag kväll. Anna och Erik lagar mat tillsammans. Erik lagar kyckling och ris, och Anna gör en soppa. = It's Friday evening. Anna and Erik are cooking together. Erik is making chicken and rice, and Anna is making a soup.
-– Smaka, säger Erik. Behöver den mer salt? = "Taste it," says Erik. "Does it need more salt?"
-– Nej, den är perfekt, säger Anna. Men jag vill ha lite mer potatis. = "No, it's perfect," says Anna. "But I'd like a bit more potato."
-De äter på balkongen. Solen går ner, och det är varmt och skönt. = They eat on the balcony. The sun is going down, and it's warm and nice.
-Efter maten tar Erik fram glass från kylskåpet. Barnen springer ut på balkongen. = After dinner Erik takes ice cream out of the fridge. The children run out onto the balcony.
-– Glass! Toppen! = "Ice cream! Great!"
+@story mat | Fredag kväll | 68 | Que prennent-ils en dessert ? | Glace | Gâteau | Fruits
+Det är fredag kväll. Anna och Erik lagar mat tillsammans. Erik lagar kyckling och ris, och Anna gör en soppa. = C'est vendredi soir. Anna et Erik cuisinent ensemble. Erik fait du poulet avec du riz, et Anna une soupe.
+– Smaka, säger Erik. Behöver den mer salt? = « Goûte, dit Erik. Il faut plus de sel ? »
+– Nej, den är perfekt, säger Anna. Men jag vill ha lite mer potatis. = « Non, c'est parfait, dit Anna. Mais je reprendrais bien un peu de pommes de terre. »
+De äter på balkongen. Solen går ner, och det är varmt och skönt. = Ils mangent sur le balcon. Le soleil se couche, il fait bon et c'est agréable.
+Efter maten tar Erik fram glass från kylskåpet. Barnen springer ut på balkongen. = Après le dîner, Erik sort la glace du congélateur. Les enfants courent sur le balcon.
+– Glass! Toppen! = « Une glace ! Génial ! »
 
-@story buss | Bussen som inte kom | 67 | How does Sara get to work in the end? | By bike | By bus | By taxi
-Sara står vid bussen varje morgon klockan sju. Men i dag kommer ingen buss. Hon väntar i femton minuter. = Sara stands at the bus every morning at seven. But today no bus comes. She waits for fifteen minutes.
-– Hallå? Är det nån som vet var bussen är? frågar hon. = "Hello? Does anyone know where the bus is?" she asks.
-En gammal man ler. – Ingen aning. Den kommer nog strax. = An old man smiles. "No idea. It'll probably come in a moment."
-Men bussen kommer inte. Sara tittar på klockan. Det är dags att gå. = But the bus doesn't come. Sara looks at the clock. It's time to go.
-Hon går hem igen, tar sin ^cykel{bike} och cyklar till jobbet istället. = She goes home again, takes her bike and cycles to work instead.
-Hon kommer fram i tid. Jag behöver ingen buss, tänker hon och ler. = She arrives on time. I don't need a bus, she thinks, and smiles.
+@story buss | Bussen som inte kom | 67 | Comment Sara va-t-elle finalement au travail ? | À vélo | En bus | En taxi
+Sara står vid bussen varje morgon klockan sju. Men i dag kommer ingen buss. Hon väntar i femton minuter. = Sara attend le bus tous les matins à sept heures. Mais aujourd'hui, aucun bus ne vient. Elle attend un quart d'heure.
+– Hallå? Är det nån som vet var bussen är? frågar hon. = « Allô ? Quelqu'un sait où est le bus ? » demande-t-elle.
+En gammal man ler. – Ingen aning. Den kommer nog strax. = Un vieil homme sourit. « Aucune idée. Il va sûrement arriver dans un instant. »
+Men bussen kommer inte. Sara tittar på klockan. Det är dags att gå. = Mais le bus ne vient pas. Sara regarde l'heure. Il est temps de partir.
+Hon går hem igen, tar sin ^cykel{vélo} och cyklar till jobbet istället. = Elle rentre, prend son vélo et va au travail à vélo à la place.
+Hon kommer fram i tid. Jag behöver ingen buss, tänker hon och ler. = Elle arrive à l'heure. Pas besoin de bus, pense-t-elle en souriant.
 
-@story halsa | Förkyld | 81 | What does the doctor say Johan needs? | Rest and sleep | Medicine every day | To go to the gym
-Johan vaknar och mår dåligt. Han har ont i halsen och huvudvärk. Han hostar hela tiden. = Johan wakes up and feels bad. He has a sore throat and a headache. He's coughing all the time.
-– Du har feber, säger hans fru. Du ska inte gå till jobbet i dag. = "You have a fever," says his wife. "You shouldn't go to work today."
-Johan ringer vårdcentralen. Han får en tid klockan tio. = Johan calls the health centre. He gets an appointment at ten.
-Läkaren tittar i hans hals och lyssnar när han andas. = The doctor looks in his throat and listens as he breathes.
-– Du är förkyld, säger hon. Du behöver ingen medicin. Du behöver vila och sömn. Drick mycket vatten. = "You have a cold," she says. "You don't need any medicine. You need rest and sleep. Drink lots of water."
-Johan går hem och lägger sig i soffan. Hans fru gör te. – Krya på dig, säger hon. = Johan goes home and lies down on the sofa. His wife makes tea. "Get well soon," she says.
+@story halsa | Förkyld | 81 | De quoi Johan a-t-il besoin, selon le médecin ? | Du repos et du sommeil | Des médicaments tous les jours | Pour aller à la salle de sport
+Johan vaknar och mår dåligt. Han har ont i halsen och huvudvärk. Han hostar hela tiden. = Johan se réveille et se sent mal. Il a mal à la gorge et à la tête. Il tousse tout le temps.
+– Du har feber, säger hans fru. Du ska inte gå till jobbet i dag. = « Tu as de la fièvre, dit sa femme. Tu ne devrais pas aller au travail aujourd'hui. »
+Johan ringer vårdcentralen. Han får en tid klockan tio. = Johan appelle le centre de santé. Il a un rendez-vous à dix heures.
+Läkaren tittar i hans hals och lyssnar när han andas. = Le médecin regarde sa gorge et l'écoute respirer.
+– Du är förkyld, säger hon. Du behöver ingen medicin. Du behöver vila och sömn. Drick mycket vatten. = « Vous avez un rhume, dit-elle. Pas besoin de médicaments. Il vous faut du repos et du sommeil. Buvez beaucoup d'eau. »
+Johan går hem och lägger sig i soffan. Hans fru gör te. – Krya på dig, säger hon. = Johan rentre et s'allonge sur le canapé. Sa femme fait du thé. « Bon rétablissement », dit-elle.
 
-@story skogen | Svamp i skogen | 78 | What do they find in the forest? | Mushrooms and berries | Only stones | A lost cat
-En lördag i september åker familjen till skogen. Det är kallt, men solen lyser. = One Saturday in September the family goes to the forest. It's cold, but the sun is shining.
-Barnen springer före. – Försiktig! säger pappa. Stanna på vägen! = The children run ahead. "Careful!" says Dad. "Stay on the path!"
-Mamma har en karta och en stor påse. Hon vet var det finns svamp. = Mum has a map and a big bag. She knows where there are mushrooms.
-De plockar svamp i en timme. Barnen hittar också bär och äter dem direkt. = They pick mushrooms for an hour. The children also find berries and eat them straight away.
-Vid sjön sätter de sig på en stor sten och fikar. Det är tyst. De hör bara vinden. = By the lake they sit down on a big stone and have fika. It's quiet. They only hear the wind.
-– Det här är det bästa med Sverige, säger mamma. Naturen. = "This is the best thing about Sweden," says Mum. "Nature."
+@story skogen | Svamp i skogen | 78 | Que trouvent-ils dans la forêt ? | Champignons et baies | Seulement des pierres | Un chat perdu
+En lördag i september åker familjen till skogen. Det är kallt, men solen lyser. = Un samedi de septembre, la famille va en forêt. Il fait froid, mais le soleil brille.
+Barnen springer före. – Försiktig! säger pappa. Stanna på vägen! = Les enfants courent devant. « Attention ! dit papa. Restez sur le chemin ! »
+Mamma har en karta och en stor påse. Hon vet var det finns svamp. = Maman a une carte et un grand sac. Elle sait où il y a des champignons.
+De plockar svamp i en timme. Barnen hittar också bär och äter dem direkt. = Ils cueillent des champignons pendant une heure. Les enfants trouvent aussi des baies et les mangent tout de suite.
+Vid sjön sätter de sig på en stor sten och fikar. Det är tyst. De hör bara vinden. = Au bord du lac, ils s'assoient sur une grosse pierre et font la fika. C'est calme. On n'entend que le vent.
+– Det här är det bästa med Sverige, säger mamma. Naturen. = « C'est ce qu'il y a de mieux en Suède, dit maman. La nature. »
 
-@story intervju | Intervjun | 86 | How does Lars feel after the interview? | Pleased | Disappointed | Angry
-Lars söker ett nytt jobb. I dag har han en intervju klockan nio. Han är lite nervös. = Lars is looking for a new job. Today he has an interview at nine. He's a little nervous.
-Han tar på sig en vit skjorta och hans bästa byxor. Han kollar adressen på telefonen. = He puts on a white shirt and his best trousers. He checks the address on his phone.
-Tåget är försenat, men han kommer fram i tid ändå. = The train is late, but he arrives on time anyway.
-Chefen är snäll. Hon frågar om hans utbildning och erfarenhet. Lars svarar lugnt. = The boss is kind. She asks about his education and experience. Lars answers calmly.
-– Har du några frågor? säger hon. = "Do you have any questions?" she says.
-– Ja. När kan jag börja? säger Lars. Chefen skrattar. = "Yes. When can I start?" says Lars. The boss laughs.
-På vägen hem ringer han sin fru. – Det gick bra, säger han. Jag är nöjd. = On the way home he calls his wife. "It went well," he says. "I'm pleased."
+@story intervju | Intervjun | 86 | Comment Lars se sent-il après l'entretien ? | Content | Déçu | En colère
+Lars söker ett nytt jobb. I dag har han en intervju klockan nio. Han är lite nervös. = Lars cherche un nouveau travail. Aujourd'hui, il a un entretien à neuf heures. Il est un peu nerveux.
+Han tar på sig en vit skjorta och hans bästa byxor. Han kollar adressen på telefonen. = Il met une chemise blanche et son plus beau pantalon. Il vérifie l'adresse sur son téléphone.
+Tåget är försenat, men han kommer fram i tid ändå. = Le train est en retard, mais il arrive quand même à l'heure.
+Chefen är snäll. Hon frågar om hans utbildning och erfarenhet. Lars svarar lugnt. = La patronne est aimable. Elle l'interroge sur sa formation et son expérience. Lars répond calmement.
+– Har du några frågor? säger hon. = « Vous avez des questions ? » dit-elle.
+– Ja. När kan jag börja? säger Lars. Chefen skrattar. = « Oui. Je peux commencer quand ? » dit Lars. Le patron rit.
+På vägen hem ringer han sin fru. – Det gick bra, säger han. Jag är nöjd. = En rentrant, il appelle sa femme. « Ça s'est bien passé, dit-il. Je suis content. »
 
-@story overraskning | En överraskning | 86 | Why was Maja's family so quiet? | They were planning a party for her | They were angry with her | They were ill
-Maja har födelsedag i dag, men ingen säger grattis. Erik säger knappt hej. Barnen tittar på tv. = It's Maja's birthday today, but nobody says happy birthday. Erik barely says hi. The children are watching TV.
-Maja är besviken. Har de glömt? tänker hon. Hon går till jobbet och känner sig ensam. = Maja is disappointed. Have they forgotten? she thinks. She goes to work and feels lonely.
-På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = In the evening she comes home. The house is dark. She turns on the lamp.
-– Grattis! säger alla. Hennes familj, hennes mamma och alla hennes vänner står i köket. = "Happy birthday!" everyone says. Her family, her mum and all her friends are standing in the kitchen.
-Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja is so surprised that she starts laughing and crying at the same time.
-– Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = "What a surprise! You're crazy," she says. "This is a memory for life."
+@story overraskning | En överraskning | 86 | Pourquoi la famille de Maja était-elle si silencieuse ? | Ils lui préparaient une fête | Ils étaient fâchés contre elle | Ils étaient malades
+Maja har födelsedag i dag, men ingen säger grattis. Erik säger knappt hej. Barnen tittar på tv. = C'est l'anniversaire de Maja aujourd'hui, mais personne ne le lui souhaite. Erik dit à peine bonjour. Les enfants regardent la télé.
+Maja är besviken. Har de glömt? tänker hon. Hon går till jobbet och känner sig ensam. = Maja est déçue. Ils ont oublié ? pense-t-elle. Elle part au travail et se sent seule.
+På kvällen kommer hon hem. Det är mörkt i huset. Hon tänder lampan. = Le soir, elle rentre. La maison est sombre. Elle allume la lampe.
+– Grattis! säger alla. Hennes familj, hennes mamma och alla hennes vänner står i köket. = « Joyeux anniversaire ! » disent-ils tous. Sa famille, sa maman et tous ses amis sont dans la cuisine.
+Maja blir så förvånad att hon börjar skratta och gråta samtidigt. = Maja est tellement surprise qu'elle se met à rire et à pleurer en même temps.
+– Vilken överraskning! Ni är galna, säger hon. Det här är ett minne för livet. = « Quelle surprise ! Tu es fou, dit-elle. C'est un souvenir pour la vie. »
 
-@story long-sv1 | Ett nytt liv i Göteborg | 177 | Why does Sara move to Gothenburg? | For a new job | To study | Her family lives there
-Sara är trettio år och kommer från en liten stad i ^norr{the north}. = Sara is thirty and comes from a small town in the north.
-I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = In May she got a new job in Gothenburg, and she moved there in August.
-Hennes lägenhet är liten men ljus, och den ligger nära havet. = Her flat is small but bright, and it's close to the sea.
-De första veckorna var svåra. Hon kände ingen, och det regnade nästan varje dag. = The first weeks were hard. She didn't know anyone, and it rained almost every day.
-På kvällarna satt hon hemma och läste eller ringde till sin mamma. = In the evenings she sat at home and read or called her mum.
-Men på jobbet var alla snälla. En kollega, Lina, frågade om hon ville följa med på fika. = But at work everyone was kind. A colleague, Lina, asked if she wanted to come along for coffee.
-Efter det började de träffas varje fredag efter jobbet. = After that they started meeting every Friday after work.
-Lina visade henne stan: de bästa ^kaféerna{cafés}, parkerna och en liten restaurang vid vattnet. = Lina showed her the city: the best cafés, the parks and a little restaurant by the water.
-I oktober började Sara spela ^fotboll{football} i ett ^lag{team} med andra kvinnor. = In October Sara started playing football in a team with other women.
-Nu har hon många vänner, och hon tycker om sitt nya liv. = Now she has many friends, and she likes her new life.
-– Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = "I still miss my family," she says, "but this is home now."
+@story long-sv1 | Ett nytt liv i Göteborg | 177 | Pourquoi Sara part-elle à Göteborg ? | Pour un nouveau travail | Pour étudier | Sa famille habite là-bas
+Sara är trettio år och kommer från en liten stad i ^norr{le nord}. = Sara a trente ans et vient d'une petite ville du nord.
+I maj fick hon ett nytt jobb i Göteborg, och hon flyttade dit i augusti. = En mai, elle a trouvé un nouveau travail à Göteborg, et elle y a déménagé en août.
+Hennes lägenhet är liten men ljus, och den ligger nära havet. = Son appartement est petit mais lumineux, et il est près de la mer.
+De första veckorna var svåra. Hon kände ingen, och det regnade nästan varje dag. = Les premières semaines ont été difficiles. Elle ne connaissait personne, et il pleuvait presque tous les jours.
+På kvällarna satt hon hemma och läste eller ringde till sin mamma. = Le soir, elle restait à la maison à lire ou à appeler sa maman.
+Men på jobbet var alla snälla. En kollega, Lina, frågade om hon ville följa med på fika. = Mais au travail, tout le monde était gentil. Une collègue, Lina, lui a demandé si elle voulait venir prendre un café.
+Efter det började de träffas varje fredag efter jobbet. = Depuis, ils se retrouvent tous les vendredis après le travail.
+Lina visade henne stan: de bästa ^kaféerna{cafés}, parkerna och en liten restaurang vid vattnet. = Lina lui a fait visiter la ville : les meilleurs cafés, les parcs et un petit restaurant au bord de l'eau.
+I oktober började Sara spela ^fotboll{football} i ett ^lag{équipe} med andra kvinnor. = En octobre, Sara a commencé à jouer au foot dans une équipe avec d'autres femmes.
+Nu har hon många vänner, och hon tycker om sitt nya liv. = Aujourd'hui, elle a beaucoup d'amis, et elle aime sa nouvelle vie.
+– Jag saknar fortfarande min familj, säger hon, men här är jag hemma nu. = « Ma famille me manque toujours, dit-elle, mais c'est ici chez moi, maintenant. »
 
-@story long-sv2 | En vinterdag | 177 | What happens to Erik's car? | It won't start | It's stolen | It's in the garage
-Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = It's January. It's seven o'clock, and outside it's still dark.
-Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik wakes up and looks out of the window. Everything is white. It has snowed all night.
-Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = He drinks a cup of coffee and eats a sandwich. Then he puts on a warm jacket.
-Bilen står på gatan, full av snö. Erik försöker starta den, men den vill inte. = The car is in the street, full of snow. Erik tries to start it, but it won't.
-– Inte idag igen! säger han. = "Not again today!" he says.
-Han ringer till sitt jobb och säger att han kommer lite senare. = He calls work and says he'll be a bit late.
-Sedan går han till bussen. Det är mycket kallt ute. = Then he walks to the bus. It's very cold outside.
-På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken vacker dag! = On the bus an old woman sits next to him. She smiles and says: "What a beautiful day!"
-Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik looks out. The sun is rising, and the snow shines over the whole city.
-– Ja, säger han. Det är faktiskt vackert. = "Yes," he says. "It's actually beautiful."
+@story long-sv2 | En vinterdag | 177 | Qu'arrive-t-il à la voiture d'Erik ? | Elle ne démarre pas | Il a été volé | Elle est au garage
+Det är januari. Klockan är sju, och ute är det fortfarande mörkt. = C'est janvier. Il est sept heures, et dehors il fait encore nuit.
+Erik vaknar och tittar ut genom fönstret. Allt är vitt. Det har snöat hela natten. = Erik se réveille et regarde par la fenêtre. Tout est blanc. Il a neigé toute la nuit.
+Han dricker en kopp kaffe och äter en smörgås. Sedan tar han på sig en varm jacka. = Il boit une tasse de café et mange un sandwich. Puis il met une veste chaude.
+Bilen står på gatan, full av snö. Erik försöker starta den, men den vill inte. = La voiture est dans la rue, pleine de neige. Erik essaie de la démarrer, mais rien à faire.
+– Inte idag igen! säger han. = « Pas encore aujourd'hui ! » dit-il.
+Han ringer till sitt jobb och säger att han kommer lite senare. = Il appelle son travail et dit qu'il aura un peu de retard.
+Sedan går han till bussen. Det är mycket kallt ute. = Puis il va au bus à pied. Il fait très froid dehors.
+På bussen sitter en gammal kvinna bredvid honom. Hon ler och säger: – Vilken vacker dag! = Dans le bus, une vieille dame s'assoit à côté de lui. Elle sourit et dit : « Quelle belle journée ! »
+Erik tittar ut. Solen kommer upp, och snön lyser över hela stan. = Erik regarde dehors. Le soleil se lève, et la neige brille sur toute la ville.
+– Ja, säger han. Det är faktiskt vackert. = « Oui, dit-il. C'est beau, en fait. »
 
-@story long-sv3 | Midsommar hos mormor | 177 | What do they eat at midsummer? | Herring, potatoes and strawberries | Pizza | Meatballs
-Varje år firar familjen midsommar hos mormor på landet. = Every year the family celebrates midsummer at grandma's in the countryside.
-Mormor bor i ett rött hus vid en sjö, långt från stan. = Grandma lives in a red house by a lake, far from the city.
-På morgonen plockar barnen blommor på ^ängen{the meadow}. = In the morning the children pick flowers in the meadow.
-Sedan gör de ^kransar{wreaths} och sätter dem på huvudet. = Then they make wreaths and put them on their heads.
-Senare dansar alla runt ^midsommarstången{the maypole} och sjunger. = Later everyone dances around the maypole and sings.
-Till middag äter de ^sill{herring}, potatis och ^jordgubbar{strawberries}. = For dinner they eat herring, potatoes and strawberries.
-Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust. = The sun hardly sets. At eleven in the evening it's still light.
-Barnen vill inte sova. De ^badar{swim} i sjön, fast vattnet är kallt. = The children don't want to sleep. They swim in the lake, although the water is cold.
-– Det här är årets bästa dag! säger Maja. = "This is the best day of the year!" says Maja.
+@story long-sv3 | Midsommar hos mormor | 177 | Que mangent-ils à la Saint-Jean ? | Hareng, pommes de terre et fraises | Pizza | Boulettes de viande
+Varje år firar familjen midsommar hos mormor på landet. = Chaque année, la famille fête la Saint-Jean chez mamie, à la campagne.
+Mormor bor i ett rött hus vid en sjö, långt från stan. = Mamie habite dans une maison rouge au bord d'un lac, loin de la ville.
+På morgonen plockar barnen blommor på ^ängen{la prairie}. = Le matin, les enfants cueillent des fleurs dans la prairie.
+Sedan gör de ^kransar{couronnes (de fleurs)} och sätter dem på huvudet. = Puis ils tressent des couronnes et les posent sur leur tête.
+Senare dansar alla runt ^midsommarstången{le mât de la Saint-Jean} och sjunger. = Plus tard, tout le monde danse et chante autour du mât de la Saint-Jean.
+Till middag äter de ^sill{hareng}, potatis och ^jordgubbar{fraises}. = Au dîner, ils mangent du hareng, des pommes de terre et des fraises.
+Solen går nästan inte ner. Klockan elva på kvällen är det fortfarande ljust. = Le soleil se couche à peine. À onze heures du soir, il fait encore jour.
+Barnen vill inte sova. De ^badar{nager} i sjön, fast vattnet är kallt. = Les enfants ne veulent pas dormir. Ils se baignent dans le lac, même si l'eau est froide.
+– Det här är årets bästa dag! säger Maja. = « C'est le plus beau jour de l'année ! » dit Maja.
 
-@story long-sv4 | Ett viktigt samtal | 177 | Why does Johan call his boss? | To ask for a day off | To say he is sick | To ask for more money
-Johan har jobbat på samma kontor i fem år. = Johan has worked at the same office for five years.
-Han tycker om sitt jobb, men han är ofta trött. = He likes his job, but he's often tired.
-Hans dotter ^fyller{turns} sex år på fredag, och han vill vara hemma med henne. = His daughter turns six on Friday, and he wants to be at home with her.
-På onsdagen ringer han till sin chef. = On Wednesday he calls his boss.
-– Hej, det är Johan. Har du tid en minut? = "Hi, it's Johan. Do you have a minute?"
-– Ja, självklart. Vad gäller det? = "Yes, of course. What is it about?"
-– Kan jag vara ledig på fredag? Min dotter ^fyller{has} år. = "Can I have Friday off? It's my daughter's birthday."
-Chefen är tyst en stund. Johan blir nervös. = The boss is silent for a while. Johan gets nervous.
-– Det går bra, säger hon till slut. Familjen är viktigast. Grattis till henne! = "That's fine," she says at last. "Family comes first. Happy birthday to her!"
-Johan blir glad. På fredag ^bakar{bakes} han en ^tårta{cake} med sin dotter. = Johan is happy. On Friday he bakes a cake with his daughter.
+@story long-sv4 | Ett viktigt samtal | 177 | Pourquoi Johan appelle-t-il son patron ? | Pour demander un jour de congé | Pour dire qu'il est malade | Pour demander plus d'argent
+Johan har jobbat på samma kontor i fem år. = Johan travaille dans le même bureau depuis cinq ans.
+Han tycker om sitt jobb, men han är ofta trött. = Il aime son travail, mais il est souvent fatigué.
+Hans dotter ^fyller{tourne} sex år på fredag, och han vill vara hemma med henne. = Sa fille fête ses six ans vendredi, et il veut être à la maison avec elle.
+På onsdagen ringer han till sin chef. = Mercredi, il appelle son patron.
+– Hej, det är Johan. Har du tid en minut? = « Bonjour, c'est Johan. Vous avez une minute ? »
+– Ja, självklart. Vad gäller det? = « Oui, bien sûr. C'est à quel sujet ? »
+– Kan jag vara ledig på fredag? Min dotter ^fyller{a} år. = « Je peux prendre vendredi ? C'est l'anniversaire de ma fille. »
+Chefen är tyst en stund. Johan blir nervös. = La patronne se tait un moment. Johan devient nerveux.
+– Det går bra, säger hon till slut. Familjen är viktigast. Grattis till henne! = « C'est d'accord, dit-elle enfin. La famille passe avant tout. Joyeux anniversaire à elle ! »
+Johan blir glad. På fredag ^bakar{fait cuire au four} han en ^tårta{gâteau} med sin dotter. = Johan est content. Vendredi, il fait un gâteau avec sa fille.
 
-@story b1-jobb | Ett nytt jobb | 119 | Why does Sara get the job? | She has experience and is calm | She knows the boss | She is the only one who applied
-Sara har varit arbetslös i fyra månader. Varje morgon läser hon annonser på nätet och skickar ansökningar. Det är jobbigt, men hon ger inte upp. = Sara has been unemployed for four months. Every morning she reads ads online and sends applications. It's hard, but she doesn't give up.
-En dag ringer telefonen. Det är ett företag i Göteborg. De vill träffa henne på en intervju på fredag. Sara blir både glad och nervös. = One day the phone rings. It's a company in Gothenburg. They want to meet her for an interview on Friday. Sara is both happy and nervous.
-Hela torsdagen förbereder hon sig. Hon läser om företaget och övar på svar. Hennes sambo ställer frågor, och hon svarar så tydligt hon kan. = All Thursday she prepares. She reads about the company and practises her answers. Her partner asks questions, and she answers as clearly as she can.
-På intervjun är chefen vänlig. Hon frågar om Saras erfarenhet och hur hon hanterar stress. Sara berättar om sitt förra jobb och om ett svårt projekt som hon ledde. = At the interview the manager is friendly. She asks about Sara's experience and how she handles stress. Sara talks about her last job and about a difficult project that she led.
-– Du verkar lugn och ansvarsfull, säger chefen. Det är precis vad vi behöver. = "You seem calm and responsible," says the manager. "That's exactly what we need."
-På måndag får Sara ett mejl. De erbjuder henne jobbet, på heltid! Hon skriver på kontraktet samma vecka. Äntligen! = On Monday Sara gets an email. They're offering her the job, full-time! She signs the contract the same week. At last!
+@story b1-jobb | Ett nytt jobb | 119 | Pourquoi Sara obtient-elle le poste ? | Elle a de l'expérience et elle est calme | Elle connaît le patron | C'est la seule à avoir postulé
+Sara har varit arbetslös i fyra månader. Varje morgon läser hon annonser på nätet och skickar ansökningar. Det är jobbigt, men hon ger inte upp. = Sara est au chômage depuis quatre mois. Chaque matin, elle lit les annonces en ligne et envoie des candidatures. C'est dur, mais elle n'abandonne pas.
+En dag ringer telefonen. Det är ett företag i Göteborg. De vill träffa henne på en intervju på fredag. Sara blir både glad och nervös. = Un jour, le téléphone sonne. C'est une entreprise de Göteborg. Ils veulent la rencontrer vendredi pour un entretien. Sara est à la fois heureuse et nerveuse.
+Hela torsdagen förbereder hon sig. Hon läser om företaget och övar på svar. Hennes sambo ställer frågor, och hon svarar så tydligt hon kan. = Elle se prépare tout le jeudi. Elle lit sur l'entreprise et répète ses réponses. Son compagnon lui pose des questions, et elle répond aussi clairement que possible.
+På intervjun är chefen vänlig. Hon frågar om Saras erfarenhet och hur hon hanterar stress. Sara berättar om sitt förra jobb och om ett svårt projekt som hon ledde. = À l'entretien, la responsable est aimable. Elle interroge Sara sur son expérience et sur sa façon de gérer le stress. Sara parle de son dernier poste et d'un projet difficile qu'elle a dirigé.
+– Du verkar lugn och ansvarsfull, säger chefen. Det är precis vad vi behöver. = « Vous avez l'air calme et responsable, dit la responsable. C'est exactement ce qu'il nous faut. »
+På måndag får Sara ett mejl. De erbjuder henne jobbet, på heltid! Hon skriver på kontraktet samma vecka. Äntligen! = Lundi, Sara reçoit un e-mail. On lui propose le poste, à plein temps ! Elle signe le contrat la même semaine. Enfin !
 
-@story b1-storm | Stormen | 119 | What happens at the end? | The power comes back | They move to a hotel | The house burns down
-I går kväll kom en kraftig storm. Vinden blåste hårt och det regnade hela natten. Plötsligt gick strömmen. = Yesterday evening a strong storm came. The wind blew hard and it rained all night. Suddenly the power went.
-Det blev helt mörkt i huset. Barnen var rädda, men pappa hittade ljus och tändstickor. Vi satt i köket och lyssnade på radion. = It went completely dark in the house. The children were scared, but Dad found candles and matches. We sat in the kitchen and listened to the radio.
-Enligt nyheterna var det många träd som hade fallit över vägarna. Tågen var inställda och flera områden hade översvämningar. = According to the news, many trees had fallen across the roads. The trains were cancelled and several areas had floods.
-Vi kunde inte laga mat, så vi åt bröd och ost. Efteråt spelade vi kort vid levande ljus. Det var faktiskt ganska mysigt. = We couldn't cook, so we ate bread and cheese. Afterwards we played cards by candlelight. It was actually quite cosy.
-På morgonen var stormen över. Klockan sju kom strömmen tillbaka, och alla jublade. = In the morning the storm was over. At seven the power came back, and everyone cheered.
+@story b1-storm | Stormen | 119 | Que se passe-t-il à la fin ? | Le courant revient | Ils s'installent à l'hôtel | La maison brûle
+I går kväll kom en kraftig storm. Vinden blåste hårt och det regnade hela natten. Plötsligt gick strömmen. = Hier soir, une forte tempête est arrivée. Le vent soufflait fort et il a plu toute la nuit. Soudain, le courant a sauté.
+Det blev helt mörkt i huset. Barnen var rädda, men pappa hittade ljus och tändstickor. Vi satt i köket och lyssnade på radion. = Il a fait tout noir dans la maison. Les enfants avaient peur, mais papa a trouvé des bougies et des allumettes. Nous nous sommes assis dans la cuisine à écouter la radio.
+Enligt nyheterna var det många träd som hade fallit över vägarna. Tågen var inställda och flera områden hade översvämningar. = Selon les informations, beaucoup d'arbres étaient tombés sur les routes. Les trains étaient annulés et plusieurs zones étaient inondées.
+Vi kunde inte laga mat, så vi åt bröd och ost. Efteråt spelade vi kort vid levande ljus. Det var faktiskt ganska mysigt. = On ne pouvait pas cuisiner, alors on a mangé du pain et du fromage. Ensuite, on a joué aux cartes à la lueur des bougies. C'était plutôt douillet, en fait.
+På morgonen var stormen över. Klockan sju kom strömmen tillbaka, och alla jublade. = Au matin, la tempête était passée. À sept heures, le courant est revenu, et tout le monde a crié de joie.
 
-@story b1-tjuv | Cykeln som försvann | 119 | Where is the bike in the end? | Behind the school | At the police station | In a shop
-När Leo skulle cykla till skolan i ^måndags{on Monday} var hans cykel borta. Han letade överallt, men den fanns ingenstans. Någon hade stulit den. = When Leo was going to cycle to school on Monday, his bike was gone. He looked everywhere, but it was nowhere. Someone had stolen it.
-Hans mamma sa: – Vi måste anmäla det till polisen. Så de gick till ^polisstationen{the police station} och berättade vad som hade hänt. = His mum said, "We have to report it to the police." So they went to the police station and told them what had happened.
-Polisen var vänlig men ärlig: – Det är tyvärr ovanligt att vi hittar stulna cyklar, sa hon. = The police officer was friendly but honest: "Unfortunately it's unusual for us to find stolen bikes," she said.
-Leo var ledsen hela veckan. Han fick gå till skolan, och det tog dubbelt så lång tid. = Leo was sad all week. He had to walk to school, and it took twice as long.
-Men på fredagen hände något. En granne ringde: – Jag tror att jag har sett din cykel bakom skolan! Leo sprang dit, och där stod den, lite smutsig men hel. = But on Friday something happened. A neighbour called: "I think I've seen your bike behind the school!" Leo ran there, and there it was, a bit dirty but in one piece.
+@story b1-tjuv | Cykeln som försvann | 119 | Où est le vélo, finalement ? | Derrière l'école | Au commissariat | Dans un magasin
+När Leo skulle cykla till skolan i ^måndags{lundi (ce lundi)} var hans cykel borta. Han letade överallt, men den fanns ingenstans. Någon hade stulit den. = Lundi, quand Leo a voulu aller à l'école à vélo, son vélo avait disparu. Il a cherché partout, mais rien. Quelqu'un l'avait volé.
+Hans mamma sa: – Vi måste anmäla det till polisen. Så de gick till ^polisstationen{le commissariat} och berättade vad som hade hänt. = Sa maman a dit : « Il faut le signaler à la police. » Alors ils sont allés au commissariat et ont raconté ce qui s'était passé.
+Polisen var vänlig men ärlig: – Det är tyvärr ovanligt att vi hittar stulna cyklar, sa hon. = La policière était aimable mais honnête : « Malheureusement, c'est rare que nous retrouvions les vélos volés », a-t-elle dit.
+Leo var ledsen hela veckan. Han fick gå till skolan, och det tog dubbelt så lång tid. = Leo a été triste toute la semaine. Il devait aller à l'école à pied, et ça prenait deux fois plus de temps.
+Men på fredagen hände något. En granne ringde: – Jag tror att jag har sett din cykel bakom skolan! Leo sprang dit, och där stod den, lite smutsig men hel. = Mais vendredi, il s'est passé quelque chose. Une voisine a appelé : « Je crois que j'ai vu ton vélo derrière l'école ! » Leo y a couru, et il était là, un peu sale mais entier.
 
-@story b1-miljo | Mindre plast | 119 | What does the family stop buying? | Water in plastic bottles | Meat | Newspapers
-Familjen Nyström har bestämt sig för att leva mer ^miljövänligt{eco-friendly}. Det började när dottern Ella kom hem från skolan och berättade om klimatet. = The Berg family have decided to live in a more environmentally friendly way. It started when their daughter Ella came home from school and talked about the climate.
-– Vi slänger för mycket plast, sa hon. Det påverkar haven och djuren. = "We throw away too much plastic," she said. "It affects the oceans and the animals."
-Föräldrarna höll med. Nu återvinner de allt: papper, glas och metall. De har slutat köpa vatten i ^plastflaskor{plastic bottles} och dricker vatten från kranen i stället. = Her parents agreed. Now they recycle everything: paper, glass and metal. They've stopped buying water in plastic bottles and drink tap water instead.
-Pappa cyklar till jobbet i stället för att ta bilen. Det är bra för både miljön och hälsan, säger han. = Dad cycles to work instead of taking the car. It's good for both the environment and his health, he says.
-Det är inte alltid lätt att ändra sina vanor. Men Ella är stolt: – Om alla bidrar lite, kan vi förändra mycket. = It isn't always easy to change your habits. But Ella is proud: "If everyone contributes a little, we can change a lot."
+@story b1-miljo | Mindre plast | 119 | Qu'est-ce que la famille arrête d'acheter ? | De l'eau en bouteilles plastique | Viande | Journaux
+Familjen Nyström har bestämt sig för att leva mer ^miljövänligt{écologique}. Det började när dottern Ella kom hem från skolan och berättade om klimatet. = La famille Berg a décidé de vivre de façon plus écologique. Tout a commencé quand leur fille Ella est rentrée de l'école en parlant du climat.
+– Vi slänger för mycket plast, sa hon. Det påverkar haven och djuren. = « On jette trop de plastique, a-t-elle dit. Ça touche les océans et les animaux. »
+Föräldrarna höll med. Nu återvinner de allt: papper, glas och metall. De har slutat köpa vatten i ^plastflaskor{bouteilles en plastique} och dricker vatten från kranen i stället. = Ses parents étaient d'accord. Maintenant, ils recyclent tout : papier, verre et métal. Ils ont arrêté d'acheter de l'eau en bouteilles plastique et boivent l'eau du robinet à la place.
+Pappa cyklar till jobbet i stället för att ta bilen. Det är bra för både miljön och hälsan, säger han. = Papa va au travail à vélo au lieu de prendre la voiture. C'est bon à la fois pour l'environnement et pour sa santé, dit-il.
+Det är inte alltid lätt att ändra sina vanor. Men Ella är stolt: – Om alla bidrar lite, kan vi förändra mycket. = Ce n'est pas toujours facile de changer ses habitudes. Mais Ella est fière : « Si chacun fait un petit effort, on peut changer beaucoup de choses. »
 
-@story b1-resa | Inställt! | 119 | How do they finally get to Rome? | By train the next day | By car | By bus
-Anna och Erik skulle flyga till Rom på semester. De var på flygplatsen tidigt, checkade in och gick genom ^säkerhetskontrollen{security}. = Anna and Erik were going to fly to Rome on holiday. They were at the airport early, checked in and went through security.
-Men på skärmen stod det: "Inställt". Ett problem med ^planet{the plane}, sa personalen. Hundra passagerare stod plötsligt utan flyg. = But on the screen it said: "Cancelled". A problem with the plane, said the staff. A hundred passengers were suddenly without a flight.
-Det blev en lång kö vid disken. Vissa människor klagade högt. Erik var irriterad, men Anna var lugn: – Det är ingen idé att bli arg. = There was a long queue at the desk. Some people complained loudly. Erik was annoyed, but Anna was calm: "There's no point getting angry."
-Till slut fick de ett erbjudande: ett hotell för natten och ett tåg till Rom nästa morgon. De tackade ja. = In the end they got an offer: a hotel for the night and a train to Rome the next morning. They said yes.
-^Tågresan{the train journey} tog lång tid, men utsikten var fantastisk. När de äntligen kom fram sa Erik: – Det här var nästan bättre än att flyga! = The train journey took a long time, but the view was fantastic. When they finally arrived, Erik said: "This was almost better than flying!"
+@story b1-resa | Inställt! | 119 | Comment arrivent-ils finalement à Rome ? | En train, le lendemain | En voiture | En bus
+Anna och Erik skulle flyga till Rom på semester. De var på flygplatsen tidigt, checkade in och gick genom ^säkerhetskontrollen{sécurité}. = Anna et Erik devaient prendre l'avion pour Rome en vacances. Ils étaient à l'aéroport tôt, ont enregistré leurs bagages et passé la sécurité.
+Men på skärmen stod det: "Inställt". Ett problem med ^planet{l'avion}, sa personalen. Hundra passagerare stod plötsligt utan flyg. = Mais l'écran affichait : « Annulé ». Un problème avec l'avion, a dit le personnel. Cent passagers se sont soudain retrouvés sans vol.
+Det blev en lång kö vid disken. Vissa människor klagade högt. Erik var irriterad, men Anna var lugn: – Det är ingen idé att bli arg. = Il y avait une longue file au guichet. Certains se plaignaient bruyamment. Erik était agacé, mais Anna restait calme : « Ça ne sert à rien de s'énerver. »
+Till slut fick de ett erbjudande: ett hotell för natten och ett tåg till Rom nästa morgon. De tackade ja. = Finalement, on leur a proposé un hôtel pour la nuit et un train pour Rome le lendemain matin. Ils ont dit oui.
+^Tågresan{le trajet en train} tog lång tid, men utsikten var fantastisk. När de äntligen kom fram sa Erik: – Det här var nästan bättre än att flyga! = Le voyage en train a duré longtemps, mais la vue était fantastique. Quand ils sont enfin arrivés, Erik a dit : « C'était presque mieux que l'avion ! »
 
-@story b1-hus | Det gamla huset | 119 | What do they find in the wall? | Old letters | Money | A cat
-Jonas och hans fru köpte ett gammalt hus på landet. Det var billigt, men det behövde repareras. Taket läckte och tapeterna var fula. = Jonas and his wife bought an old house in the countryside. It was cheap, but it needed repairs. The roof leaked and the wallpaper was ugly.
-Hela sommaren arbetade de. De målade väggarna, bytte fönster och lade nya golv. Grannarna kom ofta förbi och hjälpte till med verktyg och goda råd. = All summer they worked. They painted the walls, changed the windows and laid new floors. The neighbours often came by and helped with tools and good advice.
-En dag när Jonas tog bort en gammal vägg upptäckte han något: en låda med gamla brev. De var skrivna för nästan hundra år sedan. = One day when Jonas removed an old wall, he discovered something: a box of old letters. They were written almost a hundred years ago.
-Breven var från en ung man som hade flyttat till Amerika. Han skrev om sitt nya liv och om hur mycket han saknade sin familj. = The letters were from a young man who had moved to America. He wrote about his new life and about how much he missed his family.
-Jonas och hans fru läste breven hela kvällen. – Huset har en historia, sa hon. Nu är det vår tur att skapa nya minnen här. = Jonas and his wife read the letters all evening. "The house has a history," she said. "Now it's our turn to create new memories here."
+@story b1-hus | Det gamla huset | 119 | Que trouvent-ils dans le mur ? | De vieilles lettres | Argent | Un chat
+Jonas och hans fru köpte ett gammalt hus på landet. Det var billigt, men det behövde repareras. Taket läckte och tapeterna var fula. = Jonas et sa femme ont acheté une vieille maison à la campagne. Elle n'était pas chère, mais il fallait la réparer. Le toit fuyait et le papier peint était moche.
+Hela sommaren arbetade de. De målade väggarna, bytte fönster och lade nya golv. Grannarna kom ofta förbi och hjälpte till med verktyg och goda råd. = Ils ont travaillé tout l'été. Ils ont peint les murs, changé les fenêtres et posé de nouveaux sols. Les voisins passaient souvent et aidaient avec des outils et de bons conseils.
+En dag när Jonas tog bort en gammal vägg upptäckte han något: en låda med gamla brev. De var skrivna för nästan hundra år sedan. = Un jour, en abattant un vieux mur, Jonas a découvert quelque chose : une boîte de vieilles lettres. Elles avaient été écrites il y a presque cent ans.
+Breven var från en ung man som hade flyttat till Amerika. Han skrev om sitt nya liv och om hur mycket han saknade sin familj. = Les lettres venaient d'un jeune homme qui avait émigré en Amérique. Il racontait sa nouvelle vie et à quel point sa famille lui manquait.
+Jonas och hans fru läste breven hela kvällen. – Huset har en historia, sa hon. Nu är det vår tur att skapa nya minnen här. = Jonas et sa femme ont lu les lettres toute la soirée. « Cette maison a une histoire, a-t-elle dit. Maintenant, c'est à nous d'y créer de nouveaux souvenirs. »
 
-@story b2-midsommar | Midsommar på landet | 140 | What does Tom find hardest? | Dancing around the pole | The food | The weather
-Tom kommer från England och har bott i Sverige i ett ^halvår{half a year}. När hans kollega Lina bjuder in honom till midsommar hos hennes släkt blir han både glad och nervös. = Tom is from England and has lived in Sweden for six months. When his colleague Lina invites him to Midsummer with her family, he is both happy and nervous.
-– Vad ska jag ta med mig? frågar han. – Bara gott humör, svarar Lina. Och kanske en flaska något gott. = "What should I bring?" he asks. "Just a good mood," Lina answers. "And maybe a bottle of something nice."
-Familjen har en gammal gård vid en sjö. På ^förmiddagen{the morning} plockar alla blommor på ängen och ^klär{decorates} ^stången{the pole}. Sedan ^reser{raise} de den tillsammans, och alla jublar. = The family has an old farm by a lake. In the morning everyone picks flowers in the meadow and decorates the pole. Then they raise it together, and everyone cheers.
-Det ^svåraste{hardest} för Tom är ^dansen{the dance} runt ^stången{the pole}. Alla hoppar som små ^grodor{frogs} och sjunger, och han förstår ingenting. Men han skrattar och gör som de andra. = The hardest thing for Tom is the dance around the pole. Everyone jumps like little frogs and sings, and he understands nothing. But he laughs and does as the others do.
-Till middag äter de ^sill{herring}, ^färskpotatis{new potatoes} och ^jordgubbar{strawberries}. Lina förklarar traditionerna, och Toms svenska blir bättre för varje timme. = For dinner they eat herring, new potatoes and strawberries. Lina explains the traditions, and Tom's Swedish gets better every hour.
-Sent på kvällen är det fortfarande ljust. Tom sitter vid sjön och njuter av tystnaden. – Nu förstår jag varför ni älskar sommaren, säger han. = Late in the evening it's still light. Tom sits by the lake and enjoys the silence. "Now I understand why you love summer," he says.
+@story b2-midsommar | Midsommar på landet | 140 | Qu'est-ce que Tom trouve le plus difficile ? | Danser autour du mât | La nourriture | Le temps
+Tom kommer från England och har bott i Sverige i ett ^halvår{six mois}. När hans kollega Lina bjuder in honom till midsommar hos hennes släkt blir han både glad och nervös. = Tom est anglais et vit en Suède depuis six mois. Quand sa collègue Lina l'invite à fêter la Saint-Jean avec sa famille, il est à la fois content et nerveux.
+– Vad ska jag ta med mig? frågar han. – Bara gott humör, svarar Lina. Och kanske en flaska något gott. = « J'apporte quoi ? » demande-t-il. « Juste ta bonne humeur, répond Lina. Et peut-être une bouteille de quelque chose de bon. »
+Familjen har en gammal gård vid en sjö. På ^förmiddagen{le matin} plockar alla blommor på ängen och ^klär{décore} ^stången{le mât}. Sedan ^reser{lever, augmenter} de den tillsammans, och alla jublar. = La famille a une vieille ferme au bord d'un lac. Le matin, tout le monde cueille des fleurs dans la prairie et décore le mât. Puis on le dresse ensemble, et tout le monde applaudit.
+Det ^svåraste{le plus dur} för Tom är ^dansen{la danse} runt ^stången{le mât}. Alla hoppar som små ^grodor{grenouilles} och sjunger, och han förstår ingenting. Men han skrattar och gör som de andra. = Le plus dur pour Tom, c'est la danse autour du mât. Tout le monde saute comme des petites grenouilles en chantant, et il ne comprend rien. Mais il rit et fait comme les autres.
+Till middag äter de ^sill{hareng}, ^färskpotatis{pommes de terre nouvelles} och ^jordgubbar{fraises}. Lina förklarar traditionerna, och Toms svenska blir bättre för varje timme. = Au dîner, ils mangent du hareng, des pommes de terre nouvelles et des fraises. Lina explique les traditions, et le suédois de Tom s'améliore d'heure en heure.
+Sent på kvällen är det fortfarande ljust. Tom sitter vid sjön och njuter av tystnaden. – Nu förstår jag varför ni älskar sommaren, säger han. = Tard le soir, il fait encore jour. Tom s'assoit au bord du lac et profite du silence. « Maintenant, je comprends pourquoi tu aimes l'été », dit-il.
 
-@story b2-debatt | En debatt i skolan | 130 | What does the class decide in the end? | To try a phone-free day | To ban phones completely | To change nothing
-I Elins klass ska eleverna diskutera en fråga: borde mobiler vara förbjudna i skolan? Läraren delar in klassen i två grupper. = In Elin's class the pupils are going to discuss a question: should mobile phones be banned at school? The teacher divides the class into two groups.
-Den första gruppen hävdar att mobilerna stör ^undervisningen{teaching}. – Många tittar på sociala medier i stället för att lyssna, säger Ahmed. Forskning visar att det påverkar ^koncentrationen{concentration}. = The first group claims that phones disturb teaching. "Lots of people look at social media instead of listening," says Ahmed. "Research shows it affects concentration."
-Den andra gruppen håller inte med. – Mobilen är ett verktyg, säger Elin. Vi använder den för att söka information och för att kontakta våra föräldrar. Ett ^förbud{ban} vore orimligt. = The second group doesn't agree. "The phone is a tool," says Elin. "We use it to look up information and to contact our parents. A ban would be unreasonable."
-^Diskussionen{the discussion} blir ^livlig{lively}. Båda sidorna har bra argument, och läraren uppmuntrar alla att uttrycka sina åsikter med respekt. = The discussion becomes lively. Both sides have good arguments, and the teacher encourages everyone to express their opinions with respect.
-Till slut föreslår någon en ^kompromiss{compromise}: en ^mobilfri{phone-free} dag i veckan, som ett ^test{test}. Majoriteten röstar ja. – Ett bra exempel på demokrati, säger läraren och ler. = In the end someone suggests a compromise: one phone-free day a week, as a test. The majority votes yes. "A good example of democracy," says the teacher with a smile.
+@story b2-debatt | En debatt i skolan | 130 | Que décide finalement la classe ? | Essayer une journée sans téléphone | Interdire complètement les téléphones | Ne rien changer
+I Elins klass ska eleverna diskutera en fråga: borde mobiler vara förbjudna i skolan? Läraren delar in klassen i två grupper. = Dans la classe d'Elin, les élèves vont débattre d'une question : faut-il interdire les téléphones portables à l'école ? Le professeur divise la classe en deux groupes.
+Den första gruppen hävdar att mobilerna stör ^undervisningen{enseignement}. – Många tittar på sociala medier i stället för att lyssna, säger Ahmed. Forskning visar att det påverkar ^koncentrationen{concentration}. = Le premier groupe affirme que les téléphones perturbent les cours. « Plein d'élèves regardent les réseaux sociaux au lieu d'écouter, dit Ahmed. La recherche montre que ça nuit à la concentration. »
+Den andra gruppen håller inte med. – Mobilen är ett verktyg, säger Elin. Vi använder den för att söka information och för att kontakta våra föräldrar. Ett ^förbud{interdiction} vore orimligt. = Le deuxième groupe n'est pas d'accord. « Le téléphone est un outil, dit Elin. On s'en sert pour chercher des informations et joindre nos parents. Une interdiction serait déraisonnable. »
+^Diskussionen{la discussion} blir ^livlig{animé, vivant}. Båda sidorna har bra argument, och läraren uppmuntrar alla att uttrycka sina åsikter med respekt. = La discussion s'anime. Les deux camps ont de bons arguments, et le professeur encourage chacun à donner son avis avec respect.
+Till slut föreslår någon en ^kompromiss{compromis}: en ^mobilfri{sans téléphone} dag i veckan, som ett ^test{test, contrôle}. Majoriteten röstar ja. – Ett bra exempel på demokrati, säger läraren och ler. = Finalement, quelqu'un propose un compromis : une journée sans téléphone par semaine, à titre d'essai. La majorité vote oui. « Un bel exemple de démocratie », dit le professeur en souriant.
 
-@story b2-flytt | Flytten till norr | 140 | Why does Maria move to the north? | For a job | For love | To study
-Maria hade bott i Stockholm hela sitt liv. Men när hon fick erbjudande om ett jobb som läkare i en liten stad i ^norr{the north}, bestämde hon sig för att tacka ja. = Maria had lived in Stockholm all her life. But when she was offered a job as a doctor in a small town in the north, she decided to say yes.
-Hennes vänner var ^förvånade{surprised}. – Där är det ju mörkt hela vintern! sa de. Maria var själv lite orolig, men hon längtade efter förändring. = Her friends were surprised. "It's dark all winter there!" they said. Maria was a little worried herself, but she longed for change.
-Den första vintern var ^tuff{tough}. Solen gick ^knappt{hardly} upp, och det var ^minus{minus} trettio grader. Men hon upptäckte också något fantastiskt: ^norrskenet{the northern lights}. = The first winter was tough. The sun hardly rose, and it was minus thirty degrees. But she also discovered something fantastic: the northern lights.
-Människorna i staden var lugna och vänliga. Grannarna bjöd henne på kaffe och lärde henne att åka ^skidor{skis}. Snart hade hon en ny ^vänskapskrets{circle of friends}. = The people in the town were calm and friendly. The neighbours invited her for coffee and taught her to ski. Soon she had a new circle of friends.
-Nu har det gått tre år. När vännerna frågar om hon vill flytta tillbaka, skrattar Maria. – Aldrig! Här har jag hittat mitt hem. = Now three years have passed. When her friends ask if she wants to move back, Maria laughs. "Never! Here I've found my home."
+@story b2-flytt | Flytten till norr | 140 | Pourquoi Maria part-elle dans le nord ? | Pour un travail | Par amour | Pour étudier
+Maria hade bott i Stockholm hela sitt liv. Men när hon fick erbjudande om ett jobb som läkare i en liten stad i ^norr{le nord}, bestämde hon sig för att tacka ja. = Maria avait vécu toute sa vie à Stockholm. Mais quand on lui a proposé un poste de médecin dans une petite ville du nord, elle a décidé de dire oui.
+Hennes vänner var ^förvånade{surpris}. – Där är det ju mörkt hela vintern! sa de. Maria var själv lite orolig, men hon längtade efter förändring. = Ses amis étaient surpris. « Il fait nuit tout l'hiver là-bas ! » disaient-ils. Maria était elle-même un peu inquiète, mais elle avait besoin de changement.
+Den första vintern var ^tuff{dur, coriace}. Solen gick ^knappt{à peine} upp, och det var ^minus{moins (calcul)} trettio grader. Men hon upptäckte också något fantastiskt: ^norrskenet{les aurores boréales}. = Le premier hiver a été dur. Le soleil se levait à peine, et il faisait moins trente. Mais elle a aussi découvert quelque chose de fantastique : les aurores boréales.
+Människorna i staden var lugna och vänliga. Grannarna bjöd henne på kaffe och lärde henne att åka ^skidor{skis}. Snart hade hon en ny ^vänskapskrets{cercle d'amis}. = Les gens de la ville étaient calmes et aimables. Les voisins l'ont invitée à prendre le café et lui ont appris à skier. Bientôt, elle avait un nouveau cercle d'amis.
+Nu har det gått tre år. När vännerna frågar om hon vill flytta tillbaka, skrattar Maria. – Aldrig! Här har jag hittat mitt hem. = Trois ans ont passé. Quand ses amis lui demandent si elle veut revenir, Maria rit. « Jamais ! Ici, j'ai trouvé ma maison. »
 
-@story b2-mobil | Den försvunna mobilen | 135 | Where is the phone in the end? | In the freezer | In the car | At the café
-En morgon kunde Oskar inte hitta sin mobil. Han letade i jackan, i väskan och under soffan. Ingenstans. = One morning Oskar couldn't find his phone. He looked in his jacket, in his bag and under the sofa. Nowhere.
-Utan mobilen kände han sig helt förvirrad. Han kunde inte ^kolla{check} tiden, inte läsa nyheterna och inte betala ^bussbiljetten{the bus ticket}. = Without his phone he felt completely confused. He couldn't check the time, couldn't read the news and couldn't pay for the bus ticket.
-Han fick gå till jobbet. På vägen märkte han saker han aldrig hade sett förut: en liten park, ett gammalt hus, en man som spelade ^gitarr{guitar}. = He had to walk to work. On the way he noticed things he had never seen before: a small park, an old house, a man playing the guitar.
-På jobbet var det tyst runt honom. Han pratade med kollegorna i stället för att titta på skärmen. Det var faktiskt ganska trevligt. = At work it was quiet around him. He talked to his colleagues instead of looking at the screen. It was actually quite nice.
-När han kom hem på kvällen öppnade han frysen för att ta glass. Där låg mobilen, ^iskall{ice-cold}, bredvid glassen. Han skrattade högt. = When he got home in the evening he opened the freezer to get some ice cream. There was the phone, ice cold, next to the ice cream. He laughed out loud.
-Efter den dagen bestämde Oskar att ha en ^mobilfri{phone-free} kväll varje vecka. – Ibland är det skönt att vara ^offline{offline}, säger han. = After that day Oskar decided to have a phone-free evening every week. "Sometimes it's nice to be offline," he says.
+@story b2-mobil | Den försvunna mobilen | 135 | Où est le téléphone, finalement ? | Dans le congélateur | Dans la voiture | Au café
+En morgon kunde Oskar inte hitta sin mobil. Han letade i jackan, i väskan och under soffan. Ingenstans. = Un matin, Oskar ne trouvait plus son téléphone. Il a cherché dans sa veste, dans son sac et sous le canapé. Nulle part.
+Utan mobilen kände han sig helt förvirrad. Han kunde inte ^kolla{vérifier} tiden, inte läsa nyheterna och inte betala ^bussbiljetten{le ticket de bus}. = Sans son téléphone, il se sentait complètement perdu. Il ne pouvait pas regarder l'heure, ni lire les informations, ni payer son ticket de bus.
+Han fick gå till jobbet. På vägen märkte han saker han aldrig hade sett förut: en liten park, ett gammalt hus, en man som spelade ^gitarr{guitare}. = Il a dû aller au travail à pied. En chemin, il a remarqué des choses qu'il n'avait jamais vues : un petit parc, une vieille maison, un homme qui jouait de la guitare.
+På jobbet var det tyst runt honom. Han pratade med kollegorna i stället för att titta på skärmen. Det var faktiskt ganska trevligt. = Au travail, tout était calme autour de lui. Il parlait à ses collègues au lieu de regarder l'écran. C'était plutôt agréable, en fait.
+När han kom hem på kvällen öppnade han frysen för att ta glass. Där låg mobilen, ^iskall{glacé}, bredvid glassen. Han skrattade högt. = En rentrant le soir, il a ouvert le congélateur pour prendre une glace. Le téléphone était là, glacé, à côté de la glace. Il a éclaté de rire.
+Efter den dagen bestämde Oskar att ha en ^mobilfri{sans téléphone} kväll varje vecka. – Ibland är det skönt att vara ^offline{hors ligne}, säger han. = Depuis ce jour, Oskar a décidé de passer une soirée sans téléphone chaque semaine. « Parfois, c'est agréable d'être hors ligne », dit-il.
 
-@story b2-vittne | Vittnet | 159 | What helps the police find the robber? | Emma's description of his jacket | A camera | His car
-En tisdag eftermiddag stod Emma i kö på banken när en man plötsligt ropade: – Ingen ^rör{moves} sig! Han hade en svart mössa och en röd jacka. = One Tuesday afternoon Emma was standing in the queue at the bank when a man suddenly shouted: "Nobody move!" He had a black hat and a red jacket.
-Det blev helt tyst. Mannen tog pengarna från ^kassan{the till} och sprang ut genom dörren. Hela rånet tog mindre än två minuter. = It went completely silent. The man took the money from the till and ran out of the door. The whole robbery took less than two minutes.
-Emma skakade, men hon försökte komma ihåg allt. När polisen kom beskrev hon mannen noga: hans ^längd{height}, hans röst och den röda jackan med en vit ^logga{logo} på ryggen. = Emma was shaking, but she tried to remember everything. When the police came, she described the man carefully: his height, his voice and the red jacket with a white logo on the back.
-Två dagar senare ringde polisen. De hade gripit en misstänkt, och han hade en röd jacka med en vit ^logga{logo}. Emma fick vittna i ^rätten{court}. = Two days later the police called. They had arrested a suspect, and he had a red jacket with a white logo. Emma had to testify in court.
-Mannen dömdes till fängelse. Efteråt sa åklagaren till Emma: – Utan din ^beskrivning{description} hade vi aldrig hittat honom. Tack för din insats. = The man was sentenced to prison. Afterwards the prosecutor said to Emma: "Without your description we'd never have found him. Thank you for your help."
+@story b2-vittne | Vittnet | 159 | Qu'est-ce qui aide la police à retrouver le voleur ? | La description de sa veste par Emma | Un appareil photo | Sa voiture
+En tisdag eftermiddag stod Emma i kö på banken när en man plötsligt ropade: – Ingen ^rör{bouge, déménage} sig! Han hade en svart mössa och en röd jacka. = Un mardi après-midi, Emma faisait la queue à la banque quand un homme a soudain crié : « Personne ne bouge ! » Il portait un chapeau noir et une veste rouge.
+Det blev helt tyst. Mannen tog pengarna från ^kassan{la caisse} och sprang ut genom dörren. Hela rånet tog mindre än två minuter. = Il y a eu un silence total. L'homme a pris l'argent de la caisse et s'est enfui par la porte. Tout le braquage a duré moins de deux minutes.
+Emma skakade, men hon försökte komma ihåg allt. När polisen kom beskrev hon mannen noga: hans ^längd{hauteur, taille}, hans röst och den röda jackan med en vit ^logga{logo} på ryggen. = Emma tremblait, mais elle a essayé de se souvenir de tout. Quand la police est arrivée, elle a décrit l'homme avec soin : sa taille, sa voix et la veste rouge avec un logo blanc dans le dos.
+Två dagar senare ringde polisen. De hade gripit en misstänkt, och han hade en röd jacka med en vit ^logga{logo}. Emma fick vittna i ^rätten{tribunal}. = Deux jours plus tard, la police a appelé. Ils avaient arrêté un suspect, et il avait une veste rouge avec un logo blanc. Emma a dû témoigner au tribunal.
+Mannen dömdes till fängelse. Efteråt sa åklagaren till Emma: – Utan din ^beskrivning{description} hade vi aldrig hittat honom. Tack för din insats. = L'homme a été condamné à de la prison. Ensuite, le procureur a dit à Emma : « Sans votre description, nous ne l'aurions jamais retrouvé. Merci pour votre aide. »
 
-@story b2-skargard | En helg i skärgården | 153 | Why do they stay an extra night? | The ferry is cancelled because of the storm | They miss the ferry | They love the island
-Lars och hans sambo tog färjan ut i skärgården en fredag i augusti. De hade hyrt en liten ^stuga{cottage} på en ö utan bilar och utan butiker. = Lars and his partner took the ferry out into the archipelago one Friday in August. They had rented a small cottage on an island without cars and without shops.
-Ön var fantastisk. De ^badade{swam} i havet, grillade fisk och satt på klipporna och tittade på ^solnedgången{the sunset}. Mobilerna låg i en låda. = The island was fantastic. They swam in the sea, grilled fish and sat on the rocks watching the sunset. The phones were in a drawer.
-På söndagen skulle de åka hem. Men vädret försämrades snabbt. Det blev storm, och vågorna var flera meter höga. = On Sunday they were going to go home. But the weather got worse quickly. A storm came, and the waves were several metres high.
-– Färjan är inställd i dag, sa en granne. Det är för farligt. Lars ringde till jobbet och förklarade situationen. Hans chef var ^förstående{understanding}. = "The ferry is cancelled today," said a neighbour. "It's too dangerous." Lars called work and explained the situation. His boss was understanding.
-De stannade en natt till. Stormen ^ven{howled} runt ^stugan{the cottage}, men inne var det varmt och mysigt. – Det här är den bästa helgen på ^länge{a long time}, sa hans sambo. = They stayed one more night. The storm howled around the cottage, but inside it was warm and cosy. "This is the best weekend in a long time," said his partner.
+@story b2-skargard | En helg i skärgården | 153 | Pourquoi restent-ils une nuit de plus ? | Le ferry est annulé à cause de la tempête | Ils ratent le ferry | Ils adorent l'île
+Lars och hans sambo tog färjan ut i skärgården en fredag i augusti. De hade hyrt en liten ^stuga{petite maison, chalet} på en ö utan bilar och utan butiker. = Un vendredi d'août, Lars et sa compagne ont pris le ferry pour l'archipel. Ils avaient loué une petite maison sur une île sans voitures et sans magasins.
+Ön var fantastisk. De ^badade{a nagé} i havet, grillade fisk och satt på klipporna och tittade på ^solnedgången{le coucher de soleil}. Mobilerna låg i en låda. = L'île était fantastique. Ils se baignaient dans la mer, grillaient du poisson et s'asseyaient sur les rochers pour regarder le coucher de soleil. Les téléphones étaient dans un tiroir.
+På söndagen skulle de åka hem. Men vädret försämrades snabbt. Det blev storm, och vågorna var flera meter höga. = Dimanche, ils devaient rentrer. Mais le temps s'est vite dégradé. Une tempête est arrivée, et les vagues faisaient plusieurs mètres de haut.
+– Färjan är inställd i dag, sa en granne. Det är för farligt. Lars ringde till jobbet och förklarade situationen. Hans chef var ^förstående{compréhension}. = « Le ferry est annulé aujourd'hui, a dit un voisin. C'est trop dangereux. » Lars a appelé son travail et expliqué la situation. Son patron a été compréhensif.
+De stannade en natt till. Stormen ^ven{a hurlé} runt ^stugan{le chalet}, men inne var det varmt och mysigt. – Det här är den bästa helgen på ^länge{longtemps}, sa hans sambo. = Ils sont restés une nuit de plus. La tempête hurlait autour de la maison, mais à l'intérieur il faisait chaud et douillet. « C'est le meilleur week-end depuis longtemps », a dit sa compagne.
 
-@story b2-utbrand | För mycket | 154 | What helps Johan feel better? | Rest, walks and shorter days | A new job | A holiday abroad
-Johan var en ^ambitiös{ambitious} ingenjör. Han jobbade övertid nästan varje kväll och svarade på mejl även på helgerna. Han trodde att han klarade allt. = Johan was an ambitious engineer. He worked overtime almost every evening and answered emails even at weekends. He thought he could handle everything.
-Men en morgon kunde han inte gå upp ur sängen. Han var helt slut, både fysiskt och psykiskt. Läkaren sa att han var utbränd och ^sjukskrev{put on sick leave} honom. = But one morning he couldn't get out of bed. He was completely exhausted, both physically and mentally. The doctor said he was burnt out and put him on sick leave.
-De första veckorna sov han mycket. Han hade svårt att ^koncentrera{concentrate} sig och kände ångest över jobbet. Han började träffa en psykolog. = The first weeks he slept a lot. He found it hard to concentrate and felt anxious about work. He started seeing a psychologist.
-Sakta blev det bättre. Han tog långa promenader i skogen varje dag och lärde sig att säga nej. Återhämtningen tog flera månader. = Slowly it got better. He took long walks in the forest every day and learned to say no. The recovery took several months.
-När han kom tillbaka till jobbet började han på ^halvtid{half-time}. Han prioriterar nu ^annorlunda{differently}. – Hälsan är ^viktigare{more important} än någon deadline, säger han. = When he came back to work he started part-time. He now prioritises differently. "Health is more important than any deadline," he says.
+@story b2-utbrand | För mycket | 154 | Qu'est-ce qui aide Johan à aller mieux ? | Du repos, des promenades et des journées plus courtes | Un nouveau travail | Des vacances à l'étranger
+Johan var en ^ambitiös{ambitieux} ingenjör. Han jobbade övertid nästan varje kväll och svarade på mejl även på helgerna. Han trodde att han klarade allt. = Johan était un ingénieur ambitieux. Il faisait des heures sup presque tous les soirs et répondait aux e-mails même le week-end. Il pensait pouvoir tout gérer.
+Men en morgon kunde han inte gå upp ur sängen. Han var helt slut, både fysiskt och psykiskt. Läkaren sa att han var utbränd och ^sjukskrev{mettre en arrêt maladie} honom. = Mais un matin, il n'a pas pu se lever. Il était complètement épuisé, physiquement et mentalement. Le médecin a dit qu'il faisait un burn-out et l'a mis en arrêt maladie.
+De första veckorna sov han mycket. Han hade svårt att ^koncentrera{se concentrer} sig och kände ångest över jobbet. Han började träffa en psykolog. = Les premières semaines, il a beaucoup dormi. Il avait du mal à se concentrer et le travail l'angoissait. Il a commencé à voir un psychologue.
+Sakta blev det bättre. Han tog långa promenader i skogen varje dag och lärde sig att säga nej. Återhämtningen tog flera månader. = Peu à peu, ça s'est amélioré. Il faisait chaque jour de longues promenades en forêt et a appris à dire non. La guérison a pris plusieurs mois.
+När han kom tillbaka till jobbet började han på ^halvtid{mi-temps}. Han prioriterar nu ^annorlunda{différemment}. – Hälsan är ^viktigare{plus important} än någon deadline, säger han. = Quand il a repris le travail, il a commencé à temps partiel. Maintenant, il a d'autres priorités. « La santé passe avant n'importe quelle échéance », dit-il.
 
-@story b2-vindkraft | Striden om vindkraften | 174 | What do the villagers decide in the end? | Fewer turbines, further from the houses | No turbines at all | The plan as it was
-Kommunen planerade att bygga tio ^vindkraftverk{wind turbines} nära en liten by. Förslaget skapade en ^livlig{lively} debatt bland invånarna. = The municipality planned to build ten wind turbines near a small village. The proposal created a lively debate among the residents.
-En del var positiva. – Vi behöver förnybar energi, sa Karin, som är lärare. Det är vår skyldighet mot framtida generationer. = Some were positive. "We need renewable energy," said Karin, who is a teacher. "It's our duty to future generations."
-Andra var emot. – ^Verken{the turbines} förstör utsikten och skapar ^buller{noise}, hävdade en bonde. Ingen har frågat oss vad vi tycker. = Others were against. "The turbines ruin the view and make noise," claimed a farmer. "No one has asked us what we think."
-Kommunen ordnade ett möte. ^Experter{experts} förklarade fördelarna och nackdelarna, och alla fick uttrycka sin åsikt. ^Diskussionen{the discussion} var ibland upprörd, men alltid ^respektfull{respectful}. = The municipality organised a meeting. Experts explained the advantages and disadvantages, and everyone could express their opinion. The discussion was sometimes heated, but always respectful.
-Till slut hittade man en kompromiss: sex ^verk{turbines} i stället för tio, och ^längre{further} bort från husen. Inte alla var nöjda, men de ^flesta{most} tyckte att lösningen var rimlig. = In the end they found a compromise: six turbines instead of ten, and further away from the houses. Not everyone was satisfied, but most thought the solution was reasonable.
+@story b2-vindkraft | Striden om vindkraften | 174 | Que décident finalement les villageois ? | Moins d'éoliennes, plus loin des maisons | Aucune éolienne | Le projet tel qu'il était
+Kommunen planerade att bygga tio ^vindkraftverk{éoliennes} nära en liten by. Förslaget skapade en ^livlig{animé, vivant} debatt bland invånarna. = La commune prévoyait de construire dix éoliennes près d'un petit village. Le projet a suscité un vif débat parmi les habitants.
+En del var positiva. – Vi behöver förnybar energi, sa Karin, som är lärare. Det är vår skyldighet mot framtida generationer. = Certains étaient pour. « Nous avons besoin d'énergies renouvelables, a dit Karin, qui est professeure. C'est notre devoir envers les générations futures. »
+Andra var emot. – ^Verken{les éoliennes} förstör utsikten och skapar ^buller{bruit}, hävdade en bonde. Ingen har frågat oss vad vi tycker. = D'autres étaient contre. « Les éoliennes gâchent la vue et font du bruit, affirmait un agriculteur. Personne ne nous a demandé notre avis. »
+Kommunen ordnade ett möte. ^Experter{experts} förklarade fördelarna och nackdelarna, och alla fick uttrycka sin åsikt. ^Diskussionen{la discussion} var ibland upprörd, men alltid ^respektfull{respectueux}. = La commune a organisé une réunion. Des experts ont expliqué les avantages et les inconvénients, et chacun a pu donner son avis. La discussion était parfois animée, mais toujours respectueuse.
+Till slut hittade man en kompromiss: sex ^verk{éoliennes} i stället för tio, och ^längre{plus loin} bort från husen. Inte alla var nöjda, men de ^flesta{le plus} tyckte att lösningen var rimlig. = Finalement, ils ont trouvé un compromis : six éoliennes au lieu de dix, et plus loin des maisons. Tout le monde n'était pas satisfait, mais la plupart ont trouvé la solution raisonnable.
 
-@story b2-pappaledig | Pappa hemma | 177 | What surprises Erik most? | How tiring and wonderful it is | How easy it is | How boring it is
-När dottern Alva var ett år blev Erik föräldraledig i sex månader. I Sverige är det vanligt att båda föräldrarna är hemma med barnen. = When their daughter Alva was one, Erik went on parental leave for six months. In Sweden it's common for both parents to stay at home with the children.
-Erik trodde att det skulle bli lugnt. Han hade planerat att läsa böcker och renovera köket. Men verkligheten var en helt annan. = Erik thought it would be calm. He had planned to read books and renovate the kitchen. But reality was completely different.
-Alva vaknade tidigt varje morgon. Hon ville leka, äta, gå ut och leka igen. Erik var trött hela tiden, och köket blev aldrig klart. = Alva woke up early every morning. She wanted to play, eat, go out and play again. Erik was tired all the time, and the kitchen never got finished.
-Men han upptäckte också något viktigt. Han lärde känna sin dotter på ett nytt sätt. Han såg hennes första ^steg{steps} och hörde hennes första ord: "Pappa!" = But he also discovered something important. He got to know his daughter in a new way. He saw her first steps and heard her first word: "Daddy!"
-När han började jobba igen sa han till sina kollegor: – Det var det ^jobbigaste{hardest} jag har gjort. Och det bästa. = When he started working again he said to his colleagues: "It was the hardest thing I've done. And the best."
+@story b2-pappaledig | Pappa hemma | 177 | Qu'est-ce qui surprend le plus Erik ? | Comme c'est fatigant et merveilleux | Comme c'est facile | Comme c'est ennuyeux
+När dottern Alva var ett år blev Erik föräldraledig i sex månader. I Sverige är det vanligt att båda föräldrarna är hemma med barnen. = Quand leur fille Alva a eu un an, Erik a pris six mois de congé parental. En Suède, il est courant que les deux parents restent à la maison avec les enfants.
+Erik trodde att det skulle bli lugnt. Han hade planerat att läsa böcker och renovera köket. Men verkligheten var en helt annan. = Erik pensait que ce serait calme. Il avait prévu de lire des livres et de rénover la cuisine. Mais la réalité a été complètement différente.
+Alva vaknade tidigt varje morgon. Hon ville leka, äta, gå ut och leka igen. Erik var trött hela tiden, och köket blev aldrig klart. = Alva se réveillait tôt tous les matins. Elle voulait jouer, manger, sortir, puis rejouer. Erik était fatigué tout le temps, et la cuisine n'était jamais finie.
+Men han upptäckte också något viktigt. Han lärde känna sin dotter på ett nytt sätt. Han såg hennes första ^steg{marches} och hörde hennes första ord: "Pappa!" = Mais il a aussi découvert quelque chose d'important. Il a appris à connaître sa fille autrement. Il a vu ses premiers pas et entendu son premier mot : « Papa ! »
+När han började jobba igen sa han till sina kollegor: – Det var det ^jobbigaste{le plus dur} jag har gjort. Och det bästa. = Quand il a repris le travail, il a dit à ses collègues : « C'est la chose la plus dure que j'aie faite. Et la meilleure. »

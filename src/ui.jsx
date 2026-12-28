@@ -290,3 +290,17 @@ export function calendarReminder(time = '19:00', appName = 'Lagom', url = locati
   document.body.appendChild(a); a.click();
   setTimeout(() => { URL.revokeObjectURL(href); a.remove(); }, 4000);
 }
+
+// word kinds are stored in English in the content; shown in French
+const KIND_FR = { noun: 'nom', verb: 'verbe', adjective: 'adjectif', adverb: 'adverbe', word: 'mot', pronoun: 'pronom', number: 'nombre', greeting: 'salutation', expression: 'expression', conjunction: 'conjonction', measure: 'classificateur', phrasal: 'verbe à particule', preposition: 'préposition', article: 'article', particle: 'particule', prefix: 'préfixe', interjection: 'interjection', phrase: 'locution' };
+export function kindFr(k) {
+  if (!k) return '';
+  const [first, ...rest] = k.split(' ');
+  let tail = rest.join(' ');
+  if (first === 'phrasal' && tail.startsWith('verb')) tail = tail.slice(4).trim();
+  tail = tail.replace('plural', 'pluriel').replace(/· m$/, '· masculin').replace(/· f$/, '· féminin').replace(/· n$/, '· neutre');
+  return [KIND_FR[first] || first, tail].filter(Boolean).join(' ');
+}
+
+const TAG_FR = { sounds: 'sons', verbs: 'verbes', nouns: 'noms', adjectives: 'adjectifs', pronouns: 'pronoms', questions: 'questions', useful: 'utile', 'word order': 'ordre des mots', 'little words': 'petits mots', sentences: 'phrases', spelling: 'orthographe', cases: 'cas', numbers: 'nombres', time: 'le temps', linking: 'liaisons logiques', speaking: 'à l’oral', style: 'style', vocabulary: 'vocabulaire' };
+export const tagFr = (t) => TAG_FR[t] || t;

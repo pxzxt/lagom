@@ -38,6 +38,8 @@ if (lang === 'ru') {
 const OUT = path.join(here, '..', 'src', lang === 'sv' ? 'content.json' : `content-${lang}.json`);
 // pictures: Swedish words name the drawings; other languages find them through the English meaning
 const PICS = new Set(PICTURE_WORDS);
+// glosses are now in French: the word → drawing links were frozen in pics.json when they were still in English
+const FROZEN_PICS = fs.existsSync(path.join(here, lang, 'pics.json')) ? JSON.parse(fs.readFileSync(path.join(here, lang, 'pics.json'), 'utf8')) : null;
 const picByEn = new Map();
 if (lang !== 'sv') {
   const sv = JSON.parse(fs.readFileSync(path.join(here, '..', 'src', 'content.json'), 'utf8'));
@@ -97,7 +99,7 @@ for (const raw of fs.readFileSync(path.join(dir, 'words.txt'), 'utf8').split('\n
     ex: exs.split(' ; ').map((e) => { const [sv, tr] = e.split(' = '); return { sv: sv.trim(), en: (tr || '').trim() }; }),
   };
   for (const f of w.forms) if (!formOwner.has(f)) formOwner.set(f, w.id);
-  w.pic = lang === 'sv' ? (PICS.has(lemma) ? lemma : undefined) : lang === 'en' ? picByEn.get(lemma.toLowerCase()) : picByEn.get(en.split(/[;,(]/)[0].trim().toLowerCase());
+  w.pic = FROZEN_PICS ? FROZEN_PICS[lemma] : lang === 'sv' ? (PICS.has(lemma) ? lemma : undefined) : lang === 'en' ? picByEn.get(lemma.toLowerCase()) : picByEn.get(en.split(/[;,(]/)[0].trim().toLowerCase());
   units[unit].words.push(w.id);
   words.push(w);
 }

@@ -2,56 +2,56 @@
 # "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
 
 
-@dialogue kafe | В кафе | You're in a café. Order something to drink. | Waitress
-Официантка: Здравствуйте! Что вы хотите? = Hello! What would you like?
-> Кофе, пожалуйста. = A coffee, please. || Я живу в Москве. = I live in Moscow. || Сейчас шесть часов. = It's six o'clock.
-Официантка: С молоком? = With milk?
-> Да, спасибо. = Yes, thank you. || Нет, меня зовут Анна. = No, my name is Anna. || Это мой брат. = This is my brother.
-Официантка: Хотите что-нибудь ^поесть{to eat}? = Would you like something to eat?
-> Нет, спасибо, только кофе. = No thanks, just coffee. || Сегодня я устал. = I'm tired today. || Где поезд? = Where is the train?
-Официантка: ^Двести{two hundred} рублей. = Two hundred roubles.
-> Вот, пожалуйста. = Here you are. || Спокойной ночи! = Good night! || Я не понимаю по-русски. = I don't understand Russian.
-Официантка: Спасибо! Хорошего дня! = Thank you! Have a good day!
+@dialogue kafe | В кафе | Tu es dans un café. Commande quelque chose à boire. | Waitress
+Официантка: Здравствуйте! Что вы хотите? = Bonjour ! Qu'est-ce que vous désirez ?
+> Кофе, пожалуйста. = Un café, s'il vous plaît. || Я живу в Москве. = J'habite à Moscou. || Сейчас шесть часов. = Il est six heures.
+Официантка: С молоком? = Avec du lait ?
+> Да, спасибо. = Oui, merci. || Нет, меня зовут Анна. = Non, je m'appelle Anna. || Это мой брат. = C'est mon frère.
+Официантка: Хотите что-нибудь ^поесть{manger}? = Tu veux quelque chose à manger ?
+> Нет, спасибо, только кофе. = Non merci, juste du café. || Сегодня я устал. = Je suis fatigué aujourd'hui. || Где поезд? = Où est le train ?
+Официантка: ^Двести{deux cents} рублей. = Deux cents roubles.
+> Вот, пожалуйста. = Tiens. || Спокойной ночи! = Bonne nuit ! || Я не понимаю по-русски. = Je ne comprends pas le russe.
+Официантка: Спасибо! Хорошего дня! = Merci ! Bonne journée !
 
-@dialogue ny-van | Новый друг | At a party, someone starts talking to you. | Ivan
-Иван: Привет! Меня зовут Иван. А тебя? = Hi! I'm Ivan. And you?
-> Привет! Меня зовут ^Антон{a name}. = Hi! My name is Anton. || Сегодня холодно. = It's cold today. || Я хочу кофе. = I want a coffee.
-Иван: Очень приятно! Откуда ты? = Nice to meet you! Where are you from?
-> Я из ^Франции{France}. = I'm from France. || Мне двадцать лет. = I'm twenty. || Сейчас восемь часов. = It's eight o'clock.
-Иван: Что ты делаешь в Москве? = What are you doing in Moscow?
-> Я работаю здесь и учу русский язык. = I work here and I'm learning Russian. || У меня две кошки. = I have two cats. || Обед вкусный. = Lunch is tasty.
-Иван: Ты хорошо говоришь по-русски! = You speak Russian well!
-> Спасибо, но я ещё учусь. = Thanks, but I'm still learning. || Нет, я не голоден. = No, I'm not hungry. || Автобус опаздывает. = The bus is late.
-Иван: ^Увидимся{shall we see each other} на следующей неделе? = Shall we meet next week?
-> Да, конечно! = Yes, of course! || Идёт дождь. = It's raining. || Меня зовут Иван. = My name is Ivan.
+@dialogue ny-van | Новый друг | À une fête, quelqu'un commence à te parler. | Ivan
+Иван: Привет! Меня зовут Иван. А тебя? = Salut ! Moi, c'est Ivan. Et toi ?
+> Привет! Меня зовут ^Антон{un nom}. = Salut ! Je m'appelle Anton. || Сегодня холодно. = Il fait froid aujourd'hui. || Я хочу кофе. = Je veux un café.
+Иван: Очень приятно! Откуда ты? = Enchanté ! Tu viens d'où ?
+> Я из ^Франции{France}. = Je viens de France. || Мне двадцать лет. = J'ai vingt ans. || Сейчас восемь часов. = Il est huit heures.
+Иван: Что ты делаешь в Москве? = Qu'est-ce que tu fais à Moscou ?
+> Я работаю здесь и учу русский язык. = Je travaille ici et j'apprends le russe. || У меня две кошки. = J'ai deux chats. || Обед вкусный. = Le déjeuner est savoureux.
+Иван: Ты хорошо говоришь по-русски! = Tu parles bien russe !
+> Спасибо, но я ещё учусь. = Merci, mais j'apprends encore. || Нет, я не голоден. = Non, je n'ai pas faim. || Автобус опаздывает. = Le bus est en retard.
+Иван: ^Увидимся{on se voit ?} на следующей неделе? = On se voit la semaine prochaine ?
+> Да, конечно! = Oui, bien sûr ! || Идёт дождь. = Il pleut. || Меня зовут Иван. = Je m'appelle Ivan.
 
-@dialogue vagen | Где вокзал? | You're lost in town. Ask someone the way to the station. | A woman
-Женщина: Здравствуйте! Вам помочь? = Hello! Can I help you?
-> Да, ^скажите{tell (me)}, пожалуйста, где вокзал? = Yes, tell me please, where is the station? || Я голоден. = I'm hungry. || У меня есть собака. = I have a dog.
-Женщина: Идите прямо, потом налево. = Go straight on, then left.
-> Это далеко? = Is it far? || Я люблю кофе. = I love coffee. || Это моя мама. = This is my mum.
-Женщина: Нет, пять минут ^пешком{on foot}. = No, five minutes on foot.
-> Большое спасибо! = Thank you very much! || Доброе утро! = Good morning! || Я не устал. = I'm not tired.
-Женщина: Пожалуйста. Всего хорошего! = You're welcome. All the best!
+@dialogue vagen | Где вокзал? | Tu es perdu en ville. Demande à quelqu'un le chemin de la gare. | A woman
+Женщина: Здравствуйте! Вам помочь? = Bonjour ! Je peux vous aider ?
+> Да, ^скажите{dis-moi}, пожалуйста, где вокзал? = Oui, dites-moi, s'il vous plaît, où est la gare ? || Я голоден. = J'ai faim. || У меня есть собака. = J'ai un chien.
+Женщина: Идите прямо, потом налево. = Va tout droit, puis à gauche.
+> Это далеко? = C'est loin ? || Я люблю кофе. = J'adore le café. || Это моя мама. = C'est ma maman.
+Женщина: Нет, пять минут ^пешком{à pied}. = Non, cinq minutes à pied.
+> Большое спасибо! = Merci beaucoup ! || Доброе утро! = Bonjour ! || Я не устал. = Je ne suis pas fatigué.
+Женщина: Пожалуйста. Всего хорошего! = De rien. Bonne continuation !
 
-@dialogue affaren | В магазине | You're shopping for a jacket. | Shop assistant
-Продавщица: Здравствуйте! Вам помочь? = Hello! Can I help you?
-> Да, я ищу куртку. = Yes, I'm looking for a jacket. || Я живу здесь. = I live here. || Сегодня воскресенье. = Today is Sunday.
-Продавщица: Какого цвета? = What colour?
-> Синюю, пожалуйста. = A blue one, please. || В три часа. = At three o'clock. || Мне тридцать лет. = I'm thirty.
-Продавщица: Вот синяя куртка. Хотите примерить? = Here's a blue jacket. Would you like to try it on?
-> Да. Сколько она стоит? = Yes. How much does it cost? || Нет, у меня нет машины. = No, I don't have a car. || Я ем рыбу. = I eat fish.
-Продавщица: Пять тысяч рублей. = Five thousand roubles.
-> Дорого, но я её возьму. = It's expensive, but I'll take it. || Его зовут Иван. = His name is Ivan. || Сегодня жарко. = It's hot today.
-Продавщица: Отлично! Платите картой? = Great! Are you paying by card?
+@dialogue affaren | В магазине | Tu achètes une veste. | Shop assistant
+Продавщица: Здравствуйте! Вам помочь? = Bonjour ! Je peux vous aider ?
+> Да, я ищу куртку. = Oui, je cherche une veste. || Я живу здесь. = J'habite ici. || Сегодня воскресенье. = Aujourd'hui, c'est dimanche.
+Продавщица: Какого цвета? = Quelle couleur ?
+> Синюю, пожалуйста. = Un bleu, s'il vous plaît. || В три часа. = À trois heures. || Мне тридцать лет. = J'ai trente ans.
+Продавщица: Вот синяя куртка. Хотите примерить? = Voici une veste bleue. Vous voulez l'essayer ?
+> Да. Сколько она стоит? = Oui. Combien ça coûte ? || Нет, у меня нет машины. = Non, je n'ai pas de voiture. || Я ем рыбу. = Je mange du poisson.
+Продавщица: Пять тысяч рублей. = Cinq mille roubles.
+> Дорого, но я её возьму. = C'est cher, mais je le prends. || Его зовут Иван. = Il s'appelle Ivan. || Сегодня жарко. = Il fait chaud aujourd'hui.
+Продавщица: Отлично! Платите картой? = Parfait ! Vous payez par carte ?
 
-@dialogue telefon | Встретимся? | Your friend Masha calls you about the weekend. | Masha
-Маша: Привет! Что ты делаешь в субботу? = Hi! What are you doing on Saturday?
-> Ничего ^особенного{special}. А что? = Nothing special. Why? || Меня зовут Маша. = My name is Masha. || Это кошка. = It's a cat.
-Маша: Хочешь пойти в кино? = Do you want to go to the cinema?
-> Да, с ^удовольствием{pleasure}! Во сколько? = Yes, with pleasure! What time? || Нет, я из России. = No, I'm from Russia. || Я пью чай. = I drink tea.
-Маша: В семь. Можно ^поужинать{have dinner} до кино. = At seven. We could have dinner before the film.
-> Хорошая идея. Где ^встретимся{shall we meet}? = Good idea. Where shall we meet? || У меня болит голова. = I have a headache. || Автобус красный. = The bus is red.
-Маша: У метро, в шесть. = By the metro, at six.
-> Отлично. До субботы! = Great. See you Saturday! || Я не понимаю. = I don't understand. || Дождя нет. = There's no rain.
-Маша: Пока! До субботы! = Bye! See you Saturday!
+@dialogue telefon | Встретимся? | Ton amie Macha t'appelle à propos du week-end. | Masha
+Маша: Привет! Что ты делаешь в субботу? = Salut ! Tu fais quoi samedi ?
+> Ничего ^особенного{spécial}. А что? = Rien de spécial. Pourquoi ? || Меня зовут Маша. = Je m'appelle Macha. || Это кошка. = C'est un chat.
+Маша: Хочешь пойти в кино? = Tu veux aller au cinéma ?
+> Да, с ^удовольствием{plaisir}! Во сколько? = Oui, avec plaisir ! À quelle heure ? || Нет, я из России. = Non, je viens de Russie. || Я пью чай. = Je bois du thé.
+Маша: В семь. Можно ^поужинать{dîner} до кино. = À sept heures. On pourrait dîner avant le film.
+> Хорошая идея. Где ^встретимся{on se retrouve ?}? = Bonne idée. On se retrouve où ? || У меня болит голова. = J'ai mal à la tête. || Автобус красный. = Le bus est rouge.
+Маша: У метро, в шесть. = Près du métro, à six heures.
+> Отлично. До субботы! = Génial. À samedi ! || Я не понимаю. = Je ne comprends pas. || Дождя нет. = Il ne pleut pas.
+Маша: Пока! До субботы! = Salut ! À samedi !

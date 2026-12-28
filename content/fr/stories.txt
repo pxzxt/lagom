@@ -1,205 +1,205 @@
 # Format: @story id | title | after unit | question | right answer | wrong | wrong
 # Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
 
-@story familj | La famille d'Anna | 8 | Where is Paul? | At school | At work | At the shop
-C'est Anna. Elle habite à Paris. = This is Anna. She lives in Paris.
-Anna a un fils et une fille. Le fils, c'est Paul, et la fille, c'est Léa. = Anna has a son and a daughter. The son is Paul, and the daughter is Léa.
-Paul est à l'école. Léa est au travail. Et Anna ? Anna est au magasin. = Paul is at school. Léa is at work. And Anna? Anna is at the shop.
-– Tu es où ? – Je suis au magasin. Je vais à la maison maintenant ! = "Where are you?" "I'm at the shop. I'm going home now!"
-À la maison, Anna et Léa boivent du thé, et Paul mange une pomme. = At home, Anna and Léa drink tea, and Paul eats an apple.
-C'est sa famille. Anna aime ses enfants. = It's her family. Anna loves her children.
+@story familj | La famille d'Anna | 8 | Où est Paul ? | À l'école | Au travail | Au magasin
+C'est Anna. Elle habite à Paris. = Voici Anna. Elle habite à Paris.
+Anna a un fils et une fille. Le fils, c'est Paul, et la fille, c'est Léa. = Anna a un fils et une fille. Le fils, c'est Paul, et la fille, c'est Léa.
+Paul est à l'école. Léa est au travail. Et Anna ? Anna est au magasin. = Paul est à l'école. Léa est au travail. Et Anna ? Anna est au magasin.
+– Tu es où ? – Je suis au magasin. Je vais à la maison maintenant ! = « Tu es où ? » « Je suis au magasin. Je rentre maintenant ! »
+À la maison, Anna et Léa boivent du thé, et Paul mange une pomme. = À la maison, Anna et Léa boivent du thé, et Paul mange une pomme.
+C'est sa famille. Anna aime ses enfants. = C'est sa famille. Anna aime ses enfants.
 
-@story maja | Le matin | 15 | What does Paul drink? | Tea | Coffee with milk | Water
-C'est le matin. Anna est dans la cuisine. Elle boit un café avec du lait. = It's morning. Anna is in the kitchen. She's drinking a coffee with milk.
-Paul vient. – Salut ! dit Paul. = Paul comes in. "Hi!" says Paul.
-– Salut ! Tu veux un café ? – Non, merci. Je bois du thé. = "Hi! Do you want a coffee?" "No, thanks. I'm having tea."
-– Tu ne vas pas au travail ? – Non, aujourd'hui je suis à la maison. J'ai du travail ici. = "Aren't you going to work?" "No, today I'm at home. I have work to do here."
-Anna part au travail. – Au revoir ! À ce soir ! = Anna leaves for work. "Goodbye! See you tonight!"
+@story maja | Le matin | 15 | Que boit Paul ? | Thé | Café au lait | Eau
+C'est le matin. Anna est dans la cuisine. Elle boit un café avec du lait. = C'est le matin. Anna est dans la cuisine. Elle boit un café au lait.
+Paul vient. – Salut ! dit Paul. = Paul entre. « Salut ! » dit Paul.
+– Salut ! Tu veux un café ? – Non, merci. Je bois du thé. = « Salut ! Tu veux un café ? » « Non merci. Je prends un thé. »
+– Tu ne vas pas au travail ? – Non, aujourd'hui je suis à la maison. J'ai du travail ici. = « Tu ne vas pas au travail ? » « Non, aujourd'hui je suis à la maison. J'ai du travail à faire ici. »
+Anna part au travail. – Au revoir ! À ce soir ! = Anna part au travail. « Au revoir ! À ce soir ! »
 
-@story tag | À Paris | 17 | How does Thomas travel? | By train | By car | By bike
-Thomas habite à Lyon. Sa sœur Julie habite à Paris. = Thomas lives in Lyon. His sister Julie lives in Paris.
-Aujourd'hui, Thomas va à Paris. Il prend le train. = Today Thomas is going to Paris. He's taking the train.
-Il a son billet et son téléphone. Dans le train, il dort. = He has his ticket and his phone. On the train, he sleeps.
-Il est à Paris à dix heures. Julie attend à la gare. = He's in Paris at ten. Julie is waiting at the station.
-– Salut, Thomas ! Ça va ? – Ça va, merci ! Mais je veux manger ! = "Hi, Thomas! How are you?" "Fine, thanks! But I want to eat!"
-– On va à la maison. Il y a de la soupe et du pain. = "Let's go home. There's soup and bread."
+@story tag | À Paris | 17 | Comment Thomas voyage-t-il ? | En train | En voiture | À vélo
+Thomas habite à Lyon. Sa sœur Julie habite à Paris. = Thomas habite à Lyon. Sa sœur Julie habite à Paris.
+Aujourd'hui, Thomas va à Paris. Il prend le train. = Aujourd'hui, Thomas va à Paris. Il prend le train.
+Il a son billet et son téléphone. Dans le train, il dort. = Il a son billet et son téléphone. Dans le train, il dort.
+Il est à Paris à dix heures. Julie attend à la gare. = Il est à Paris à dix heures. Julie l'attend à la gare.
+– Salut, Thomas ! Ça va ? – Ça va, merci ! Mais je veux manger ! = « Salut, Thomas ! Ça va ? » « Bien, merci ! Mais je veux manger ! »
+– On va à la maison. Il y a de la soupe et du pain. = « Rentrons. Il y a de la soupe et du pain. »
 
-@story vader | Au parc | 22 | What does Léa do in the park? | She reads a book | She sleeps | She eats an apple
-Aujourd'hui, il fait beau. Il fait chaud et il y a du soleil. = Today the weather is nice. It's warm and sunny.
-Léa et son chien vont au parc. = Léa and her dog go to the park.
-Au parc, il y a beaucoup de gens et beaucoup d'enfants. = In the park there are lots of people and lots of children.
-Léa lit un livre près de la rivière. Le chien regarde les oiseaux. = Léa reads a book by the river. The dog watches the birds.
-Après, il pleut. – On va à la maison ! dit Léa. = Then it rains. "Let's go home!" says Léa.
-À la maison, Léa boit du thé et le chien dort. = At home, Léa drinks tea and the dog sleeps.
+@story vader | Au parc | 22 | Que fait Léa au parc ? | Elle lit un livre | Elle dort | Elle mange une pomme
+Aujourd'hui, il fait beau. Il fait chaud et il y a du soleil. = Aujourd'hui, il fait beau. Il fait chaud et ensoleillé.
+Léa et son chien vont au parc. = Léa et son chien vont au parc.
+Au parc, il y a beaucoup de gens et beaucoup d'enfants. = Dans le parc, il y a beaucoup de monde et beaucoup d'enfants.
+Léa lit un livre près de la rivière. Le chien regarde les oiseaux. = Léa lit un livre au bord de la rivière. Le chien regarde les oiseaux.
+Après, il pleut. – On va à la maison ! dit Léa. = Puis il pleut. « Rentrons ! » dit Léa.
+À la maison, Léa boit du thé et le chien dort. = À la maison, Léa boit du thé et le chien dort.
 
-@story halsa | Paul est malade | 28 | What does the doctor say? | Paul needs rest | Paul must go to hospital | Paul can go to school
-Ce matin, Paul ne va pas bien. Il a mal à la tête et au ventre. = This morning Paul isn't well. He has a headache and a stomach ache.
-Il a aussi de la fièvre. Il reste au lit. = He also has a fever. He stays in bed.
-Anna appelle le médecin. – Bonjour, docteur. Mon fils est malade. = Anna calls the doctor. "Hello, doctor. My son is ill."
-Le médecin vient à la maison. Il regarde la bouche et les yeux de Paul. = The doctor comes to the house. He looks at Paul's mouth and eyes.
-– Ce n'est rien, dit le médecin. C'est un rhume. Il a besoin de repos. = "It's nothing serious," says the doctor. "It's a cold. He needs rest."
-Anna va à la pharmacie pour acheter un médicament. = Anna goes to the pharmacy to buy medicine.
-Le soir, Paul boit une soupe chaude. Il va mieux. = In the evening Paul has a hot soup. He feels better.
+@story halsa | Paul est malade | 28 | Que dit le médecin ? | Paul a besoin de repos | Paul doit aller à l'hôpital | Paul peut aller à l'école
+Ce matin, Paul ne va pas bien. Il a mal à la tête et au ventre. = Ce matin, Paul ne va pas bien. Il a mal à la tête et à l'estomac.
+Il a aussi de la fièvre. Il reste au lit. = Il a aussi de la fièvre. Il reste au lit.
+Anna appelle le médecin. – Bonjour, docteur. Mon fils est malade. = Anna appelle le médecin. « Bonjour, docteur. Mon fils est malade. »
+Le médecin vient à la maison. Il regarde la bouche et les yeux de Paul. = Le médecin vient à la maison. Il regarde la bouche et les yeux de Paul.
+– Ce n'est rien, dit le médecin. C'est un rhume. Il a besoin de repos. = « Ce n'est rien de grave, dit le médecin. C'est un rhume. Il a besoin de repos. »
+Anna va à la pharmacie pour acheter un médicament. = Anna va à la pharmacie acheter des médicaments.
+Le soir, Paul boit une soupe chaude. Il va mieux. = Le soir, Paul prend une soupe chaude. Il se sent mieux.
 
-@story kall | L'hiver | 41 | Why is Marie sad at first? | It's cold and grey | She's ill | She lost her coat
-C'est l'hiver. Il fait très froid et le ciel est gris. = It's winter. It's very cold and the sky is grey.
-Marie regarde par la fenêtre. Elle est un peu triste. = Marie looks out of the window. She's a bit sad.
-Elle met son manteau, son chapeau et ses chaussures. = She puts on her coat, her hat and her shoes.
-Dans la rue, il neige. Tout est blanc. = In the street it's snowing. Everything is white.
-Les enfants jouent dans la neige et rient. = The children play in the snow and laugh.
-Marie est contente. Enfin, elle aime l'hiver. = Marie is happy. After all, she likes winter.
-À la maison, elle boit un chocolat chaud. = At home she drinks a hot chocolate.
+@story kall | L'hiver | 41 | Pourquoi Marie est-elle triste au début ? | Il fait froid et gris | Elle est malade | Elle a perdu son manteau
+C'est l'hiver. Il fait très froid et le ciel est gris. = C'est l'hiver. Il fait très froid et le ciel est gris.
+Marie regarde par la fenêtre. Elle est un peu triste. = Marie regarde par la fenêtre. Elle est un peu triste.
+Elle met son manteau, son chapeau et ses chaussures. = Elle met son manteau, son bonnet et ses chaussures.
+Dans la rue, il neige. Tout est blanc. = Dans la rue, il neige. Tout est blanc.
+Les enfants jouent dans la neige et rient. = Les enfants jouent dans la neige et rient.
+Marie est contente. Enfin, elle aime l'hiver. = Marie est contente. Finalement, elle aime l'hiver.
+À la maison, elle boit un chocolat chaud. = À la maison, elle boit un chocolat chaud.
 
-@story mat | Au marché | 44 | What does Anna forget? | The bread | The cheese | The tomatoes
-Le samedi matin, Anna va au marché. = On Saturday morning Anna goes to the market.
-Il y a beaucoup de gens. Elle achète des fruits et des légumes. = There are lots of people. She buys fruit and vegetables.
-– Un kilo de tomates, s'il vous plaît. – Merci, madame. Ça fait trois euros. = "A kilo of tomatoes, please." "Thank you, madam. That's three euros."
-Elle achète aussi du fromage et une bouteille de vin. = She also buys cheese and a bottle of wine.
-À la maison, elle prépare le déjeuner. Mais où est le pain ? = At home she makes lunch. But where's the bread?
-– Non ! J'ai oublié le pain ! = "Oh no! I forgot the bread!"
-Paul part vite à la boulangerie. = Paul runs off to the bakery.
+@story mat | Au marché | 44 | Qu'est-ce qu'Anna oublie ? | Le pain | Le fromage | Les tomates
+Le samedi matin, Anna va au marché. = Samedi matin, Anna va au marché.
+Il y a beaucoup de gens. Elle achète des fruits et des légumes. = Il y a plein de monde. Elle achète des fruits et des légumes.
+– Un kilo de tomates, s'il vous plaît. – Merci, madame. Ça fait trois euros. = « Un kilo de tomates, s'il vous plaît. » « Merci, madame. Ça fait trois euros. »
+Elle achète aussi du fromage et une bouteille de vin. = Elle achète aussi du fromage et une bouteille de vin.
+À la maison, elle prépare le déjeuner. Mais où est le pain ? = À la maison, elle prépare le déjeuner. Mais où est le pain ?
+– Non ! J'ai oublié le pain ! = « Oh non ! J'ai oublié le pain ! »
+Paul part vite à la boulangerie. = Paul file à la boulangerie.
 
-@story jobb | Au bureau | 48 | What is Anna's new project? | A project with a big client | A trip to Lyon | A new computer
-Anna travaille dans une grande entreprise à Paris. = Anna works for a big company in Paris.
-Le lundi, elle arrive au bureau à huit heures. = On Mondays she gets to the office at eight.
-Elle lit ses messages et boit un café avec ses collègues. = She reads her messages and has a coffee with her colleagues.
-À dix heures, elle a une réunion avec son patron. = At ten she has a meeting with her boss.
-– Nous avons un nouveau projet avec un grand client, dit le patron. C'est pour vous, Anna. = "We have a new project with a big client," says the boss. "It's for you, Anna."
-Anna est contente, mais un peu nerveuse. C'est un projet difficile. = Anna is happy, but a bit nervous. It's a difficult project.
-Le soir, elle rentre tard. Elle raconte tout à Thomas. = In the evening she comes home late. She tells Thomas everything.
+@story jobb | Au bureau | 48 | Quel est le nouveau projet d'Anna ? | Un projet avec un gros client | Un voyage à Lyon | Un nouvel ordinateur
+Anna travaille dans une grande entreprise à Paris. = Anna travaille pour une grande entreprise à Paris.
+Le lundi, elle arrive au bureau à huit heures. = Le lundi, elle arrive au bureau à huit heures.
+Elle lit ses messages et boit un café avec ses collègues. = Elle lit ses messages et prend un café avec ses collègues.
+À dix heures, elle a une réunion avec son patron. = À dix heures, elle a une réunion avec son patron.
+– Nous avons un nouveau projet avec un grand client, dit le patron. C'est pour vous, Anna. = « Nous avons un nouveau projet avec un gros client, dit le patron. C'est pour toi, Anna. »
+Anna est contente, mais un peu nerveuse. C'est un projet difficile. = Anna est contente, mais un peu nerveuse. C'est un projet difficile.
+Le soir, elle rentre tard. Elle raconte tout à Thomas. = Le soir, elle rentre tard. Elle raconte tout à Thomas.
 
-@story midsommar | Les vacances | 49 | Where does the family go? | To the seaside | To the mountains | To Paris
-C'est l'été. La famille part en vacances. = It's summer. The family is going on holiday.
-Les valises sont prêtes. Ils prennent la voiture. = The suitcases are ready. They take the car.
-Le voyage est long, mais les enfants dorment. = The journey is long, but the children sleep.
-Ils arrivent à la mer le soir. L'hôtel est près de la plage. = They arrive at the seaside in the evening. The hotel is near the beach.
-Le matin, ils nagent dans la mer et mangent des glaces. = In the morning they swim in the sea and eat ice creams.
-Le soir, ils regardent les étoiles sur la plage. = In the evening they look at the stars on the beach.
-– C'est les ^meilleures{best} vacances ! dit Léa. = "It's the best holiday!" says Léa.
+@story midsommar | Les vacances | 49 | Où va la famille ? | Au bord de la mer | À la montagne | À Paris
+C'est l'été. La famille part en vacances. = C'est l'été. La famille part en vacances.
+Les valises sont prêtes. Ils prennent la voiture. = Les valises sont prêtes. Ils prennent la voiture.
+Le voyage est long, mais les enfants dorment. = Le trajet est long, mais les enfants dorment.
+Ils arrivent à la mer le soir. L'hôtel est près de la plage. = Ils arrivent au bord de la mer le soir. L'hôtel est près de la plage.
+Le matin, ils nagent dans la mer et mangent des glaces. = Le matin, ils se baignent dans la mer et mangent des glaces.
+Le soir, ils regardent les étoiles sur la plage. = Le soir, ils regardent les étoiles sur la plage.
+– C'est les ^meilleures{le meilleur} vacances ! dit Léa. = « Ce sont les meilleures vacances ! » dit Léa.
 
-@story skogen | En forêt | 49 | Which animal do they see? | A rabbit | A bear | A horse
-Dimanche, Thomas et sa fille vont en forêt. = On Sunday Thomas and his daughter go to the forest.
-Il fait beau et il y a un peu de vent. = The weather is nice and it's a bit windy.
-Ils marchent entre les arbres. = They walk among the trees.
-– Regarde, ^papa{Dad} ! Un lapin ! = "Look, Dad! A rabbit!"
-Le lapin les regarde, puis il part vite. = The rabbit looks at them, then runs off quickly.
-Ils mangent un sandwich près d'un petit lac. = They eat a sandwich by a small lake.
-Le soir, ils sont fatigués mais contents. = In the evening they're tired but happy.
+@story skogen | En forêt | 49 | Quel animal voient-ils ? | Un lapin | Un ours | Un cheval
+Dimanche, Thomas et sa fille vont en forêt. = Dimanche, Thomas et sa fille vont en forêt.
+Il fait beau et il y a un peu de vent. = Il fait beau et il y a un peu de vent.
+Ils marchent entre les arbres. = Ils marchent entre les arbres.
+– Regarde, ^papa{Papa} ! Un lapin ! = « Regarde, papa ! Un lapin ! »
+Le lapin les regarde, puis il part vite. = Le lapin les regarde, puis file à toute vitesse.
+Ils mangent un sandwich près d'un petit lac. = Ils mangent un sandwich au bord d'un petit lac.
+Le soir, ils sont fatigués mais contents. = Le soir, ils sont fatigués mais heureux.
 
-@story svenska | L'examen | 56 | How was the exam? | Easy | Very hard | Léa didn't go
-Léa est étudiante à l'université. Elle apprend l'anglais. = Léa is a student at the university. She's learning English.
-Demain, elle a un examen. Elle est nerveuse. = Tomorrow she has an exam. She's nervous.
-Le soir, elle lit ses livres et écrit des mots. = In the evening she reads her books and writes words in her notebook.
-Elle se couche tôt, mais elle dort mal. = She goes to bed early, but she sleeps badly.
-Le matin, le professeur donne les questions. Léa lit, pense, puis elle écrit. = In the morning the teacher hands out the questions. Léa reads, thinks, then writes.
-Le soir, elle appelle sa mère. – Alors ? – C'était facile ! J'ai réussi ! = In the evening she calls her mother. "So?" "It was easy! I passed!"
+@story svenska | L'examen | 56 | Comment était l'examen ? | Facile | Très difficile | Léa n'y est pas allée
+Léa est étudiante à l'université. Elle apprend l'anglais. = Léa est étudiante à l'université. Elle apprend l'anglais.
+Demain, elle a un examen. Elle est nerveuse. = Demain, elle a un examen. Elle est nerveuse.
+Le soir, elle lit ses livres et écrit des mots. = Le soir, elle lit ses livres et écrit des mots dans son cahier.
+Elle se couche tôt, mais elle dort mal. = Elle se couche tôt, mais elle dort mal.
+Le matin, le professeur donne les questions. Léa lit, pense, puis elle écrit. = Le matin, le professeur distribue les questions. Léa lit, réfléchit, puis écrit.
+Le soir, elle appelle sa mère. – Alors ? – C'était facile ! J'ai réussi ! = Le soir, elle appelle sa mère. « Alors ? » « C'était facile ! J'ai réussi ! »
 
-@story buss | En retard ! | 62 | How does Paul get to work? | By taxi | By bus | On foot
-Ce matin, Paul se réveille à huit heures. Il est en retard ! = This morning Paul wakes up at eight. He's late!
-Il s'habille vite et part sans petit-déjeuner. = He gets dressed quickly and leaves without breakfast.
-À la station, le bus part devant lui. = At the stop, the bus leaves right in front of him.
-Il court au métro, mais le métro ne marche pas. = He runs to the metro, but the metro isn't working.
-– Qu'est-ce que je fais ? Il prend un taxi. = "What do I do?" He takes a taxi.
-Le taxi va vite, et Paul arrive au bureau à neuf heures. = The taxi goes fast, and Paul gets to the office at nine.
-– J'ai de la chance ! dit Paul à ses collègues. = "I'm lucky!" Paul tells his colleagues.
+@story buss | En retard ! | 62 | Comment Paul va-t-il au travail ? | En taxi | En bus | À pied
+Ce matin, Paul se réveille à huit heures. Il est en retard ! = Ce matin, Paul se réveille à huit heures. Il est en retard !
+Il s'habille vite et part sans petit-déjeuner. = Il s'habille vite et part sans petit-déjeuner.
+À la station, le bus part devant lui. = À l'arrêt, le bus part juste sous son nez.
+Il court au métro, mais le métro ne marche pas. = Il court au métro, mais le métro ne marche pas.
+– Qu'est-ce que je fais ? Il prend un taxi. = « Qu'est-ce que je fais ? » Il prend un taxi.
+Le taxi va vite, et Paul arrive au bureau à neuf heures. = Le taxi roule vite, et Paul arrive au bureau à neuf heures.
+– J'ai de la chance ! dit Paul à ses collègues. = « J'ai de la chance ! » dit Paul à ses collègues.
 
-@story overraskning | La surprise | 62 | What do the friends give Anna? | A present and a cake | A trip | A new phone
-C'est l'anniversaire d'Anna. Ses amis préparent une surprise. = It's Anna's birthday. Her friends are preparing a surprise.
-Thomas fait un gâteau au chocolat. Léa achète un cadeau. = Thomas makes a chocolate cake. Léa buys a present.
-Le soir, les invités arrivent et se cachent dans le salon. = In the evening the guests arrive and hide in the living room.
-Anna ouvre la porte. – Surprise ! Bon anniversaire ! = Anna opens the door. "Surprise! Happy birthday!"
-Anna est très surprise. Elle rit et embrasse tout le monde. = Anna is very surprised. She laughs and hugs everyone.
-Elle ouvre son cadeau : c'est un beau livre. = She opens her present: it's a beautiful book.
-– Merci ! C'est la plus belle fête ! = "Thank you! It's the best party!"
+@story overraskning | La surprise | 62 | Que donnent les amis à Anna ? | Un cadeau et un gâteau | Un voyage | Un nouveau téléphone
+C'est l'anniversaire d'Anna. Ses amis préparent une surprise. = C'est l'anniversaire d'Anna. Ses amis lui préparent une surprise.
+Thomas fait un gâteau au chocolat. Léa achète un cadeau. = Thomas fait un gâteau au chocolat. Léa achète un cadeau.
+Le soir, les invités arrivent et se cachent dans le salon. = Le soir, les invités arrivent et se cachent dans le salon.
+Anna ouvre la porte. – Surprise ! Bon anniversaire ! = Anna ouvre la porte. « Surprise ! Joyeux anniversaire ! »
+Anna est très surprise. Elle rit et embrasse tout le monde. = Anna est très surprise. Elle rit et serre tout le monde dans ses bras.
+Elle ouvre son cadeau : c'est un beau livre. = Elle ouvre son cadeau : c'est un beau livre.
+– Merci ! C'est la plus belle fête ! = « Merci ! C'est la meilleure fête ! »
 
-@story middag | Au restaurant | 63 | What does Thomas order? | The chicken with chips | A pizza | A salad
-Ce soir, Anna et Thomas vont au restaurant. Thomas a réservé une table. = Tonight Anna and Thomas are going to a restaurant. Thomas has booked a table.
-Le serveur arrive. – Bonjour ! Le menu, madame. = The waiter comes. "Hello! The menu, madam."
-Anna prend une salade et du poisson. Thomas prend le poulet avec des frites. = Anna has a salad and fish. Thomas has the chicken with chips.
-– Et comme boisson ? – Une bouteille de vin rouge, s'il vous plaît. = "And to drink?" "A bottle of red wine, please."
-Le repas est délicieux. Pour le dessert, ils partagent une glace au chocolat. = The meal is delicious. For dessert they share a chocolate ice cream.
-– L'addition, s'il vous plaît ! = "The bill, please!"
-C'est cher, mais c'est une belle soirée. = It's expensive, but it's a lovely evening.
+@story middag | Au restaurant | 63 | Que commande Thomas ? | Le poulet avec des frites | Une pizza | Une salade
+Ce soir, Anna et Thomas vont au restaurant. Thomas a réservé une table. = Ce soir, Anna et Thomas vont au restaurant. Thomas a réservé une table.
+Le serveur arrive. – Bonjour ! Le menu, madame. = Le serveur arrive. « Bonjour ! La carte, madame. »
+Anna prend une salade et du poisson. Thomas prend le poulet avec des frites. = Anna prend une salade et du poisson. Thomas prend le poulet avec des frites.
+– Et comme boisson ? – Une bouteille de vin rouge, s'il vous plaît. = « Et à boire ? » « Une bouteille de vin rouge, s'il vous plaît. »
+Le repas est délicieux. Pour le dessert, ils partagent une glace au chocolat. = Le repas est délicieux. En dessert, ils partagent une glace au chocolat.
+– L'addition, s'il vous plaît ! = « L'addition, s'il vous plaît ! »
+C'est cher, mais c'est une belle soirée. = C'est cher, mais c'est une belle soirée.
 
-@story nycklar | Où sont mes clés ? | 65 | Where are the keys? | In his coat pocket | On the table | In the car
-Thomas veut partir, mais il ne trouve pas ses clés. = Thomas wants to leave, but he can't find his keys.
-Il cherche sur la table, dans la cuisine et sous le canapé. = He looks on the table, in the kitchen and under the sofa.
-– Anna, tu as vu mes clés ? – Non, je ne sais pas ! = "Anna, have you seen my keys?" "No, I don't know!"
-Il regarde dans son sac et dans la salle de ^bain{bath}. Rien. = He looks in his bag and in the bathroom. Nothing.
-Il est en retard. Il est fâché. = He's late. He's angry.
-Puis il met son manteau… et il sent quelque chose dans la poche. = Then he puts on his coat… and feels something in the pocket.
-Les clés ! Elles sont dans la poche de son manteau. = The keys! They're in his coat pocket.
+@story nycklar | Où sont mes clés ? | 65 | Où sont les clés ? | Dans la poche de son manteau | Sur la table | Dans la voiture
+Thomas veut partir, mais il ne trouve pas ses clés. = Thomas veut partir, mais il ne trouve pas ses clés.
+Il cherche sur la table, dans la cuisine et sous le canapé. = Il regarde sur la table, dans la cuisine et sous le canapé.
+– Anna, tu as vu mes clés ? – Non, je ne sais pas ! = « Anna, tu as vu mes clés ? » « Non, je ne sais pas ! »
+Il regarde dans son sac et dans la salle de ^bain{bain}. Rien. = Il regarde dans son sac et dans la salle de bain. Rien.
+Il est en retard. Il est fâché. = Il est en retard. Il est en colère.
+Puis il met son manteau… et il sent quelque chose dans la poche. = Puis il met son manteau… et sent quelque chose dans la poche.
+Les clés ! Elles sont dans la poche de son manteau. = Les clés ! Elles sont dans la poche de son manteau.
 
-@story flytta | Le déménagement | 75 | Who carries the sofa? | Thomas and Paul | Anna | Léa
-Julie déménage. Son nouvel appartement est grand : trois pièces et une cuisine. = Julie is moving. Her new flat is big: three rooms and a kitchen.
-Ses amis viennent l'aider. Thomas et Paul portent le canapé. = Her friends come to help her. Thomas and Paul carry the sofa.
-Léa apporte les chaises et la lampe. = Léa brings the chairs and the lamp.
-– Où est-ce que je mets la table ? – Dans la cuisine ! = "Where shall I put the table?" "In the kitchen!"
-Paul casse un verre. – Ce n'est pas grave ! dit Julie. = Paul breaks a glass. "It doesn't matter!" says Julie.
-Le soir, ils sont assis par terre et mangent une pizza. = In the evening they sit on the floor and eat a pizza.
-– Merci, les amis ! Vous êtes super ! = "Thanks, friends! You're great!"
+@story flytta | Le déménagement | 75 | Qui porte le canapé ? | Thomas et Paul | Anna | Léa
+Julie déménage. Son nouvel appartement est grand : trois pièces et une cuisine. = Julie déménage. Son nouvel appartement est grand : trois pièces et une cuisine.
+Ses amis viennent l'aider. Thomas et Paul portent le canapé. = Ses amis viennent l'aider. Thomas et Paul portent le canapé.
+Léa apporte les chaises et la lampe. = Léa apporte les chaises et la lampe.
+– Où est-ce que je mets la table ? – Dans la cuisine ! = « Je mets la table où ? » « Dans la cuisine ! »
+Paul casse un verre. – Ce n'est pas grave ! dit Julie. = Paul casse un verre. « Ce n'est pas grave ! » dit Julie.
+Le soir, ils sont assis par terre et mangent une pizza. = Le soir, ils s'assoient par terre et mangent une pizza.
+– Merci, les amis ! Vous êtes super ! = « Merci, les amis ! Vous êtes géniaux ! »
 
-@story parken | Le match | 75 | Who wins the match? | Paul's team | The other team | Nobody
-Le dimanche, Paul joue au football avec ses amis dans le parc. = On Sundays Paul plays football with his friends in the park.
-Aujourd'hui, il y a un match. Les deux ^équipes{teams} sont prêtes. = Today there's a match. The two teams are ready.
-Léa et son chien regardent le match. = Léa and her dog watch the match.
-Au début, l'autre équipe est plus forte. = At the beginning the other team is stronger.
-Puis Paul court vite avec le ballon et ^marque{scores} un but ! = Then Paul runs fast with the ball and scores a goal!
-À la fin, l'équipe de Paul a gagné. = In the end Paul's team won.
-– Bravo ! dit Léa. Le chien est content aussi. = "Well done!" says Léa. The dog is happy too.
+@story parken | Le match | 75 | Qui gagne le match ? | L'équipe de Paul | L'autre équipe | Personne
+Le dimanche, Paul joue au football avec ses amis dans le parc. = Le dimanche, Paul joue au foot avec ses amis au parc.
+Aujourd'hui, il y a un match. Les deux ^équipes{équipes} sont prêtes. = Aujourd'hui, il y a un match. Les deux équipes sont prêtes.
+Léa et son chien regardent le match. = Léa et son chien regardent le match.
+Au début, l'autre équipe est plus forte. = Au début, l'autre équipe est plus forte.
+Puis Paul court vite avec le ballon et ^marque{marque (des points)} un but ! = Puis Paul court vite avec le ballon et marque un but !
+À la fin, l'équipe de Paul a gagné. = À la fin, l'équipe de Paul a gagné.
+– Bravo ! dit Léa. Le chien est content aussi. = « Bravo ! » dit Léa. Le chien est content aussi.
 
-@story intervju | Le nouveau travail | 75 | Does Julie get the job? | Yes | No | She doesn't know yet
-Julie cherche un emploi. Demain, elle a un rendez-vous dans une entreprise. = Julie is looking for a job. Tomorrow she has an appointment at a company.
-Le soir, elle prépare ses ^réponses{answers} et choisit ses vêtements. = In the evening she prepares her answers and chooses her clothes.
-Le matin, elle met une jolie robe. Elle est un peu nerveuse. = In the morning she puts on a pretty dress. She's a bit nervous.
-– Parlez de vous, dit la patronne. = "Talk about yourself," says the boss.
-– J'ai travaillé cinq ans dans un hôtel. J'aime parler aux clients. = "I worked in a hotel for five years. I like talking to customers."
-– Et quel est votre but ? – Apprendre et devenir ^responsable{manager}. = "And what's your aim?" "To learn and become a manager."
-Deux jours après, la patronne appelle : – Vous commencez lundi ! = Two days later the boss calls: "You start on Monday!"
+@story intervju | Le nouveau travail | 75 | Julie obtient-elle le poste ? | Oui | Non | Elle ne le sait pas encore
+Julie cherche un emploi. Demain, elle a un rendez-vous dans une entreprise. = Julie cherche un travail. Demain, elle a rendez-vous dans une entreprise.
+Le soir, elle prépare ses ^réponses{réponses} et choisit ses vêtements. = Le soir, elle prépare ses réponses et choisit ses vêtements.
+Le matin, elle met une jolie robe. Elle est un peu nerveuse. = Le matin, elle met une jolie robe. Elle est un peu nerveuse.
+– Parlez de vous, dit la patronne. = « Parlez-moi de vous », dit le patron.
+– J'ai travaillé cinq ans dans un hôtel. J'aime parler aux clients. = « J'ai travaillé cinq ans dans un hôtel. J'aime parler avec les clients. »
+– Et quel est votre but ? – Apprendre et devenir ^responsable{responsable, manager}. = « Et quel est ton objectif ? » « Apprendre et devenir responsable. »
+Deux jours après, la patronne appelle : – Vous commencez lundi ! = Deux jours plus tard, la patronne appelle : « Vous commencez lundi ! »
 
-@story long-fr1 | Une nouvelle vie à Lyon | 75 | Why does Julie move to Lyon? | For a new job | To study | Her family lives there
-Julie a trente ans. Elle habitait dans un petit village à la campagne. = Julie is thirty. She used to live in a small village in the countryside.
-Au printemps, elle a trouvé un nouveau travail à Lyon, et elle est partie en août. = In spring she found a new job in Lyon, and she left in August.
-Son appartement est petit mais clair, et il est près du centre. = Her flat is small but bright, and it's near the centre.
-Les premières semaines étaient difficiles. Elle ne connaissait personne, et il pleuvait souvent. = The first weeks were hard. She didn't know anyone, and it often rained.
-Le soir, elle restait à la maison. Elle lisait ou elle téléphonait à sa mère. = In the evenings she stayed at home. She read or phoned her mother.
-Mais au bureau, tout le monde était gentil. Une collègue, Marie, l'a invitée à boire un café. = But at the office everyone was kind. A colleague, Marie, invited her for a coffee.
-Après, elles ont commencé à se voir chaque vendredi après le travail. = After that they started seeing each other every Friday after work.
-Marie lui a montré la ville : les cafés, les parcs et un petit restaurant près de la rivière. = Marie showed her the city: the cafés, the parks and a little restaurant by the river.
-Maintenant, Julie a beaucoup d'amis, et elle aime sa nouvelle vie. = Now Julie has lots of friends, and she loves her new life.
-– Ma famille me manque, dit-elle, mais maintenant, ma maison, c'est ici. = "I miss my family," she says, "but now my home is here."
+@story long-fr1 | Une nouvelle vie à Lyon | 75 | Pourquoi Julie part-elle à Lyon ? | Pour un nouveau travail | Pour étudier | Sa famille habite là-bas
+Julie a trente ans. Elle habitait dans un petit village à la campagne. = Julie a trente ans. Avant, elle vivait dans un petit village à la campagne.
+Au printemps, elle a trouvé un nouveau travail à Lyon, et elle est partie en août. = Au printemps, elle a trouvé un nouveau travail à Lyon, et elle est partie en août.
+Son appartement est petit mais clair, et il est près du centre. = Son appartement est petit mais lumineux, et il est près du centre.
+Les premières semaines étaient difficiles. Elle ne connaissait personne, et il pleuvait souvent. = Les premières semaines ont été difficiles. Elle ne connaissait personne, et il pleuvait souvent.
+Le soir, elle restait à la maison. Elle lisait ou elle téléphonait à sa mère. = Le soir, elle restait à la maison. Elle lisait ou téléphonait à sa mère.
+Mais au bureau, tout le monde était gentil. Une collègue, Marie, l'a invitée à boire un café. = Mais au bureau, tout le monde était gentil. Une collègue, Marie, l'a invitée à prendre un café.
+Après, elles ont commencé à se voir chaque vendredi après le travail. = Depuis, ils se voient tous les vendredis après le travail.
+Marie lui a montré la ville : les cafés, les parcs et un petit restaurant près de la rivière. = Marie lui a fait visiter la ville : les cafés, les parcs et un petit restaurant au bord de la rivière.
+Maintenant, Julie a beaucoup d'amis, et elle aime sa nouvelle vie. = Aujourd'hui, Julie a plein d'amis, et elle adore sa nouvelle vie.
+– Ma famille me manque, dit-elle, mais maintenant, ma maison, c'est ici. = « Ma famille me manque, dit-elle, mais maintenant ma maison est ici. »
 
-@story long-fr2 | Un jour d'hiver | 75 | What happens to Thomas's car? | It won't start | It's stolen | It's at the garage
-C'est janvier. Il est sept heures, et dehors il fait encore nuit. = It's January. It's seven o'clock, and outside it's still dark.
-Thomas se réveille et regarde par la fenêtre. Tout est blanc. Il a ^neigé{snowed} toute la nuit. = Thomas wakes up and looks out of the window. Everything is white. It snowed all night.
-Il boit un café, mange du pain et met son manteau. = He drinks a coffee, eats some bread and puts on his coat.
-La voiture est dans la rue, pleine de neige. Thomas veut partir, mais elle ne ^démarre{starts} pas. = The car is in the street, full of snow. Thomas wants to leave, but it won't start.
-– Encore ! dit-il. = "Again!" he says.
-Il téléphone au bureau et dit qu'il va arriver en retard. = He phones the office and says he's going to be late.
-Puis il va à la station de bus. Il fait très froid, moins dix degrés. = Then he walks to the bus stop. It's very cold, minus ten degrees.
-Dans le bus, une vieille femme est assise à côté de lui. Elle sourit et dit : – Quelle belle journée ! = On the bus an old woman is sitting next to him. She smiles and says: "What a lovely day!"
-Thomas regarde par la fenêtre. Le soleil se lève, et la neige ^brille{shines} sur toute la ville. = Thomas looks out of the window. The sun is rising, and the snow shines over the whole city.
-– Oui, dit-il. C'est vrai, c'est beau. = "Yes," he says. "It's true, it's beautiful."
+@story long-fr2 | Un jour d'hiver | 75 | Qu'arrive-t-il à la voiture de Thomas ? | Elle ne démarre pas | Il a été volé | Elle est au garage
+C'est janvier. Il est sept heures, et dehors il fait encore nuit. = C'est janvier. Il est sept heures, et dehors il fait encore nuit.
+Thomas se réveille et regarde par la fenêtre. Tout est blanc. Il a ^neigé{a neigé} toute la nuit. = Thomas se réveille et regarde par la fenêtre. Tout est blanc. Il a neigé toute la nuit.
+Il boit un café, mange du pain et met son manteau. = Il boit un café, mange un peu de pain et met son manteau.
+La voiture est dans la rue, pleine de neige. Thomas veut partir, mais elle ne ^démarre{commence} pas. = La voiture est dans la rue, pleine de neige. Thomas veut partir, mais elle ne démarre pas.
+– Encore ! dit-il. = « Encore ! » dit-il.
+Il téléphone au bureau et dit qu'il va arriver en retard. = Il téléphone au bureau et dit qu'il va être en retard.
+Puis il va à la station de bus. Il fait très froid, moins dix degrés. = Puis il va à pied jusqu'à l'arrêt de bus. Il fait très froid, moins dix degrés.
+Dans le bus, une vieille femme est assise à côté de lui. Elle sourit et dit : – Quelle belle journée ! = Dans le bus, une vieille dame est assise à côté de lui. Elle sourit et dit : « Quelle belle journée ! »
+Thomas regarde par la fenêtre. Le soleil se lève, et la neige ^brille{brille} sur toute la ville. = Thomas regarde par la fenêtre. Le soleil se lève, et la neige brille sur toute la ville.
+– Oui, dit-il. C'est vrai, c'est beau. = « Oui, dit-il. C'est vrai, c'est beau. »
 
-@story long-fr3 | L'été chez les grands-parents | 75 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
-Chaque été, la famille part chez les grands-parents, à la campagne. = Every summer the family goes to the grandparents' house in the countryside.
-La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
-Le matin, les enfants aident leur grand-mère dans le jardin. = In the morning the children help their grandmother in the garden.
-Ensuite, ils vont dans la forêt avec leur grand-père. = Afterwards they go into the forest with their grandfather.
-À midi, toute la famille mange ensemble dehors, sous un grand arbre. = At noon the whole family eats together outside, under a big tree.
-Le soir, les enfants nagent dans le lac, même si l'eau est froide. = In the evening the children swim in the lake, even though the water is cold.
-En été, il fait jour très tard. À dix heures du soir, on voit encore le ciel bleu. = In summer it stays light very late. At ten in the evening you can still see the blue sky.
-Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père. = The children don't want to sleep. They look at the stars with their grandfather.
-– C'est le plus beau moment de l'année ! dit Léa. = "It's the best time of the year!" says Léa.
+@story long-fr3 | L'été chez les grands-parents | 75 | Que font les enfants le soir ? | Se baigner dans le lac | Regarder la télé | Faire leurs devoirs
+Chaque été, la famille part chez les grands-parents, à la campagne. = Chaque été, la famille va chez les grands-parents, à la campagne.
+La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais. = La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais.
+Le matin, les enfants aident leur grand-mère dans le jardin. = Le matin, les enfants aident leur grand-mère au jardin.
+Ensuite, ils vont dans la forêt avec leur grand-père. = Ensuite, ils vont en forêt avec leur grand-père.
+À midi, toute la famille mange ensemble dehors, sous un grand arbre. = À midi, toute la famille mange ensemble dehors, sous un grand arbre.
+Le soir, les enfants nagent dans le lac, même si l'eau est froide. = Le soir, les enfants se baignent dans le lac, même si l'eau est froide.
+En été, il fait jour très tard. À dix heures du soir, on voit encore le ciel bleu. = En été, il fait jour très tard. À dix heures du soir, on voit encore le ciel bleu.
+Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père. = Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père.
+– C'est le plus beau moment de l'année ! dit Léa. = « C'est le meilleur moment de l'année ! » dit Léa.
 
-@story long-fr4 | Un appel important | 75 | Why does Paul call his boss? | To ask for a day off | To say he is ill | To ask for more money
-Paul travaille dans le même bureau depuis cinq ans. = Paul has worked in the same office for five years.
-Il aime son travail, mais il est souvent fatigué. = He likes his job, but he's often tired.
-Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
-Mercredi, il téléphone à sa patronne. = On Wednesday he phones his boss.
-– Bonjour, c'est Paul. Vous avez une minute ? = "Hello, it's Paul. Do you have a minute?"
-– Oui, bien sûr. Qu'est-ce qui se passe ? = "Yes, of course. What's going on?"
-– Est-ce que je peux prendre mon vendredi ? C'est l'anniversaire de ma fille. = "Can I take Friday off? It's my daughter's birthday."
-La patronne ne dit rien pendant un moment. Paul est nerveux. = The boss says nothing for a moment. Paul is nervous.
-– D'accord, dit-elle enfin. La famille, c'est important. Bon anniversaire à elle ! = "All right," she says at last. "Family is important. Happy birthday to her!"
-Paul est très content. Vendredi, il fait un gâteau avec sa fille. = Paul is very happy. On Friday he makes a cake with his daughter.
+@story long-fr4 | Un appel important | 75 | Pourquoi Paul appelle-t-il son patron ? | Pour demander un jour de congé | Pour dire qu'il est malade | Pour demander plus d'argent
+Paul travaille dans le même bureau depuis cinq ans. = Paul travaille dans le même bureau depuis cinq ans.
+Il aime son travail, mais il est souvent fatigué. = Il aime son travail, mais il est souvent fatigué.
+Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle. = Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle.
+Mercredi, il téléphone à sa patronne. = Mercredi, il téléphone à son patron.
+– Bonjour, c'est Paul. Vous avez une minute ? = « Bonjour, c'est Paul. Vous avez une minute ? »
+– Oui, bien sûr. Qu'est-ce qui se passe ? = « Oui, bien sûr. Qu'est-ce qui se passe ? »
+– Est-ce que je peux prendre mon vendredi ? C'est l'anniversaire de ma fille. = « Je peux poser vendredi ? C'est l'anniversaire de ma fille. »
+La patronne ne dit rien pendant un moment. Paul est nerveux. = La patronne ne dit rien pendant un moment. Paul est nerveux.
+– D'accord, dit-elle enfin. La famille, c'est important. Bon anniversaire à elle ! = « D'accord, dit-elle enfin. La famille, c'est important. Joyeux anniversaire à elle ! »
+Paul est très content. Vendredi, il fait un gâteau avec sa fille. = Paul est très content. Vendredi, il fait un gâteau avec sa fille.

@@ -1,201 +1,201 @@
 # Format: @story id | title | after unit | question | right answer | wrong | wrong
 # Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
 
-@story familj | La familia de Anna | 11 | Where is Carlos? | At school | At work | At the shop
-Esta es Anna. Vive en Madrid. = This is Anna. She lives in Madrid.
-Anna tiene un hijo y una hija. El hijo es Carlos, y la hija es Lucía. = Anna has a son and a daughter. The son is Carlos, and the daughter is Lucía.
-Carlos está en la escuela. Lucía está en el trabajo. ¿Y Anna? Anna está en la tienda. = Carlos is at school. Lucía is at work. And Anna? Anna is at the shop.
-– ¿Dónde estás? – Estoy en la tienda. ¡Voy a casa ahora! = "Where are you?" "I'm at the shop. I'm going home now!"
+@story familj | La familia de Anna | 11 | Où est Carlos ? | À l'école | Au travail | Au magasin
+Esta es Anna. Vive en Madrid. = Voici Anna. Elle habite à Madrid.
+Anna tiene un hijo y una hija. El hijo es Carlos, y la hija es Lucía. = Anna a un fils et une fille. Le fils, c'est Carlos, et la fille, c'est Lucía.
+Carlos está en la escuela. Lucía está en el trabajo. ¿Y Anna? Anna está en la tienda. = Carlos est à l'école. Lucía est au travail. Et Anna ? Anna est au magasin.
+– ¿Dónde estás? – Estoy en la tienda. ¡Voy a casa ahora! = « Tu es où ? » « Je suis au magasin. Je rentre maintenant ! »
 
-@story maja | Un café con Elena | 19 | What does Elena drink? | A coffee with milk | A glass of wine | Water
-Hoy Anna ve a su amiga Elena. = Today Anna is seeing her friend Elena.
-Van a un ^bar{café}. Anna toma un café negro. Elena toma un café con leche. = They go to a café. Anna has a black coffee. Elena has a coffee with milk.
-– ¿Cómo estás? – Bien, gracias. ¿Y tú? – Bien, pero un poco cansada. = "How are you?" "Fine, thanks. And you?" "Fine, but a bit tired."
-Elena trabaja mucho. Tiene un trabajo nuevo en Barcelona. = Elena works a lot. She has a new job in Barcelona.
-– ¿Te gusta el trabajo? – ¡Sí, mucho! = "Do you like the job?" "Yes, a lot!"
+@story maja | Un café con Elena | 19 | Que boit Elena ? | Un café au lait | Un verre de vin | Eau
+Hoy Anna ve a su amiga Elena. = Aujourd'hui, Anna voit son amie Elena.
+Van a un ^bar{café (lieu)}. Anna toma un café negro. Elena toma un café con leche. = Elles vont au café. Anna prend un café noir. Elena prend un café au lait.
+– ¿Cómo estás? – Bien, gracias. ¿Y tú? – Bien, pero un poco cansada. = « Ça va ? » « Bien, merci. Et toi ? » « Bien, mais un peu fatigué. »
+Elena trabaja mucho. Tiene un trabajo nuevo en Barcelona. = Elena travaille beaucoup. Elle a un nouveau travail à Barcelone.
+– ¿Te gusta el trabajo? – ¡Sí, mucho! = « Ton travail te plaît ? » « Oui, beaucoup ! »
 
-@story tag | El tren a Sevilla | 22 | Why is Carlos late? | The train is late | He missed the bus | He's ill
-Carlos va a Sevilla. Toma el tren a las ocho. = Carlos is going to Seville. He's taking the train at eight.
-Está en la estación, pero el tren no está. = He's at the station, but the train isn't there.
-Espera diez minutos. Luego espera más. = He waits ten minutes. Then he waits longer.
-El tren llega a las ocho y media. = The train arrives at half past eight.
-Carlos llama a su hermana: – ¡Llego tarde! = Carlos calls his sister: "I'll be late!"
+@story tag | El tren a Sevilla | 22 | Pourquoi Carlos est-il en retard ? | Le train est en retard | Il a raté le bus | Il est malade
+Carlos va a Sevilla. Toma el tren a las ocho. = Carlos va à Séville. Il prend le train à huit heures.
+Está en la estación, pero el tren no está. = Il est à la gare, mais le train n'est pas là.
+Espera diez minutos. Luego espera más. = Il attend dix minutes. Puis il attend encore.
+El tren llega a las ocho y media. = Le train arrive à huit heures et demie.
+Carlos llama a su hermana: – ¡Llego tarde! = Carlos appelle sa sœur : « Je vais être en retard ! »
 
-@story vader | En el mar | 20 | What's the weather like at the end? | Sunny | Rainy | Snowy
-Hoy Anna y Pablo van al mar. = Today Anna and Pablo are going to the seaside.
-Por la mañana llueve, y el cielo está gris. = In the morning it rains, and the sky is grey.
-– ¡Qué ^mal{bad} tiempo! dice Anna. = "What awful weather!" says Anna.
-Pero después sale el sol. El mar es azul y hace calor. = But later the sun comes out. The sea is blue and it's hot.
-Comen pescado y beben vino blanco. Están muy felices. = They eat fish and drink white wine. They're very happy.
+@story vader | En el mar | 20 | Quel temps fait-il à la fin ? | Ensoleillé | Pluvieux | Neigeux
+Hoy Anna y Pablo van al mar. = Aujourd'hui, Anna et Pablo vont au bord de la mer.
+Por la mañana llueve, y el cielo está gris. = Le matin, il pleut et le ciel est gris.
+– ¡Qué ^mal{mauvais} tiempo! dice Anna. = « Quel temps horrible ! » dit Anna.
+Pero después sale el sol. El mar es azul y hace calor. = Mais plus tard, le soleil sort. La mer est bleue et il fait chaud.
+Comen pescado y beben vino blanco. Están muy felices. = Ils mangent du poisson et boivent du vin blanc. Ils sont très heureux.
 
-@story halsa | Carlos está enfermo | 72 | What does the doctor say? | Carlos needs rest | Carlos must go to hospital | Carlos can go to school
-Esta mañana Carlos no está bien. Le duele la cabeza y la barriga. = This morning Carlos isn't well. He has a headache and a tummy ache.
-También tiene fiebre. Se queda en la cama. = He also has a fever. He stays in bed.
-Anna llama al médico. – Buenos días, doctor. Mi hijo está enfermo. = Anna calls the doctor. "Good morning, doctor. My son is ill."
-El médico viene a casa. Mira la boca y los ojos de Carlos. = The doctor comes to the house. He looks at Carlos's mouth and eyes.
-– No es nada, dice el médico. Es un resfriado. Necesita descansar. = "It's nothing," says the doctor. "It's a cold. He needs rest."
-Anna va a la farmacia a comprar una medicina. = Anna goes to the pharmacy to buy medicine.
-Por la noche Carlos toma una sopa caliente. Está mejor. = In the evening Carlos has a hot soup. He feels better.
+@story halsa | Carlos está enfermo | 72 | Que dit le médecin ? | Carlos a besoin de repos | Carlos doit aller à l'hôpital | Carlos peut aller à l'école
+Esta mañana Carlos no está bien. Le duele la cabeza y la barriga. = Ce matin, Carlos ne va pas bien. Il a mal à la tête et au ventre.
+También tiene fiebre. Se queda en la cama. = Il a aussi de la fièvre. Il reste au lit.
+Anna llama al médico. – Buenos días, doctor. Mi hijo está enfermo. = Anna appelle le médecin. « Bonjour, docteur. Mon fils est malade. »
+El médico viene a casa. Mira la boca y los ojos de Carlos. = Le médecin vient à la maison. Il regarde la bouche et les yeux de Carlos.
+– No es nada, dice el médico. Es un resfriado. Necesita descansar. = « Ce n'est rien, dit le médecin. C'est un rhume. Il a besoin de repos. »
+Anna va a la farmacia a comprar una medicina. = Anna va à la pharmacie acheter des médicaments.
+Por la noche Carlos toma una sopa caliente. Está mejor. = Le soir, Carlos prend une soupe chaude. Il se sent mieux.
 
-@story jobb | En la oficina | 43 | What is Anna's new project? | A project with a big client | A trip to Barcelona | A new computer
-Anna trabaja en una gran empresa en Madrid. = Anna works for a big company in Madrid.
-Los lunes llega a la oficina a las ocho. = On Mondays she gets to the office at eight.
-Lee sus mensajes y toma un café con sus compañeros. = She reads her messages and has a coffee with her colleagues.
-A las diez tiene una reunión con su jefe. = At ten she has a meeting with her boss.
-– Tenemos un nuevo proyecto con un gran cliente, dice el jefe. Es para usted, Anna. = "We have a new project with a big client," says the boss. "It's for you, Anna."
-Anna está contenta, pero un poco nerviosa. Es un proyecto difícil. = Anna is happy, but a bit nervous. It's a difficult project.
-Por la noche vuelve tarde. Le cuenta todo a Pablo. = In the evening she comes home late. She tells Pablo everything.
+@story jobb | En la oficina | 43 | Quel est le nouveau projet d'Anna ? | Un projet avec un gros client | Un voyage à Barcelone | Un nouvel ordinateur
+Anna trabaja en una gran empresa en Madrid. = Anna travaille pour une grande entreprise à Madrid.
+Los lunes llega a la oficina a las ocho. = Le lundi, elle arrive au bureau à huit heures.
+Lee sus mensajes y toma un café con sus compañeros. = Elle lit ses messages et prend un café avec ses collègues.
+A las diez tiene una reunión con su jefe. = À dix heures, elle a une réunion avec son patron.
+– Tenemos un nuevo proyecto con un gran cliente, dice el jefe. Es para usted, Anna. = « Nous avons un nouveau projet avec un gros client, dit le patron. C'est pour toi, Anna. »
+Anna está contenta, pero un poco nerviosa. Es un proyecto difícil. = Anna est contente, mais un peu nerveuse. C'est un projet difficile.
+Por la noche vuelve tarde. Le cuenta todo a Pablo. = Le soir, elle rentre tard. Elle raconte tout à Pablo.
 
-@story svenska | El examen | 76 | How was the exam? | Easy | Very hard | Lucía didn't go
-Lucía es estudiante en la universidad. Aprende inglés. = Lucía is a student at the university. She's learning English.
-Mañana tiene un examen. Está nerviosa. = Tomorrow she has an exam. She's nervous.
-Por la noche lee sus libros y escribe palabras en su cuaderno. = In the evening she reads her books and writes words in her notebook.
-Se acuesta pronto, pero duerme mal. = She goes to bed early, but she sleeps badly.
-Por la mañana el profesor da las preguntas. Lucía lee, piensa y escribe. = In the morning the teacher hands out the questions. Lucía reads, thinks and writes.
-Por la noche llama a su madre. – ¿Qué tal? – ¡Era fácil! = In the evening she calls her mother. "How did it go?" "It was easy!"
+@story svenska | El examen | 76 | Comment était l'examen ? | Facile | Très difficile | Lucía n'y est pas allée
+Lucía es estudiante en la universidad. Aprende inglés. = Lucía est étudiante à l'université. Elle apprend l'anglais.
+Mañana tiene un examen. Está nerviosa. = Demain, elle a un examen. Elle est nerveuse.
+Por la noche lee sus libros y escribe palabras en su cuaderno. = Le soir, elle lit ses livres et écrit des mots dans son cahier.
+Se acuesta pronto, pero duerme mal. = Elle se couche tôt, mais elle dort mal.
+Por la mañana el profesor da las preguntas. Lucía lee, piensa y escribe. = Le matin, le professeur distribue les questions. Lucía lit, réfléchit et écrit.
+Por la noche llama a su madre. – ¿Qué tal? – ¡Era fácil! = Le soir, elle appelle sa mère. « Comment ça s'est passé ? » « C'était facile ! »
 
-@story mat | En el mercado | 43 | What does Anna forget? | The bread | The cheese | The tomatoes
-El sábado por la mañana Anna va al mercado. = On Saturday morning Anna goes to the market.
-Hay mucha gente. Compra fruta y verdura. = There are lots of people. She buys fruit and vegetables.
-– Un kilo de tomates, por favor. – Aquí tiene, señora. Son tres euros. = "A kilo of tomatoes, please." "Here you are, madam. That's three euros."
-También compra queso y una botella de vino. = She also buys cheese and a bottle of wine.
-En casa prepara la comida. Pero, ¿dónde está el pan? = At home she makes lunch. But where's the bread?
-– ¡No! ¡He olvidado el pan! = "Oh no! I forgot the bread!"
-Carlos corre a la tienda. = Carlos runs to the shop.
+@story mat | En el mercado | 43 | Qu'est-ce qu'Anna oublie ? | Le pain | Le fromage | Les tomates
+El sábado por la mañana Anna va al mercado. = Samedi matin, Anna va au marché.
+Hay mucha gente. Compra fruta y verdura. = Il y a plein de monde. Elle achète des fruits et des légumes.
+– Un kilo de tomates, por favor. – Aquí tiene, señora. Son tres euros. = « Un kilo de tomates, s'il vous plaît. » « Voilà, madame. Ça fait trois euros. »
+También compra queso y una botella de vino. = Elle achète aussi du fromage et une bouteille de vin.
+En casa prepara la comida. Pero, ¿dónde está el pan? = À la maison, elle prépare le déjeuner. Mais où est le pain ?
+– ¡No! ¡He olvidado el pan! = « Oh non ! J'ai oublié le pain ! »
+Carlos corre a la tienda. = Carlos court au magasin.
 
-@story kall | El invierno | 74 | Why is Elena sad at first? | It's cold and grey | She's ill | She lost her coat
-Es invierno. Hace mucho frío y el cielo está gris. = It's winter. It's very cold and the sky is grey.
-Elena mira por la ventana. Está un poco triste. = Elena looks out of the window. She's a bit sad.
-Se pone el abrigo, el sombrero y los zapatos. = She puts on her coat, her hat and her shoes.
-Fuera empieza a nevar. Todo está blanco. = Outside it starts to snow. Everything is white.
-Los niños juegan en la nieve y ríen. = The children play in the snow and laugh.
-Elena sonríe. Al final, le gusta el invierno. = Elena smiles. In the end, she likes winter.
-En casa toma un chocolate caliente. = At home she drinks a hot chocolate.
+@story kall | El invierno | 74 | Pourquoi Elena est-elle triste au début ? | Il fait froid et gris | Elle est malade | Elle a perdu son manteau
+Es invierno. Hace mucho frío y el cielo está gris. = C'est l'hiver. Il fait très froid et le ciel est gris.
+Elena mira por la ventana. Está un poco triste. = Elena regarde par la fenêtre. Elle est un peu triste.
+Se pone el abrigo, el sombrero y los zapatos. = Elle met son manteau, son bonnet et ses chaussures.
+Fuera empieza a nevar. Todo está blanco. = Dehors, il commence à neiger. Tout est blanc.
+Los niños juegan en la nieve y ríen. = Les enfants jouent dans la neige et rient.
+Elena sonríe. Al final, le gusta el invierno. = Elena sourit. Finalement, elle aime l'hiver.
+En casa toma un chocolate caliente. = À la maison, elle boit un chocolat chaud.
 
-@story midsommar | Las vacaciones | 38 | Where does the family go? | To the seaside | To the mountains | To Madrid
-Es verano. La familia se va de vacaciones. = It's summer. The family is going on holiday.
-Las maletas están listas. Toman el coche. = The suitcases are ready. They take the car.
-El viaje es largo, pero los niños duermen. = The journey is long, but the children sleep.
-Llegan al mar por la noche. El hotel está cerca de la playa. = They arrive at the seaside in the evening. The hotel is near the beach.
-Por la mañana nadan en el mar y comen helados. = In the morning they swim in the sea and eat ice creams.
-Por la noche miran las estrellas en la playa. = In the evening they look at the stars on the beach.
-– ¡Son las mejores vacaciones! dice Lucía. = "It's the best holiday!" says Lucía.
+@story midsommar | Las vacaciones | 38 | Où va la famille ? | Au bord de la mer | À la montagne | À Madrid
+Es verano. La familia se va de vacaciones. = C'est l'été. La famille part en vacances.
+Las maletas están listas. Toman el coche. = Les valises sont prêtes. Ils prennent la voiture.
+El viaje es largo, pero los niños duermen. = Le trajet est long, mais les enfants dorment.
+Llegan al mar por la noche. El hotel está cerca de la playa. = Ils arrivent au bord de la mer le soir. L'hôtel est près de la plage.
+Por la mañana nadan en el mar y comen helados. = Le matin, ils se baignent dans la mer et mangent des glaces.
+Por la noche miran las estrellas en la playa. = Le soir, ils regardent les étoiles sur la plage.
+– ¡Son las mejores vacaciones! dice Lucía. = « Ce sont les meilleures vacances ! » dit Lucía.
 
-@story skogen | En el bosque | 76 | Which animal do they see? | A rabbit | A bear | A horse
-El domingo Pablo y su hija van al bosque. = On Sunday Pablo and his daughter go to the forest.
-Hace sol y hay un poco de viento. = It's sunny and a bit windy.
-Caminan entre los árboles. = They walk among the trees.
-– ¡Mira, papá! ¡Un conejo! = "Look, Dad! A rabbit!"
-El conejo los mira y luego corre. = The rabbit looks at them and then runs off.
-Comen un bocadillo cerca de un lago pequeño. = They eat a sandwich by a small lake.
-Por la noche están cansados pero contentos. = In the evening they're tired but happy.
+@story skogen | En el bosque | 76 | Quel animal voient-ils ? | Un lapin | Un ours | Un cheval
+El domingo Pablo y su hija van al bosque. = Dimanche, Pablo et sa fille vont en forêt.
+Hace sol y hay un poco de viento. = Il fait beau et il y a un peu de vent.
+Caminan entre los árboles. = Ils marchent entre les arbres.
+– ¡Mira, papá! ¡Un conejo! = « Regarde, papa ! Un lapin ! »
+El conejo los mira y luego corre. = Le lapin les regarde, puis s'enfuit.
+Comen un bocadillo cerca de un lago pequeño. = Ils mangent un sandwich au bord d'un petit lac.
+Por la noche están cansados pero contentos. = Le soir, ils sont fatigués mais heureux.
 
-@story middag | En el restaurante | 54 | What does Pablo order? | The chicken | A pizza | A salad
-Esta noche Anna y Pablo van a un restaurante. Pablo ha reservado una mesa. = Tonight Anna and Pablo are going to a restaurant. Pablo has booked a table.
-Llega el camarero. – ¡Buenas noches! Aquí tienen la carta. = The waiter comes. "Good evening! Here's the menu."
-Anna pide una ensalada y pescado. Pablo pide el pollo. = Anna orders a salad and fish. Pablo orders the chicken.
-– ¿Y para beber? – Una botella de vino blanco, por favor. = "And to drink?" "A bottle of white wine, please."
-La comida está deliciosa. De postre comparten un helado de chocolate. = The food is delicious. For dessert they share a chocolate ice cream.
-– ¡La cuenta, por favor! = "The bill, please!"
-Es caro, pero es una noche bonita. = It's expensive, but it's a lovely evening.
+@story middag | En el restaurante | 54 | Que commande Pablo ? | Le poulet | Une pizza | Une salade
+Esta noche Anna y Pablo van a un restaurante. Pablo ha reservado una mesa. = Ce soir, Anna et Pablo vont au restaurant. Pablo a réservé une table.
+Llega el camarero. – ¡Buenas noches! Aquí tienen la carta. = Le serveur arrive. « Bonsoir ! Voici la carte. »
+Anna pide una ensalada y pescado. Pablo pide el pollo. = Anna commande une salade et du poisson. Pablo commande le poulet.
+– ¿Y para beber? – Una botella de vino blanco, por favor. = « Et à boire ? » « Une bouteille de vin blanc, s'il vous plaît. »
+La comida está deliciosa. De postre comparten un helado de chocolate. = Le repas est délicieux. En dessert, ils partagent une glace au chocolat.
+– ¡La cuenta, por favor! = « L'addition, s'il vous plaît ! »
+Es caro, pero es una noche bonita. = C'est cher, mais c'est une belle soirée.
 
-@story buss | ¡Llego tarde! | 69 | How does Carlos get to work? | By taxi | By bus | On foot
-Esta mañana Carlos se despierta a las ocho. ¡Llega tarde! = This morning Carlos wakes up at eight. He's late!
-Se viste rápido y sale sin desayuno. = He gets dressed quickly and leaves without breakfast.
-En la parada, el autobús sale delante de él. = At the stop, the bus leaves right in front of him.
-Corre al metro, pero el metro no funciona. = He runs to the underground, but it isn't working.
-– ¿Qué hago? Toma un taxi. = "What do I do?" He takes a taxi.
-El taxi va rápido, y Carlos llega a la oficina a las nueve. = The taxi goes fast, and Carlos gets to the office at nine.
-– ¡Qué suerte! dice a sus compañeros. = "How lucky!" he tells his colleagues.
+@story buss | ¡Llego tarde! | 69 | Comment Carlos va-t-il au travail ? | En taxi | En bus | À pied
+Esta mañana Carlos se despierta a las ocho. ¡Llega tarde! = Ce matin, Carlos se réveille à huit heures. Il est en retard !
+Se viste rápido y sale sin desayuno. = Il s'habille vite et part sans petit-déjeuner.
+En la parada, el autobús sale delante de él. = À l'arrêt, le bus part juste sous son nez.
+Corre al metro, pero el metro no funciona. = Il court au métro, mais il ne fonctionne pas.
+– ¿Qué hago? Toma un taxi. = « Qu'est-ce que je fais ? » Il prend un taxi.
+El taxi va rápido, y Carlos llega a la oficina a las nueve. = Le taxi roule vite, et Carlos arrive au bureau à neuf heures.
+– ¡Qué suerte! dice a sus compañeros. = « Quelle chance ! » dit-il à ses collègues.
 
-@story flytta | La mudanza | 75 | Who carries the sofa? | Pablo and Carlos | Anna | Lucía
-Elena se muda. Su nuevo apartamento es grande: tres habitaciones y una cocina. = Elena is moving. Her new flat is big: three rooms and a kitchen.
-Sus amigos vienen a ayudar. Pablo y Carlos llevan el sofá. = Her friends come to help. Pablo and Carlos carry the sofa.
-Lucía trae las sillas y la lámpara. = Lucía brings the chairs and the lamp.
-– ¿Dónde pongo la mesa? – ¡En la cocina! = "Where shall I put the table?" "In the kitchen!"
-Carlos rompe un vaso. – ¡No es grave! dice Elena. = Carlos breaks a glass. "It doesn't matter!" says Elena.
-Por la noche están sentados en el suelo y comen una pizza. = In the evening they sit on the floor and eat a pizza.
-– ¡Gracias, amigos! ¡Sois geniales! = "Thanks, friends! You're great!"
+@story flytta | La mudanza | 75 | Qui porte le canapé ? | Pablo et Carlos | Anna | Lucía
+Elena se muda. Su nuevo apartamento es grande: tres habitaciones y una cocina. = Elena déménage. Son nouvel appartement est grand : trois pièces et une cuisine.
+Sus amigos vienen a ayudar. Pablo y Carlos llevan el sofá. = Ses amis viennent l'aider. Pablo et Carlos portent le canapé.
+Lucía trae las sillas y la lámpara. = Lucía apporte les chaises et la lampe.
+– ¿Dónde pongo la mesa? – ¡En la cocina! = « Je mets la table où ? » « Dans la cuisine ! »
+Carlos rompe un vaso. – ¡No es grave! dice Elena. = Carlos casse un verre. « Ce n'est pas grave ! » dit Elena.
+Por la noche están sentados en el suelo y comen una pizza. = Le soir, ils s'assoient par terre et mangent une pizza.
+– ¡Gracias, amigos! ¡Sois geniales! = « Merci, les amis ! Vous êtes géniaux ! »
 
-@story parken | El partido | 57 | Who wins the match? | Carlos's team | The other team | Nobody
-Los domingos Carlos juega al fútbol con sus amigos en el parque. = On Sundays Carlos plays football with his friends in the park.
-Hoy hay un partido. Los dos equipos están listos. = Today there's a match. The two teams are ready.
-Lucía y su perro miran el partido. = Lucía and her dog watch the match.
-Al principio el otro equipo es más fuerte. = At the beginning the other team is stronger.
-Luego Carlos corre rápido con la pelota y ^marca{scores} un ^gol{goal}. = Then Carlos runs fast with the ball and scores a goal.
-Al final el equipo de Carlos gana. = In the end Carlos's team wins.
-– ¡Muy bien! dice Lucía. El perro también está contento. = "Well done!" says Lucía. The dog is happy too.
+@story parken | El partido | 57 | Qui gagne le match ? | L'équipe de Carlos | L'autre équipe | Personne
+Los domingos Carlos juega al fútbol con sus amigos en el parque. = Le dimanche, Carlos joue au foot avec ses amis au parc.
+Hoy hay un partido. Los dos equipos están listos. = Aujourd'hui, il y a un match. Les deux équipes sont prêtes.
+Lucía y su perro miran el partido. = Lucía et son chien regardent le match.
+Al principio el otro equipo es más fuerte. = Au début, l'autre équipe est plus forte.
+Luego Carlos corre rápido con la pelota y ^marca{marque (des points)} un ^gol{but, objectif}. = Puis Carlos court vite avec le ballon et marque un but.
+Al final el equipo de Carlos gana. = À la fin, l'équipe de Carlos gagne.
+– ¡Muy bien! dice Lucía. El perro también está contento. = « Bravo ! » dit Lucía. Le chien est content aussi.
 
-@story overraskning | La sorpresa | 74 | What do the friends give Anna? | A present and a cake | A trip | A new phone
-Es el cumpleaños de Anna. Sus amigos preparan una sorpresa. = It's Anna's birthday. Her friends are preparing a surprise.
-Pablo hace un pastel de chocolate. Lucía compra un regalo. = Pablo makes a chocolate cake. Lucía buys a present.
-Por la noche llegan los invitados y se esconden en el salón. = In the evening the guests arrive and hide in the living room.
-Anna abre la puerta. – ¡Sorpresa! ¡Feliz cumpleaños! = Anna opens the door. "Surprise! Happy birthday!"
-Anna ríe y ^abraza{hugs} a todos. = Anna laughs and hugs everyone.
-Abre su regalo: es un libro muy bonito. = She opens her present: it's a very nice book.
-– ¡Gracias! ¡Es la mejor fiesta! = "Thank you! It's the best party!"
+@story overraskning | La sorpresa | 74 | Que donnent les amis à Anna ? | Un cadeau et un gâteau | Un voyage | Un nouveau téléphone
+Es el cumpleaños de Anna. Sus amigos preparan una sorpresa. = C'est l'anniversaire d'Anna. Ses amis lui préparent une surprise.
+Pablo hace un pastel de chocolate. Lucía compra un regalo. = Pablo fait un gâteau au chocolat. Lucía achète un cadeau.
+Por la noche llegan los invitados y se esconden en el salón. = Le soir, les invités arrivent et se cachent dans le salon.
+Anna abre la puerta. – ¡Sorpresa! ¡Feliz cumpleaños! = Anna ouvre la porte. « Surprise ! Joyeux anniversaire ! »
+Anna ríe y ^abraza{bisous, je t'embrasse} a todos. = Anna rit et serre tout le monde dans ses bras.
+Abre su regalo: es un libro muy bonito. = Elle ouvre son cadeau : c'est un très joli livre.
+– ¡Gracias! ¡Es la mejor fiesta! = « Merci ! C'est la meilleure fête ! »
 
-@story nycklar | ¿Dónde están las llaves? | 74 | Where are the keys? | In his coat pocket | On the table | In the car
-Pablo quiere salir, pero no encuentra sus llaves. = Pablo wants to go out, but he can't find his keys.
-Busca en la mesa, en la cocina y debajo del sofá. = He looks on the table, in the kitchen and under the sofa.
-– Anna, ¿has visto mis llaves? – ¡No, no sé! = "Anna, have you seen my keys?" "No, I don't know!"
-Mira en su bolsa y en el baño. Nada. = He looks in his bag and in the bathroom. Nothing.
-Llega tarde. Está enfadado. = He's late. He's angry.
-Luego se pone el abrigo… y siente algo en el bolsillo. = Then he puts on his coat… and feels something in the pocket.
-¡Las llaves! Están en el bolsillo del abrigo. = The keys! They're in his coat pocket.
+@story nycklar | ¿Dónde están las llaves? | 74 | Où sont les clés ? | Dans la poche de son manteau | Sur la table | Dans la voiture
+Pablo quiere salir, pero no encuentra sus llaves. = Pablo veut sortir, mais il ne trouve pas ses clés.
+Busca en la mesa, en la cocina y debajo del sofá. = Il regarde sur la table, dans la cuisine et sous le canapé.
+– Anna, ¿has visto mis llaves? – ¡No, no sé! = « Anna, tu as vu mes clés ? » « Non, je ne sais pas ! »
+Mira en su bolsa y en el baño. Nada. = Il regarde dans son sac et dans la salle de bain. Rien.
+Llega tarde. Está enfadado. = Il est en retard. Il est en colère.
+Luego se pone el abrigo… y siente algo en el bolsillo. = Puis il met son manteau… et sent quelque chose dans la poche.
+¡Las llaves! Están en el bolsillo del abrigo. = Les clés ! Elles sont dans la poche de son manteau.
 
-@story intervju | El nuevo trabajo | 74 | Does Elena get the job? | Yes | No | She doesn't know yet
-Elena busca trabajo. Mañana tiene una cita en una empresa. = Elena is looking for a job. Tomorrow she has an appointment at a company.
-Por la noche prepara sus respuestas y elige su ropa. = In the evening she prepares her answers and chooses her clothes.
-Por la mañana se pone un vestido bonito. Está un poco nerviosa. = In the morning she puts on a pretty dress. She's a bit nervous.
-– ¿Y usted? ¿Quién es? dice la directora. = "And you? Who are you?" says the manager.
-– He trabajado cinco años en un hotel. Me gusta hablar con los clientes. = "I've worked in a hotel for five years. I like talking to customers."
-– ¿Y cuál es su objetivo? – Aprender y crecer. = "And what's your aim?" "To learn and grow."
-Dos días después la directora llama: – ¡Empieza el lunes! = Two days later the manager calls: "You start on Monday!"
+@story intervju | El nuevo trabajo | 74 | Elena obtient-elle le poste ? | Oui | Non | Elle ne le sait pas encore
+Elena busca trabajo. Mañana tiene una cita en una empresa. = Elena cherche un travail. Demain, elle a rendez-vous dans une entreprise.
+Por la noche prepara sus respuestas y elige su ropa. = Le soir, elle prépare ses réponses et choisit ses vêtements.
+Por la mañana se pone un vestido bonito. Está un poco nerviosa. = Le matin, elle met une jolie robe. Elle est un peu nerveuse.
+– ¿Y usted? ¿Quién es? dice la directora. = « Et toi ? Qui es-tu ? » dit la responsable.
+– He trabajado cinco años en un hotel. Me gusta hablar con los clientes. = « Je travaille dans un hôtel depuis cinq ans. J'aime parler avec les clients. »
+– ¿Y cuál es su objetivo? – Aprender y crecer. = « Et quel est ton objectif ? » « Apprendre et progresser. »
+Dos días después la directora llama: – ¡Empieza el lunes! = Deux jours plus tard, la responsable appelle : « Vous commencez lundi ! »
 
-@story long-es1 | Una nueva vida en Barcelona | 76 | Why does Lucía move to Barcelona? | For a new job | To study | Her family lives there
-Lucía tiene treinta años. Vivía en un pueblo pequeño en el campo. = Lucía is thirty. She used to live in a small village in the countryside.
-En primavera encontró un nuevo trabajo en Barcelona, y se fue en agosto. = In spring she found a new job in Barcelona, and she left in August.
-Su apartamento es pequeño pero luminoso, y está cerca del centro. = Her flat is small but bright, and it's near the centre.
-Las primeras semanas eran difíciles. No conocía a nadie, y llovía a menudo. = The first weeks were hard. She didn't know anyone, and it often rained.
-Por la noche se quedaba en casa. Leía o llamaba a su madre. = In the evenings she stayed at home. She read or called her mother.
-Pero en la oficina todos eran amables. Una compañera, Elena, la invitó a tomar un café. = But at the office everyone was kind. A colleague, Elena, invited her for a coffee.
-Después empezaron a ^verse{see each other} cada viernes después del trabajo. = After that they started seeing each other every Friday after work.
-Elena le mostró la ciudad: los bares, los parques y un pequeño restaurante cerca del mar. = Elena showed her the city: the bars, the parks and a little restaurant near the sea.
-Ahora Lucía tiene muchos amigos, y le gusta su nueva vida. = Now Lucía has many friends, and she likes her new life.
-– Echo de menos a mi familia, dice, pero ahora mi casa está aquí. = "I miss my family," she says, "but now my home is here."
+@story long-es1 | Una nueva vida en Barcelona | 76 | Pourquoi Lucía part-elle à Barcelone ? | Pour un nouveau travail | Pour étudier | Sa famille habite là-bas
+Lucía tiene treinta años. Vivía en un pueblo pequeño en el campo. = Lucía a trente ans. Avant, elle vivait dans un petit village à la campagne.
+En primavera encontró un nuevo trabajo en Barcelona, y se fue en agosto. = Au printemps, elle a trouvé un nouveau travail à Barcelone, et elle est partie en août.
+Su apartamento es pequeño pero luminoso, y está cerca del centro. = Son appartement est petit mais lumineux, et il est près du centre.
+Las primeras semanas eran difíciles. No conocía a nadie, y llovía a menudo. = Les premières semaines ont été difficiles. Elle ne connaissait personne, et il pleuvait souvent.
+Por la noche se quedaba en casa. Leía o llamaba a su madre. = Le soir, elle restait à la maison. Elle lisait ou appelait sa mère.
+Pero en la oficina todos eran amables. Una compañera, Elena, la invitó a tomar un café. = Mais au bureau, tout le monde était gentil. Une collègue, Elena, l'a invitée à prendre un café.
+Después empezaron a ^verse{se voir} cada viernes después del trabajo. = Depuis, ils se voient tous les vendredis après le travail.
+Elena le mostró la ciudad: los bares, los parques y un pequeño restaurante cerca del mar. = Elena lui a fait visiter la ville : les bars, les parcs et un petit restaurant près de la mer.
+Ahora Lucía tiene muchos amigos, y le gusta su nueva vida. = Aujourd'hui, Lucía a beaucoup d'amis, et elle aime sa nouvelle vie.
+– Echo de menos a mi familia, dice, pero ahora mi casa está aquí. = « Ma famille me manque, dit-elle, mais maintenant ma maison est ici. »
 
-@story long-es2 | Un día de invierno | 76 | What happens to Pablo's car? | It won't start | It's stolen | It's at the garage
-Es enero. Son las siete, y fuera todavía está oscuro. = It's January. It's seven o'clock, and outside it's still dark.
-Pablo se despierta y mira por la ventana. Todo está blanco. Ha nevado toda la noche. = Pablo wakes up and looks out of the window. Everything is white. It snowed all night.
-Toma un café, come un poco de pan y se pone el abrigo. = He has a coffee, eats some bread and puts on his coat.
-El coche está en la calle, lleno de nieve. Pablo quiere salir, pero el coche no ^arranca{starts}. = The car is in the street, full of snow. Pablo wants to leave, but the car won't start.
-– ¡Otra vez! dice. = "Again!" he says.
-Llama a la oficina y dice que va a llegar tarde. = He calls the office and says he's going to be late.
-Luego va a la parada del autobús. Hace mucho frío. = Then he walks to the bus stop. It's very cold.
-En el autobús una señora mayor está sentada a su lado. Sonríe y dice: – ¡Qué día tan bonito! = On the bus an elderly lady is sitting next to him. She smiles and says: "What a lovely day!"
-Pablo mira por la ventana. Sale el sol, y la nieve ^brilla{shines} en toda la ciudad. = Pablo looks out of the window. The sun is rising, and the snow shines over the whole city.
-– Sí, dice. Es verdad, es bonito. = "Yes," he says. "It's true, it's beautiful."
+@story long-es2 | Un día de invierno | 76 | Qu'arrive-t-il à la voiture de Pablo ? | Elle ne démarre pas | Il a été volé | Elle est au garage
+Es enero. Son las siete, y fuera todavía está oscuro. = C'est janvier. Il est sept heures, et dehors il fait encore nuit.
+Pablo se despierta y mira por la ventana. Todo está blanco. Ha nevado toda la noche. = Pablo se réveille et regarde par la fenêtre. Tout est blanc. Il a neigé toute la nuit.
+Toma un café, come un poco de pan y se pone el abrigo. = Il prend un café, mange un peu de pain et met son manteau.
+El coche está en la calle, lleno de nieve. Pablo quiere salir, pero el coche no ^arranca{commence}. = La voiture est dans la rue, pleine de neige. Pablo veut partir, mais la voiture ne démarre pas.
+– ¡Otra vez! dice. = « Encore ! » dit-il.
+Llama a la oficina y dice que va a llegar tarde. = Il appelle le bureau et dit qu'il va être en retard.
+Luego va a la parada del autobús. Hace mucho frío. = Puis il va à pied jusqu'à l'arrêt de bus. Il fait très froid.
+En el autobús una señora mayor está sentada a su lado. Sonríe y dice: – ¡Qué día tan bonito! = Dans le bus, une dame âgée est assise à côté de lui. Elle sourit et dit : « Quelle belle journée ! »
+Pablo mira por la ventana. Sale el sol, y la nieve ^brilla{brille} en toda la ciudad. = Pablo regarde par la fenêtre. Le soleil se lève, et la neige brille sur toute la ville.
+– Sí, dice. Es verdad, es bonito. = « Oui, dit-il. C'est vrai, c'est beau. »
 
-@story long-es3 | El verano en casa de los abuelos | 76 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
-Cada verano la familia va a casa de los abuelos, en el campo. = Every summer the family goes to the grandparents' house in the countryside.
-La casa está cerca de un lago, lejos de la ciudad. Es tranquilo, y el aire es fresco. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
-Por la mañana los niños ayudan a la abuela en el jardín. = In the morning the children help their grandmother in the garden.
-Luego van al bosque con el abuelo. = Then they go into the forest with their grandfather.
-A mediodía toda la familia come junta fuera, debajo de un árbol grande. = At midday the whole family eats together outside, under a big tree.
-Por la noche los niños nadan en el lago, aunque el agua está fría. = In the evening the children swim in the lake, even though the water is cold.
-En verano se hace de noche muy tarde. A las diez el cielo todavía está azul. = In summer it gets dark very late. At ten in the evening the sky is still blue.
-Los niños no quieren dormir. Miran las estrellas con el abuelo. = The children don't want to sleep. They look at the stars with their grandfather.
-– ¡Es el mejor momento del año! dice Lucía. = "It's the best time of the year!" says Lucía.
+@story long-es3 | El verano en casa de los abuelos | 76 | Que font les enfants le soir ? | Se baigner dans le lac | Regarder la télé | Faire leurs devoirs
+Cada verano la familia va a casa de los abuelos, en el campo. = Chaque été, la famille va chez les grands-parents, à la campagne.
+La casa está cerca de un lago, lejos de la ciudad. Es tranquilo, y el aire es fresco. = La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais.
+Por la mañana los niños ayudan a la abuela en el jardín. = Le matin, les enfants aident leur grand-mère au jardin.
+Luego van al bosque con el abuelo. = Puis ils vont en forêt avec leur grand-père.
+A mediodía toda la familia come junta fuera, debajo de un árbol grande. = À midi, toute la famille mange ensemble dehors, sous un grand arbre.
+Por la noche los niños nadan en el lago, aunque el agua está fría. = Le soir, les enfants se baignent dans le lac, même si l'eau est froide.
+En verano se hace de noche muy tarde. A las diez el cielo todavía está azul. = En été, il fait nuit très tard. À dix heures du soir, le ciel est encore bleu.
+Los niños no quieren dormir. Miran las estrellas con el abuelo. = Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père.
+– ¡Es el mejor momento del año! dice Lucía. = « C'est le meilleur moment de l'année ! » dit Lucía.
 
-@story long-es4 | Una llamada importante | 76 | Why does Carlos call his boss? | To ask for a day off | To say he is ill | To ask for more money
-Carlos trabaja en la misma oficina desde hace cinco años. = Carlos has worked in the same office for five years.
-Le gusta su trabajo, pero a menudo está cansado. = He likes his job, but he's often tired.
-El viernes es el cumpleaños de su hija, y quiere quedarse en casa con ella. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
-El miércoles llama a su jefa. = On Wednesday he calls his boss.
-– Buenos días, soy Carlos. ¿Tiene un minuto? = "Good morning, it's Carlos. Do you have a minute?"
-– Sí, claro. ¿Qué pasa? = "Yes, of course. What's up?"
-– ¿Puedo tomar el viernes libre? Es el cumpleaños de mi hija. = "Can I take Friday off? It's my daughter's birthday."
-La jefa no dice nada durante un momento. Carlos está nervioso. = The boss says nothing for a moment. Carlos is nervous.
-– Vale, dice al final. La familia es importante. ¡Felicidades a ella! = "All right," she says at last. "Family is important. Congratulations to her!"
-Carlos está muy contento. El viernes hace un pastel con su hija. = Carlos is very happy. On Friday he makes a cake with his daughter.
+@story long-es4 | Una llamada importante | 76 | Pourquoi Carlos appelle-t-il son patron ? | Pour demander un jour de congé | Pour dire qu'il est malade | Pour demander plus d'argent
+Carlos trabaja en la misma oficina desde hace cinco años. = Carlos travaille dans le même bureau depuis cinq ans.
+Le gusta su trabajo, pero a menudo está cansado. = Il aime son travail, mais il est souvent fatigué.
+El viernes es el cumpleaños de su hija, y quiere quedarse en casa con ella. = Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle.
+El miércoles llama a su jefa. = Mercredi, il appelle son patron.
+– Buenos días, soy Carlos. ¿Tiene un minuto? = « Bonjour, c'est Carlos. Vous avez une minute ? »
+– Sí, claro. ¿Qué pasa? = « Oui, bien sûr. Qu'est-ce qu'il y a ? »
+– ¿Puedo tomar el viernes libre? Es el cumpleaños de mi hija. = « Je peux poser vendredi ? C'est l'anniversaire de ma fille. »
+La jefa no dice nada durante un momento. Carlos está nervioso. = La patronne ne dit rien pendant un moment. Carlos est nerveux.
+– Vale, dice al final. La familia es importante. ¡Felicidades a ella! = « D'accord, dit-elle enfin. La famille, c'est important. Félicitations à elle ! »
+Carlos está muy contento. El viernes hace un pastel con su hija. = Carlos est très content. Vendredi, il fait un gâteau avec sa fille.

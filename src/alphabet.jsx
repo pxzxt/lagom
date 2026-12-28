@@ -63,7 +63,7 @@ export function Alphabet({ part, onDone, onExit }) {
 
       {phase === 'start' && (
         <div class="stage" style="max-width:860px;margin:0 auto;width:100%;padding-top:5vh">
-          <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Reading Russian · part {part + 1} · about {g.minutes} minutes</p>
+          <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Lire le russe · partie {part + 1} · environ {g.minutes} minutes</p>
           <h1 style="margin:10px 0 0;font-size:clamp(30px,3.6vw,40px);font-weight:700;letter-spacing:-0.02em">{g.title}</h1>
           <p style="margin:10px 0 0;font-size:18px;color:var(--ink-2);max-width:58ch;line-height:1.5">{g.intro}</p>
           <p lang="ru" aria-hidden="true" style="margin:34px 0 0;font-family:var(--serif);font-size:clamp(54px,8vw,84px);font-weight:600;letter-spacing:.08em;line-height:1">{g.letters.map((l) => l[0]).join(' ')}</p>

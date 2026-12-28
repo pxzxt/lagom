@@ -2,56 +2,56 @@
 # "Name: line = English" is the other person. "> right = English || wrong = English || wrong = English" is your turn (the first is right).
 
 
-@dialogue kafe | Al bar | You're in a café. Order something to drink. | Barista
-Barista: Buongiorno! Cosa prende? = Good morning! What will you have?
-> Un caffè, per favore. = A coffee, please. || Abito a Roma. = I live in Rome. || Sono le sei. = It's six o'clock.
-Barista: Con il latte? = With milk?
-> Sì, grazie. = Yes, thank you. || No, mi chiamo Anna. = No, my name is Anna. || È mio fratello. = He's my brother.
-Barista: Vuole anche qualcosa da mangiare? = Would you also like something to eat?
-> No grazie, solo un caffè. = No thanks, just a coffee. || Oggi sono stanco. = I'm tired today. || Dov'è il treno? = Where is the train?
-Barista: Sono due euro. = That's two euros.
-> Ecco. = Here you are. || ^Buonanotte{good night}! = Good night! || Non capisco l'italiano. = I don't understand Italian.
-Barista: Grazie mille! Buona giornata! = Thanks a lot! Have a nice day!
+@dialogue kafe | Al bar | Tu es dans un café. Commande quelque chose à boire. | Barista
+Barista: Buongiorno! Cosa prende? = Bonjour ! Qu'est-ce que vous prenez ?
+> Un caffè, per favore. = Un café, s'il vous plaît. || Abito a Roma. = J'habite à Rome. || Sono le sei. = Il est six heures.
+Barista: Con il latte? = Avec du lait ?
+> Sì, grazie. = Oui, merci. || No, mi chiamo Anna. = Non, je m'appelle Anna. || È mio fratello. = C'est mon frère.
+Barista: Vuole anche qualcosa da mangiare? = Vous voulez aussi quelque chose à manger ?
+> No grazie, solo un caffè. = Non merci, juste un café. || Oggi sono stanco. = Je suis fatigué aujourd'hui. || Dov'è il treno? = Où est le train ?
+Barista: Sono due euro. = Ça fait deux euros.
+> Ecco. = Tiens. || ^Buonanotte{bonne nuit}! = Bonne nuit ! || Non capisco l'italiano. = Je ne comprends pas l'italien.
+Barista: Grazie mille! Buona giornata! = Merci beaucoup ! Bonne journée !
 
-@dialogue ny-van | Un nuovo amico | At a party, someone starts talking to you. | Marco
-Marco: Ciao! Mi chiamo Marco. E tu? = Hi! I'm Marco. And you?
-> Ciao! Mi chiamo ^Anton{a name}. = Hi! My name is Anton. || Oggi fa freddo. = It's cold today. || Vorrei un caffè. = I'd like a coffee.
-Marco: Piacere! Di dove sei? = Nice to meet you! Where are you from?
-> Sono ^svedese{Swedish}. = I'm Swedish. || Ho venti anni. = I'm twenty. || Sono le otto. = It's eight o'clock.
-Marco: Cosa fai in Italia? = What are you doing in Italy?
-> Lavoro qui e studio l'italiano. = I work here and I'm studying Italian. || Ho due gatti. = I have two cats. || Il pranzo è buono. = Lunch is good.
-Marco: Parli bene l'italiano! = You speak Italian well!
-> Grazie, ma sto ancora ^imparando{learning}. = Thanks, but I'm still learning. || No, non ho fame. = No, I'm not hungry. || L'autobus è in ritardo. = The bus is late.
-Marco: Ci vediamo la settimana prossima? = Shall we meet next week?
-> Sì, ^volentieri{gladly}! = Yes, gladly! || Piove. = It's raining. || Mi chiamo Marco. = My name is Marco.
+@dialogue ny-van | Un nuovo amico | À une fête, quelqu'un commence à te parler. | Marco
+Marco: Ciao! Mi chiamo Marco. E tu? = Salut ! Moi, c'est Marco. Et toi ?
+> Ciao! Mi chiamo ^Anton{un nom}. = Salut ! Je m'appelle Anton. || Oggi fa freddo. = Il fait froid aujourd'hui. || Vorrei un caffè. = Je voudrais un café.
+Marco: Piacere! Di dove sei? = Enchanté ! Tu viens d'où ?
+> Sono ^svedese{suédois}. = Je suis suédois. || Ho venti anni. = J'ai vingt ans. || Sono le otto. = Il est huit heures.
+Marco: Cosa fai in Italia? = Qu'est-ce que tu fais en Italie ?
+> Lavoro qui e studio l'italiano. = Je travaille ici et j'étudie l'italien. || Ho due gatti. = J'ai deux chats. || Il pranzo è buono. = Le déjeuner est bon.
+Marco: Parli bene l'italiano! = Tu parles bien italien !
+> Grazie, ma sto ancora ^imparando{apprentissage}. = Merci, mais j'apprends encore. || No, non ho fame. = Non, je n'ai pas faim. || L'autobus è in ritardo. = Le bus est en retard.
+Marco: Ci vediamo la settimana prossima? = On se voit la semaine prochaine ?
+> Sì, ^volentieri{volontiers}! = Oui, volontiers ! || Piove. = Il pleut. || Mi chiamo Marco. = Je m'appelle Marco.
 
-@dialogue vagen | Dov'è la stazione? | You're lost in town. Ask someone the way to the station. | A woman
-Signora: Buongiorno, posso ^aiutarla{help you}? = Good morning, can I help you?
-> Sì, dov'è la stazione, per favore? = Yes, where is the station, please? || Ho fame. = I'm hungry. || Ho un cane. = I have a dog.
-Signora: ^Vada{go} sempre dritto, poi a sinistra. = Go straight on, then left.
-> È lontano? = Is it far? || Mi piace il caffè. = I like coffee. || È mia madre. = That's my mother.
-Signora: No, sono cinque minuti. = No, it's five minutes.
-> Grazie mille! = Thanks a lot! || Buongiorno! = Good morning! || Non sono stanco. = I'm not tired.
-Signora: Prego. Buona giornata! = You're welcome. Have a nice day!
+@dialogue vagen | Dov'è la stazione? | Tu es perdu en ville. Demande à quelqu'un le chemin de la gare. | A woman
+Signora: Buongiorno, posso ^aiutarla{t'aider}? = Bonjour, je peux vous aider ?
+> Sì, dov'è la stazione, per favore? = Oui, où est la gare, s'il vous plaît ? || Ho fame. = J'ai faim. || Ho un cane. = J'ai un chien.
+Signora: ^Vada{aller} sempre dritto, poi a sinistra. = Va tout droit, puis à gauche.
+> È lontano? = C'est loin ? || Mi piace il caffè. = J'aime le café. || È mia madre. = C'est ma mère.
+Signora: No, sono cinque minuti. = Non, c'est à cinq minutes.
+> Grazie mille! = Merci beaucoup ! || Buongiorno! = Bonjour ! || Non sono stanco. = Je ne suis pas fatigué.
+Signora: Prego. Buona giornata! = De rien. Bonne journée !
 
-@dialogue affaren | In negozio | You're shopping for a jacket. | Shop assistant
-Commessa: Buongiorno! Posso ^aiutarla{help you}? = Good morning! Can I help you?
-> Sì, cerco una giacca. = Yes, I'm looking for a jacket. || Abito qui. = I live here. || È domenica. = It's Sunday.
-Commessa: Di che colore? = What colour?
-> Blu, per favore. = Blue, please. || Alle tre. = At three. || Ho trenta anni. = I'm thirty.
-Commessa: Ecco una giacca blu. La vuole provare? = Here's a blue jacket. Would you like to try it on?
-> Sì. Quanto costa? = Yes. How much is it? || No, non ho la macchina. = No, I don't have a car. || Mangio il pesce. = I eat fish.
-Commessa: Costa ^sessanta{sixty} euro. = It costs sixty euros.
-> È un po' cara, ma la prendo. = It's a bit expensive, but I'll take it. || Si chiama Marco. = His name is Marco. || Oggi fa caldo. = It's hot today.
-Commessa: Perfetto! Paga con la carta? = Perfect! Are you paying by card?
+@dialogue affaren | In negozio | Tu achètes une veste. | Shop assistant
+Commessa: Buongiorno! Posso ^aiutarla{t'aider}? = Bonjour ! Je peux vous aider ?
+> Sì, cerco una giacca. = Oui, je cherche une veste. || Abito qui. = J'habite ici. || È domenica. = C'est dimanche.
+Commessa: Di che colore? = Quelle couleur ?
+> Blu, per favore. = Bleu, s'il vous plaît. || Alle tre. = À trois heures. || Ho trenta anni. = J'ai trente ans.
+Commessa: Ecco una giacca blu. La vuole provare? = Voici une veste bleue. Vous voulez l'essayer ?
+> Sì. Quanto costa? = Oui. C'est combien ? || No, non ho la macchina. = Non, je n'ai pas de voiture. || Mangio il pesce. = Je mange du poisson.
+Commessa: Costa ^sessanta{soixante} euro. = Ça coûte soixante euros.
+> È un po' cara, ma la prendo. = C'est un peu cher, mais je le prends. || Si chiama Marco. = Il s'appelle Marco. || Oggi fa caldo. = Il fait chaud aujourd'hui.
+Commessa: Perfetto! Paga con la carta? = Parfait ! Vous payez par carte ?
 
-@dialogue telefon | Ci vediamo? | Your friend Giulia calls you about the weekend. | Giulia
-Giulia: Ciao! Cosa fai sabato? = Hi! What are you doing on Saturday?
-> Niente di speciale. Perché? = Nothing special. Why? || Mi chiamo Giulia. = My name is Giulia. || È un gatto. = It's a cat.
-Giulia: Vuoi andare al cinema con me? = Do you want to go to the cinema with me?
-> Sì, ^volentieri{gladly}! A che ora? = Yes, gladly! What time? || No, sono italiano. = No, I'm Italian. || Bevo il tè. = I drink tea.
-Giulia: Alle sette. Possiamo mangiare prima. = At seven. We can eat first.
-> Buona idea. Dove ci vediamo? = Good idea. Where shall we meet? || Ho mal di testa. = I have a headache. || L'autobus è rosso. = The bus is red.
-Giulia: Davanti alla stazione, alle sei. = In front of the station, at six.
-> Perfetto. A sabato! = Perfect. See you Saturday! || Non capisco. = I don't understand. || Non piove. = It's not raining.
-Giulia: Ciao, a sabato! = Bye, see you Saturday!
+@dialogue telefon | Ci vediamo? | Ton amie Giulia t'appelle à propos du week-end. | Giulia
+Giulia: Ciao! Cosa fai sabato? = Salut ! Tu fais quoi samedi ?
+> Niente di speciale. Perché? = Rien de spécial. Pourquoi ? || Mi chiamo Giulia. = Je m'appelle Giulia. || È un gatto. = C'est un chat.
+Giulia: Vuoi andare al cinema con me? = Tu veux aller au cinéma avec moi ?
+> Sì, ^volentieri{volontiers}! A che ora? = Oui, volontiers ! À quelle heure ? || No, sono italiano. = Non, je suis italien. || Bevo il tè. = Je bois du thé.
+Giulia: Alle sette. Possiamo mangiare prima. = À sept heures. On peut manger d'abord.
+> Buona idea. Dove ci vediamo? = Bonne idée. On se retrouve où ? || Ho mal di testa. = J'ai mal à la tête. || L'autobus è rosso. = Le bus est rouge.
+Giulia: Davanti alla stazione, alle sei. = Devant la gare, à six heures.
+> Perfetto. A sabato! = Parfait. À samedi ! || Non capisco. = Je ne comprends pas. || Non piove. = Il ne pleut pas.
+Giulia: Ciao, a sabato! = Salut, à samedi !

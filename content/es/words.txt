@@ -4,1053 +4,1053 @@
 # Word ids are their position in this file: only ever add words at the end.
 
 @unit ¡Hola!
-hola | hi, hello | greeting | hola | ¡*Hola*, Anna! = Hi, Anna! ; ¡*Hola*, Carlos! = Hi, Carlos!
-yo | I | pronoun | yo | *Yo* ^soy{am} Anna. = I'm Anna.
-ser | be (who or what) | verb | soy, eres, es, somos, sois, son, ser, sido, era, eras, fue, será, eran | Yo *soy* Anna. = I'm Anna. ; *Soy* Carlos. = I'm Carlos.
-tú | you (one person, informal) | pronoun | tú, te, ti | ¿*Tú* eres Carlos? = Are you Carlos? ; Yo soy Anna. *Tú* eres Carlos. = I'm Anna. You're Carlos.
-sí | yes | word | sí | *Sí*, soy Anna. = Yes, I'm Anna.
-no | no; not | word | no | *No*, soy Lucía. = No, I'm Lucía. ; *No* soy Lucía. = I'm not Lucía.
-y | and | word | y, e | Anna *y* Carlos. = Anna and Carlos. ; Yo soy Anna *y* tú eres Carlos. = I'm Anna and you're Carlos.
-él | he; him | pronoun | él | *Él* es Carlos. = He's Carlos.
-ella | she; her | pronoun | ella, ellas | *Ella* es Anna. = She's Anna.
-usted | you (polite) | pronoun | usted, ustedes | ¿*Usted* es Lucía? = Are you Lucía? (polite)
+hola | salut, bonjour | greeting | hola | ¡*Hola*, Anna! = Salut, Anna ! ; ¡*Hola*, Carlos! = Salut, Carlos !
+yo | je | pronoun | yo | *Yo* ^soy{suis} Anna. = Je suis Anna.
+ser | être (qui ou quoi) | verb | soy, eres, es, somos, sois, son, ser, sido, era, eras, fue, será, eran | Yo *soy* Anna. = Je suis Anna. ; *Soy* Carlos. = Je suis Carlos.
+tú | tu (une personne, familier) | pronoun | tú, te, ti | ¿*Tú* eres Carlos? = Tu es Carlos ? ; Yo soy Anna. *Tú* eres Carlos. = Je suis Anna. Tu es Carlos.
+sí | oui | word | sí | *Sí*, soy Anna. = Oui, je suis Anna.
+no | non; ne … pas | word | no | *No*, soy Lucía. = Non, je suis Lucía. ; *No* soy Lucía. = Je ne suis pas Lucía.
+y | et | word | y, e | Anna *y* Carlos. = Anna et Carlos. ; Yo soy Anna *y* tú eres Carlos. = Je suis Anna et tu es Carlos.
+él | il; lui | pronoun | él | *Él* es Carlos. = C'est Carlos.
+ella | elle; la | pronoun | ella, ellas | *Ella* es Anna. = C'est Anna.
+usted | vous (poli) | pronoun | usted, ustedes | ¿*Usted* es Lucía? = Vous êtes Lucía ? (poli)
 
 @unit Aquí y allí
-estar | be (where, how) | verb | estoy, estás, está, estamos, estáis, están, estar, estado, estaba | *Estoy* ^aquí{here}. = I'm here.
-aquí | here | adverb | aquí | Estoy *aquí*. = I'm here. ; ¿Carlos está *aquí*? = Is Carlos here?
-allí | there | adverb | allí, ahí | Anna está *allí*. = Anna is there.
-quién | who | pronoun | quién, quiénes | ¿*Quién* es? = Who is it? ; ¿*Quién* es él? = Who is he?
-nosotros | we; us | pronoun | nosotros, nosotras, nos | *Nosotros* estamos aquí. = We're here.
-vosotros | you (more than one) | pronoun | vosotros, vosotras | ¿*Vosotros* estáis aquí? = Are you all here?
-ellos | they; them | pronoun | ellos | *Ellos* están allí. = They're there.
-dónde | where | adverb | dónde, donde | ¿*Dónde* estás? = Where are you? ; ¿*Dónde* está Carlos? = Where's Carlos?
-pero | but | word | pero | Estoy aquí, *pero* Carlos no está. = I'm here, but Carlos isn't.
-también | also, too | adverb | también | Yo *también*. = Me too. ; Estoy aquí *también*. = I'm here too.
+estar | être (où, comment) | verb | estoy, estás, está, estamos, estáis, están, estar, estado, estaba | *Estoy* ^aquí{ici}. = Je suis là.
+aquí | ici | adverb | aquí | Estoy *aquí*. = Je suis là. ; ¿Carlos está *aquí*? = Carlos est là ?
+allí | là | adverb | allí, ahí | Anna está *allí*. = Anna est là.
+quién | qui | pronoun | quién, quiénes | ¿*Quién* es? = Qui est-ce ? ; ¿*Quién* es él? = Qui est-ce ?
+nosotros | nous | pronoun | nosotros, nosotras, nos | *Nosotros* estamos aquí. = Nous sommes là.
+vosotros | vous (plusieurs) | pronoun | vosotros, vosotras | ¿*Vosotros* estáis aquí? = Vous êtes tous là ?
+ellos | ils; les | pronoun | ellos | *Ellos* están allí. = Ils sont là.
+dónde | où | adverb | dónde, donde | ¿*Dónde* estás? = Tu es où ? ; ¿*Dónde* está Carlos? = Où est Carlos ?
+pero | mais | word | pero | Estoy aquí, *pero* Carlos no está. = Moi, je suis là, mais pas Carlos.
+también | aussi | adverb | también | Yo *también*. = Moi aussi. ; Estoy aquí *también*. = Je suis là aussi.
 
 @unit Un hombre, una mujer
-un | a, an (masculine) | article | un, unos, unas | Es *un* ^hombre{man}. = It's a man.
-una | a, an (feminine) | article | una | Es *una* ^mujer{woman}. = It's a woman.
-el | the (masculine) | article | el, los | *El* ^café{coffee} está aquí. = The coffee is here.
-la | the (feminine) | article | la, las | *La* ^mujer{woman} está allí. = The woman is there.
-hombre | man | noun · un | hombre, hombres | Es un *hombre*. = It's a man. ; ¿Dónde está el *hombre*? = Where's the man?
-mujer | woman; wife | noun · una | mujer, mujeres | Es una *mujer*. = It's a woman. ; La *mujer* está allí. = The woman is there.
-niño | child | noun · un | niño, niña, niños, niñas | Es un *niño*. = It's a child. ; ¿Dónde están los *niños*? = Where are the children?
-casa | house, home | noun · una | casa, casas | Es una *casa*. = It's a house. ; ¿Dónde está la *casa*? = Where's the house?
-en | in, at, on | word | en | Estoy *en* Madrid. = I'm in Madrid. ; Carlos está *en* casa. = Carlos is at home.
-de | of, from | word | de, del | Soy *de* Madrid. = I'm from Madrid. ; La casa *de* Anna. = Anna's house.
+un | un (masculin) | article | un, unos, unas | Es *un* ^hombre{homme}. = C'est un homme.
+una | une (féminin) | article | una | Es *una* ^mujer{femme}. = C'est une femme.
+el | le | article | el, los | *El* ^café{café} está aquí. = Voici le café.
+la | la | article | la, las | *La* ^mujer{femme} está allí. = La femme est là-bas.
+hombre | homme | noun · un | hombre, hombres | Es un *hombre*. = C'est un homme. ; ¿Dónde está el *hombre*? = Où est l'homme ?
+mujer | femme; épouse | noun · una | mujer, mujeres | Es una *mujer*. = C'est une femme. ; La *mujer* está allí. = La femme est là-bas.
+niño | enfant | noun · un | niño, niña, niños, niñas | Es un *niño*. = C'est un enfant. ; ¿Dónde están los *niños*? = Où sont les enfants ?
+casa | maison, foyer | noun · una | casa, casas | Es una *casa*. = C'est une maison. ; ¿Dónde está la *casa*? = Où est la maison ?
+en | dans, à, sur | word | en | Estoy *en* Madrid. = Je suis à Madrid. ; Carlos está *en* casa. = Carlos est à la maison.
+de | de | word | de, del | Soy *de* Madrid. = Je viens de Madrid. ; La casa *de* Anna. = La maison d'Anna.
 
 @unit La familia
-familia | family | noun · una | familia, familias | Es la *familia* de Anna. = It's Anna's family.
-madre | mother | noun · una | madre, mamá | Es la *madre* de Carlos. = She's Carlos's mother. ; ¡Hola, *mamá*! = Hi, Mum!
-padre | father | noun · un | padre, papá, padres | Es el *padre* de Lucía. = He's Lucía's father. ; ¡Hola, *papá*! = Hi, Dad!
-hijo | son | noun · un | hijo, hijos | Carlos es el *hijo* de Anna. = Carlos is Anna's son.
-hija | daughter | noun · una | hija, hijas | Lucía es la *hija* de Anna. = Lucía is Anna's daughter.
-hermano | brother | noun · un | hermano, hermanos | Pablo es el *hermano* de Lucía. = Pablo is Lucía's brother.
-hermana | sister | noun · una | hermana, hermanas | Lucía es la *hermana* de Pablo. = Lucía is Pablo's sister.
-mi | my | pronoun | mi, mis | Es *mi* madre. = She's my mother. ; Son *mis* hermanos. = They're my brothers.
-tu | your | pronoun | tu, tus | ¿Es *tu* hermana? = Is she your sister? ; ¿Dónde está *tu* padre? = Where's your father?
-su | his, her, their, your (polite) | pronoun | su, sus | Es *su* madre. = She's his mother. ; Es *su* hijo. = He's her son.
+familia | famille | noun · una | familia, familias | Es la *familia* de Anna. = C'est la famille d'Anna.
+madre | mère | noun · una | madre, mamá | Es la *madre* de Carlos. = C'est la mère de Carlos. ; ¡Hola, *mamá*! = Salut, maman !
+padre | père | noun · un | padre, papá, padres | Es el *padre* de Lucía. = C'est le père de Lucía. ; ¡Hola, *papá*! = Salut, papa !
+hijo | fils | noun · un | hijo, hijos | Carlos es el *hijo* de Anna. = Carlos est le fils d'Anna.
+hija | fille (enfant) | noun · una | hija, hijas | Lucía es la *hija* de Anna. = Lucía est la fille d'Anna.
+hermano | frère | noun · un | hermano, hermanos | Pablo es el *hermano* de Lucía. = Pablo est le frère de Lucía.
+hermana | sœur | noun · una | hermana, hermanas | Lucía es la *hermana* de Pablo. = Lucía est la sœur de Pablo.
+mi | mon, ma, mes | pronoun | mi, mis | Es *mi* madre. = C'est ma mère. ; Son *mis* hermanos. = Ce sont mes frères.
+tu | ton, ta, votre | pronoun | tu, tus | ¿Es *tu* hermana? = C'est ta sœur ? ; ¿Dónde está *tu* padre? = Où est ton père ?
+su | son, leur, votre (poli) | pronoun | su, sus | Es *su* madre. = C'est sa mère. ; Es *su* hijo. = C'est son fils.
 
 @unit Tener
-tener | have | verb | tengo, tienes, tiene, tenemos, tenéis, tienen, tener, tenido, tenía | *Tengo* un hermano. = I have a brother. ; Anna *tiene* una hija. = Anna has a daughter.
-amigo | friend | noun · un | amigo, amiga, amigos, amigas | Es un *amigo*. = He's a friend. ; Es mi *amiga* Elena. = She's my friend Elena.
-perro | dog | noun · un | perro, perros | Tengo un *perro*. = I have a dog.
-gato | cat | noun · un | gato, gatos | ¿Tienes un *gato*? = Do you have a cat?
-hay | there is, there are | word | hay | *Hay* un perro aquí. = There's a dog here. ; ¿*Hay* niños? = Are there children?
-nombre | name | noun · un | nombre | Mi *nombre* es Anna. = My name is Anna.
-me | me, to me; myself | pronoun | me, mí | *Me* ^llamo{call} Anna. = My name is Anna.
-llamar | call | verb | llamo, llamas, llama, llamamos, llamáis, llaman, llamar, llamado, llamen, llamaba | Me *llamo* Anna. = My name is Anna.
+tener | avoir | verb | tengo, tienes, tiene, tenemos, tenéis, tienen, tener, tenido, tenía | *Tengo* un hermano. = J'ai un frère. ; Anna *tiene* una hija. = Anna a une fille.
+amigo | ami | noun · un | amigo, amiga, amigos, amigas | Es un *amigo*. = C'est un ami. ; Es mi *amiga* Elena. = C'est mon amie Elena.
+perro | chien | noun · un | perro, perros | Tengo un *perro*. = J'ai un chien.
+gato | chat | noun · un | gato, gatos | ¿Tienes un *gato*? = Tu as un chat ?
+hay | il y a | word | hay | *Hay* un perro aquí. = Il y a un chien ici. ; ¿*Hay* niños? = Il y a des enfants ?
+nombre | nom | noun · un | nombre | Mi *nombre* es Anna. = Je m'appelle Anna.
+me | me, à moi; moi-même | pronoun | me, mí | *Me* ^llamo{appeler} Anna. = Je m'appelle Anna.
+llamar | appeler | verb | llamo, llamas, llama, llamamos, llamáis, llaman, llamar, llamado, llamen, llamaba | Me *llamo* Anna. = Je m'appelle Anna.
 
 @unit ¿Qué?
-qué | what | pronoun | qué | ¿*Qué* es? = What is it? ; ¿*Qué* tienes? = What do you have?
-este | this | pronoun | este, esta, estos, estas, esto | *Este* es mi hermano. = This is my brother. ; *Esta* es mi casa. = This is my house.
-ese | that | pronoun | ese, esa, esos, esas, eso | ¿Quién es *esa* mujer? = Who's that woman? ; *Eso* es. = That's it.
-cómo | how | adverb | cómo, como | ¿*Cómo* estás? = How are you? ; ¿*Cómo* te llamas? = What's your name?
-bien | well, fine | adverb | bien | Estoy *bien*. = I'm fine. ; ¡*Bien*! = Good!
-gracias | thank you | greeting | gracias | ¡*Gracias*! = Thank you! ; Estoy bien, *gracias*. = I'm fine, thank you.
-cuándo | when | adverb | cuándo, cuando | ¿*Cuándo*? = When? ; ¿*Cuándo* estás en casa? = When are you at home?
-muy | very | adverb | muy | Estoy *muy* bien. = I'm very well.
+qué | quoi, que | pronoun | qué | ¿*Qué* es? = Qu'est-ce que c'est ? ; ¿*Qué* tienes? = Qu'est-ce que tu as ?
+este | ce, cette | pronoun | este, esta, estos, estas, esto | *Este* es mi hermano. = C'est mon frère. ; *Esta* es mi casa. = C'est ma maison.
+ese | que; ce, cela | pronoun | ese, esa, esos, esas, eso | ¿Quién es *esa* mujer? = Qui est cette femme ? ; *Eso* es. = C'est ça.
+cómo | comment | adverb | cómo, como | ¿*Cómo* estás? = Comment vas-tu ? ; ¿*Cómo* te llamas? = Comment tu t'appelles ?
+bien | bien, très bien | adverb | bien | Estoy *bien*. = Je vais bien. ; ¡*Bien*! = Bien !
+gracias | merci | greeting | gracias | ¡*Gracias*! = Merci ! ; Estoy bien, *gracias*. = Je vais bien, merci.
+cuándo | quand | adverb | cuándo, cuando | ¿*Cuándo*? = Quand ? ; ¿*Cuándo* estás en casa? = Tu es chez toi quand ?
+muy | très | adverb | muy | Estoy *muy* bien. = Je vais très bien.
 
 @unit Hacer e ir
-hacer | do, make | verb | hago, haces, hace, hacemos, hacéis, hacen, hacer, hecho, hacía, haz | ¿Qué *haces*? = What are you doing? ; *Hago* ^café{coffee}. = I'm making coffee.
-ir | go | verb | voy, vas, va, vamos, vais, van, ir, ido, iba, fue, fui, irme | *Voy* ^a{to} casa. = I'm going home. ; ¿Dónde *vas*? = Where are you going?
-a | to, at | word | a, al | Voy *a* Madrid. = I'm going to Madrid. ; Voy *al* ^trabajo{work}. = I'm going to work.
-venir | come | verb | vengo, vienes, viene, venimos, venís, vienen, venir, venido, ven | ¡*Ven* aquí! = Come here! ; Carlos *viene* a casa. = Carlos is coming home.
-por | for, by, through | word | por | Gracias *por* el ^café{coffee}. = Thanks for the coffee. ; ¿*Por* qué? = Why?
-favor | favour (por favor = please) | noun · un | favor | Por *favor*. = Please. ; Un ^café{coffee}, por *favor*. = A coffee, please.
-café | coffee | noun · un | café | Un *café*, por favor. = A coffee, please.
-querer | want; love | verb | quiero, quieres, quiere, queremos, queréis, quieren, querer, querido, quería | *Quiero* un café. = I want a coffee. ; Te *quiero*. = I love you.
-poder | can, be able to | verb | puedo, puedes, puede, podemos, podéis, pueden, poder, podido | ¿*Puedo* venir? = Can I come? ; No *puedo*. = I can't.
-porque | because | word | porque | Voy a casa *porque* tengo un gato. = I'm going home because I have a cat.
-ahora | now | adverb | ahora | Voy a casa *ahora*. = I'm going home now.
-siempre | always | adverb | siempre | Estoy *siempre* aquí. = I'm always here.
-nunca | never | adverb | nunca | *Nunca* voy allí. = I never go there.
-ya | already; now | adverb | ya | *Ya* estoy aquí. = I'm already here. ; ¡*Ya* voy! = I'm coming!
+hacer | faire | verb | hago, haces, hace, hacemos, hacéis, hacen, hacer, hecho, hacía, haz | ¿Qué *haces*? = Qu'est-ce que tu fais ? ; *Hago* ^café{café}. = Je fais du café.
+ir | aller | verb | voy, vas, va, vamos, vais, van, ir, ido, iba, fue, fui, irme | *Voy* ^a{à, vers} casa. = Je rentre à la maison. ; ¿Dónde *vas*? = Tu vas où ?
+a | à | word | a, al | Voy *a* Madrid. = Je vais à Madrid. ; Voy *al* ^trabajo{travailler, travail}. = Je vais au travail.
+venir | venir | verb | vengo, vienes, viene, venimos, venís, vienen, venir, venido, ven | ¡*Ven* aquí! = Viens ici ! ; Carlos *viene* a casa. = Carlos rentre à la maison.
+por | pour, par, à travers | word | por | Gracias *por* el ^café{café}. = Merci pour le café. ; ¿*Por* qué? = Pourquoi ?
+favor | faveur (por favor = s'il te plaît) | noun · un | favor | Por *favor*. = S'il te plaît. ; Un ^café{café}, por *favor*. = Un café, s'il vous plaît.
+café | café | noun · un | café | Un *café*, por favor. = Un café, s'il vous plaît.
+querer | vouloir; aimer | verb | quiero, quieres, quiere, queremos, queréis, quieren, querer, querido, quería | *Quiero* un café. = Je veux un café. ; Te *quiero*. = Je t'aime.
+poder | pouvoir, être capable de | verb | puedo, puedes, puede, podemos, podéis, pueden, poder, podido | ¿*Puedo* venir? = Je peux venir ? ; No *puedo*. = Je ne peux pas.
+porque | parce que | word | porque | Voy a casa *porque* tengo un gato. = Je rentre parce que j'ai un chat.
+ahora | maintenant | adverb | ahora | Voy a casa *ahora*. = Je rentre maintenant.
+siempre | toujours | adverb | siempre | Estoy *siempre* aquí. = Je suis toujours là.
+nunca | jamais | adverb | nunca | *Nunca* voy allí. = Je n'y vais jamais.
+ya | déjà; maintenant | adverb | ya | *Ya* estoy aquí. = Je suis déjà là. ; ¡*Ya* voy! = J'arrive !
 
 @unit Comer y beber
-comer | eat | verb | como, comes, come, comemos, coméis, comen, comer, comido | *Como* en casa. = I eat at home. ; ¿Qué *comes*? = What are you eating?
-beber | drink | verb | bebo, bebes, bebe, bebemos, bebéis, beben, beber, bebido | *Bebo* un café. = I'm having a coffee.
-agua | water | noun · el | agua | Bebo *agua*. = I drink water. ; ¿Dónde está el *agua*? = Where's the water?
-pan | bread | noun · un | pan | Como *pan*. = I'm eating bread.
-leche | milk | noun · una | leche | ¿Quieres *leche*? = Do you want milk?
-vino | wine | noun · un | vino | No bebo *vino*. = I don't drink wine.
-queso | cheese | noun · un | queso | Como pan y *queso*. = I'm eating bread and cheese.
-carne | meat | noun · una | carne | No como *carne*. = I don't eat meat.
-pescado | fish (food) | noun · un | pescado | ¿Quieres el *pescado*? = Do you want the fish?
-manzana | apple | noun · una | manzana, manzanas | Como una *manzana*. = I'm eating an apple.
-hambre | hunger | noun · el | hambre | Tengo *hambre*. = I'm hungry.
-sed | thirst | noun · la | sed | Tengo *sed*. = I'm thirsty.
-bueno | good | adjective | bueno, buena, buenos, buenas, buen | ¡Es *bueno*! = It's good! ; La carne es *buena*. = The meat is good.
-poco | little, a bit | adverb | poco, poca, pocos | Un *poco* de agua, por favor. = A little water, please.
+comer | manger | verb | como, comes, come, comemos, coméis, comen, comer, comido | *Como* en casa. = Je mange à la maison. ; ¿Qué *comes*? = Qu'est-ce que tu manges ?
+beber | boire, boisson | verb | bebo, bebes, bebe, bebemos, bebéis, beben, beber, bebido | *Bebo* un café. = Je prends un café.
+agua | eau | noun · el | agua | Bebo *agua*. = Je bois de l'eau. ; ¿Dónde está el *agua*? = Où est l'eau ?
+pan | pain | noun · un | pan | Como *pan*. = Je mange du pain.
+leche | lait | noun · una | leche | ¿Quieres *leche*? = Tu veux du lait ?
+vino | vin | noun · un | vino | No bebo *vino*. = Je ne bois pas de vin.
+queso | fromage | noun · un | queso | Como pan y *queso*. = Je mange du pain et du fromage.
+carne | viande | noun · una | carne | No como *carne*. = Je ne mange pas de viande.
+pescado | poisson (à manger) | noun · un | pescado | ¿Quieres el *pescado*? = Tu veux le poisson ?
+manzana | pomme | noun · una | manzana, manzanas | Como una *manzana*. = Je mange une pomme.
+hambre | faim | noun · el | hambre | Tengo *hambre*. = J'ai faim.
+sed | soif | noun · la | sed | Tengo *sed*. = J'ai soif.
+bueno | bon | adjective | bueno, buena, buenos, buenas, buen | ¡Es *bueno*! = C'est bon ! ; La carne es *buena*. = La viande est bonne.
+poco | peu, un peu | adverb | poco, poca, pocos | Un *poco* de agua, por favor. = Un peu d'eau, s'il vous plaît.
 
 @unit Los números
-dos | two | number | dos | Tengo *dos* hermanos. = I have two brothers.
-tres | three | number | tres | Tengo *tres* hijos. = I have three children.
-cuatro | four | number | cuatro | Hay *cuatro* gatos. = There are four cats.
-cinco | five | number | cinco | Tengo *cinco* amigos aquí. = I have five friends here.
-seis | six | number | seis | Tengo *seis* manzanas. = I have six apples.
-siete | seven | number | siete | Hay *siete* niños. = There are seven children.
-ocho | eight | number | ocho | Son las *ocho*. = It's eight o'clock.
-nueve | nine | number | nueve | Tengo *nueve* amigas. = I have nine (female) friends.
-diez | ten | number | diez | Hay *diez* manzanas. = There are ten apples.
-cuánto | how much, how many | adverb | cuánto, cuánta, cuántos, cuántas | ¿*Cuántos* hijos tienes? = How many children do you have?
-año | year | noun · un | año, años | Tengo diez *años*. = I'm ten years old. ; ¿Cuántos *años* tienes? = How old are you?
+dos | deux | number | dos | Tengo *dos* hermanos. = J'ai deux frères.
+tres | trois | number | tres | Tengo *tres* hijos. = J'ai trois enfants.
+cuatro | quatre | number | cuatro | Hay *cuatro* gatos. = Il y a quatre chats.
+cinco | cinq | number | cinco | Tengo *cinco* amigos aquí. = J'ai cinq amis ici.
+seis | six | number | seis | Tengo *seis* manzanas. = J'ai six pommes.
+siete | sept | number | siete | Hay *siete* niños. = Il y a sept enfants.
+ocho | huit | number | ocho | Son las *ocho*. = Il est huit heures.
+nueve | neuf (9) | number | nueve | Tengo *nueve* amigas. = J'ai neuf amies.
+diez | dix | number | diez | Hay *diez* manzanas. = Il y a dix pommes.
+cuánto | combien | adverb | cuánto, cuánta, cuántos, cuántas | ¿*Cuántos* hijos tienes? = Combien d'enfants as-tu ?
+año | an, année | noun · un | año, años | Tengo diez *años*. = J'ai dix ans. ; ¿Cuántos *años* tienes? = Quel âge avez-vous ?
 
 @unit Hoy y mañana
-hoy | today | adverb | hoy | *Hoy* estoy en casa. = Today I'm at home.
-mañana | tomorrow; morning | adverb | mañana | ¿Vienes *mañana*? = Are you coming tomorrow? ; Bebo café por la *mañana*. = I drink coffee in the morning.
-ayer | yesterday | adverb | ayer | *Ayer* estaba en Madrid. = Yesterday I was in Madrid.
-día | day | noun · un | día, días | ¡Buenos *días*! = Good morning! ; Hay siete *días*. = There are seven days.
-noche | night | noun · una | noche, noches | ¡Buenas *noches*! = Good night!
-tarde | afternoon; late | noun · una | tarde, tardes | ¡Buenas *tardes*! = Good afternoon! ; Es *tarde*. = It's late.
-semana | week | noun · una | semana, semanas | Hay siete días en una *semana*. = There are seven days in a week.
-hasta | until | word | hasta | ¡*Hasta* mañana! = See you tomorrow!
-pronto | soon; early | adverb | pronto | ¡Hasta *pronto*! = See you soon! ; Voy a casa *pronto*. = I'm going home early.
+hoy | aujourd'hui | adverb | hoy | *Hoy* estoy en casa. = Aujourd'hui, je suis à la maison.
+mañana | demain; matin | adverb | mañana | ¿Vienes *mañana*? = Tu viens demain ? ; Bebo café por la *mañana*. = Je bois du café le matin.
+ayer | hier | adverb | ayer | *Ayer* estaba en Madrid. = Hier, j'étais à Madrid.
+día | jour | noun · un | día, días | ¡Buenos *días*! = Bonjour ! ; Hay siete *días*. = Il y a sept jours.
+noche | nuit | noun · una | noche, noches | ¡Buenas *noches*! = Bonne nuit !
+tarde | après-midi; tard | noun · una | tarde, tardes | ¡Buenas *tardes*! = Bonjour ! ; Es *tarde*. = Il est tard.
+semana | semaine | noun · una | semana, semanas | Hay siete días en una *semana*. = Il y a sept jours dans une semaine.
+hasta | jusqu'à | word | hasta | ¡*Hasta* mañana! = À demain !
+pronto | bientôt; tôt | adverb | pronto | ¡Hasta *pronto*! = À bientôt ! ; Voy a casa *pronto*. = Je rentre tôt.
 
 @unit En la ciudad
-ciudad | city, town | noun · una | ciudad | Madrid es una *ciudad*. = Madrid is a city. ; ¿Dónde está la *ciudad*? = Where's the town?
-escuela | school | noun · una | escuela, colegio | Carlos está en la *escuela*. = Carlos is at school.
-trabajo | work, job | noun · un | trabajo | Anna está en el *trabajo*. = Anna is at work.
-trabajar | work | verb | trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan, trabajar, trabajado | *Trabajo* en Madrid. = I work in Madrid. ; ¿Dónde *trabajas*? = Where do you work?
-vivir | live | verb | vivo, vives, vive, vivimos, vivís, viven, vivir, vivido, vivía | *Vivo* en Madrid. = I live in Madrid. ; ¿Dónde *vives*? = Where do you live?
-tienda | shop | noun · una | tienda, tiendas | Voy a la *tienda*. = I'm going to the shop.
-calle | street | noun · una | calle, calles | La tienda está en esta *calle*. = The shop is in this street.
-estación | station | noun · una | estación | ¿Dónde está la *estación*? = Where's the station?
-tren | train | noun · un | tren, trenes | El *tren* está aquí. = The train is here.
-coche | car | noun · un | coche, coches | Tengo un *coche*. = I have a car.
-autobús | bus | noun · un | autobús | El *autobús* está allí. = The bus is there.
-con | with | word | con, conmigo, contigo | Voy *con* Anna. = I'm going with Anna. ; Un café *con* leche. = A coffee with milk.
-para | for; in order to | word | para | Es *para* ti. = It's for you. ; Un café *para* Carlos. = A coffee for Carlos.
+ciudad | ville | noun · una | ciudad | Madrid es una *ciudad*. = Madrid est une ville. ; ¿Dónde está la *ciudad*? = Où est la ville ?
+escuela | école | noun · una | escuela, colegio | Carlos está en la *escuela*. = Carlos est à l'école.
+trabajo | travail, emploi | noun · un | trabajo | Anna está en el *trabajo*. = Anna est au travail.
+trabajar | travailler, travail | verb | trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan, trabajar, trabajado | *Trabajo* en Madrid. = Je travaille à Madrid. ; ¿Dónde *trabajas*? = Tu travailles où ?
+vivir | vivre | verb | vivo, vives, vive, vivimos, vivís, viven, vivir, vivido, vivía | *Vivo* en Madrid. = J'habite à Madrid. ; ¿Dónde *vives*? = Tu habites où ?
+tienda | magasin | noun · una | tienda, tiendas | Voy a la *tienda*. = Je vais au magasin.
+calle | rue | noun · una | calle, calles | La tienda está en esta *calle*. = Le magasin est dans cette rue.
+estación | gare, station | noun · una | estación | ¿Dónde está la *estación*? = Où est la gare ?
+tren | train | noun · un | tren, trenes | El *tren* está aquí. = Le train est là.
+coche | voiture | noun · un | coche, coches | Tengo un *coche*. = J'ai une voiture.
+autobús | bus | noun · un | autobús | El *autobús* está allí. = Le bus est là.
+con | avec | word | con, conmigo, contigo | Voy *con* Anna. = J'y vais avec Anna. ; Un café *con* leche. = Un café au lait.
+para | pour; afin de | word | para | Es *para* ti. = C'est pour toi. ; Un café *para* Carlos. = Un café pour Carlos.
 
 @unit Hablar
-español | Spanish | adjective | español, española, españoles | Soy *español*. = I'm Spanish. ; Anna es *española*. = Anna is Spanish.
-hablar | speak, talk | verb | hablo, hablas, habla, hablamos, habláis, hablan, hablar, hablado | *Hablo* español. = I speak Spanish. ; ¿*Hablas* español? = Do you speak Spanish?
-inglés | English | adjective | inglés, inglesa | Hablo *inglés*. = I speak English.
-decir | say, tell | verb | digo, dices, dice, decimos, decís, dicen, decir, dicho | ¿Qué *dices*? = What are you saying? ; Carlos *dice* ^que{that} no. = Carlos says no.
-que | that; than | word | que | Carlos dice *que* no. = Carlos says no. ; Digo *que* sí. = I say yes.
-lo | it, him | pronoun | lo, la, los, las, le, les | *Lo* ^sé{know}. = I know (it).
-saber | know | verb | sé, sabes, sabe, sabemos, sabéis, saben, saber, sabido | No lo *sé*. = I don't know. ; ¿*Sabes* dónde está Carlos? = Do you know where Carlos is?
-entender | understand | verb | entiendo, entiendes, entiende, entendemos, entendéis, entienden, entender, entendido | No *entiendo*. = I don't understand. ; ¿*Entiendes* el español? = Do you understand Spanish?
-libro | book | noun · un | libro, libros | Es un *libro*. = It's a book. ; ¿Dónde está mi *libro*? = Where's my book?
-leer | read | verb | leo, lees, lee, leemos, leéis, leen, leer, leído, leía | *Leo* un libro. = I'm reading a book.
-escribir | write | verb | escribo, escribes, escribe, escribimos, escribís, escriben, escribir, escrito | *Escribo* a mi madre. = I'm writing to my mother.
-lengua | language; tongue | noun · una | lengua, lenguas | Hablo dos *lenguas*. = I speak two languages.
-palabra | word | noun · una | palabra, palabras | No entiendo esta *palabra*. = I don't understand this word.
-perdón | sorry, excuse me | greeting | perdón | ¡*Perdón*! = Sorry! ; *Perdón*, ¿dónde está la estación? = Excuse me, where's the station?
-de nada | you're welcome | greeting | nada | ¡Gracias! – De *nada*. = Thank you! – You're welcome.
+español | espagnol | adjective | español, española, españoles | Soy *español*. = Je suis espagnol. ; Anna es *española*. = Anna est espagnole.
+hablar | parler | verb | hablo, hablas, habla, hablamos, habláis, hablan, hablar, hablado | *Hablo* español. = Je parle espagnol. ; ¿*Hablas* español? = Tu parles espagnol ?
+inglés | anglais | adjective | inglés, inglesa | Hablo *inglés*. = Je parle anglais.
+decir | dire, raconter | verb | digo, dices, dice, decimos, decís, dicen, decir, dicho | ¿Qué *dices*? = Qu'est-ce que tu dis ? ; Carlos *dice* ^que{que; ce, cela} no. = Carlos dit non.
+que | que; que (comparaison) | word | que | Carlos dice *que* no. = Carlos dit non. ; Digo *que* sí. = Je dis oui.
+lo | ça, le | pronoun | lo, la, los, las, le, les | *Lo* ^sé{savoir, connaître}. = Je sais.
+saber | savoir, connaître | verb | sé, sabes, sabe, sabemos, sabéis, saben, saber, sabido | No lo *sé*. = Je ne sais pas. ; ¿*Sabes* dónde está Carlos? = Tu sais où est Carlos ?
+entender | comprendre | verb | entiendo, entiendes, entiende, entendemos, entendéis, entienden, entender, entendido | No *entiendo*. = Je ne comprends pas. ; ¿*Entiendes* el español? = Tu comprends l'espagnol ?
+libro | livre | noun · un | libro, libros | Es un *libro*. = C'est un livre. ; ¿Dónde está mi *libro*? = Où est mon livre ?
+leer | lire | verb | leo, lees, lee, leemos, leéis, leen, leer, leído, leía | *Leo* un libro. = Je lis un livre.
+escribir | écrire | verb | escribo, escribes, escribe, escribimos, escribís, escriben, escribir, escrito | *Escribo* a mi madre. = J'écris à ma mère.
+lengua | langue (langage et organe) | noun · una | lengua, lenguas | Hablo dos *lenguas*. = Je parle deux langues.
+palabra | mot | noun · una | palabra, palabras | No entiendo esta *palabra*. = Je ne comprends pas ce mot.
+perdón | pardon, excusez-moi | greeting | perdón | ¡*Perdón*! = Pardon ! ; *Perdón*, ¿dónde está la estación? = Excusez-moi, où est la gare ?
+de nada | de rien | greeting | nada | ¡Gracias! – De *nada*. = Merci ! – De rien.
 
 @unit Grande y pequeño
-grande | big | adjective | grande, grandes, gran | La casa es *grande*. = The house is big.
-pequeño | small | adjective | pequeño, pequeña, pequeños, pequeñas | Es un perro *pequeño*. = It's a small dog. ; Mi casa es *pequeña*. = My house is small.
-bonito | pretty, nice | adjective | bonito, bonita, bonitos | ¡Qué *bonita*! = How pretty! ; Madrid es *bonito*. = Madrid is nice.
-feo | ugly | adjective | feo, fea | No es *feo*. = It's not ugly.
-nuevo | new | adjective | nuevo, nueva, nuevos | Es un coche *nuevo*. = It's a new car.
-viejo | old | adjective | viejo, vieja, viejos | Mi perro es *viejo*. = My dog is old.
-mucho | a lot; much, many | adverb | mucho, mucha, muchos, muchas | Tengo *muchos* amigos. = I have a lot of friends. ; Trabajo *mucho*. = I work a lot.
-demasiado | too, too much | adverb | demasiado | Es *demasiado* grande. = It's too big.
-caliente | hot | adjective | caliente | El café está *caliente*. = The coffee is hot.
-frío | cold | adjective | frío, fría, frías | El agua está *fría*. = The water is cold. ; Tengo *frío*. = I'm cold.
-calor | heat | noun · el | calor | Tengo *calor*. = I'm hot.
-fácil | easy | adjective | fácil | ¡Es *fácil*! = It's easy!
-difícil | difficult | adjective | difícil, difíciles | El español no es *difícil*. = Spanish isn't difficult.
-más | more | adverb | más | Quiero *más* agua. = I want more water. ; ¡*Más* café! = More coffee!
+grande | grand | adjective | grande, grandes, gran | La casa es *grande*. = La maison est grande.
+pequeño | petit | adjective | pequeño, pequeña, pequeños, pequeñas | Es un perro *pequeño*. = C'est un petit chien. ; Mi casa es *pequeña*. = Ma maison est petite.
+bonito | joli, sympa | adjective | bonito, bonita, bonitos | ¡Qué *bonita*! = Comme c'est joli ! ; Madrid es *bonito*. = Madrid est agréable.
+feo | laid, moche | adjective | feo, fea | No es *feo*. = Ce n'est pas moche.
+nuevo | nouveau | adjective | nuevo, nueva, nuevos | Es un coche *nuevo*. = C'est une nouvelle voiture.
+viejo | vieux | adjective | viejo, vieja, viejos | Mi perro es *viejo*. = Mon chien est vieux.
+mucho | beaucoup; beaucoup de | adverb | mucho, mucha, muchos, muchas | Tengo *muchos* amigos. = J'ai beaucoup d'amis. ; Trabajo *mucho*. = Je travaille beaucoup.
+demasiado | aussi, trop | adverb | demasiado | Es *demasiado* grande. = C'est trop grand.
+caliente | chaud | adjective | caliente | El café está *caliente*. = Le café est chaud.
+frío | froid | adjective | frío, fría, frías | El agua está *fría*. = L'eau est froide. ; Tengo *frío*. = J'ai froid.
+calor | chaleur | noun · el | calor | Tengo *calor*. = J'ai chaud.
+fácil | facile | adjective | fácil | ¡Es *fácil*! = C'est facile !
+difícil | difficile | adjective | difícil, difíciles | El español no es *difícil*. = L'espagnol n'est pas difficile.
+más | plus | adverb | más | Quiero *más* agua. = Je veux encore de l'eau. ; ¡*Más* café! = Encore du café !
 
 @unit Los colores
-color | colour | noun · un | color, colores | ¿De qué *color* es? = What colour is it?
-rojo | red | adjective | rojo, roja, rojos | El coche es *rojo*. = The car is red. ; Tengo una casa *roja*. = I have a red house.
-azul | blue | adjective | azul, azules | Mi libro es *azul*. = My book is blue.
-verde | green | adjective | verde, verdes | La manzana es *verde*. = The apple is green.
-amarillo | yellow | adjective | amarillo, amarilla | Es un autobús *amarillo*. = It's a yellow bus.
-blanco | white | adjective | blanco, blanca, blancos | El gato es *blanco*. = The cat is white. ; Vino *blanco*, por favor. = White wine, please.
-negro | black | adjective | negro, negra, negros | Tengo un perro *negro*. = I have a black dog.
-gris | grey | adjective | gris | El gato es *gris*. = The cat is grey.
+color | couleur | noun · un | color, colores | ¿De qué *color* es? = C'est de quelle couleur ?
+rojo | rouge | adjective | rojo, roja, rojos | El coche es *rojo*. = La voiture est rouge. ; Tengo una casa *roja*. = J'ai une maison rouge.
+azul | bleu | adjective | azul, azules | Mi libro es *azul*. = Mon livre est bleu.
+verde | vert | adjective | verde, verdes | La manzana es *verde*. = La pomme est verte.
+amarillo | jaune | adjective | amarillo, amarilla | Es un autobús *amarillo*. = C'est un bus jaune.
+blanco | blanc | adjective | blanco, blanca, blancos | El gato es *blanco*. = Le chat est blanc. ; Vino *blanco*, por favor. = Du vin blanc, s'il vous plaît.
+negro | noir | adjective | negro, negra, negros | Tengo un perro *negro*. = J'ai un chien noir.
+gris | gris | adjective | gris | El gato es *gris*. = Le chat est gris.
 
 @unit El tiempo
-tiempo | weather; time | noun · un | tiempo | ¿Qué *tiempo* hace? = What's the weather like? ; No tengo *tiempo*. = I don't have time.
-sol | sun | noun · un | sol | Hace *sol*. = It's sunny.
-gustar | please, like (me gusta = I like) | verb | gusta, gustan, gustar, gustado | Me *gusta* el café. = I like coffee. ; ¿Te *gusta* Madrid? = Do you like Madrid?
-lluvia | rain | noun · una | lluvia | No me gusta la *lluvia*. = I don't like rain.
-llover | rain | verb | llueve, llovía, llover, llovido | *Llueve*. = It's raining. ; Hoy *llueve* mucho. = It's raining a lot today.
-nieve | snow | noun · una | nieve | ¡Hay *nieve*! = There's snow!
-viento | wind | noun · un | viento | Hace mucho *viento*. = It's very windy.
-verano | summer | noun · un | verano | En *verano* hace calor. = In summer it's hot.
-invierno | winter | noun · un | invierno | En *invierno* hace frío. = In winter it's cold.
-cielo | sky | noun · un | cielo | El *cielo* es azul. = The sky is blue.
-mar | sea | noun · el | mar | Voy al *mar*. = I'm going to the sea.
+tiempo | temps (météo); temps | noun · un | tiempo | ¿Qué *tiempo* hace? = Quel temps fait-il ? ; No tengo *tiempo*. = Je n'ai pas le temps.
+sol | soleil | noun · un | sol | Hace *sol*. = Il fait beau.
+gustar | plaire (me gusta = j'aime) | verb | gusta, gustan, gustar, gustado | Me *gusta* el café. = J'aime le café. ; ¿Te *gusta* Madrid? = Madrid te plaît ?
+lluvia | pluie, pleuvoir | noun · una | lluvia | No me gusta la *lluvia*. = Je n'aime pas la pluie.
+llover | pluie, pleuvoir | verb | llueve, llovía, llover, llovido | *Llueve*. = Il pleut. ; Hoy *llueve* mucho. = Il pleut beaucoup aujourd'hui.
+nieve | neige, neiger | noun · una | nieve | ¡Hay *nieve*! = Il y a de la neige !
+viento | vent | noun · un | viento | Hace mucho *viento*. = Il y a beaucoup de vent.
+verano | été | noun · un | verano | En *verano* hace calor. = En été, il fait chaud.
+invierno | hiver | noun · un | invierno | En *invierno* hace frío. = En hiver, il fait froid.
+cielo | ciel | noun · un | cielo | El *cielo* es azul. = Le ciel est bleu.
+mar | mer | noun · el | mar | Voy al *mar*. = Je vais à la mer.
 
 @unit Ver y oír
-ver | see | verb | veo, ves, ve, vemos, veis, ven, ver, visto, veía | *Veo* a Carlos. = I see Carlos. ; ¿*Ves* el mar? = Can you see the sea?
-mirar | look at, watch | verb | miro, miras, mira, miramos, miráis, miran, mirar, mirado | ¡*Mira*! = Look! ; *Miro* el cielo. = I'm looking at the sky.
-oír | hear | verb | oigo, oyes, oye, oímos, oís, oyen, oír, oído | ¿Me *oyes*? = Can you hear me? ; No *oigo* bien. = I can't hear well.
-escuchar | listen | verb | escucho, escuchas, escucha, escuchamos, escucháis, escuchan, escuchar, escuchado | ¡*Escucha*! = Listen! ; No me *escuchas*. = You're not listening to me.
-buscar | look for | verb | busco, buscas, busca, buscamos, buscáis, buscan, buscar, buscado | *Busco* la estación. = I'm looking for the station.
-encontrar | find | verb | encuentro, encuentras, encuentra, encontramos, encontráis, encuentran, encontrar, encontrado, encontró | No *encuentro* mi libro. = I can't find my book.
-esperar | wait; hope | verb | espero, esperas, espera, esperamos, esperáis, esperan, esperar, esperado | ¡*Espera*! = Wait! ; *Espero* el autobús. = I'm waiting for the bus.
-tomar | take; have (food, drink) | verb | tomo, tomas, toma, tomamos, tomáis, toman, tomar, tomado | *Tomo* el tren. = I'm taking the train. ; ¿Qué *tomas*? = What are you having?
-dar | give | verb | doy, das, da, damos, dais, dan, dar, dado | ¿Me *das* el pan? = Can you give me the bread?
-poner | put | verb | pongo, pones, pone, ponemos, ponéis, ponen, poner, puesto, ponte, pon | *Pongo* leche en el café. = I put milk in my coffee.
-nada | nothing | pronoun | nada | No veo *nada*. = I can't see anything. ; ¡*Nada*! = Nothing!
-todo | all, everything | pronoun | todo, toda, todos, todas | ¿*Todo* bien? = All good? ; ¡Hola a *todos*! = Hi everyone!
+ver | voir | verb | veo, ves, ve, vemos, veis, ven, ver, visto, veía | *Veo* a Carlos. = Je vois Carlos. ; ¿*Ves* el mar? = Tu vois la mer ?
+mirar | regarder | verb | miro, miras, mira, miramos, miráis, miran, mirar, mirado | ¡*Mira*! = Regarde ! ; *Miro* el cielo. = Je regarde le ciel.
+oír | entendre | verb | oigo, oyes, oye, oímos, oís, oyen, oír, oído | ¿Me *oyes*? = Tu m'entends ? ; No *oigo* bien. = J'entends mal.
+escuchar | écouter | verb | escucho, escuchas, escucha, escuchamos, escucháis, escuchan, escuchar, escuchado | ¡*Escucha*! = Écoute ! ; No me *escuchas*. = Tu ne m'écoutes pas.
+buscar | chercher | verb | busco, buscas, busca, buscamos, buscáis, buscan, buscar, buscado | *Busco* la estación. = Je cherche la gare.
+encontrar | trouver | verb | encuentro, encuentras, encuentra, encontramos, encontráis, encuentran, encontrar, encontrado, encontró | No *encuentro* mi libro. = Je ne trouve pas mon livre.
+esperar | attendre; espérer | verb | espero, esperas, espera, esperamos, esperáis, esperan, esperar, esperado | ¡*Espera*! = Attends ! ; *Espero* el autobús. = J'attends le bus.
+tomar | prendre (à manger, à boire) | verb | tomo, tomas, toma, tomamos, tomáis, toman, tomar, tomado | *Tomo* el tren. = Je prends le train. ; ¿Qué *tomas*? = Qu'est-ce que tu prends ?
+dar | donner | verb | doy, das, da, damos, dais, dan, dar, dado | ¿Me *das* el pan? = Tu peux me donner le pain ?
+poner | mettre | verb | pongo, pones, pone, ponemos, ponéis, ponen, poner, puesto, ponte, pon | *Pongo* leche en el café. = Je mets du lait dans mon café.
+nada | rien | pronoun | nada | No veo *nada*. = Je ne vois rien. ; ¡*Nada*! = Rien !
+todo | tout | pronoun | todo, toda, todos, todas | ¿*Todo* bien? = Tout va bien ? ; ¡Hola a *todos*! = Salut tout le monde !
 
 @unit En casa
-habitación | room, bedroom | noun · una | habitación, habitaciones | Esta es mi *habitación*. = This is my bedroom.
-cocina | kitchen | noun · una | cocina | Mamá está en la *cocina*. = Mum is in the kitchen.
-puerta | door | noun · una | puerta | ¿Quién está en la *puerta*? = Who's at the door?
-abrir | open | verb | abro, abres, abre, abrimos, abrís, abren, abrir, abierto, abierta | ¡*Abre* la puerta! = Open the door! ; La tienda está *abierta*. = The shop is open.
-cerrar | close | verb | cierro, cierras, cierra, cerramos, cerráis, cierran, cerrar, cerrado, cerrada | ¡*Cierra* la puerta! = Close the door! ; La tienda está *cerrada*. = The shop is closed.
-ventana | window | noun · una | ventana | ¡Abre la *ventana*! = Open the window!
-mesa | table | noun · una | mesa | Es una *mesa* grande. = It's a big table.
-sobre | on; about | word | sobre | El libro está *sobre* la mesa. = The book is on the table.
-silla | chair | noun · una | silla, sillas | Toma una *silla*. = Take a chair.
-cama | bed | noun · una | cama | Voy a la *cama*. = I'm going to bed.
-baño | bathroom | noun · un | baño | ¿Dónde está el *baño*? = Where's the bathroom?
-llave | key | noun · una | llave, llaves | ¿Dónde están mis *llaves*? = Where are my keys?
-dormir | sleep | verb | duermo, duermes, duerme, dormimos, dormís, duermen, dormir, dormido | El niño *duerme*. = The child is sleeping. ; ¡*Duerme* bien! = Sleep well!
+habitación | chambre | noun · una | habitación, habitaciones | Esta es mi *habitación*. = C'est ma chambre.
+cocina | cuisine | noun · una | cocina | Mamá está en la *cocina*. = Maman est dans la cuisine.
+puerta | porte | noun · una | puerta | ¿Quién está en la *puerta*? = Qui est à la porte ?
+abrir | ouvert, ouvrir | verb | abro, abres, abre, abrimos, abrís, abren, abrir, abierto, abierta | ¡*Abre* la puerta! = Ouvre la porte ! ; La tienda está *abierta*. = Le magasin est ouvert.
+cerrar | fermer, proche | verb | cierro, cierras, cierra, cerramos, cerráis, cierran, cerrar, cerrado, cerrada | ¡*Cierra* la puerta! = Ferme la porte ! ; La tienda está *cerrada*. = Le magasin est fermé.
+ventana | fenêtre | noun · una | ventana | ¡Abre la *ventana*! = Ouvre la fenêtre !
+mesa | table | noun · una | mesa | Es una *mesa* grande. = C'est une grande table.
+sobre | sur; à propos de | word | sobre | El libro está *sobre* la mesa. = Le livre est sur la table.
+silla | chaise | noun · una | silla, sillas | Toma una *silla*. = Prends une chaise.
+cama | lit | noun · una | cama | Voy a la *cama*. = Je vais me coucher.
+baño | salle de bain | noun · un | baño | ¿Dónde está el *baño*? = Où est la salle de bain ?
+llave | clé | noun · una | llave, llaves | ¿Dónde están mis *llaves*? = Où sont mes clés ?
+dormir | dormir, sommeil | verb | duermo, duermes, duerme, dormimos, dormís, duermen, dormir, dormido | El niño *duerme*. = L'enfant dort. ; ¡*Duerme* bien! = Dors bien !
 
 @unit Las personas
-persona | person | noun · una | persona, personas | Hay tres *personas*. = There are three people.
-gente | people | noun · la | gente | Hay mucha *gente*. = There are a lot of people.
-chico | boy, young man | noun · un | chico, chicos | ¿Quién es ese *chico*? = Who's that boy?
-chica | girl, young woman | noun · una | chica, chicas | Es una *chica* muy bonita. = She's a very pretty girl.
-señor | man, sir; Mr | noun · un | señor | ¡Buenos días, *señor*! = Good morning, sir!
-señora | lady, madam; Mrs | noun · una | señora | ¡Buenas tardes, *señora*! = Good afternoon, madam!
-marido | husband | noun · un | marido | Es mi *marido*, Pablo. = This is my husband, Pablo.
-abuelo | grandfather | noun · un | abuelo, abuela, abuelos | Voy a casa de mis *abuelos*. = I'm going to my grandparents' house. ; Mi *abuela* es muy vieja. = My grandmother is very old.
-novio | boyfriend | noun · un | novio, novia | Es mi *novia*. = She's my girlfriend.
+persona | personne | noun · una | persona, personas | Hay tres *personas*. = Il y a trois personnes.
+gente | gens | noun · la | gente | Hay mucha *gente*. = Il y a beaucoup de monde.
+chico | garçon, jeune homme | noun · un | chico, chicos | ¿Quién es ese *chico*? = Qui est ce garçon ?
+chica | fille, jeune femme | noun · una | chica, chicas | Es una *chica* muy bonita. = C'est une très jolie fille.
+señor | homme, monsieur | noun · un | señor | ¡Buenos días, *señor*! = Bonjour, monsieur !
+señora | dame, madame | noun · una | señora | ¡Buenas tardes, *señora*! = Bonjour, madame !
+marido | mari | noun · un | marido | Es mi *marido*, Pablo. = C'est mon mari, Pablo.
+abuelo | grand-père | noun · un | abuelo, abuela, abuelos | Voy a casa de mis *abuelos*. = Je vais chez mes grands-parents. ; Mi *abuela* es muy vieja. = Ma grand-mère est très vieille.
+novio | petit ami | noun · un | novio, novia | Es mi *novia*. = C'est ma petite amie.
 
 @unit Feliz y cansado
-feliz | happy | adjective | feliz, felices | Estoy *feliz*. = I'm happy.
-contento | glad, pleased | adjective | contento, contenta, contentos | Estoy muy *contento*. = I'm very pleased. ; Anna está *contenta*. = Anna is glad.
-triste | sad | adjective | triste, tristes | ¿Por qué estás *triste*? = Why are you sad?
-cansado | tired | adjective | cansado, cansada, cansados | Estoy muy *cansado*. = I'm very tired.
-enfermo | ill | adjective | enfermo, enferma | Carlos está *enfermo*. = Carlos is ill.
-miedo | fear | noun · un | miedo | Tengo *miedo*. = I'm scared.
-pensar | think | verb | pienso, piensas, piensa, pensamos, pensáis, piensan, pensar, pensado | ¿En qué *piensas*? = What are you thinking about?
-creer | believe | verb | creo, crees, cree, creemos, creéis, creen, creer, creído | *Creo* que sí. = I think so. ; *Creo* que no. = I don't think so.
+feliz | heureux | adjective | feliz, felices | Estoy *feliz*. = Je suis heureux.
+contento | content, ravi | adjective | contento, contenta, contentos | Estoy muy *contento*. = Je suis très content. ; Anna está *contenta*. = Anna est contente.
+triste | triste | adjective | triste, tristes | ¿Por qué estás *triste*? = Pourquoi tu es triste ?
+cansado | fatigué | adjective | cansado, cansada, cansados | Estoy muy *cansado*. = Je suis très fatigué.
+enfermo | malade | adjective | enfermo, enferma | Carlos está *enfermo*. = Carlos est malade.
+miedo | peur | noun · un | miedo | Tengo *miedo*. = J'ai peur.
+pensar | penser | verb | pienso, piensas, piensa, pensamos, pensáis, piensan, pensar, pensado | ¿En qué *piensas*? = À quoi tu penses ?
+creer | croire | verb | creo, crees, cree, creemos, creéis, creen, creer, creído | *Creo* que sí. = Je crois que oui. ; *Creo* que no. = Je ne crois pas.
 
 @unit Llegar y salir
-llegar | arrive | verb | llego, llegas, llega, llegamos, llegáis, llegan, llegar, llegado | ¡Ya *llego*! = I'm almost there! ; El tren *llega* a las ocho. = The train arrives at eight.
-salir | go out, leave | verb | salgo, sales, sale, salimos, salís, salen, salir, salido | *Salgo* esta noche. = I'm going out tonight. ; ¿Quieres *salir*? = Do you want to go out?
-volver | come back | verb | vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven, volver, vuelto | *Vuelvo* a casa. = I'm going back home. ; ¿Cuándo *vuelves*? = When are you coming back?
-entrar | come in, go in | verb | entro, entras, entra, entramos, entráis, entran, entrar, entrado | ¡*Entra*! = Come in! ; *Entramos* en la tienda. = We go into the shop.
-quedarse | stay | verb | quedo, quedas, queda, quedamos, quedar, quedado, quedaba, quedarse | Me *quedo* en casa hoy. = I'm staying at home today.
-terminar | finish | verb | termino, terminas, termina, terminamos, terminan, terminar, terminado | La escuela *termina* a las cuatro. = School finishes at four.
-empezar | begin, start | verb | empiezo, empiezas, empieza, empezamos, empiezan, empezar, empezado, empezaron | El trabajo *empieza* a las nueve. = Work starts at nine.
-ayudar | help | verb | ayudo, ayudas, ayuda, ayudamos, ayudan, ayudar, ayudado | ¿Me *ayudas*? = Can you help me? ; ¡*Ayuda*! = Help!
-conocer | know (a person, a place) | verb | conozco, conoces, conoce, conocemos, conocen, conocer, conocido, conocía | ¿*Conoces* a Carlos? = Do you know Carlos? ; No *conozco* Madrid. = I don't know Madrid.
-después | after, later | adverb | después | Como, y *después* salgo. = I eat, and then I go out. ; *Después* del trabajo voy a casa. = After work I go home.
-antes | before | adverb | antes | *Antes* de comer, bebo agua. = Before eating, I drink water.
-luego | then; later | adverb | luego | ¡Hasta *luego*! = See you later!
+llegar | arriver | verb | llego, llegas, llega, llegamos, llegáis, llegan, llegar, llegado | ¡Ya *llego*! = J'y suis presque ! ; El tren *llega* a las ocho. = Le train arrive à huit heures.
+salir | sortir, partir | verb | salgo, sales, sale, salimos, salís, salen, salir, salido | *Salgo* esta noche. = Je sors ce soir. ; ¿Quieres *salir*? = Tu veux sortir ?
+volver | revenir | verb | vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven, volver, vuelto | *Vuelvo* a casa. = Je rentre chez moi. ; ¿Cuándo *vuelves*? = Tu reviens quand ?
+entrar | entrer | verb | entro, entras, entra, entramos, entráis, entran, entrar, entrado | ¡*Entra*! = Entre ! ; *Entramos* en la tienda. = On entre dans le magasin.
+quedarse | rester | verb | quedo, quedas, queda, quedamos, quedar, quedado, quedaba, quedarse | Me *quedo* en casa hoy. = Je reste à la maison aujourd'hui.
+terminar | finir | verb | termino, terminas, termina, terminamos, terminan, terminar, terminado | La escuela *termina* a las cuatro. = L'école finit à quatre heures.
+empezar | commencer | verb | empiezo, empiezas, empieza, empezamos, empiezan, empezar, empezado, empezaron | El trabajo *empieza* a las nueve. = Le travail commence à neuf heures.
+ayudar | aide, aider | verb | ayudo, ayudas, ayuda, ayudamos, ayudan, ayudar, ayudado | ¿Me *ayudas*? = Tu peux m'aider ? ; ¡*Ayuda*! = Au secours !
+conocer | connaître (une personne, un lieu) | verb | conozco, conoces, conoce, conocemos, conocen, conocer, conocido, conocía | ¿*Conoces* a Carlos? = Tu connais Carlos ? ; No *conozco* Madrid. = Je ne connais pas Madrid.
+después | après, plus tard | adverb | después | Como, y *después* salgo. = Je mange, et ensuite je sors. ; *Después* del trabajo voy a casa. = Après le travail, je rentre à la maison.
+antes | avant | adverb | antes | *Antes* de comer, bebo agua. = Avant de manger, je bois de l'eau.
+luego | alors; plus tard | adverb | luego | ¡Hasta *luego*! = À plus tard !
 
 @unit Comprar
-dinero | money | noun · un | dinero | No tengo *dinero*. = I don't have any money.
-comprar | buy | verb | compro, compras, compra, compramos, compran, comprar, comprado | *Compro* pan. = I'm buying bread.
-pagar | pay | verb | pago, pagas, paga, pagamos, pagan, pagar, pagado | ¡*Pago* yo! = I'll pay! ; ¿Puedo *pagar* ahora? = Can I pay now?
-costar | cost | verb | cuesta, cuestan, costar, costado | ¿Cuánto *cuesta*? = How much is it? ; ¿Cuánto *cuestan* las manzanas? = How much are the apples?
-euro | euro | noun · un | euro, euros | Cuesta diez *euros*. = It costs ten euros.
-caro | expensive | adjective | caro, cara, caros | Es demasiado *caro*. = It's too expensive.
-barato | cheap | adjective | barato, barata | Es muy *barato*. = It's very cheap.
-tarjeta | card | noun · una | tarjeta | ¿Puedo pagar con *tarjeta*? = Can I pay by card?
-mercado | market | noun · un | mercado | Voy al *mercado*. = I'm going to the market.
-bolsa | bag | noun · una | bolsa | ¿Dónde está mi *bolsa*? = Where's my bag?
+dinero | argent | noun · un | dinero | No tengo *dinero*. = Je n'ai pas d'argent.
+comprar | acheter | verb | compro, compras, compra, compramos, compran, comprar, comprado | *Compro* pan. = J'achète du pain.
+pagar | payer | verb | pago, pagas, paga, pagamos, pagan, pagar, pagado | ¡*Pago* yo! = C'est moi qui paie ! ; ¿Puedo *pagar* ahora? = Je peux payer maintenant ?
+costar | coûter, coût | verb | cuesta, cuestan, costar, costado | ¿Cuánto *cuesta*? = C'est combien ? ; ¿Cuánto *cuestan* las manzanas? = Combien coûtent les pommes ?
+euro | euro | noun · un | euro, euros | Cuesta diez *euros*. = Ça coûte dix euros.
+caro | cher | adjective | caro, cara, caros | Es demasiado *caro*. = C'est trop cher.
+barato | bon marché | adjective | barato, barata | Es muy *barato*. = C'est très bon marché.
+tarjeta | carte | noun · una | tarjeta | ¿Puedo pagar con *tarjeta*? = Je peux payer par carte ?
+mercado | marché | noun · un | mercado | Voy al *mercado*. = Je vais au marché.
+bolsa | sac | noun · una | bolsa | ¿Dónde está mi *bolsa*? = Où est mon sac ?
 
 @unit ¿Qué hora es?
-hora | hour; time (o'clock) | noun · una | hora, horas | ¿Qué *hora* es? = What time is it?
-media | half | adjective | media, medio | Son las ocho y *media*. = It's half past eight.
-minuto | minute | noun · un | minuto, minutos | ¡Espera un *minuto*! = Wait a minute!
-once | eleven | number | once | Son las *once*. = It's eleven o'clock.
-doce | twelve | number | doce | Son las *doce*. = It's twelve o'clock.
-veinte | twenty | number | veinte | Tengo *veinte* años. = I'm twenty.
-treinta | thirty | number | treinta | Tengo *treinta* años. = I'm thirty.
-cien | a hundred | number | cien, ciento | Cuesta *cien* euros. = It costs a hundred euros.
-mil | a thousand | number | mil | ¡*Mil* gracias! = Thanks a lot!
-primero | first | adjective | primero, primera, primer, primeras | Es mi *primer* día. = It's my first day.
+hora | heure; moment (… heures) | noun · una | hora, horas | ¿Qué *hora* es? = Quelle heure est-il ?
+media | moitié, demi | adjective | media, medio | Son las ocho y *media*. = Il est huit heures et demie.
+minuto | minute | noun · un | minuto, minutos | ¡Espera un *minuto*! = Attends une minute !
+once | onze | number | once | Son las *once*. = Il est onze heures.
+doce | douze | number | doce | Son las *doce*. = Il est midi.
+veinte | vingt | number | veinte | Tengo *veinte* años. = J'ai vingt ans.
+treinta | trente | number | treinta | Tengo *treinta* años. = J'ai trente ans.
+cien | cent | number | cien, ciento | Cuesta *cien* euros. = Ça coûte cent euros.
+mil | mille | number | mil | ¡*Mil* gracias! = Merci beaucoup !
+primero | premier | adjective | primero, primera, primer, primeras | Es mi *primer* día. = C'est mon premier jour.
 
 @unit El cuerpo
-necesitar | need | verb | necesito, necesitas, necesita, necesitamos, necesitan, necesitar, necesitado | Te *necesito*. = I need you. ; *Necesito* un café. = I need a coffee.
-cuerpo | body | noun · un | cuerpo | El *cuerpo* necesita agua. = The body needs water.
-cabeza | head | noun · una | cabeza | Tengo una *cabeza* grande. = I have a big head.
-doler | hurt | verb | duele, duelen, doler, dolido | Me *duele* la cabeza. = I have a headache.
-mano | hand | noun · una | mano, manos | Tiene las *manos* frías. = She has cold hands.
-brazo | arm | noun · un | brazo, brazos | Me duele el *brazo*. = My arm hurts.
-pierna | leg | noun · una | pierna, piernas | Me duele la *pierna*. = My leg hurts.
-pie | foot | noun · un | pie, pies | Voy a *pie*. = I'm walking. ; Me duelen los *pies*. = My feet hurt.
-ojo | eye | noun · un | ojo, ojos | Tiene los *ojos* azules. = She has blue eyes.
-boca | mouth | noun · una | boca | Abre la *boca*. = Open your mouth.
-diente | tooth | noun · un | diente, dientes | Me duelen los *dientes*. = My teeth hurt.
-pelo | hair | noun · un | pelo | Tiene el *pelo* negro. = She has black hair.
-corazón | heart | noun · un | corazón | Tiene un gran *corazón*. = He has a big heart.
+necesitar | besoin, avoir besoin | verb | necesito, necesitas, necesita, necesitamos, necesitan, necesitar, necesitado | Te *necesito*. = J'ai besoin de toi. ; *Necesito* un café. = J'ai besoin d'un café.
+cuerpo | corps | noun · un | cuerpo | El *cuerpo* necesita agua. = Le corps a besoin d'eau.
+cabeza | tête | noun · una | cabeza | Tengo una *cabeza* grande. = J'ai une grosse tête.
+doler | faire mal, blesser | verb | duele, duelen, doler, dolido | Me *duele* la cabeza. = J'ai mal à la tête.
+mano | main | noun · una | mano, manos | Tiene las *manos* frías. = Elle a les mains froides.
+brazo | bras | noun · un | brazo, brazos | Me duele el *brazo*. = J'ai mal au bras.
+pierna | jambe | noun · una | pierna, piernas | Me duele la *pierna*. = J'ai mal à la jambe.
+pie | pied | noun · un | pie, pies | Voy a *pie*. = Je marche. ; Me duelen los *pies*. = J'ai mal aux pieds.
+ojo | œil | noun · un | ojo, ojos | Tiene los *ojos* azules. = Elle a les yeux bleus.
+boca | bouche | noun · una | boca | Abre la *boca*. = Ouvrez la bouche.
+diente | dent | noun · un | diente, dientes | Me duelen los *dientes*. = J'ai mal aux dents.
+pelo | cheveux | noun · un | pelo | Tiene el *pelo* negro. = Elle a les cheveux noirs.
+corazón | cœur | noun · un | corazón | Tiene un gran *corazón*. = Il a un grand cœur.
 
 @unit En el médico
-médico | doctor | noun · un | médico, médica, doctor | Voy al *médico*. = I'm going to the doctor's.
-hospital | hospital | noun · un | hospital | Está en el *hospital*. = He's in hospital.
-farmacia | pharmacy | noun · una | farmacia | ¿Dónde está la *farmacia*? = Where's the pharmacy?
-medicina | medicine | noun · una | medicina, medicamento | Toma la *medicina*. = Take your medicine.
-fiebre | fever | noun · una | fiebre | Tengo *fiebre*. = I have a fever.
-resfriado | cold (illness) | noun · un | resfriado | Tengo un *resfriado*. = I have a cold.
-mejor | better | adverb | mejor, mejores | ¿Estás *mejor*? = Are you feeling better? ; Hoy está *mejor*. = Today it's better.
-descansar | rest | verb | descanso, descansas, descansa, descansar, descansado | Necesito *descansar*. = I need to rest.
-importante | important | adjective | importante, importantes | Es muy *importante*. = It's very important.
-salud | health | noun · una | salud | La *salud* es importante. = Health is important. ; ¡*Salud*! = Cheers! / Bless you!
+médico | médecin | noun · un | médico, médica, doctor | Voy al *médico*. = Je vais chez le médecin.
+hospital | hôpital | noun · un | hospital | Está en el *hospital*. = Il est à l'hôpital.
+farmacia | pharmacie | noun · una | farmacia | ¿Dónde está la *farmacia*? = Où est la pharmacie ?
+medicina | médicament, médecine | noun · una | medicina, medicamento | Toma la *medicina*. = Prends ton médicament.
+fiebre | fièvre | noun · una | fiebre | Tengo *fiebre*. = J'ai de la fièvre.
+resfriado | rhume | noun · un | resfriado | Tengo un *resfriado*. = J'ai un rhume.
+mejor | mieux, meilleur | adverb | mejor, mejores | ¿Estás *mejor*? = Tu te sens mieux ? ; Hoy está *mejor*. = Aujourd'hui, ça va mieux.
+descansar | repos, se reposer | verb | descanso, descansas, descansa, descansar, descansado | Necesito *descansar*. = J'ai besoin de me reposer.
+importante | important | adjective | importante, importantes | Es muy *importante*. = C'est très important.
+salud | santé | noun · una | salud | La *salud* es importante. = La santé, c'est important. ; ¡*Salud*! = Santé ! / À tes souhaits !
 
 @unit Los días
-lunes | Monday | noun · un | lunes | Trabajo el *lunes*. = I'm working on Monday.
-martes | Tuesday | noun · un | martes | ¿Vienes el *martes*? = Are you coming on Tuesday?
-miércoles | Wednesday | noun · un | miércoles | Los *miércoles* voy al mercado. = On Wednesdays I go to the market.
-jueves | Thursday | noun · un | jueves | Hasta el *jueves*. = See you on Thursday.
-viernes | Friday | noun · un | viernes | El *viernes* por la noche salgo. = On Friday night I'm going out.
-sábado | Saturday | noun · un | sábado | ¡El *sábado* duermo! = On Saturday I sleep!
-domingo | Sunday | noun · un | domingo, domingos | Los *domingos* comemos en casa de la abuela. = On Sundays we eat at grandma's.
-fin de semana | weekend | noun · un | fin | ¡Buen *fin* de semana! = Have a good weekend!
-próximo | next | adjective | próximo, próxima | ¡Hasta la semana *próxima*! = See you next week! ; El *próximo* tren es a las diez. = The next train is at ten.
-pasado | last; past | adjective | pasado, pasada | La semana *pasada* estaba en Madrid. = Last week I was in Madrid.
-último | last (final) | adjective | último, última | Es el *último* autobús. = It's the last bus.
+lunes | lundi | noun · un | lunes | Trabajo el *lunes*. = Je travaille lundi.
+martes | mardi | noun · un | martes | ¿Vienes el *martes*? = Tu viens mardi ?
+miércoles | mercredi | noun · un | miércoles | Los *miércoles* voy al mercado. = Le mercredi, je vais au marché.
+jueves | jeudi | noun · un | jueves | Hasta el *jueves*. = À jeudi.
+viernes | vendredi | noun · un | viernes | El *viernes* por la noche salgo. = Vendredi soir, je sors.
+sábado | samedi | noun · un | sábado | ¡El *sábado* duermo! = Le samedi, je dors !
+domingo | dimanche | noun · un | domingo, domingos | Los *domingos* comemos en casa de la abuela. = Le dimanche, on mange chez mamie.
+fin de semana | week-end | noun · un | fin | ¡Buen *fin* de semana! = Bon week-end !
+próximo | prochain, suivant | adjective | próximo, próxima | ¡Hasta la semana *próxima*! = À la semaine prochaine ! ; El *próximo* tren es a las diez. = Le prochain train est à dix heures.
+pasado | dernier; passé | adjective | pasado, pasada | La semana *pasada* estaba en Madrid. = La semaine dernière, j'étais à Madrid.
+último | dernier (final) | adjective | último, última | Es el *último* autobús. = C'est le dernier bus.
 
 @unit Los meses
-mes | month | noun · un | mes, meses | Me voy en un *mes*. = I'm leaving in a month.
-enero | January | noun · un | enero | En *enero* hace frío. = In January it's cold.
-febrero | February | noun · un | febrero | En *febrero* hay nieve. = In February there's snow.
-marzo | March | noun · un | marzo | En *marzo* llueve mucho. = In March it rains a lot.
-abril | April | noun · un | abril | Me voy en *abril*. = I'm leaving in April.
-mayo | May | noun · un | mayo | En *mayo* hace sol. = In May it's sunny.
-junio | June | noun · un | junio | La escuela termina en *junio*. = School finishes in June.
-julio | July | noun · un | julio | En *julio* hace calor. = In July it's hot.
-agosto | August | noun · un | agosto | En *agosto* voy al mar. = In August I go to the seaside.
-septiembre | September | noun · un | septiembre | La escuela empieza en *septiembre*. = School starts in September.
-octubre | October | noun · un | octubre | Llueve en *octubre*. = It rains in October.
-noviembre | November | noun · un | noviembre | En *noviembre* todo está gris. = In November everything is grey.
-diciembre | December | noun · un | diciembre | En *diciembre* hace frío. = In December it's cold.
-flor | flower | noun · una | flor, flores | Es una *flor* bonita. = It's a pretty flower.
-primavera | spring | noun · una | primavera | En *primavera* hay flores. = In spring there are flowers.
-otoño | autumn | noun · un | otoño | En *otoño* llueve. = In autumn it rains.
+mes | mois | noun · un | mes, meses | Me voy en un *mes*. = Je pars dans un mois.
+enero | janvier | noun · un | enero | En *enero* hace frío. = En janvier, il fait froid.
+febrero | février | noun · un | febrero | En *febrero* hay nieve. = En février, il y a de la neige.
+marzo | mars | noun · un | marzo | En *marzo* llueve mucho. = En mars, il pleut beaucoup.
+abril | avril | noun · un | abril | Me voy en *abril*. = Je pars en avril.
+mayo | mai | noun · un | mayo | En *mayo* hace sol. = En mai, il fait beau.
+junio | juin | noun · un | junio | La escuela termina en *junio*. = L'école se termine en juin.
+julio | juillet | noun · un | julio | En *julio* hace calor. = En juillet, il fait chaud.
+agosto | août | noun · un | agosto | En *agosto* voy al mar. = En août, je vais au bord de la mer.
+septiembre | septembre | noun · un | septiembre | La escuela empieza en *septiembre*. = L'école commence en septembre.
+octubre | octobre | noun · un | octubre | Llueve en *octubre*. = Il pleut en octobre.
+noviembre | novembre | noun · un | noviembre | En *noviembre* todo está gris. = En novembre, tout est gris.
+diciembre | décembre | noun · un | diciembre | En *diciembre* hace frío. = En décembre, il fait froid.
+flor | fleur | noun · una | flor, flores | Es una *flor* bonita. = C'est une jolie fleur.
+primavera | printemps; ressort; source | noun · una | primavera | En *primavera* hay flores. = Au printemps, il y a des fleurs.
+otoño | automne | noun · un | otoño | En *otoño* llueve. = En automne, il pleut.
 
 @unit ¿Entonces?
-entonces | so, then | adverb | entonces | *Entonces*, ¿vienes? = So, are you coming? ; Llueve, *entonces* me quedo en casa. = It's raining, so I'm staying at home.
-quizás | maybe | adverb | quizás, quizá | *Quizás* mañana. = Maybe tomorrow.
-de verdad | really | adverb | verdad | ¿De *verdad*? = Really?
-todavía | still | adverb | todavía | ¿*Todavía* estás aquí? = Are you still here?
-otro | other, another | adjective | otro, otra, otros, otras | Quiero *otro* café. = I want another coffee. ; Los *otros* están aquí. = The others are here.
-vez | time (once, twice) | noun · una | vez, veces | ¡Otra *vez*! = Again! ; Es la primera *vez*. = It's the first time.
-bastante | enough; quite | adverb | bastante | Es *bastante* fácil. = It's quite easy. ; Tengo *bastante*. = I have enough.
-lejos | far | adverb | lejos | Está demasiado *lejos*. = It's too far.
-cerca | near | adverb | cerca | La estación está *cerca*. = The station is near.
-vecino | neighbour | noun · un | vecino, vecina | Es mi *vecino*. = He's my neighbour.
-a menudo | often | adverb | menudo | Voy a *menudo* a Madrid. = I often go to Madrid.
-juntos | together | adverb | juntos, juntas, junta | ¿Comemos *juntos*? = Shall we eat together?
-solo | only; alone | adverb | solo, sola, solamente | Tengo *solo* diez minutos. = I only have ten minutes. ; Vivo *solo*. = I live alone.
-así | like this, so | adverb | así | Es *así*. = That's how it is. ; ¿*Así*? = Like this?
-casi | almost | adverb | casi | Son *casi* las ocho. = It's almost eight o'clock.
-algún | some, a few | adjective | algún, alguno, alguna, algunos, algunas | Tengo *algunos* amigos en Madrid. = I have a few friends in Madrid.
+entonces | donc, alors | adverb | entonces | *Entonces*, ¿vienes? = Alors, tu viens ? ; Llueve, *entonces* me quedo en casa. = Il pleut, alors je reste à la maison.
+quizás | peut-être | adverb | quizás, quizá | *Quizás* mañana. = Peut-être demain.
+de verdad | vraiment | adverb | verdad | ¿De *verdad*? = Vraiment ?
+todavía | encore, toujours | adverb | todavía | ¿*Todavía* estás aquí? = Tu es encore là ?
+otro | autre, un autre | adjective | otro, otra, otros, otras | Quiero *otro* café. = Je veux un autre café. ; Los *otros* están aquí. = Les autres sont là.
+vez | fois (une, deux fois) | noun · una | vez, veces | ¡Otra *vez*! = Encore ! ; Es la primera *vez*. = C'est la première fois.
+bastante | assez; plutôt | adverb | bastante | Es *bastante* fácil. = C'est assez facile. ; Tengo *bastante*. = J'en ai assez.
+lejos | loin | adverb | lejos | Está demasiado *lejos*. = C'est trop loin.
+cerca | près | adverb | cerca | La estación está *cerca*. = La gare est tout près.
+vecino | voisin | noun · un | vecino, vecina | Es mi *vecino*. = C'est mon voisin.
+a menudo | souvent | adverb | menudo | Voy a *menudo* a Madrid. = Je vais souvent à Madrid.
+juntos | ensemble | adverb | juntos, juntas, junta | ¿Comemos *juntos*? = On mange ensemble ?
+solo | seulement; seul | adverb | solo, sola, solamente | Tengo *solo* diez minutos. = Je n'ai que dix minutes. ; Vivo *solo*. = Je vis seul.
+así | comme ça, ainsi | adverb | así | Es *así*. = C'est comme ça. ; ¿*Así*? = Comme ça ?
+casi | presque | adverb | casi | Son *casi* las ocho. = Il est presque huit heures.
+algún | quelques | adjective | algún, alguno, alguna, algunos, algunas | Tengo *algunos* amigos en Madrid. = J'ai quelques amis à Madrid.
 
 @unit Largo y corto
-largo | long | adjective | largo, larga, largos | Tiene el pelo *largo*. = She has long hair. ; La semana es *larga*. = The week is long.
-corto | short | adjective | corto, corta, cortos | Tiene el pelo *corto*. = He has short hair.
-alto | tall, high | adjective | alto, alta, altos | Carlos es muy *alto*. = Carlos is very tall.
-bajo | short, low | adjective | bajo, baja | Mi hermano es *bajo*. = My brother is short.
-joven | young | adjective | joven, jóvenes | Es muy *joven*. = She's very young.
-rico | rich; tasty | adjective | rico, rica | Es *rico*. = He's rich. ; ¡Qué *rico*! = How tasty!
-pobre | poor | adjective | pobre, pobres | ¡*Pobre* Carlos! = Poor Carlos!
-libre | free | adjective | libre, libres | ¿Estás *libre* hoy? = Are you free today? ; ¿Esta silla está *libre*? = Is this chair free?
-listo | ready; clever | adjective | listo, lista, listas, listos | ¿Estás *listo*? = Are you ready?
-limpio | clean | adjective | limpio, limpia | La cocina está *limpia*. = The kitchen is clean.
-sucio | dirty | adjective | sucio, sucia, sucias | Tienes las manos *sucias*. = Your hands are dirty.
-lleno | full | adjective | lleno, llena | El autobús está *lleno*. = The bus is full.
-vacío | empty | adjective | vacío, vacía | La casa está *vacía*. = The house is empty.
-fuerte | strong; loud | adjective | fuerte, fuertes | Es muy *fuerte*. = He's very strong. ; ¡Habla más *fuerte*! = Speak louder!
-amable | kind | adjective | amable, amables | Eres muy *amable*. = You're very kind.
-simpático | nice, friendly | adjective | simpático, simpática | Carlos es muy *simpático*. = Carlos is very nice.
-tranquilo | calm, quiet | adjective | tranquilo, tranquila | La calle es *tranquila*. = The street is quiet. ; ¡*Tranquilo*! = Don't worry!
-verdadero | true, real | adjective | verdadero, verdadera, verdad | ¿Es *verdad*? = Is it true?
-seguro | sure, safe | adjective | seguro, segura | ¿Estás *seguro*? = Are you sure?
-posible | possible | adjective | posible | Es *posible*. = It's possible.
+largo | long | adjective | largo, larga, largos | Tiene el pelo *largo*. = Elle a les cheveux longs. ; La semana es *larga*. = La semaine est longue.
+corto | court | adjective | corto, corta, cortos | Tiene el pelo *corto*. = Il a les cheveux courts.
+alto | grand, haut | adjective | alto, alta, altos | Carlos es muy *alto*. = Carlos est très grand.
+bajo | court, bas | adjective | bajo, baja | Mi hermano es *bajo*. = Mon frère est petit.
+joven | jeune | adjective | joven, jóvenes | Es muy *joven*. = Elle est très jeune.
+rico | riche; savoureux | adjective | rico, rica | Es *rico*. = Il est riche. ; ¡Qué *rico*! = Comme c'est bon !
+pobre | pauvre | adjective | pobre, pobres | ¡*Pobre* Carlos! = Pauvre Carlos !
+libre | libre; gratuit | adjective | libre, libres | ¿Estás *libre* hoy? = Tu es libre aujourd'hui ? ; ¿Esta silla está *libre*? = Cette chaise est libre ?
+listo | prêt; doué | adjective | listo, lista, listas, listos | ¿Estás *listo*? = Tu es prêt ?
+limpio | propre, nettoyer | adjective | limpio, limpia | La cocina está *limpia*. = La cuisine est propre.
+sucio | sale | adjective | sucio, sucia, sucias | Tienes las manos *sucias*. = Tu as les mains sales.
+lleno | plein | adjective | lleno, llena | El autobús está *lleno*. = Le bus est plein.
+vacío | vide | adjective | vacío, vacía | La casa está *vacía*. = La maison est vide.
+fuerte | fort; bruyant | adjective | fuerte, fuertes | Es muy *fuerte*. = Il est très fort. ; ¡Habla más *fuerte*! = Parle plus fort !
+amable | gentil | adjective | amable, amables | Eres muy *amable*. = Tu es très gentil.
+simpático | gentil, sympathique | adjective | simpático, simpática | Carlos es muy *simpático*. = Carlos est très gentil.
+tranquilo | calme, tranquille | adjective | tranquilo, tranquila | La calle es *tranquila*. = La rue est calme. ; ¡*Tranquilo*! = Ne t'inquiète pas !
+verdadero | vrai, réel | adjective | verdadero, verdadera, verdad | ¿Es *verdad*? = C'est vrai ?
+seguro | sûr | adjective | seguro, segura | ¿Estás *seguro*? = Tu es sûr ?
+posible | possible | adjective | posible | Es *posible*. = C'est possible.
 
 @unit La ropa
-ropa | clothes | noun · la | ropa | Compro *ropa*. = I'm buying clothes.
-llevar | wear; carry; take | verb | llevo, llevas, lleva, llevamos, llevan, llevar, llevado | *Llevo* una bolsa. = I'm carrying a bag. ; ¿Qué *llevas*? = What are you wearing?
-pantalón | trousers | noun · un | pantalón, pantalones | Lleva un *pantalón* negro. = He's wearing black trousers.
-camisa | shirt | noun · una | camisa | Tiene una *camisa* blanca. = He has a white shirt.
-vestido | dress | noun · un | vestido | Es un *vestido* bonito. = It's a pretty dress.
-jersey | jumper | noun · un | jersey | Ponte un *jersey*, hace frío. = Put on a jumper, it's cold.
-chaqueta | jacket | noun · una | chaqueta | ¿Dónde está mi *chaqueta*? = Where's my jacket?
-abrigo | coat | noun · un | abrigo | ¡Toma el *abrigo*! = Take your coat!
-zapato | shoe | noun · un | zapato, zapatos | Tengo *zapatos* nuevos. = I have new shoes.
-sombrero | hat | noun · un | sombrero | Lleva un *sombrero*. = He's wearing a hat.
-gafas | glasses | noun · unas | gafas | ¿Dónde están mis *gafas*? = Where are my glasses?
-talla | size | noun · una | talla | ¿Qué *talla* tiene? = What size do you take?
-probar | try (on), taste | verb | pruebo, pruebas, prueba, probamos, probar, probado | ¿Puedo *probar*? = Can I try it on? ; ¡*Prueba* otra vez! = Try again!
+ropa | vêtements | noun · la | ropa | Compro *ropa*. = J'achète des vêtements.
+llevar | porter; prendre | verb | llevo, llevas, lleva, llevamos, llevan, llevar, llevado | *Llevo* una bolsa. = Je porte un sac. ; ¿Qué *llevas*? = Qu'est-ce que tu portes ?
+pantalón | pantalon | noun · un | pantalón, pantalones | Lleva un *pantalón* negro. = Il porte un pantalon noir.
+camisa | chemise | noun · una | camisa | Tiene una *camisa* blanca. = Il a une chemise blanche.
+vestido | robe | noun · un | vestido | Es un *vestido* bonito. = C'est une jolie robe.
+jersey | pull | noun · un | jersey | Ponte un *jersey*, hace frío. = Mets un pull, il fait froid.
+chaqueta | veste | noun · una | chaqueta | ¿Dónde está mi *chaqueta*? = Où est ma veste ?
+abrigo | manteau | noun · un | abrigo | ¡Toma el *abrigo*! = Prends ton manteau !
+zapato | chaussure | noun · un | zapato, zapatos | Tengo *zapatos* nuevos. = J'ai de nouvelles chaussures.
+sombrero | chapeau | noun · un | sombrero | Lleva un *sombrero*. = Il porte un chapeau.
+gafas | lunettes | noun · unas | gafas | ¿Dónde están mis *gafas*? = Où sont mes lunettes ?
+talla | taille | noun · una | talla | ¿Qué *talla* tiene? = Vous faites quelle taille ?
+probar | essayer, goûter | verb | pruebo, pruebas, prueba, probamos, probar, probado | ¿Puedo *probar*? = Je peux l'essayer ? ; ¡*Prueba* otra vez! = Réessaie !
 
 @unit En el trabajo
-oficina | office | noun · una | oficina | Estoy en la *oficina*. = I'm at the office.
-empresa | company | noun · una | empresa | Trabaja en una gran *empresa*. = He works for a big company.
-compañero | colleague, classmate | noun · un | compañero, compañera, compañeros | Es una *compañera* de trabajo. = She's a colleague.
-jefe | boss | noun · un | jefe, jefa | Mi *jefe* es amable. = My boss is kind.
-reunión | meeting | noun · una | reunión | Tengo una *reunión* a las diez. = I have a meeting at ten.
-cliente | customer | noun · un | cliente, clientes | El *cliente* espera. = The customer is waiting.
-ordenador | computer | noun · un | ordenador | Tengo un *ordenador* nuevo. = I have a new computer.
-funcionar | work (machine) | verb | funciona, funcionan, funcionar | No *funciona*. = It doesn't work.
-mensaje | message | noun · un | mensaje, mensajes | Tienes un *mensaje*. = You have a message.
-mandar | send | verb | mando, mandas, manda, mandamos, mandan, mandar, mandado | Te *mando* un mensaje. = I'll send you a message.
-problema | problem | noun · un | problema, problemas | ¡No hay *problema*! = No problem! ; Hay un *problema*. = There's a problem.
-idea | idea | noun · una | idea, ideas | ¡Es una buena *idea*! = That's a good idea!
-proyecto | project | noun · un | proyecto | Tengo un nuevo *proyecto*. = I have a new project.
-ganar | earn; win | verb | gano, ganas, gana, ganamos, ganan, ganar, ganado | *Gana* mucho dinero. = He earns a lot of money.
+oficina | bureau | noun · una | oficina | Estoy en la *oficina*. = Je suis au bureau.
+empresa | entreprise | noun · una | empresa | Trabaja en una gran *empresa*. = Il travaille pour une grande entreprise.
+compañero | collègue, camarade de classe | noun · un | compañero, compañera, compañeros | Es una *compañera* de trabajo. = C'est une collègue.
+jefe | patron | noun · un | jefe, jefa | Mi *jefe* es amable. = Mon patron est gentil.
+reunión | réunion | noun · una | reunión | Tengo una *reunión* a las diez. = J'ai une réunion à dix heures.
+cliente | client | noun · un | cliente, clientes | El *cliente* espera. = Le client attend.
+ordenador | ordinateur | noun · un | ordenador | Tengo un *ordenador* nuevo. = J'ai un nouvel ordinateur.
+funcionar | fonctionner (machine) | verb | funciona, funcionan, funcionar | No *funciona*. = Ça ne marche pas.
+mensaje | message | noun · un | mensaje, mensajes | Tienes un *mensaje*. = Tu as un message.
+mandar | envoyer | verb | mando, mandas, manda, mandamos, mandan, mandar, mandado | Te *mando* un mensaje. = Je t'enverrai un message.
+problema | problème | noun · un | problema, problemas | ¡No hay *problema*! = Pas de problème ! ; Hay un *problema*. = Il y a un problème.
+idea | idée | noun · una | idea, ideas | ¡Es una buena *idea*! = C'est une bonne idée !
+proyecto | projet | noun · un | proyecto | Tengo un nuevo *proyecto*. = J'ai un nouveau projet.
+ganar | gagner | verb | gano, ganas, gana, ganamos, ganan, ganar, ganado | *Gana* mucho dinero. = Il gagne beaucoup d'argent.
 
 @unit En la escuela
-estudiante | student | noun · un | estudiante, estudiantes | Soy *estudiante*. = I'm a student.
-clase | class | noun · una | clase | Hay veinte estudiantes en la *clase*. = There are twenty students in the class.
-universidad | university | noun · una | universidad | Va a la *universidad*. = She goes to university.
-profesor | teacher | noun · un | profesor, profesora | La *profesora* es muy buena. = The teacher is very good.
-aprender | learn | verb | aprendo, aprendes, aprende, aprendemos, aprenden, aprender, aprendido | *Aprendo* español. = I'm learning Spanish.
-cada | every, each | adjective | cada | Bebo un café *cada* mañana. = I drink a coffee every morning.
-estudiar | study | verb | estudio, estudias, estudia, estudiamos, estudian, estudiar, estudiado | *Estudio* cada día. = I study every day.
-pregunta | question | noun · una | pregunta, preguntas | Tengo una *pregunta*. = I have a question.
-cuál | which | pronoun | cuál, cuáles | ¿*Cuál* quieres? = Which one do you want? ; ¿*Cuál* es tu nombre? = What's your name?
-respuesta | answer | noun · una | respuesta, respuestas | ¿Cuál es la *respuesta*? = What's the answer?
-examen | exam | noun · un | examen | Mañana tengo un *examen*. = I have an exam tomorrow.
-explicar | explain | verb | explico, explicas, explica, explicar, explicado | ¿Puedes *explicar*? = Can you explain?
-olvidar | forget | verb | olvido, olvidas, olvida, olvidar, olvidado, olvides | ¡No *olvides* tu bolsa! = Don't forget your bag!
-recordar | remember | verb | recuerdo, recuerdas, recuerda, recordar, recordado | ¿*Recuerdas* a Carlos? = Do you remember Carlos?
+estudiante | étudiant | noun · un | estudiante, estudiantes | Soy *estudiante*. = Je suis étudiant.
+clase | classe | noun · una | clase | Hay veinte estudiantes en la *clase*. = Il y a vingt élèves dans la classe.
+universidad | université | noun · una | universidad | Va a la *universidad*. = Elle va à l'université.
+profesor | professeur | noun · un | profesor, profesora | La *profesora* es muy buena. = Le professeur est très bon.
+aprender | apprendre | verb | aprendo, aprendes, aprende, aprendemos, aprenden, aprender, aprendido | *Aprendo* español. = J'apprends l'espagnol.
+cada | chaque | adjective | cada | Bebo un café *cada* mañana. = Je bois un café tous les matins.
+estudiar | étudier | verb | estudio, estudias, estudia, estudiamos, estudian, estudiar, estudiado | *Estudio* cada día. = J'étudie tous les jours.
+pregunta | question | noun · una | pregunta, preguntas | Tengo una *pregunta*. = J'ai une question.
+cuál | lequel, quel | pronoun | cuál, cuáles | ¿*Cuál* quieres? = Lequel veux-tu ? ; ¿*Cuál* es tu nombre? = Comment tu t'appelles ?
+respuesta | réponse, répondre | noun · una | respuesta, respuestas | ¿Cuál es la *respuesta*? = Quelle est la réponse ?
+examen | examen | noun · un | examen | Mañana tengo un *examen*. = J'ai un examen demain.
+explicar | expliquer | verb | explico, explicas, explica, explicar, explicado | ¿Puedes *explicar*? = Tu peux expliquer ?
+olvidar | oublier | verb | olvido, olvidas, olvida, olvidar, olvidado, olvides | ¡No *olvides* tu bolsa! = N'oublie pas ton sac !
+recordar | se souvenir | verb | recuerdo, recuerdas, recuerda, recordar, recordado | ¿*Recuerdas* a Carlos? = Tu te souviens de Carlos ?
 
 @unit Tiempo libre
-película | film | noun · una | película | ¿Vemos una *película*? = Shall we watch a film?
-música | music | noun · una | música | Me gusta la *música*. = I like music.
-canción | song | noun · una | canción, canciones | Es una *canción* muy bonita. = It's a very pretty song.
-cantar | sing | verb | canto, cantas, canta, cantamos, cantan, cantar, cantado | Ella *canta* muy bien. = She sings very well.
-bailar | dance | verb | bailo, bailas, baila, bailamos, bailan, bailar, bailado | ¿Quieres *bailar*? = Do you want to dance?
-jugar | play | verb | juego, juegas, juega, jugamos, juegan, jugar, jugado | Los niños *juegan*. = The children are playing.
-juego | game | noun · un | juego, juegos | Es un *juego* fácil. = It's an easy game.
-deporte | sport | noun · un | deporte | Hago *deporte*. = I do sport.
-fútbol | football | noun · un | fútbol | Juega al *fútbol*. = He plays football.
-nadar | swim | verb | nado, nadas, nada, nadamos, nadan, nadar, nadado | *Nado* en el mar. = I swim in the sea.
-correr | run | verb | corro, corres, corre, corremos, corren, correr, corrido | *Corro* por la mañana. = I run in the morning.
-foto | photo | noun · una | foto, fotos | ¡Mira esta *foto*! = Look at this photo!
-cine | cinema | noun · un | cine | ¿Vamos al *cine*? = Shall we go to the cinema?
-preferir | prefer | verb | prefiero, prefieres, prefiere, preferir, preferido | *Prefiero* el vino blanco. = I prefer white wine.
+película | film | noun · una | película | ¿Vemos una *película*? = On regarde un film ?
+música | musique | noun · una | música | Me gusta la *música*. = J'aime la musique.
+canción | chanson | noun · una | canción, canciones | Es una *canción* muy bonita. = C'est une très jolie chanson.
+cantar | chanter | verb | canto, cantas, canta, cantamos, cantan, cantar, cantado | Ella *canta* muy bien. = Elle chante très bien.
+bailar | danse, danser | verb | bailo, bailas, baila, bailamos, bailan, bailar, bailado | ¿Quieres *bailar*? = Tu veux danser ?
+jugar | jouer | verb | juego, juegas, juega, jugamos, juegan, jugar, jugado | Los niños *juegan*. = Les enfants jouent.
+juego | jeu | noun · un | juego, juegos | Es un *juego* fácil. = C'est un jeu facile.
+deporte | sport | noun · un | deporte | Hago *deporte*. = Je fais du sport.
+fútbol | football | noun · un | fútbol | Juega al *fútbol*. = Il joue au foot.
+nadar | nager | verb | nado, nadas, nada, nadamos, nadan, nadar, nadado | *Nado* en el mar. = Je nage dans la mer.
+correr | courir | verb | corro, corres, corre, corremos, corren, correr, corrido | *Corro* por la mañana. = Je cours le matin.
+foto | photo | noun · una | foto, fotos | ¡Mira esta *foto*! = Regarde cette photo !
+cine | cinéma | noun · un | cine | ¿Vamos al *cine*? = On va au cinéma ?
+preferir | préférer | verb | prefiero, prefieres, prefiere, preferir, preferido | *Prefiero* el vino blanco. = Je préfère le vin blanc.
 
 @unit La compra
-compra | shopping (food) | noun · la | compra | Hago la *compra*. = I'm doing the shopping.
-supermercado | supermarket | noun · un | supermercado | El *supermercado* está cerrado. = The supermarket is closed.
-precio | price | noun · un | precio | ¿Cuál es el *precio*? = What's the price?
-kilo | kilo | noun · un | kilo, kilos | Un *kilo* de manzanas, por favor. = A kilo of apples, please.
-fruta | fruit | noun · una | fruta | Como mucha *fruta*. = I eat a lot of fruit.
-verdura | vegetables | noun · una | verdura, verduras | Compro *verdura* en el mercado. = I buy vegetables at the market.
-tomate | tomato | noun · un | tomate, tomates | Quiero unos *tomates*. = I want some tomatoes.
-patata | potato | noun · una | patata, patatas | Me gustan las *patatas*. = I like potatoes.
-arroz | rice | noun · un | arroz | Como *arroz*. = I'm eating rice.
-huevo | egg | noun · un | huevo, huevos | Quiero dos *huevos*. = I want two eggs.
-aceite | oil | noun · un | aceite | Un poco de *aceite*. = A little oil.
-sal | salt | noun · la | sal | ¿Me das la *sal*? = Can you pass me the salt?
-sin | without | word | sin | Un café *sin* leche. = A coffee without milk.
-azúcar | sugar | noun · el | azúcar | Café sin *azúcar*, gracias. = Coffee without sugar, thanks.
-chocolate | chocolate | noun · un | chocolate | Me gusta el *chocolate*. = I like chocolate.
-helado | ice cream | noun · un | helado, helados | ¡Un *helado* de chocolate! = A chocolate ice cream!
-pastel | cake | noun · un | pastel, tarta, pasteles | ¡Hacemos un *pastel*! = Let's make a cake!
+compra | courses (alimentation) | noun · la | compra | Hago la *compra*. = Je fais les courses.
+supermercado | supermarché | noun · un | supermercado | El *supermercado* está cerrado. = Le supermarché est fermé.
+precio | prix | noun · un | precio | ¿Cuál es el *precio*? = Quel est le prix ?
+kilo | kilo | noun · un | kilo, kilos | Un *kilo* de manzanas, por favor. = Un kilo de pommes, s'il vous plaît.
+fruta | fruit | noun · una | fruta | Como mucha *fruta*. = Je mange beaucoup de fruits.
+verdura | légumes | noun · una | verdura, verduras | Compro *verdura* en el mercado. = J'achète des légumes au marché.
+tomate | tomate | noun · un | tomate, tomates | Quiero unos *tomates*. = Je veux des tomates.
+patata | pomme de terre | noun · una | patata, patatas | Me gustan las *patatas*. = J'aime les pommes de terre.
+arroz | riz | noun · un | arroz | Como *arroz*. = Je mange du riz.
+huevo | œuf | noun · un | huevo, huevos | Quiero dos *huevos*. = Je veux deux œufs.
+aceite | huile | noun · un | aceite | Un poco de *aceite*. = Un peu d'huile.
+sal | sel | noun · la | sal | ¿Me das la *sal*? = Tu peux me passer le sel ?
+sin | sans | word | sin | Un café *sin* leche. = Un café sans lait.
+azúcar | sucre | noun · el | azúcar | Café sin *azúcar*, gracias. = Café sans sucre, merci.
+chocolate | chocolat | noun · un | chocolate | Me gusta el *chocolate*. = J'aime le chocolat.
+helado | glace (dessert) | noun · un | helado, helados | ¡Un *helado* de chocolate! = Une glace au chocolat !
+pastel | gâteau | noun · un | pastel, tarta, pasteles | ¡Hacemos un *pastel*! = Faisons un gâteau !
 
 @unit Por la ciudad
-centro | centre | noun · un | centro | Vivo en el *centro*. = I live in the centre.
-plaza | square | noun · una | plaza | Nos vemos en la *plaza*. = See you in the square.
-puente | bridge | noun · un | puente | El *puente* es muy viejo. = The bridge is very old.
-iglesia | church | noun · una | iglesia | La *iglesia* está en la plaza. = The church is in the square.
-museo | museum | noun · un | museo | ¿Vamos al *museo*? = Shall we go to the museum?
-restaurante | restaurant | noun · un | restaurante | Comemos en un *restaurante* esta noche. = We're eating at a restaurant tonight.
-hotel | hotel | noun · un | hotel | El *hotel* está cerca de la estación. = The hotel is near the station.
-banco | bank; bench | noun · un | banco | El *banco* está cerrado. = The bank is closed.
-derecha | right | noun · la | derecha | ¡A la *derecha*! = To the right!
-izquierda | left | noun · la | izquierda | Está a la *izquierda*. = It's on the left.
-girar | turn | verb | giro, gira, gire, girar | *Gire* a la izquierda. = Turn left.
-recto | straight on | adverb | recto | Vas todo *recto*. = You go straight on.
-esquina | corner | noun · una | esquina | El banco está en la *esquina*. = The bank is on the corner.
-parque | park | noun · un | parque, parques | Vamos al *parque*. = Let's go to the park.
-detrás | behind | adverb | detrás | El parque está *detrás* de la iglesia. = The park is behind the church.
-delante | in front | adverb | delante | Te espero *delante* del cine. = I'll wait for you in front of the cinema.
-al lado | next to | adverb | lado | El banco está al *lado* de la estación. = The bank is next to the station.
+centro | centre | noun · un | centro | Vivo en el *centro*. = J'habite dans le centre.
+plaza | carré; place | noun · una | plaza | Nos vemos en la *plaza*. = On se retrouve sur la place.
+puente | pont | noun · un | puente | El *puente* es muy viejo. = Le pont est très vieux.
+iglesia | église | noun · una | iglesia | La *iglesia* está en la plaza. = L'église est sur la place.
+museo | musée | noun · un | museo | ¿Vamos al *museo*? = On va au musée ?
+restaurante | restaurant | noun · un | restaurante | Comemos en un *restaurante* esta noche. = On mange au restaurant ce soir.
+hotel | hôtel | noun · un | hotel | El *hotel* está cerca de la estación. = L'hôtel est près de la gare.
+banco | banque; banc | noun · un | banco | El *banco* está cerrado. = La banque est fermée.
+derecha | droit; juste | noun · la | derecha | ¡A la *derecha*! = À droite !
+izquierda | gauche | noun · la | izquierda | Está a la *izquierda*. = C'est à gauche.
+girar | tourner; tour | verb | giro, gira, gire, girar | *Gire* a la izquierda. = Tourne à gauche.
+recto | tout droit | adverb | recto | Vas todo *recto*. = Vous continuez tout droit.
+esquina | coin | noun · una | esquina | El banco está en la *esquina*. = La banque est au coin.
+parque | parc, se garer | noun · un | parque, parques | Vamos al *parque*. = Allons au parc.
+detrás | derrière | adverb | detrás | El parque está *detrás* de la iglesia. = Le parc est derrière l'église.
+delante | devant | adverb | delante | Te espero *delante* del cine. = Je t'attends devant le cinéma.
+al lado | à côté de | adverb | lado | El banco está al *lado* de la estación. = La banque est à côté de la gare.
 
 @unit Mi día
-despertarse | wake up | verb | despierto, despiertas, despierta, despertarse | Me *despierto* a las siete. = I wake up at seven.
-levantarse | get up | verb | levanto, levantas, levanta, levantarse | Me *levanto* pronto. = I get up early.
-se | himself, herself, oneself | pronoun | se | Él *se* levanta pronto. = He gets up early. ; ¿Cómo *se* llama? = What's his name?
-lavarse | wash (oneself) | verb | lavo, lavas, lava, lavarse, lávate | Me *lavo* las manos. = I wash my hands.
-ducha | shower | noun · una | ducha | Me doy una *ducha*. = I take a shower.
-vestirse | get dressed | verb | visto, vistes, viste, vestirse | Me *visto* ahora. = I'm getting dressed now.
-desayuno | breakfast | noun · un | desayuno | El *desayuno* está listo. = Breakfast is ready.
-comida | lunch; food | noun · una | comida | La *comida* es a las dos. = Lunch is at two.
-cena | dinner | noun · una | cena | La *cena* es a las nueve. = Dinner is at nine.
-preparar | prepare | verb | preparo, preparas, prepara, preparamos, preparan, preparar, preparado | *Preparo* la cena. = I'm making dinner.
-cocinar | cook | verb | cocino, cocinas, cocina, cocinamos, cocinar, cocinado | Mi padre *cocina* bien. = My father cooks well.
-limpiar | clean | verb | limpio, limpias, limpia, limpiar, limpiado | *Limpio* la cocina. = I'm cleaning the kitchen.
-medianoche | midnight | noun · la | medianoche | Es *medianoche*. = It's midnight.
-cuarto | quarter; room | noun · un | cuarto | Son las diez y *cuarto*. = It's quarter past ten.
+despertarse | se réveiller | verb | despierto, despiertas, despierta, despertarse | Me *despierto* a las siete. = Je me réveille à sept heures.
+levantarse | se lever | verb | levanto, levantas, levanta, levantarse | Me *levanto* pronto. = Je me lève tôt.
+se | lui-même, elle-même, soi-même | pronoun | se | Él *se* levanta pronto. = Il se lève tôt. ; ¿Cómo *se* llama? = Comment s'appelle-t-il ?
+lavarse | se laver | verb | lavo, lavas, lava, lavarse, lávate | Me *lavo* las manos. = Je me lave les mains.
+ducha | douche | noun · una | ducha | Me doy una *ducha*. = Je prends une douche.
+vestirse | s'habiller | verb | visto, vistes, viste, vestirse | Me *visto* ahora. = Je m'habille maintenant.
+desayuno | petit-déjeuner | noun · un | desayuno | El *desayuno* está listo. = Le petit-déjeuner est prêt.
+comida | déjeuner; nourriture | noun · una | comida | La *comida* es a las dos. = Le déjeuner est à deux heures.
+cena | dîner | noun · una | cena | La *cena* es a las nueve. = Le dîner est à neuf heures.
+preparar | préparer | verb | preparo, preparas, prepara, preparamos, preparan, preparar, preparado | *Preparo* la cena. = Je prépare le dîner.
+cocinar | cuisiner, cuisinier | verb | cocino, cocinas, cocina, cocinamos, cocinar, cocinado | Mi padre *cocina* bien. = Mon père cuisine bien.
+limpiar | propre, nettoyer | verb | limpio, limpias, limpia, limpiar, limpiado | *Limpio* la cocina. = Je nettoie la cuisine.
+medianoche | minuit | noun · la | medianoche | Es *medianoche*. = Il est minuit.
+cuarto | quart; pièce | noun · un | cuarto | Son las diez y *cuarto*. = Il est dix heures et quart.
 
 @unit Los sentimientos
-amor | love | noun · un | amor | ¡Es el *amor*! = It's love! ; ¡Hola, *amor*! = Hi, love!
-vida | life | noun · una | vida | ¡Así es la *vida*! = That's life! ; La *vida* es bonita. = Life is beautiful.
-reír | laugh | verb | río, ríes, ríe, reímos, ríen, reír, reído | ¿Por qué *ríes*? = Why are you laughing?
-llorar | cry | verb | lloro, lloras, llora, llorar, llorado, llores | No *llores*. = Don't cry. ; El niño *llora*. = The child is crying.
-preocupado | worried | adjective | preocupado, preocupada | Estoy *preocupado*. = I'm worried.
-sentir | feel; be sorry | verb | siento, sientes, siente, sentir, sentido | Lo *siento*. = I'm sorry. ; Me *siento* mejor. = I feel better.
-enfadado | angry | adjective | enfadado, enfadada | Está *enfadado*. = He's angry.
-nervioso | nervous | adjective | nervioso, nerviosa | Estoy un poco *nervioso*. = I'm a bit nervous.
-aburrido | bored; boring | adjective | aburrido, aburrida | Estoy *aburrido*. = I'm bored.
-soñar | dream | verb | sueño, sueñas, sueña, soñar, soñado | *Sueño* con una casa en el mar. = I dream of a house by the sea.
-sueño | dream; sleepiness | noun · un | sueño | Es mi *sueño*. = It's my dream. ; Tengo *sueño*. = I'm sleepy.
-esperanza | hope | noun · una | esperanza | Hay *esperanza*. = There is hope.
+amor | amour, aimer | noun · un | amor | ¡Es el *amor*! = C'est l'amour ! ; ¡Hola, *amor*! = Salut, mon cœur !
+vida | vie | noun · una | vida | ¡Así es la *vida*! = C'est la vie ! ; La *vida* es bonita. = La vie est belle.
+reír | rire | verb | río, ríes, ríe, reímos, ríen, reír, reído | ¿Por qué *ríes*? = Pourquoi tu ris ?
+llorar | pleurer | verb | lloro, lloras, llora, llorar, llorado, llores | No *llores*. = Ne pleure pas. ; El niño *llora*. = L'enfant pleure.
+preocupado | inquiet | adjective | preocupado, preocupada | Estoy *preocupado*. = Je suis inquiet.
+sentir | ressentir; regretter | verb | siento, sientes, siente, sentir, sentido | Lo *siento*. = Je suis désolé. ; Me *siento* mejor. = Je me sens mieux.
+enfadado | en colère | adjective | enfadado, enfadada | Está *enfadado*. = Il est en colère.
+nervioso | nerveux | adjective | nervioso, nerviosa | Estoy un poco *nervioso*. = Je suis un peu nerveux.
+aburrido | qui s'ennuie; ennuyeux | adjective | aburrido, aburrida | Estoy *aburrido*. = Je m'ennuie.
+soñar | rêve, rêver | verb | sueño, sueñas, sueña, soñar, soñado | *Sueño* con una casa en el mar. = Je rêve d'une maison au bord de la mer.
+sueño | rêve; somnolence | noun · un | sueño | Es mi *sueño*. = C'est mon rêve. ; Tengo *sueño*. = J'ai sommeil.
+esperanza | espoir, espérer | noun · una | esperanza | Hay *esperanza*. = Il y a de l'espoir.
 
 @unit El viaje
-viaje | trip, journey | noun · un | viaje, viajes | ¡Buen *viaje*! = Have a good trip!
-viajar | travel | verb | viajo, viajas, viaja, viajamos, viajar, viajado | Me gusta *viajar*. = I love travelling.
-vacaciones | holidays | noun · las | vacaciones | ¡Buenas *vacaciones*! = Have a good holiday! ; Estoy de *vacaciones*. = I'm on holiday.
-maleta | suitcase | noun · una | maleta, maletas | Mi *maleta* está lista. = My suitcase is ready.
-avión | plane | noun · un | avión | Tomo el *avión* mañana. = I'm flying tomorrow.
-aeropuerto | airport | noun · un | aeropuerto | Estoy en el *aeropuerto*. = I'm at the airport.
-pasaporte | passport | noun · un | pasaporte | ¿Dónde está mi *pasaporte*? = Where's my passport?
-país | country | noun · un | país | Es un *país* muy bonito. = It's a very beautiful country.
-extranjero | foreign; abroad | adjective | extranjero, extranjera | Vive en el *extranjero*. = He lives abroad. ; Es una lengua *extranjera*. = It's a foreign language.
-visitar | visit | verb | visito, visitas, visita, visitamos, visitar, visitado | Mañana *visitamos* Sevilla. = Tomorrow we're visiting Seville.
-turista | tourist | noun · un | turista, turistas | Hay muchos *turistas*. = There are lots of tourists.
-mapa | map | noun · un | mapa | ¿Tienes un *mapa* de la ciudad? = Do you have a map of the city?
-playa | beach | noun · una | playa | ¿Vamos a la *playa*? = Shall we go to the beach?
-montaña | mountain | noun · una | montaña, montañas | Me gusta la *montaña*. = I love the mountains.
-lago | lake | noun · un | lago | El *lago* es muy bonito. = The lake is very beautiful.
-isla | island | noun · una | isla | Es una *isla* pequeña. = It's a small island.
-vista | view | noun · una | vista | ¡Qué *vista*! = What a view!
+viaje | voyage, trajet | noun · un | viaje, viajes | ¡Buen *viaje*! = Bon voyage !
+viajar | voyager | verb | viajo, viajas, viaja, viajamos, viajar, viajado | Me gusta *viajar*. = J'adore voyager.
+vacaciones | vacances | noun · las | vacaciones | ¡Buenas *vacaciones*! = Bonnes vacances ! ; Estoy de *vacaciones*. = Je suis en vacances.
+maleta | valise | noun · una | maleta, maletas | Mi *maleta* está lista. = Ma valise est prête.
+avión | avion | noun · un | avión | Tomo el *avión* mañana. = Je prends l'avion demain.
+aeropuerto | aéroport | noun · un | aeropuerto | Estoy en el *aeropuerto*. = Je suis à l'aéroport.
+pasaporte | passeport | noun · un | pasaporte | ¿Dónde está mi *pasaporte*? = Où est mon passeport ?
+país | pays | noun · un | país | Es un *país* muy bonito. = C'est un très beau pays.
+extranjero | étranger; à l'étranger | adjective | extranjero, extranjera | Vive en el *extranjero*. = Il vit à l'étranger. ; Es una lengua *extranjera*. = C'est une langue étrangère.
+visitar | visite, rendre visite | verb | visito, visitas, visita, visitamos, visitar, visitado | Mañana *visitamos* Sevilla. = Demain, on visite Séville.
+turista | touriste | noun · un | turista, turistas | Hay muchos *turistas*. = Il y a plein de touristes.
+mapa | carte, plan | noun · un | mapa | ¿Tienes un *mapa* de la ciudad? = Vous avez un plan de la ville ?
+playa | plage | noun · una | playa | ¿Vamos a la *playa*? = On va à la plage ?
+montaña | montagne | noun · una | montaña, montañas | Me gusta la *montaña*. = J'adore la montagne.
+lago | lac | noun · un | lago | El *lago* es muy bonito. = Le lac est très beau.
+isla | île | noun · una | isla | Es una *isla* pequeña. = C'est une petite île.
+vista | vue | noun · una | vista | ¡Qué *vista*! = Quelle vue !
 
 @unit La naturaleza
-encantar | love (me encanta) | verb | encanta, encantan, encantar | Me *encanta* Madrid. = I love Madrid.
-naturaleza | nature | noun · una | naturaleza | Me encanta la *naturaleza*. = I love nature.
-animal | animal | noun · un | animal, animales | ¿Te gustan los *animales*? = Do you like animals?
-caballo | horse | noun · un | caballo | El *caballo* es muy grande. = The horse is very big.
-vaca | cow | noun · una | vaca, vacas | Hay *vacas* aquí. = There are cows here.
-pájaro | bird | noun · un | pájaro, pájaros | ¿Oyes los *pájaros*? = Can you hear the birds?
-árbol | tree | noun · un | árbol, árboles | Es un *árbol* muy viejo. = It's a very old tree.
-bosque | forest, wood | noun · un | bosque | Vamos al *bosque*. = Let's go to the forest.
-hierba | grass | noun · una | hierba | La *hierba* es verde. = The grass is green.
-caer | fall | verb | caigo, caes, cae, caen, caer, caído | La nieve *cae*. = The snow is falling.
-hoja | leaf; sheet | noun · una | hoja, hojas | Las *hojas* caen. = The leaves are falling.
-tierra | earth, ground | noun · una | tierra | La *tierra* es buena aquí. = The soil is good here.
-suelo | floor, ground | noun · un | suelo | El libro está en el *suelo*. = The book is on the floor.
-piedra | stone | noun · una | piedra | Es una casa de *piedra*. = It's a stone house.
-estrella | star | noun · una | estrella, estrellas | ¡Mira las *estrellas*! = Look at the stars!
-luna | moon | noun · una | luna | La *luna* está bonita esta noche. = The moon is beautiful tonight.
-nube | cloud | noun · una | nube, nubes | Hay muchas *nubes*. = There are lots of clouds.
-río | river | noun · un | río | El *río* es largo. = The river is long.
-campo | countryside; field | noun · un | campo, campos | Vivo en el *campo*. = I live in the countryside.
+encantar | adorer (me encanta) | verb | encanta, encantan, encantar | Me *encanta* Madrid. = J'adore Madrid.
+naturaleza | nature | noun · una | naturaleza | Me encanta la *naturaleza*. = J'adore la nature.
+animal | animal | noun · un | animal, animales | ¿Te gustan los *animales*? = Tu aimes les animaux ?
+caballo | cheval | noun · un | caballo | El *caballo* es muy grande. = Le cheval est très grand.
+vaca | vache | noun · una | vaca, vacas | Hay *vacas* aquí. = Il y a des vaches ici.
+pájaro | oiseau | noun · un | pájaro, pájaros | ¿Oyes los *pájaros*? = Tu entends les oiseaux ?
+árbol | arbre | noun · un | árbol, árboles | Es un *árbol* muy viejo. = C'est un très vieil arbre.
+bosque | forêt, bois | noun · un | bosque | Vamos al *bosque*. = Allons en forêt.
+hierba | herbe | noun · una | hierba | La *hierba* es verde. = L'herbe est verte.
+caer | tomber, chute | verb | caigo, caes, cae, caen, caer, caído | La nieve *cae*. = La neige tombe.
+hoja | feuille (arbre, papier) | noun · una | hoja, hojas | Las *hojas* caen. = Les feuilles tombent.
+tierra | terre, sol | noun · una | tierra | La *tierra* es buena aquí. = La terre est bonne ici.
+suelo | sol, terre | noun · un | suelo | El libro está en el *suelo*. = Le livre est par terre.
+piedra | pierre | noun · una | piedra | Es una casa de *piedra*. = C'est une maison en pierre.
+estrella | étoile | noun · una | estrella, estrellas | ¡Mira las *estrellas*! = Regarde les étoiles !
+luna | lune | noun · una | luna | La *luna* está bonita esta noche. = La lune est belle ce soir.
+nube | nuage | noun · una | nube, nubes | Hay muchas *nubes*. = Il y a beaucoup de nuages.
+río | rivière | noun · un | río | El *río* es largo. = Le fleuve est long.
+campo | campagne; champ | noun · un | campo, campos | Vivo en el *campo*. = J'habite à la campagne.
 
 @unit La casa
-salón | living room | noun · un | salón | Los niños están en el *salón*. = The children are in the living room.
-jardín | garden | noun · un | jardín | Hay flores en el *jardín*. = There are flowers in the garden.
-escalera | stairs | noun · una | escalera, escaleras | Toma las *escaleras*. = Take the stairs.
-piso | floor (storey); flat | noun · un | piso | Vivo en el primer *piso*. = I live on the first floor.
-pared | wall | noun · una | pared | La *pared* es blanca. = The wall is white.
-luz | light | noun · una | luz | No hay *luz*. = There's no light.
-lámpara | lamp | noun · una | lámpara | La *lámpara* está sobre la mesa. = The lamp is on the table.
-sofá | sofa | noun · un | sofá | Duerme en el *sofá*. = He's sleeping on the sofa.
-nevera | fridge | noun · una | nevera | La leche está en la *nevera*. = The milk is in the fridge.
-horno | oven | noun · un | horno | El pastel está en el *horno*. = The cake is in the oven.
-té | tea | noun · un | té | ¿Quieres un *té*? = Do you want some tea?
-taza | cup | noun · una | taza | ¿Una *taza* de té? = A cup of tea?
-vaso | glass | noun · un | vaso | Un *vaso* de agua, por favor. = A glass of water, please.
-plato | plate; dish | noun · un | plato, platos | Pon los *platos* en la mesa. = Put the plates on the table.
-cuchillo | knife | noun · un | cuchillo | No tengo *cuchillo*. = I don't have a knife.
-tenedor | fork | noun · un | tenedor | Un *tenedor*, por favor. = A fork, please.
-cuchara | spoon | noun · una | cuchara | Necesito una *cuchara*. = I need a spoon.
-botella | bottle | noun · una | botella | Una *botella* de agua. = A bottle of water.
+salón | salon | noun · un | salón | Los niños están en el *salón*. = Les enfants sont dans le salon.
+jardín | jardin | noun · un | jardín | Hay flores en el *jardín*. = Il y a des fleurs dans le jardin.
+escalera | escalier | noun · una | escalera, escaleras | Toma las *escaleras*. = Prends l'escalier.
+piso | étage; appartement | noun · un | piso | Vivo en el primer *piso*. = J'habite au premier étage.
+pared | mur | noun · una | pared | La *pared* es blanca. = Le mur est blanc.
+luz | lumière | noun · una | luz | No hay *luz*. = Il n'y a pas de lumière.
+lámpara | lampe | noun · una | lámpara | La *lámpara* está sobre la mesa. = La lampe est sur la table.
+sofá | canapé | noun · un | sofá | Duerme en el *sofá*. = Il dort sur le canapé.
+nevera | réfrigérateur | noun · una | nevera | La leche está en la *nevera*. = Le lait est dans le frigo.
+horno | four | noun · un | horno | El pastel está en el *horno*. = Le gâteau est au four.
+té | thé | noun · un | té | ¿Quieres un *té*? = Tu veux du thé ?
+taza | tasse | noun · una | taza | ¿Una *taza* de té? = Une tasse de thé ?
+vaso | verre | noun · un | vaso | Un *vaso* de agua, por favor. = Un verre d'eau, s'il vous plaît.
+plato | assiette; plat | noun · un | plato, platos | Pon los *platos* en la mesa. = Mets les assiettes sur la table.
+cuchillo | couteau | noun · un | cuchillo | No tengo *cuchillo*. = Je n'ai pas de couteau.
+tenedor | fourchette | noun · un | tenedor | Un *tenedor*, por favor. = Une fourchette, s'il vous plaît.
+cuchara | cuillère | noun · una | cuchara | Necesito una *cuchara*. = J'ai besoin d'une cuillère.
+botella | bouteille | noun · una | botella | Una *botella* de agua. = Une bouteille d'eau.
 
 @unit Más familia
-primo | cousin | noun · un | primo, prima, primos | Mi *primo* tiene diez años. = My cousin is ten.
-tío | uncle | noun · un | tío, tía, tíos | Mi *tío* vive en Sevilla. = My uncle lives in Seville. ; Es mi *tía*. = She's my aunt.
-edad | age | noun · una | edad | ¿Qué *edad* tiene? = How old is he?
-nacer | be born | verb | nací, nació, nacer, nacido | *Nací* en Madrid. = I was born in Madrid. ; *Nació* en mayo. = She was born in May.
-morir | die | verb | muere, morir, murió, muerto | Su gato *murió*. = Her cat died.
-casado | married | adjective | casado, casada, casados | Están *casados*. = They're married.
-bebé | baby | noun · un | bebé | El *bebé* duerme. = The baby is sleeping.
+primo | cousin | noun · un | primo, prima, primos | Mi *primo* tiene diez años. = Mon cousin a dix ans.
+tío | oncle | noun · un | tío, tía, tíos | Mi *tío* vive en Sevilla. = Mon oncle habite à Séville. ; Es mi *tía*. = C'est ma tante.
+edad | âge | noun · una | edad | ¿Qué *edad* tiene? = Quel âge a-t-il ?
+nacer | naître | verb | nací, nació, nacer, nacido | *Nací* en Madrid. = Je suis né à Madrid. ; *Nació* en mayo. = Elle est née en mai.
+morir | mourir | verb | muere, morir, murió, muerto | Su gato *murió*. = Son chat est mort.
+casado | marié | adjective | casado, casada, casados | Están *casados*. = Ils sont mariés.
+bebé | bébé | noun · un | bebé | El *bebé* duerme. = Le bébé dort.
 
 @unit Las fiestas
-fiesta | party | noun · una | fiesta, fiestas | ¿Vienes a la *fiesta*? = Are you coming to the party?
-cumpleaños | birthday | noun · un | cumpleaños | ¡Feliz *cumpleaños*! = Happy birthday!
-regalo | present | noun · un | regalo, regalos | Es un *regalo* para ti. = It's a present for you.
-Navidad | Christmas | noun · una | Navidad | ¡Feliz *Navidad*! = Merry Christmas!
-cenar | have dinner | verb | ceno, cenas, cena, cenamos, cenar, cenado | ¿*Cenamos* juntos? = Shall we have dinner together?
-invitar | invite | verb | invito, invitas, invita, invitar, invitado, invitó | Te *invito* a cenar. = I'm inviting you to dinner.
-invitado | guest | noun · un | invitado, invitada, invitados | Los *invitados* llegan. = The guests are arriving.
-celebrar | celebrate | verb | celebro, celebramos, celebrar, celebrado | ¡Vamos a *celebrar*! = Let's celebrate!
-felicidades | congratulations | greeting | felicidades | ¡*Felicidades*! = Congratulations!
+fiesta | fête | noun · una | fiesta, fiestas | ¿Vienes a la *fiesta*? = Tu viens à la fête ?
+cumpleaños | anniversaire | noun · un | cumpleaños | ¡Feliz *cumpleaños*! = Joyeux anniversaire !
+regalo | présent; cadeau | noun · un | regalo, regalos | Es un *regalo* para ti. = C'est un cadeau pour toi.
+Navidad | Noël | noun · una | Navidad | ¡Feliz *Navidad*! = Joyeux Noël !
+cenar | dîner | verb | ceno, cenas, cena, cenamos, cenar, cenado | ¿*Cenamos* juntos? = On dîne ensemble ?
+invitar | inviter | verb | invito, invitas, invita, invitar, invitado, invitó | Te *invito* a cenar. = Je t'invite à dîner.
+invitado | invité | noun · un | invitado, invitada, invitados | Los *invitados* llegan. = Les invités arrivent.
+celebrar | fêter | verb | celebro, celebramos, celebrar, celebrado | ¡Vamos a *celebrar*! = Faisons la fête !
+felicidades | félicitations | greeting | felicidades | ¡*Felicidades*! = Félicitations !
 
 @unit Por teléfono
-teléfono | phone | noun · un | teléfono, móvil | ¿Dónde está mi *teléfono*? = Where's my phone?
-número | number | noun · un | número | ¿Cuál es tu *número*? = What's your number?
-pantalla | screen | noun · una | pantalla | La *pantalla* es demasiado pequeña. = The screen is too small.
-internet | internet | noun · el | internet | No hay *internet* aquí. = There's no internet here.
-recibir | receive | verb | recibo, recibes, recibe, recibir, recibido | ¿*Recibes* mis mensajes? = Are you getting my messages?
-correo | email; post | noun · un | correo | Te mando un *correo*. = I'll send you an email.
+teléfono | téléphone | noun · un | teléfono, móvil | ¿Dónde está mi *teléfono*? = Où est mon téléphone ?
+número | nombre, numéro | noun · un | número | ¿Cuál es tu *número*? = C'est quoi ton numéro ?
+pantalla | écran | noun · una | pantalla | La *pantalla* es demasiado pequeña. = L'écran est trop petit.
+internet | internet | noun · el | internet | No hay *internet* aquí. = Il n'y a pas internet ici.
+recibir | recevoir | verb | recibo, recibes, recibe, recibir, recibido | ¿*Recibes* mis mensajes? = Tu reçois mes messages ?
+correo | e-mail; courrier | noun · un | correo | Te mando un *correo*. = Je t'enverrai un e-mail.
 
 @unit Más verbos
-haber | have (perfect tense) | verb | he, has, ha, hemos, han, haber, había, habido | *He* comido. = I've eaten. ; ¿*Has* visto a Carlos? = Have you seen Carlos?
-parecer | seem | verb | parece, pareces, parecen, parecer | *Pareces* cansado. = You seem tired. ; Me *parece* bien. = It seems fine to me.
-elegir | choose | verb | elijo, eliges, elige, elegir, elegido | *Elige* una tarjeta. = Choose a card.
-cambiar | change | verb | cambio, cambias, cambia, cambiar, cambiado, cambiamos | ¡Has *cambiado*! = You've changed!
-seguir | continue; follow | verb | sigo, sigues, sigue, seguir, seguido | ¡*Sigue*! = Keep going! ; El perro *sigue* al niño. = The dog follows the child.
-parar | stop | verb | paro, paras, para, parar, parado | ¡*Para*! = Stop! ; El autobús *para* aquí. = The bus stops here.
-usar | use | verb | uso, usas, usa, usar, usado | ¿Puedo *usar* tu teléfono? = Can I use your phone?
-mostrar | show | verb | muestro, muestras, muestra, mostrar, mostrado, mostró | Te *muestro* mi casa. = I'll show you my house.
-contar | tell; count | verb | cuento, cuentas, cuenta, contar, contado | ¡*Cuenta*! = Tell me! ; *Cuento* el dinero. = I'm counting the money.
-historia | story; history | noun · una | historia | Es una *historia* bonita. = It's a nice story.
-vender | sell | verb | vendo, vendes, vende, vender, vendido | *Vende* su coche. = He's selling his car.
-perder | lose; miss | verb | pierdo, pierdes, pierde, perder, perdido | He *perdido* las llaves. = I've lost my keys. ; He *perdido* el tren. = I missed the train.
-conducir | drive | verb | conduzco, conduces, conduce, conducir, conducido | ¿Sabes *conducir*? = Can you drive?
-dejar | leave, let | verb | dejo, dejas, deja, dejar, dejado | *Dejo* la llave aquí. = I'm leaving the key here.
-preguntar | ask | verb | pregunto, preguntas, pregunta, preguntar, preguntado | *Pregunto* a Carlos. = I'm asking Carlos.
-contestar | answer | verb | contesto, contestas, contesta, contestar, contestado | No *contesta*. = He's not answering.
+haber | avoir (passé composé) | verb | he, has, ha, hemos, han, haber, había, habido | *He* comido. = J'ai mangé. ; ¿*Has* visto a Carlos? = Tu as vu Carlos ?
+parecer | sembler | verb | parece, pareces, parecen, parecer | *Pareces* cansado. = Tu as l'air fatigué. ; Me *parece* bien. = Ça me paraît bien.
+elegir | choisir | verb | elijo, eliges, elige, elegir, elegido | *Elige* una tarjeta. = Choisis une carte.
+cambiar | changement, changer | verb | cambio, cambias, cambia, cambiar, cambiado, cambiamos | ¡Has *cambiado*! = Tu as changé !
+seguir | continuer; suivre | verb | sigo, sigues, sigue, seguir, seguido | ¡*Sigue*! = Continue ! ; El perro *sigue* al niño. = Le chien suit l'enfant.
+parar | arrêter, arrêt | verb | paro, paras, para, parar, parado | ¡*Para*! = Stop ! ; El autobús *para* aquí. = Le bus s'arrête ici.
+usar | utiliser | verb | uso, usas, usa, usar, usado | ¿Puedo *usar* tu teléfono? = Je peux utiliser ton téléphone ?
+mostrar | montrer; spectacle | verb | muestro, muestras, muestra, mostrar, mostrado, mostró | Te *muestro* mi casa. = Je vais te montrer ma maison.
+contar | raconter; compter | verb | cuento, cuentas, cuenta, contar, contado | ¡*Cuenta*! = Dis-moi ! ; *Cuento* el dinero. = Je compte l'argent.
+historia | histoire (récit et passé) | noun · una | historia | Es una *historia* bonita. = C'est une jolie histoire.
+vender | vendre | verb | vendo, vendes, vende, vender, vendido | *Vende* su coche. = Il vend sa voiture.
+perder | perdre; rater | verb | pierdo, pierdes, pierde, perder, perdido | He *perdido* las llaves. = J'ai perdu mes clés. ; He *perdido* el tren. = J'ai raté le train.
+conducir | conduire | verb | conduzco, conduces, conduce, conducir, conducido | ¿Sabes *conducir*? = Tu sais conduire ?
+dejar | laisser | verb | dejo, dejas, deja, dejar, dejado | *Dejo* la llave aquí. = Je laisse la clé ici.
+preguntar | demander | verb | pregunto, preguntas, pregunta, preguntar, preguntado | *Pregunto* a Carlos. = Je demande à Carlos.
+contestar | réponse, répondre | verb | contesto, contestas, contesta, contestar, contestado | No *contesta*. = Il ne répond pas.
 
 @unit En el restaurante
-camarero | waiter | noun · un | camarero, camarera | El *camarero* viene. = The waiter is coming.
-carta | menu; letter | noun · una | carta | La *carta*, por favor. = The menu, please.
-pedir | order; ask for | verb | pido, pides, pide, pedimos, piden, pedir, pedido | ¿Quieren *pedir*? = Would you like to order?
-ensalada | salad | noun · una | ensalada | Quiero una *ensalada*. = I'd like a salad.
-pollo | chicken | noun · un | pollo | Tomo el *pollo*. = I'll have the chicken.
-pizza | pizza | noun · una | pizza | ¿Pedimos una *pizza*? = Shall we order a pizza?
-postre | dessert | noun · un | postre | ¿Y de *postre*? = And for dessert?
-cuenta | bill | noun · la | cuenta | La *cuenta*, por favor. = The bill, please.
-reservar | book | verb | reservo, reservas, reserva, reservar, reservado | He *reservado* una mesa. = I've booked a table.
-delicioso | delicious | adjective | delicioso, deliciosa, deliciosos | ¡Está *delicioso*! = It's delicious!
+camarero | serveur | noun · un | camarero, camarera | El *camarero* viene. = Le serveur arrive.
+carta | carte (menu); lettre | noun · una | carta | La *carta*, por favor. = La carte, s'il vous plaît.
+pedir | commander; demander | verb | pido, pides, pide, pedimos, piden, pedir, pedido | ¿Quieren *pedir*? = Vous voulez commander ?
+ensalada | salade | noun · una | ensalada | Quiero una *ensalada*. = Je voudrais une salade.
+pollo | poulet | noun · un | pollo | Tomo el *pollo*. = Je vais prendre le poulet.
+pizza | pizza | noun · una | pizza | ¿Pedimos una *pizza*? = On commande une pizza ?
+postre | dessert | noun · un | postre | ¿Y de *postre*? = Et en dessert ?
+cuenta | addition, facture | noun · la | cuenta | La *cuenta*, por favor. = L'addition, s'il vous plaît.
+reservar | livre | verb | reservo, reservas, reserva, reservar, reservado | He *reservado* una mesa. = J'ai réservé une table.
+delicioso | délicieux | adjective | delicioso, deliciosa, deliciosos | ¡Está *delicioso*! = C'est délicieux !
 
 @unit Palabras útiles
-sobre todo | above all | adverb | todo | Me gusta sobre *todo* el chocolate. = I especially like chocolate.
-contra | against | word | contra | Estoy en *contra*. = I'm against it.
-momento | moment | noun · un | momento | Un *momento*, por favor. = One moment, please.
-principio | beginning | noun · un | principio | Al *principio* es difícil. = At the beginning it's hard.
-fin | end | noun · un | fin | Es el *fin* de la película. = It's the end of the film.
-futuro | future | noun · un | futuro | Pienso en el *futuro*. = I'm thinking about the future.
-cuidado | care, careful | noun · un | cuidado | ¡*Cuidado*! = Careful!
-mismo | same | adjective | mismo, misma | Es el *mismo* libro. = It's the same book.
-alguien | someone | pronoun | alguien | ¿Hay *alguien*? = Is anyone there?
-algo | something | pronoun | algo | ¿Quieres *algo*? = Do you want something?
-nadie | nobody, no one | pronoun | nadie | No hay *nadie*. = There's nobody here.
-ninguno | no, none | adjective | ninguno, ninguna, ningún | No tengo *ningún* problema. = I don't have any problem.
+sobre todo | avant tout | adverb | todo | Me gusta sobre *todo* el chocolate. = J'aime surtout le chocolat.
+contra | contre | word | contra | Estoy en *contra*. = Je suis contre.
+momento | moment | noun · un | momento | Un *momento*, por favor. = Un instant, s'il vous plaît.
+principio | début | noun · un | principio | Al *principio* es difícil. = Au début, c'est dur.
+fin | fin, finir | noun · un | fin | Es el *fin* de la película. = C'est la fin du film.
+futuro | avenir | noun · un | futuro | Pienso en el *futuro*. = Je pense à l'avenir.
+cuidado | soin, prudent | noun · un | cuidado | ¡*Cuidado*! = Attention !
+mismo | même | adjective | mismo, misma | Es el *mismo* libro. = C'est le même livre.
+alguien | quelqu'un | pronoun | alguien | ¿Hay *alguien*? = Il y a quelqu'un ?
+algo | quelque chose | pronoun | algo | ¿Quieres *algo*? = Tu veux quelque chose ?
+nadie | personne | pronoun | nadie | No hay *nadie*. = Il n'y a personne ici.
+ninguno | non, aucun | adjective | ninguno, ninguna, ningún | No tengo *ningún* problema. = Je n'ai aucun problème.
 
 @unit El carácter
-inteligente | intelligent, clever | adjective | inteligente | Es muy *inteligente*. = She's very clever.
-malo | bad, nasty | adjective | malo, mala, mal | El perro no es *malo*. = The dog isn't nasty.
-serio | serious | adjective | serio, seria | ¿En *serio*? = Seriously?
-tímido | shy | adjective | tímido, tímida | Mi hijo es *tímido*. = My son is shy.
-educado | polite | adjective | educado, educada | Es muy *educado*. = He's very polite.
-curioso | curious | adjective | curioso, curiosa, curiosos | Los niños son *curiosos*. = Children are curious.
-perezoso | lazy | adjective | perezoso, perezosa | Mi gato es *perezoso*. = My cat is lazy.
-genial | great | adjective | genial, geniales | ¡Es *genial*! = That's great!
-perfecto | perfect | adjective | perfecto, perfecta | Es *perfecto*. = It's perfect.
-famoso | famous | adjective | famoso, famosa | Madrid es una ciudad *famosa*. = Madrid is a famous city.
-antiguo | old, ancient | adjective | antiguo, antigua | Es una ciudad *antigua*. = It's an old city.
-moderno | modern | adjective | moderno, moderna | Es una casa *moderna*. = It's a modern house.
-divertido | fun, funny | adjective | divertido, divertida | ¡Es *divertido*! = It's fun!
+inteligente | intelligent | adjective | inteligente | Es muy *inteligente*. = Elle est très intelligente.
+malo | mauvais, méchant | adjective | malo, mala, mal | El perro no es *malo*. = Le chien n'est pas méchant.
+serio | sérieux | adjective | serio, seria | ¿En *serio*? = Sérieusement ?
+tímido | timide | adjective | tímido, tímida | Mi hijo es *tímido*. = Mon fils est timide.
+educado | poli | adjective | educado, educada | Es muy *educado*. = Il est très poli.
+curioso | curieux | adjective | curioso, curiosa, curiosos | Los niños son *curiosos*. = Les enfants sont curieux.
+perezoso | paresseux | adjective | perezoso, perezosa | Mi gato es *perezoso*. = Mon chat est paresseux.
+genial | super, génial | adjective | genial, geniales | ¡Es *genial*! = C'est génial !
+perfecto | parfait | adjective | perfecto, perfecta | Es *perfecto*. = C'est parfait.
+famoso | célèbre | adjective | famoso, famosa | Madrid es una ciudad *famosa*. = Madrid est une ville célèbre.
+antiguo | vieux, ancien | adjective | antiguo, antigua | Es una ciudad *antigua*. = C'est une vieille ville.
+moderno | moderne | adjective | moderno, moderna | Es una casa *moderna*. = C'est une maison moderne.
+divertido | amusant, drôle | adjective | divertido, divertida | ¡Es *divertido*! = C'est amusant !
 
 @unit Las profesiones
-dependiente | shop assistant | noun · un | dependiente, dependienta | La *dependienta* es amable. = The shop assistant is kind.
-actor | actor | noun · un | actor, actriz | Es un *actor* famoso. = He's a famous actor.
-cantante | singer | noun · un | cantante | Es *cantante*. = She's a singer.
-policía | police; police officer | noun · la | policía | ¡Llamen a la *policía*! = Call the police!
-abogado | lawyer | noun · un | abogado, abogada | Mi hermana es *abogada*. = My sister is a lawyer.
-ingeniero | engineer | noun · un | ingeniero, ingeniera | Es *ingeniero*. = He's an engineer.
-enfermero | nurse | noun · un | enfermero, enfermera | Trabaja de *enfermera*. = She works as a nurse.
-cocinero | cook | noun · un | cocinero, cocinera | Mi padre es un buen *cocinero*. = My father is a good cook.
-artista | artist | noun · un | artista | Es *artista*. = She's an artist.
-periodista | journalist | noun · un | periodista | Quiere ser *periodista*. = He wants to be a journalist.
+dependiente | vendeur | noun · un | dependiente, dependienta | La *dependienta* es amable. = La vendeuse est aimable.
+actor | acteur | noun · un | actor, actriz | Es un *actor* famoso. = C'est un acteur célèbre.
+cantante | chanteur | noun · un | cantante | Es *cantante*. = Elle est chanteuse.
+policía | police; policier | noun · la | policía | ¡Llamen a la *policía*! = Appelle la police !
+abogado | avocat | noun · un | abogado, abogada | Mi hermana es *abogada*. = Ma sœur est avocate.
+ingeniero | ingénieur | noun · un | ingeniero, ingeniera | Es *ingeniero*. = Il est ingénieur.
+enfermero | infirmier, infirmière | noun · un | enfermero, enfermera | Trabaja de *enfermera*. = Elle est infirmière.
+cocinero | cuisiner, cuisinier | noun · un | cocinero, cocinera | Mi padre es un buen *cocinero*. = Mon père est bon cuisinier.
+artista | artiste | noun · un | artista | Es *artista*. = C'est une artiste.
+periodista | journaliste | noun · un | periodista | Quiere ser *periodista*. = Il veut être journaliste.
 
 @unit Los países
-Europa | Europe | noun · una | Europa | España está en *Europa*. = Spain is in Europe.
-Francia | France | noun · una | Francia | Vive en *Francia*. = He lives in France.
-Italia | Italy | noun · una | Italia | Vamos a *Italia* este verano. = We're going to Italy this summer.
-Alemania | Germany | noun · una | Alemania | Trabaja en *Alemania*. = She works in Germany.
-Suiza | Switzerland | noun · una | Suiza | Vivo en *Suiza*. = I live in Switzerland.
-francés | French | adjective | francés, francesa | Habla *francés*. = She speaks French.
-italiano | Italian | adjective | italiano, italiana | Me gusta la comida *italiana*. = I love Italian food.
-alemán | German | adjective | alemán, alemana | Habla *alemán*. = He speaks German.
-mundo | world | noun · un | mundo | ¡Es el país más bonito del *mundo*! = It's the most beautiful country in the world!
+Europa | Europe | noun · una | Europa | España está en *Europa*. = L'Espagne est en Europe.
+Francia | France | noun · una | Francia | Vive en *Francia*. = Il vit en France.
+Italia | Italie | noun · una | Italia | Vamos a *Italia* este verano. = On va en Italie cet été.
+Alemania | Allemagne | noun · una | Alemania | Trabaja en *Alemania*. = Elle travaille en Allemagne.
+Suiza | Suisse | noun · una | Suiza | Vivo en *Suiza*. = J'habite en Suisse.
+francés | français | adjective | francés, francesa | Habla *francés*. = Elle parle français.
+italiano | italien | adjective | italiano, italiana | Me gusta la comida *italiana*. = J'adore la cuisine italienne.
+alemán | allemand | adjective | alemán, alemana | Habla *alemán*. = Il parle allemand.
+mundo | monde | noun · un | mundo | ¡Es el país más bonito del *mundo*! = C'est le plus beau pays du monde !
 
 @unit ¡Socorro!
-socorro | help! | greeting | socorro | ¡*Socorro*! = Help!
-emergencia | emergency | noun · una | emergencia | ¡Es una *emergencia*! = It's an emergency!
-accidente | accident | noun · un | accidente | Ha habido un *accidente*. = There's been an accident.
-peligro | danger | noun · un | peligro | No hay *peligro*. = There's no danger.
-ladrón | thief | noun · un | ladrón | ¡Al *ladrón*! = Stop, thief!
-herido | injured | adjective | herido, herida | Está *herido*. = He's injured.
-ambulancia | ambulance | noun · una | ambulancia | ¡Llamen a una *ambulancia*! = Call an ambulance!
-fuego | fire | noun · un | fuego | ¡*Fuego*! = Fire!
-bombero | firefighter | noun · un | bombero, bomberos | Llegan los *bomberos*. = The firefighters are coming.
+socorro | au secours ! | greeting | socorro | ¡*Socorro*! = Au secours !
+emergencia | urgence | noun · una | emergencia | ¡Es una *emergencia*! = C'est une urgence !
+accidente | accident | noun · un | accidente | Ha habido un *accidente*. = Il y a eu un accident.
+peligro | danger | noun · un | peligro | No hay *peligro*. = Il n'y a pas de danger.
+ladrón | voleur | noun · un | ladrón | ¡Al *ladrón*! = Au voleur !
+herido | blessé | adjective | herido, herida | Está *herido*. = Il est blessé.
+ambulancia | ambulance | noun · una | ambulancia | ¡Llamen a una *ambulancia*! = Appelle une ambulance !
+fuego | feu | noun · un | fuego | ¡*Fuego*! = Au feu !
+bombero | pompier | noun · un | bombero, bomberos | Llegan los *bomberos*. = Les pompiers arrivent.
 
 @unit Tener razón
-opinión | opinion | noun · una | opinión | En mi *opinión*, es una buena idea. = In my opinion, it's a good idea.
-razón | reason; right (tener razón) | noun · una | razón | Tienes *razón*. = You're right.
-verdad | truth | noun · la | verdad | Es la *verdad*. = It's the truth.
-mentir | lie | verb | miento, mientes, miente, mentir, mentido | ¡*Mientes*! = You're lying!
-permitir | allow | verb | permite, permitir, permitido | No está *permitido*. = It's not allowed.
-prohibido | forbidden | adjective | prohibido, prohibida | Está *prohibido*. = It's forbidden.
-conseguir | manage, get | verb | consigo, consigues, consigue, conseguir, conseguido | No *consigo* dormir. = I can't manage to sleep.
-acuerdo | agreement (de acuerdo = OK) | noun · un | acuerdo | ¡De *acuerdo*! = OK! ; Estoy de *acuerdo*. = I agree.
+opinión | avis, opinion | noun · una | opinión | En mi *opinión*, es una buena idea. = À mon avis, c'est une bonne idée.
+razón | raison (tener razón = avoir raison) | noun · una | razón | Tienes *razón*. = Tu as raison.
+verdad | vérité | noun · la | verdad | Es la *verdad*. = C'est la vérité.
+mentir | mentir, mensonge; être allongé | verb | miento, mientes, miente, mentir, mentido | ¡*Mientes*! = Tu mens !
+permitir | permettre | verb | permite, permitir, permitido | No está *permitido*. = Ce n'est pas autorisé.
+prohibido | interdit | adjective | prohibido, prohibida | Está *prohibido*. = C'est interdit.
+conseguir | réussir, obtenir | verb | consigo, consigues, consigue, conseguir, conseguido | No *consigo* dormir. = Je n'arrive pas à dormir.
+acuerdo | accord (de acuerdo = d'accord) | noun · un | acuerdo | ¡De *acuerdo*! = OK ! ; Estoy de *acuerdo*. = Je suis d'accord.
 
 @unit Lento y rápido
-lento | slow | adjective | lento, lenta | El autobús es *lento*. = The bus is slow.
-rápido | fast | adjective | rápido, rápida | El tren es *rápido*. = The train is fast.
-suave | soft | adjective | suave | La cama es *suave*. = The bed is soft.
-duro | hard | adjective | duro, dura | ¡Es *duro*! = It's hard!
-pesado | heavy | adjective | pesado, pesada | Mi maleta es *pesada*. = My suitcase is heavy.
-ligero | light | adjective | ligero, ligera | Esta bolsa es *ligera*. = This bag is light.
-fresco | fresh; cool | adjective | fresco, fresca | El pan está *fresco*. = The bread is fresh.
-ruido | noise | noun · un | ruido | Hay demasiado *ruido*. = There's too much noise.
-silencio | silence | noun · un | silencio | *Silencio*, por favor. = Quiet, please.
-sabor | taste | noun · un | sabor | Tiene buen *sabor*. = It tastes good.
-fuera | outside | adverb | fuera | Los niños juegan *fuera*. = The children are playing outside.
-dentro | inside | adverb | dentro | ¡Ven *dentro*! = Come inside!
+lento | lent | adjective | lento, lenta | El autobús es *lento*. = Le bus est lent.
+rápido | vite, rapide | adjective | rápido, rápida | El tren es *rápido*. = Le train est rapide.
+suave | doux, mou | adjective | suave | La cama es *suave*. = Le lit est moelleux.
+duro | dur, difficile | adjective | duro, dura | ¡Es *duro*! = C'est dur !
+pesado | lourd | adjective | pesado, pesada | Mi maleta es *pesada*. = Ma valise est lourde.
+ligero | lumière | adjective | ligero, ligera | Esta bolsa es *ligera*. = Ce sac est léger.
+fresco | frais; cool | adjective | fresco, fresca | El pan está *fresco*. = Le pain est frais.
+ruido | bruit | noun · un | ruido | Hay demasiado *ruido*. = Il y a trop de bruit.
+silencio | silence | noun · un | silencio | *Silencio*, por favor. = Silence, s'il vous plaît.
+sabor | goûter, goût | noun · un | sabor | Tiene buen *sabor*. = C'est bon.
+fuera | dehors | adverb | fuera | Los niños juegan *fuera*. = Les enfants jouent dehors.
+dentro | à l'intérieur | adverb | dentro | ¡Ven *dentro*! = Rentre !
 
 @unit De viaje
-taxi | taxi | noun · un | taxi | ¿Tomamos un *taxi*? = Shall we take a taxi?
-bajar | go down, get off | verb | bajo, bajas, baja, bajar, bajado | *Bajo* aquí. = I'm getting off here.
-subir | go up, get on | verb | subo, subes, sube, subir, subido | *Subo* al autobús. = I'm getting on the bus.
-parada | stop | noun · una | parada | Bajo en la próxima *parada*. = I'm getting off at the next stop.
-billete | ticket | noun · un | billete | Un *billete*, por favor. = A ticket, please.
-retraso | delay | noun · un | retraso | El tren tiene *retraso*. = The train is late.
-andén | platform | noun · un | andén | El tren sale del *andén* dos. = The train leaves from platform two.
-moto | motorbike | noun · una | moto | Tiene una *moto* roja. = He has a red motorbike.
-bicicleta | bicycle | noun · una | bicicleta, bici | Voy al trabajo en *bicicleta*. = I cycle to work.
-aparcamiento | car park | noun · un | aparcamiento | El *aparcamiento* está lleno. = The car park is full.
-gasolina | petrol | noun · una | gasolina | No hay más *gasolina*. = There's no more petrol.
-prisa | hurry | noun · una | prisa | Tengo *prisa*. = I'm in a hurry.
+taxi | taxi | noun · un | taxi | ¿Tomamos un *taxi*? = On prend un taxi ?
+bajar | descendre | verb | bajo, bajas, baja, bajar, bajado | *Bajo* aquí. = Je descends ici.
+subir | monter | verb | subo, subes, sube, subir, subido | *Subo* al autobús. = Je monte dans le bus.
+parada | arrêter, arrêt | noun · una | parada | Bajo en la próxima *parada*. = Je descends au prochain arrêt.
+billete | billet | noun · un | billete | Un *billete*, por favor. = Un billet, s'il vous plaît.
+retraso | retard | noun · un | retraso | El tren tiene *retraso*. = Le train est en retard.
+andén | quai | noun · un | andén | El tren sale del *andén* dos. = Le train part du quai deux.
+moto | moto | noun · una | moto | Tiene una *moto* roja. = Il a une moto rouge.
+bicicleta | vélo | noun · una | bicicleta, bici | Voy al trabajo en *bicicleta*. = Je vais au travail à vélo.
+aparcamiento | parking | noun · un | aparcamiento | El *aparcamiento* está lleno. = Le parking est plein.
+gasolina | essence | noun · una | gasolina | No hay más *gasolina*. = Il n'y a plus d'essence.
+prisa | se dépêcher | noun · una | prisa | Tengo *prisa*. = Je suis pressé.
 
 @unit La fruta
-naranja | orange | noun · una | naranja, naranjas | Como una *naranja*. = I'm eating an orange.
-zumo | juice | noun · un | zumo | Un *zumo* de naranja, por favor. = An orange juice, please.
-plátano | banana | noun · un | plátano, plátanos | Compro *plátanos*. = I'm buying bananas.
-fresa | strawberry | noun · una | fresa, fresas | Un helado de *fresa*. = A strawberry ice cream.
-limón | lemon | noun · un | limón | Un té con *limón*. = A lemon tea.
-zanahoria | carrot | noun · una | zanahoria | Como una *zanahoria*. = I'm eating a carrot.
-sopa | soup | noun · una | sopa | Una *sopa* caliente. = A hot soup.
-cebolla | onion | noun · una | cebolla | Una sopa de *cebolla*. = An onion soup.
-pimienta | pepper | noun · la | pimienta | Sal y *pimienta*. = Salt and pepper.
-mermelada | jam | noun · una | mermelada | Pan con *mermelada*. = Bread with jam.
-mediodía | midday | noun · el | mediodía | Comemos a *mediodía*. = We eat at midday.
-bocadillo | sandwich | noun · un | bocadillo | Como un *bocadillo* a mediodía. = I eat a sandwich at midday.
-jamón | ham | noun · un | jamón | Un bocadillo de *jamón*. = A ham sandwich.
-cortar | cut | verb | corto, cortas, corta, cortar, cortado | *Corto* el pan. = I'm cutting the bread.
+naranja | orange | noun · una | naranja, naranjas | Como una *naranja*. = Je mange une orange.
+zumo | jus | noun · un | zumo | Un *zumo* de naranja, por favor. = Un jus d'orange, s'il vous plaît.
+plátano | banane | noun · un | plátano, plátanos | Compro *plátanos*. = J'achète des bananes.
+fresa | fraise | noun · una | fresa, fresas | Un helado de *fresa*. = Une glace à la fraise.
+limón | citron | noun · un | limón | Un té con *limón*. = Un thé au citron.
+zanahoria | carotte | noun · una | zanahoria | Como una *zanahoria*. = Je mange une carotte.
+sopa | soupe | noun · una | sopa | Una *sopa* caliente. = Une soupe chaude.
+cebolla | oignon | noun · una | cebolla | Una sopa de *cebolla*. = Une soupe à l'oignon.
+pimienta | poivre | noun · la | pimienta | Sal y *pimienta*. = Sel et poivre.
+mermelada | confiture | noun · una | mermelada | Pan con *mermelada*. = Du pain avec de la confiture.
+mediodía | midi | noun · el | mediodía | Comemos a *mediodía*. = On mange à midi.
+bocadillo | sandwich | noun · un | bocadillo | Como un *bocadillo* a mediodía. = Je mange un sandwich à midi.
+jamón | jambon | noun · un | jamón | Un bocadillo de *jamón*. = Un sandwich au jambon.
+cortar | couper | verb | corto, cortas, corta, cortar, cortado | *Corto* el pan. = Je coupe le pain.
 
 @unit Tomar y dar
-guardar | keep, put away | verb | guardo, guardas, guarda, guardar, guardado | *Guardo* este libro. = I'm keeping this book.
-esconder | hide | verb | escondo, escondes, esconde, esconden, esconder, escondido | ¿Dónde *escondes* el chocolate? = Where do you hide the chocolate?
-empujar | push | verb | empujo, empuja, empujar | *Empujar*. = Push. (on doors)
-tirar | pull; throw away | verb | tiro, tiras, tira, tirar, tirado, tires | *Tirar*. = Pull. (on doors) ; ¡No *tires* eso! = Don't throw that away!
-romper | break | verb | rompo, rompes, rompe, romper, roto, rota | He *roto* un vaso. = I broke a glass. ; El coche está *roto*. = The car is broken.
-arreglar | repair | verb | arreglo, arreglas, arregla, arreglar, arreglado | ¿Puedes *arreglar* mi bici? = Can you fix my bike?
-compartir | share | verb | comparto, compartes, comparte, compartimos, compartir, comparten | ¿*Compartimos* la pizza? = Shall we share the pizza?
-bolígrafo | pen | noun · un | bolígrafo, boli | ¿Tienes un *bolígrafo*? = Do you have a pen?
-prestar | lend | verb | presto, prestas, presta, prestar, prestado | ¿Me *prestas* el bolígrafo? = Can you lend me your pen?
-decidir | decide | verb | decido, decides, decide, decidir, decidido | *Decides* tú. = You decide.
-aceptar | accept | verb | acepto, aceptas, acepta, aceptar, aceptado | ¡*Acepto*! = I accept!
-prometer | promise | verb | prometo, prometes, promete, prometer, prometido | Te lo *prometo*. = I promise you.
-dibujar | draw | verb | dibujo, dibujas, dibuja, dibujar, dibujado | El niño *dibuja* una casa. = The child is drawing a house.
-mudarse | move house | verb | mudo, mudamos, mudarse, muda | Nos *mudamos* en junio. = We're moving in June.
-gritar | shout | verb | grito, gritas, grita, gritar, gritado, grites | ¡No *grites*! = Don't shout!
+guardar | garder, ranger | verb | guardo, guardas, guarda, guardar, guardado | *Guardo* este libro. = Je garde ce livre.
+esconder | cacher | verb | escondo, escondes, esconde, esconden, esconder, escondido | ¿Dónde *escondes* el chocolate? = Où caches-tu le chocolat ?
+empujar | pousser | verb | empujo, empuja, empujar | *Empujar*. = Poussez. (sur les portes)
+tirar | tirer; jeter | verb | tiro, tiras, tira, tirar, tirado, tires | *Tirar*. = Tirez. (sur les portes) ; ¡No *tires* eso! = Ne jette pas ça !
+romper | casser, pause | verb | rompo, rompes, rompe, romper, roto, rota | He *roto* un vaso. = J'ai cassé un verre. ; El coche está *roto*. = La voiture est en panne.
+arreglar | réparer | verb | arreglo, arreglas, arregla, arreglar, arreglado | ¿Puedes *arreglar* mi bici? = Tu peux réparer mon vélo ?
+compartir | partager | verb | comparto, compartes, comparte, compartimos, compartir, comparten | ¿*Compartimos* la pizza? = On partage la pizza ?
+bolígrafo | stylo | noun · un | bolígrafo, boli | ¿Tienes un *bolígrafo*? = Tu as un stylo ?
+prestar | prêter | verb | presto, prestas, presta, prestar, prestado | ¿Me *prestas* el bolígrafo? = Tu peux me prêter ton stylo ?
+decidir | décider | verb | decido, decides, decide, decidir, decidido | *Decides* tú. = C'est toi qui décides.
+aceptar | accepter | verb | acepto, aceptas, acepta, aceptar, aceptado | ¡*Acepto*! = J'accepte !
+prometer | promettre, promesse | verb | prometo, prometes, promete, prometer, prometido | Te lo *prometo*. = Je te le promets.
+dibujar | dessiner | verb | dibujo, dibujas, dibuja, dibujar, dibujado | El niño *dibuja* una casa. = L'enfant dessine une maison.
+mudarse | déménager | verb | mudo, mudamos, mudarse, muda | Nos *mudamos* en junio. = On déménage en juin.
+gritar | crier | verb | grito, gritas, grita, gritar, gritado, grites | ¡No *grites*! = Ne crie pas !
 
 @unit El deporte
-equipo | team | noun · un | equipo, equipos | ¡Mi *equipo* ha ganado! = My team won!
-partido | match | noun · un | partido | ¿Vemos el *partido* esta noche? = Shall we watch the match tonight?
-jugador | player | noun · un | jugador, jugadora, jugadores | Es un buen *jugador*. = He's a good player.
-pelota | ball | noun · una | pelota, balón | Los niños juegan a la *pelota*. = The children are playing ball.
-piscina | swimming pool | noun · una | piscina | Voy a la *piscina*. = I'm going to the pool.
-paseo | walk | noun · un | paseo | ¿Damos un *paseo*? = Shall we go for a walk?
-carrera | race; degree | noun · una | carrera | Ha ganado la *carrera*. = He won the race.
-gimnasio | gym | noun · un | gimnasio | Voy al *gimnasio* cada día. = I go to the gym every day.
+equipo | équipe | noun · un | equipo, equipos | ¡Mi *equipo* ha ganado! = Mon équipe a gagné !
+partido | match; allumette | noun · un | partido | ¿Vemos el *partido* esta noche? = On regarde le match ce soir ?
+jugador | joueur | noun · un | jugador, jugadora, jugadores | Es un buen *jugador*. = C'est un bon joueur.
+pelota | balle, ballon | noun · una | pelota, balón | Los niños juegan a la *pelota*. = Les enfants jouent au ballon.
+piscina | piscine | noun · una | piscina | Voy a la *piscina*. = Je vais à la piscine.
+paseo | marcher, promenade | noun · un | paseo | ¿Damos un *paseo*? = On va se promener ?
+carrera | course; diplôme | noun · una | carrera | Ha ganado la *carrera*. = Il a gagné la course.
+gimnasio | salle de sport | noun · un | gimnasio | Voy al *gimnasio* cada día. = Je vais à la salle tous les jours.
 
 @unit Los amigos
-pareja | couple; partner | noun · una | pareja | Es mi *pareja*. = This is my partner. ; Son una *pareja* bonita. = They're a lovely couple.
-cita | appointment, date | noun · una | cita | Tengo una *cita* con el médico. = I have a doctor's appointment.
-besar | kiss | verb | besas, besa, besar, besado | Ella *besa* al niño. = She kisses the child.
-beso | kiss | noun · un | beso, besos | ¡*Besos*! = Kisses!
-abrazo | hug | noun · un | abrazo, abrazos | ¡Un *abrazo*! = Hugs!
-odiar | hate | verb | odio, odias, odia, odiar, odiado | *Odio* la lluvia. = I hate rain.
-echar de menos | miss | verb | echo | Te *echo* de ^menos{less}. = I miss you.
-suerte | luck | noun · la | suerte | ¡Buena *suerte*! = Good luck! ; ¡Qué *suerte*! = How lucky!
-pena | pity; sorrow | noun · una | pena | ¡Qué *pena*! = What a pity!
-desgraciadamente | unfortunately | adverb | desgraciadamente | *Desgraciadamente* no puedo venir. = Unfortunately I can't come.
+pareja | couple; partenaire | noun · una | pareja | Es mi *pareja*. = C'est mon compagnon. ; Son una *pareja* bonita. = Ils forment un couple adorable.
+cita | rendez-vous | noun · una | cita | Tengo una *cita* con el médico. = J'ai rendez-vous chez le médecin.
+besar | bisou, embrasser | verb | besas, besa, besar, besado | Ella *besa* al niño. = Elle embrasse l'enfant.
+beso | bisou, embrasser | noun · un | beso, besos | ¡*Besos*! = Bisous !
+abrazo | câlin, serrer dans ses bras | noun · un | abrazo, abrazos | ¡Un *abrazo*! = Bisous !
+odiar | détester | verb | odio, odias, odia, odiar, odiado | *Odio* la lluvia. = Je déteste la pluie.
+echar de menos | manquer, rater | verb | echo | Te *echo* de ^menos{moins}. = Tu me manques.
+suerte | chance | noun · la | suerte | ¡Buena *suerte*! = Bonne chance ! ; ¡Qué *suerte*! = Quelle chance !
+pena | pitié; chagrin | noun · una | pena | ¡Qué *pena*! = Quel dommage !
+desgraciadamente | malheureusement | adverb | desgraciadamente | *Desgraciadamente* no puedo venir. = Malheureusement, je ne peux pas venir.
 
 @unit El tiempo pasa
-segundo | second | noun · un | segundo, segundos | Espera dos *segundos*. = Wait two seconds.
-fecha | date | noun · una | fecha | ¿Qué *fecha* es hoy? = What's the date today?
-época | time, era | noun · una | época | En esa *época* vivía en Madrid. = At that time I lived in Madrid.
-ejemplo | example | noun · un | ejemplo | ¿Por *ejemplo*? = For example?
-manera | way | noun · una | manera, maneras | De todas *maneras*, voy. = Anyway, I'm going.
-parte | part | noun · una | parte | Una *parte* de la casa es vieja. = Part of the house is old.
-medio | middle | noun · el | medio | En *medio* de la calle. = In the middle of the street.
-final | end | noun · el | final | Al *final* de la calle. = At the end of the street.
+segundo | deuxième; seconde | noun · un | segundo, segundos | Espera dos *segundos*. = Attends deux secondes.
+fecha | date; rendez-vous | noun · una | fecha | ¿Qué *fecha* es hoy? = On est le combien aujourd'hui ?
+época | époque | noun · una | época | En esa *época* vivía en Madrid. = À l'époque, j'habitais à Madrid.
+ejemplo | exemple | noun · un | ejemplo | ¿Por *ejemplo*? = Par exemple ?
+manera | chemin, façon | noun · una | manera, maneras | De todas *maneras*, voy. = De toute façon, j'y vais.
+parte | partie | noun · una | parte | Una *parte* de la casa es vieja. = Une partie de la maison est ancienne.
+medio | milieu | noun · el | medio | En *medio* de la calle. = Au milieu de la rue.
+final | fin, finir | noun · el | final | Al *final* de la calle. = Au bout de la rue.
 
 @unit El dinero
-moneda | coin | noun · una | moneda, monedas | ¿Tienes *monedas*? = Do you have any coins?
-caja | till; box | noun · una | caja | Se paga en la *caja*. = You pay at the till.
-gratis | free (no cost) | adverb | gratis | ¡Es *gratis*! = It's free!
-sueldo | salary | noun · un | sueldo | Tiene un buen *sueldo*. = He has a good salary.
-alquiler | rent | noun · un | alquiler | El *alquiler* es demasiado caro. = The rent is too expensive.
-alquilar | rent | verb | alquilo, alquilas, alquila, alquilamos, alquilar, alquilado | *Alquilamos* un coche. = We're renting a car.
-factura | bill | noun · una | factura | Pago la *factura*. = I'm paying the bill.
-rebajas | sales | noun · las | rebajas | ¡Hay *rebajas*! = The sales are on!
-oferta | offer | noun · una | oferta | Está en *oferta*. = It's on offer.
+moneda | pièce de monnaie | noun · una | moneda, monedas | ¿Tienes *monedas*? = Tu as de la monnaie ?
+caja | caisse; boîte | noun · una | caja | Se paga en la *caja*. = On paie à la caisse.
+gratis | gratuit | adverb | gratis | ¡Es *gratis*! = C'est gratuit !
+sueldo | salaire | noun · un | sueldo | Tiene un buen *sueldo*. = Il a un bon salaire.
+alquiler | louer, loyer | noun · un | alquiler | El *alquiler* es demasiado caro. = Le loyer est trop cher.
+alquilar | louer, loyer | verb | alquilo, alquilas, alquila, alquilamos, alquilar, alquilado | *Alquilamos* un coche. = On loue une voiture.
+factura | addition, facture | noun · una | factura | Pago la *factura*. = Je paie l'addition.
+rebajas | ventes, soldes | noun · las | rebajas | ¡Hay *rebajas*! = Ce sont les soldes !
+oferta | offrir, offre | noun · una | oferta | Está en *oferta*. = C'est en promotion.
 
 @unit Los objetos
-objeto | object | noun · un | objeto | Es un *objeto* muy viejo. = It's a very old object.
-cuaderno | notebook | noun · un | cuaderno | Escribo en mi *cuaderno*. = I'm writing in my notebook.
-periódico | newspaper | noun · un | periódico | Mi padre lee el *periódico*. = My father is reading the newspaper.
-imagen | picture | noun · una | imagen | Mira esta *imagen*. = Look at this picture.
-espejo | mirror | noun · un | espejo | Se mira en el *espejo*. = He's looking at himself in the mirror.
-jabón | soap | noun · un | jabón | Lávate las manos con *jabón*. = Wash your hands with soap.
-toalla | towel | noun · una | toalla | ¿Dónde está mi *toalla*? = Where's my towel?
-paraguas | umbrella | noun · un | paraguas | Toma el *paraguas*, llueve. = Take the umbrella, it's raining.
-bolsillo | pocket | noun · un | bolsillo | Las llaves están en mi *bolsillo*. = The keys are in my pocket.
-cartera | wallet | noun · una | cartera | He perdido la *cartera*. = I've lost my wallet.
-planta | plant | noun · una | planta, plantas | Hay *plantas* en la cocina. = There are plants in the kitchen.
-televisión | TV | noun · la | televisión, tele | Vemos la *televisión*. = We're watching TV.
-radio | radio | noun · la | radio | Escucho la *radio*. = I'm listening to the radio.
-lavadora | washing machine | noun · una | lavadora | La *lavadora* está rota. = The washing machine is broken.
-basura | rubbish | noun · la | basura | Tira la *basura*. = Take out the rubbish.
-calefacción | heating | noun · la | calefacción | La *calefacción* no funciona. = The heating isn't working.
+objeto | objet | noun · un | objeto | Es un *objeto* muy viejo. = C'est un objet très ancien.
+cuaderno | cahier | noun · un | cuaderno | Escribo en mi *cuaderno*. = J'écris dans mon cahier.
+periódico | journal | noun · un | periódico | Mi padre lee el *periódico*. = Mon père lit le journal.
+imagen | image | noun · una | imagen | Mira esta *imagen*. = Regarde cette image.
+espejo | miroir | noun · un | espejo | Se mira en el *espejo*. = Il se regarde dans le miroir.
+jabón | savon | noun · un | jabón | Lávate las manos con *jabón*. = Lave-toi les mains avec du savon.
+toalla | serviette | noun · una | toalla | ¿Dónde está mi *toalla*? = Où est ma serviette ?
+paraguas | parapluie | noun · un | paraguas | Toma el *paraguas*, llueve. = Prends le parapluie, il pleut.
+bolsillo | poche | noun · un | bolsillo | Las llaves están en mi *bolsillo*. = Les clés sont dans ma poche.
+cartera | portefeuille | noun · una | cartera | He perdido la *cartera*. = J'ai perdu mon portefeuille.
+planta | plante | noun · una | planta, plantas | Hay *plantas* en la cocina. = Il y a des plantes dans la cuisine.
+televisión | télé | noun · la | televisión, tele | Vemos la *televisión*. = On regarde la télé.
+radio | radio | noun · la | radio | Escucho la *radio*. = J'écoute la radio.
+lavadora | machine à laver | noun · una | lavadora | La *lavadora* está rota. = La machine à laver est en panne.
+basura | ordures | noun · la | basura | Tira la *basura*. = Sors les poubelles.
+calefacción | chauffage | noun · la | calefacción | La *calefacción* no funciona. = Le chauffage ne marche pas.
 
 @unit Los animales
-insecto | insect | noun · un | insecto, insectos | ¡Hay un *insecto* en mi sopa! = There's an insect in my soup!
-abeja | bee | noun · una | abeja, abejas | Hay *abejas* en el jardín. = There are bees in the garden.
-mariposa | butterfly | noun · una | mariposa | ¡Mira la *mariposa*! = Look at the butterfly!
-serpiente | snake | noun · una | serpiente, serpientes | Tengo miedo de las *serpientes*. = I'm afraid of snakes.
-oso | bear | noun · un | oso, osos | Hay *osos* en el bosque. = There are bears in the forest.
-lobo | wolf | noun · un | lobo | El *lobo* tiene hambre. = The wolf is hungry.
-león | lion | noun · un | león | El *león* duerme. = The lion is sleeping.
-mono | monkey; cute | noun · un | mono, monos | Los *monos* comen plátanos. = Monkeys eat bananas.
-elefante | elephant | noun · un | elefante | El *elefante* es muy grande. = The elephant is very big.
-pato | duck | noun · un | pato, patos | Hay *patos* en el lago. = There are ducks on the lake.
-oveja | sheep | noun · una | oveja, ovejas | Las *ovejas* comen hierba. = The sheep are eating grass.
-cerdo | pig | noun · un | cerdo | El *cerdo* come mucho. = The pig eats a lot.
-conejo | rabbit | noun · un | conejo | El *conejo* come una zanahoria. = The rabbit is eating a carrot.
-ratón | mouse | noun · un | ratón | El gato ve un *ratón*. = The cat sees a mouse.
+insecto | insecte | noun · un | insecto, insectos | ¡Hay un *insecto* en mi sopa! = Il y a un insecte dans ma soupe !
+abeja | abeille | noun · una | abeja, abejas | Hay *abejas* en el jardín. = Il y a des abeilles dans le jardin.
+mariposa | papillon | noun · una | mariposa | ¡Mira la *mariposa*! = Regarde le papillon !
+serpiente | serpent | noun · una | serpiente, serpientes | Tengo miedo de las *serpientes*. = J'ai peur des serpents.
+oso | ours | noun · un | oso, osos | Hay *osos* en el bosque. = Il y a des ours dans la forêt.
+lobo | loup | noun · un | lobo | El *lobo* tiene hambre. = Le loup a faim.
+león | lion | noun · un | león | El *león* duerme. = Le lion dort.
+mono | singe; mignon | noun · un | mono, monos | Los *monos* comen plátanos. = Les singes mangent des bananes.
+elefante | éléphant | noun · un | elefante | El *elefante* es muy grande. = L'éléphant est très grand.
+pato | canard | noun · un | pato, patos | Hay *patos* en el lago. = Il y a des canards sur le lac.
+oveja | mouton | noun · una | oveja, ovejas | Las *ovejas* comen hierba. = Les moutons mangent de l'herbe.
+cerdo | cochon | noun · un | cerdo | El *cerdo* come mucho. = Le cochon mange beaucoup.
+conejo | lapin | noun · un | conejo | El *conejo* come una zanahoria. = Le lapin mange une carotte.
+ratón | souris | noun · un | ratón | El gato ve un *ratón*. = Le chat voit une souris.
 
 @unit En el campo
-pueblo | village | noun · un | pueblo | Es un *pueblo* pequeño. = It's a small village.
-colina | hill | noun · una | colina | La casa está en la *colina*. = The house is on the hill.
-costa | coast | noun · una | costa | Vamos a la *costa*. = We're going to the coast.
-arena | sand | noun · la | arena | La *arena* está caliente. = The sand is hot.
-ola | wave | noun · una | ola, olas | Las *olas* son grandes hoy. = The waves are big today.
-océano | ocean | noun · un | océano | El *océano* está frío. = The ocean is cold.
-húmedo | damp, humid | adjective | húmedo, húmeda | Hace un tiempo *húmedo*. = It's humid weather.
+pueblo | village | noun · un | pueblo | Es un *pueblo* pequeño. = C'est un petit village.
+colina | colline | noun · una | colina | La casa está en la *colina*. = La maison est sur la colline.
+costa | côte | noun · una | costa | Vamos a la *costa*. = On va sur la côte.
+arena | sable | noun · la | arena | La *arena* está caliente. = Le sable est chaud.
+ola | vague; faire signe | noun · una | ola, olas | Las *olas* son grandes hoy. = Les vagues sont grosses aujourd'hui.
+océano | océan | noun · un | océano | El *océano* está frío. = L'océan est froid.
+húmedo | humide | adjective | húmedo, húmeda | Hace un tiempo *húmedo*. = C'est un temps humide.
 
 @unit Más o menos
-menos | less, minus | adverb | menos | Es *menos* caro. = It's cheaper. ; Son las ocho *menos* cuarto. = It's quarter to eight.
-varios | several | adjective | varios, varias | Tengo *varios* amigos en Madrid. = I have several friends in Madrid.
-cada uno | each one | pronoun | uno | Cada *uno* tiene su libro. = Each one has their book.
-tanto | so much; so many | adverb | tanto, tanta, tantos, tantas | ¡Te quiero *tanto*! = I love you so much!
-de todos modos | anyway | adverb | modos | Voy de todos *modos*. = I'm going anyway.
-mientras | while | word | mientras | Leo *mientras* espero. = I read while I wait.
-si | if | word | si | *Si* llueve, me quedo en casa. = If it rains, I stay at home.
-o | or | word | o, u | ¿Té *o* café? = Tea or coffee?
+menos | moins | adverb | menos | Es *menos* caro. = C'est moins cher. ; Son las ocho *menos* cuarto. = Il est huit heures moins le quart.
+varios | plusieurs | adjective | varios, varias | Tengo *varios* amigos en Madrid. = J'ai plusieurs amis à Madrid.
+cada uno | chacun | pronoun | uno | Cada *uno* tiene su libro. = Chacun a son livre.
+tanto | tellement; tant de | adverb | tanto, tanta, tantos, tantas | ¡Te quiero *tanto*! = Je t'aime tellement !
+de todos modos | de toute façon | adverb | modos | Voy de todos *modos*. = J'y vais quand même.
+mientras | pendant que | word | mientras | Leo *mientras* espero. = Je lis en attendant.
+si | si | word | si | *Si* llueve, me quedo en casa. = S'il pleut, je reste à la maison.
+o | ou | word | o, u | ¿Té *o* café? = Thé ou café ?
 
 @unit Otros verbos útiles
-sonreír | smile | verb | sonrío, sonríes, sonríe, sonreír, sonreído | Ella *sonríe*. = She's smiling.
-sentarse | sit down | verb | siento, sienta, sentarse, sentado, sentada, sentados | Está *sentado* en una silla. = He's sitting on a chair.
-servir | serve; be useful | verb | sirve, sirven, servir, servido | ¿Para qué *sirve*? = What's it for?
-ofrecer | offer | verb | ofrezco, ofreces, ofrece, ofrecer, ofrecido | Te *ofrezco* un café. = I'll buy you a coffee.
-descubrir | discover | verb | descubro, descubres, descubre, descubrimos, descubrir, descubierto | *Descubrimos* la ciudad. = We're discovering the city.
-añadir | add | verb | añado, añades, añade, añadir, añadido | *Añade* un poco de sal. = Add a little salt.
-recuerdo | memory; souvenir | noun · un | recuerdo | Es un bonito *recuerdo*. = It's a nice memory.
-equivocarse | make a mistake | verb | equivoco, equivocas, equivocarse | Me *equivoco* a menudo. = I often make mistakes.
-sufrir | suffer | verb | sufro, sufres, sufre, sufrir, sufrido | *Sufre* mucho. = He's suffering a lot.
+sonreír | sourire | verb | sonrío, sonríes, sonríe, sonreír, sonreído | Ella *sonríe*. = Elle sourit.
+sentarse | s'asseoir | verb | siento, sienta, sentarse, sentado, sentada, sentados | Está *sentado* en una silla. = Il est assis sur une chaise.
+servir | servir; être utile | verb | sirve, sirven, servir, servido | ¿Para qué *sirve*? = Ça sert à quoi ?
+ofrecer | offrir, offre | verb | ofrezco, ofreces, ofrece, ofrecer, ofrecido | Te *ofrezco* un café. = Je t'offre un café.
+descubrir | découvrir | verb | descubro, descubres, descubre, descubrimos, descubrir, descubierto | *Descubrimos* la ciudad. = Nous découvrons la ville.
+añadir | ajouter | verb | añado, añades, añade, añadir, añadido | *Añade* un poco de sal. = Ajoute un peu de sel.
+recuerdo | souvenir | noun · un | recuerdo | Es un bonito *recuerdo*. = C'est un joli souvenir.
+equivocarse | se tromper | verb | equivoco, equivocas, equivocarse | Me *equivoco* a menudo. = Je fais souvent des erreurs.
+sufrir | souffrir | verb | sufro, sufres, sufre, sufrir, sufrido | *Sufre* mucho. = Il souffre beaucoup.
 
 @unit Los lugares
-biblioteca | library | noun · una | biblioteca | Trabajo en la *biblioteca*. = I work at the library.
-teatro | theatre | noun · un | teatro | Vamos al *teatro* el sábado. = We're going to the theatre on Saturday.
-estadio | stadium | noun · un | estadio | El *estadio* está lleno. = The stadium is full.
-ayuntamiento | town hall | noun · un | ayuntamiento | El *ayuntamiento* está en la plaza. = The town hall is in the square.
-instituto | secondary school | noun · un | instituto | Carlos va al *instituto*. = Carlos goes to secondary school.
-librería | bookshop | noun · una | librería | Compro un libro en la *librería*. = I'm buying a book at the bookshop.
-pastelería | cake shop | noun · una | pastelería | Los pasteles de la *pastelería* son deliciosos. = The cakes from the cake shop are delicious.
-peluquería | hairdresser's | noun · una | peluquería | Voy a la *peluquería*. = I'm going to the hairdresser's.
-deberes | homework | noun · los | deberes | ¿Has hecho los *deberes*? = Have you done your homework?
-ejercicio | exercise | noun · un | ejercicio | Haz este *ejercicio*. = Do this exercise.
-nota | mark; note | noun · una | nota | Tengo una buena *nota*. = I have a good mark.
-nivel | level | noun · un | nivel | ¿Cuál es tu *nivel*? = What's your level?
+biblioteca | bibliothèque | noun · una | biblioteca | Trabajo en la *biblioteca*. = Je travaille à la bibliothèque.
+teatro | théâtre | noun · un | teatro | Vamos al *teatro* el sábado. = On va au théâtre samedi.
+estadio | stade | noun · un | estadio | El *estadio* está lleno. = Le stade est plein.
+ayuntamiento | mairie | noun · un | ayuntamiento | El *ayuntamiento* está en la plaza. = La mairie est sur la place.
+instituto | lycée, collège | noun · un | instituto | Carlos va al *instituto*. = Carlos va au collège.
+librería | librairie | noun · una | librería | Compro un libro en la *librería*. = J'achète un livre à la librairie.
+pastelería | pâtisserie | noun · una | pastelería | Los pasteles de la *pastelería* son deliciosos. = Les gâteaux de la pâtisserie sont délicieux.
+peluquería | salon de coiffure | noun · una | peluquería | Voy a la *peluquería*. = Je vais chez le coiffeur.
+deberes | devoirs | noun · los | deberes | ¿Has hecho los *deberes*? = Tu as fait tes devoirs ?
+ejercicio | exercice | noun · un | ejercicio | Haz este *ejercicio*. = Fais cet exercice.
+nota | note; remarque | noun · una | nota | Tengo una buena *nota*. = J'ai une bonne note.
+nivel | niveau | noun · un | nivel | ¿Cuál es tu *nivel*? = Quel est ton niveau ?
 
 @unit Tener ganas
-ganas | wish (tener ganas de) | noun · las | ganas | Tengo *ganas* de un helado. = I feel like an ice cream. ; ¿Tienes *ganas* de salir? = Do you feel like going out?
-aire | air | noun · el | aire | Salimos a tomar el *aire*. = Let's go out for some fresh air.
-tipo | kind, type; guy | noun · un | tipo | ¿Qué *tipo* de música te gusta? = What kind of music do you like?
-cosa | thing | noun · una | cosa, cosas | ¿De quién son estas *cosas*? = Whose things are these?
-golpe | blow, knock | noun · un | golpe | ¡Qué *golpe*! = What a blow!
-voz | voice | noun · una | voz | Tiene una *voz* bonita. = She has a lovely voice.
-camino | path, way | noun · un | camino | ¿Es el buen *camino*? = Is this the right way?
-caso | case | noun · un | caso | En ese *caso*, voy. = In that case, I'm going.
-noticia | piece of news | noun · una | noticia, noticias | ¡Tengo una buena *noticia*! = I have good news!
-grupo | group | noun · un | grupo | Viajamos en *grupo*. = We're travelling as a group.
-sentido | sense; direction | noun · un | sentido | No tiene *sentido*. = It makes no sense.
+ganas | envie (tener ganas de) | noun · las | ganas | Tengo *ganas* de un helado. = J'ai envie d'une glace. ; ¿Tienes *ganas* de salir? = Tu as envie de sortir ?
+aire | air | noun · el | aire | Salimos a tomar el *aire*. = Sortons prendre l'air.
+tipo | sorte, type; type (gars) | noun · un | tipo | ¿Qué *tipo* de música te gusta? = Quel genre de musique aimes-tu ?
+cosa | chose | noun · una | cosa, cosas | ¿De quién son estas *cosas*? = À qui sont ces choses ?
+golpe | coup | noun · un | golpe | ¡Qué *golpe*! = Quel coup dur !
+voz | voix | noun · una | voz | Tiene una *voz* bonita. = Elle a une jolie voix.
+camino | chemin | noun · un | camino | ¿Es el buen *camino*? = C'est le bon chemin ?
+caso | cas | noun · un | caso | En ese *caso*, voy. = Dans ce cas, j'y vais.
+noticia | une nouvelle | noun · una | noticia, noticias | ¡Tengo una buena *noticia*! = J'ai une bonne nouvelle !
+grupo | groupe | noun · un | grupo | Viajamos en *grupo*. = On voyage en groupe.
+sentido | sens; direction | noun · un | sentido | No tiene *sentido*. = Ça n'a aucun sens.
 
 @unit Ocuparse de todo
-ocuparse | look after | verb | ocupo, ocupas, ocupa, ocuparse, ocupado, ocupada | Me *ocupo* de los niños. = I'm looking after the children. ; Estoy muy *ocupado*. = I'm very busy.
-preocuparse | worry | verb | preocupo, preocupes, preocuparse | ¡No te *preocupes*! = Don't worry!
-interesar | interest | verb | interesa, interesan, interesar, interesado | Me *interesa*. = I'm interested.
-divertirse | have fun | verb | divierto, diviertes, divierten, divertirse | Los niños se *divierten* en el jardín. = The children are having fun in the garden.
-tocar | touch; play (music) | verb | toco, tocas, toca, toques, tocar, tocado | ¡No *toques*! = Don't touch!
-fumar | smoke | verb | fumo, fumas, fuma, fumar | No *fuma*. = He doesn't smoke.
-papel | paper | noun · un | papel | ¿Tienes *papel*? = Do you have any paper?
-rellenar | fill in | verb | relleno, rellena, rellene, rellenar | *Rellene* este papel, por favor. = Fill in this paper, please.
-comprobar | check | verb | compruebo, compruebas, comprueba, comprobar | *Compruebo* mis mensajes. = I'm checking my messages.
-firmar | sign | verb | firmo, firma, firme, firmar | *Firme* aquí, por favor. = Sign here, please.
-descargar | download | verb | descargo, descargas, descarga, descargar | *Descargo* la película. = I'm downloading the film.
-imprimir | print | verb | imprimo, imprimes, imprime, imprimir | ¿Puedes *imprimir* el billete? = Can you print the ticket?
+ocuparse | s'occuper de | verb | ocupo, ocupas, ocupa, ocuparse, ocupado, ocupada | Me *ocupo* de los niños. = Je m'occupe des enfants. ; Estoy muy *ocupado*. = Je suis très occupé.
+preocuparse | s'inquiéter, souci | verb | preocupo, preocupes, preocuparse | ¡No te *preocupes*! = Ne t'inquiète pas !
+interesar | intérêt | verb | interesa, interesan, interesar, interesado | Me *interesa*. = Ça m'intéresse.
+divertirse | s'amuser | verb | divierto, diviertes, divierten, divertirse | Los niños se *divierten* en el jardín. = Les enfants s'amusent dans le jardin.
+tocar | toucher; jouer (de la musique) | verb | toco, tocas, toca, toques, tocar, tocado | ¡No *toques*! = Ne touche pas !
+fumar | fumée, fumer | verb | fumo, fumas, fuma, fumar | No *fuma*. = Il ne fume pas.
+papel | papier | noun · un | papel | ¿Tienes *papel*? = Tu as du papier ?
+rellenar | remplir (un formulaire) | verb | relleno, rellena, rellene, rellenar | *Rellene* este papel, por favor. = Remplissez ce papier, s'il vous plaît.
+comprobar | vérifier | verb | compruebo, compruebas, comprueba, comprobar | *Compruebo* mis mensajes. = Je regarde mes messages.
+firmar | signe, panneau | verb | firmo, firma, firme, firmar | *Firme* aquí, por favor. = Signez ici, s'il vous plaît.
+descargar | télécharger | verb | descargo, descargas, descarga, descargar | *Descargo* la película. = Je télécharge le film.
+imprimir | imprimer | verb | imprimo, imprimes, imprime, imprimir | ¿Puedes *imprimir* el billete? = Pouvez-vous imprimer le billet ?
 
 @unit En línea
-aplicación | app | noun · una | aplicación, app | Descargo la *aplicación*. = I'm downloading the app.
-página | page; website | noun · una | página | Mira en la *página* de internet. = Look on the website.
-vídeo | video | noun · un | vídeo | ¡Mira este *vídeo*! = Watch this video!
-batería | battery | noun · una | batería | No tengo *batería*. = My battery's dead.
-cargar | charge, load | verb | cargo, cargas, carga, cargar | *Cargo* el teléfono. = I'm charging my phone.
-línea | line | noun · una | línea | Hago la compra en *línea*. = I do my shopping online.
-llamada | call | noun · una | llamada | Tengo una *llamada*. = I have a call.
-código | code | noun · un | código | ¿Cuál es el *código*? = What's the code?
-red | network; net | noun · la | red | No hay *red* aquí. = There's no signal here.
+aplicación | appli | noun · una | aplicación, app | Descargo la *aplicación*. = Je télécharge l'appli.
+página | page; site web | noun · una | página | Mira en la *página* de internet. = Regarde sur le site.
+vídeo | vidéo | noun · un | vídeo | ¡Mira este *vídeo*! = Regarde cette vidéo !
+batería | batterie | noun · una | batería | No tengo *batería*. = Ma batterie est à plat.
+cargar | charger, charge | verb | cargo, cargas, carga, cargar | *Cargo* el teléfono. = Je charge mon téléphone.
+línea | ligne | noun · una | línea | Hago la compra en *línea*. = Je fais mes courses en ligne.
+llamada | appeler | noun · una | llamada | Tengo una *llamada*. = J'ai un appel.
+código | code | noun · un | código | ¿Cuál es el *código*? = Quel est le code ?
+red | réseau; filet | noun · la | red | No hay *red* aquí. = Il n'y a pas de réseau ici.
 
 @unit ¿Normal o raro?
-normal | normal | adjective | normal | Es *normal*. = It's normal.
-raro | strange, weird | adjective | raro, rara | ¡Qué *raro*! = How weird!
-diferente | different | adjective | diferente | Es muy *diferente*. = It's very different.
-igual | the same, equal | adjective | igual | Es *igual*. = It's the same. / It doesn't matter.
-especial | special | adjective | especial | Es un día *especial*. = It's a special day.
-gordo | fat, big | adjective | gordo, gorda | Mi gato está *gordo*. = My cat is fat.
-delgado | thin | adjective | delgado, delgada | Es muy *delgado*. = He's very thin.
-grave | serious | adjective | grave | No es *grave*. = It's not serious.
-error | mistake | noun · un | error | Es un *error*. = It's a mistake.
-culpa | fault | noun · la | culpa | No es mi *culpa*. = It's not my fault.
-solución | solution | noun · una | solución | Hay una *solución*. = There's a solution.
-consejo | advice | noun · un | consejo, consejos | ¿Tienes un *consejo* para mí? = Do you have any advice for me?
-elección | choice | noun · una | elección | No tengo *elección*. = I have no choice.
-diferencia | difference | noun · una | diferencia | ¿Cuál es la *diferencia*? = What's the difference?
-resultado | result | noun · un | resultado | El *resultado* es bueno. = The result is good.
-situación | situation | noun · una | situación | Es una *situación* difícil. = It's a difficult situation.
-tema | subject, topic | noun · un | tema | Cambiamos de *tema*. = Let's change the subject.
-objetivo | aim | noun · un | objetivo | ¿Cuál es tu *objetivo*? = What's your aim?
+normal | normal | adjective | normal | Es *normal*. = C'est normal.
+raro | étrange, bizarre | adjective | raro, rara | ¡Qué *raro*! = Comme c'est bizarre !
+diferente | différent | adjective | diferente | Es muy *diferente*. = C'est très différent.
+igual | pareil, égal | adjective | igual | Es *igual*. = C'est pareil. / Peu importe.
+especial | spécial | adjective | especial | Es un día *especial*. = C'est un jour spécial.
+gordo | gros | adjective | gordo, gorda | Mi gato está *gordo*. = Mon chat est gros.
+delgado | mince | adjective | delgado, delgada | Es muy *delgado*. = Il est très mince.
+grave | sérieux | adjective | grave | No es *grave*. = Ce n'est pas grave.
+error | erreur | noun · un | error | Es un *error*. = C'est une erreur.
+culpa | faute | noun · la | culpa | No es mi *culpa*. = Ce n'est pas ma faute.
+solución | solution | noun · una | solución | Hay una *solución*. = Il y a une solution.
+consejo | conseil | noun · un | consejo, consejos | ¿Tienes un *consejo* para mí? = Tu as des conseils pour moi ?
+elección | choix | noun · una | elección | No tengo *elección*. = Je n'ai pas le choix.
+diferencia | différence | noun · una | diferencia | ¿Cuál es la *diferencia*? = Quelle est la différence ?
+resultado | résultat | noun · un | resultado | El *resultado* es bueno. = Le résultat est bon.
+situación | situation | noun · una | situación | Es una *situación* difícil. = C'est une situation difficile.
+tema | sujet, thème | noun · un | tema | Cambiamos de *tema*. = Changeons de sujet.
+objetivo | but, viser | noun · un | objetivo | ¿Cuál es tu *objetivo*? = Quel est ton objectif ?
 
 @unit Formas y medidas
-rosa | pink; rose | adjective | rosa | Tiene un vestido *rosa*. = She has a pink dress.
-marrón | brown | adjective | marrón, marrones | Tiene los ojos *marrones*. = He has brown eyes.
-morado | purple | adjective | morado, morada, moradas | Me gustan las flores *moradas*. = I like purple flowers.
-redondo | round | adjective | redondo, redonda | La mesa es *redonda*. = The table is round.
-cuadrado | square | adjective | cuadrado, cuadrada | Es una caja *cuadrada*. = It's a square box.
-forma | shape | noun · una | forma | ¡Estoy en *forma*! = I'm in good shape!
-medir | measure | verb | mido, mides, mide, medir, medido | *Mido* la mesa. = I'm measuring the table.
-metro | metre; underground | noun · un | metro, metros | La puerta mide dos *metros*. = The door is two metres high. ; Tomo el *metro*. = I take the underground.
-kilómetro | kilometre | noun · un | kilómetro, kilómetros | La estación está a dos *kilómetros*. = The station is two kilometres away.
-litro | litre | noun · un | litro, litros | Un *litro* de leche, por favor. = A litre of milk, please.
-gramo | gram | noun · un | gramo, gramos | Cien *gramos* de queso. = A hundred grams of cheese.
-peso | weight | noun · un | peso | ¿Cuál es el *peso* de la maleta? = How heavy is the suitcase?
+rosa | rose (couleur, fleur) | adjective | rosa | Tiene un vestido *rosa*. = Elle a une robe rose.
+marrón | marron | adjective | marrón, marrones | Tiene los ojos *marrones*. = Il a les yeux marron.
+morado | violet | adjective | morado, morada, moradas | Me gustan las flores *moradas*. = J'aime les fleurs violettes.
+redondo | rond, tour | adjective | redondo, redonda | La mesa es *redonda*. = La table est ronde.
+cuadrado | carré; place | adjective | cuadrado, cuadrada | Es una caja *cuadrada*. = C'est une boîte carrée.
+forma | forme | noun · una | forma | ¡Estoy en *forma*! = Je suis en forme !
+medir | mesurer | verb | mido, mides, mide, medir, medido | *Mido* la mesa. = Je mesure la table.
+metro | mètre; métro | noun · un | metro, metros | La puerta mide dos *metros*. = La porte fait deux mètres de haut. ; Tomo el *metro*. = Je prends le métro.
+kilómetro | kilomètre | noun · un | kilómetro, kilómetros | La estación está a dos *kilómetros*. = La gare est à deux kilomètres.
+litro | litre | noun · un | litro, litros | Un *litro* de leche, por favor. = Un litre de lait, s'il vous plaît.
+gramo | gramme | noun · un | gramo, gramos | Cien *gramos* de queso. = Cent grammes de fromage.
+peso | poids | noun · un | peso | ¿Cuál es el *peso* de la maleta? = Combien pèse la valise ?
 
 @unit Las grandes palabras
-le | to him, to her | pronoun | le, les | *Le* doy un libro. = I give him a book. ; *Les* hablo. = I'm talking to them.
-realmente | really | adverb | realmente | Es *realmente* bonito. = It's really beautiful.
-por fin | finally | adverb | fin | ¡Por *fin*! ¡Estás aquí! = At last! You're here!
-tampoco | not either, neither | adverb | tampoco | Yo *tampoco*. = Me neither.
-acabar | finish; have just (acabar de) | verb | acabo, acabas, acaba, acabar, acabado | *Acabo* de llegar. = I've just arrived.
-pues | well, so | word | pues | *Pues*, ¿qué hacemos? = So, what shall we do?
-claro | of course; clear | adverb | claro, clara | ¡*Claro*! = Of course! ; ¿Está *claro*? = Is that clear?
-vale | OK | word | vale | ¡*Vale*! = OK!
-oye | hey, listen | word | oye | ¡*Oye*, Carlos! = Hey, Carlos!
-venga | come on | word | venga | ¡*Venga*, vamos! = Come on, let's go!
-adiós | goodbye | greeting | adiós | ¡*Adiós*! = Goodbye!
-bienvenido | welcome | adjective | bienvenido, bienvenida | ¡*Bienvenido*! = Welcome!
+le | à lui, à elle | pronoun | le, les | *Le* doy un libro. = Je lui donne un livre. ; *Les* hablo. = Je leur parle.
+realmente | vraiment | adverb | realmente | Es *realmente* bonito. = C'est vraiment beau.
+por fin | enfin | adverb | fin | ¡Por *fin*! ¡Estás aquí! = Enfin ! Tu es là !
+tampoco | non plus | adverb | tampoco | Yo *tampoco*. = Moi non plus.
+acabar | finir; venir de (acabar de) | verb | acabo, acabas, acaba, acabar, acabado | *Acabo* de llegar. = Je viens d'arriver.
+pues | bon, alors | word | pues | *Pues*, ¿qué hacemos? = Alors, qu'est-ce qu'on fait ?
+claro | bien sûr; clair | adverb | claro, clara | ¡*Claro*! = Bien sûr ! ; ¿Está *claro*? = C'est clair ?
+vale | d'accord | word | vale | ¡*Vale*! = OK !
+oye | hé, écoute | word | oye | ¡*Oye*, Carlos! = Hé, Carlos !
+venga | allez ! | word | venga | ¡*Venga*, vamos! = Allez, on y va !
+adiós | au revoir | greeting | adiós | ¡*Adiós*! = Au revoir !
+bienvenido | bienvenue | adjective | bienvenido, bienvenida | ¡*Bienvenido*! = Bienvenue !
 
 @unit En la cocina
-hervir | boil | verb | hierve, hervir, hervido | El agua *hierve*. = The water is boiling.
-freír | fry | verb | frío, fríe, freír, frito | Mi padre *fríe* el pescado. = My father is frying the fish.
-mezclar | mix | verb | mezclo, mezcla, mezclar | ¡*Mezcla* bien! = Mix well!
-receta | recipe; prescription | noun · una | receta | Es la *receta* de la abuela. = It's grandma's recipe.
-olla | pot | noun · una | olla | Pon el agua en la *olla*. = Put the water in the pot.
-sartén | frying pan | noun · una | sartén | La *sartén* está caliente. = The pan is hot.
-harina | flour | noun · la | harina | Un kilo de *harina*. = A kilo of flour.
-mantequilla | butter | noun · la | mantequilla | Pan con *mantequilla*. = Bread and butter.
-galleta | biscuit | noun · una | galleta, galletas | ¿Quieres una *galleta*? = Do you want a biscuit?
-ajo | garlic | noun · el | ajo | No me gusta el *ajo*. = I don't like garlic.
+hervir | bouillir | verb | hierve, hervir, hervido | El agua *hierve*. = L'eau bout.
+freír | faire frire | verb | frío, fríe, freír, frito | Mi padre *fríe* el pescado. = Mon père fait frire le poisson.
+mezclar | mélanger | verb | mezclo, mezcla, mezclar | ¡*Mezcla* bien! = Mélange bien !
+receta | recette; ordonnance | noun · una | receta | Es la *receta* de la abuela. = C'est la recette de mamie.
+olla | casserole, pot | noun · una | olla | Pon el agua en la *olla*. = Mets l'eau dans la casserole.
+sartén | poêle | noun · una | sartén | La *sartén* está caliente. = La poêle est chaude.
+harina | farine | noun · la | harina | Un kilo de *harina*. = Un kilo de farine.
+mantequilla | beurre | noun · la | mantequilla | Pan con *mantequilla*. = Du pain et du beurre.
+galleta | biscuit | noun · una | galleta, galletas | ¿Quieres una *galleta*? = Tu veux un biscuit ?
+ajo | ail | noun · el | ajo | No me gusta el *ajo*. = Je n'aime pas l'ail.
 
 @unit La salud
-dolor | pain | noun · un | dolor | Tengo un *dolor* aquí. = I have a pain here.
-tos | cough | noun · la | tos | Tengo *tos*. = I have a cough.
-garganta | throat | noun · la | garganta | Me duele la *garganta*. = I have a sore throat.
-espalda | back | noun · la | espalda | Me duele la *espalda*. = My back hurts.
-barriga | tummy | noun · la | barriga | Me duele la *barriga*. = I have a tummy ache.
-pastilla | pill | noun · una | pastilla | Toma una *pastilla*. = Take a pill.
-mejorarse | get better | verb | mejores, mejorarse | ¡Que te *mejores*! = Get well soon!
-dentista | dentist | noun · un | dentista | Voy al *dentista*. = I'm going to the dentist's.
+dolor | douleur | noun · un | dolor | Tengo un *dolor* aquí. = J'ai mal ici.
+tos | toux, tousser | noun · la | tos | Tengo *tos*. = Je tousse.
+garganta | gorge | noun · la | garganta | Me duele la *garganta*. = J'ai mal à la gorge.
+espalda | dos; retour | noun · la | espalda | Me duele la *espalda*. = J'ai mal au dos.
+barriga | ventre | noun · la | barriga | Me duele la *barriga*. = J'ai mal au ventre.
+pastilla | pilule | noun · una | pastilla | Toma una *pastilla*. = Prends un comprimé.
+mejorarse | aller mieux | verb | mejores, mejorarse | ¡Que te *mejores*! = Bon rétablissement !
+dentista | dentiste | noun · un | dentista | Voy al *dentista*. = Je vais chez le dentiste.
 
 @unit Aficiones
-afición | hobby | noun · una | afición | ¿Cuál es tu *afición*? = What's your hobby?
-pintar | paint | verb | pinto, pintas, pinta, pintar | Mi madre *pinta*. = My mother paints.
-cuadro | painting | noun · un | cuadro | Es un *cuadro* bonito. = It's a beautiful painting.
-exposición | exhibition | noun · una | exposición | ¿Vamos a la *exposición*? = Shall we go to the exhibition?
-concierto | concert | noun · un | concierto | Esta noche hay un *concierto*. = There's a concert tonight.
-guitarra | guitar | noun · una | guitarra | Toca la *guitarra*. = He plays the guitar.
-piano | piano | noun · un | piano | Toco el *piano*. = I play the piano.
-novela | novel | noun · una | novela | Leo una *novela*. = I'm reading a novel.
-pesca | fishing | noun · la | pesca | A mi abuelo le gusta la *pesca*. = My grandfather likes fishing.
-caminar | walk | verb | camino, caminas, camina, caminar, caminan | *Camino* mucho. = I walk a lot.
+afición | loisir, passe-temps | noun · una | afición | ¿Cuál es tu *afición*? = Quel est ton loisir ?
+pintar | peindre, peinture | verb | pinto, pintas, pinta, pintar | Mi madre *pinta*. = Ma mère peint.
+cuadro | tableau, peinture | noun · un | cuadro | Es un *cuadro* bonito. = C'est un beau tableau.
+exposición | exposition | noun · una | exposición | ¿Vamos a la *exposición*? = On va à l'exposition ?
+concierto | concert | noun · un | concierto | Esta noche hay un *concierto*. = Il y a un concert ce soir.
+guitarra | guitare | noun · una | guitarra | Toca la *guitarra*. = Il joue de la guitare.
+piano | piano | noun · un | piano | Toco el *piano*. = Je joue du piano.
+novela | roman | noun · una | novela | Leo una *novela*. = Je lis un roman.
+pesca | pêche | noun · la | pesca | A mi abuelo le gusta la *pesca*. = Mon grand-père aime la pêche.
+caminar | marcher, promenade | verb | camino, caminas, camina, caminar, caminan | *Camino* mucho. = Je marche beaucoup.
 
 @unit Encima y debajo
-debajo | under | adverb | debajo | El gato está *debajo* de la mesa. = The cat is under the table.
-encima | on top | adverb | encima | El libro está *encima* de la cama. = The book is on the bed.
-apartamento | flat | noun · un | apartamento | Tengo un *apartamento* pequeño. = I have a small flat.
-sorpresa | surprise | noun · una | sorpresa | ¡*Sorpresa*! = Surprise! ; Es una *sorpresa*. = It's a surprise.
-director | manager, director | noun · un | director, directora | El *director* está en una reunión. = The manager is in a meeting.
-crecer | grow | verb | crezco, creces, crece, crecen, crecer, crecido | Los niños *crecen* rápido. = Children grow up fast.
-oscuro | dark | adjective | oscuro, oscura | Está *oscuro*. = It's dark.
-nevar | snow | verb | nieva, nevar, nevado | ¡*Nieva*! = It's snowing!
-luminoso | bright | adjective | luminoso, luminosa | El piso es *luminoso*. = The flat is bright.
-mayor | older; elderly | adjective | mayor, mayores | Es una señora *mayor*. = She's an elderly lady. ; Mi hermano *mayor*. = My older brother.
+debajo | sous | adverb | debajo | El gato está *debajo* de la mesa. = Le chat est sous la table.
+encima | en haut, dessus | adverb | encima | El libro está *encima* de la cama. = Le livre est sur le lit.
+apartamento | plat; appartement | noun · un | apartamento | Tengo un *apartamento* pequeño. = J'ai un petit appartement.
+sorpresa | surprise | noun · una | sorpresa | ¡*Sorpresa*! = Surprise ! ; Es una *sorpresa*. = C'est une surprise.
+director | responsable, directeur | noun · un | director, directora | El *director* está en una reunión. = Le responsable est en réunion.
+crecer | grandir, pousser | verb | crezco, creces, crece, crecen, crecer, crecido | Los niños *crecen* rápido. = Les enfants grandissent vite.
+oscuro | sombre, noir | adjective | oscuro, oscura | Está *oscuro*. = Il fait noir.
+nevar | neige, neiger | verb | nieva, nevar, nevado | ¡*Nieva*! = Il neige !
+luminoso | lumineux | adjective | luminoso, luminosa | El piso es *luminoso*. = L'appartement est lumineux.
+mayor | plus âgé; âgé | adjective | mayor, mayores | Es una señora *mayor*. = C'est une dame âgée. ; Mi hermano *mayor*. = Mon grand frère.
 
 @unit Verbos de cada día
-deber | must, should | verb | debo, debes, debe, debemos, deben, deber, debería, deberías | *Debo* irme. = I must go. ; *Deberías* dormir. = You should sleep.
-traer | bring | verb | traigo, traes, trae, traer, traído | *Traigo* el postre. = I'm bringing dessert.
-pasar | pass; happen; spend | verb | paso, pasas, pasa, pasamos, pasar, pasado | ¿Qué *pasa*? = What's happening? ; *Paso* por tu casa mañana. = I'll drop by your place tomorrow.
-quedar | meet; be left | verb | quedamos, queda, quedan, quedar | ¿*Quedamos* a las ocho? = Shall we meet at eight? ; No *queda* pan. = There's no bread left.
-faltar | be missing | verb | falta, faltan, faltar | *Falta* sal. = It needs salt.
-importar | matter | verb | importa, importar | No *importa*. = It doesn't matter.
-valer | be worth; OK | verb | vale, valen, valer | ¿Cuánto *vale*? = How much is it?
-intentar | try | verb | intento, intentas, intenta, intentar | *Intento* entender. = I'm trying to understand.
-coger | take, catch | verb | cojo, coges, coge, coger, cogido | *Cojo* el autobús. = I take the bus.
-acordarse | remember | verb | acuerdo, acuerdas, acuerda, acordarse | ¿Te *acuerdas* de mí? = Do you remember me?
-quitar | take off, remove | verb | quito, quita, quitar | *Quita* eso de la mesa. = Take that off the table.
-enseñar | teach; show | verb | enseño, enseñas, enseña, enseñar | *Enseña* español. = She teaches Spanish.
-cuidar | look after | verb | cuido, cuidas, cuida, cuidar | *Cuido* a los niños. = I look after the children.
-volar | fly | verb | vuelo, vuelas, vuela, volar | El pájaro *vuela*. = The bird is flying.
-reunirse | meet up | verb | reunimos, reunirse | Nos *reunimos* el viernes. = We're meeting up on Friday.
-ducharse | shower | verb | ducho, ducha, ducharse | Me *ducho* por la mañana. = I shower in the morning.
-acostarse | go to bed | verb | acuesto, acuestas, acuesta, acostarse | Me *acuesto* tarde. = I go to bed late.
-cansarse | get tired | verb | canso, cansa, cansarse | Me *canso* mucho. = I get very tired.
+deber | devoir | verb | debo, debes, debe, debemos, deben, deber, debería, deberías | *Debo* irme. = Je dois y aller. ; *Deberías* dormir. = Tu devrais dormir.
+traer | apporter | verb | traigo, traes, trae, traer, traído | *Traigo* el postre. = J'apporte le dessert.
+pasar | passer; se passer | verb | paso, pasas, pasa, pasamos, pasar, pasado | ¿Qué *pasa*? = Qu'est-ce qui se passe ? ; *Paso* por tu casa mañana. = Je passerai chez toi demain.
+quedar | rencontrer; rester (il reste) | verb | quedamos, queda, quedan, quedar | ¿*Quedamos* a las ocho? = On se retrouve à huit heures ? ; No *queda* pan. = Il n'y a plus de pain.
+faltar | manquer | verb | falta, faltan, faltar | *Falta* sal. = Il faut du sel.
+importar | affaire, importer | verb | importa, importar | No *importa*. = Ce n'est pas grave.
+valer | valoir; d'accord | verb | vale, valen, valer | ¿Cuánto *vale*? = C'est combien ?
+intentar | essayer | verb | intento, intentas, intenta, intentar | *Intento* entender. = J'essaie de comprendre.
+coger | prendre, attraper | verb | cojo, coges, coge, coger, cogido | *Cojo* el autobús. = Je prends le bus.
+acordarse | se souvenir | verb | acuerdo, acuerdas, acuerda, acordarse | ¿Te *acuerdas* de mí? = Tu te souviens de moi ?
+quitar | enlever, retirer | verb | quito, quita, quitar | *Quita* eso de la mesa. = Enlève ça de la table.
+enseñar | enseigner; montrer | verb | enseño, enseñas, enseña, enseñar | *Enseña* español. = Elle enseigne l'espagnol.
+cuidar | s'occuper de | verb | cuido, cuidas, cuida, cuidar | *Cuido* a los niños. = Je m'occupe des enfants.
+volar | voler (en l'air); mouche | verb | vuelo, vuelas, vuela, volar | El pájaro *vuela*. = L'oiseau vole.
+reunirse | se retrouver | verb | reunimos, reunirse | Nos *reunimos* el viernes. = On se retrouve vendredi.
+ducharse | douche | verb | ducho, ducha, ducharse | Me *ducho* por la mañana. = Je me douche le matin.
+acostarse | aller se coucher | verb | acuesto, acuestas, acuesta, acostarse | Me *acuesto* tarde. = Je me couche tard.
+cansarse | se fatiguer | verb | canso, cansa, cansarse | Me *canso* mucho. = Je me fatigue très vite.
 
 @unit Expresiones
-buenas | hi (informal) | greeting | buenas | ¡*Buenas*! = Hi!
-qué tal | how's it going | greeting | tal | ¿Qué *tal*? = How's it going? ; ¿Qué *tal* el trabajo? = How's work?
-lástima | pity | noun · una | lástima | ¡Qué *lástima*! = What a pity!
-exacto | exactly | adverb | exacto, exactamente | ¡*Exacto*! = Exactly!
-ojalá | hopefully, if only | word | ojalá | ¡*Ojalá*! = If only! / I hope so!
-enhorabuena | congratulations | greeting | enhorabuena | ¡*Enhorabuena*! = Congratulations!
-madre mía | goodness | greeting | mía | ¡Madre *mía*! = Goodness me!
-entre | between, among | word | entre | El banco está *entre* la tienda y el hotel. = The bank is between the shop and the hotel.
-bar | bar, café | noun · un | bar, bares | ¿Vamos a un *bar*? = Shall we go to a bar?
-tan | so, such | adverb | tan | ¡Es *tan* bonito! = It's so beautiful!
-aunque | although | word | aunque | Salgo *aunque* llueve. = I'm going out although it's raining.
-desde | since, from | word | desde | Vivo aquí *desde* hace dos años. = I've lived here for two years.
-durante | during, for | word | durante | Llueve *durante* la noche. = It rains during the night.
+buenas | salut (familier) | greeting | buenas | ¡*Buenas*! = Salut !
+qué tal | comment ça va | greeting | tal | ¿Qué *tal*? = Comment ça va ? ; ¿Qué *tal* el trabajo? = Comment va le travail ?
+lástima | dommage | noun · una | lástima | ¡Qué *lástima*! = Quel dommage !
+exacto | exactement | adverb | exacto, exactamente | ¡*Exacto*! = Exactement !
+ojalá | pourvu que, si seulement | word | ojalá | ¡*Ojalá*! = Si seulement ! / Pourvu que oui !
+enhorabuena | félicitations | greeting | enhorabuena | ¡*Enhorabuena*! = Félicitations !
+madre mía | bonté | greeting | mía | ¡Madre *mía*! = Mon Dieu !
+entre | entre, parmi | word | entre | El banco está *entre* la tienda y el hotel. = La banque est entre le magasin et l'hôtel.
+bar | bar, café | noun · un | bar, bares | ¿Vamos a un *bar*? = On va dans un bar ?
+tan | si, tel | adverb | tan | ¡Es *tan* bonito! = C'est tellement beau !
+aunque | bien que | word | aunque | Salgo *aunque* llueve. = Je sors, même s'il pleut.
+desde | depuis, à partir de | word | desde | Vivo aquí *desde* hace dos años. = J'habite ici depuis deux ans.
+durante | pendant | word | durante | Llueve *durante* la noche. = Il pleut pendant la nuit.

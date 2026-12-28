@@ -1,206 +1,206 @@
 # Format: @story id | title | after unit | question | right answer | wrong | wrong
 # Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
 
-@story familj | Семья Анны | 8 | Where is Masha? | At school | At home | In the shop
-Это Анна. Она живёт в Москве. = This is Anna. She lives in Moscow.
-У Анны есть муж и дочь. Муж – Иван, а дочь – Маша. = Anna has a husband and a daughter. Her husband is Ivan, and her daughter is Masha.
-Иван дома. Маша в школе. А где Анна? Анна в магазине. = Ivan is at home. Masha is at school. And where is Anna? Anna is in the shop.
-– Мама, где ты? – Я в магазине. Я сейчас иду домой! = "Mum, where are you?" "I'm in the shop. I'm coming home now!"
-Дома Анна и Маша пьют чай, а Иван пьёт кофе с молоком. = At home Anna and Masha drink tea, and Ivan drinks coffee with milk.
-Это её семья. Анна очень их любит. = This is her family. Anna loves them very much.
+@story familj | Семья Анны | 8 | Où est Macha ? | À l'école | À la maison | Au magasin
+Это Анна. Она живёт в Москве. = Voici Anna. Elle habite à Moscou.
+У Анны есть муж и дочь. Муж – Иван, а дочь – Маша. = Anna a un mari et une fille. Son mari, c'est Ivan, et sa fille, c'est Macha.
+Иван дома. Маша в школе. А где Анна? Анна в магазине. = Ivan est à la maison. Macha est à l'école. Et où est Anna ? Anna est au magasin.
+– Мама, где ты? – Я в магазине. Я сейчас иду домой! = « Maman, tu es où ? » « Je suis au magasin. Je rentre maintenant ! »
+Дома Анна и Маша пьют чай, а Иван пьёт кофе с молоком. = À la maison, Anna et Macha boivent du thé, et Ivan boit un café au lait.
+Это её семья. Анна очень их любит. = C'est sa famille. Anna les aime beaucoup.
 
-@story maja | Утро | 19 | What does Ivan drink? | Only tea | Coffee with milk | Water
-Утро. Анна уже на кухне. Она пьёт кофе с молоком. = Morning. Anna is already in the kitchen. She's drinking coffee with milk.
-Потом приходит Иван. – Привет! – говорит он. = Then Ivan comes in. "Hi!" he says.
-– Привет! Ты хочешь кофе? – Нет, спасибо. Я пью только чай. = "Hi! Do you want coffee?" "No, thanks. I only drink tea."
-– Почему ты не на работе? – спрашивает Анна. = "Why aren't you at work?" asks Anna.
-– Сегодня я дома. Мне надо много сделать дома. = "Today I'm at home. I have a lot to do at home."
-Анна идёт на работу. – Пока! Я буду дома вечером. = Anna goes to work. "Bye! I'll be home in the evening."
+@story maja | Утро | 19 | Que boit Ivan ? | Seulement du thé | Café au lait | Eau
+Утро. Анна уже на кухне. Она пьёт кофе с молоком. = Le matin. Anna est déjà dans la cuisine. Elle boit un café au lait.
+Потом приходит Иван. – Привет! – говорит он. = Puis Ivan entre. « Salut ! » dit-il.
+– Привет! Ты хочешь кофе? – Нет, спасибо. Я пью только чай. = « Salut ! Tu veux du café ? » « Non merci. Je ne bois que du thé. »
+– Почему ты не на работе? – спрашивает Анна. = « Pourquoi tu n'es pas au travail ? » demande Anna.
+– Сегодня я дома. Мне надо много сделать дома. = « Aujourd'hui je suis à la maison. J'ai beaucoup à faire chez moi. »
+Анна идёт на работу. – Пока! Я буду дома вечером. = Anna part au travail. « Au revoir ! Je rentre ce soir. »
 
-@story tag | В Москву | 21 | How does Oleg travel to Moscow? | By train | By car | By bus
-Олег живёт в Петербурге, а его сестра Катя живёт в Москве. = Oleg lives in Petersburg, and his sister Katya lives in Moscow.
-Сегодня Олег едет в Москву. Он едет на поезде. = Today Oleg is going to Moscow. He's going by train.
-У него есть билет и телефон. = He has a ticket and a phone.
-В поезде много людей. Олег сидит у окна и читает. = There are a lot of people on the train. Oleg sits by the window and reads.
-Через четыре часа он в Москве. Катя ждёт на вокзале. = Four hours later he's in Moscow. Katya is waiting at the station.
-– Привет, Олег! Как дела? – Хорошо, спасибо! Но я очень хочу есть. = "Hi, Oleg! How are you?" "Fine, thanks! But I'm really hungry."
-– Пойдём! Дома есть суп и хлеб. = "Let's go! There's soup and bread at home."
+@story tag | В Москву | 21 | Comment Oleg va-t-il à Moscou ? | En train | En voiture | En bus
+Олег живёт в Петербурге, а его сестра Катя живёт в Москве. = Oleg habite à Pétersbourg, et sa sœur Katia habite à Moscou.
+Сегодня Олег едет в Москву. Он едет на поезде. = Aujourd'hui, Oleg va à Moscou. Il y va en train.
+У него есть билет и телефон. = Il a un billet et un téléphone.
+В поезде много людей. Олег сидит у окна и читает. = Il y a beaucoup de monde dans le train. Oleg s'assoit près de la fenêtre et lit.
+Через четыре часа он в Москве. Катя ждёт на вокзале. = Quatre heures plus tard, il est à Moscou. Katia l'attend à la gare.
+– Привет, Олег! Как дела? – Хорошо, спасибо! Но я очень хочу есть. = « Salut, Oleg ! Ça va ? » « Bien, merci ! Mais j'ai vraiment faim. »
+– Пойдём! Дома есть суп и хлеб. = « Allons-y ! Il y a de la soupe et du pain à la maison. »
 
-@story vader | В парке | 25 | What does Masha do in the park? | She reads a book | She sleeps | She eats an apple
-Сегодня хорошая погода. Тепло, и на небе солнце. = The weather is nice today. It's warm, and the sun is in the sky.
-Маша и её собака идут в парк. = Masha and her dog are going to the park.
-В парке много людей и много детей. = There are a lot of people and a lot of children in the park.
-Маша сидит около реки и читает книгу. Собака смотрит на птиц. = Masha sits by the river and reads a book. The dog watches the birds.
-Потом идёт дождь. – Пойдём домой! – говорит Маша. = Then it starts raining. "Let's go home!" says Masha.
-Дома тепло. Маша пьёт чай, а собака спит. = It's warm at home. Masha drinks tea, and the dog sleeps.
+@story vader | В парке | 25 | Que fait Macha au parc ? | Elle lit un livre | Elle dort | Elle mange une pomme
+Сегодня хорошая погода. Тепло, и на небе солнце. = Il fait beau aujourd'hui. Il fait chaud, et le soleil est dans le ciel.
+Маша и её собака идут в парк. = Macha et son chien vont au parc.
+В парке много людей и много детей. = Il y a beaucoup de monde et beaucoup d'enfants dans le parc.
+Маша сидит около реки и читает книгу. Собака смотрит на птиц. = Macha est assise au bord de la rivière et lit un livre. Le chien regarde les oiseaux.
+Потом идёт дождь. – Пойдём домой! – говорит Маша. = Puis il se met à pleuvoir. « Rentrons ! » dit Macha.
+Дома тепло. Маша пьёт чай, а собака спит. = Il fait chaud à la maison. Macha boit du thé, et le chien dort.
 
-@story halsa | Ивану плохо | 38 | Where does Masha go? | To the pharmacy | To work | To the cinema
-Утро. Ивану плохо. У него болит голова, и ему холодно. = Morning. Ivan feels bad. He has a headache, and he's cold.
-– Ты болеешь? – спрашивает Маша. – Да, мне очень плохо. = "Are you ill?" asks Masha. "Yes, I feel very bad."
-– Тебе нельзя идти на работу. Я пойду в аптеку. = "You can't go to work. I'll go to the pharmacy."
-Через час Маша приходит домой. Она делает чай с сахаром. = An hour later Masha comes home. She makes tea with sugar.
-Иван пьёт чай и спит весь день. = Ivan drinks the tea and sleeps all day.
-Вечером ему уже лучше. – Спасибо за помощь! – говорит он. = In the evening he already feels better. "Thanks for your help!" he says.
+@story halsa | Ивану плохо | 38 | Où va Macha ? | À la pharmacie | Au travail | Au cinéma
+Утро. Ивану плохо. У него болит голова, и ему холодно. = Le matin. Ivan se sent mal. Il a mal à la tête et il a froid.
+– Ты болеешь? – спрашивает Маша. – Да, мне очень плохо. = « Tu es malade ? » demande Macha. « Oui, je me sens très mal. »
+– Тебе нельзя идти на работу. Я пойду в аптеку. = « Tu ne peux pas aller au travail. Je vais à la pharmacie. »
+Через час Маша приходит домой. Она делает чай с сахаром. = Une heure plus tard, Macha rentre. Elle fait du thé avec du sucre.
+Иван пьёт чай и спит весь день. = Ivan boit le thé et dort toute la journée.
+Вечером ему уже лучше. – Спасибо за помощь! – говорит он. = Le soir, il se sent déjà mieux. « Merci pour ton aide ! » dit-il.
 
-@story parken | В парке с другом | 47 | Who runs towards them? | A dog | A child | A cat
-Сегодня суббота. Погода хорошая, и Саша идёт в парк с другом Олегом. = It's Saturday. The weather is nice, and Sasha goes to the park with his friend Oleg.
-Они сидят рядом с рекой и едят мороженое. = They sit by the river and eat ice cream.
-– Что ты обычно делаешь в выходные? – спрашивает Олег. = "What do you usually do at the weekend?" asks Oleg.
-– Обычно я дома, но сегодня я решил пойти в парк. = "Usually I'm at home, but today I decided to go to the park."
-Вдруг они видят собаку. Она бежит прямо к ним. = Suddenly they see a dog. It runs straight towards them.
-– Это моя собака! Простите! – говорит девушка. = "That's my dog! Sorry!" says a girl.
-Собака очень большая, но она хорошая. Девушку зовут Катя. = The dog is very big, but it's friendly. The girl's name is Katya.
-Теперь они сидят в парке вместе. = Now they sit in the park together.
+@story parken | В парке с другом | 47 | Qui court vers eux ? | Un chien | Un enfant | Un chat
+Сегодня суббота. Погода хорошая, и Саша идёт в парк с другом Олегом. = C'est samedi. Il fait beau, et Sacha va au parc avec son ami Oleg.
+Они сидят рядом с рекой и едят мороженое. = Ils s'assoient au bord de la rivière et mangent une glace.
+– Что ты обычно делаешь в выходные? – спрашивает Олег. = « Qu'est-ce que tu fais d'habitude le week-end ? » demande Oleg.
+– Обычно я дома, но сегодня я решил пойти в парк. = « D'habitude je reste à la maison, mais aujourd'hui j'ai décidé d'aller au parc. »
+Вдруг они видят собаку. Она бежит прямо к ним. = Soudain, ils voient un chien. Il court droit vers eux.
+– Это моя собака! Простите! – говорит девушка. = « C'est mon chien ! Pardon ! » dit une fille.
+Собака очень большая, но она хорошая. Девушку зовут Катя. = Le chien est très grand, mais il est gentil. La fille s'appelle Katia.
+Теперь они сидят в парке вместе. = Maintenant, ils s'assoient ensemble dans le parc.
 
-@story nycklar | Где ключи? | 48 | Where were the keys? | In the door | In the bag | Under the table
-Утро понедельника. Олег опять не может найти ключи. = Monday morning. Oleg can't find his keys again.
-– Где мои ключи? – спрашивает он. = "Where are my keys?" he asks.
-Он ищет на столе, под столом, на диване и на кухне. = He looks on the table, under the table, on the sofa and in the kitchen.
-– Может быть, в куртке? – говорит его жена Катя. = "Maybe in your jacket?" says his wife Katya.
-Олег смотрит в куртке. Нет. В сумке? Тоже нет. = Oleg looks in his jacket. No. In the bag? No again.
-Уже поздно, и Олег должен идти на работу. = It's already late, and Oleg has to go to work.
-Вдруг Катя смеётся. – Смотри! Ключи в двери! = Suddenly Katya laughs. "Look! The keys are in the door!"
-Олег тоже смеётся. – Спасибо! Что бы я делал без тебя? = Oleg laughs too. "Thanks! What would I do without you?"
+@story nycklar | Где ключи? | 48 | Où étaient les clés ? | Dans la porte | Dans le sac | Sous la table
+Утро понедельника. Олег опять не может найти ключи. = Lundi matin. Oleg ne trouve encore pas ses clés.
+– Где мои ключи? – спрашивает он. = « Où sont mes clés ? » demande-t-il.
+Он ищет на столе, под столом, на диване и на кухне. = Il regarde sur la table, sous la table, sur le canapé et dans la cuisine.
+– Может быть, в куртке? – говорит его жена Катя. = « Peut-être dans ta veste ? » dit sa femme Katia.
+Олег смотрит в куртке. Нет. В сумке? Тоже нет. = Oleg regarde dans sa veste. Non. Dans le sac ? Non plus.
+Уже поздно, и Олег должен идти на работу. = Il est déjà tard, et Oleg doit aller au travail.
+Вдруг Катя смеётся. – Смотри! Ключи в двери! = Soudain, Katia rit. « Regarde ! Les clés sont sur la porte ! »
+Олег тоже смеётся. – Спасибо! Что бы я делал без тебя? = Oleg rit aussi. « Merci ! Qu'est-ce que je ferais sans toi ? »
 
-@story middag | Ужин у Анны | 48 | What did Ivan bring? | A cake | Wine | Flowers
-В пятницу вечером у Анны праздник. Её друзья приходят к ней на ужин. = On Friday evening Anna has a party. Her friends come to her place for dinner.
-Анна сделала курицу с рисом и овощи. = Anna has made chicken with rice and vegetables.
-Иван купил торт, а Маша – вино. = Ivan bought a cake, and Masha bought wine.
-Все сидят за столом. Всё очень вкусно. = Everyone sits at the table. Everything is very tasty.
-– Какой вкусный торт! – говорит Олег. – Где ты его купил? = "What a tasty cake!" says Oleg. "Where did you buy it?"
-– В магазине рядом с домом, – говорит Иван. = "In the shop next to the house," says Ivan.
-Потом они слушают музыку и смеются до ночи. = Then they listen to music and laugh until night.
+@story middag | Ужин у Анны | 48 | Qu'est-ce qu'Ivan a apporté ? | Un gâteau | Vin | Fleurs
+В пятницу вечером у Анны праздник. Её друзья приходят к ней на ужин. = Vendredi soir, Anna fait une fête. Ses amis viennent dîner chez elle.
+Анна сделала курицу с рисом и овощи. = Anna a préparé du poulet avec du riz et des légumes.
+Иван купил торт, а Маша – вино. = Ivan a acheté un gâteau, et Macha du vin.
+Все сидят за столом. Всё очень вкусно. = Tout le monde est à table. Tout est délicieux.
+– Какой вкусный торт! – говорит Олег. – Где ты его купил? = « Quel bon gâteau ! dit Oleg. Où tu l'as acheté ? »
+– В магазине рядом с домом, – говорит Иван. = « Au magasin à côté de la maison », dit Ivan.
+Потом они слушают музыку и смеются до ночи. = Puis ils écoutent de la musique et rient jusqu'à la nuit.
 
-@story svenska | Экзамен | 66 | How did the exam go? | Well | Badly | He didn't go
-Олег – студент. Он учится в университете в Петербурге. = Oleg is a student. He studies at a university in Petersburg.
-Каждый день у него три урока. = Every day he has three lessons.
-Сегодня у него экзамен. Олег очень волнуется. = Today he has an exam. Oleg is very worried.
-Утром он пьёт кофе и читает свои книги ещё раз. = In the morning he drinks coffee and reads his books once more.
-Учитель даёт ему вопрос. Олег думает минуту и отвечает. = The teacher gives him a question. Oleg thinks for a minute and answers.
-– Отлично! – говорит учитель. = "Excellent!" says the teacher.
-Вечером Олег звонит маме. – Мама, всё хорошо! Экзамен был лёгкий. = In the evening Oleg calls his mum. "Mum, everything's fine! The exam was easy."
+@story svenska | Экзамен | 66 | Comment s'est passé l'examen ? | Bien | Mal | Il n'y est pas allé
+Олег – студент. Он учится в университете в Петербурге. = Oleg est étudiant. Il étudie dans une université à Pétersbourg.
+Каждый день у него три урока. = Il a trois cours par jour.
+Сегодня у него экзамен. Олег очень волнуется. = Aujourd'hui, il a un examen. Oleg est très inquiet.
+Утром он пьёт кофе и читает свои книги ещё раз. = Le matin, il boit un café et relit ses livres une dernière fois.
+Учитель даёт ему вопрос. Олег думает минуту и отвечает. = Le professeur lui pose une question. Oleg réfléchit une minute et répond.
+– Отлично! – говорит учитель. = « Excellent ! » dit le professeur.
+Вечером Олег звонит маме. – Мама, всё хорошо! Экзамен был лёгкий. = Le soir, Oleg appelle sa maman. « Maman, tout va bien ! L'examen était facile. »
 
-@story kall | Зима | 68 | What does Masha drink at home? | Hot tea | Cold juice | Coffee
-Зима. На улице очень холодно, и везде снег. = Winter. It's very cold outside, and there's snow everywhere.
-Маша надевает тёплую куртку, шапку и шарф. = Masha puts on a warm jacket, a hat and a scarf.
-Она идёт на остановку. Автобуса нет. = She goes to the bus stop. There's no bus.
-Она ждёт десять минут. Ей очень холодно. = She waits ten minutes. She's very cold.
-Наконец автобус приходит. В автобусе тепло, и Маша садится у окна. = Finally the bus comes. It's warm on the bus, and Masha sits by the window.
-Вечером дома она пьёт горячий чай. = In the evening at home she drinks hot tea.
-– Я не люблю зиму! – говорит она, но улыбается. = "I don't like winter!" she says, but she smiles.
+@story kall | Зима | 68 | Que boit Macha à la maison ? | Thé chaud | Jus frais | Café
+Зима. На улице очень холодно, и везде снег. = L'hiver. Il fait très froid dehors, et il y a de la neige partout.
+Маша надевает тёплую куртку, шапку и шарф. = Macha met une veste chaude, un bonnet et une écharpe.
+Она идёт на остановку. Автобуса нет. = Elle va à l'arrêt de bus. Pas de bus.
+Она ждёт десять минут. Ей очень холодно. = Elle attend dix minutes. Elle a très froid.
+Наконец автобус приходит. В автобусе тепло, и Маша садится у окна. = Enfin, le bus arrive. Il fait chaud dans le bus, et Macha s'assoit près de la fenêtre.
+Вечером дома она пьёт горячий чай. = Le soir, à la maison, elle boit un thé chaud.
+– Я не люблю зиму! – говорит она, но улыбается. = « Je n'aime pas l'hiver ! » dit-elle, mais elle sourit.
 
-@story flytta | Новая квартира | 72 | Who carries the sofa? | Oleg | Sasha | Masha
-У Анны и Ивана новая квартира. = Anna and Ivan have a new flat.
-Квартира большая: три комнаты, кухня и ванная. = The flat is big: three rooms, a kitchen and a bathroom.
-Друзья помогают. Олег несёт диван, а Саша – стол и стулья. = Their friends help. Oleg carries the sofa, and Sasha the table and chairs.
-Маша держит картину. – Где будет картина? – спрашивает она. = Masha holds a painting. "Where will the painting go?" she asks.
-– На стене в комнате, – говорит Анна. = "On the wall in the living room," says Anna.
-Вечером все сидят на полу и едят бутерброды. = In the evening everyone sits on the floor and eats sandwiches.
-– Хорошая квартира! – говорит Олег. – Только очень тяжёлый диван. = "Nice flat!" says Oleg. "Only the sofa is very heavy."
+@story flytta | Новая квартира | 72 | Qui porte le canapé ? | Oleg | Sacha | Macha
+У Анны и Ивана новая квартира. = Anna et Ivan ont un nouvel appartement.
+Квартира большая: три комнаты, кухня и ванная. = L'appartement est grand : trois pièces, une cuisine et une salle de bain.
+Друзья помогают. Олег несёт диван, а Саша – стол и стулья. = Leurs amis les aident. Oleg porte le canapé, et Sacha la table et les chaises.
+Маша держит картину. – Где будет картина? – спрашивает она. = Macha tient un tableau. « Où va le tableau ? » demande-t-elle.
+– На стене в комнате, – говорит Анна. = « Au mur du salon », dit Anna.
+Вечером все сидят на полу и едят бутерброды. = Le soir, tout le monde s'assoit par terre et mange des sandwichs.
+– Хорошая квартира! – говорит Олег. – Только очень тяжёлый диван. = « Bel appartement ! dit Oleg. Seulement, le canapé est très lourd. »
 
-@story skogen | В лесу | 74 | Which animal runs into the forest? | A fox | A bear | A wolf
-В субботу Катя и её папа едут в лес. = On Saturday Katya and her dad go to the forest.
-В лесу тихо. Они видят птиц и зайца. = It's quiet in the forest. They see birds and a hare.
-Папа показывает ей большое старое дерево. = Dad shows her a big old tree.
-– Смотри, там лиса! – говорит папа. Лиса быстро бежит в лес. = "Look, there's a fox!" says Dad. The fox runs quickly into the forest.
-Потом они идут к озеру. На озере плавают утки. = Then they walk to the lake. Ducks are swimming on the lake.
-Катя и папа сидят на камне и пьют чай. = Katya and Dad sit on a stone and drink tea.
+@story skogen | В лесу | 74 | Quel animal court dans la forêt ? | Un renard | Un ours | Un loup
+В субботу Катя и её папа едут в лес. = Samedi, Katia et son papa vont en forêt.
+В лесу тихо. Они видят птиц и зайца. = C'est calme dans la forêt. Ils voient des oiseaux et un lièvre.
+Папа показывает ей большое старое дерево. = Papa lui montre un grand vieil arbre.
+– Смотри, там лиса! – говорит папа. Лиса быстро бежит в лес. = « Regarde, un renard ! » dit papa. Le renard court vite dans la forêt.
+Потом они идут к озеру. На озере плавают утки. = Puis ils marchent jusqu'au lac. Des canards nagent sur le lac.
+Катя и папа сидят на камне и пьют чай. = Katia et papa s'assoient sur une pierre et boivent du thé.
 
-@story jobb | Новый проект | 75 | What does the boss give Ivan? | A new project | A day off | A new computer
-Иван работает в большой компании в Москве. = Ivan works for a big company in Moscow.
-В понедельник он приходит в офис в девять. = On Monday he arrives at the office at nine.
-У него много работы: документы, клиенты, встречи. = He has a lot of work: documents, clients, meetings.
-В двенадцать у него встреча с начальником. = At twelve he has a meeting with his boss.
-– У нас новый проект, – говорит начальник. – Это трудная задача, но ты можешь. = "We have a new project," says the boss. "It's a hard task, but you can do it."
-Иван очень рад. Вечером он всё рассказывает жене. = Ivan is very glad. In the evening he tells his wife everything.
+@story jobb | Новый проект | 75 | Que donne le patron à Ivan ? | Un nouveau projet | Un jour de congé | Un nouvel ordinateur
+Иван работает в большой компании в Москве. = Ivan travaille pour une grande entreprise à Moscou.
+В понедельник он приходит в офис в девять. = Lundi, il arrive au bureau à neuf heures.
+У него много работы: документы, клиенты, встречи. = Il a beaucoup de travail : des documents, des clients, des réunions.
+В двенадцать у него встреча с начальником. = À midi, il a une réunion avec son patron.
+– У нас новый проект, – говорит начальник. – Это трудная задача, но ты можешь. = « Nous avons un nouveau projet, dit le patron. C'est une tâche difficile, mais tu en es capable. »
+Иван очень рад. Вечером он всё рассказывает жене. = Ivan est très content. Le soir, il raconte tout à sa femme.
 
-@story midsommar | Лето у бабушки | 76 | What does Grandpa do in the evening? | Plays the guitar | Cooks dinner | Swims in the river
-Лето. Маша и её брат едут к бабушке на две недели. = Summer. Masha and her brother go to their grandma's for two weeks.
-Бабушка живёт около реки. У неё большой сад и корова. = Grandma lives near a river. She has a big garden and a cow.
-Каждый день дети плавают в реке и играют в саду. = Every day the children swim in the river and play in the garden.
-Вечером бабушка готовит ужин, а дедушка играет на гитаре. = In the evening Grandma cooks dinner, and Grandpa plays the guitar.
-Все поют и смеются до ночи. = Everyone sings and laughs until night.
-– Это ^лучшее{the best} лето! – говорит Маша. = "This is the best summer!" says Masha.
+@story midsommar | Лето у бабушки | 76 | Que fait papi le soir ? | Joue de la guitare | Prépare le dîner | Se baigne dans la rivière
+Лето. Маша и её брат едут к бабушке на две недели. = L'été. Macha et son frère partent deux semaines chez leur mamie.
+Бабушка живёт около реки. У неё большой сад и корова. = Mamie habite près d'une rivière. Elle a un grand jardin et une vache.
+Каждый день дети плавают в реке и играют в саду. = Tous les jours, les enfants se baignent dans la rivière et jouent dans le jardin.
+Вечером бабушка готовит ужин, а дедушка играет на гитаре. = Le soir, mamie prépare le dîner et papi joue de la guitare.
+Все поют и смеются до ночи. = Tout le monde chante et rit jusqu'à la nuit.
+– Это ^лучшее{le meilleur} лето! – говорит Маша. = « C'est le meilleur été ! » dit Macha.
 
-@story mat | Борщ бабушки | 82 | What does Masha forget to buy? | Beetroot | Meat | Bread
-Маша хочет сделать борщ. Это рецепт её бабушки. = Masha wants to make borscht. It's her grandma's recipe.
-Она идёт в супермаркет за продуктами: мясо, картошка, капуста и морковь. = She goes to the supermarket for groceries: meat, potatoes, cabbage and carrots.
-В супермаркете большая очередь. Маша ждёт и платит картой. = There's a long queue in the supermarket. Masha waits and pays by card.
-Дома она варит мясо и овощи. = At home she boils the meat and cuts the vegetables.
-Вдруг она видит: ^свёклы{beetroot} нет! Она забыла ^свёклу{beetroot}. = Suddenly she sees: there's no beetroot! She forgot the beetroot.
-Маша звонит бабушке. – Ничего, – говорит бабушка. – Я сейчас приду. У меня есть ^свёкла{beetroot}. = Masha calls her grandma. "No problem," says Grandma. "I'll come now. I have beetroot."
-Вечером они едят борщ вместе. – Какой вкус! – говорит Маша. = In the evening they eat the borscht together. "What a taste!" says Masha.
+@story mat | Борщ бабушки | 82 | Qu'est-ce que Macha oublie d'acheter ? | Betterave | Viande | Pain
+Маша хочет сделать борщ. Это рецепт её бабушки. = Macha veut faire un bortsch. C'est la recette de sa mamie.
+Она идёт в супермаркет за продуктами: мясо, картошка, капуста и морковь. = Elle va au supermarché faire les courses : de la viande, des pommes de terre, du chou et des carottes.
+В супермаркете большая очередь. Маша ждёт и платит картой. = Il y a une longue file au supermarché. Macha attend et paie par carte.
+Дома она варит мясо и овощи. = À la maison, elle fait bouillir la viande et coupe les légumes.
+Вдруг она видит: ^свёклы{betterave} нет! Она забыла ^свёклу{betterave}. = Soudain, elle s'en rend compte : il n'y a pas de betteraves ! Elle a oublié les betteraves.
+Маша звонит бабушке. – Ничего, – говорит бабушка. – Я сейчас приду. У меня есть ^свёкла{betterave}. = Macha appelle sa mamie. « Pas de problème, dit mamie. J'arrive. J'ai des betteraves. »
+Вечером они едят борщ вместе. – Какой вкус! – говорит Маша. = Le soir, ils mangent le bortsch ensemble. « Quel goût ! » dit Macha.
 
-@story buss | Опоздал! | 86 | How does Ivan get to work? | By taxi | By metro | On foot
-Утром Иван просыпается в восемь. Он опаздывает! = In the morning Ivan wakes up at eight. He's late!
-Он быстро одевается и уходит без завтрака. = He gets dressed quickly and leaves without breakfast.
-На остановке он видит: автобус уже уходит. = At the bus stop he sees: the bus is already leaving.
-Иван бежит в метро, но метро не работает. = Ivan runs to the metro, but the metro isn't working.
-– Что делать? – думает он. Он едет на такси. = "What to do?" he thinks. He takes a taxi.
-Водитель едет быстро, и Иван успевает на работу. = The driver goes fast, and Ivan gets to work in time.
-– Мне повезло! – говорит он. = "I was lucky!" he tells his colleagues.
+@story buss | Опоздал! | 86 | Comment Ivan va-t-il au travail ? | En taxi | En métro | À pied
+Утром Иван просыпается в восемь. Он опаздывает! = Le matin, Ivan se réveille à huit heures. Il est en retard !
+Он быстро одевается и уходит без завтрака. = Il s'habille vite et part sans petit-déjeuner.
+На остановке он видит: автобус уже уходит. = À l'arrêt, il voit que le bus part déjà.
+Иван бежит в метро, но метро не работает. = Ivan court au métro, mais le métro ne marche pas.
+– Что делать? – думает он. Он едет на такси. = « Que faire ? » pense-t-il. Il prend un taxi.
+Водитель едет быстро, и Иван успевает на работу. = Le chauffeur roule vite, et Ivan arrive au travail à temps.
+– Мне повезло! – говорит он. = « J'ai eu de la chance ! » dit-il à ses collègues.
 
-@story intervju | Собеседование | 98 | Does Anna get the job? | Yes | No | She doesn't know yet
-Анна ищет новую работу. Завтра у неё собеседование. = Anna is looking for a new job. Tomorrow she has a job interview.
-Вечером она проверяет своё резюме и ложится спать рано. = In the evening she checks her CV and goes to bed early.
-Утром она надевает красивое платье. Она немного волнуется. = In the morning she puts on a nice dress. She's a little nervous.
-– Расскажите о себе, – говорит начальник. = "Tell me about yourself," says the boss.
-– Я пять лет работаю в банке. У меня большой опыт, – отвечает Анна. = "I've been working at a bank for five years. I have a lot of experience," Anna answers.
-– А какая будет зарплата? – спрашивает она. = "And what will the salary be?" she asks.
-Через два дня начальник звонит: – Вы нам ^подходите{suit}! = Two days later the boss calls: "You're right for us!"
+@story intervju | Собеседование | 98 | Anna obtient-elle le poste ? | Oui | Non | Elle ne le sait pas encore
+Анна ищет новую работу. Завтра у неё собеседование. = Anna cherche un nouveau travail. Demain, elle a un entretien d'embauche.
+Вечером она проверяет своё резюме и ложится спать рано. = Le soir, elle relit son CV et se couche tôt.
+Утром она надевает красивое платье. Она немного волнуется. = Le matin, elle met une jolie robe. Elle est un peu nerveuse.
+– Расскажите о себе, – говорит начальник. = « Parlez-moi de vous », dit le patron.
+– Я пять лет работаю в банке. У меня большой опыт, – отвечает Анна. = « Je travaille dans une banque depuis cinq ans. J'ai beaucoup d'expérience », répond Anna.
+– А какая будет зарплата? – спрашивает она. = « Et quel sera le salaire ? » demande-t-elle.
+Через два дня начальник звонит: – Вы нам ^подходите{costume; aller (bien)}! = Deux jours plus tard, la patronne appelle : « Vous êtes la bonne personne pour nous ! »
 
-@story overraskning | Сюрприз для папы | 98 | What do the children give Dad? | A drawing and a cake | A book | A new phone
-У папы день рождения. Дети хотят сделать сюрприз. = It's Dad's birthday. The children want to make a surprise.
-Мама и дети готовят торт. Это секрет! = Mum and the children make a cake. It's a secret!
-Катя делает рисунок, а Саша пишет ^открытку{card}. = Katya makes a drawing, and Petya writes a card.
-Вечером приходят гости. Все прячутся в комнате. = In the evening the guests arrive. Everyone hides in the room.
-Папа открывает дверь. – С днём рождения! – кричат все. = Dad opens the door. "Happy birthday!" everyone shouts.
-Папа очень удивился. Он обнимает детей. = Dad was very surprised. He hugs the children.
-На торте пять свечей. Папа очень рад. = Candles are burning on the cake. Dad makes a wish.
+@story overraskning | Сюрприз для папы | 98 | Que donnent les enfants à papa ? | Un dessin et un gâteau | Un livre | Un nouveau téléphone
+У папы день рождения. Дети хотят сделать сюрприз. = C'est l'anniversaire de papa. Les enfants veulent lui faire une surprise.
+Мама и дети готовят торт. Это секрет! = Maman et les enfants font un gâteau. C'est un secret !
+Катя делает рисунок, а Саша пишет ^открытку{carte}. = Katia fait un dessin, et Petia écrit une carte.
+Вечером приходят гости. Все прячутся в комнате. = Le soir, les invités arrivent. Tout le monde se cache dans la pièce.
+Папа открывает дверь. – С днём рождения! – кричат все. = Papa ouvre la porte. « Joyeux anniversaire ! » crient-ils tous.
+Папа очень удивился. Он обнимает детей. = Papa était très surpris. Il serre les enfants dans ses bras.
+На торте пять свечей. Папа очень рад. = Des bougies brûlent sur le gâteau. Papa fait un vœu.
 
-@story long-ru1 | Новая жизнь в Петербурге | 98 | Why does Katya move to Petersburg? | For a new job | To study | Her family lives there
-Кате тридцать лет. Она жила в маленьком городе на севере. = Katya is thirty. She lived in a small town in the north.
-Весной она нашла новую работу в Петербурге и в августе ^переехала{moved} туда. = In spring she found a new job in Petersburg and moved there in August.
-Её квартира маленькая, но светлая, и она близко к центру. = Her flat is small but bright, and it's not far from the centre.
-Первые недели были ^трудными{hard}. Она никого не знала, и почти каждый день шёл дождь. = The first weeks were hard. She didn't know anyone, and it rained almost every day.
-Вечером она сидела дома, читала или звонила маме. = In the evenings she sat at home, read or called her mum.
-Но на работе все были добрые. Коллега Маша спросила, хочет ли она пойти с ней в кафе. = But at work everyone was kind. Her colleague Masha asked if she wanted to go to a café with her.
-После этого они стали встречаться каждую пятницу после работы. = After that they started meeting every Friday after work.
-Маша показала ей город: ^лучшие{the best} кафе, парки и маленький ресторан у реки. = Masha showed her the city: the best cafés, the parks and a little restaurant by the river.
-Теперь у Кати много друзей, и ей нравится её новая жизнь. = Now Katya has many friends, and she likes her new life.
-– Я всё ещё скучаю по семье, – говорит она, – но теперь мой дом здесь. = "I still miss my family," she says, "but now my home is here."
+@story long-ru1 | Новая жизнь в Петербурге | 98 | Pourquoi Katia part-elle à Pétersbourg ? | Pour un nouveau travail | Pour étudier | Sa famille habite là-bas
+Кате тридцать лет. Она жила в маленьком городе на севере. = Katia a trente ans. Elle vivait dans une petite ville du nord.
+Весной она нашла новую работу в Петербурге и в августе ^переехала{a déménagé} туда. = Au printemps, elle a trouvé un nouveau travail à Pétersbourg et y a déménagé en août.
+Её квартира маленькая, но светлая, и она близко к центру. = Son appartement est petit mais lumineux, et il n'est pas loin du centre.
+Первые недели были ^трудными{dur, difficile}. Она никого не знала, и почти каждый день шёл дождь. = Les premières semaines ont été difficiles. Elle ne connaissait personne, et il pleuvait presque tous les jours.
+Вечером она сидела дома, читала или звонила маме. = Le soir, elle restait à la maison, lisait ou appelait sa maman.
+Но на работе все были добрые. Коллега Маша спросила, хочет ли она пойти с ней в кафе. = Mais au travail, tout le monde était gentil. Sa collègue Macha lui a demandé si elle voulait aller au café avec elle.
+После этого они стали встречаться каждую пятницу после работы. = Depuis, ils se retrouvent tous les vendredis après le travail.
+Маша показала ей город: ^лучшие{le meilleur} кафе, парки и маленький ресторан у реки. = Macha lui a fait visiter la ville : les meilleurs cafés, les parcs et un petit restaurant au bord de la rivière.
+Теперь у Кати много друзей, и ей нравится её новая жизнь. = Aujourd'hui, Katia a beaucoup d'amis, et elle aime sa nouvelle vie.
+– Я всё ещё скучаю по семье, – говорит она, – но теперь мой дом здесь. = « Ma famille me manque toujours, dit-elle, mais maintenant ma maison est ici. »
 
-@story long-ru2 | Зимний день | 98 | What happens to Ivan's car? | It won't start | It's stolen | It's at a friend's
-Январь. Семь часов утра, и на улице ещё темно. = January. Seven in the morning, and it's still dark outside.
-Иван просыпается и смотрит в окно. Всё белое. Всю ночь шёл снег. = Ivan wakes up and looks out of the window. Everything is white. It snowed all night.
-Он пьёт кофе, ест бутерброд и надевает тёплую куртку. = He drinks coffee, eats a sandwich and puts on a warm jacket.
-Машина стоит на улице, вся в снегу. Иван хочет ехать на работу, но машина не ^заводится{starts}. = The car is in the street, all covered in snow. Ivan wants to drive to work, but the car won't start.
-– Опять! – говорит он. = "Again!" he says.
-Он звонит на работу и говорит, что опоздает. = He calls work and says he'll be late.
-Потом он идёт на остановку. Очень холодно, мороз двадцать градусов. = Then he walks to the bus stop. It's very cold, twenty degrees below zero.
-В автобусе рядом с ним сидит старая женщина. Она улыбается и говорит: – Какой красивый день! = On the bus an old woman sits next to him. She smiles and says: "What a beautiful day!"
-Иван смотрит в окно. Встаёт солнце, и снег ^блестит{sparkles} по всему городу. = Ivan looks out of the window. The sun is rising, and the snow sparkles all over the city.
-– Да, – говорит он. – Правда красиво. = "Yes," he says. "It really is beautiful."
+@story long-ru2 | Зимний день | 98 | Qu'arrive-t-il à la voiture d'Ivan ? | Elle ne démarre pas | Il a été volé | Elle est chez un ami
+Январь. Семь часов утра, и на улице ещё темно. = Janvier. Sept heures du matin, et il fait encore nuit dehors.
+Иван просыпается и смотрит в окно. Всё белое. Всю ночь шёл снег. = Ivan se réveille et regarde par la fenêtre. Tout est blanc. Il a neigé toute la nuit.
+Он пьёт кофе, ест бутерброд и надевает тёплую куртку. = Il boit un café, mange un sandwich et met une veste chaude.
+Машина стоит на улице, вся в снегу. Иван хочет ехать на работу, но машина не ^заводится{commence}. = La voiture est dans la rue, couverte de neige. Ivan veut aller au travail en voiture, mais elle ne démarre pas.
+– Опять! – говорит он. = « Encore ! » dit-il.
+Он звонит на работу и говорит, что опоздает. = Il appelle son travail et dit qu'il sera en retard.
+Потом он идёт на остановку. Очень холодно, мороз двадцать градусов. = Puis il va à pied jusqu'à l'arrêt de bus. Il fait très froid, moins vingt.
+В автобусе рядом с ним сидит старая женщина. Она улыбается и говорит: – Какой красивый день! = Dans le bus, une vieille dame s'assoit à côté de lui. Elle sourit et dit : « Quelle belle journée ! »
+Иван смотрит в окно. Встаёт солнце, и снег ^блестит{pétille} по всему городу. = Ivan regarde par la fenêtre. Le soleil se lève, et la neige scintille sur toute la ville.
+– Да, – говорит он. – Правда красиво. = « Oui, dit-il. C'est vraiment beau. »
 
-@story long-ru3 | Лето на даче | 98 | What do the children do in the evening? | Swim in the river | Watch TV | Do homework
-Каждое лето семья едет к бабушке на дачу. = Every summer the family goes to grandma's country house.
-Дача стоит у реки, далеко от города. Там тихо, и воздух чистый. = The country house stands by a river, far from the city. It's quiet there, and the air is clean.
-Утром дети помогают бабушке в саду. = In the morning the children help grandma in the garden.
-Потом они идут в лес за ^грибами{mushrooms}. = Then they go to the forest to pick mushrooms.
-Днём папа готовит ^шашлык{shashlik}, а мама делает салат. = In the afternoon Dad makes shashlik, and Mum makes a salad.
-Все едят вместе за большим столом в саду. = Everyone eats together at a big table in the garden.
-Вечером дети плавают в реке, хотя вода холодная. = In the evening the children swim in the river, although the water is cold.
-Летом солнце садится очень поздно. В одиннадцать часов вечера ещё светло. = In summer the sun sets very late. At eleven in the evening it's still light.
-– Это ^лучшее{the best} время года! – говорит Маша. = "This is the best time of the year!" says Masha.
+@story long-ru3 | Лето на даче | 98 | Que font les enfants le soir ? | Se baigner dans la rivière | Regarder la télé | Faire ses devoirs
+Каждое лето семья едет к бабушке на дачу. = Chaque été, la famille va dans la maison de campagne de mamie.
+Дача стоит у реки, далеко от города. Там тихо, и воздух чистый. = La maison de campagne est au bord d'une rivière, loin de la ville. C'est calme, et l'air est pur.
+Утром дети помогают бабушке в саду. = Le matin, les enfants aident mamie au jardin.
+Потом они идут в лес за ^грибами{champignons}. = Puis ils vont en forêt cueillir des champignons.
+Днём папа готовит ^шашлык{chachlik (brochettes)}, а мама делает салат. = L'après-midi, papa fait des brochettes et maman une salade.
+Все едят вместе за большим столом в саду. = Tout le monde mange ensemble à une grande table dans le jardin.
+Вечером дети плавают в реке, хотя вода холодная. = Le soir, les enfants se baignent dans la rivière, bien que l'eau soit froide.
+Летом солнце садится очень поздно. В одиннадцать часов вечера ещё светло. = En été, le soleil se couche très tard. À onze heures du soir, il fait encore jour.
+– Это ^лучшее{le meilleur} время года! – говорит Маша. = « C'est le meilleur moment de l'année ! » dit Macha.
 
-@story long-ru4 | Важный разговор | 98 | Why does Oleg call his boss? | To ask for a day off | To say he is ill | To ask for more money
-Олег пять лет работает в одном офисе. = Oleg has worked in the same office for five years.
-Ему нравится его работа, но он часто ^устаёт{gets tired}. = He likes his job, but he often gets tired.
-В пятницу у его дочери день рождения, и он хочет быть дома. = On Friday it's his daughter's birthday, and he wants to be at home.
-В среду он звонит начальнику. = On Wednesday he calls his boss.
-– Здравствуйте, это Олег. У вас есть минута? = "Hello, it's Oleg. Do you have a minute?"
-– Да, конечно. Что случилось? = "Yes, of course. What's happened?"
-– Можно мне в пятницу не работать? У дочери день рождения. = "Could I have Friday off? It's my daughter's birthday."
-Начальник молчит. Олег волнуется. = The boss is silent. Oleg is nervous.
-– Хорошо, – говорит он наконец. – Семья ^важнее{more important}. Поздравляю её! = "All right," he says at last. "Family is more important. Congratulations to her!"
-Олег очень рад. В пятницу он делает торт вместе с дочерью. = Oleg is very glad. On Friday he makes a cake with his daughter.
+@story long-ru4 | Важный разговор | 98 | Pourquoi Oleg appelle-t-il son patron ? | Pour demander un jour de congé | Pour dire qu'il est malade | Pour demander plus d'argent
+Олег пять лет работает в одном офисе. = Oleg travaille dans le même bureau depuis cinq ans.
+Ему нравится его работа, но он часто ^устаёт{se fatigue}. = Il aime son travail, mais il se fatigue souvent.
+В пятницу у его дочери день рождения, и он хочет быть дома. = Vendredi, c'est l'anniversaire de sa fille, et il veut être à la maison.
+В среду он звонит начальнику. = Mercredi, il appelle son patron.
+– Здравствуйте, это Олег. У вас есть минута? = « Bonjour, c'est Oleg. Vous avez une minute ? »
+– Да, конечно. Что случилось? = « Oui, bien sûr. Qu'est-ce qui est arrivé ? »
+– Можно мне в пятницу не работать? У дочери день рождения. = « Pourrais-je prendre vendredi ? C'est l'anniversaire de ma fille. »
+Начальник молчит. Олег волнуется. = La patronne se tait. Oleg est nerveux.
+– Хорошо, – говорит он наконец. – Семья ^важнее{plus important}. Поздравляю её! = « D'accord, dit-il enfin. La famille passe avant. Félicitations à elle ! »
+Олег очень рад. В пятницу он делает торт вместе с дочерью. = Oleg est très content. Vendredi, il fait un gâteau avec sa fille.

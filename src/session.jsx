@@ -6,7 +6,7 @@ import { L } from './lang.js';
 import { langFact } from './langfacts.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
-import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb } from './ui.jsx';
+import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb, kindFr, tagFr } from './ui.jsx';
 import { ToneItem, TraceItem } from './zh-extra.jsx';
 import { recognise, compare, speechErrorText, blockSpeaking, micAvailable } from './speech.js';
 
@@ -58,7 +58,7 @@ function GrammarNote({ note, onDone }) {
   }, []);
   return (
     <div class="stage" style="max-width:860px;margin:40px auto 0;width:100%">
-      <p style="margin:0;font-size:15px;font-weight:600;color:var(--sage-deep)">How {L.name} works · {note.tag}</p>
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--sage-deep)">Comment marche {L.frLe} · {tagFr(note.tag)}</p>
       <h1 style="margin:12px 0 0;font-size:clamp(30px,3.6vw,40px);font-weight:700;letter-spacing:-0.02em;line-height:1.15">{note.title}</h1>
       <p style="margin:16px 0 0;font-size:19px;line-height:1.55;color:var(--ink-2);max-width:56ch">{note.rule}</p>
       <div class="paper" style="margin-top:26px;padding:22px 28px;display:flex;flex-direction:column;gap:14px">
@@ -225,7 +225,7 @@ function Translate({ item, known, onAnswer, onNext }) {
   const type = (c) => { setVal((v) => v + c); input.current && input.current.focus({ preventScroll: true }); };
   return (
     <form class="stage" style="align-items:center;text-align:center;padding-top:6vh" onSubmit={(e) => { e.preventDefault(); submit(); }}>
-      <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Écris-le en {L.name.toLowerCase()}</p>
+      <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Écris-le en {L.fr}</p>
       <h1 style="margin:12px 0 0;font-size:clamp(26px,3vw,34px);font-weight:600;letter-spacing:-0.01em;max-width:900px">{ex.en}</h1>
       <p style="margin:8px 0 0;font-size:14px;color:var(--muted)">{wordsIn.length} mots · tu les connais tous</p>
       <label for="tr" class="sr">Ta phrase</label>
@@ -274,7 +274,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
   return (
     <div class="stage" style="flex-direction:row;flex-wrap:wrap;gap:24px 56px;margin-top:40px">
       <section style="flex:1.5 1 420px;min-width:0;display:flex;flex-direction:column">
-        <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Nouveau mot · {w.kind.split(' ')[0]}</p>
+        <p style="margin:0;font-size:15px;font-weight:600;color:var(--saffron-ink)">Nouveau mot · {kindFr(w.kind).split(' · ')[0]}</p>
         <div style="margin-top:20px;display:flex;align-items:flex-start;gap:18px">
           <p lang={L.code} class="sv" style="margin:0;flex:1;font-size:clamp(34px,4.4vw,50px);line-height:1.22;letter-spacing:-0.01em"><Sv segs={ex.segs} known={known} highlight /></p>
           <span style="margin-top:6px"><SpeakBtn text={said} size={52} label="Écouter la phrase" /></span>
@@ -313,7 +313,7 @@ function Intro({ item, known, onDone, autoSpeak }) {
         )}
         {pick !== null && (
           <div class="rise" style="background:var(--paper-2);border-radius:16px;padding:26px 28px">
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><Latin text={w.lemma} style="font-size:16px" /><span style="font-size:14px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Listen to the word" /></span></div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:40px;font-weight:600">{acc(w.lemma)}</span><Latin text={w.lemma} style="font-size:16px" /><span style="font-size:14px;color:var(--muted)">{kindFr(w.kind)}</span><span style="margin-left:auto"><SpeakBtn text={w.forms.length > 1 ? w.forms.join(', ') : w.lemma} size={40} label="Écouter le mot" /></span></div>
             <p style="margin:6px 0 0;font-size:18px;line-height:1.45">{w.en}</p>
             {w.pair !== undefined && <p class="pair-note"><span>{w.aspect === 'impf' ? 'En cours ou répété.' : 'Un résultat fini.'}</span> Son pendant : <b lang={L.code}>{acc(words[w.pair].lemma)}</b> — {w.aspect === 'impf' ? 'fait une fois, terminé' : 'en cours ou habituel'}.</p>}
             {w.forms.length > 1 && <p lang={L.code} class="sv" style="margin:18px 0 0;font-size:21px;color:var(--ink-2)">{w.forms.map(acc).join(' · ')}</p>}
@@ -517,8 +517,8 @@ function Tough({ item, known, state, setState, onNext }) {
       <p style="margin:0;font-size:14px;font-weight:600;color:var(--saffron-ink)">Mot difficile · raté {toughScore(state, w.id)} fois</p>
       <div style="margin-top:10px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
         <span lang={L.code} class="sv" style="font-size:clamp(44px,6vw,64px);font-weight:600;line-height:1.2">{rb(w.lemma)}</span>
-        <SpeakBtn text={w.lemma} size={52} label="Listen to the word" />
-        <span style="font-size:15px;color:var(--muted)">{w.kind}</span>
+        <SpeakBtn text={w.lemma} size={52} label="Écouter le mot" />
+        <span style="font-size:15px;color:var(--muted)">{kindFr(w.kind)}</span>
       </div>
       {L.code !== 'zh' && <Latin text={w.lemma} style="font-size:18px" />}
       <p style="margin:6px 0 0;font-size:22px">{w.en}</p>
@@ -786,7 +786,7 @@ function Listen({ item, onNext }) {
           <button class="btn btn-ghost btn-small" style="border-radius:24px;background:#fff" onClick={() => play(0.6)}>Plus lent</button>
         </div>
         <p style="margin:14px 0 0;font-size:14px;color:var(--muted)">{plays ? `Écouté ${plays}×. Réécoute autant que tu veux.` : 'Touche lecture pour l’entendre.'}</p>
-        <button class="link-btn" style="margin-top:auto;align-self:flex-start" onClick={onNext}>Skip</button>
+        <button class="link-btn" style="margin-top:auto;align-self:flex-start" onClick={onNext}>Passer</button>
       </div>
       <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column">
         {!res ? (

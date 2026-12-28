@@ -1,265 +1,265 @@
 # Format: @story id | title | after unit | question | right answer | wrong | wrong
 # Story ids that match a drawing (familj, maja, tag, vader…) get that scene.
 
-@story familj | La famiglia di Anna | 11 | Where is Marco? | At school | At work | At the shop
-Questa è Anna. Abita a Roma. = This is Anna. She lives in Rome.
-Anna ha un figlio e una figlia. Il figlio è Marco, e la figlia è Giulia. = Anna has a son and a daughter. The son is Marco, and the daughter is Giulia.
-Marco è a scuola. Giulia è al lavoro. E Anna? Anna è al negozio. = Marco is at school. Giulia is at work. And Anna? Anna is at the shop.
-– Dove sei? – Sono al negozio. Vado a casa adesso! = "Where are you?" "I'm at the shop. I'm going home now!"
+@story familj | La famiglia di Anna | 11 | Où est Marco ? | À l'école | Au travail | Au magasin
+Questa è Anna. Abita a Roma. = Voici Anna. Elle habite à Rome.
+Anna ha un figlio e una figlia. Il figlio è Marco, e la figlia è Giulia. = Anna a un fils et une fille. Le fils, c'est Marco, et la fille, c'est Giulia.
+Marco è a scuola. Giulia è al lavoro. E Anna? Anna è al negozio. = Marco est à l'école. Giulia est au travail. Et Anna ? Anna est au magasin.
+– Dove sei? – Sono al negozio. Vado a casa adesso! = « Tu es où ? » « Je suis au magasin. Je rentre maintenant ! »
 
-@story maja | Un caffè con Sofia | 19 | What does Sofia drink? | A coffee with milk | A glass of wine | Water
-Oggi Anna vede la sua amica Sofia. = Today Anna is seeing her friend Sofia.
-Vanno al ^bar{café}. Anna prende un caffè nero. Sofia prende un caffè con latte. = They go to the café. Anna has a black coffee. Sofia has a coffee with milk.
-– Come stai? – Sto bene, grazie. E tu? – Bene, ma sono un po' stanca. = "How are you?" "I'm fine, thank you. And you?" "Fine, but I'm a bit tired."
-Sofia lavora molto. Ha un lavoro nuovo a Milano. = Sofia works a lot. She has a new job in Milan.
-– Ti piace il lavoro? – Sì, molto! = "Do you like the job?" "Yes, a lot!"
+@story maja | Un caffè con Sofia | 19 | Que boit Sofia ? | Un café au lait | Un verre de vin | Eau
+Oggi Anna vede la sua amica Sofia. = Aujourd'hui, Anna voit son amie Sofia.
+Vanno al ^bar{café (lieu)}. Anna prende un caffè nero. Sofia prende un caffè con latte. = Elles vont au café. Anna prend un café noir. Sofia prend un café au lait.
+– Come stai? – Sto bene, grazie. E tu? – Bene, ma sono un po' stanca. = « Comment vas-tu ? » « Je vais bien, merci. Et toi ? » « Bien, mais je suis un peu fatiguée. »
+Sofia lavora molto. Ha un lavoro nuovo a Milano. = Sofia travaille beaucoup. Elle a un nouveau travail à Milan.
+– Ti piace il lavoro? – Sì, molto! = « Ton travail te plaît ? » « Oui, beaucoup ! »
 
-@story tag | Il treno per Firenze | 22 | Why is Marco late? | The train is late | He missed the bus | He's ill
-Marco va a Firenze. Prende il treno alle otto. = Marco is going to Florence. He's taking the train at eight.
-È alla stazione, ma il treno non c'è. = He's at the station, but the train isn't there.
-Aspetta dieci minuti. Poi aspetta ^ancora{again}. = He waits ten minutes. Then he waits some more.
-Il treno arriva alle otto e mezza. = The train arrives at half past eight.
-Marco chiama sua sorella: – Arrivo tardi! = Marco calls his sister: "I'll be late!"
+@story tag | Il treno per Firenze | 22 | Pourquoi Marco est-il en retard ? | Le train est en retard | Il a raté le bus | Il est malade
+Marco va a Firenze. Prende il treno alle otto. = Marco va à Florence. Il prend le train à huit heures.
+È alla stazione, ma il treno non c'è. = Il est à la gare, mais le train n'est pas là.
+Aspetta dieci minuti. Poi aspetta ^ancora{encore, de nouveau}. = Il attend dix minutes. Puis il attend encore un peu.
+Il treno arriva alle otto e mezza. = Le train arrive à huit heures et demie.
+Marco chiama sua sorella: – Arrivo tardi! = Marco appelle sa sœur : « Je vais être en retard ! »
 
-@story vader | Al mare | 22 | What's the weather like at the end? | Sunny | Rainy | Snowy
-Oggi Anna e Paolo vanno al mare. = Today Anna and Paolo are going to the seaside.
-La mattina piove, e il cielo è grigio. = In the morning it rains, and the sky is grey.
-– Che brutto tempo! dice Anna. = "What awful weather!" says Anna.
-Ma dopo arriva il sole. Il mare è blu e fa caldo. = But later the sun comes out. The sea is blue and it's hot.
-Mangiano pesce e bevono vino bianco. Sono molto felici. = They eat fish and drink white wine. They are very happy.
+@story vader | Al mare | 22 | Quel temps fait-il à la fin ? | Ensoleillé | Pluvieux | Neigeux
+Oggi Anna e Paolo vanno al mare. = Aujourd'hui, Anna et Paolo vont au bord de la mer.
+La mattina piove, e il cielo è grigio. = Le matin, il pleut et le ciel est gris.
+– Che brutto tempo! dice Anna. = « Quel temps horrible ! » dit Anna.
+Ma dopo arriva il sole. Il mare è blu e fa caldo. = Mais plus tard, le soleil sort. La mer est bleue et il fait chaud.
+Mangiano pesce e bevono vino bianco. Sono molto felici. = Ils mangent du poisson et boivent du vin blanc. Ils sont très heureux.
 
-@story halsa | Marco è malato | 73 | What does the doctor say? | Marco needs rest | Marco must go to hospital | Marco can go to school
-Questa mattina Marco non sta bene. Ha mal di testa e mal di pancia. = This morning Marco isn't well. He has a headache and a tummy ache.
-Ha anche la febbre. Resta a letto. = He also has a fever. He stays in bed.
-Anna chiama il medico. – Buongiorno, dottore. Mio figlio è malato. = Anna calls the doctor. "Good morning, doctor. My son is ill."
-Il medico viene a casa. Guarda la bocca e gli occhi di Marco. = The doctor comes to the house. He looks at Marco's mouth and eyes.
-– Non è niente, dice il medico. È un raffreddore. Ha bisogno di riposo. = "It's nothing," says the doctor. "It's a cold. He needs rest."
-Anna va in farmacia per comprare una medicina. = Anna goes to the pharmacy to buy medicine.
-La sera Marco mangia una zuppa calda. Sta meglio. = In the evening Marco has a hot soup. He feels better.
+@story halsa | Marco è malato | 73 | Que dit le médecin ? | Marco a besoin de repos | Marco doit aller à l'hôpital | Marco peut aller à l'école
+Questa mattina Marco non sta bene. Ha mal di testa e mal di pancia. = Ce matin, Marco ne va pas bien. Il a mal à la tête et au ventre.
+Ha anche la febbre. Resta a letto. = Il a aussi de la fièvre. Il reste au lit.
+Anna chiama il medico. – Buongiorno, dottore. Mio figlio è malato. = Anna appelle le médecin. « Bonjour, docteur. Mon fils est malade. »
+Il medico viene a casa. Guarda la bocca e gli occhi di Marco. = Le médecin vient à la maison. Il regarde la bouche et les yeux de Marco.
+– Non è niente, dice il medico. È un raffreddore. Ha bisogno di riposo. = « Ce n'est rien, dit le médecin. C'est un rhume. Il a besoin de repos. »
+Anna va in farmacia per comprare una medicina. = Anna va à la pharmacie acheter des médicaments.
+La sera Marco mangia una zuppa calda. Sta meglio. = Le soir, Marco prend une soupe chaude. Il se sent mieux.
 
-@story jobb | In ufficio | 43 | What is Anna's new project? | A project with a big client | A trip to Milan | A new computer
-Anna lavora in una grande azienda a Roma. = Anna works for a big company in Rome.
-Il lunedì arriva in ufficio alle otto. = On Mondays she gets to the office at eight.
-Legge i messaggi e prende un caffè con i colleghi. = She reads her messages and has a coffee with her colleagues.
-Alle dieci ha una riunione con il suo capo. = At ten she has a meeting with her boss.
-– Abbiamo un nuovo progetto con un grande cliente, dice il capo. È per lei, Anna. = "We have a new project with a big client," says the boss. "It's for you, Anna."
-Anna è contenta, ma un po' nervosa. È un progetto difficile. = Anna is happy, but a bit nervous. It's a difficult project.
-La sera torna tardi. Racconta tutto a Paolo. = In the evening she comes home late. She tells Paolo everything.
+@story jobb | In ufficio | 43 | Quel est le nouveau projet d'Anna ? | Un projet avec un gros client | Un voyage à Milan | Un nouvel ordinateur
+Anna lavora in una grande azienda a Roma. = Anna travaille pour une grande entreprise à Rome.
+Il lunedì arriva in ufficio alle otto. = Le lundi, elle arrive au bureau à huit heures.
+Legge i messaggi e prende un caffè con i colleghi. = Elle lit ses messages et prend un café avec ses collègues.
+Alle dieci ha una riunione con il suo capo. = À dix heures, elle a une réunion avec son patron.
+– Abbiamo un nuovo progetto con un grande cliente, dice il capo. È per lei, Anna. = « Nous avons un nouveau projet avec un gros client, dit le patron. C'est pour toi, Anna. »
+Anna è contenta, ma un po' nervosa. È un progetto difficile. = Anna est contente, mais un peu nerveuse. C'est un projet difficile.
+La sera torna tardi. Racconta tutto a Paolo. = Le soir, elle rentre tard. Elle raconte tout à Paolo.
 
-@story svenska | L'esame | 59 | How was the exam? | Easy | Very hard | Giulia didn't go
-Giulia è studentessa all'università. Impara l'inglese. = Giulia is a student at the university. She's learning English.
-Domani ha un esame. È nervosa. = Tomorrow she has an exam. She's nervous.
-La sera legge i suoi libri e scrive delle parole nel quaderno. = In the evening she reads her books and writes words in her notebook.
-Va a letto presto, ma dorme male. = She goes to bed early, but she sleeps badly.
-La mattina il professore dà le domande. Giulia legge, pensa, poi scrive. = In the morning the teacher hands out the questions. Giulia reads, thinks, then writes.
-La sera chiama sua madre. – Allora? – Era facile! Ho finito tutto! = In the evening she calls her mother. "So?" "It was easy! I finished everything!"
+@story svenska | L'esame | 59 | Comment était l'examen ? | Facile | Très difficile | Giulia n'y est pas allée
+Giulia è studentessa all'università. Impara l'inglese. = Giulia est étudiante à l'université. Elle apprend l'anglais.
+Domani ha un esame. È nervosa. = Demain, elle a un examen. Elle est nerveuse.
+La sera legge i suoi libri e scrive delle parole nel quaderno. = Le soir, elle lit ses livres et écrit des mots dans son cahier.
+Va a letto presto, ma dorme male. = Elle se couche tôt, mais elle dort mal.
+La mattina il professore dà le domande. Giulia legge, pensa, poi scrive. = Le matin, le professeur distribue les questions. Giulia lit, réfléchit, puis écrit.
+La sera chiama sua madre. – Allora? – Era facile! Ho finito tutto! = Le soir, elle appelle sa mère. « Alors ? » « C'était facile ! J'ai tout fini ! »
 
-@story mat | Al mercato | 64 | What does Anna forget? | The bread | The cheese | The tomatoes
-Il sabato mattina Anna va al mercato. = On Saturday morning Anna goes to the market.
-C'è molta gente. Compra frutta e verdura. = There are lots of people. She buys fruit and vegetables.
-– Un chilo di pomodori, per favore. – Ecco, signora. Sono tre euro. = "A kilo of tomatoes, please." "Here you are, madam. That's three euros."
-Compra anche il formaggio e una bottiglia di vino. = She also buys cheese and a bottle of wine.
-A casa prepara il pranzo. Ma dov'è il pane? = At home she makes lunch. But where's the bread?
-– No! Ho dimenticato il pane! = "Oh no! I forgot the bread!"
-Marco va subito in pasticceria… no, al supermercato! = Marco runs off to the cake shop… no, to the supermarket!
+@story mat | Al mercato | 64 | Qu'est-ce qu'Anna oublie ? | Le pain | Le fromage | Les tomates
+Il sabato mattina Anna va al mercato. = Samedi matin, Anna va au marché.
+C'è molta gente. Compra frutta e verdura. = Il y a plein de monde. Elle achète des fruits et des légumes.
+– Un chilo di pomodori, per favore. – Ecco, signora. Sono tre euro. = « Un kilo de tomates, s'il vous plaît. » « Voilà, madame. Ça fait trois euros. »
+Compra anche il formaggio e una bottiglia di vino. = Elle achète aussi du fromage et une bouteille de vin.
+A casa prepara il pranzo. Ma dov'è il pane? = À la maison, elle prépare le déjeuner. Mais où est le pain ?
+– No! Ho dimenticato il pane! = « Oh non ! J'ai oublié le pain ! »
+Marco va subito in pasticceria… no, al supermercato! = Marco court à la pâtisserie… non, au supermarché !
 
-@story kall | L'inverno | 63 | Why is Sofia sad at first? | It's cold and grey | She's ill | She lost her coat
-È inverno. Fa molto freddo e il cielo è grigio. = It's winter. It's very cold and the sky is grey.
-Sofia guarda dalla finestra. È un po' triste. = Sofia looks out of the window. She's a bit sad.
-Mette il cappotto, il cappello e le scarpe. = She puts on her coat, her hat and her shoes.
-Fuori comincia a ^nevicare{snow}. Tutto diventa bianco. = Outside it starts to snow. Everything turns white.
-I bambini giocano nella neve e ridono. = The children play in the snow and laugh.
-Sofia sorride. In fondo, l'inverno le piace. = Sofia smiles. Deep down, she likes winter.
-A casa beve un cioccolato caldo. = At home she drinks a hot chocolate.
+@story kall | L'inverno | 63 | Pourquoi Sofia est-elle triste au début ? | Il fait froid et gris | Elle est malade | Elle a perdu son manteau
+È inverno. Fa molto freddo e il cielo è grigio. = C'est l'hiver. Il fait très froid et le ciel est gris.
+Sofia guarda dalla finestra. È un po' triste. = Sofia regarde par la fenêtre. Elle est un peu triste.
+Mette il cappotto, il cappello e le scarpe. = Elle met son manteau, son bonnet et ses chaussures.
+Fuori comincia a ^nevicare{neige, neiger}. Tutto diventa bianco. = Dehors, il commence à neiger. Tout devient blanc.
+I bambini giocano nella neve e ridono. = Les enfants jouent dans la neige et rient.
+Sofia sorride. In fondo, l'inverno le piace. = Sofia sourit. Au fond, elle aime l'hiver.
+A casa beve un cioccolato caldo. = À la maison, elle boit un chocolat chaud.
 
-@story midsommar | Le vacanze | 38 | Where does the family go? | To the seaside | To the mountains | To Rome
-È estate. La famiglia parte in vacanza. = It's summer. The family is going on holiday.
-Le valigie sono pronte. Prendono la macchina. = The suitcases are ready. They take the car.
-Il viaggio è lungo, ma i bambini dormono. = The journey is long, but the children sleep.
-Arrivano al mare la sera. L'albergo è vicino alla spiaggia. = They arrive at the seaside in the evening. The hotel is near the beach.
-La mattina nuotano nel mare e mangiano il gelato. = In the morning they swim in the sea and eat ice cream.
-La sera guardano le stelle sulla spiaggia. = In the evening they look at the stars on the beach.
-– Sono le vacanze più belle! dice Giulia. = "It's the best holiday!" says Giulia.
+@story midsommar | Le vacanze | 38 | Où va la famille ? | Au bord de la mer | À la montagne | À Rome
+È estate. La famiglia parte in vacanza. = C'est l'été. La famille part en vacances.
+Le valigie sono pronte. Prendono la macchina. = Les valises sont prêtes. Ils prennent la voiture.
+Il viaggio è lungo, ma i bambini dormono. = Le trajet est long, mais les enfants dorment.
+Arrivano al mare la sera. L'albergo è vicino alla spiaggia. = Ils arrivent au bord de la mer le soir. L'hôtel est près de la plage.
+La mattina nuotano nel mare e mangiano il gelato. = Le matin, ils se baignent dans la mer et mangent une glace.
+La sera guardano le stelle sulla spiaggia. = Le soir, ils regardent les étoiles sur la plage.
+– Sono le vacanze più belle! dice Giulia. = « Ce sont les meilleures vacances ! » dit Giulia.
 
-@story skogen | Nel bosco | 74 | Which animal do they see? | A rabbit | A bear | A horse
-Domenica Paolo e sua figlia vanno nel bosco. = On Sunday Paolo and his daughter go to the woods.
-Fa bello e c'è un po' di vento. = The weather is nice and it's a bit windy.
-Camminano tra gli alberi. = They walk among the trees.
-– Guarda, papà! Un coniglio! = "Look, Dad! A rabbit!"
-Il coniglio li guarda, poi ^scappa{runs} via. = The rabbit looks at them, then runs away.
-Mangiano un panino vicino a un piccolo lago. = They eat a sandwich by a small lake.
-La sera sono stanchi ma contenti. = In the evening they're tired but happy.
+@story skogen | Nel bosco | 74 | Quel animal voient-ils ? | Un lapin | Un ours | Un cheval
+Domenica Paolo e sua figlia vanno nel bosco. = Dimanche, Paolo et sa fille vont dans les bois.
+Fa bello e c'è un po' di vento. = Il fait beau et il y a un peu de vent.
+Camminano tra gli alberi. = Ils marchent entre les arbres.
+– Guarda, papà! Un coniglio! = « Regarde, papa ! Un lapin ! »
+Il coniglio li guarda, poi ^scappa{court} via. = Le lapin les regarde, puis se sauve.
+Mangiano un panino vicino a un piccolo lago. = Ils mangent un sandwich au bord d'un petit lac.
+La sera sono stanchi ma contenti. = Le soir, ils sont fatigués mais heureux.
 
-@story middag | Al ristorante | 73 | What does Paolo order? | The chicken | A pizza | A salad
-Stasera Anna e Paolo vanno al ristorante. Paolo ha prenotato un tavolo. = Tonight Anna and Paolo are going to a restaurant. Paolo has booked a table.
-Arriva il cameriere. – Buonasera! Ecco il menù. = The waiter comes. "Good evening! Here's the menu."
-Anna prende un'insalata e il pesce. Paolo prende il pollo. = Anna has a salad and fish. Paolo has the chicken.
-– E da bere? – Una bottiglia di vino rosso, per favore. = "And to drink?" "A bottle of red wine, please."
-Il cibo è delizioso. Per dolce dividono un gelato al cioccolato. = The food is delicious. For dessert they share a chocolate ice cream.
-– Il conto, per favore! = "The bill, please!"
-È caro, ma è una bella serata. = It's expensive, but it's a lovely evening.
+@story middag | Al ristorante | 73 | Que commande Paolo ? | Le poulet | Une pizza | Une salade
+Stasera Anna e Paolo vanno al ristorante. Paolo ha prenotato un tavolo. = Ce soir, Anna et Paolo vont au restaurant. Paolo a réservé une table.
+Arriva il cameriere. – Buonasera! Ecco il menù. = Le serveur arrive. « Bonsoir ! Voici la carte. »
+Anna prende un'insalata e il pesce. Paolo prende il pollo. = Anna prend une salade et du poisson. Paolo prend le poulet.
+– E da bere? – Una bottiglia di vino rosso, per favore. = « Et à boire ? » « Une bouteille de vin rouge, s'il vous plaît. »
+Il cibo è delizioso. Per dolce dividono un gelato al cioccolato. = Le repas est délicieux. En dessert, ils partagent une glace au chocolat.
+– Il conto, per favore! = « L'addition, s'il vous plaît ! »
+È caro, ma è una bella serata. = C'est cher, mais c'est une belle soirée.
 
-@story buss | In ritardo! | 69 | How does Marco get to work? | By taxi | By bus | On foot
-Questa mattina Marco si sveglia alle otto. È in ritardo! = This morning Marco wakes up at eight. He's late!
-Si veste subito e parte senza colazione. = He gets dressed straight away and leaves without breakfast.
-Alla fermata, l'autobus parte davanti a lui. = At the stop, the bus leaves right in front of him.
-Corre alla metro, ma la metro non funziona. = He runs to the underground, but it isn't working.
-– Che faccio? Prende un taxi. = "What do I do?" He takes a taxi.
-Il taxi va veloce, e Marco arriva in ufficio alle nove. = The taxi goes fast, and Marco gets to the office at nine.
-– Che fortuna! dice ai colleghi. = "How lucky!" he tells his colleagues.
+@story buss | In ritardo! | 69 | Comment Marco va-t-il au travail ? | En taxi | En bus | À pied
+Questa mattina Marco si sveglia alle otto. È in ritardo! = Ce matin, Marco se réveille à huit heures. Il est en retard !
+Si veste subito e parte senza colazione. = Il s'habille tout de suite et part sans petit-déjeuner.
+Alla fermata, l'autobus parte davanti a lui. = À l'arrêt, le bus part juste sous son nez.
+Corre alla metro, ma la metro non funziona. = Il court au métro, mais il ne fonctionne pas.
+– Che faccio? Prende un taxi. = « Qu'est-ce que je fais ? » Il prend un taxi.
+Il taxi va veloce, e Marco arriva in ufficio alle nove. = Le taxi roule vite, et Marco arrive au bureau à neuf heures.
+– Che fortuna! dice ai colleghi. = « Quelle chance ! » dit-il à ses collègues.
 
-@story flytta | Il trasloco | 75 | Who carries the sofa? | Paolo and Marco | Anna | Giulia
-Sofia trasloca. Il suo nuovo appartamento è grande: tre camere e una cucina. = Sofia is moving. Her new flat is big: three rooms and a kitchen.
-I suoi amici vengono ad ^aiutarla{help her}. Paolo e Marco portano il divano. = Her friends come to help her. Paolo and Marco carry the sofa.
-Giulia porta le sedie e la lampada. = Giulia brings the chairs and the lamp.
-– Dove metto il tavolo? – In cucina! = "Where shall I put the table?" "In the kitchen!"
-Marco rompe un bicchiere. – Non è grave! dice Sofia. = Marco breaks a glass. "It doesn't matter!" says Sofia.
-La sera sono seduti per terra e mangiano una pizza. = In the evening they sit on the floor and eat a pizza.
-– Grazie, amici! Siete fantastici! = "Thanks, friends! You're fantastic!"
+@story flytta | Il trasloco | 75 | Qui porte le canapé ? | Paolo et Marco | Anna | Giulia
+Sofia trasloca. Il suo nuovo appartamento è grande: tre camere e una cucina. = Sofia déménage. Son nouvel appartement est grand : trois pièces et une cuisine.
+I suoi amici vengono ad ^aiutarla{l'aider (elle)}. Paolo e Marco portano il divano. = Ses amis viennent l'aider. Paolo et Marco portent le canapé.
+Giulia porta le sedie e la lampada. = Giulia apporte les chaises et la lampe.
+– Dove metto il tavolo? – In cucina! = « Je mets la table où ? » « Dans la cuisine ! »
+Marco rompe un bicchiere. – Non è grave! dice Sofia. = Marco casse un verre. « Ce n'est pas grave ! » dit Sofia.
+La sera sono seduti per terra e mangiano una pizza. = Le soir, ils s'assoient par terre et mangent une pizza.
+– Grazie, amici! Siete fantastici! = « Merci, les amis ! Vous êtes fantastiques ! »
 
-@story parken | La partita | 55 | Who wins the match? | Marco's team | The other team | Nobody
-La domenica Marco gioca a calcio con i suoi amici nel parco. = On Sundays Marco plays football with his friends in the park.
-Oggi c'è una partita. Le due squadre sono pronte. = Today there's a match. The two teams are ready.
-Giulia e il suo cane guardano la partita. = Giulia and her dog watch the match.
-All'inizio l'altra squadra è più forte. = At the beginning the other team is stronger.
-Poi Marco corre veloce con la palla e fa ^gol{a goal}! = Then Marco runs fast with the ball and scores!
-Alla fine la squadra di Marco ha vinto. = In the end Marco's team won.
-– Bravo! dice Giulia. Anche il cane è contento. = "Well done!" says Giulia. The dog is happy too.
+@story parken | La partita | 55 | Qui gagne le match ? | L'équipe de Marco | L'autre équipe | Personne
+La domenica Marco gioca a calcio con i suoi amici nel parco. = Le dimanche, Marco joue au foot avec ses amis au parc.
+Oggi c'è una partita. Le due squadre sono pronte. = Aujourd'hui, il y a un match. Les deux équipes sont prêtes.
+Giulia e il suo cane guardano la partita. = Giulia et son chien regardent le match.
+All'inizio l'altra squadra è più forte. = Au début, l'autre équipe est plus forte.
+Poi Marco corre veloce con la palla e fa ^gol{un but}! = Puis Marco court vite avec le ballon et marque !
+Alla fine la squadra di Marco ha vinto. = À la fin, l'équipe de Marco a gagné.
+– Bravo! dice Giulia. Anche il cane è contento. = « Bravo ! » dit Giulia. Le chien est content aussi.
 
-@story overraskning | La sorpresa | 75 | What do the friends give Anna? | A present and a cake | A trip | A new phone
-È il compleanno di Anna. I suoi amici preparano una sorpresa. = It's Anna's birthday. Her friends are preparing a surprise.
-Paolo fa una torta al cioccolato. Giulia compra un regalo. = Paolo makes a chocolate cake. Giulia buys a present.
-La sera arrivano gli ospiti e si nascondono in salotto. = In the evening the guests arrive and hide in the living room.
-Anna apre la porta. – Sorpresa! Buon compleanno! = Anna opens the door. "Surprise! Happy birthday!"
-Anna ride e abbraccia tutti. = Anna laughs and hugs everyone.
-Apre il regalo: è un bel libro. = She opens the present: it's a beautiful book.
-– Grazie! È la festa più bella! = "Thank you! It's the best party!"
+@story overraskning | La sorpresa | 75 | Que donnent les amis à Anna ? | Un cadeau et un gâteau | Un voyage | Un nouveau téléphone
+È il compleanno di Anna. I suoi amici preparano una sorpresa. = C'est l'anniversaire d'Anna. Ses amis lui préparent une surprise.
+Paolo fa una torta al cioccolato. Giulia compra un regalo. = Paolo fait un gâteau au chocolat. Giulia achète un cadeau.
+La sera arrivano gli ospiti e si nascondono in salotto. = Le soir, les invités arrivent et se cachent dans le salon.
+Anna apre la porta. – Sorpresa! Buon compleanno! = Anna ouvre la porte. « Surprise ! Joyeux anniversaire ! »
+Anna ride e abbraccia tutti. = Anna rit et serre tout le monde dans ses bras.
+Apre il regalo: è un bel libro. = Elle ouvre le cadeau : c'est un beau livre.
+– Grazie! È la festa più bella! = « Merci ! C'est la meilleure fête ! »
 
-@story nycklar | Dove sono le chiavi? | 75 | Where are the keys? | In his coat pocket | On the table | In the car
-Paolo vuole uscire, ma non trova le chiavi. = Paolo wants to go out, but he can't find his keys.
-Cerca sul tavolo, in cucina e sotto il divano. = He looks on the table, in the kitchen and under the sofa.
-– Anna, hai visto le mie chiavi? – No, non lo so! = "Anna, have you seen my keys?" "No, I don't know!"
-Guarda nella borsa e in bagno. Niente. = He looks in his bag and in the bathroom. Nothing.
-È in ritardo. È arrabbiato. = He's late. He's angry.
-Poi mette il cappotto… e sente qualcosa nella tasca. = Then he puts on his coat… and feels something in the pocket.
-Le chiavi! Sono nella tasca del cappotto. = The keys! They're in his coat pocket.
+@story nycklar | Dove sono le chiavi? | 75 | Où sont les clés ? | Dans la poche de son manteau | Sur la table | Dans la voiture
+Paolo vuole uscire, ma non trova le chiavi. = Paolo veut sortir, mais il ne trouve pas ses clés.
+Cerca sul tavolo, in cucina e sotto il divano. = Il regarde sur la table, dans la cuisine et sous le canapé.
+– Anna, hai visto le mie chiavi? – No, non lo so! = « Anna, tu as vu mes clés ? » « Non, je ne sais pas ! »
+Guarda nella borsa e in bagno. Niente. = Il regarde dans son sac et dans la salle de bain. Rien.
+È in ritardo. È arrabbiato. = Il est en retard. Il est en colère.
+Poi mette il cappotto… e sente qualcosa nella tasca. = Puis il met son manteau… et sent quelque chose dans la poche.
+Le chiavi! Sono nella tasca del cappotto. = Les clés ! Elles sont dans la poche de son manteau.
 
-@story intervju | Il nuovo lavoro | 75 | Does Sofia get the job? | Yes | No | She doesn't know yet
-Sofia cerca lavoro. Domani ha un appuntamento in un'azienda. = Sofia is looking for a job. Tomorrow she has an appointment at a company.
-La sera prepara le risposte e sceglie i vestiti. = In the evening she prepares her answers and chooses her clothes.
-La mattina mette un bel vestito. È un po' nervosa. = In the morning she puts on a nice dress. She's a bit nervous.
-– Mi parli di lei, dice la direttrice. = "Tell me about yourself," says the manager.
-– Ho lavorato cinque anni in un albergo. Mi piace parlare con i clienti. = "I worked in a hotel for five years. I like talking to customers."
-– E qual è il suo scopo? – Imparare e crescere. = "And what's your aim?" "To learn and grow."
-Due giorni dopo la direttrice telefona: – Comincia lunedì! = Two days later the manager phones: "You start on Monday!"
+@story intervju | Il nuovo lavoro | 75 | Sofia obtient-elle le poste ? | Oui | Non | Elle ne le sait pas encore
+Sofia cerca lavoro. Domani ha un appuntamento in un'azienda. = Sofia cherche un travail. Demain, elle a rendez-vous dans une entreprise.
+La sera prepara le risposte e sceglie i vestiti. = Le soir, elle prépare ses réponses et choisit ses vêtements.
+La mattina mette un bel vestito. È un po' nervosa. = Le matin, elle met une jolie robe. Elle est un peu nerveuse.
+– Mi parli di lei, dice la direttrice. = « Parlez-moi de vous », dit la responsable.
+– Ho lavorato cinque anni in un albergo. Mi piace parlare con i clienti. = « J'ai travaillé cinq ans dans un hôtel. J'aime parler avec les clients. »
+– E qual è il suo scopo? – Imparare e crescere. = « Et quel est ton objectif ? » « Apprendre et progresser. »
+Due giorni dopo la direttrice telefona: – Comincia lunedì! = Deux jours plus tard, la responsable téléphone : « Vous commencez lundi ! »
 
-@story long-it1 | Una nuova vita a Milano | 129 | Why does Giulia move to Milan? | For a new job | To study | Her family lives there
-Giulia ha trenta anni. Abitava in un piccolo paese in campagna. = Giulia is thirty. She used to live in a small village in the countryside.
-In primavera ha trovato un nuovo lavoro a Milano, ed è partita ad agosto. = In spring she found a new job in Milan, and she left in August.
-Il suo appartamento è piccolo ma luminoso, ed è vicino al centro. = Her flat is small but bright, and it's near the centre.
-Le prime settimane erano difficili. Non conosceva nessuno, e pioveva spesso. = The first weeks were hard. She didn't know anyone, and it often rained.
-La sera restava a casa. Leggeva o telefonava a sua madre. = In the evenings she stayed at home. She read or phoned her mother.
-Ma in ufficio erano tutti gentili. Una collega, Sofia, l'ha invitata a prendere un caffè. = But at the office everyone was kind. A colleague, Sofia, invited her for a coffee.
-Dopo, hanno cominciato a ^vedersi{see each other} ogni venerdì dopo il lavoro. = After that they started seeing each other every Friday after work.
-Sofia le ha mostrato la città: i bar, i parchi e un piccolo ristorante vicino al fiume. = Sofia showed her the city: the cafés, the parks and a little restaurant near the river.
-Adesso Giulia ha molti amici, e la sua nuova vita le piace. = Now Giulia has many friends, and she likes her new life.
-– Mi manca la mia famiglia, dice, ma adesso casa mia è qui. = "I miss my family," she says, "but now my home is here."
+@story long-it1 | Una nuova vita a Milano | 129 | Pourquoi Giulia part-elle à Milan ? | Pour un nouveau travail | Pour étudier | Sa famille habite là-bas
+Giulia ha trenta anni. Abitava in un piccolo paese in campagna. = Giulia a trente ans. Avant, elle vivait dans un petit village à la campagne.
+In primavera ha trovato un nuovo lavoro a Milano, ed è partita ad agosto. = Au printemps, elle a trouvé un nouveau travail à Milan, et elle est partie en août.
+Il suo appartamento è piccolo ma luminoso, ed è vicino al centro. = Son appartement est petit mais lumineux, et il est près du centre.
+Le prime settimane erano difficili. Non conosceva nessuno, e pioveva spesso. = Les premières semaines ont été difficiles. Elle ne connaissait personne, et il pleuvait souvent.
+La sera restava a casa. Leggeva o telefonava a sua madre. = Le soir, elle restait à la maison. Elle lisait ou téléphonait à sa mère.
+Ma in ufficio erano tutti gentili. Una collega, Sofia, l'ha invitata a prendere un caffè. = Mais au bureau, tout le monde était gentil. Une collègue, Sofia, l'a invitée à prendre un café.
+Dopo, hanno cominciato a ^vedersi{se voir} ogni venerdì dopo il lavoro. = Depuis, ils se voient tous les vendredis après le travail.
+Sofia le ha mostrato la città: i bar, i parchi e un piccolo ristorante vicino al fiume. = Sofia lui a fait visiter la ville : les cafés, les parcs et un petit restaurant près de la rivière.
+Adesso Giulia ha molti amici, e la sua nuova vita le piace. = Aujourd'hui, Giulia a beaucoup d'amis, et elle aime sa nouvelle vie.
+– Mi manca la mia famiglia, dice, ma adesso casa mia è qui. = « Ma famille me manque, dit-elle, mais maintenant ma maison est ici. »
 
-@story long-it2 | Un giorno d'inverno | 129 | What happens to Paolo's car? | It won't start | It's stolen | It's at the garage
-È gennaio. Sono le sette, e fuori è ancora buio. = It's January. It's seven o'clock, and outside it's still dark.
-Paolo si sveglia e guarda dalla finestra. Tutto è bianco. Ha nevicato tutta la notte. = Paolo wakes up and looks out of the window. Everything is white. It snowed all night.
-Beve un caffè, mangia un po' di pane e mette il cappotto. = He drinks a coffee, eats some bread and puts on his coat.
-La macchina è in strada, piena di neve. Paolo vuole partire, ma la macchina non parte. = The car is in the street, full of snow. Paolo wants to leave, but the car won't start.
-– Ancora! dice. = "Again!" he says.
-Telefona in ufficio e dice che arriva in ritardo. = He phones the office and says he'll be late.
-Poi va alla fermata dell'autobus. Fa molto freddo. = Then he walks to the bus stop. It's very cold.
-Sull'autobus una signora anziana è seduta accanto a lui. Sorride e dice: – Che bella giornata! = On the bus an elderly lady is sitting next to him. She smiles and says: "What a lovely day!"
-Paolo guarda dalla finestra. Il sole ^sorge{rises}, e la neve ^brilla{shines} su tutta la città. = Paolo looks out of the window. The sun is rising, and the snow shines over the whole city.
-– Sì, dice. È vero, è bello. = "Yes," he says. "It's true, it's beautiful."
+@story long-it2 | Un giorno d'inverno | 129 | Qu'arrive-t-il à la voiture de Paolo ? | Elle ne démarre pas | Il a été volé | Elle est au garage
+È gennaio. Sono le sette, e fuori è ancora buio. = C'est janvier. Il est sept heures, et dehors il fait encore nuit.
+Paolo si sveglia e guarda dalla finestra. Tutto è bianco. Ha nevicato tutta la notte. = Paolo se réveille et regarde par la fenêtre. Tout est blanc. Il a neigé toute la nuit.
+Beve un caffè, mangia un po' di pane e mette il cappotto. = Il boit un café, mange un peu de pain et met son manteau.
+La macchina è in strada, piena di neve. Paolo vuole partire, ma la macchina non parte. = La voiture est dans la rue, pleine de neige. Paolo veut partir, mais la voiture ne démarre pas.
+– Ancora! dice. = « Encore ! » dit-il.
+Telefona in ufficio e dice che arriva in ritardo. = Il téléphone au bureau et dit qu'il sera en retard.
+Poi va alla fermata dell'autobus. Fa molto freddo. = Puis il va à pied jusqu'à l'arrêt de bus. Il fait très froid.
+Sull'autobus una signora anziana è seduta accanto a lui. Sorride e dice: – Che bella giornata! = Dans le bus, une dame âgée est assise à côté de lui. Elle sourit et dit : « Quelle belle journée ! »
+Paolo guarda dalla finestra. Il sole ^sorge{monte}, e la neve ^brilla{brille} su tutta la città. = Paolo regarde par la fenêtre. Le soleil se lève, et la neige brille sur toute la ville.
+– Sì, dice. È vero, è bello. = « Oui, dit-il. C'est vrai, c'est beau. »
 
-@story long-it3 | L'estate dai nonni | 129 | What do the children do in the evening? | Swim in the lake | Watch TV | Do their homework
-Ogni estate la famiglia va dai nonni, in campagna. = Every summer the family goes to the grandparents' house in the countryside.
-La casa è vicino a un lago, lontano dalla città. È tranquillo, e l'aria è fresca. = The house is near a lake, far from the city. It's quiet, and the air is fresh.
-La mattina i bambini aiutano la nonna in giardino. = In the morning the children help their grandmother in the garden.
-Poi vanno nel bosco con il nonno. = Then they go into the woods with their grandfather.
-A mezzogiorno tutta la famiglia mangia insieme fuori, sotto un grande albero. = At midday the whole family eats together outside, under a big tree.
-La sera i bambini nuotano nel lago, anche se l'acqua è fredda. = In the evening the children swim in the lake, even though the water is cold.
-D'estate fa buio molto tardi. Alle dieci di sera il cielo è ancora blu. = In summer it gets dark very late. At ten in the evening the sky is still blue.
-I bambini non vogliono dormire. Guardano le stelle con il nonno. = The children don't want to sleep. They look at the stars with their grandfather.
-– È il momento più bello dell'anno! dice Giulia. = "It's the best time of the year!" says Giulia.
+@story long-it3 | L'estate dai nonni | 129 | Que font les enfants le soir ? | Se baigner dans le lac | Regarder la télé | Faire leurs devoirs
+Ogni estate la famiglia va dai nonni, in campagna. = Chaque été, la famille va chez les grands-parents, à la campagne.
+La casa è vicino a un lago, lontano dalla città. È tranquillo, e l'aria è fresca. = La maison est près d'un lac, loin de la ville. C'est calme, et l'air est frais.
+La mattina i bambini aiutano la nonna in giardino. = Le matin, les enfants aident leur grand-mère au jardin.
+Poi vanno nel bosco con il nonno. = Puis ils vont dans les bois avec leur grand-père.
+A mezzogiorno tutta la famiglia mangia insieme fuori, sotto un grande albero. = À midi, toute la famille mange ensemble dehors, sous un grand arbre.
+La sera i bambini nuotano nel lago, anche se l'acqua è fredda. = Le soir, les enfants se baignent dans le lac, même si l'eau est froide.
+D'estate fa buio molto tardi. Alle dieci di sera il cielo è ancora blu. = En été, il fait nuit très tard. À dix heures du soir, le ciel est encore bleu.
+I bambini non vogliono dormire. Guardano le stelle con il nonno. = Les enfants ne veulent pas dormir. Ils regardent les étoiles avec leur grand-père.
+– È il momento più bello dell'anno! dice Giulia. = « C'est le meilleur moment de l'année ! » dit Giulia.
 
-@story long-it4 | Una telefonata importante | 129 | Why does Marco call his boss? | To ask for a day off | To say he is ill | To ask for more money
-Marco lavora nello stesso ufficio da cinque anni. = Marco has worked in the same office for five years.
-Gli piace il suo lavoro, ma è spesso stanco. = He likes his job, but he's often tired.
-Venerdì è il compleanno di sua figlia, e vuole restare a casa con lei. = On Friday it's his daughter's birthday, and he wants to stay at home with her.
-Mercoledì telefona al suo capo. = On Wednesday he phones his boss.
-– Buongiorno, sono Marco. Ha un minuto? = "Good morning, it's Marco. Do you have a minute?"
-– Sì, certo. Cosa c'è? = "Yes, of course. What is it?"
-– Posso prendere libero venerdì? È il compleanno di mia figlia. = "Can I take Friday off? It's my daughter's birthday."
-Il capo non dice niente per un momento. Marco è nervoso. = The boss says nothing for a moment. Marco is nervous.
-– D'accordo, dice alla fine. La famiglia è importante. Tanti auguri a lei! = "All right," he says at last. "Family is important. Best wishes to her!"
-Marco è molto contento. Venerdì fa una torta con sua figlia. = Marco is very happy. On Friday he makes a cake with his daughter.
+@story long-it4 | Una telefonata importante | 129 | Pourquoi Marco appelle-t-il son patron ? | Pour demander un jour de congé | Pour dire qu'il est malade | Pour demander plus d'argent
+Marco lavora nello stesso ufficio da cinque anni. = Marco travaille dans le même bureau depuis cinq ans.
+Gli piace il suo lavoro, ma è spesso stanco. = Il aime son travail, mais il est souvent fatigué.
+Venerdì è il compleanno di sua figlia, e vuole restare a casa con lei. = Vendredi, c'est l'anniversaire de sa fille, et il veut rester à la maison avec elle.
+Mercoledì telefona al suo capo. = Mercredi, il téléphone à son patron.
+– Buongiorno, sono Marco. Ha un minuto? = « Bonjour, c'est Marco. Vous avez une minute ? »
+– Sì, certo. Cosa c'è? = « Oui, bien sûr. Qu'est-ce que c'est ? »
+– Posso prendere libero venerdì? È il compleanno di mia figlia. = « Je peux poser vendredi ? C'est l'anniversaire de ma fille. »
+Il capo non dice niente per un momento. Marco è nervoso. = La patronne ne dit rien pendant un moment. Marco est nerveux.
+– D'accordo, dice alla fine. La famiglia è importante. Tanti auguri a lei! = « D'accord, dit-il enfin. La famille, c'est important. Tous mes vœux pour elle ! »
+Marco è molto contento. Venerdì fa una torta con sua figlia. = Marco est très content. Vendredi, il fait un gâteau avec sa fille.
 
-@story b1-jobb | Un nuovo lavoro | 97 | Why does Sofia get the job? | She has experience and stays calm | She knows the boss | She was the only candidate
-Sofia è disoccupata da quattro mesi. Ogni mattina legge gli ^annunci{ads} su internet e manda la sua candidatura. È difficile, ma non vuole smettere. = Sofia has been unemployed for four months. Every morning she reads the ads online and sends her application. It's hard, but she doesn't want to stop.
-Un giorno ^squilla{rings} il telefono. È un'azienda di Milano. Vogliono ^vederla{to see her} per un colloquio venerdì. Sofia è contenta e un po' nervosa. = One day the phone rings. It's a company in Milan. They want to see her for an interview on Friday. Sofia is happy and a bit nervous.
-Il giovedì si prepara. Legge tutto sull'azienda e prova le risposte. Il suo ragazzo le fa delle domande e lei risponde nel modo più chiaro possibile. = On Thursday she prepares. She reads everything about the company and practises her answers. Her boyfriend asks her questions and she answers as clearly as possible.
-Al colloquio la direttrice è gentile. Le chiede della sua esperienza e di come gestisce lo ^stress{stress}. Sofia parla del suo vecchio lavoro e di un progetto difficile. = At the interview the manager is kind. She asks about her experience and how she handles stress. Sofia talks about her old job and a difficult project.
-– Lei sembra calma e responsabile, dice la direttrice. È proprio quello che cerchiamo. = "You seem calm and responsible," says the manager. "That's exactly what we're looking for."
-Lunedì Sofia riceve un'^e-mail{email}. Le offrono il lavoro, a tempo pieno! Firma il contratto la stessa settimana. Finalmente! = On Monday Sofia receives an email. They're offering her the job, full-time! She signs the contract the same week. At last!
+@story b1-jobb | Un nuovo lavoro | 97 | Pourquoi Sofia obtient-elle le poste ? | Elle a de l'expérience et reste calme | Elle connaît le patron | C'était la seule candidate
+Sofia è disoccupata da quattro mesi. Ogni mattina legge gli ^annunci{publicités} su internet e manda la sua candidatura. È difficile, ma non vuole smettere. = Sofia est au chômage depuis quatre mois. Chaque matin, elle lit les annonces en ligne et envoie sa candidature. C'est dur, mais elle ne veut pas arrêter.
+Un giorno ^squilla{sonne} il telefono. È un'azienda di Milano. Vogliono ^vederla{la voir} per un colloquio venerdì. Sofia è contenta e un po' nervosa. = Un jour, le téléphone sonne. C'est une entreprise de Milan. Ils veulent la voir vendredi pour un entretien. Sofia est contente et un peu nerveuse.
+Il giovedì si prepara. Legge tutto sull'azienda e prova le risposte. Il suo ragazzo le fa delle domande e lei risponde nel modo più chiaro possibile. = Jeudi, elle se prépare. Elle lit tout sur l'entreprise et répète ses réponses. Son copain lui pose des questions et elle répond aussi clairement que possible.
+Al colloquio la direttrice è gentile. Le chiede della sua esperienza e di come gestisce lo ^stress{stress}. Sofia parla del suo vecchio lavoro e di un progetto difficile. = À l'entretien, la responsable est aimable. Elle l'interroge sur son expérience et sur sa façon de gérer le stress. Sofia parle de son ancien travail et d'un projet difficile.
+– Lei sembra calma e responsabile, dice la direttrice. È proprio quello che cerchiamo. = « Vous avez l'air calme et responsable, dit la responsable. C'est exactement ce que nous cherchons. »
+Lunedì Sofia riceve un'^e-mail{e-mail}. Le offrono il lavoro, a tempo pieno! Firma il contratto la stessa settimana. Finalmente! = Lundi, Sofia reçoit un e-mail. On lui propose le poste, à plein temps ! Elle signe le contrat la même semaine. Enfin !
 
-@story b1-storm | La tempesta | 98 | What happens at the end? | The power comes back | They go to a hotel | The house is damaged
-Ieri sera è arrivata una forte tempesta. Il vento era fortissimo e ha piovuto tutta la notte. Improvvisamente è andata via la corrente. = Last night a strong storm arrived. The wind was very strong and it rained all night. Suddenly the power went off.
-La casa era completamente buia. I bambini avevano paura, ma il papà ha trovato delle ^candele{candles}. Ci siamo seduti in cucina e abbiamo ascoltato la radio. = The house was completely dark. The children were scared, but Dad found some candles. We sat in the kitchen and listened to the radio.
-Secondo le notizie, molti alberi erano caduti sulle strade e i treni erano cancellati. = According to the news, many trees had fallen on the roads and the trains were cancelled.
-Non potevamo cucinare, così abbiamo mangiato pane e formaggio. Poi abbiamo giocato a carte. In realtà era abbastanza bello. = We couldn't cook, so we ate bread and cheese. Then we played cards. Actually it was quite nice.
-La mattina la tempesta era finita. Alle sette è tornata la corrente e tutti hanno ^applaudito{clapped}. = In the morning the storm was over. At seven the power came back and everyone clapped.
+@story b1-storm | La tempesta | 98 | Que se passe-t-il à la fin ? | Le courant revient | Ils vont à l'hôtel | La maison est endommagée
+Ieri sera è arrivata una forte tempesta. Il vento era fortissimo e ha piovuto tutta la notte. Improvvisamente è andata via la corrente. = Hier soir, une forte tempête est arrivée. Le vent était très fort et il a plu toute la nuit. Soudain, le courant a sauté.
+La casa era completamente buia. I bambini avevano paura, ma il papà ha trovato delle ^candele{bougies}. Ci siamo seduti in cucina e abbiamo ascoltato la radio. = La maison était complètement plongée dans le noir. Les enfants avaient peur, mais papa a trouvé des bougies. Nous nous sommes assis dans la cuisine à écouter la radio.
+Secondo le notizie, molti alberi erano caduti sulle strade e i treni erano cancellati. = Selon les informations, beaucoup d'arbres étaient tombés sur les routes et les trains étaient annulés.
+Non potevamo cucinare, così abbiamo mangiato pane e formaggio. Poi abbiamo giocato a carte. In realtà era abbastanza bello. = On ne pouvait pas cuisiner, alors on a mangé du pain et du fromage. Puis on a joué aux cartes. En fait, c'était plutôt sympa.
+La mattina la tempesta era finita. Alle sette è tornata la corrente e tutti hanno ^applaudito{a applaudi}. = Au matin, la tempête était passée. À sept heures, le courant est revenu et tout le monde a applaudi.
 
-@story b1-tjuv | La bici scomparsa | 97 | Where is the bike in the end? | Behind the school | At the police station | In a shop
-Lunedì mattina, quando Luca voleva andare a scuola in bici, la bici non c'era più. Ha cercato ovunque, ma niente. Qualcuno l'aveva rubata. = On Monday morning, when Luca wanted to cycle to school, the bike wasn't there anymore. He looked everywhere, but nothing. Someone had stolen it.
-Sua madre ha detto: – Dobbiamo denunciare il furto alla polizia. Così sono andati alla stazione di polizia e hanno spiegato cosa era successo. = His mother said: "We have to report the theft to the police." So they went to the police station and explained what had happened.
-La poliziotta era gentile ma ^onesta{honest}: – Purtroppo è ^raro{rare} ^ritrovare{to find again} le bici rubate. = The policewoman was kind but honest: "Unfortunately it's rare to find stolen bikes."
-Luca è stato triste tutta la settimana. Doveva andare a scuola a piedi e ci metteva il ^doppio{double} del tempo. = Luca was sad all week. He had to walk to school and it took him twice as long.
-Ma venerdì è successo qualcosa. Una vicina ha telefonato: – Credo di aver visto la tua bici dietro la scuola! Luca è corso lì, ed ^eccola{there it was}, un po' sporca ma intera. = But on Friday something happened. A neighbour called: "I think I've seen your bike behind the school!" Luca ran there, and there it was, a bit dirty but in one piece.
+@story b1-tjuv | La bici scomparsa | 97 | Où est le vélo, finalement ? | Derrière l'école | Au commissariat | Dans un magasin
+Lunedì mattina, quando Luca voleva andare a scuola in bici, la bici non c'era più. Ha cercato ovunque, ma niente. Qualcuno l'aveva rubata. = Lundi matin, quand Luca a voulu aller à l'école à vélo, le vélo n'était plus là. Il a cherché partout, mais rien. Quelqu'un l'avait volé.
+Sua madre ha detto: – Dobbiamo denunciare il furto alla polizia. Così sono andati alla stazione di polizia e hanno spiegato cosa era successo. = Sa mère a dit : « Il faut porter plainte pour le vol. » Alors ils sont allés au commissariat et ont expliqué ce qui s'était passé.
+La poliziotta era gentile ma ^onesta{honnête}: – Purtroppo è ^raro{rare} ^ritrovare{retrouver} le bici rubate. = La policière était gentille mais honnête : « Malheureusement, c'est rare de retrouver les vélos volés. »
+Luca è stato triste tutta la settimana. Doveva andare a scuola a piedi e ci metteva il ^doppio{double} del tempo. = Luca a été triste toute la semaine. Il devait aller à l'école à pied, et il mettait deux fois plus de temps.
+Ma venerdì è successo qualcosa. Una vicina ha telefonato: – Credo di aver visto la tua bici dietro la scuola! Luca è corso lì, ed ^eccola{le voilà}, un po' sporca ma intera. = Mais vendredi, il s'est passé quelque chose. Une voisine a appelé : « Je crois que j'ai vu ton vélo derrière l'école ! » Luca y a couru, et il était là, un peu sale mais entier.
 
-@story b1-miljo | Meno plastica | 84 | What does the family stop buying? | Water in plastic bottles | Meat | Newspapers
-La famiglia Rossi ha deciso di vivere in modo più ^ecologico{ecological}. Tutto è cominciato quando la figlia Giulia è tornata da scuola e ha parlato del clima. = The Rossi family has decided to live in a more ecological way. It all started when their daughter Giulia came home from school and talked about the climate.
-– Usiamo troppa plastica, ha detto. Fa male al mare e agli animali. = "We use too much plastic," she said. "It harms the sea and the animals."
-I genitori erano d'accordo. Adesso riciclano tutto: carta, vetro e metallo. Non comprano più acqua in bottiglie di plastica e bevono l'acqua del ^rubinetto{tap}. = Her parents agreed. Now they recycle everything: paper, glass and metal. They no longer buy water in plastic bottles and drink tap water.
-Il papà va al lavoro in bici invece di prendere la macchina. – Fa bene all'ambiente e alla salute, dice. = Dad cycles to work instead of taking the car. "It's good for the environment and for my health," he says.
-Non è sempre facile cambiare le proprie ^abitudini{habits}. Ma Giulia è ^orgogliosa{proud}: – Se tutti contribuiscono un po', possiamo cambiare molto. = It isn't always easy to change your habits. But Giulia is proud: "If everyone contributes a little, we can change a lot."
+@story b1-miljo | Meno plastica | 84 | Qu'est-ce que la famille arrête d'acheter ? | De l'eau en bouteilles plastique | Viande | Journaux
+La famiglia Rossi ha deciso di vivere in modo più ^ecologico{écologique}. Tutto è cominciato quando la figlia Giulia è tornata da scuola e ha parlato del clima. = La famille Rossi a décidé de vivre de façon plus écologique. Tout a commencé quand leur fille Giulia est rentrée de l'école en parlant du climat.
+– Usiamo troppa plastica, ha detto. Fa male al mare e agli animali. = « On utilise trop de plastique, a-t-elle dit. Ça abîme la mer et les animaux. »
+I genitori erano d'accordo. Adesso riciclano tutto: carta, vetro e metallo. Non comprano più acqua in bottiglie di plastica e bevono l'acqua del ^rubinetto{robinet}. = Ses parents étaient d'accord. Maintenant, ils recyclent tout : papier, verre et métal. Ils n'achètent plus d'eau en bouteilles plastique et boivent l'eau du robinet.
+Il papà va al lavoro in bici invece di prendere la macchina. – Fa bene all'ambiente e alla salute, dice. = Papa va au travail à vélo au lieu de prendre la voiture. « C'est bon pour l'environnement et pour ma santé », dit-il.
+Non è sempre facile cambiare le proprie ^abitudini{habitudes}. Ma Giulia è ^orgogliosa{fier}: – Se tutti contribuiscono un po', possiamo cambiare molto. = Ce n'est pas toujours facile de changer ses habitudes. Mais Giulia est fière : « Si chacun fait un petit effort, on peut changer beaucoup de choses. »
 
-@story b1-resa | Volo cancellato! | 98 | How do they finally get to Paris? | By train the next day | By car | By bus
-Marco e Anna dovevano partire per Parigi in vacanza. Sono arrivati presto all'aeroporto e hanno fatto il ^check-in{check-in}. = Marco and Anna were supposed to leave for Paris on holiday. They arrived early at the airport and checked in.
-Ma sullo schermo c'era scritto: "Cancellato". Un problema con l'aereo, ha detto il personale. Cento ^passeggeri{passengers} sono rimasti senza ^volo{flight}. = But on the screen it said: "Cancelled". A problem with the plane, said the staff. A hundred passengers were left without a flight.
-C'era una lunga ^fila{queue}. Alcune persone si ^lamentavano{complained} ad alta voce. Marco era arrabbiato, ma Anna era calma: – Non serve a niente ^arrabbiarsi{getting angry}. = There was a long queue. Some people were complaining loudly. Marco was angry, but Anna was calm: "There's no point getting angry."
-Alla fine hanno ricevuto un'offerta: un albergo per la notte e un treno per Parigi la mattina dopo. Hanno accettato. = In the end they got an offer: a hotel for the night and a train to Paris the next morning. They accepted.
-Il viaggio in treno è stato lungo, ma la vista era fantastica. Quando sono finalmente arrivati, Marco ha detto: – Questo è stato quasi meglio dell'aereo! = The train journey was long, but the view was fantastic. When they finally arrived, Marco said: "This was almost better than the plane!"
+@story b1-resa | Volo cancellato! | 98 | Comment arrivent-ils finalement à Paris ? | En train, le lendemain | En voiture | En bus
+Marco e Anna dovevano partire per Parigi in vacanza. Sono arrivati presto all'aeroporto e hanno fatto il ^check-in{enregistrement}. = Marco et Anna devaient partir en vacances à Paris. Ils sont arrivés tôt à l'aéroport et ont enregistré leurs bagages.
+Ma sullo schermo c'era scritto: "Cancellato". Un problema con l'aereo, ha detto il personale. Cento ^passeggeri{passagers} sono rimasti senza ^volo{vol}. = Mais l'écran affichait : « Annulé ». Un problème avec l'avion, a dit le personnel. Cent passagers se sont retrouvés sans vol.
+C'era una lunga ^fila{file d'attente}. Alcune persone si ^lamentavano{s'est plaint} ad alta voce. Marco era arrabbiato, ma Anna era calma: – Non serve a niente ^arrabbiarsi{en train de se fâcher}. = Il y avait une longue file. Certains se plaignaient bruyamment. Marco était en colère, mais Anna restait calme : « Ça ne sert à rien de s'énerver. »
+Alla fine hanno ricevuto un'offerta: un albergo per la notte e un treno per Parigi la mattina dopo. Hanno accettato. = Finalement, on leur a proposé un hôtel pour la nuit et un train pour Paris le lendemain matin. Ils ont accepté.
+Il viaggio in treno è stato lungo, ma la vista era fantastica. Quando sono finalmente arrivati, Marco ha detto: – Questo è stato quasi meglio dell'aereo! = Le voyage en train a été long, mais la vue était fantastique. Quand ils sont enfin arrivés, Marco a dit : « C'était presque mieux que l'avion ! »
 
-@story b1-hus | La vecchia casa | 101 | What do they find in the wall? | Old letters | Money | A cat
-Paolo e sua moglie hanno comprato una vecchia casa in campagna. Era economica, ma c'era molto da fare. Il ^tetto{roof} era rotto e le ^pareti{walls} erano brutte. = Paolo and his wife bought an old house in the countryside. It was cheap, but there was a lot to do. The roof was broken and the walls were ugly.
-Hanno lavorato tutta l'estate. Hanno dipinto le ^pareti{walls}, cambiato le finestre e messo un ^pavimento{floor} nuovo. I vicini venivano spesso ad aiutare. = They worked all summer. They painted the walls, changed the windows and put in a new floor. The neighbours often came to help.
-Un giorno, mentre Paolo ^toglieva{was removing} un vecchio muro, ha scoperto qualcosa: una scatola con delle vecchie lettere. Erano state scritte quasi cento anni fa. = One day, while Paolo was removing an old wall, he discovered something: a box of old letters. They had been written almost a hundred years ago.
-Le lettere erano di un giovane che era partito per l'America. Scriveva della sua nuova vita e di quanto gli mancava la famiglia. = The letters were from a young man who had left for America. He wrote about his new life and how much he missed his family.
-Paolo e sua moglie hanno letto le lettere tutta la sera. – Questa casa ha una storia, ha detto lei. Adesso tocca a noi ^creare{to create} nuovi ricordi. = Paolo and his wife read the letters all evening. "This house has a history," she said. "Now it's our turn to create new memories."
+@story b1-hus | La vecchia casa | 101 | Que trouvent-ils dans le mur ? | De vieilles lettres | Argent | Un chat
+Paolo e sua moglie hanno comprato una vecchia casa in campagna. Era economica, ma c'era molto da fare. Il ^tetto{toit} era rotto e le ^pareti{murs} erano brutte. = Paolo et sa femme ont acheté une vieille maison à la campagne. Elle n'était pas chère, mais il y avait beaucoup à faire. Le toit était abîmé et les murs étaient moches.
+Hanno lavorato tutta l'estate. Hanno dipinto le ^pareti{murs}, cambiato le finestre e messo un ^pavimento{sol; étage} nuovo. I vicini venivano spesso ad aiutare. = Ils ont travaillé tout l'été. Ils ont peint les murs, changé les fenêtres et posé un nouveau sol. Les voisins venaient souvent aider.
+Un giorno, mentre Paolo ^toglieva{était en train d'enlever} un vecchio muro, ha scoperto qualcosa: una scatola con delle vecchie lettere. Erano state scritte quasi cento anni fa. = Un jour, en abattant un vieux mur, Paolo a découvert quelque chose : une boîte de vieilles lettres. Elles avaient été écrites il y a presque cent ans.
+Le lettere erano di un giovane che era partito per l'America. Scriveva della sua nuova vita e di quanto gli mancava la famiglia. = Les lettres venaient d'un jeune homme parti en Amérique. Il racontait sa nouvelle vie et à quel point sa famille lui manquait.
+Paolo e sua moglie hanno letto le lettere tutta la sera. – Questa casa ha una storia, ha detto lei. Adesso tocca a noi ^creare{créer} nuovi ricordi. = Paolo et sa femme ont lu les lettres toute la soirée. « Cette maison a une histoire, a-t-elle dit. Maintenant, c'est à nous de créer de nouveaux souvenirs. »
 
-@story b2-testimone | La testimone | 129 | What helps the police find the robber? | Giulia's description of his jacket | A camera | His car
-Un martedì pomeriggio Giulia era in ^fila{queue} in banca quando un uomo ha gridato: – Fermi tutti! Aveva un cappello nero e una giacca rossa. = One Tuesday afternoon Giulia was in the queue at the bank when a man shouted: "Nobody move!" He had a black hat and a red jacket.
-C'è stato un silenzio ^totale{total}. L'uomo ha preso i soldi ed è ^scappato{ran away} dalla porta. La rapina è ^durata{lasted} meno di due minuti. = There was total silence. The man took the money and ran out of the door. The robbery lasted less than two minutes.
-Giulia ^tremava{was shaking}, ma ha cercato di ricordare tutto. Quando è arrivata la polizia, ha descritto l'uomo con attenzione: la sua ^altezza{height}, la sua voce e la giacca rossa con un ^logo{logo} bianco sulla schiena. = Giulia was shaking, but she tried to remember everything. When the police arrived, she described the man carefully: his height, his voice and the red jacket with a white logo on the back.
-Due giorni dopo la polizia ha telefonato. Avevano arrestato un sospetto, e aveva una giacca rossa con un ^logo{logo} bianco. Giulia ha dovuto testimoniare in tribunale. = Two days later the police phoned. They had arrested a suspect, and he had a red jacket with a white logo. Giulia had to testify in court.
-L'uomo è stato condannato. Dopo, il giudice ha detto a Giulia: – Senza la sua ^descrizione{description} non lo avremmo mai trovato. Grazie. = The man was convicted. Afterwards the judge said to Giulia: "Without your description we would never have found him. Thank you."
+@story b2-testimone | La testimone | 129 | Qu'est-ce qui aide la police à retrouver le voleur ? | La description de sa veste par Giulia | Un appareil photo | Sa voiture
+Un martedì pomeriggio Giulia era in ^fila{file d'attente} in banca quando un uomo ha gridato: – Fermi tutti! Aveva un cappello nero e una giacca rossa. = Un mardi après-midi, Giulia faisait la queue à la banque quand un homme a crié : « Personne ne bouge ! » Il portait un chapeau noir et une veste rouge.
+C'è stato un silenzio ^totale{total}. L'uomo ha preso i soldi ed è ^scappato{s'est enfui} dalla porta. La rapina è ^durata{a duré} meno di due minuti. = Il y a eu un silence total. L'homme a pris l'argent et s'est enfui par la porte. Le braquage a duré moins de deux minutes.
+Giulia ^tremava{tremblait}, ma ha cercato di ricordare tutto. Quando è arrivata la polizia, ha descritto l'uomo con attenzione: la sua ^altezza{hauteur, taille}, la sua voce e la giacca rossa con un ^logo{logo} bianco sulla schiena. = Giulia tremblait, mais elle a essayé de se souvenir de tout. Quand la police est arrivée, elle a décrit l'homme avec soin : sa taille, sa voix et la veste rouge avec un logo blanc dans le dos.
+Due giorni dopo la polizia ha telefonato. Avevano arrestato un sospetto, e aveva una giacca rossa con un ^logo{logo} bianco. Giulia ha dovuto testimoniare in tribunale. = Deux jours plus tard, la police a téléphoné. Ils avaient arrêté un suspect, et il avait une veste rouge avec un logo blanc. Giulia a dû témoigner au tribunal.
+L'uomo è stato condannato. Dopo, il giudice ha detto a Giulia: – Senza la sua ^descrizione{description} non lo avremmo mai trovato. Grazie. = L'homme a été condamné. Ensuite, le juge a dit à Giulia : « Sans votre description, nous ne l'aurions jamais retrouvé. Merci. »
 
-@story b2-isola | Un fine settimana sull'isola | 115 | Why do they stay an extra night? | The ferry is cancelled because of the storm | They miss the ferry | They love the island
-Luca e la sua ragazza hanno preso il traghetto per una piccola isola un venerdì di agosto. Avevano affittato una ^casetta{little house} senza televisione e senza internet. = Luca and his girlfriend took the ferry to a small island one Friday in August. They had rented a little house without a TV and without internet.
-L'isola era fantastica. Facevano il bagno nel mare, mangiavano pesce e guardavano il ^tramonto{sunset}. I telefoni erano in un ^cassetto{drawer}. = The island was fantastic. They swam in the sea, ate fish and watched the sunset. The phones were in a drawer.
-Domenica dovevano tornare a casa. Ma il tempo è peggiorato in fretta. È arrivata una tempesta e le onde erano altissime. = On Sunday they were supposed to go home. But the weather got worse quickly. A storm came and the waves were very high.
-– Oggi il traghetto è cancellato, ha detto un vicino. È troppo pericoloso. Luca ha chiamato il suo capo e ha spiegato la situazione. Il capo è stato ^comprensivo{understanding}. = "The ferry is cancelled today," said a neighbour. "It's too dangerous." Luca called his boss and explained the situation. The boss was understanding.
-Sono rimasti un'altra notte. Fuori c'era la tempesta, ma dentro era caldo e ^accogliente{cosy}. – È il fine settimana più bello da tanto tempo, ha detto lei. = They stayed another night. Outside there was the storm, but inside it was warm and cosy. "It's the best weekend in a long time," she said.
+@story b2-isola | Un fine settimana sull'isola | 115 | Pourquoi restent-ils une nuit de plus ? | Le ferry est annulé à cause de la tempête | Ils ratent le ferry | Ils adorent l'île
+Luca e la sua ragazza hanno preso il traghetto per una piccola isola un venerdì di agosto. Avevano affittato una ^casetta{petite maison} senza televisione e senza internet. = Un vendredi d'août, Luca et sa copine ont pris le ferry pour une petite île. Ils avaient loué une petite maison sans télé et sans internet.
+L'isola era fantastica. Facevano il bagno nel mare, mangiavano pesce e guardavano il ^tramonto{coucher de soleil}. I telefoni erano in un ^cassetto{tiroir}. = L'île était fantastique. Ils se baignaient dans la mer, mangeaient du poisson et regardaient le coucher de soleil. Les téléphones étaient dans un tiroir.
+Domenica dovevano tornare a casa. Ma il tempo è peggiorato in fretta. È arrivata una tempesta e le onde erano altissime. = Dimanche, ils devaient rentrer. Mais le temps s'est vite dégradé. Une tempête est arrivée et les vagues étaient très hautes.
+– Oggi il traghetto è cancellato, ha detto un vicino. È troppo pericoloso. Luca ha chiamato il suo capo e ha spiegato la situazione. Il capo è stato ^comprensivo{compréhension}. = « Le ferry est annulé aujourd'hui, a dit un voisin. C'est trop dangereux. » Luca a appelé son patron et expliqué la situation. Le patron a été compréhensif.
+Sono rimasti un'altra notte. Fuori c'era la tempesta, ma dentro era caldo e ^accogliente{douillet, cosy}. – È il fine settimana più bello da tanto tempo, ha detto lei. = Ils sont restés une nuit de plus. Dehors, il y avait la tempête, mais à l'intérieur il faisait chaud et douillet. « C'est le meilleur week-end depuis longtemps », a-t-elle dit.
 
-@story b2-troppo | Troppo lavoro | 122 | What helps Marco feel better? | Rest, walks and shorter days | A new job | A holiday abroad
-Marco era un ingegnere ^ambizioso{ambitious}. Faceva lo straordinario quasi ogni sera e rispondeva alle ^e-mail{emails} anche nel fine settimana. Pensava di poter fare tutto. = Marco was an ambitious engineer. He worked overtime almost every evening and answered emails even at weekends. He thought he could do everything.
-Ma una mattina non è riuscito ad alzarsi dal letto. Era completamente ^esausto{exhausted}, sia ^fisicamente{physically} che ^mentalmente{mentally}. Il medico gli ha detto di fermarsi. = But one morning he couldn't get out of bed. He was completely exhausted, both physically and mentally. The doctor told him to stop.
-Le prime settimane ha dormito molto. Aveva difficoltà a ^concentrarsi{concentrate} e sentiva ansia per il lavoro. Ha cominciato a parlare con uno psicologo. = The first weeks he slept a lot. He found it hard to concentrate and felt anxious about work. He started talking to a psychologist.
-Piano piano è stato meglio. Faceva lunghe passeggiate ogni giorno e ha imparato a dire di no. = Little by little he got better. He took long walks every day and learned to say no.
-Quando è tornato al lavoro, ha cominciato a tempo ^parziale{part-}. Adesso ha altre priorità. – La salute è più importante di ^qualsiasi{any} scadenza, dice. = When he went back to work, he started part-time. Now he has different priorities. "Health is more important than any deadline," he says.
+@story b2-troppo | Troppo lavoro | 122 | Qu'est-ce qui aide Marco à aller mieux ? | Du repos, des promenades et des journées plus courtes | Un nouveau travail | Des vacances à l'étranger
+Marco era un ingegnere ^ambizioso{ambitieux}. Faceva lo straordinario quasi ogni sera e rispondeva alle ^e-mail{e-mails} anche nel fine settimana. Pensava di poter fare tutto. = Marco était un ingénieur ambitieux. Il faisait des heures sup presque tous les soirs et répondait aux e-mails même le week-end. Il pensait pouvoir tout faire.
+Ma una mattina non è riuscito ad alzarsi dal letto. Era completamente ^esausto{épuisé}, sia ^fisicamente{physiquement} che ^mentalmente{mentalement}. Il medico gli ha detto di fermarsi. = Mais un matin, il n'a pas pu se lever. Il était complètement épuisé, physiquement et mentalement. Le médecin lui a dit d'arrêter.
+Le prime settimane ha dormito molto. Aveva difficoltà a ^concentrarsi{se concentrer} e sentiva ansia per il lavoro. Ha cominciato a parlare con uno psicologo. = Les premières semaines, il a beaucoup dormi. Il avait du mal à se concentrer et le travail l'angoissait. Il a commencé à parler à un psychologue.
+Piano piano è stato meglio. Faceva lunghe passeggiate ogni giorno e ha imparato a dire di no. = Peu à peu, il est allé mieux. Il faisait de longues promenades tous les jours et a appris à dire non.
+Quando è tornato al lavoro, ha cominciato a tempo ^parziale{temps partiel}. Adesso ha altre priorità. – La salute è più importante di ^qualsiasi{n'importe quel} scadenza, dice. = Quand il a repris le travail, il a commencé à temps partiel. Maintenant, ses priorités ont changé. « La santé passe avant n'importe quelle échéance », dit-il.

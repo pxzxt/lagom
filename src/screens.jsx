@@ -7,7 +7,7 @@ import { acc, accText, setStressShown, setAloud } from './accent.js';
 import { canRecognise, setSpeakingPref } from './speech.js';
 import { DialogueList } from './dialogue.jsx';
 import { MODULES, knowProgress } from './knowledge.jsx';
-import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
+import { kindFr, tagFr, Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile, mergeStates } from './store.js';
 import { langFact } from './langfacts.js';
 
@@ -18,7 +18,7 @@ export function Rail({ route, go }) {
   return (
     <nav class="rail" aria-label="Main">
       <button class="nav-item rail-back" onClick={() => { try { localStorage.setItem('lagom-view', 'shell'); sessionStorage.setItem('lagom-tab', 'learn'); } catch (e) {} location.reload(); }}>{Icon.back}Lagom</button>
-      <span class="lang-chip" aria-label={`Learning ${L.name}`}><Flag code={L.code} />{L.native}</span>
+      <span class="lang-chip" aria-label={`J’apprends ${L.frLe}`}><Flag code={L.code} />{L.native}</span>
       {item('today', 'Aujourd’hui', Icon.home)}
       {item('path', 'Parcours', Icon.path)}
       {item('stories', 'Histoires', Icon.book)}
@@ -72,11 +72,11 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
         <h1 lang={L.code} style="margin:0;font-weight:700;font-size:40px;letter-spacing:-0.025em;line-height:1.1">{hello}{state.settings.name ? `, ${state.settings.name}` : ''}.</h1>
         <p style="margin:10px 0 0;font-size:18px;color:var(--muted);line-height:1.45;max-width:46ch">
           {first ? <>Voici ta première histoire. Chaque série en révèle un peu plus de mots, jusqu’à ce que tu puisses tout lire.</>
-            : <>Tu sais déjà lire <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} mots sur 100</strong> du {L.name.toLowerCase()} de tous les jours.</>}
+            : <>Tu sais déjà lire <strong style="color:var(--ink);font-weight:600">{Math.round(cov * 100)} mots sur 100</strong> {L.frDu} de tous les jours.</>}
         </p>
         </div>
         {preview && <figure class="paper today-story" style="margin:28px 0 0;flex:1;padding:32px 38px 24px;display:flex;flex-direction:column">
-          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{accText(preview.title)}</span> · you know <span class="num">{pKnown}</span> of <span class="num">{pWords.length}</span> words</figcaption>
+          <figcaption style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span lang={L.code} class="sv" style="font-size:20px;color:var(--ink);font-weight:600">{accText(preview.title)}</span> · tu connais <span class="num">{pKnown}</span> mots sur <span class="num">{pWords.length}</span></figcaption>
           <div lang={L.code} class="sv" style="margin-top:14px;font-size:clamp(21px,2.2vw,25px);line-height:1.6">
             {preview.paras.slice(0, 4).map((p) => <p style="margin:0 0 4px"><Sv segs={p.segs} known={known} /></p>)}
           </div>
@@ -261,7 +261,7 @@ export function Words({ state, setState, practise, go, tough }) {
       <aside style="flex:0 1 300px;min-width:260px;display:flex;flex-direction:column">
         {w ? (
           <div class="rise" style="background:var(--paper);border-radius:16px;padding:22px 24px;margin-bottom:28px">
-            <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:13px;color:var(--muted)">{w.kind}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Écouter le mot" /></span></div>
+            <div style="display:flex;align-items:center;gap:10px"><span lang={L.code} class="sv" style="font-size:32px;font-weight:600">{acc(w.lemma)}</span><span style="font-size:13px;color:var(--muted)">{kindFr(w.kind)}</span><span style="margin-left:auto"><SpeakBtn text={w.lemma} size={40} label="Écouter le mot" /></span></div>
             <p style="margin:4px 0 0;font-size:16px;line-height:1.45">{w.en}</p>
             <p lang={L.code} class="sv" style="margin:10px 0 0;font-size:18px;color:var(--ink-2)">{w.ex[0].segs.map((s) => s.t).join('')}</p>
             {(state.hooks || {})[w.id] && <p style="margin:10px 0 0;font-size:14px;color:var(--ink-2)"><strong>Ton astuce :</strong> {state.hooks[w.id]}</p>}
@@ -295,7 +295,7 @@ export function Welcome({ onDone }) {
       <form class="rise" style="width:100%;max-width:560px" onSubmit={(e) => { e.preventDefault(); if (name.trim()) onDone(name.trim()); }}>
         <img src="./icon-192.png" alt="" width="64" height="64" style="border-radius:16px;display:block" />
         <h1 lang={L.code} class="sv" style="margin:28px 0 0;font-weight:600;font-size:clamp(40px,6vw,54px);letter-spacing:-0.015em;line-height:1.1">{L.welcome}</h1>
-        <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--ink-2)">Lagom t’apprend à lire et écrire le {L.name.toLowerCase()}, en commençant par les mots les plus utilisés. Chaque nouveau mot arrive dans une phrase que tu comprends déjà, et revient juste avant que tu l’oublies.</p>
+        <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--ink-2)">Lagom t’apprend à lire et écrire {L.frLe}, en commençant par les mots les plus utilisés. Chaque nouveau mot arrive dans une phrase que tu comprends déjà, et revient juste avant que tu l’oublies.</p>
         <p style="margin:10px 0 0;font-size:16px;line-height:1.55;color:var(--muted)">Environ 30 minutes par jour à plein rythme, par séries de 10 mots. Tout reste sur ton appareil et fonctionne hors ligne.</p>
         <label for="name" style="display:block;margin-top:34px;font-size:15px;font-weight:600">Comment veux-tu qu’on t’appelle ?</label>
         <input id="name" value={name} onInput={(e) => setName(e.currentTarget.value)} maxLength={30} autocomplete="given-name" autocapitalize="words" enterkeyhint="go" placeholder="Ton prénom"
@@ -319,7 +319,7 @@ function VoicePicker({ state, setState }) {
   const pick = (v) => { setVoiceName(v); setState((s) => ({ ...s, settings: { ...s.settings, voice: v } })); setTimeout(() => speak(L.sample), 50); };
   return (
     <div style="margin-top:12px">
-      <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">{L.name} voice
+      <label for="voice" style="display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Voix ({L.fr})
         <select id="voice" value={cur} onChange={(e) => pick(e.currentTarget.value)} style="max-width:170px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px">
           <option value="">Voix Lagom (naturelle)</option>
           {voices.map((v) => <option value={v.voiceURI}>iPad: {v.name}</option>)}
@@ -340,13 +340,13 @@ export function Settings({ state, setState, go }) {
   return (
     <main class="page settings-page">
       <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Réglages</h1>
-      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:56ch;line-height:1.5">Ces réglages concernent le {L.name.toLowerCase()}. Chaque langue garde les siens.</p>
+      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:56ch;line-height:1.5">Ces réglages concernent {L.frLe}. Chaque langue garde les siens.</p>
       <div class="settings-grid">
       <section class="paper settings-card">
         <h2>Toi et ton rythme</h2>
         
         <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px">
-          <span style="display:flex;align-items:center;gap:8px">Learning <Flag code={L.code} /> <strong>{L.name}</strong></span>
+          <span style="display:flex;align-items:center;gap:8px">J’apprends <Flag code={L.code} /> <strong>{L.fr}</strong></span>
           <button class="btn btn-ghost btn-small" onClick={() => go && go('lang')}>Languages & subjects</button>
         </div>
         <label style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:10px">Ton prénom
@@ -431,7 +431,7 @@ export function Path({ state, setState, learnUnit, check }) {
   return (
     <main class="page">
       <h1 style="margin:0;font-weight:700;font-size:36px;letter-spacing:-0.025em">Ton parcours</h1>
-      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:60ch;line-height:1.5">Les mots arrivent du plus utilisé au moins utilisé, regroupés en petits thèmes. Tu connais déjà un peu de {L.name.toLowerCase()} ? Fais un test rapide et passe un thème ou une étape entière. Tu veux un thème tout de suite ? Mets-le en suivant : les mots des thèmes passés apparaissent en pâle dans ses phrases, touche-les pour les voir.</p>
+      <p style="margin:8px 0 0;font-size:16px;color:var(--muted);max-width:60ch;line-height:1.5">Les mots arrivent du plus utilisé au moins utilisé, regroupés en petits thèmes. Tu connais déjà un peu {L.frDu} ? Fais un test rapide et passe un thème ou une étape entière. Tu veux un thème tout de suite ? Mets-le en suivant : les mots des thèmes passés apparaissent en pâle dans ses phrases, touche-les pour les voir.</p>
       <div style="margin-top:26px;display:flex;flex-direction:column;gap:14px">
         {steps.map((st, si) => {
           const prog = st.units.reduce((a, u) => { const p = unitProgress(state, u); return { k: a.k + p.known, t: a.t + p.total }; }, { k: 0, t: 0 });
@@ -501,13 +501,13 @@ function Grammar({ state }) {
   const seen = new Set(state.notesSeen || []);
   return (
     <section style="margin-top:40px">
-      <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">How {L.name} works</h2>
+      <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">Comment marche {L.frLe}</h2>
       <p style="margin:6px 0 0;font-size:15px;color:var(--muted);max-width:60ch;line-height:1.5">{notes().length} notes courtes. Chacune apparaît une fois dans une série, juste avant le premier mot qui en a besoin. Relis-les ici quand tu veux.</p>
       {L.code === 'ru' && <CaseTable />}
       <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start">
         {notes().map((n) => (
           <button class="paper g-card" aria-expanded={open === n.id} onClick={() => setOpen(open === n.id ? null : n.id)}>
-            <span style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.04em">{n.tag}{seen.has(n.id) && <span style="color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500">· seen</span>}</span>
+            <span style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.04em">{tagFr(n.tag)}{seen.has(n.id) && <span style="color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500">· vu</span>}</span>
             <span style="display:block;margin-top:6px;font-size:17px;font-weight:600;line-height:1.3">{n.title}</span>
             {open === n.id && (
               <span class="rise" style="display:block;margin-top:10px;text-align:left">
