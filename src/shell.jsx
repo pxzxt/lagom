@@ -539,11 +539,11 @@ function Me({ profile, setProfile }) {
 
 // ---------- la coquille ----------
 function StatsBox() {
-  const [v, setV] = useState(statsConsent());
-  const pick = (k) => { setStatsConsent(k === 'yes'); setV(k); };
+  const [v, setV] = useState(statsConsent() || 'base');
+  const pick = (k) => { setStatsConsent(k); setV(k); };
   return <section class="paper sh-box"><h2 class="sh-h2">Statistiques anonymes</h2>
-    <Chips label="Statistiques anonymes" options={[['yes', 'Oui, j’aide Lagom'], ['no', 'Non']]} value={v} onChange={pick} />
-    <p class="sh-note" style="margin:6px 0 0">Ce que tu ouvres, finis ou passes, avec un numéro au hasard. Jamais ton nom, ton corps ni ton argent.</p>
+    <Chips label="Statistiques anonymes" options={[['yes', 'Le détail'], ['base', 'Le minimum'], ['no', 'Rien']]} value={v} onChange={pick} />
+    <p class="sh-note" style="margin:6px 0 0">Le minimum : ouvertures et activités finies. Le détail : en plus, temps de réponse, erreurs et raisons de passer. Toujours avec un numéro au hasard, jamais ton nom, ton corps ni ton argent.</p>
   </section>;
 }
 

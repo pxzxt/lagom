@@ -5,7 +5,10 @@
 
 const KEY = 'phc_ohHPoCHBe6eBKUEiW3bdEaNuWokebUvHLVuQpjs2ewEa';                                  // clé publique du projet PostHog (faite pour être dans le code)
 const HOST = 'https://eu.i.posthog.com';
-const K_CONSENT = 'lagom-stats';                 // 'yes' | 'no'
+const K_CONSENT = 'lagom-stats';                 // 'yes' = détail accepté · 'base' = minimum · 'no' = rien
+// Deux niveaux : le minimum (mesure d'audience anonyme : ouvertures, activités commencées ou finies, domaine, durée)
+// est compté par défaut, refusable dans Moi ; le détail (temps de réponse, erreurs, raisons, ressenti, réponses au profil)
+// seulement après un « Oui ».
 const K_DEVICE = 'lagom-device';
 const K_SENT = 'lagom-stats-sent';               // horodatage du dernier événement envoyé
 
@@ -13,9 +16,12 @@ const get = (k) => { try { return localStorage.getItem(k); } catch { return null
 const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
 
 export const statsConsent = () => get(K_CONSENT);
-export function setStatsConsent(yes) {
-  set(K_CONSENT, yes ? 'yes' : 'no');
-  if (yes) { set(K_SENT, String(Date.now() - 1)); send('stats_on'); flush(); }
+const level = () => get(K_CONSENT) || 'base';
+export function setStatsConsent(v) {
+  const was = level();
+  set(K_CONSENT, v);
+  if (v !== 'no' && was === 'no') set(K_SENT, String(Date.now() - 1));
+  if (v !== 'no') { send('stats_' + v); flush(); }
 }
 
 function device() {
@@ -30,6 +36,13 @@ const BLOCK = /zone|corps|body|douleur|pain|epaule|épaule|nuque|dos|money|argen
 
 function clean(ev) {
   const p = {};
+  if (level() !== 'yes') {
+    const src = { ...ev, ...(ev.act || {}), ...(ev.out || {}) };
+    if (typeof src.dom === 'string' && src.dom.length < 20) p.dom = src.dom;
+    if (typeof src.min === 'number' && isFinite(src.min)) p.min = src.min;
+    if (typeof src.done === 'boolean') p.done = src.done;
+    return p;
+  }
   const src = { ...ev, ...(ev.ctx || {}), ...(ev.act || {}), ...(ev.out || {}) };
   for (const k of NUM) if (typeof src[k] === 'number' && isFinite(src[k])) p[k] = src[k];
   for (const k of TXT) if (typeof src[k] === 'string' && src[k].length < 40 && !BLOCK.test(src[k])) p[k] = src[k];
@@ -57,12 +70,12 @@ function post(batch) {
 }
 
 export function send(event, props = {}) {
-  if (statsConsent() !== 'yes') return;
+  if (level() === 'no') return;
   post([{ event, properties: { ...base(), ...props }, timestamp: new Date().toISOString() }]);
 }
 
 export function flush() {
-  if (statsConsent() !== 'yes' || !navigator.onLine) return;
+  if (level() === 'no' || !navigator.onLine) return;
   let evs = [];
   try { evs = JSON.parse(get('lagom-events') || '[]'); } catch {}
   const since = Number(get(K_SENT) || 0);
@@ -80,10 +93,10 @@ function banner() {
   el.className = 'stats-banner';
   el.setAttribute('role', 'dialog');
   el.setAttribute('aria-label', 'Statistiques anonymes');
-  el.innerHTML = '<p><b>Aider Lagom à s’améliorer ?</b> Des statistiques anonymes : ce que tu ouvres, finis ou passes. Jamais ton nom, ton corps ni ton argent. Tu peux changer d’avis dans Moi.</p><div><button data-a="no">Non merci</button><button data-a="yes" class="on">Oui</button></div>';
+  el.innerHTML = '<p><b>Aider Lagom à mieux te proposer ?</b> Lagom compte déjà, sans savoir qui tu es, les ouvertures et les activités finies. Tu peux aussi partager le détail : temps de réponse, erreurs, ce qui te fait passer. Jamais ton nom, ton corps ni ton argent. Modifiable dans Moi.</p><div><button data-a="base">Juste le minimum</button><button data-a="yes" class="on">Oui, le détail</button></div>';
   el.addEventListener('click', (e) => {
     const a = e.target?.dataset?.a; if (!a) return;
-    setStatsConsent(a === 'yes'); el.remove();
+    setStatsConsent(a); el.remove();
   });
   document.body.appendChild(el);
 }
