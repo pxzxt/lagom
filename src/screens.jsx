@@ -559,7 +559,7 @@ export function LanguagePicker({ current, onClose, progress = {} }) {
         <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
           {MODULES.map((m) => { const k = 'k:' + m.id; const n = knowProgress(m.id); return (
             <button class={'paper lang-card' + (k === current ? ' on' : '')} onClick={() => pick(k)}>
-              <span class="know-badge" aria-hidden="true">{m.id === 'culture' ? '✦' : m.id === 'pensee' ? '?' : '•'}</span>
+              <span class="know-badge" aria-hidden="true">{m.id === 'culture' ? '✦' : m.id === 'pensee' ? '?' : m.id === 'montagne' ? '▲' : '•'}</span>
               <span style="flex:1;text-align:left">
                 <span lang="fr" style="display:block;font-family:var(--serif);font-size:24px;font-weight:600">{m.title}</span>
                 <span lang="fr" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">{m.blurb}{n ? ` · ${n} cartes vues` : ''}</span>

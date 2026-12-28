@@ -20,7 +20,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
     const imgField = p.find((x) => x.startsWith('img='));
     p = p.filter((x) => !x.startsWith('img='));
     const where = `${file}:${n + 1}`;
-    if (p[0].startsWith('@module')) { mod.id = p[0].slice(8).trim(); mod.title = p[1]; mod.blurb = p[2] || ''; return; }
+    if (p[0].startsWith('@module')) { mod.id = p[0].slice(8).trim(); mod.title = p[1]; mod.blurb = p[2] || ''; if (p[3]) mod.tipLabel = p[3]; return; }
     if (p[0].startsWith('@deck')) { const id = p[0].slice(6).trim(); deck = mod.decks.find((d) => d.id === id); if (!deck) { deck = { id, title: p[1] }; mod.decks.push(deck); } return; }
     if (!deck) { errors.push(`${where}: card before any @deck`); return; }
     const t = p[0];
@@ -28,6 +28,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
     if (t === 'date') { const year = Number(p[1]); if (!Number.isFinite(year) || !p[2]) errors.push(`${where}: date needs year | event`); c = { type: 'date', year, event: p[2], note: p[3] || '' }; }
     else if (t === 'fact') { if (p.length < 6) errors.push(`${where}: fact needs question | answer | 3 wrong answers`); c = { type: 'fact', q: p[1], a: p[2], wrong: p.slice(3, 6), note: p[6] || '' }; }
     else if (t === 'concept') { c = { type: 'concept', name: p[1], def: p[2], ex: p[3] || '', tip: p[4] || '' }; if (!p[2]) errors.push(`${where}: concept needs a definition`); }
+    else if (t === 'steps') { const steps = (p[2] || '').split(' ; ').map((x) => x.trim()).filter(Boolean); if (steps.length < 3 || steps.length > 8) errors.push(`${where}: steps needs 3 to 8 steps separated by " ; "`); c = { type: 'steps', name: p[1], steps, note: p[3] || '' }; }
     else if (t === 'case') { c = { type: 'case', text: p[1], answer: p[2], note: p[3] || '' }; }
     else { errors.push(`${where}: unknown line type "${t}"`); return; }
     c.deck = deck.id;

@@ -56,6 +56,7 @@ function testFor(mod, s, c, review) {
   if (c.type === 'date') return { kind: Math.random() < 0.5 && s.introduced.filter((id) => byId(mod)[id]?.type === 'date').length > 3 ? 'order' : 'year', id: c.id };
   if (c.type === 'fact') return { kind: review && s.cards[c.id] && s.cards[c.id].reps >= 2 && Math.random() < 0.6 ? 'recall' : 'mc', id: c.id };
   if (c.type === 'concept') return { kind: 'name', id: c.id };
+  if (c.type === 'steps') return { kind: 'seq', id: c.id };
   return { kind: 'case', id: c.id };
 }
 const idx = new WeakMap();
@@ -134,7 +135,12 @@ function Learn({ c, mod, onNext }) {
         <h1 class="know-big">{c.name}</h1>
         <p class="know-sub" style="font-size:20px;color:var(--ink)">{c.def}</p>
         {c.ex && <p class="know-sub"><strong>Exemple :</strong> {c.ex}</p>}
-        {c.tip && <p class="know-sub"><strong>Pour s'en protéger :</strong> {c.tip}</p>}
+        {c.tip && <p class="know-sub"><strong>{mod.tipLabel || "Pour s'en protéger"} :</strong> {c.tip}</p>}
+      </>}
+      {c.type === 'steps' && <>
+        <h1 class="know-big">{c.name}</h1>
+        <ol class="know-steps">{c.steps.map((x) => <li>{x}</li>)}</ol>
+        {c.note && <p class="know-sub">{c.note}</p>}
       </>}
       <p style="margin:18px 0 0;font-size:14px;color:var(--muted)">Prends quelques secondes pour te le représenter. On te le redemandera dans un instant.</p>
       <Next onNext={onNext} label="J'ai retenu" />
@@ -219,6 +225,30 @@ function Order({ c, mod, s, onAnswer, onNext }) {
   );
 }
 
+// a procedure: tap the steps in the right order
+function Seq({ c, onAnswer, onNext }) {
+  const order = useMemo(() => shuffle(c.steps.map((x, k) => k)), [c]);
+  const [done, setDone] = useState([]);
+  const [miss, setMiss] = useState(null);
+  const over = miss !== null || done.length === c.steps.length;
+  const tap = (k) => {
+    if (over || done.includes(k)) return;
+    if (k === done.length) { const d = [...done, k]; setDone(d); if (d.length === c.steps.length) onAnswer('right'); }
+    else { setMiss(k); onAnswer('wrong'); }
+  };
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Dans l'ordre</p>
+      <h1 class="know-q">{c.name}</h1>
+      <p class="know-sub" style="margin-top:0">Touche les étapes de la première à la dernière.</p>
+      {!over && <div style="margin-top:20px;display:flex;flex-direction:column;gap:10px;width:100%;max-width:620px">{order.map((k) => <button class={`choice${done.includes(k) ? ' right' : ''}`} style="text-align:left" disabled={done.includes(k)} onClick={() => tap(k)}>{done.includes(k) && <strong>{done.indexOf(k) + 1}. </strong>}{c.steps[k]}</button>)}</div>}
+      {over && <ol class="know-steps">{c.steps.map((x, k) => <li class={k === miss ? 'miss' : ''}>{x}</li>)}</ol>}
+      {over && <Note ok={miss === null}><strong>{miss === null ? 'Dans le bon ordre.' : 'Pas dans cet ordre.'}</strong> {c.note}</Note>}
+      {over && <Next onNext={onNext} />}
+    </div>
+  );
+}
+
 function conceptOptions(mod, s, right, deckFirst) {
   const all = mod.cards.filter((x) => x.type === 'concept' && x.name !== right.name);
   const intro = new Set(s.introduced);
@@ -237,7 +267,7 @@ function NameIt({ c, mod, s, onAnswer, onNext }) {
       <h1 class="know-q" style="font-size:24px">{c.def}</h1>
       {c.ex && <p class="know-sub">Exemple : {c.ex}</p>}
       <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong'); }} />
-      {p !== null && <Note ok={p === c.name}><strong>{c.name}.</strong> {c.tip && <>Pour s'en protéger : {c.tip}</>}</Note>}
+      {p !== null && <Note ok={p === c.name}><strong>{c.name}.</strong> {c.tip && <>{mod.tipLabel || "Pour s'en protéger"} : {c.tip}</>}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
   );
@@ -302,7 +332,7 @@ function Session({ mod, s, setS, session, onEnd }) {
       {item.kind === 'learn' ? <Learn key={i} {...p} onNext={introduce} />
         : item.kind === 'mc' ? <MC key={i} {...p} /> : item.kind === 'recall' ? <Recall key={i} {...p} />
         : item.kind === 'year' ? <Year key={i} {...p} /> : item.kind === 'order' ? <Order key={i} {...p} />
-        : item.kind === 'name' ? <NameIt key={i} {...p} /> : <Case key={i} {...p} />}
+        : item.kind === 'name' ? <NameIt key={i} {...p} /> : item.kind === 'seq' ? <Seq key={i} {...p} /> : <Case key={i} {...p} />}
     </div>
   );
 }
