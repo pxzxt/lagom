@@ -1,4 +1,5 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
+import { PROFILE_QS, AGES, LIVES, VIBES } from './challenges.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
@@ -118,11 +119,12 @@ function Active({ a, onEnd }) {
   );
 }
 
+const LIFE_ICON = [[/livre|lire|lecture/i, '📖'], [/march|promen|dehors/i, '🚶'], [/cuisin|recette|repas/i, '🍳'], [/appel|écri(s|re) à|message/i, '📞'], [/dessin|croquis/i, '✏️'], [/musique|album|écoute/i, '🎧'], [/rang|tri|ménage/i, '🧹'], [/médit|respir|calme/i, '🧘'], [/podcast/i, '🎙️'], [/journal|note/i, '📝']];
+const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return LANG_FLAG[k.code]; if (k.kind === 'know') return KNOW_ICON[k.id] || '💡'; if (k.kind === 'prog') return /nuque|soupl|etir|mobil/i.test(k.id) ? '🧘' : '💪'; const m = LIFE_ICON.find(([r]) => r.test(a.title)); return m ? m[1] : '✨'; };
 function Card({ a, onDo, onSkip }) {
   return (
     <article class="paper sh-card">
-      <div class="sh-card-top"><span class={'sh-dom d-' + a.dom}>{DOM_FR[a.dom]}{a.screen ? '' : ' · sans écran'}</span><span class="sh-dur num">{fmtDur(a.min)}</span></div>
-      <h3 class="sh-card-title">{a.title}</h3>
+      <div class="sh-card-row"><span class="sh-card-i" aria-hidden="true">{cardIcon(a)}</span><div class="sh-card-main"><h3 class="sh-card-title">{a.title}</h3><span class="sh-card-meta num">{fmtDur(a.min)}{a.screen ? '' : ' · sans écran'}</span></div></div>
       <p class="sh-why">{a.why}</p>
       {a.progress && <div class="sh-prog" role="progressbar" aria-valuemin="0" aria-valuemax={a.progress.total} aria-valuenow={a.progress.n} aria-label="Avancement"><i style={`width:${Math.round((a.progress.n / a.progress.total) * 100)}%`} /><span class="num">{a.progress.total > 1 ? `${a.progress.n} / ${a.progress.total}` : 'Commencée'}</span></div>}
       <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button></div>
@@ -130,49 +132,89 @@ function Card({ a, onDo, onSkip }) {
   );
 }
 
+const LANG_FLAG = { sv: '🇸🇪', ru: '🇷🇺', fr: '🇫🇷', it: '🇮🇹', es: '🇪🇸', zh: '🇨🇳', en: '🇬🇧' };
+const KNOW_ICON = { culture: '🏛️', finances: '💶', montagne: '⛰️', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
+export const itemIcon = (r) => (r.kind === 'lang' ? LANG_FLAG[r.id] : r.kind === 'know' ? KNOW_ICON[r.id] : '💪') || '✦';
+const DUE = (sub) => { const m = /^(\d+) \S+ à revoir/.exec(sub || ''); return m ? +m[1] : 0; };
 function Recent({ items, onOpen, title = 'Reprendre' }) {
   if (!items.length) return null;
   return (
     <section class="sh-recent">
       <h2 class="sh-h2">{title}</h2>
-      <div class="sh-recent-row">{items.map((r) => <button class="paper sh-rc" onClick={() => onOpen(r)}><span class={'sh-dom d-' + r.dom}>{DOM_FR[r.dom]}</span><strong>{r.title}</strong><span>{r.sub}</span></button>)}</div>
+      <div class="sh-strip">{items.map((r) => <button class="sh-pill" onClick={() => onOpen(r)} title={r.sub}><span class="sh-pill-i">{itemIcon(r)}{DUE(r.sub) > 0 && <i class="num">{DUE(r.sub)}</i>}</span><span class="sh-pill-t">{r.title}</span></button>)}</div>
     </section>
   );
 }
 const openRecent = (go) => (r) => { track('open', { id: (r.kind === 'prog' ? 'prog:' : r.kind + ':') + r.id, dom: r.dom }); go(r.kind === 'lang' ? { kind: 'lang', code: r.id } : r.kind === 'know' ? { kind: 'know', id: r.id } : { kind: 'prog', id: r.id }); };
 
-function Challenge({ profile }) {
-  const [shift, setShift] = useState(0);
-  const [, redraw] = useState(0);
-  const c = dailyChallenge(profile, shift);
-  if (!c) return null;
-  const done = challengeDone(c.id);
+const DISC_ICON = { mains: '✂️', corps: '🤸', creatif: '🎨', science: '🔭', jeux: '♟️', calme: '🧘', cuisine: '🍳', nature: '🌿', musique: '🎸', culture: '🏛️', social: '🤝', langues: '🗣️' };
+
+// one question at a time, asked inside the challenge card, until the profile is complete
+function AskProfile({ profile, setProfile }) {
+  const q = PROFILE_QS.find((x) => !profile[x.k]);
+  if (!q) return null;
+  const n = PROFILE_QS.indexOf(q) + 1;
   return (
-    <section class={'paper sh-challenge' + (done ? ' done' : '')}>
-      <p class="sh-kicker">Défi du jour · dans la vraie vie</p>
+    <div class="sh-ask rise" key={q.k}>
+      <p class="sh-kicker">Pour des défis à ta mesure · {n}/{PROFILE_QS.length}</p>
+      <p class="sh-ask-q">{q.q}</p>
+      <div class="sh-ask-opts">{q.opts.map(([k, v]) => <button class="chip" onClick={() => { const p = { ...profile, [q.k]: k }; saveProfile(p); setProfile(p); track('profile-answer', { k: q.k, v: k }); }}>{v}</button>)}</div>
+    </div>
+  );
+}
+
+function Challenge({ profile, setProfile }) {
+  const [shift, setShift] = useState(0);
+  const [why, setWhy] = useState(false);
+  const [, redraw] = useState(0);
+  if (PROFILE_QS.some((x) => !profile[x.k])) return <AskProfile profile={profile} setProfile={setProfile} />;
+  const c = dailyChallenge(profile, shift);
+  if (!c) return <p class="sh-note">Tu as relevé tous les défis du moment. De nouveaux arrivent bientôt.</p>;
+  const done = challengeDone(c.id);
+  const other = () => { setShift(shift + 1); setWhy(false); };
+  return (
+    <div class="sh-ch rise" key={c.id}>
+      <div class="sh-ch-head"><span class="sh-emoji">{c.icon}</span><span class="sh-lv" aria-label={`Niveau ${c.lv} sur 3`}>{[1, 2, 3].map((i) => <i class={i <= c.lv ? 'on' : ''} />)}</span></div>
       <p class="sh-challenge-t">{c.text}</p>
-      {done ? <p class="sh-note">{IC.check} Relevé. Bravo.</p> : (
-        <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom }); redraw((x) => x + 1); }}>C’est fait</button>{shift === 0 && <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); setShift(1); }}>Un autre défi</button>}</div>
+      {why ? <p class="sh-why-open">{c.why}</p> : <button class="link-btn sh-why-btn" onClick={() => setWhy(true)}>Pourquoi ?</button>}
+      {done ? <p class="sh-note">{IC.check} Relevé. Le prochain sera un cran au-dessus si tu enchaînes.</p> : (
+        <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom, lv: c.lv }); redraw((x) => x + 1); }}>C’est fait</button>
+          <button class="btn btn-ghost btn-small" onClick={() => { track('challenge-no', { id: c.id, dom: c.dom, lv: c.lv }); other(); }}>Pas pour moi</button>
+          <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); other(); }}>Un autre</button></div>
       )}
-    </section>
+    </div>
   );
 }
 
 function Discovery({ profile, setTab }) {
   const [shift, setShift] = useState(0);
   const [said, setSaid] = useState(null);
+  const [step, setStep] = useState(false);
   const d = dailyDiscovery(profile, shift);
   if (!d) return null;
   const react = (how) => { reactDiscovery(d, how); setSaid(how); };
   return (
-    <section class="paper sh-discover rise" key={d.id}>
-      <p class="sh-kicker">Découverte du jour{d.explore ? ' · nouveau pour toi' : ''}</p>
+    <div class="sh-ch rise" key={d.id}>
+      <div class="sh-ch-head"><span class="sh-emoji">{DISC_ICON[d.tag] || '✦'}</span>{d.explore && <span class="sh-new">Nouveau pour toi</span>}</div>
       <h2 class="sh-disc-t">{d.title}</h2>
       <p class="sh-disc-h">{d.hook}</p>
-      <p class="sh-disc-s"><strong>Premier pas · {fmtDur(d.min)}</strong> {d.step}</p>
-      {said === 'yes' ? <p class="sh-note">Ajouté à ta liste « Quand j’ai du temps ». Lagom te le proposera dans un temps libre. <button class="link-btn" onClick={() => setTab('day')}>Voir</button></p>
-        : said === 'no' ? <p class="sh-note">Noté, Lagom ne te proposera plus ce genre de chose aussi souvent.</p>
-        : <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => react('yes')}>Ça m’intéresse</button><button class="btn btn-ghost btn-small" onClick={() => react('no')}>Pas pour moi</button>{shift < 2 && <button class="link-btn" onClick={() => setShift(shift + 1)}>Une autre</button>}</div>}
+      {step ? <p class="sh-disc-s"><strong>{fmtDur(d.min)}</strong> {d.step}</p> : <button class="link-btn sh-why-btn" onClick={() => setStep(true)}>Le premier pas · {fmtDur(d.min)}</button>}
+      {said === 'yes' ? <p class="sh-note">{IC.check} Ajouté à « Quand j’ai du temps ». <button class="link-btn" onClick={() => setTab('day')}>Voir</button></p>
+        : said === 'no' ? <p class="sh-note">Noté, tu en verras moins.</p>
+        : <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => react('yes')}>Ça me tente</button><button class="btn btn-ghost btn-small" onClick={() => react('no')}>Pas pour moi</button>{shift < 3 && <button class="link-btn" onClick={() => { setShift(shift + 1); setStep(false); }}>Une autre</button>}</div>}
+    </div>
+  );
+}
+
+function ForYou({ profile, setProfile, setTab }) {
+  const [tab, setT] = useState(() => (new Date().getDay() % 2 ? 'ch' : 'disc'));
+  return (
+    <section class="paper sh-foryou">
+      <div class="sh-seg" role="tablist">
+        <button role="tab" aria-selected={tab === 'ch'} class={tab === 'ch' ? 'on' : ''} onClick={() => setT('ch')}>Défi du jour</button>
+        <button role="tab" aria-selected={tab === 'disc'} class={tab === 'disc' ? 'on' : ''} onClick={() => setT('disc')}>Découverte</button>
+      </div>
+      {tab === 'ch' ? <Challenge profile={profile} setProfile={setProfile} /> : <Discovery profile={profile} setTab={setTab} />}
     </section>
   );
 }
@@ -183,6 +225,7 @@ function Evening({ profile, setTab, goTomorrow }) {
   const open = tasksOn(tasks, today()).filter((t) => !t.done?.[today()] && (!t.time || toMin(t.time) + (t.dur || 30) <= n));
   const st = dayStats(), sk = streak();
   const later = (t) => { const tm = addDays(today(), 1); const nt = t.repeat === 'none' ? tasks.map((x) => (x.id === t.id ? { ...x, date: tm } : x)) : tasks.map((x) => (x.id === t.id ? { ...x, skip: { ...(x.skip || {}), [today()]: true } } : x)).concat([{ ...t, id: uid(), date: tm, repeat: 'none', skip: {}, done: {} }]); saveTasks(nt); setT(nt); track('task-later'); };
+  if (!st.done && !open.length) return <button class="paper sh-next" onClick={goTomorrow}><span class="sh-emoji-s">🌙</span><span><strong>Préparer demain</strong><em>2 minutes pour bien démarrer</em></span>{IC.right}</button>;
   return (
     <section class="paper sh-box sh-evening">
       <h2 class="sh-h2">Bilan du soir</h2>
@@ -196,7 +239,7 @@ function Evening({ profile, setTab, goTomorrow }) {
   );
 }
 
-function Now({ profile, go, setTab }) {
+function Now({ profile, setProfile, go, setTab }) {
   const tasks = loadTasks();
   const slot = currentSlot(tasks, profile);
   const ck = loadCheckin();
@@ -232,20 +275,9 @@ function Now({ profile, go, setTab }) {
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
-      <Challenge profile={profile} />
-      <Discovery profile={profile} setTab={setTab} />
-      <Recent items={recentItems(4)} onOpen={openRecent(go)} title="Reprendre où tu en étais" />
-      <div class="sh-two">
-        <section class="paper sh-box">
-          <div class="sh-box-head"><h2 class="sh-h2">Aujourd’hui</h2><button class="link-btn" onClick={() => setTab('day')}>Ma journée</button></div>
-          {next.length ? next.map((t) => <p class="sh-mini"><span class="num">{t.time || '—'}</span>{t.title}</p>) : <p class="sh-note">Rien de prévu. <button class="link-btn" onClick={() => setTab('day')}>Ajouter une tâche</button></p>}
-        </section>
-        {!evening && <section class="paper sh-box">
-          <div class="sh-box-head"><h2 class="sh-h2">Au lieu de scroller</h2><button class="link-btn" onClick={() => setTab('me')}>Bilan</button></div>
-          <p class="sh-big num">{st.done} <span>activité{st.done > 1 ? 's' : ''} · {fmtDur(st.minutes)}</span></p>
-          <p class="sh-note">{sk ? `Série : ${sk} jour${sk > 1 ? 's' : ''} d’affilée.` : 'Fais une activité pour lancer ta série.'}</p>
-        </section>}
-      </div>
+      <ForYou profile={profile} setProfile={setProfile} setTab={setTab} />
+      <Recent items={recentItems(6)} onOpen={openRecent(go)} title="Reprendre" />
+      {next.length > 0 && <button class="paper sh-next" onClick={() => setTab('day')}><span class="sh-emoji-s">📅</span><span><strong>{next[0].title}</strong><em>{next[0].time ? `à ${next[0].time}` : 'aujourd’hui'}{next.length > 1 ? ` · +${next.length - 1}` : ''}</em></span>{IC.right}</button>}
     </main>
   );
 }
@@ -438,6 +470,11 @@ function Me({ profile, setProfile }) {
           <label class="sh-field"><span>Coucher</span><input type="time" value={profile.sleep} onChange={(e) => set('sleep')(e.currentTarget.value)} /></label>
         </div>
       </section>
+      <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
+        <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
+        <span class="sh-label">Situation</span><Chips label="Situation" options={LIVES} value={profile.life} onChange={set('life')} />
+        <span class="sh-label">Niveau des défis</span><Chips label="Niveau" options={VIBES} value={profile.vibe} onChange={set('vibe')} />
+      </section>
       <section class="paper sh-box"><h2 class="sh-h2">Objectifs</h2><Chips label="Objectifs" multi options={GOALS} value={profile.goals} onChange={set('goals')} /></section>
       <section class="paper sh-box"><h2 class="sh-h2">Ce que tu aimes</h2><Chips label="Goûts" multi options={LIKES} value={profile.likes} onChange={set('likes')} /></section>
       <section class="paper sh-box"><h2 class="sh-h2">Matériel de sport</h2><Chips label="Matériel" multi options={MATERIAL} value={profile.material} onChange={set('material')} /></section>
@@ -510,7 +547,7 @@ export function Shell() {
         {item('me', 'Moi', IC.me)}
         <div class="rail-foot">Hors ligne<br />sur cet appareil</div>
       </nav>
-      {tab === 'now' && <Now profile={profile} go={go} setTab={setTab} />}
+      {tab === 'now' && <Now profile={profile} setProfile={setProfile} go={go} setTab={setTab} />}
       {tab === 'day' && <Day profile={profile} go={go} startDay={dayStart} key={dayStart || 'd'} />}
       {tab === 'learn' && <Learn know={know} setKnow={setKnow} go={go} />}
       {tab === 'body' && <div class="sh-full"><TrainingApp key={bodyKey} /></div>}

@@ -17,9 +17,9 @@ function SayIt({ segs }) {
   const mic = useMic(segs);
   return (
     <span class="say-it">
-      <button class={'mic mic-small' + (mic.st === 'listening' ? ' on' : '')} aria-label="Say it aloud" onClick={mic.listen}>{micIcon}</button>
+      <button class={'mic mic-small' + (mic.st === 'listening' ? ' on' : '')} aria-label="Dis-le à voix haute" onClick={mic.listen}>{micIcon}</button>
       <span style="font-size:13px;color:var(--muted)">
-        {mic.st === 'listening' ? 'Listening…' : mic.st === 'error' ? mic.error : mic.result ? (mic.result.score >= 0.75 ? 'Clearly said.' : `${Math.round(mic.result.score * 100)} % clear — try once more`) : 'Say it aloud'}
+        {mic.st === 'listening' ? 'J’écoute…' : mic.st === 'error' ? mic.error : mic.result ? (mic.result.score >= 0.75 ? 'Bien dit.' : `${Math.round(mic.result.score * 100)} % clair, réessaie`) : 'Dis-le à voix haute'}
       </span>
     </span>
   );
@@ -62,8 +62,8 @@ export function Dialogue({ d, known, onDone }) {
             {l.who === 'them' && l.name && <span class="who" lang="en">{l.name}</span>}
             <p class="sv" style="margin:0;font-size:22px;line-height:1.5"><Sv segs={l.segs} known={known} /></p>
             <div class="bubble-tools" lang="en">
-              <SpeakBtn text={sentenceText(l.segs)} size={32} label="Listen" />
-              {en[k] ? <span style="font-size:14px;color:var(--muted)">{l.en}</span> : <button class="link-btn" style="font-size:13px;padding:0" onClick={() => setEn({ ...en, [k]: true })}>English</button>}
+              <SpeakBtn text={sentenceText(l.segs)} size={32} label="Écouter" />
+              {en[k] ? <span style="font-size:14px;color:var(--muted)">{l.en}</span> : <button class="link-btn" style="font-size:13px;padding:0" onClick={() => setEn({ ...en, [k]: true })}>Traduction</button>}
               {l.who === 'you' && micAvailable() && <SayIt segs={l.segs} />}
             </div>
           </div>
@@ -71,12 +71,12 @@ export function Dialogue({ d, known, onDone }) {
       </div>
       {line && line.who === 'you' && (
         <div class="your-turn rise" lang="en">
-          <p style="margin:0;font-size:15px;font-weight:600">Your turn — what do you say?</p>
+          <p style="margin:0;font-size:15px;font-weight:600">À toi : que réponds-tu ?</p>
           <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px">
             {turnOptions[shown].map((o) => (
               <button class={'choice' + (wrong.includes(o.i) ? ' wrong' : '')} disabled={wrong.includes(o.i)} onClick={() => choose(o)} style="text-align:left;flex-direction:column;align-items:flex-start;gap:2px">
                 <span lang={L.code} class="sv" style="font-size:20px"><Sv segs={o.segs} known={known} tappable={false} /></span>
-                {wrong.includes(o.i) && <span style="font-size:14px">“{o.en}” — doesn’t fit here</span>}
+                {wrong.includes(o.i) && <span style="font-size:14px">“{o.en}” — ne va pas ici</span>}
               </button>
             ))}
           </div>
@@ -84,9 +84,9 @@ export function Dialogue({ d, known, onDone }) {
       )}
       {done && (
         <div class="rise" style="margin-top:20px;text-align:center" lang="en">
-          <p style="margin:0;font-size:18px;font-weight:600;color:var(--sage-deep)">Conversation done.</p>
+          <p style="margin:0;font-size:18px;font-weight:600;color:var(--sage-deep)">Conversation terminée.</p>
           <div style="margin-top:12px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-            <button class="btn btn-ghost" onClick={replayAll}>{Icon.play} Hear it all again</button>
+            <button class="btn btn-ghost" onClick={replayAll}>{Icon.play} Tout réécouter</button>
             <button class="btn btn-primary" onClick={onDone}>Finish {Icon.arrow}</button>
           </div>
         </div>
@@ -104,7 +104,7 @@ export function DialogueList({ state, open }) {
   return (
     <section style="margin-top:44px">
       <h2 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em">Conversations</h2>
-      <p style="margin:6px 0 0;font-size:16px;color:var(--muted);max-width:56ch;line-height:1.5">You take part: listen, choose what to say, and say it aloud. Each opens once you know nearly all its words.</p>
+      <p style="margin:6px 0 0;font-size:16px;color:var(--muted);max-width:56ch;line-height:1.5">Tu participes : écoute, choisis quoi dire, et dis-le à voix haute. Chacune s’ouvre quand tu connais presque tous ses mots.</p>
       <ul style="list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
         {list.map((d) => {
           const k = dialogueKnown(d, known), isOpen = k >= 0.92;
@@ -113,7 +113,7 @@ export function DialogueList({ state, open }) {
               <button class="paper" disabled={!isOpen} onClick={() => open(d)} style={`width:100%;text-align:left;border:0;padding:20px 22px;opacity:${isOpen ? 1 : 0.7}`}>
                 <span lang={L.code} class="sv" style="display:block;font-size:22px;font-weight:600">{accText(d.title)}</span>
                 <span style="display:block;margin-top:4px;font-size:14px;color:var(--muted)">{d.setting}</span>
-                <span style={`display:block;margin-top:12px;font-size:15px;font-weight:600;color:${isOpen ? 'var(--falu)' : 'var(--muted)'}`}>{isOpen ? (done.has(d.id) ? 'Talk again' : 'Start talking') : `You know ${Math.round(k * 100)} % of its words`}</span>
+                <span style={`display:block;margin-top:12px;font-size:15px;font-weight:600;color:${isOpen ? 'var(--falu)' : 'var(--muted)'}`}>{isOpen ? (done.has(d.id) ? 'Reparler' : 'Commencer') : `Tu connais ${Math.round(k * 100)} % de ses mots`}</span>
               </button>
             </li>
           );

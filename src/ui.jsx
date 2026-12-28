@@ -180,7 +180,7 @@ export function speak(text, rate = 0.9, id = 0) {
 
 let nextId = 1;
 // A small speaker button that reads a Swedish text aloud. Tap again while it plays to hear it slower.
-export function SpeakBtn({ text, size = 44, label = 'Listen' }) {
+export function SpeakBtn({ text, size = 44, label = 'Écouter' }) {
   const id = useRef(nextId++).current;
   const [playing, setPlaying] = useState(false);
   const slow = useRef(false);
@@ -193,7 +193,7 @@ export function SpeakBtn({ text, size = 44, label = 'Listen' }) {
   };
   const s = Math.round(size * 0.45);
   return (
-    <button type="button" class={'speak-btn' + (playing ? ' playing' : '')} aria-label={`${label}: ${text}`} title="Listen (tap again for slower)"
+    <button type="button" class={'speak-btn' + (playing ? ' playing' : '')} aria-label={`${label}: ${text}`} title="Écouter (touche encore pour ralentir)"
       onMouseDown={(e) => e.preventDefault()} onClick={onClick} style={{ width: `${size}px`, height: `${size}px` }}>
       <svg aria-hidden="true" width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" stroke="none" />
@@ -269,7 +269,7 @@ export function Aloud({ text }) {
   return (
     <p class="aloud rise" lang="en">
       <button class="btn btn-ghost btn-small" onClick={() => speak(text, 0.7)}>{Icon.play} Slowly</button>
-      <span>Say it aloud with the voice, twice. Copy the melody, not just the words.</span>
+      <span>Dis-le à voix haute avec la voix, deux fois. Copie la mélodie, pas seulement les mots.</span>
     </p>
   );
 }
@@ -281,7 +281,7 @@ export function calendarReminder(time = '19:00', appName = 'Lagom', url = locati
   const day = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
   const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
   const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lagom//EN', 'BEGIN:VEVENT', `UID:lagom-daily-${stamp}@lagom`, `DTSTAMP:${stamp}`,
-    `DTSTART:${day}T${h}${m}00`, `DTEND:${day}T${h}${String(+m + 15).padStart(2, '0')}00`, 'RRULE:FREQ=DAILY', `SUMMARY:${appName} · 15 minutes`, `DESCRIPTION:Open ${appName}: ${url}`,
+    `DTSTART:${day}T${h}${m}00`, `DTEND:${day}T${h}${String(+m + 15).padStart(2, '0')}00`, 'RRULE:FREQ=DAILY', `SUMMARY:${appName} · 15 minutes`, `DESCRIPTION:Ouvrir ${appName} : ${url}`,
     'BEGIN:VALARM', 'TRIGGER:PT0M', 'ACTION:DISPLAY', `DESCRIPTION:${appName}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
   const blob = new Blob([ics], { type: 'text/calendar' });
   const href = URL.createObjectURL(blob);

@@ -45,16 +45,16 @@ export function ToneItem({ item, onAnswer, onNext }) {
   const choose = (o) => { if (pick) return; setPick(o); onAnswer(o === v.right ? 'right' : 'wrong', false); speak(w.lemma, 0.8); };
   return (
     <div class="stage" style="align-items:center;text-align:center;padding-top:6vh">
-      <h1 style="margin:0;font-size:18px;font-weight:600">Which tones do you hear?</h1>
+      <h1 style="margin:0;font-size:18px;font-weight:600">Quels tons entends-tu ?</h1>
       <p style="margin:6px 0 0;font-size:14px;color:var(--muted)">ā high · á rising · ǎ dipping · à falling</p>
       <div style="margin-top:22px;display:flex;align-items:center;gap:16px;justify-content:center">
         <span lang="zh" class="sv" style="font-size:64px;font-weight:600">{w.lemma}</span>
-        <SpeakBtn text={w.lemma} size={56} label="Listen again" />
+        <SpeakBtn text={w.lemma} size={56} label="Réécouter" />
       </div>
       <div style="margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:560px">
         {v.options.map((o) => <button class={'choice' + (pick && o === v.right ? ' right' : pick === o ? ' wrong' : '')} style="justify-content:center;font-size:26px;font-family:-apple-system,'Helvetica Neue',Arial,sans-serif" disabled={!!pick} onClick={() => choose(o)}>{o}</button>)}
       </div>
-      {pick && <p class="rise" style="margin:18px 0 0;font-size:17px">{pick === v.right ? 'Heard it.' : <>It's <strong>{v.right}</strong>. Listen once more and follow the melody.</>} <span style="color:var(--muted)">— {w.en.split(';')[0]}</span></p>}
+      {pick && <p class="rise" style="margin:18px 0 0;font-size:17px">{pick === v.right ? 'Bien entendu.' : <>C’est <strong>{v.right}</strong>. Réécoute en suivant la mélodie.</>} <span style="color:var(--muted)">— {w.en.split(';')[0]}</span></p>}
       {pick && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
@@ -91,15 +91,15 @@ export function TraceItem({ item, onNext }) {
   const showMe = () => { if (!writer.current) return; writer.current.cancelQuiz(); writer.current.animateCharacter({ onComplete: () => writer.current.quiz({ showHintAfterMisses: 2, onComplete: () => setState('done') }) }); };
   return (
     <div class="stage" style="align-items:center;text-align:center;padding-top:3vh">
-      <h1 style="margin:0;font-size:18px;font-weight:600">Write it with your finger</h1>
-      <p style="margin:6px 0 0;font-size:15px;color:var(--muted)">{rb(w.lemma)} · {w.en.split(';')[0]}{chars.length > 1 ? ` · character ${k + 1} of ${chars.length}` : ''}</p>
+      <h1 style="margin:0;font-size:18px;font-weight:600">Écris-le avec ton doigt</h1>
+      <p style="margin:6px 0 0;font-size:15px;color:var(--muted)">{rb(w.lemma)} · {w.en.split(';')[0]}{chars.length > 1 ? ` · caractère ${k + 1} sur ${chars.length}` : ''}</p>
       <div class="trace-box" ref={box} aria-label={`Write ${chars[k]}, stroke by stroke`} />
       <p role="status" style="margin:8px 0 0;font-size:15px;min-height:22px;color:var(--muted)">
-        {state === 'error' ? 'This character could not be loaded offline yet.' : state === 'done' ? <span style="color:var(--sage);font-weight:600">{mistakes ? 'Done — the order of strokes matters, it gets easier.' : 'Perfect stroke order.'}</span> : 'Top to bottom, left to right. A hint appears after two misses.'}
+        {state === 'error' ? 'Ce caractère n’est pas encore disponible hors ligne.' : state === 'done' ? <span style="color:var(--sage);font-weight:600">{mistakes ? 'Fait : l’ordre des traits compte, ça devient plus facile.' : 'Ordre des traits parfait.'}</span> : 'De haut en bas, de gauche à droite. Un indice apparaît après deux erreurs.'}
       </p>
       <div style="margin-top:auto;display:flex;gap:12px;width:100%;max-width:540px">
-        {state === 'quiz' && <button class="btn btn-ghost" style="flex:1" onClick={showMe}>Show me</button>}
-        <button class={'btn ' + (state === 'quiz' ? 'btn-ghost' : 'btn-primary')} style="flex:1" onClick={next}>{state === 'quiz' ? 'Skip' : 'Next'} {Icon.arrow}</button>
+        {state === 'quiz' && <button class="btn btn-ghost" style="flex:1" onClick={showMe}>Montre-moi</button>}
+        <button class={'btn ' + (state === 'quiz' ? 'btn-ghost' : 'btn-primary')} style="flex:1" onClick={next}>{state === 'quiz' ? 'Passer' : 'Suivant'} {Icon.arrow}</button>
       </div>
     </div>
   );

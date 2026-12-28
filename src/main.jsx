@@ -84,7 +84,7 @@ function App() {
     const known = new Set(state.introduced);
     return (
       <div class="session">
-        <header class="sbar"><button class="icon-btn" aria-label="Back to stories" onClick={() => setTalking(null)}>{Icon.back}</button></header>
+        <header class="sbar"><button class="icon-btn" aria-label="Retour aux histoires" onClick={() => setTalking(null)}>{Icon.back}</button></header>
         <Dialogue key={talking.id} d={talking} known={known} onDone={() => { setState((s) => ({ ...s, dialoguesDone: [...new Set([...(s.dialoguesDone || []), talking.id])] })); setTalking(null); }} />
         <GlossLayer />
       </div>
@@ -94,8 +94,8 @@ function App() {
     const known = new Set(state.introduced);
     return (
       <div class="session">
-        <header class="sbar"><button class="icon-btn" aria-label="Back to stories" onClick={() => setReading(null)}>{Icon.back}</button></header>
-        <Story story={reading} known={known} doneLabel="Back to stories" onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, reading.id])] })); setReading(null); }} />
+        <header class="sbar"><button class="icon-btn" aria-label="Retour aux histoires" onClick={() => setReading(null)}>{Icon.back}</button></header>
+        <Story story={reading} known={known} doneLabel="Retour aux histoires" onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, reading.id])] })); setReading(null); }} />
         <GlossLayer />
       </div>
     );

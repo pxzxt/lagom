@@ -3,6 +3,7 @@
 import { LANGS } from './lang.js';
 import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
+import { CHALLENGES, CH_ICON } from './challenges.js';
 import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
 
 // ---------- stockage ----------
@@ -137,55 +138,48 @@ const progMin = (id) => { const p = PROGRAMS.find((x) => x.id === id); const m =
 const KNOW_GOAL = { networking: 'social', quotidien: 'orga', finances: 'skills', montagne: 'skills', culture: 'culture', pensee: 'culture' };
 
 // ---------- défis du jour : une action concrète, hors de l'écran ----------
-export const CHALLENGES = [
-  ['social', 'Écris à quelqu’un que tu n’as pas vu depuis six mois, juste pour prendre des nouvelles.'],
-  ['social', 'Remercie précisément quelqu’un pour une chose qu’il a faite pour toi, et dis-lui ce que ça a changé.'],
-  ['social', 'Engage la conversation avec un inconnu : un voisin, un commerçant, quelqu’un dans une file.'],
-  ['social', 'Dans ta prochaine conversation, pose au moins trois questions de relance.'],
-  ['social', 'Présente l’une à l’autre deux personnes de ton entourage qui gagneraient à se connaître.'],
-  ['social', 'Appelle un proche au lieu de lui écrire.'],
-  ['social', 'Retiens le prénom de chaque personne que tu rencontres aujourd’hui et utilise-le.'],
-  ['social', 'Envoie à quelqu’un un article, une offre ou un contact qui pourrait l’aider.'],
-  ['orga', 'Note ce soir tes trois priorités de demain et place-les dans ta journée.'],
-  ['orga', 'Applique la règle des deux minutes toute la journée : tout ce qui prend moins de deux minutes, tout de suite.'],
-  ['orga', 'Vide un tiroir ou une étagère qui t’agace depuis longtemps.'],
-  ['orga', 'Trie tes papiers d’un seul thème et jette ce qui a dépassé sa durée de conservation.'],
-  ['orga', 'Repère où sont le disjoncteur, l’arrivée d’eau et le robinet de gaz chez toi.'],
-  ['orga', 'Bloque dans ton agenda un créneau d’une heure pour la tâche que tu repousses.'],
-  ['orga', 'Désabonne-toi de cinq newsletters ou notifications inutiles.'],
-  ['forme', 'Monte toutes les marches de la journée à pied, ascenseur interdit.'],
-  ['forme', 'Fais 8 000 pas aujourd’hui.'],
-  ['forme', 'Lève-toi et bouge deux minutes toutes les heures où tu es assis.'],
-  ['forme', 'Fais le Réveil express de 5 minutes avant le petit-déjeuner.'],
-  ['forme', 'Bois un grand verre d’eau à chaque repas.'],
-  ['forme', 'Couche-toi 30 minutes plus tôt que d’habitude, téléphone hors de la chambre.'],
-  ['culture', 'Apprends le nom et l’histoire d’un lieu ou d’une rue près de chez toi.'],
-  ['culture', 'Lis un article long sur un sujet que tu ne connais pas du tout.'],
-  ['culture', 'Explique à quelqu’un une chose que tu as apprise cette semaine.'],
-  ['culture', 'Regarde un documentaire au lieu d’une série.'],
-  ['culture', 'Écris trois questions que tu te poses sur le monde, et cherche la réponse à l’une d’elles.'],
-  ['langues', 'Change la langue de ton téléphone pour la langue que tu apprends, pendant une journée.'],
-  ['langues', 'Écoute une chanson dans la langue que tu apprends et cherche les paroles.'],
-  ['langues', 'Dis à voix haute, dans la langue apprise, ce que tu fais pendant cinq minutes.'],
-  ['calme', 'Fais un trajet ou une marche sans écouteurs ni téléphone en main.'],
-  ['calme', 'Mange un repas sans écran.'],
-  ['calme', 'Pas de téléphone pendant la première heure après le réveil.'],
-  ['calme', 'Écris ce soir trois choses qui se sont bien passées aujourd’hui.'],
-  ['calme', 'Prends dix minutes dehors sans rien faire, juste regarder.'],
-  ['skills', 'Apprends à faire un nœud utile : le nœud de chaise ou le nœud de huit.'],
-  ['skills', 'Prépare une recette que tu n’as jamais faite.'],
-  ['skills', 'Prépare et répète à voix haute une présentation de toi en une minute.'],
-];
-const CH_GOAL = { social: 'social', orga: 'orga', forme: 'forme', culture: 'culture', langues: 'langues', calme: 'calme', skills: 'skills' };
+// Défi du jour : choisi selon le profil (âge, situation, niveau voulu), les objectifs,
+// et ce que la personne a relevé ou refusé. Le niveau monte quand elle enchaîne.
+const CH_GOAL = { social: 'social', orga: 'orga', argent: 'orga', travail: 'orga', etudes: 'culture', forme: 'forme', culture: 'culture', langues: 'langues', calme: 'calme', skills: 'skills' };
+const VIBE_LEVEL = { doux: 1, ambitieux: 2, audace: 3 };
+export function challengeLevel(profile) {
+  const base = VIBE_LEVEL[profile.vibe] || 2;
+  const ev = loadEvents().filter((e) => e.type === 'challenge-done' && Date.now() - e.t < 30 * 864e5);
+  const atOrAbove = ev.filter((e) => (e.lv || 1) >= base).length;
+  return Math.min(3, base + (atOrAbove >= 4 ? 1 : 0));
+}
+export function challengeTaste() {
+  const sc = {};
+  for (const e of loadEvents()) {
+    if (Date.now() - e.t > 60 * 864e5 || !e.dom) continue;
+    if (e.type === 'challenge-done') sc[e.dom] = (sc[e.dom] || 0) + 1;
+    if (e.type === 'challenge-no') sc[e.dom] = (sc[e.dom] || 0) - 1.5;
+  }
+  return sc;
+}
 export function dailyChallenge(profile, shift = 0) {
   const goals = new Set(profile.goals || []);
-  const recent = new Set(loadEvents().filter((e) => e.type === 'challenge-done' && Date.now() - e.t < 21 * 864e5).map((e) => e.id));
-  let pool = CHALLENGES.map((c, i) => ({ id: 'ch' + i, dom: c[0], text: c[1] })).filter((c) => !recent.has(c.id));
-  const mine = pool.filter((c) => goals.has(CH_GOAL[c.dom]));
-  if (mine.length >= 3) pool = mine;
+  const ev = loadEvents();
+  const recent = new Set(ev.filter((e) => e.type === 'challenge-done' && Date.now() - e.t < 30 * 864e5).map((e) => e.id));
+  const refused = new Set(ev.filter((e) => e.type === 'challenge-no').map((e) => e.id));
+  const lv = challengeLevel(profile), taste = challengeTaste();
+  const lang = (profile.langs || []).filter((c) => c !== 'fr')[0];
+  const pool = CHALLENGES.filter((c) => !refused.has(c.id) && !recent.has(c.id)
+    && (!c.life || (profile.life && c.life.includes(profile.life)))
+    && (!c.age || (profile.age && c.age.includes(profile.age)))
+    && (!c.lang || lang)).map((c) => {
+    let w = 1;
+    if (goals.has(CH_GOAL[c.d])) w += 1.5;
+    if (c.life || c.age) w += 1.2; // fait pour sa situation
+    w += Math.max(-2, Math.min(3, (taste[c.d] || 0) * 0.6));
+    const gap = Math.abs(c.l - lv); w += gap === 0 ? 1.5 : gap === 1 ? 0.2 : -2;
+    return { c, w: Math.max(0.05, w) };
+  });
   if (!pool.length) return null;
-  const i = Math.floor(hash('défi' + today()) * pool.length);
-  return pool[(i + shift) % pool.length];
+  pool.sort((x, y) => (y.w + hash(x.c.id + today())) - (x.w + hash(y.c.id + today())));
+  const top = pool.slice(0, 6);
+  const { c } = top[(Math.floor(hash('défi' + today()) * 3) + shift) % top.length];
+  return { id: c.id, dom: c.d, lv: c.l, icon: CH_ICON[c.d], why: c.why, text: c.t.replace('{lang}', LANG_FR[lang] || '') };
 }
 export function challengeDone(id) { return loadEvents().some((e) => e.type === 'challenge-done' && e.id === id && ymd(new Date(e.t)) === today()); }
 
