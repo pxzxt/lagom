@@ -3,7 +3,7 @@
 // et envoie les nouveaux événements à PostHog (région Europe). Aucun nom, aucun email,
 // jamais de zone du corps, de douleur ni d'argent.
 
-const KEY = '';                                  // clé publique du projet PostHog (faite pour être dans le code)
+const KEY = 'phc_ohHPoCHBe6eBKUEiW3bdEaNuWokebUvHLVuQpjs2ewEa';                                  // clé publique du projet PostHog (faite pour être dans le code)
 const HOST = 'https://eu.i.posthog.com';
 const K_CONSENT = 'lagom-stats';                 // 'yes' | 'no'
 const K_DEVICE = 'lagom-device';
