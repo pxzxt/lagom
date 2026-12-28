@@ -6,7 +6,8 @@ Tu es une session de travail autonome sur Lagom (app web Preact + Vite, PWA hors
 
 - Lis `night/BACKLOG.md`. Prends la **première tâche `[ ]`** (non commencée). Si une tâche est marquée `[~]` avec une heure de début de moins de 50 minutes, une autre session travaille dessus : prends la suivante.
 - Avant de coder, marque ta tâche `[~] (début HH:MM)`, commit et push tout de suite (c'est le verrou).
-- Une tâche par session, deux si la première est finie en moins de 25 minutes.
+- **Enchaîne les tâches** pendant toute la session (jusqu'à environ 55 minutes après ton démarrage) : dès qu'une tâche est finie et poussée, prends la suivante. Ne t'arrête pas après une seule.
+- **Ne perds pas de temps :** `npm ci` une seule fois ; le serveur de prévisualisation reste lancé (relance juste `npx vite build`, 1 seconde) ; pas d'exploration inutile du code, va directement aux fichiers cités dans la tâche ; ne relis pas des fichiers entiers quand `grep -n` suffit ; pas d'attente de déploiement après chaque tâche (voir Publier).
 - Interface en français, tutoiement, ton de mentor bienveillant, pas de jargon. Style visuel existant (fond pierre, papier, rouge brique, sauge, Schibsted Grotesk + Newsreader).
 - Ne jamais perdre les progrès des utilisateurs (localStorage / IndexedDB) : toute migration garde les anciennes clés.
 - Lignes rouges : aucune donnée envoyée sur un serveur ; aucune donnée de corps hors de l'appareil ; pas de fil infini, pas de série qui punit, pas de classement public, pas de notification culpabilisante ; aucun chiffre de santé, finances ou sécurité sans source officielle vérifiée (cherche et cite-la dans le code en commentaire).
@@ -34,16 +35,17 @@ python3 tools/tests/learnq.py
 node tools/tests/country.mjs
 ```
 
-Ajoute un test Playwright pour ce que tu construis (dans `tools/tests/`), regarde au moins une capture d'écran (iPad 1180×820 et téléphone 390×844), et corrige ce qui est laid ou cassé.
+Pendant une tâche, lance seulement le test de ce que tu touches + `shell.py` (rapides). Ajoute un petit test Playwright pour ce que tu construis (dans `tools/tests/`), regarde une capture iPad (1180×820) et une téléphone (390×844), corrige ce qui est laid ou cassé. La suite complète une seule fois, avant le dernier push de la session.
 
 ## Publier
 
+Après chaque tâche, en un seul commit : le code, la tâche passée à `[x]` dans `night/BACKLOG.md` avec « Fait : … · Vérifié : … », et une entrée datée dans `night/JOURNAL.md` (ce qui a été réellement exécuté, tests passés, ce qui reste).
+
 ```
-git add -A && git commit -m "<tâche> : <résumé>" && git push
-sleep 130 && gh run list -L 1     # doit afficher completed success
+git add -A && git commit -m "<tâche> : <résumé>" && git pull --rebase -q && git push -q
 ```
 
-Puis dans `night/BACKLOG.md` : passe la tâche à `[x]`, ajoute une ligne « Fait : … · Vérifié : … · Run : <id> ». Ajoute une entrée datée dans `night/JOURNAL.md` (ce qui a été réellement exécuté, les tests passés, ce qui reste). Commit + push.
+Ne pas attendre le déploiement après chaque tâche. Une seule fois, en fin de session : `gh run list -L 3` ; si le dernier run a échoué, `gh run view <id> --log-failed | tail -40`, répare, repousse.
 
 ## Fin de session
 
