@@ -1,9 +1,9 @@
 // Muscle illustration: a detailed anatomical body on a dark tile, zoomed on the muscles an exercise works,
 // coloured in red (main muscles) and lighter red (helpers), like the anatomy views of fitness apps.
 // Body art and muscle masks: js-rich-body-highlighter (MIT licence).
-import { useEffect, useRef } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { MuscleMap as RichMap } from 'js-rich-body-highlighter';
-import { TARGET } from './training-data.js';
+import { TARGET, EX, ZONES } from './training-data.js';
 
 const BODY = { front: `${import.meta.env.BASE_URL}body/male-front-dark.webp`, back: `${import.meta.env.BASE_URL}body/male-back-dark.webp` };
 const GROUPS = {
@@ -90,7 +90,67 @@ export const MUSCLE_GROUPS = [
   ['Quadriceps', 'front', ['quads']], ['Ischio-jambiers', 'back', ['hamstrings']], ['Fessiers', 'back', ['glutes']],
   ['Mollets', 'back', ['calves']], ['Avant-bras', 'front', ['forearms']], ['Bas du dos', 'back', ['lower_back']],
 ];
-export function exercisesFor(groups) {
-  const score = (id) => { const t = TARGET[id]; const p = groupsOf(t.p), s = groupsOf(t.s); return groups.some((g) => p.includes(g)) ? 2 : groups.some((g) => s.includes(g)) ? 1 : 0; };
+export function exercisesFor(groups, noStretch) {
+  const score = (id) => { if (noStretch && EX[id]?.stretch) return 0; const t = TARGET[id]; const p = groupsOf(t.p), s = groupsOf(t.s); return groups.some((g) => p.includes(g)) ? 2 : groups.some((g) => s.includes(g)) ? 1 : 0; };
   return Object.keys(TARGET).map((id) => [id, score(id)]).filter(([, k]) => k).sort((a, b) => b[1] - a[1]);
+}
+
+// Whole body you can turn round and tap: front and back faces of a card that flips in 3D.
+function Face({ view, sel, color, onPick }) {
+  const host = useRef(null);
+  const mapRef = useRef(null);
+  useEffect(() => {
+    try {
+      mapRef.current = new RichMap(host.current, {
+        view, gender: 'male', theme: 'dark', bodySrc: BODY, width: '100%', color, hoverHighlight: true, hoverIntensity: 30,
+        highlights: sel && ZONES[sel] ? [{ id: sel, intensity: 90 }] : [], onMuscleClick: (m) => onPick(m.id),
+      });
+    } catch (e) {}
+    return () => mapRef.current && mapRef.current.destroy();
+  }, [view]);
+  useEffect(() => { mapRef.current && mapRef.current.update({ color, highlights: sel && ZONES[sel] ? [{ id: sel, intensity: 90 }] : [] }); }, [sel, color]);
+  return <div ref={host} class={'bx-face ' + view} />;
+}
+
+// kept between visits so "back" returns to the same zone
+const keep = { mode: 'train', back: false, sel: null };
+export function BodyExplorer({ onOpen, onProg }) {
+  const [mode, setMode0] = useState(keep.mode);
+  const [back, setBack0] = useState(keep.back);
+  const [sel, setSel0] = useState(keep.sel);
+  const setMode = (v) => { keep.mode = v; setMode0(v); };
+  const setSel = (v) => { keep.sel = v; setSel0(v); };
+  const setBack = (f) => setBack0((b) => (keep.back = typeof f === 'function' ? f(b) : f));
+  const touch = useRef(null);
+  const color = mode === 'train' ? RED : '#E8913A';
+  const z = sel && ZONES[sel];
+  const list = !z ? [] : mode === 'train' ? exercisesFor(z.groups, true).map(([id, k]) => [id, k === 2 ? 'Muscle principal' : 'En renfort'])
+    : z.relief.map((id) => [id, EX[id].stretch ? 'Étirement · mobilité' : 'Renforcement']);
+  const prog = z && mode === 'pain' && z.prog;
+  return (
+    <div class="bx">
+      <div class="bx-mode" role="tablist">
+        <button class={mode === 'train' ? 'on' : ''} onClick={() => setMode('train')}>Je veux muscler</button>
+        <button class={mode === 'pain' ? 'on pain' : ''} onClick={() => setMode('pain')}>J’ai mal ou c’est raide</button>
+      </div>
+      <p class="bx-hint">{sel ? '' : 'Touche la zone sur le corps. Fais glisser ou appuie sur « Tourner » pour voir le dos.'}</p>
+      <div class="bx-wrap">
+        <div class="bx-stage" onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
+          onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - (touch.current ?? e.changedTouches[0].clientX); if (Math.abs(d) > 40) setBack((b) => !b); touch.current = null; }}>
+          <div class={'bx-card' + (back ? ' back' : '')}>
+            <Face view="front" sel={sel} color={color} onPick={setSel} />
+            <Face view="back" sel={sel} color={color} onPick={setSel} />
+          </div>
+        </div>
+        <button class="bx-turn" onClick={() => setBack((b) => !b)}>↻ Tourner · {back ? 'dos' : 'face'}</button>
+      </div>
+      {z && <div class="bx-out rise">
+        <h2 class="tr-h2">{z.name}</h2>
+        {mode === 'pain' && <p class="tr-blurb">D’abord relâcher en douceur, puis renforcer : c’est le renforcement qui empêche la douleur de revenir. Une tension agréable, jamais une douleur vive.</p>}
+        {prog && <button class="btn btn-primary bx-prog" onClick={() => onProg(prog)}>Lancer la routine complète →</button>}
+        <div class="tr-grid">{list.map(([id, tag]) => <button class="paper tr-ex" onClick={() => onOpen(id)}><MuscleMap id={id} compact /><strong>{EX[id].name}</strong><span>{tag} · {EX[id].place === 'both' ? 'salle ou maison' : EX[id].place}</span></button>)}</div>
+        {mode === 'pain' && <p class="tr-note">Douleur qui descend dans un bras ou une jambe, fourmillements, perte de force, fièvre, ou douleur après une chute : consulte un médecin avant de faire ces exercices.</p>}
+      </div>}
+    </div>
+  );
 }

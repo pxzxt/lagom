@@ -4,12 +4,12 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
 import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
 import { Icon } from './ui.jsx';
-import { Demo } from './demo.jsx';
-import { MuscleMap, Tile, MUSCLE_GROUPS, exercisesFor } from './musclemap.jsx';
+import { Demo, hasDemo } from './demo.jsx';
+import { MuscleMap, Tile, MUSCLE_GROUPS, exercisesFor, BodyExplorer } from './musclemap.jsx';
 import { lazy, Suspense } from 'preact/compat';
 const Demo3D = lazy(() => import('./demo3d.jsx').then((m) => ({ default: m.Demo3D })));
 const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
-const Move = ({ id }) => (webgl ? <Suspense fallback={<Demo id={id} />}><Demo3D key={id} id={id} /></Suspense> : <Demo key={id} id={id} />);
+const Move = ({ id }) => (!hasDemo(id) ? null : webgl ? <Suspense fallback={<Demo id={id} />}><Demo3D key={id} id={id} /></Suspense> : <Demo key={id} id={id} />);
 
 const KEY = 'lagom-training';
 const empty = () => ({ v: 1, log: [], next: {} });
@@ -270,7 +270,8 @@ function History({ s }) {
 
 export function TrainingApp({ onSwitch }) {
   const [s, setRaw] = useState(null);
-  const [tab, setTab] = useState('prog');
+  const [tab, setTab] = useState('body');
+  const [exq, setExq] = useState(null);
   const [prog, setProg] = useState(null);
   const [run, setRun] = useState(null);
   const [done, setDone] = useState(null);
@@ -286,6 +287,7 @@ export function TrainingApp({ onSwitch }) {
     setDone(entry);
   }} /></div>;
   if (prog) return <div class="tr-shell"><Program s={s} prog={prog} onBack={() => setProg(null)} onStart={(day) => setRun({ prog, day, n: Date.now() })} /></div>;
+  if (exq) return <div class="tr-shell"><main class="tr-page rise"><button class="link-btn" onClick={() => setExq(null)}>← Retour au corps</button><h1 class="tr-h1">{EX[exq].name}</h1><p class="tr-meta">{EX[exq].muscles} · {EX[exq].place === 'both' ? 'salle ou maison' : EX[exq].place}</p><Move id={exq} /><MuscleMap id={exq} /><HowTo ex={EX[exq]} open /></main></div>;
   const week = s.log.filter((e) => (Date.now() - new Date(e.date + 'T12:00:00')) / 864e5 < 7).length;
   return (
     <div class="tr-shell">
@@ -295,10 +297,11 @@ export function TrainingApp({ onSwitch }) {
           <button class="btn btn-ghost" style="padding:8px 14px;font-size:14px" onClick={onSwitch}>Changer de matière</button>
         </div>
         <h1 class="tr-h1">Musculation et mobilité</h1>
-        <p class="tr-blurb">Des programmes pour la salle et pour la maison, une routine pour ton épaule droite, un minuteur de repos et un carnet qui te dit quand augmenter la charge.</p>
+        <p class="tr-blurb">Des programmes pour la salle et pour la maison, une routine pour ton épaule droite, une pour la nuque et le haut du dos, un corps à toucher pour trouver les bons exercices, un minuteur de repos et un carnet qui te dit quand augmenter la charge.</p>
         <div class="tr-stats" style="margin-top:14px"><div class="know-stat"><strong class="num">{week}</strong><span>séances sur 7 jours</span></div><div class="know-stat"><strong class="num">{s.log.length}</strong><span>séances en tout</span></div></div>
-        <div class="tr-tabs" role="tablist">{[['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
+        <div class="tr-tabs" role="tablist">{[['body', 'Corps'], ['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
         {tab === 'prog' && <div class="tr-grid" style="margin-top:14px">{PROGRAMS.map((p) => <button class={'paper tr-prog' + (p.id === 'epaule' ? ' sh' : '')} onClick={() => setProg(p)}><strong>{p.title}</strong><span class="tr-meta">{p.place}</span><span>{p.blurb}</span></button>)}</div>}
+        {tab === 'body' && <BodyExplorer onOpen={setExq} onProg={(id) => setProg(PROGRAMS.find((p) => p.id === id))} />}
         {tab === 'lib' && <Library />}
         {tab === 'hist' && <History s={s} />}
         {tab === 'why' && <div style="margin-top:14px">{PRINCIPLES.map(([t, d]) => <section class="paper tr-why"><h2>{t}</h2><p>{d}</p></section>)}<p class="tr-note">Ces conseils sont généraux. En cas de douleur, ou pour adapter ton programme à ton épaule, ton kiné reste la meilleure référence.</p><p class="tr-meta" style="font-size:12px">Illustrations des muscles : js-rich-body-highlighter, licence MIT.</p></div>}

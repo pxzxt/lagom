@@ -426,3 +426,23 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .mg-card { border: 0; padding: 0; background: #111311; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; color: #F3F3EF; font-weight: 600; font-size: 15px; }
 .mg-card .mm-tile { border-radius: 0; }
 .mg-card > span { padding: 4px 0 12px; text-align: center; }
+
+/* body explorer: tap the body, turn it round */
+.bx { margin-top: 16px; }
+.bx-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #111311; padding: 5px; border-radius: 14px; max-width: 520px; }
+.bx-mode button { border: 0; background: transparent; color: #C9CCC4; font: inherit; font-size: 15px; font-weight: 600; padding: 11px 8px; border-radius: 10px; }
+.bx-mode button.on { background: #E2482A; color: #fff; }
+.bx-mode button.on.pain { background: #E8913A; color: #1a1208; }
+.bx-hint { color: var(--muted); font-size: 14px; min-height: 20px; margin: 10px 0 6px; }
+.bx-wrap { background: #111311; border-radius: 20px; padding: 14px 14px 10px; max-width: 520px; display: flex; flex-direction: column; align-items: center; }
+.bx-stage { perspective: 1400px; width: 100%; max-width: 340px; touch-action: pan-y; }
+.bx-card { position: relative; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.3,.7,.2,1); }
+.bx-card.back { transform: rotateY(180deg); }
+.bx-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; line-height: 0; }
+.bx-face.back { position: absolute; inset: 0; transform: rotateY(180deg); }
+.bx-face svg { display: block; width: 100% !important; height: auto !important; }
+.bx-turn { margin-top: 8px; border: 1px solid #3a3d37; background: transparent; color: #F3F3EF; font: inherit; font-size: 14px; padding: 9px 18px; border-radius: 999px; }
+.bx-out { margin-top: 18px; }
+.bx-prog { margin: 4px 0 14px; }
+@media (min-width: 900px) { .bx { display: grid; grid-template-columns: 420px 1fr; gap: 24px; align-items: start; } .bx-mode, .bx-hint { grid-column: 1 / -1; } .bx-out { margin-top: 0; } }
+.bx-card:not(.back) .bx-face.back, .bx-card.back .bx-face.front { pointer-events: none; }
