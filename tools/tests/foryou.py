@@ -1,8 +1,9 @@
+import re
 from playwright.sync_api import sync_playwright
 errors=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    ctx=b.new_context(viewport={'width':390,'height':844}, service_workers='block'); pg=ctx.new_page()
+    ctx=b.new_context(viewport={'width':390,'height':844}, service_workers='block'); pg=ctx.new_page(); pg.add_init_script("try{localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.route(re.compile(r'posthog'), lambda r: r.abort())
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.wait_for_timeout(300)
     pg.evaluate("""() => { localStorage.clear(); localStorage.setItem('lagom-profile', JSON.stringify({name:'Tyvan',done:true,goals:['social','forme','langues'],langs:['it','ru'],likes:[],material:[],zones:[]}));

@@ -24,11 +24,73 @@ export const loadCheckin = () => { const c = read('lagom-checkin', null); return
 export const saveCheckin = (c) => write('lagom-checkin', { ...c, t: Date.now() });
 
 // mesure : chaque action importante est comptée sur l'appareil (plan de mesure du master prompt)
+// Journal d'événements v1 (tâche 1). Chaque événement :
+//   { v: 1, device, t, type, kind, ctx: { part, place, energy, free_min }, act: { id, dom, rank, reason },
+//     out: { choice, done, min, score, … }, feeling }
+// `kind` est le type v1 : urge | shown | choice | result | transfer | feeling | session_end.
+// `type` garde le nom historique (show, start, do, skip…) et les champs à plat (id, dom, min, place, energy) restent :
+// tout ce qui lisait `lagom-events` continue de marcher, et les anciens événements restent lisibles tels quels.
+// Jamais de zone du corps ici ; rien ne quitte l'appareil.
+// Les réponses exercice par exercice (temps de réponse, type d'erreur, confiance) vont dans `lagom-events-fine`,
+// pour ne pas pousser hors du journal l'historique dont le moteur a besoin.
 export const loadEvents = () => read('lagom-events', []);
+export const loadFineEvents = () => read('lagom-events-fine', []);
+const BODY_KEYS = ['zone', 'zones', 'area', 'areas', 'muscle', 'muscles', 'body'];
+const NESTED = ['ctx', 'act', 'out', 'feeling', 'kind'];
+const KIND = { show: 'shown', do: 'result', stop: 'result', 'challenge-done': 'result', 'task-done': 'result', answer: 'result', feeling: 'feeling', 'session-end': 'session_end', transfer: 'transfer', urge: 'urge' };
+const OUT = {
+  start: (a) => ({ choice: 'do' }), open: () => ({ choice: 'open' }), skip: () => ({ choice: 'skip' }), plan: () => ({ choice: 'plan' }),
+  'challenge-no': () => ({ choice: 'no' }), 'challenge-swap': () => ({ choice: 'swap' }),
+  do: (a) => ({ done: true, min: a.min ?? null }), stop: () => ({ done: false }), 'challenge-done': () => ({ done: true }), 'task-done': () => ({ done: true }),
+};
+const randHex = () => { try { return [...crypto.getRandomValues(new Uint8Array(8))].map((b) => b.toString(16).padStart(2, '0')).join(''); } catch (e) { return (Math.random().toString(16).slice(2) + Math.random().toString(16).slice(2)).slice(0, 16); } };
+// identifiant aléatoire de l'appareil : ne dit rien de la personne, sert seulement à distinguer deux appareils dans un export
+// stocké brut (sans JSON), le même que lit src/telemetry.js
+export function deviceId() {
+  try { let d = localStorage.getItem('lagom-device'); if (d && d[0] === '"') { d = JSON.parse(d); localStorage.setItem('lagom-device', d); } if (!d) { d = randHex(); localStorage.setItem('lagom-device', d); } return d; } catch (e) { return 'local'; }
+}
+export function makeEvent(type, a = {}) {
+  const flat = {};
+  for (const [k, v] of Object.entries(a)) if (!BODY_KEYS.includes(k) && !NESTED.includes(k)) flat[k] = v;
+  const ck = loadCheckin() || {};
+  const ctx = { part: partOf(new Date().getHours()), place: a.place ?? ck.place ?? null, energy: a.energy ?? ck.energy ?? null, free_min: a.free_min ?? a.avail ?? null, ...(a.ctx || {}) };
+  const ev = { ...flat, v: 1, device: deviceId(), t: Date.now(), type, kind: a.kind || KIND[type] || 'choice', ctx };
+  if (a.id != null || a.dom != null || a.act) ev.act = { id: a.id ?? null, dom: a.dom ?? null, rank: a.rank ?? null, reason: a.reason ?? null, ...(a.act || {}) };
+  const out = { ...(OUT[type] ? OUT[type](a) : {}), ...(a.out || {}) };
+  if (Object.keys(out).length) ev.out = out;
+  if (a.feeling != null) ev.feeling = a.feeling;
+  for (const k of ['act', 'out', 'ctx']) if (ev[k]) for (const b of BODY_KEYS) delete ev[k][b];
+  return ev;
+}
 export function track(type, a = {}) {
   const ev = loadEvents();
-  ev.push({ t: Date.now(), type, ...a });
+  ev.push(makeEvent(type, a));
   write('lagom-events', ev.slice(-3000));
+}
+// une réponse à un exercice : temps de réponse (ms), juste ou non, type d'erreur, confiance déclarée
+export function trackAnswer(a = {}) {
+  const ev = loadFineEvents();
+  ev.push(makeEvent('answer', a));
+  write('lagom-events-fine', ev.slice(-4000));
+}
+export const allEvents = () => [...loadEvents(), ...loadFineEvents()].sort((x, y) => x.t - y.t);
+// efface le journal (et seulement lui) : langues, savoirs, profil et agenda ne bougent pas
+export function clearEvents() { try { localStorage.removeItem('lagom-events'); localStorage.removeItem('lagom-events-fine'); } catch (e) {} }
+export function exportEvents() {
+  const data = { app: 'lagom', format: 'events-v1', exported: new Date().toISOString(), device: deviceId(), events: allEvents() };
+  try {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }));
+    const a = document.createElement('a'); a.href = url; a.download = `lagom-donnees-${today()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+  } catch (e) {}
+  return data;
+}
+// une fois sur N : compteur gardé sur l'appareil, pour ne pas lasser (la 1re fois compte)
+export function onceEvery(key, n) { const c = (read('lagom-every-' + key, 0) || 0) + 1; write('lagom-every-' + key, c); return c % n === 1 || n === 1; }
+// ressenti : une fois par jour, après une activité finie
+export function feelingDue() {
+  const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+  const ev = loadEvents().filter((e) => e.t >= +t0);
+  return ev.some((e) => e.type === 'do' || e.type === 'challenge-done') && !ev.some((e) => e.type === 'feeling' || e.type === 'feeling-later');
 }
 
 // a name already given in a language (older installs)

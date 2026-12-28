@@ -6,6 +6,8 @@ import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fs
 import { Icon } from './ui.jsx';
 import INDEX from './know-index.json';
 import { localizeModule } from './country.js';
+import { trackAnswer, track, onceEvery } from './life.js';
+import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 
 export const MODULES = INDEX;
 const files = import.meta.glob('./know-*.json');
@@ -131,6 +133,7 @@ const yearText = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
 
 function Learn({ c, mod, onNext }) {
   const deck = mod.decks.find((d) => d.id === c.deck);
+  const [more] = useState(() => onceEvery('more-card', 4));
   return (
     <div class="stage know-stage">
       <p class="know-kicker">Nouveau · {deck ? deck.title : ''}</p>
@@ -149,6 +152,7 @@ function Learn({ c, mod, onNext }) {
         <ol class="know-steps">{c.steps.map((x) => <li>{x}</li>)}</ol>
         {c.note && <p class="know-sub">{c.note}</p>}
       </>}
+      {more && <MoreQ id={'know:' + mod.id + ':' + c.id} dom="savoir" />}
       <p style="margin:18px 0 0;font-size:14px;color:var(--muted)">Prends quelques secondes pour te le représenter. On te le redemandera dans un instant.</p>
       <Next onNext={onNext} label="J'ai retenu" />
     </div>
@@ -162,7 +166,7 @@ function MC({ c, onAnswer, onNext }) {
     <div class="stage know-stage">
       {(c.img || p !== null) && <Pic c={c} />}
       <h1 class="know-q">{c.q}</h1>
-      <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong'); }} />
+      <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong', { picked: o }); }} />
       {p !== null && <Note ok={p === c.a}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
@@ -204,7 +208,7 @@ function Year({ c, mod, onAnswer, onNext }) {
     <div class="stage know-stage">
       <p class="know-kicker">En quelle année ?</p>
       <h1 class="know-q">{c.event}</h1>
-      <Choices options={options} right={c.year} picked={p} render={yearText} onPick={(o) => { setP(o); onAnswer(o === c.year ? 'right' : 'wrong'); }} />
+      <Choices options={options} right={c.year} picked={p} render={yearText} onPick={(o) => { setP(o); onAnswer(o === c.year ? 'right' : 'wrong', { picked: o }); }} />
       {p !== null && <Note ok={p === c.year}><strong>{yearText(c.year)}.</strong> {c.note}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
@@ -225,7 +229,7 @@ function Order({ c, mod, s, onAnswer, onNext }) {
     <div class="stage know-stage">
       <p class="know-kicker">Sur la frise</p>
       <h1 class="know-q">Lequel est arrivé en premier ?</h1>
-      <Choices options={pair} right={first} picked={p} render={(x) => <span>{x.event}{p !== null && <span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{yearText(x.year)}</span>}</span>} onPick={(o) => { setP(o); onAnswer(o === first ? 'right' : 'wrong'); }} />
+      <Choices options={pair} right={first} picked={p} render={(x) => <span>{x.event}{p !== null && <span style="display:block;font-size:14px;color:var(--muted);margin-top:2px">{yearText(x.year)}</span>}</span>} onPick={(o) => { setP(o); onAnswer(o === first ? 'right' : 'wrong', { picked: o.event }); }} />
       {p !== null && <Note ok={p === first}><strong>{p === first ? 'Bien placé.' : 'Pas tout à fait.'}</strong> {yearText(first.year)}, puis {yearText((first === c ? other : c).year)}.</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
@@ -241,7 +245,7 @@ function Seq({ c, onAnswer, onNext }) {
   const tap = (k) => {
     if (over || done.includes(k)) return;
     if (k === done.length) { const d = [...done, k]; setDone(d); if (d.length === c.steps.length) onAnswer('right'); }
-    else { setMiss(k); onAnswer('wrong'); }
+    else { setMiss(k); onAnswer('wrong', { step: k + 1, at: done.length + 1 }); }
   };
   return (
     <div class="stage know-stage">
@@ -274,7 +278,7 @@ function NameIt({ c, mod, s, onAnswer, onNext }) {
       {c.img && <Pic c={c} />}
       <h1 class="know-q" style="font-size:24px">{c.def}</h1>
       {c.ex && <p class="know-sub">Exemple : {c.ex}</p>}
-      <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong'); }} />
+      <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong', { picked: o }); }} />
       {p !== null && <Note ok={p === c.name}><strong>{c.name}.</strong> {c.tip && <>{mod.tipLabel || "Pour s'en protéger"} : {c.tip}</>}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
@@ -289,7 +293,7 @@ function Case({ c, mod, s, onAnswer, onNext }) {
     <div class="stage know-stage">
       <p class="know-kicker">Quel est le piège ?</p>
       <h1 class="know-q" style="font-size:24px;line-height:1.45">{c.text}</h1>
-      <Choices options={options} right={c.answer} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.answer ? 'right' : 'wrong'); }} />
+      <Choices options={options} right={c.answer} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.answer ? 'right' : 'wrong', { picked: o }); }} />
       {p !== null && <Note ok={p === c.answer}><strong>{c.answer}.</strong> {c.note} {concept && <span style="display:block;margin-top:6px;color:var(--muted)">{concept.def}</span>}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
@@ -308,13 +312,24 @@ function Session({ mod, s, setS, session, onEnd }) {
   const next = () => {
     const now = Date.now(); const d = Math.min(90000, now - last.current); last.current = now;
     setS((x) => addDay(x, (dd) => ({ ms: (dd.ms || 0) + d })));
-    if (i + 1 < queue.length) setI(i + 1); else onEnd(stats);
+    if (i + 1 < queue.length) setI(i + 1); else { track('session-end', { id: 'know:' + mod.id, dom: 'savoir', out: { done: true, pos: queue.length, of: queue.length, right: stats.right, total: stats.total } }); onEnd(stats); }
   };
   const introduce = () => {
     setS((x) => (x.introduced.includes(item.id) ? x : addDay({ ...x, introduced: [...x.introduced, item.id] }, (d) => ({ fresh: (d.fresh || 0) + 1 }))));
     next();
   };
-  const answer = (r) => {
+  // infos en or : temps de réponse, type d'erreur, confiance déclarée (une question sur cinq)
+  const shownAt = useRef(Date.now());
+  const [conf, setConf] = useState(null);
+  const [askC, setAskC] = useState(false);
+  useEffect(() => { shownAt.current = Date.now(); setConf(null); setAskC(!!item && item.kind !== 'learn' && askConfidence()); }, [i]);
+  const answered = useRef(-1);
+  const answer = (r, det = {}) => {
+    if (answered.current !== i) {
+      answered.current = i;
+      const err = r === 'wrong' ? (item.kind === 'seq' ? { err: 'etape', step: det.step, at: det.at } : det.picked != null ? { err: c.type === 'concept' || item.kind === 'case' ? 'biais' : 'choix', picked: String(det.picked), expected: String(item.kind === 'case' ? c.answer : c.type === 'concept' ? c.name : c.type === 'date' ? c.year : c.a ?? '') } : {}) : {};
+      trackAnswer({ id: 'know:' + mod.id + ':' + item.id, dom: 'savoir', out: { ex: item.kind, ok: r !== 'wrong', r, ms: Date.now() - shownAt.current, conf: conf || undefined, retry: !!item.retry, ...err } });
+    }
     setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 }));
     const id = item.id;
     if (item.first) setS((x) => (x.introduced.includes(id) ? x : addDay({ ...x, introduced: [...x.introduced, id] }, (d) => ({ fresh: (d.fresh || 0) + 1 }))));
@@ -336,7 +351,8 @@ function Session({ mod, s, setS, session, onEnd }) {
   const p = { c, mod, s, onAnswer: answer, onNext: next };
   return (
     <div class="session">
-      <Bar done={i} total={queue.length} onExit={() => onEnd(stats, true)} onSkip={skip} />
+      <Bar done={i} total={queue.length} onExit={() => { track('session-end', { id: 'know:' + mod.id, dom: 'savoir', out: { done: false, pos: i + 1, of: queue.length, right: stats.right, total: stats.total } }); onEnd(stats, true); }} onSkip={skip} />
+      {askC && <Confidence value={conf} onPick={setConf} />}
       {item.kind === 'learn' ? <Learn key={i} {...p} onNext={introduce} />
         : item.kind === 'mc' ? <MC key={i} {...p} /> : item.kind === 'recall' ? <Recall key={i} {...p} />
         : item.kind === 'year' ? <Year key={i} {...p} /> : item.kind === 'order' ? <Order key={i} {...p} />

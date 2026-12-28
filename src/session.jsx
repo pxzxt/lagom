@@ -4,6 +4,8 @@ import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
 import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
 import { langFact } from './langfacts.js';
+import { trackAnswer, track } from './life.js';
+import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
 import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb, kindFr, tagFr } from './ui.jsx';
@@ -70,7 +72,7 @@ function GrammarNote({ note, onDone }) {
         ))}
       </div>
       {note.tip && <p style="margin:18px 0 0;font-size:16px;color:var(--muted);line-height:1.5">{note.tip}</p>}
-      <button class="btn btn-primary" style="margin-top:auto;align-self:flex-end;min-width:280px" onClick={() => { keepKeyboard(); onDone(); }}>Got it {Icon.arrow}</button>
+      <button class="btn btn-primary" style="margin-top:auto;align-self:flex-end;min-width:280px" onClick={() => { keepKeyboard(); onDone(); }}>J’ai compris {Icon.arrow}</button>
     </div>
   );
 }
@@ -934,7 +936,7 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
         <div><dt style="font-size:14px;color:var(--muted)">Mots connus</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{state.introduced.length}</dd></div>
         <div><dt style="font-size:14px;color:var(--muted)">Temps</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{mins} min</dd></div>
       </dl>
-      {langFact(L.code, 'fin' + state.introduced.length) && <aside class="tr-fact" style="margin-top:22px"><strong>Le savais-tu ?</strong> {langFact(L.code, 'fin' + state.introduced.length)}</aside>}
+      {langFact(L.code, 'fin' + state.introduced.length) && <aside class="tr-fact" style="margin-top:22px"><strong>Le savais-tu ?</strong> {langFact(L.code, 'fin' + state.introduced.length)}<MoreQ id={'fact:' + L.code + ':fin' + state.introduced.length} dom="langue" /></aside>}
       <div style="margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px">
         <button class="btn btn-ghost" style="min-width:200px" disabled={!armed} onClick={onClose}>Arrêter pour l’instant</button>
         {!practice && hasNext ? <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onNext}>Série suivante · {moreNew ? `${moreNew} nouveaux mots` : `${Math.min(due, ROUND_REVIEWS)} révisions`} {Icon.arrow}</button>
@@ -999,9 +1001,23 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
     next();
   };
 
+  // infos en or : temps de réponse, mot confondu, confiance déclarée (une question sur cinq), abandon
+  const ASKS = ['meaning', 'write', 'picture', 'hear', 'ending', 'translate', 'order'];
+  const shownAt = useRef(Date.now());
+  const [conf, setConf] = useState(null);
+  const [askC, setAskC] = useState(false);
+  useEffect(() => { shownAt.current = Date.now(); setConf(null); setAskC(phase === 'items' && !!item && ASKS.includes(item.type) && !item.check && askConfidence()); }, [i, phase]);
+  const answered = useRef(-1);
+  const exit = () => { if (phase !== 'end') track('session-end', { id: 'lang:' + L.code, dom: 'langue', out: { done: false, pos: i + 1, of: total, right: stats.right, total: stats.total, mode: session.mode } }); onExit(); };
+  useEffect(() => { if (phase === 'end') track('session-end', { id: 'lang:' + L.code, dom: 'langue', out: { done: true, pos: queue.length, of: queue.length, right: stats.right, total: stats.total, mode: session.mode } }); }, [phase]);
   const missedHere = useRef(new Set());
   const answer = (r, hint, picked) => {
     const key = item.w;
+    if (answered.current !== i) {
+      answered.current = i;
+      const conf0 = picked != null && picked !== key && r === 'wrong' ? { err: 'confusion', with: words[picked]?.lemma || String(picked) } : {};
+      trackAnswer({ id: 'lang:' + L.code + ':' + (words[key]?.lemma || key), dom: 'langue', out: { ex: item.type, ok: r !== 'wrong', r, ms: Date.now() - shownAt.current, conf: conf || undefined, hint: !!hint || undefined, retry: !!item.retry || undefined, ...conf0 } });
+    }
     if (item.type === 'tone') { setStats((st) => ({ right: st.right + (r === 'wrong' ? 0 : 1), total: st.total + 1 })); return; }
     if (r === 'wrong' && !item.check) { const first = !missedHere.current.has(key); missedHere.current.add(key); setState((s) => noteMiss(s, key, picked, first)); }
     // a tough word recalled cleanly all through its session counts as fixed
@@ -1039,7 +1055,8 @@ export function Session({ state, setState, session, pickStory, onExit, onNextRou
         <RoundEnd state={state} session={session} before={before} stats={stats} onNext={onNextRound} onClose={onExit} onPractice={onPractice} />
       ) : (
         <>
-          <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={onExit} label={label} onSkip={phase === 'items' && item && item.type !== 'grammar' ? skipItem : null} />
+          <Bar done={phase === 'story' ? queue.length : i} total={total} onExit={exit} label={label} onSkip={phase === 'items' && item && item.type !== 'grammar' ? skipItem : null} />
+          {askC && <Confidence value={conf} onPick={setConf} />}
           {phase === 'story' ? (
             <Story story={story} known={known} onDone={() => { setState((s) => ({ ...s, storiesRead: [...new Set([...s.storiesRead, story.id])] })); setPhase('end'); }} />
           ) : item.type === 'grammar' ? <GrammarNote key={i} note={item.note} onDone={() => { setState((s) => ({ ...s, notesSeen: [...new Set([...(s.notesSeen || []), item.note.id])] })); next(); }} />

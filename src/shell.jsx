@@ -12,6 +12,8 @@ import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
 import { KnowledgeApp, MODULES } from './knowledge.jsx';
 import { TrainingApp } from './training.jsx';
+import { Feeling, SkipWhy, askSkipWhy, MyData } from './journal.jsx';
+import { feelingDue } from './life.js';
 
 const sv = (p) => <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{p}</svg>;
 const IC = {
@@ -272,10 +274,13 @@ function Now({ profile, setProfile, go, setTab }) {
   const [active, setActive] = useActive();
   const list = useMemo(() => suggest({ profile, place, energy, avail, exclude: skipped, mood }), [place, energy, avail, mood, skipped.join()]);
   const shown = useRef(new Set());
-  useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom }); } }, [list]);
-  const ctx = { place, energy };
-  const doIt = (a) => { saveCheckin(ctx); track('start', { id: a.id, dom: a.dom, min: a.min, ...ctx, base: lastStartBase(a) }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now() }); else go(a.action); };
-  const skip = (a) => { track('skip', { id: a.id, dom: a.dom, ...ctx }); setSkipped((s) => [...s, a.id]); };
+  const ctx = { place, energy, free_min: avail };
+  const rankOf = (a) => ({ rank: list.findIndex((x) => x.id === a.id) + 1, reason: a.why || null });
+  useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom, ...ctx, ...rankOf(a) }); } }, [list]);
+  const [why, setWhy] = useState(null);
+  const [feel, setFeel] = useState(() => feelingDue());
+  const doIt = (a) => { saveCheckin({ place, energy }); track('start', { id: a.id, dom: a.dom, min: a.min, ...ctx, ...rankOf(a), base: lastStartBase(a) }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now() }); else go(a.action); };
+  const skip = (a) => { track('skip', { id: a.id, dom: a.dom, ...ctx, ...rankOf(a) }); setSkipped((s) => [...s, a.id]); setWhy(askSkipWhy() ? a : null); };
   const next = tasksOn(tasks, today()).filter((t) => !t.time || toMin(t.time) + (t.dur || 30) > nowMin()).slice(0, 4);
   const st = dayStats(), sk = streak();
   const evening = new Date().getHours() >= 19 || nowMin() >= toMin(profile.sleep) - 180;
@@ -292,7 +297,9 @@ function Now({ profile, setProfile, go, setTab }) {
         <div><span class="sh-label">Temps devant toi</span><Chips label="Temps disponible" options={AVAIL} value={avail} onChange={setAvail} /></div>
         <button class="btn btn-dark btn-small" style="justify-self:start;margin-top:12px" onClick={() => { saveCheckin({ place, energy }); setEditCk(false); }}>OK</button>
       </div>}
-      {active && <Active a={active} onEnd={(ok) => { if (ok) track('do', { id: active.id, dom: active.dom, min: active.min, ...ctx }); else track('stop', { id: active.id, dom: active.dom }); setActive(null); }} />}
+      {active && <Active a={active} onEnd={(ok) => { if (ok) track('do', { id: active.id, dom: active.dom, min: active.min, ...ctx }); else track('stop', { id: active.id, dom: active.dom, out: { min: Math.round((Date.now() - active.t) / 60e3) } }); setActive(null); if (ok && feelingDue()) setFeel(true); }} />}
+      {feel && !active && <Feeling onDone={() => setFeel(false)} />}
+      {why && <SkipWhy a={why} onDone={() => setWhy(null)} />}
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
@@ -552,10 +559,11 @@ function Me({ profile, setProfile }) {
       <button class="paper sh-row" onClick={() => setEditing(true)}>
         <span><strong>Mon profil</strong><em>{[profile.name, `${profile.wake}–${profile.sleep}`, `${profile.goals.length} objectif${profile.goals.length > 1 ? 's' : ''}`, profile.material.length ? profile.material.map((m) => MATERIAL.find((x) => x[0] === m)?.[1]).join(', ') : 'sans matériel'].join(' · ')}</em></span>{IC.right}
       </button>
+      <MyData />
       <section class="paper sh-box">
         <h2 class="sh-h2">Calendrier et données</h2>
         <button class="btn btn-ghost btn-small" disabled={!loadTasks().length} onClick={() => exportIcs(loadTasks(), 'lagom-agenda')}>{IC.cal} Envoyer mes tâches au calendrier de l’iPad</button>
-        <p class="sh-note" style="margin-top:12px">Tout reste sur cet appareil : ton agenda, ton profil, tes progrès et ces statistiques. Rien n’est envoyé ailleurs.</p>
+        <p class="sh-note" style="margin-top:12px">Ton agenda, ton profil et tes progrès restent sur cet appareil.{(statsConsent() || 'base') === 'no' ? ' Rien n’est envoyé ailleurs.' : ' Seules les statistiques anonymes choisies dans « Statistiques anonymes » partent.'}</p>
       </section>
     </main>
   );

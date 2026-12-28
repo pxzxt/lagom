@@ -83,7 +83,7 @@ export function Alphabet({ part, onDone, onExit }) {
             <SpeakBtn text={plainWord(item.l[4])} size={46} label={`Hear ${plainWord(item.l[4])}`} />
           </div>
           <p style="margin:4px 0 0;font-size:16px;color:var(--muted)">{latin(plainWord(item.l[4]))} · {item.l[5]}</p>
-          <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={next} autoFocus>Got it {Icon.arrow}</button>
+          <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={next} autoFocus>J’ai compris {Icon.arrow}</button>
         </div>
       )}
 

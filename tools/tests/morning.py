@@ -4,8 +4,8 @@ errors=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-gl=swiftshader','--enable-unsafe-swiftshader'])
     for hh in ['08:00','14:30','21:30']:
-        pg=b.new_context(viewport={'width':390,'height':844}, service_workers='block').new_page(); pg.on('pageerror', lambda e: errors.append(str(e)))
-        pg.clock.install(time=f'2026-12-29T{hh}:00'); pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/')
+        pg=b.new_context(viewport={'width':390,'height':844}, service_workers='block').new_page(); pg.add_init_script("try{localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.route(re.compile(r'posthog'), lambda r: r.abort()); pg.on('pageerror', lambda e: errors.append(str(e)))
+        pg.clock.install(time=f'2026-12-29T{hh}:00'); pg.goto('http://localhost:4173/')
         pg.evaluate("""() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'Tyvan',done:true,goals:['forme'],langs:[],likes:[],material:['elastique'],zones:['epaule','nuque'],age:'25-34',life:'independant',vibe:'audace'})); localStorage.setItem('lagom-checkin', JSON.stringify({place: 'bureau', energy:2, t: Date.now()})); }""")
         pg.reload(); pg.wait_for_timeout(800)
         print(hh, [pg.locator('.sh-card-title').nth(i).inner_text() for i in range(pg.locator('.sh-card').count())])

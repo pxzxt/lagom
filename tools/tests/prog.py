@@ -3,8 +3,8 @@ from playwright.sync_api import sync_playwright
 errors=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    pg=b.new_context(viewport={'width':390,'height':844}, service_workers='block').new_page(); pg.on('pageerror', lambda e: errors.append(str(e)))
-    pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.evaluate("() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true,wake:'07:00',sleep:'23:59',goals:['culture'],material:[],zones:[],likes:[],langs:[]})); localStorage.setItem('lagom-checkin', JSON.stringify({place:'maison',energy:1,t:Date.now()})); }"); pg.reload(); pg.wait_for_timeout(800)
+    pg=b.new_context(viewport={'width':390,'height':844}, service_workers='block').new_page(); pg.add_init_script("try{localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.route(re.compile(r'posthog'), lambda r: r.abort()); pg.on('pageerror', lambda e: errors.append(str(e)))
+    pg.goto('http://localhost:4173/'); pg.evaluate("() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true,wake:'07:00',sleep:'23:59',goals:['culture'],material:[],zones:[],likes:[],langs:[]})); localStorage.setItem('lagom-checkin', JSON.stringify({place:'maison',energy:1,t:Date.now()})); }"); pg.reload(); pg.wait_for_timeout(800)
     c=pg.locator('.sh-card', has_text=re.compile('Découvrir|nouvelles cartes')).first
     title=c.locator('.sh-card-title').inner_text(); print('start', title)
     c.get_by_role('button', name='Faire').click(); pg.wait_for_timeout(800)

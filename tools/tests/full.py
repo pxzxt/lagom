@@ -22,7 +22,7 @@ def run_items(pg, maxsteps=120, shots=None, answer_right=True):
         except Exception: pass
         if pg.locator('text=/works ·/').count():
             if shots and 'grammar' not in counts: pg.wait_for_timeout(300); pg.screenshot(path=shots+'grammar.png')
-            t='grammar'; pg.get_by_role('button', name=re.compile('Got it')).click()
+            t='grammar'; pg.get_by_role('button', name=re.compile('Got it|J’ai compris')).click()
         elif pg.get_by_text('Which picture matches').count():
             t='picture'
             if shots and 'picture' not in counts: pg.screenshot(path=shots+'picture.png')

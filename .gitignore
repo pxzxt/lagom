@@ -3,3 +3,4 @@ dist
 public/audio
 audio-texts*.json
 voices
+__pycache__/
