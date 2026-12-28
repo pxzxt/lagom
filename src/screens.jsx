@@ -16,13 +16,12 @@ export function Rail({ route, go }) {
   );
   return (
     <nav class="rail" aria-label="Main">
-      <div class="wordmark">lagom</div>
-      <button class="lang-chip" aria-label={`Learning ${L.name}. Change language`} onClick={() => go('lang')}><Flag code={L.code} />{L.native}</button>
+      <button class="nav-item rail-back" onClick={() => { try { localStorage.setItem('lagom-view', 'shell'); sessionStorage.setItem('lagom-tab', 'learn'); } catch (e) {} location.reload(); }}>{Icon.back}Lagom</button>
+      <span class="lang-chip" aria-label={`Learning ${L.name}`}><Flag code={L.code} />{L.native}</span>
       {item('today', 'Today', Icon.home)}
       {item('path', 'Path', Icon.path)}
       {item('stories', 'Stories', Icon.book)}
       {item('words', 'Words', Icon.words)}
-      {item('lang', 'Explore', Icon.explore)}
       {item('settings', 'Settings', Icon.gear)}
       <div class="rail-foot">Works offline<br />on this iPad</div>
     </nav>

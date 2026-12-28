@@ -272,7 +272,7 @@ export function TrainingApp({ onSwitch }) {
   const [s, setRaw] = useState(null);
   const [tab, setTab] = useState('body');
   const [exq, setExq] = useState(null);
-  const [prog, setProg] = useState(null);
+  const [prog, setProg] = useState(() => { try { const id = sessionStorage.getItem('lagom-open-prog'); sessionStorage.removeItem('lagom-open-prog'); return PROGRAMS.find((p) => p.id === id) || null; } catch (e) { return null; } });
   const [run, setRun] = useState(null);
   const [done, setDone] = useState(null);
   useEffect(() => { load().then(setRaw); }, []);
@@ -293,13 +293,13 @@ export function TrainingApp({ onSwitch }) {
     <div class="tr-shell">
       <main class="tr-page rise">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-          <p class="know-kicker" style="margin:0">Lagom · entraînement</p>
-          <button class="btn btn-ghost" style="padding:8px 14px;font-size:14px" onClick={onSwitch}>Changer de matière</button>
+          <p class="know-kicker" style="margin:0">Corps</p>
+          {onSwitch && <button class="btn btn-ghost" style="padding:8px 14px;font-size:14px" onClick={onSwitch}>Changer de matière</button>}
         </div>
         <h1 class="tr-h1">Musculation et mobilité</h1>
         <p class="tr-blurb">Des programmes pour la salle et pour la maison, une routine pour ton épaule droite, une pour la nuque et le haut du dos, un corps à toucher pour trouver les bons exercices, un minuteur de repos et un carnet qui te dit quand augmenter la charge.</p>
         <div class="tr-stats" style="margin-top:14px"><div class="know-stat"><strong class="num">{week}</strong><span>séances sur 7 jours</span></div><div class="know-stat"><strong class="num">{s.log.length}</strong><span>séances en tout</span></div></div>
-        <div class="tr-tabs" role="tablist">{[['body', 'Corps'], ['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
+        <div class="tr-tabs" role="tablist">{[['body', 'Carte du corps'], ['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
         {tab === 'prog' && <div class="tr-grid" style="margin-top:14px">{PROGRAMS.map((p) => <button class={'paper tr-prog' + (p.id === 'epaule' ? ' sh' : '')} onClick={() => setProg(p)}><strong>{p.title}</strong><span class="tr-meta">{p.place}</span><span>{p.blurb}</span></button>)}</div>}
         {tab === 'body' && <BodyExplorer onOpen={setExq} onProg={(id) => setProg(PROGRAMS.find((p) => p.id === id))} />}
         {tab === 'lib' && <Library />}

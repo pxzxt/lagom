@@ -19,6 +19,8 @@ import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
 import { KnowledgeApp } from './knowledge.jsx';
 import { TrainingApp } from './training.jsx';
+import { Shell } from './shell.jsx';
+import { loadProfile } from './life.js';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker, Settings } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
@@ -42,7 +44,11 @@ function App() {
   const [abc, setAbc] = useState(null); // Russian alphabet part being learnt
   const open = (s) => { setSession(s); setRound((r) => r + 1); };
 
-  useEffect(() => { load().then((s) => { ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); if (L.code === 'zh') prefetchStrokes(s.introduced); }); }, []);
+  useEffect(() => { load().then((s0) => { const pn = loadProfile().name; const s = !s0.settings.name && pn ? { ...s0, settings: { ...s0.settings, name: pn } } : s0; if (s !== s0) save(s); ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); if (L.code === 'zh') prefetchStrokes(s.introduced);
+    let auto = null; try { auto = sessionStorage.getItem('lagom-autostart'); sessionStorage.removeItem('lagom-autostart'); } catch (e) {}
+    if (auto === 'round' && s.settings.name) open(buildRound(s, { voice: true }));
+    if (auto === 'stories') setRoute('stories');
+  }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });
 
   if (!state) return <div style="min-height:100vh;background:var(--wall)" />;
@@ -69,7 +75,7 @@ function App() {
   const alphabet = L.code === 'ru' && !state.alphabetSkipped ? { open: (p) => setAbc(p), skip: () => setState((s) => ({ ...s, alphabetSkipped: true })) } : null;
   if (session) {
     return <><Session key={round} state={state} setState={setState} session={session} pickStory={() => nextStory(ref.current)}
-      onExit={() => { const wasCheck = session.mode === 'check'; setSession(null); setRoute(wasCheck ? 'path' : 'today'); }}
+      onExit={() => { let ret = null; try { ret = sessionStorage.getItem('lagom-return'); sessionStorage.removeItem('lagom-return'); } catch (e) {} if (ret) { try { localStorage.setItem('lagom-view', 'shell'); sessionStorage.setItem('lagom-tab', ret); } catch (e) {} location.reload(); return; } const wasCheck = session.mode === 'check'; setSession(null); setRoute(wasCheck ? 'path' : 'today'); }}
       onNextRound={() => open(buildRound(ref.current, { voice }))}
       onPractice={() => open(buildPractice(ref.current, { voice }))}
       onLearnUnit={learnUnit} /><GlossLayer /></>;
@@ -108,23 +114,20 @@ function App() {
   );
 }
 
-// Start-up: which language? (older installs had only Swedish)
+// Start-up: the shell (Maintenant, Journée, Apprendre, Corps, Moi) is home; a language screen opens only when asked
 async function boot() {
   const root = document.getElementById('app');
   let code = savedLang();
   if (!code && hasSwedishProgress()) { code = 'sv'; saveLang('sv'); }
-  if (!code) { render(<LanguagePicker progress={{}} />, root); return; }
-  // a knowledge module (general knowledge, critical thinking…) instead of a language
-  if (code.startsWith('t:')) {
-    document.documentElement.lang = 'fr';
-    const Switch = () => { const [pick, setPick] = useState(false); return pick ? <LanguagePicker current={code} progress={progressByLang(Object.values(LANGS))} onClose={() => setPick(false)} /> : <TrainingApp onSwitch={() => setPick(true)} />; };
-    render(<Switch />, root);
-    return;
+  let view = null; try { view = localStorage.getItem('lagom-view'); } catch (e) {}
+  // older installs opened a subject directly: bring them to the shell, on the right tab
+  if (code && (code.startsWith('k:') || code.startsWith('t:'))) {
+    try { if (code.startsWith('k:')) { sessionStorage.setItem('lagom-tab', 'learn'); sessionStorage.setItem('lagom-open-know', code.slice(2)); } else sessionStorage.setItem('lagom-tab', 'body'); localStorage.removeItem('lagom-lang'); localStorage.setItem('lagom-view', 'shell'); } catch (e) {}
+    code = null; view = 'shell';
   }
-  if (code.startsWith('k:')) {
+  if (view !== 'lang' || !code || !LANGS[code]) {
     document.documentElement.lang = 'fr';
-    const Switch = () => { const [pick, setPick] = useState(false); return pick ? <LanguagePicker current={code} progress={progressByLang(Object.values(LANGS))} onClose={() => setPick(false)} /> : <KnowledgeApp id={code.slice(2)} onSwitch={() => setPick(true)} />; };
-    render(<Switch />, root);
+    render(<Shell />, root);
     return;
   }
   useLangMeta(code);

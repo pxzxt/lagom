@@ -349,7 +349,7 @@ function streak(s) {
   return n;
 }
 
-function Home({ mod, s, start, extra, onSwitch }) {
+function Home({ mod, s, start, extra, onSwitch, switchLabel }) {
   const due = dueIds(s).length;
   const left = Math.min(freshLeft(s), mod.cards.length - s.introduced.length);
   const intro = new Set(s.introduced);
@@ -359,7 +359,7 @@ function Home({ mod, s, start, extra, onSwitch }) {
     <main class="page know-home">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
         <p style="margin:0;font-size:14px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.06em">Lagom · au-delà des langues</p>
-        <button class="btn btn-ghost btn-small" onClick={onSwitch}>Changer de matière</button>
+        {onSwitch && <button class="btn btn-ghost btn-small" onClick={onSwitch}>{switchLabel || 'Changer de matière'}</button>}
       </div>
       <h1 style="margin:14px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{mod.title}</h1>
       <p style="margin:10px 0 0;font-size:18px;color:var(--ink-2);max-width:56ch;line-height:1.5">{mod.blurb}</p>
@@ -405,7 +405,7 @@ function End({ stats, onAgain, onHome }) {
   );
 }
 
-export function KnowledgeApp({ id, onSwitch }) {
+export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   const [mod, setMod] = useState(null);
   const [s, setRaw] = useState(null);
   const [session, setSession] = useState(null);
@@ -418,5 +418,5 @@ export function KnowledgeApp({ id, onSwitch }) {
   const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, opts)); setN((k) => k + 1); };
   if (end) return <End stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
   if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
-  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} onSwitch={onSwitch} />;
+  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} onSwitch={onSwitch} switchLabel={switchLabel} />;
 }
