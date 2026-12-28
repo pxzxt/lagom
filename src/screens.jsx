@@ -554,6 +554,17 @@ export function LanguagePicker({ current, onClose, progress = {} }) {
             </button>
           ))}
         </div>
+        <h2 style="margin:40px 0 0;font-size:22px;letter-spacing:-0.01em">Body <span style="font-weight:400;color:var(--muted);font-size:16px">· in French</span></h2>
+        <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+          <button class={'paper lang-card' + (current === 't:muscu' ? ' on' : '')} onClick={() => pick('t:muscu')}>
+            <span class="know-badge" aria-hidden="true">◆</span>
+            <span style="flex:1;text-align:left">
+              <span lang="fr" style="display:block;font-family:var(--serif);font-size:24px;font-weight:600">Musculation et mobilité</span>
+              <span lang="fr" style="display:block;margin-top:2px;font-size:14px;color:var(--muted)">Salle et maison, routine épaule, minuteur de repos et carnet de progression.</span>
+            </span>
+            <span style="font-size:14px;font-weight:600;color:var(--sage-deep)">{current === 't:muscu' ? 'Now' : 'Open'}</span>
+          </button>
+        </div>
         <h2 style="margin:40px 0 0;font-size:22px;letter-spacing:-0.01em">Beyond languages <span style="font-weight:400;color:var(--muted);font-size:16px">· in French</span></h2>
         <p style="margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--ink-2);max-width:56ch">The same memory science, for knowledge that serves everywhere.</p>
         <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">

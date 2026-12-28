@@ -18,6 +18,7 @@ import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content,
 import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
 import { KnowledgeApp } from './knowledge.jsx';
+import { TrainingApp } from './training.jsx';
 import { load, save, progressByLang, hasSwedishProgress } from './store.js';
 import { Rail, Today, Stories, Words, Welcome, Path, LanguagePicker, Settings } from './screens.jsx';
 import { Alphabet } from './alphabet.jsx';
@@ -114,6 +115,12 @@ async function boot() {
   if (!code && hasSwedishProgress()) { code = 'sv'; saveLang('sv'); }
   if (!code) { render(<LanguagePicker progress={{}} />, root); return; }
   // a knowledge module (general knowledge, critical thinking…) instead of a language
+  if (code.startsWith('t:')) {
+    document.documentElement.lang = 'fr';
+    const Switch = () => { const [pick, setPick] = useState(false); return pick ? <LanguagePicker current={code} progress={progressByLang(Object.values(LANGS))} onClose={() => setPick(false)} /> : <TrainingApp onSwitch={() => setPick(true)} />; };
+    render(<Switch />, root);
+    return;
+  }
   if (code.startsWith('k:')) {
     document.documentElement.lang = 'fr';
     const Switch = () => { const [pick, setPick] = useState(false); return pick ? <LanguagePicker current={code} progress={progressByLang(Object.values(LANGS))} onClose={() => setPick(false)} /> : <KnowledgeApp id={code.slice(2)} onSwitch={() => setPick(true)} />; };

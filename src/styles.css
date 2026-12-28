@@ -340,3 +340,48 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 
 .know-pic figcaption { font-size: 11px; }
 .know-svg img { box-shadow: none; border: 1px solid var(--line-2); max-height: 34vh; }
+
+/* ---------- training ---------- */
+.tr-shell { min-height: 100vh; min-height: 100dvh; background: var(--wall); display: flex; flex-direction: column; }
+.tr-page { width: 100%; max-width: 880px; margin: 0 auto; padding: 32px 24px 60px; }
+.tr-h1 { margin: 14px 0 0; font-size: clamp(30px, 4.5vw, 40px); letter-spacing: -0.02em; line-height: 1.1; }
+.tr-h2 { margin: 0 0 10px; font-size: 18px; }
+.tr-meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.tr-blurb { margin: 12px 0 0; font-size: 16px; line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
+.tr-note { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--saffron-soft); font-size: 14px; line-height: 1.5; color: var(--ink); max-width: 66ch; }
+.tr-tabs { margin-top: 22px; display: flex; gap: 6px; flex-wrap: wrap; }
+.tr-tabs button { border: 1px solid var(--line); background: var(--paper); border-radius: 20px; padding: 8px 16px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+.tr-tabs button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.tr-prog, .tr-ex { text-align: left; border: 0; padding: 18px; border-radius: 16px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
+.tr-prog strong, .tr-ex strong { font-size: 18px; color: var(--ink); font-family: var(--serif); }
+.tr-ex strong { font-size: 16px; font-family: var(--sans); }
+.tr-prog.sh { box-shadow: inset 0 0 0 2px var(--sage-mid), var(--lift); }
+.tr-day { margin-top: 16px; padding: 18px; border-radius: 16px; }
+.tr-day.on { box-shadow: inset 0 0 0 2px var(--sage-mid), var(--lift); }
+.tr-badge { margin-left: 8px; font-size: 12px; font-weight: 600; color: var(--sage-deep); background: var(--sage-soft); padding: 3px 8px; border-radius: 10px; vertical-align: middle; }
+.tr-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.tr-list li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line-2); font-size: 15px; }
+.tr-list li span:last-child { color: var(--muted); white-space: nowrap; }
+.tr-why { margin-top: 10px; padding: 16px 18px; border-radius: 14px; }
+.tr-why h2 { margin: 0; font-size: 17px; }
+.tr-why p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+.tr-hist { margin-top: 8px; padding: 14px 16px; border-radius: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.tr-hist div { display: flex; flex-direction: column; gap: 2px; }
+.tr-hist span { font-size: 14px; color: var(--muted); }
+.tr-workout { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+.tr-target { margin: 10px 0 0; text-align: center; font-size: 17px; font-weight: 600; color: var(--sage-deep); }
+.tr-last { margin: 8px 0 0; text-align: center; font-size: 14px; color: var(--muted); }
+.tr-how { margin-top: 12px; text-align: center; }
+.tr-how .know-steps { text-align: left; }
+.tr-cues { text-align: left; margin: 10px auto 0; padding-left: 1.3em; font-size: 15px; line-height: 1.5; color: var(--ink-2); max-width: 620px; }
+.tr-inputs { margin-top: 20px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.tr-step { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.tr-step-label { font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.tr-step-row { display: flex; align-items: center; gap: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 6px; }
+.tr-step-btn { width: 52px; height: 52px; border-radius: 12px; border: 0; background: var(--paper-2); font-size: 26px; font-weight: 600; }
+.tr-step-val { min-width: 92px; text-align: center; font-size: 28px; font-weight: 700; }
+.tr-step-val small { font-size: 14px; color: var(--muted); font-weight: 600; }
+.tr-alts { display: flex; flex-direction: column; gap: 8px; max-width: 420px; margin: 0 auto; }
+.tr-big { margin: 18px 0; font-size: 84px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+.tr-stats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: inherit; }
