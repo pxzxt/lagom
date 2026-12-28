@@ -276,9 +276,11 @@ export function roundSize(state, { short = false, busy = false } = {}) {
   return { fresh, reviews: short || busy ? SHORT_REVIEWS : ROUND_REVIEWS };
 }
 
-export function buildRound(state, { extra = 0, voice = false, short = false, busy = false } = {}) {
+export function buildRound(state, { extra = 0, voice = false, short = false, busy = false, mini = 0 } = {}) {
   const allDue = dueWords(state);
-  const size = roundSize(state, { short, busy });
+  // mini = 3 or 5: a round that fits in a few free minutes (3: reviews first; 5: a few new words too)
+  const size = mini ? { fresh: mini === 3 ? (allDue.length ? 0 : 2) : 3, reviews: mini === 3 ? 8 : 10 } : roundSize(state, { short, busy });
+  if (mini) { short = true; }
   const due = allDue.slice(0, size.reviews);
   const cap = size.fresh;
   const want = extra || Math.min(cap, newLeftToday(state));

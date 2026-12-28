@@ -1,9 +1,9 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
-import { PROFILE_QS, AGES, LIVES, VIBES } from './challenges.js';
+import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
-  loadProfile, saveProfile, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
+  loadProfile, saveProfile, nextLearnQ, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
   today, addDays, parseDay, ymd, toMin, fromMin, nowMin, longDate, fmtDur, DAYS, MONTHS, tasksOn, freeSlots, currentSlot, exportIcs,
   REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
 } from './life.js';
@@ -207,6 +207,20 @@ function Discovery({ profile, setTab }) {
   );
 }
 
+function LearnQ({ profile, setProfile }) {
+  const q = nextLearnQ(profile, PROFILE_QS, LEARN_QS);
+  if (!q) return null;
+  const save = (p) => { saveProfile(p); setProfile(p); };
+  return (
+    <section class="paper sh-ask sh-learnq rise" key={q.k}>
+      <p class="sh-kicker">Une question pour mieux te connaître</p>
+      <p class="sh-ask-q">{q.q}</p>
+      <div class="sh-ask-opts">{q.opts.map(([k, v]) => <button class="chip" onClick={() => { save({ ...profile, [q.k]: k, askedOn: today() }); track('profile-answer', { k: q.k, v: k }); }}>{v}</button>)}</div>
+      <button class="link-btn" style="margin-top:10px" onClick={() => save({ ...profile, laterOn: today() })}>Plus tard</button>
+    </section>
+  );
+}
+
 function ForYou({ profile, setProfile, setTab }) {
   const [tab, setT] = useState(() => (new Date().getDay() % 2 ? 'ch' : 'disc'));
   return (
@@ -276,6 +290,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
+      <LearnQ profile={profile} setProfile={setProfile} />
       <ForYou profile={profile} setProfile={setProfile} setTab={setTab} />
       <Recent items={recentItems(6)} onOpen={openRecent(go)} title="Reprendre" />
       {next.length > 0 && <button class="paper sh-next" onClick={() => setTab('day')}><span class="sh-emoji-s">📅</span><span><strong>{next[0].title}</strong><em>{next[0].time ? `à ${next[0].time}` : 'aujourd’hui'}{next.length > 1 ? ` · +${next.length - 1}` : ''}</em></span>{IC.right}</button>}

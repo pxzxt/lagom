@@ -47,6 +47,7 @@ function App() {
   useEffect(() => { load().then((s0) => { const pn = loadProfile().name; const s = !s0.settings.name && pn ? { ...s0, settings: { ...s0.settings, name: pn } } : s0; if (s !== s0) save(s); ref.current = s; setVoiceName(s.settings.voice); setStressShown(s.settings.stress !== false); setAloud(s.settings.aloud); setSpeakingPref(s.settings.speaking); setStateRaw(s); if (L.code === 'zh') prefetchStrokes(s.introduced);
     let auto = null; try { auto = sessionStorage.getItem('lagom-autostart'); sessionStorage.removeItem('lagom-autostart'); } catch (e) {}
     if (auto === 'round' && s.settings.name) open(buildRound(s, { voice: true }));
+    if ((auto === 'quick3' || auto === 'quick5') && s.settings.name) open(buildRound(s, { voice: true, mini: auto === 'quick3' ? 3 : 5 }));
     if (auto === 'stories') setRoute('stories');
   }); }, []);
   const setState = (fn) => setStateRaw((s) => { const n = fn(s); ref.current = n; save(n); return n; });

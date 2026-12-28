@@ -171,6 +171,8 @@ export function dailyChallenge(profile, shift = 0) {
     let w = 1;
     if (goals.has(CH_GOAL[c.d])) w += 1.5;
     if (c.life || c.age) w += 1.2; // fait pour sa situation
+    if (c.d === 'social' && profile.social) w += { seul: -0.8, duo: 0.3, groupe: 0.8 }[profile.social] || 0;
+    if (c.d === 'calme' && profile.frein === 'stress') w += 0.8;
     w += Math.max(-2, Math.min(3, (taste[c.d] || 0) * 0.6));
     const gap = Math.abs(c.l - lv); w += gap === 0 ? 1.5 : gap === 1 ? 0.2 : -2;
     return { c, w: Math.max(0.05, w) };
@@ -211,6 +213,8 @@ export function catalog(profile) {
     if (!l.known && !wanted) continue;
     if (l.due) out.push({ id: `l:rev:${l.code}`, title: `Réviser ${theLang(l.name)}`, why: `${l.due} mot${l.due > 1 ? 's' : ''} à revoir`, min: Math.min(15, Math.max(4, Math.ceil(l.due / 4))), dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau', 'dehors'], screen: true, due: 2, action: { kind: 'lang', code: l.code, start: 'round' } });
     out.push({ id: `l:new:${l.code}`, title: l.known ? `Nouveaux mots en ${l.name}` : `Commencer ${theLang(l.name)}`, why: l.known ? `${l.known} mots appris` : 'Les mots les plus utiles d’abord', min: 8, dom: 'langue', energy: 2, places: ['maison', 'transports', 'bureau'], screen: true, action: { kind: 'lang', code: l.code, start: 'round' } });
+    if (l.due) out.push({ id: `l:q3:${l.code}`, title: `3 minutes de ${l.name}`, why: 'Révisions express, juste ce qui est dû', min: 3, dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau', 'dehors'], screen: true, action: { kind: 'lang', code: l.code, start: 'quick3' } });
+    if (l.known) out.push({ id: `l:q5:${l.code}`, title: `5 minutes de ${l.name}`, why: '3 mots nouveaux et quelques révisions', min: 5, dom: 'langue', energy: 1, places: ['maison', 'transports', 'bureau'], screen: true, action: { kind: 'lang', code: l.code, start: 'quick5' } });
     if (l.known >= 30) out.push({ id: `l:story:${l.code}`, title: `Lire une histoire en ${l.name}`, why: 'Avec les mots que tu connais', min: 10, dom: 'langue', energy: 1, places: ['maison', 'transports'], screen: true, action: { kind: 'lang', code: l.code, start: 'stories' } });
   }
   // savoirs
@@ -298,7 +302,13 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     if (a.due) s += a.due;
     if (a.zone && (profile.zones || []).includes(a.zone)) s += 0.8;
     // le moment de la journée
-    if (part === 'matin' && (a.dom === 'langue' || a.dom === 'savoir')) s += 0.7;
+    const fresh = profile.moment ? (profile.moment === 'midi' ? part === 'midi' || part === 'aprem' : part === profile.moment) : part === 'matin';
+    if (fresh && (a.dom === 'langue' || a.dom === 'savoir')) s += profile.moment ? 0.9 : 0.7;
+    // ce qui pousse à scroller, et la forme du temps libre
+    if (profile.frein === 'fatigue' && a.energy === 1) s += 0.4;
+    if (profile.frein === 'stress' && (a.evening || /respire|c:soir|c:nuque|c:souplesse/.test(a.id))) s += 0.6;
+    if ((profile.frein === 'ennui' || profile.frein === 'idees') && /^k:new|^l:new|^d-|découvrir/i.test(a.id + ' ' + a.title)) s += 0.5;
+    if (profile.duree === 'miettes' && a.min <= 10) s += 0.5;
     if ((part === 'aprem' || part === 'soir') && a.dom === 'corps' && a.energy >= 2) s += 0.9;
     if (part === 'nuit') { if (a.evening || a.id === 'v:lire' || a.id === 'v:respire' || a.id === 'v:journal') s += 1; if (a.energy >= 2) s -= 1.5; if (a.screen) s -= 0.4; }
     if (part === 'soir' && a.evening) s += 0.6;
@@ -383,6 +393,8 @@ export function tagScores(profile) {
   const t = loadTaste(), sc = { ...t.tags };
   for (const l of profile.likes || []) if (LIKE_TAG[l]) sc[LIKE_TAG[l]] = (sc[LIKE_TAG[l]] || 0) + 1;
   for (const g of profile.goals || []) if (GOAL_TAG[g]) sc[GOAL_TAG[g]] = (sc[GOAL_TAG[g]] || 0) + 0.5;
+  if (profile.curio) sc[profile.curio] = (sc[profile.curio] || 0) + 1.5;
+  if (profile.social) sc.social = (sc.social || 0) + ({ seul: -1, duo: 0.5, groupe: 1.2 }[profile.social] || 0);
   return sc;
 }
 // one discovery a day: mostly what fits the person, sometimes something new to widen the circle
@@ -423,5 +435,17 @@ export function learnt(profile) {
   if (best) out.push(`Tu acceptes surtout ${DOM_FR[best[0].split('|')[0]]?.toLowerCase() || ''} ${PART[best[0].split('|')[1]]}.`);
   const sc = Object.entries(loadTaste().tags).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([t]) => TAG_FR[t]);
   if (sc.length) out.push(`Tu t’intéresses à ${sc.join(', ')}.`);
+  const FR = { fatigue: 'la fatigue te pousse à scroller : je te propose des choses douces', ennui: 'l’ennui te pousse à scroller : je te propose de la nouveauté', idees: 'tu scrolles quand tu manques d’idées : je te propose plus de découvertes', stress: 'le stress te pousse à scroller : je te propose de quoi relâcher' };
+  if (FR[profile.frein]) out.push(FR[profile.frein][0].toUpperCase() + FR[profile.frein].slice(1) + '.');
+  const MO = { matin: 'le matin', midi: 'en journée', soir: 'le soir' };
+  if (MO[profile.moment]) out.push(`Tu apprends mieux ${MO[profile.moment]} : les langues et le savoir passent devant à ce moment-là.`);
+  if (profile.duree === 'miettes') out.push('Ton temps libre arrive par petits morceaux : je privilégie les formats courts.');
   return out;
+}
+
+// une question de plus par jour, une fois les premières posées
+export function nextLearnQ(profile, core, more) {
+  if (core.some((x) => !profile[x.k])) return null;
+  if (profile.askedOn === today() || profile.laterOn === today()) return null;
+  return more.find((x) => !profile[x.k]) || null;
 }

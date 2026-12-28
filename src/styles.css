@@ -674,3 +674,4 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sh-kpis span { font-size: 24px; }
 .sh-kpis strong { font-size: 22px; font-weight: 700; color: var(--ink); }
 .sh-kpis em { font-style: normal; font-size: 11px; line-height: 1.25; color: var(--muted); }
+.sh-learnq { margin-top: 22px; padding: 16px 18px 18px; border-radius: 20px; display: flex; flex-direction: column; align-items: flex-start; }

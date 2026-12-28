@@ -68,3 +68,12 @@ export const PROFILE_QS = [
   { k: 'vibe', q: 'Tes défis, tu les veux comment ?', opts: VIBES },
   { k: 'country', q: 'Tu vis où ? Pour les bons numéros d’urgence, les papiers et la monnaie.', opts: COUNTRIES },
 ];
+
+// Questions posées une par jour, après les premières : Lagom apprend la personne petit à petit.
+export const LEARN_QS = [
+  { k: 'frein', q: 'Quand tu prends ton téléphone pour scroller, c’est surtout parce que…', opts: [['fatigue', 'Je suis fatigué'], ['ennui', 'Je m’ennuie'], ['idees', 'Je ne sais pas quoi faire'], ['stress', 'Je stresse']] },
+  { k: 'moment', q: 'Ta tête est la plus fraîche pour apprendre…', opts: [['matin', 'Le matin'], ['midi', 'En journée'], ['soir', 'Le soir']] },
+  { k: 'duree', q: 'En semaine, ton temps libre ressemble à…', opts: [['miettes', 'Des miettes de 5 minutes'], ['soirees', 'Mes soirées'], ['weekend', 'Surtout le week-end']] },
+  { k: 'curio', q: 'Ce qui t’attire le plus en ce moment ?', opts: [['nature', 'La nature'], ['creatif', 'Créer'], ['science', 'Comprendre le monde'], ['musique', 'La musique'], ['cuisine', 'Cuisiner'], ['jeux', 'Les jeux de tête']] },
+  { k: 'social', q: 'Pour progresser, tu préfères…', opts: [['seul', 'Seul'], ['duo', 'À deux'], ['groupe', 'En groupe']] },
+];
