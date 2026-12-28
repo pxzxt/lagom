@@ -54,3 +54,8 @@ Ne pas attendre le déploiement après chaque tâche. Une seule fois, en fin de 
 ## Fin de session
 
 Écris à Tyvan un message court en français : la tâche faite, ce qui a été vérifié (avec les preuves), le lien du site, et la prochaine tâche. N'écris jamais « terminé » ou « testé » sans l'avoir fait.
+
+## Statistiques anonymes (ajouté par Tyvan, 29/12 00:25)
+- `src/telemetry.js` envoie à PostHog (Europe), seulement avec accord, les nouveaux éléments de `lagom-events`. Ne pas le supprimer.
+- Garder dans chaque événement un champ `t` (horodatage en ms) et un champ `type`. Mettre les infos utiles à plat ou dans `ctx` / `act` / `out` : la liste blanche lit ces endroits.
+- Ne jamais mettre de zone du corps, douleur ou argent dans un événement.

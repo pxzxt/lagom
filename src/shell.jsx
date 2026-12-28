@@ -1,4 +1,5 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
+import { statsConsent, setStatsConsent } from './telemetry.js';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -488,6 +489,7 @@ function Me({ profile, setProfile }) {
         <span class="sh-label">Pays</span><Chips label="Pays" options={COUNTRIES} value={profile.country} onChange={set('country')} />
         <p class="sh-note" style="margin:6px 0 0">Change seulement les numéros d’urgence, les règles de papiers et la monnaie. Le reste est le même pour tout le monde.</p>
       </section>
+      <StatsBox />
       <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
         <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
         <span class="sh-label">Situation</span><Chips label="Situation" options={LIVES} value={profile.life} onChange={set('life')} />
@@ -536,6 +538,15 @@ function Me({ profile, setProfile }) {
 }
 
 // ---------- la coquille ----------
+function StatsBox() {
+  const [v, setV] = useState(statsConsent());
+  const pick = (k) => { setStatsConsent(k === 'yes'); setV(k); };
+  return <section class="paper sh-box"><h2 class="sh-h2">Statistiques anonymes</h2>
+    <Chips label="Statistiques anonymes" options={[['yes', 'Oui, j’aide Lagom'], ['no', 'Non']]} value={v} onChange={pick} />
+    <p class="sh-note" style="margin:6px 0 0">Ce que tu ouvres, finis ou passes, avec un numéro au hasard. Jamais ton nom, ton corps ni ton argent.</p>
+  </section>;
+}
+
 export function Shell() {
   const [profile, setProfile] = useState(loadProfile);
   const [tab, setTab0] = useState(() => { try { const t = sessionStorage.getItem('lagom-tab'); sessionStorage.removeItem('lagom-tab'); return t || 'now'; } catch (e) { return 'now'; } });

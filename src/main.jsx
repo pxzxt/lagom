@@ -2,6 +2,8 @@ import { render } from 'preact';
 import { useState, useEffect, useRef } from 'preact/hooks';
 import './styles.css';
 import { registerSW } from 'virtual:pwa-register';
+import { startTelemetry } from './telemetry.js';
+startTelemetry();
 
 // Check for a new version on every launch and whenever the app comes back to the screen.
 registerSW({
