@@ -1,3 +1,4 @@
+import { COUNTRIES } from './country.js';
 // Défis de la vraie vie. Chaque défi a un niveau (1 facile, 2 engageant, 3 sort de la zone de confort),
 // et peut viser une situation (études, salarié, indépendant) ou une tranche d'âge.
 // « why » : une ligne qui dit pourquoi ça vaut le coup (étude ou astuce concrète).
@@ -65,4 +66,5 @@ export const PROFILE_QS = [
   { k: 'age', q: 'Ton âge, pour viser juste ?', opts: AGES },
   { k: 'life', q: 'Tu es plutôt…', opts: LIVES },
   { k: 'vibe', q: 'Tes défis, tu les veux comment ?', opts: VIBES },
+  { k: 'country', q: 'Tu vis où ? Pour les bons numéros d’urgence, les papiers et la monnaie.', opts: COUNTRIES },
 ];

@@ -5,6 +5,7 @@ import { get, set } from 'idb-keyval';
 import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fsrs';
 import { Icon } from './ui.jsx';
 import INDEX from './know-index.json';
+import { localizeModule } from './country.js';
 
 export const MODULES = INDEX;
 const files = import.meta.glob('./know-*.json');
@@ -17,7 +18,9 @@ const empty = () => ({ v: 1, cards: {}, introduced: [], days: {}, settings: { ne
 
 export async function loadModule(id) {
   const f = files[`./know-${id}.json`];
-  return f ? (await f()).default : null;
+  if (!f) return null;
+  let cc = null; try { cc = (JSON.parse(localStorage.getItem('lagom-profile')) || {}).country || null; } catch (e) {}
+  return localizeModule((await f()).default, cc);
 }
 export function knowProgress(id) { try { return (JSON.parse(localStorage.getItem(KEY(id) + '-mirror')) || {}).introduced?.length || 0; } catch (e) { return 0; } }
 async function loadState(id) {

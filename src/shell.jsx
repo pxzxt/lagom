@@ -1,5 +1,6 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
 import { PROFILE_QS, AGES, LIVES, VIBES } from './challenges.js';
+import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
@@ -156,7 +157,7 @@ function AskProfile({ profile, setProfile }) {
   const n = PROFILE_QS.indexOf(q) + 1;
   return (
     <div class="sh-ask rise" key={q.k}>
-      <p class="sh-kicker">Pour des défis à ta mesure · {n}/{PROFILE_QS.length}</p>
+      <p class="sh-kicker">Pour te proposer juste · {n}/{PROFILE_QS.length}</p>
       <p class="sh-ask-q">{q.q}</p>
       <div class="sh-ask-opts">{q.opts.map(([k, v]) => <button class="chip" onClick={() => { const p = { ...profile, [q.k]: k }; saveProfile(p); setProfile(p); track('profile-answer', { k: q.k, v: k }); }}>{v}</button>)}</div>
     </div>
@@ -469,6 +470,8 @@ function Me({ profile, setProfile }) {
           <label class="sh-field"><span>Lever</span><input type="time" value={profile.wake} onChange={(e) => set('wake')(e.currentTarget.value)} /></label>
           <label class="sh-field"><span>Coucher</span><input type="time" value={profile.sleep} onChange={(e) => set('sleep')(e.currentTarget.value)} /></label>
         </div>
+        <span class="sh-label">Pays</span><Chips label="Pays" options={COUNTRIES} value={profile.country} onChange={set('country')} />
+        <p class="sh-note" style="margin:6px 0 0">Change seulement les numéros d’urgence, les règles de papiers et la monnaie. Le reste est le même pour tout le monde.</p>
       </section>
       <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
         <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
