@@ -36,9 +36,11 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Reste : l'empreinte ne lit pas encore les cartes de l'app Corps (volontairement : rien du corps ici).
 
 - Fin de session (00:56) : suite complète relancée sur le code final (shell, auto, journal, journal_lang, footprint, engine2ui, learnq, know quotidien : errors [] ; country.mjs exit 0 ; engine2.mjs, atlas.mjs : errors []). Déploiement : `gh run list` → run 52412042848 « success » (contient 1 et 1f) ; run 52410832374 « success » pour la tâche 1. Le site lui-même n'est pas joignable depuis la machine de nuit (réseau filtré) : seule preuve = le run vert. Prochaine tâche libre : 1b3 (après la 1b2, en cours ailleurs), sinon 1c0. À lire au réveil : les 3 questions sur les envois vers des serveurs dans QUESTIONS.md.
+
 ## 29/12/2026 00:40 → 00:58 — tâche 1b2 (moteur niveau supérieur), en partie
 - Écrit `src/engine2/level2.js` et le moteur `v3` (v2 + enchaînements, satiété, valeur à long terme, démarrage à froid), en essai dans Moi ; « Ce que Lagom a compris de toi » montre aussi les heures où tu ouvres Lagom.
 - Simulation étendue (pics d'envie et lassitude cachés) : `node tools/sim/simulate.mjs 200 30 --v3 --write` exécuté deux fois : avec long terme 0,5, v3 = v2 aux pics (non validée) ; après la grille (60 utilisateurs, 8 réglages), long terme 1,2 : v3 67,93 % contre 67,68 % aux pics, ressenti 4,212 contre 4,209 (validée de justesse, sans doute dans le bruit). v1 reste par défaut.
 - Tests exécutés : `node tools/tests/engine3.mjs` errors [] ; `node tools/tests/engine2.mjs` errors [] ; `python3 tools/tests/engine2ui.py` errors [] (iPad + téléphone, choix v3 et 3 cartes) ; `shell.py` errors [] (voir plus bas).
 - Reste (tâche laissée `[ ]` avec la note « En partie ») : rappel unique au calendrier, micro-randomisation branchée dans Maintenant, règle des 85 % branchée dans les séances.
 - 00:58 suite complète avant le dernier push : shell.py, auto.py, know.py quotidien, learnq.py, engine2ui.py errors [] ; engine2.mjs, engine3.mjs errors [] ; country.mjs exit 0.
+- 01:0x après fusion avec les tâches 1, 1f et le compte Supabase (autres sessions), retesté sur le code fusionné : shell.py, auto.py, engine2ui.py, journal.py, footprint.py, know.py quotidien, learnq.py errors [] ; engine2.mjs, engine3.mjs errors [] ; country.mjs exit 0.
