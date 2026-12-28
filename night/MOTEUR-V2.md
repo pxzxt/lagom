@@ -78,3 +78,18 @@ Lagom devient une **intervention adaptative « juste à temps »** (cadre JITAI 
 7. **Satiété.** Chaque domaine a une courbe de lassitude dans la journée (rendement décroissant après 2 activités du même domaine), apprise sur le ressenti.
 
 Validation : la même simulation que l'étape 8, avec en plus des envies à heures fixes cachées et une lassitude cachée ; le niveau supérieur doit battre la v2 sur l'acceptation au moment des pics et sur le ressenti à 30 jours.
+
+## 11. État de l'art (tâche 1b3) : bandit contextuel bayésien
+
+Le moteur des meilleures applications de santé mobile publiées (HeartSteps V2) choisit ses actions par **échantillonnage de Thompson contextuel linéaire**, fondé sur une **régression linéaire bayésienne gaussienne** de la récompense, initialisée avec une loi a priori tirée de données pilotes, et déployé séparément pour chaque utilisateur (Liao et al., 2020 ; Tomkins et al., 2021).
+
+Pour Lagom :
+
+- **Actions** : les domaines (langue, savoir, corps, calme, social, créatif, découverte, organisation) puis l'activité au sein du domaine (score de la section 5).
+- **Caractéristiques du contexte `f(s)`** : moment (encodage cyclique sin/cos de l'heure), jour de semaine/week-end, lieu (one-hot), énergie, humeur (one-hot), temps libre (log), minutes déjà faites aujourd'hui, heures depuis la dernière activité de ce domaine, série en cours, nombre de jours d'usage.
+- **Récompense** : `0.5 × fait + 0.3 × fini + 0.2 × (ressenti − 3)/2`, plus `0.3 ×` retour le lendemain (attribué avec un décalage).
+- **Modèle** : pour chaque domaine `d`, `r ~ N(θ_dᵀ f(s), σ²)`, a priori `θ_d ~ N(μ₀, Σ₀)` donné par le profil type de la section 10.6 ; mise à jour exacte (formules de la régression bayésienne) à chaque récompense ; à chaque décision, tirer `θ̃_d` et choisir selon `θ̃_dᵀ f(s)` × score interne de l'activité.
+- **Oubli** : facteur d'oubli 0,98 par jour sur la précision (les goûts évoluent).
+- **Plus tard, avec serveur et accord** : mise en commun des lois a priori entre utilisateurs (« IntelligentPooling »), seulement des paramètres agrégés, jamais d'événements.
+
+Implémentation en JavaScript pur (matrices 16×16 au plus), testée contre un cas calculé à la main, puis comparée en simulation à la v2 et au niveau supérieur. On garde le meilleur.
