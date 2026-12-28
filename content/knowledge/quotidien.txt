@@ -1,0 +1,43 @@
+# Vie quotidienne (France). Sources: service-public.gouv.fr (F19134, durée de conservation des papiers), economie.gouv.fr,
+# Anses (chaîne du froid, réfrigérateur, cuisson), sante.fr. Rules change: the app says to check the official page when it matters.
+#   concept | name | definition | example | tip
+#   fact | question | answer | wrong | wrong | wrong | explanation
+#   steps | procedure | step ; step ; step | note
+#   case | situation | concept name | explanation
+@module quotidien | Vie quotidienne | Papiers, cuisine sans risque, organisation, urgences et maison : les règles utiles que personne ne nous apprend. | À retenir
+
+@deck papiers | Les papiers à garder
+fact | Combien de temps garder ses bulletins de salaire ? | Jusqu'à la liquidation de sa retraite | 1 an | 5 ans | 10 ans | Ils servent à prouver ses droits au moment de calculer la retraite (source : service-public.gouv.fr).
+fact | Combien de temps garder ses factures d'électricité, de gaz et d'eau ? | 5 ans | 6 mois | 1 an | À vie | C'est le délai pour contester une facture auprès du fournisseur.
+fact | Combien de temps garder ses factures de téléphone et d'internet ? | 1 an | 1 mois | 5 ans | 10 ans | Un an suffit pour ces abonnements.
+fact | Combien de temps garder ses quittances de loyer, son bail et l'état des lieux ? | 3 ans après la fin de la location | Jusqu'au premier loyer suivant | 1 an après l'entrée | 10 ans | Le délai est le même pour un logement vide ou meublé.
+fact | Combien de temps garder les factures de gros travaux dans son logement ? | 10 ans | 1 an | 2 ans | 5 ans | Les gros travaux sont couverts par une garantie de dix ans.
+concept | Durées minimales | Les durées de conservation sont des minimums indicatifs : un document peut servir de preuve plus longtemps selon la situation. | Un contrat de travail sert encore au moment de la retraite. | En cas de doute, le simulateur de service-public.gouv.fr donne la durée pour chaque document.
+steps | Classer ses papiers en 20 minutes | Créer un dossier par grand thème : travail, logement, impôts, santé, banque, véhicule ; Mettre dans chaque dossier une chemise par année ; Jeter ce qui a dépassé sa durée de conservation ; Scanner les documents importants dans un dossier sécurisé ; Noter dans l'agenda une séance de tri par an | Un document électronique a la même valeur de durée de conservation qu'un papier.
+
+@deck cuisine | Cuisiner et conserver sans risque
+fact | Quelle température viser dans la zone la plus froide du réfrigérateur ? | Entre 0 et 4 °C | Entre 6 et 8 °C | 10 °C | -2 °C | En dessous de 4 °C, la plupart des bactéries dangereuses se multiplient très lentement (Anses).
+fact | Quelle est la température moyenne réelle des réfrigérateurs domestiques en Europe, d'après l'Anses ? | Environ 6,4 °C | Environ 2 °C | Environ 4 °C | Environ 10 °C | Beaucoup de frigos sont trop chauds : un thermomètre ou la pastille témoin permet de vérifier.
+fact | Combien de temps peut-on laisser un plat cuisiné à température ambiante avant de le mettre au frigo ? | 2 heures au maximum | Toute la nuit | 6 heures | 24 heures | Au-delà, certaines bactéries se multiplient et produisent des toxines que la cuisson ne détruit pas toujours.
+fact | Dans quel délai manger un plat fait maison conservé au réfrigérateur ? | Dans les 3 jours | Dans la semaine | Dans le mois | Quand il sent mauvais | L'odeur ne suffit pas : certains microbes dangereux ne changent ni le goût ni l'odeur.
+fact | Un aliment décongelé peut-il être recongelé tel quel ? | Non, on le consomme dans les 3 jours | Oui, sans limite | Oui, deux fois | Oui, s'il est encore froid | Après cuisson, un plat préparé avec un aliment décongelé peut en revanche être congelé.
+concept | Refroidir vite les grandes quantités | Un grand plat chaud refroidit lentement au cœur, ce qui laisse le temps aux microbes de se multiplier. | Une marmite de 3 litres de soupe : on la répartit dans plusieurs petites boîtes avant de la mettre au froid. | Petites portions, couvercle mis quand c'est tiède, au frigo avant 2 heures.
+fact | À quelle température à cœur une cuisson élimine-t-elle la majorité des microbes dangereux ? | 70 °C | 40 °C | 50 °C | 100 °C pendant une heure | C'est le repère de l'Anses pour la cuisson des aliments.
+concept | Zone la plus froide | L'endroit du réfrigérateur où la température est la plus basse : il dépend du modèle, la notice l'indique. | On y range viandes, poissons, plats cuisinés et restes. | Ne surcharge pas le frigo : l'air froid doit circuler.
+case | Après un dîner, Yanis laisse la casserole de riz sur la plaque toute la nuit et la met au frigo le matin. | Refroidir vite les grandes quantités | Plus de 2 heures à température ambiante : des bactéries ont pu produire des toxines que le réchauffage ne détruit pas.
+
+@deck orga | S'organiser sans s'épuiser
+concept | Règle des deux minutes | Si une tâche prend moins de deux minutes, on la fait tout de suite au lieu de la noter. | Répondre à un message simple, ranger une facture, sortir la poubelle. | Popularisée par David Allen : elle évite que les petites choses s'accumulent dans la tête.
+concept | Trois priorités par jour | Choisir chaque soir ou chaque matin les trois choses qui comptent vraiment pour la journée. | Appeler le notaire, finir la présentation, aller courir. | Le reste est du bonus : une journée réussie, c'est d'abord ces trois-là.
+concept | Bloquer du temps | Mettre dans l'agenda un créneau pour une tâche importante, comme un rendez-vous avec soi-même. | Mardi 9 h – 10 h : rédiger le dossier, téléphone dans une autre pièce. | Ce qui n'a pas de place dans l'agenda se fait rarement.
+concept | Tâches regroupées | Faire d'affilée les tâches de même nature pour ne pas changer de contexte toutes les dix minutes. | Tous les appels entre 17 h et 17 h 30, tous les mails à 11 h et 16 h. | Chaque changement de tâche coûte de l'attention.
+steps | Préparer sa journée de demain | Regarder l'agenda de demain ; Choisir trois priorités ; Les placer dans des créneaux précis ; Préparer ce qu'il faut (affaires, documents, tenue de sport) ; Fermer la journée en notant ce qui reste | Cinq minutes le soir évitent de démarrer la journée en mode réactif.
+case | Sarah note dans sa liste « répondre à Paul » alors que la réponse tient en une phrase. | Règle des deux minutes | La noter prend presque autant de temps que la faire, et la tâche reste dans sa tête.
+
+@deck urgences | Urgences et maison
+fact | Quel est le numéro d'urgence européen, valable partout dans l'Union européenne ? | 112 | 911 | 15 | 999 | Il est gratuit et fonctionne dans tous les pays de l'Union européenne.
+fact | En France, quel numéro appeler pour une urgence médicale (SAMU) ? | 15 | 17 | 18 | 3615 | Le 17 est la police ou la gendarmerie, le 18 les pompiers.
+fact | En France, quel numéro permet de joindre les urgences par SMS quand on ne peut pas parler ou entendre ? | 114 | 112 | 15 | 118 218 | Le 114 est destiné aux personnes sourdes ou malentendantes, et à celles qui ne peuvent pas parler sans danger.
+fact | Depuis quand le détecteur de fumée est-il obligatoire dans tous les logements en France ? | Depuis 2015 | Depuis 1990 | Depuis 2024 | Il n'est pas obligatoire | Au moins un détecteur par logement, à tester régulièrement avec son bouton.
+steps | Que faire en cas d'incendie chez soi | Fermer la porte de la pièce en feu ; Sortir et faire sortir tout le monde, sans prendre l'ascenseur ; Appeler le 18 ou le 112 une fois dehors ; Si la fumée bloque l'escalier, rester dans un logement, fermer la porte et la calfeutrer avec des linges mouillés ; Se signaler à la fenêtre | La fumée tue plus que les flammes : une porte fermée la retient.
+concept | Coupures d'urgence | Savoir où se trouvent le disjoncteur, le robinet d'arrivée d'eau et le robinet de gaz de son logement. | Une fuite sous l'évier : on coupe l'arrivée d'eau en dix secondes au lieu d'inonder le voisin. | Repère-les aujourd'hui, avant d'en avoir besoin.

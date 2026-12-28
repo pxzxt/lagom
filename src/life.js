@@ -3,6 +3,7 @@
 import { LANGS } from './lang.js';
 import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
+import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
 
 // ---------- stockage ----------
 const read = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
@@ -133,6 +134,61 @@ export function knowStatus() {
 function trainingState() { return read('lagom-training-mirror', { log: [], next: {} }); }
 const progMin = (id) => { const p = PROGRAMS.find((x) => x.id === id); const m = p && /(\d+) min/.exec(p.place); return m ? +m[1] : 30; };
 
+const KNOW_GOAL = { networking: 'social', quotidien: 'orga', finances: 'skills', montagne: 'skills', culture: 'culture', pensee: 'culture' };
+
+// ---------- défis du jour : une action concrète, hors de l'écran ----------
+export const CHALLENGES = [
+  ['social', 'Écris à quelqu’un que tu n’as pas vu depuis six mois, juste pour prendre des nouvelles.'],
+  ['social', 'Remercie précisément quelqu’un pour une chose qu’il a faite pour toi, et dis-lui ce que ça a changé.'],
+  ['social', 'Engage la conversation avec un inconnu : un voisin, un commerçant, quelqu’un dans une file.'],
+  ['social', 'Dans ta prochaine conversation, pose au moins trois questions de relance.'],
+  ['social', 'Présente l’une à l’autre deux personnes de ton entourage qui gagneraient à se connaître.'],
+  ['social', 'Appelle un proche au lieu de lui écrire.'],
+  ['social', 'Retiens le prénom de chaque personne que tu rencontres aujourd’hui et utilise-le.'],
+  ['social', 'Envoie à quelqu’un un article, une offre ou un contact qui pourrait l’aider.'],
+  ['orga', 'Note ce soir tes trois priorités de demain et place-les dans ta journée.'],
+  ['orga', 'Applique la règle des deux minutes toute la journée : tout ce qui prend moins de deux minutes, tout de suite.'],
+  ['orga', 'Vide un tiroir ou une étagère qui t’agace depuis longtemps.'],
+  ['orga', 'Trie tes papiers d’un seul thème et jette ce qui a dépassé sa durée de conservation.'],
+  ['orga', 'Repère où sont le disjoncteur, l’arrivée d’eau et le robinet de gaz chez toi.'],
+  ['orga', 'Bloque dans ton agenda un créneau d’une heure pour la tâche que tu repousses.'],
+  ['orga', 'Désabonne-toi de cinq newsletters ou notifications inutiles.'],
+  ['forme', 'Monte toutes les marches de la journée à pied, ascenseur interdit.'],
+  ['forme', 'Fais 8 000 pas aujourd’hui.'],
+  ['forme', 'Lève-toi et bouge deux minutes toutes les heures où tu es assis.'],
+  ['forme', 'Fais le Réveil express de 5 minutes avant le petit-déjeuner.'],
+  ['forme', 'Bois un grand verre d’eau à chaque repas.'],
+  ['forme', 'Couche-toi 30 minutes plus tôt que d’habitude, téléphone hors de la chambre.'],
+  ['culture', 'Apprends le nom et l’histoire d’un lieu ou d’une rue près de chez toi.'],
+  ['culture', 'Lis un article long sur un sujet que tu ne connais pas du tout.'],
+  ['culture', 'Explique à quelqu’un une chose que tu as apprise cette semaine.'],
+  ['culture', 'Regarde un documentaire au lieu d’une série.'],
+  ['culture', 'Écris trois questions que tu te poses sur le monde, et cherche la réponse à l’une d’elles.'],
+  ['langues', 'Change la langue de ton téléphone pour la langue que tu apprends, pendant une journée.'],
+  ['langues', 'Écoute une chanson dans la langue que tu apprends et cherche les paroles.'],
+  ['langues', 'Dis à voix haute, dans la langue apprise, ce que tu fais pendant cinq minutes.'],
+  ['calme', 'Fais un trajet ou une marche sans écouteurs ni téléphone en main.'],
+  ['calme', 'Mange un repas sans écran.'],
+  ['calme', 'Pas de téléphone pendant la première heure après le réveil.'],
+  ['calme', 'Écris ce soir trois choses qui se sont bien passées aujourd’hui.'],
+  ['calme', 'Prends dix minutes dehors sans rien faire, juste regarder.'],
+  ['skills', 'Apprends à faire un nœud utile : le nœud de chaise ou le nœud de huit.'],
+  ['skills', 'Prépare une recette que tu n’as jamais faite.'],
+  ['skills', 'Prépare et répète à voix haute une présentation de toi en une minute.'],
+];
+const CH_GOAL = { social: 'social', orga: 'orga', forme: 'forme', culture: 'culture', langues: 'langues', calme: 'calme', skills: 'skills' };
+export function dailyChallenge(profile, shift = 0) {
+  const goals = new Set(profile.goals || []);
+  const recent = new Set(loadEvents().filter((e) => e.type === 'challenge-done' && Date.now() - e.t < 21 * 864e5).map((e) => e.id));
+  let pool = CHALLENGES.map((c, i) => ({ id: 'ch' + i, dom: c[0], text: c[1] })).filter((c) => !recent.has(c.id));
+  const mine = pool.filter((c) => goals.has(CH_GOAL[c.dom]));
+  if (mine.length >= 3) pool = mine;
+  if (!pool.length) return null;
+  const i = Math.floor(hash('défi' + today()) * pool.length);
+  return pool[(i + shift) % pool.length];
+}
+export function challengeDone(id) { return loadEvents().some((e) => e.type === 'challenge-done' && e.id === id && ymd(new Date(e.t)) === today()); }
+
 // ---------- catalogue des activités ----------
 // dom: langue | savoir | corps | vie | perso ; energy: énergie minimale ; places: où c'est possible ; screen: sur l'écran ou non
 const ALL = ['maison', 'salle', 'dehors', 'transports', 'bureau'];
@@ -165,8 +221,8 @@ export function catalog(profile) {
   }
   // savoirs
   for (const m of knowStatus()) {
-    if (m.due) out.push({ id: `k:rev:${m.id}`, title: `Réviser : ${m.title}`, why: `${m.due} carte${m.due > 1 ? 's' : ''} à revoir`, min: Math.min(12, Math.max(3, Math.ceil(m.due / 3))), dom: 'savoir', energy: 1, places: ALL, screen: true, due: 2, action: { kind: 'know', id: m.id } });
-    out.push({ id: `k:new:${m.id}`, title: m.seen ? `6 nouvelles cartes : ${m.title}` : `Découvrir : ${m.title}`, why: m.seen ? `${m.seen} cartes vues` : 'Un nouveau domaine', min: 6, dom: 'savoir', energy: 1, places: ALL, screen: true, action: { kind: 'know', id: m.id }, like: m.id === 'montagne' ? 'montagne' : undefined });
+    if (m.due) out.push({ id: `k:rev:${m.id}`, title: `Réviser : ${m.title}`, why: `${m.due} carte${m.due > 1 ? 's' : ''} à revoir`, goal: KNOW_GOAL[m.id], min: Math.min(12, Math.max(3, Math.ceil(m.due / 3))), dom: 'savoir', energy: 1, places: ALL, screen: true, due: 2, action: { kind: 'know', id: m.id } });
+    out.push({ id: `k:new:${m.id}`, title: m.seen ? `6 nouvelles cartes : ${m.title}` : `Découvrir : ${m.title}`, why: m.seen ? `${m.seen} cartes vues` : 'Un nouveau domaine', min: 6, dom: 'savoir', energy: 1, places: ALL, screen: true, action: { kind: 'know', id: m.id }, like: m.id === 'montagne' ? 'montagne' : undefined, goal: KNOW_GOAL[m.id] });
   }
   // corps
   const tr = trainingState();
@@ -175,15 +231,46 @@ export function catalog(profile) {
   out.push({ id: 'c:nuque', title: 'Routine nuque et haut du dos', why: zones.has('nuque') ? 'Ta zone sensible' : 'Relâcher puis renforcer', min: progMin('nuque'), dom: 'corps', energy: 1, places: ['maison', 'bureau', 'salle'], screen: true, action: { kind: 'prog', id: 'nuque' }, zone: 'nuque' });
   out.push({ id: 'c:souplesse', title: 'Souplesse : tout le corps', why: 'Douze étirements doux', min: progMin('souplesse'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'souplesse' }, evening: true });
   if (zones.has('epaule')) out.push({ id: 'c:epaule', title: 'Routine épaule', why: 'Stabilité et mobilité', min: progMin('epaule'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'epaule' }, zone: 'epaule' });
+  out.push({ id: 'c:sm5', title: 'Réveil express, sans matériel', why: 'Cinq minutes pour tout le corps', min: 5, dom: 'corps', energy: 1, places: ['maison', 'dehors', 'salle'], screen: true, action: { kind: 'prog', id: 'sm5' } });
   if (!trainedToday) {
+    out.push({ id: 'c:sm10', title: 'Circuit sans matériel', why: 'Jambes, poussée, dos, gainage', min: 10, dom: 'corps', energy: 2, places: ['maison', 'dehors', 'salle'], screen: true, action: { kind: 'prog', id: 'sm10' } });
+    out.push({ id: 'c:sm20', title: 'Séance au poids du corps', why: 'Une vraie séance, sans salle', min: 20, dom: 'corps', energy: 2, places: ['maison', 'dehors'], screen: true, action: { kind: 'prog', id: 'sm20' } });
     if (mat.has('salle')) { const last = [...tr.log].reverse().find((e) => /^salle/.test(e.prog || '')); const pid = last?.prog || 'salle3'; out.push({ id: `c:${pid}`, title: 'Ta séance de salle', why: 'Prochaine séance du programme', min: progMin(pid), dom: 'corps', energy: 3, places: ['salle'], screen: true, action: { kind: 'prog', id: pid } }); }
     if (mat.has('halteres') || mat.has('elastiques')) out.push({ id: 'c:maison', title: 'Séance à la maison', why: 'Haltères et élastiques', min: progMin('maison'), dom: 'corps', energy: 2, places: ['maison'], screen: true, action: { kind: 'prog', id: 'maison' } });
   }
   // hors écran
   for (const a of LIFE) out.push({ ...a, action: a.action || { kind: 'timer' } });
   // liste perso
-  for (const p of loadPerso()) out.push({ id: `p:${p.id}`, title: p.title, why: 'De ta liste', min: p.min || 15, dom: 'perso', energy: p.energy || 1, places: p.places?.length ? p.places : ALL, screen: false, action: { kind: 'timer' }, mine: true });
+  for (const p of loadPerso()) out.push({ id: `p:${p.id}`, title: p.title, why: 'De ta liste', min: p.min || 15, dom: 'perso', energy: p.energy || 1, places: p.places?.length ? p.places : ALL, screen: false, action: { kind: 'timer' }, mine: true, tag: p.tag });
   return out;
+}
+
+// ---------- avancement réel : une activité ne disparaît que quand elle est faite ----------
+const dayStart = () => new Date().setHours(0, 0, 0, 0);
+const reviewedToday = (st) => Object.values(st?.cards || {}).filter((c) => (c.last_review || 0) >= dayStart()).length;
+export function startedToday() { const t0 = dayStart(); return new Set(loadEvents().filter((e) => e.type === 'start' && e.t >= t0).map((e) => e.id)); }
+const stateKey = (act) => (act.kind === 'know' ? `lagom-know-${act.id}-mirror` : act.kind === 'lang' ? `${LANGS[act.code]?.storeKey}-mirror` : null);
+// what the module looked like when « Faire » was touched, to measure what was done since
+export function baseOf(a) { const k = stateKey(a.action || {}); if (!k) return {}; const st = read(k, null); return { intro: st?.introduced?.length || 0, rev: reviewedToday(st) }; }
+function lastStart(id) { const t0 = dayStart(); return loadEvents().filter((e) => e.type === 'start' && e.id === id && e.t >= t0).pop(); }
+export function progressOf(a) {
+  const act = a.action || {};
+  if (act.kind === 'know' || act.kind === 'lang') {
+    const st = read(stateKey(act), null); const b = lastStart(a.id)?.base || { intro: 0, rev: 0 };
+    const n = Math.max(0, (st?.introduced?.length || 0) - (b.intro || 0)) + Math.max(0, reviewedToday(st) - (b.rev || 0));
+    if (/:rev:/.test(a.id)) { const due = dueOf(st); return { n, total: Math.max(1, n + due), complete: due === 0 }; }
+    if (/:story:/.test(a.id)) return null;
+    const total = act.kind === 'know' ? 6 : 10;
+    return { n: Math.min(n, total), total, complete: n >= total };
+  }
+  if (act.kind === 'prog') { const ok = trainingState().log.some((e) => e.date === today() && e.prog === act.id); return { n: ok ? 1 : 0, total: 1, complete: ok }; }
+  return null;
+}
+// when a started activity is actually finished, it counts in the day's review
+function syncCompletions(profile) {
+  const started = startedToday(); if (!started.size) return;
+  const t0 = dayStart(); const doneIds = new Set(loadEvents().filter((e) => e.type === 'do' && e.t >= t0).map((e) => e.id));
+  for (const a of catalog(profile)) if (started.has(a.id) && !doneIds.has(a.id)) { const p = progressOf(a); if (p?.complete) track('do', { id: a.id, dom: a.dom, min: a.min }); }
 }
 
 // ---------- le moteur ----------
@@ -191,11 +278,14 @@ const GOAL_DOM = { culture: 'savoir', forme: 'corps', langues: 'langue', social:
 function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; }
 
 export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exclude = [], count = 3, hour = new Date().getHours() }) {
+  syncCompletions(profile);
+  const started = startedToday();
   const goals = new Set(profile.goals || []), likes = new Set(profile.likes || []);
   const wantDom = new Set([...goals].map((g) => GOAL_DOM[g]));
   const ev = loadEvents().filter((e) => Date.now() - e.t < 14 * 864e5);
   const doneToday = new Set(ev.filter((e) => e.type === 'do' && new Date(e.t).toDateString() === new Date().toDateString()).map((e) => e.id));
   const part = hour < 11 ? 'matin' : hour < 14 ? 'midi' : hour < 18 ? 'aprem' : hour < 21 ? 'soir' : 'nuit';
+  const learned = habits(), tags = tagScores(profile);
   const scored = [];
   for (const a of catalog(profile)) {
     if (exclude.includes(a.id) || doneToday.has(a.id)) continue;
@@ -207,6 +297,7 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     if (a.goal && goals.has(a.goal)) s += 0.8;
     if (a.like && likes.has(a.like)) s += 0.8;
     if (a.mine) s += 1;
+    if (started.has(a.id)) { a.progress = progressOf(a); s += 2.5; }
     if (a.due) s += a.due;
     if (a.zone && (profile.zones || []).includes(a.zone)) s += 0.8;
     // le moment de la journée
@@ -221,6 +312,8 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     // ce que tu passes souvent descend, ce que tu fais monte
     const skips = ev.filter((e) => e.type === 'skip' && e.id === a.id).length, dos = ev.filter((e) => e.type === 'do' && e.id === a.id).length;
     s += -0.45 * skips + 0.15 * Math.min(dos, 4);
+    const hb = learned[a.dom + '|' + part]; if (hb && hb.do + hb.skip >= 3) s += ((hb.do + 1) / (hb.do + hb.skip + 2) - 0.5) * 2;
+    if (a.tag && tags[a.tag]) s += Math.max(-1, Math.min(1.5, tags[a.tag] * 0.3));
     s += 0.5 * hash(a.id + today() + hour); // variété d'un jour à l'autre
     scored.push({ ...a, score: s });
   }
@@ -254,3 +347,74 @@ export function streak() {
   return n;
 }
 export const DOM_FR = { langue: 'Langues', savoir: 'Savoir', corps: 'Corps', vie: 'Quotidien', perso: 'Ma liste' };
+
+// ---------- en cours / récent : ce qu'on a ouvert ces 14 derniers jours ----------
+export function recentItems(max = 6) {
+  const seen = new Map();
+  const add = (key, t) => { if (!seen.has(key) || seen.get(key) < t) seen.set(key, t); };
+  for (const e of loadEvents()) {
+    if (Date.now() - e.t > 14 * 864e5 || !e.id || !['open', 'do', 'start'].includes(e.type)) continue;
+    let m;
+    if ((m = /^lang:(\w+)$/.exec(e.id)) || (m = /^l:\w+:(\w+)$/.exec(e.id))) add('lang:' + m[1], e.t);
+    else if ((m = /^know:(\w+)$/.exec(e.id)) || (m = /^k:\w+:(\w+)$/.exec(e.id))) add('know:' + m[1], e.t);
+    else if ((m = /^prog:(\w+)$/.exec(e.id)) || (m = /^c:(\w+)$/.exec(e.id))) add('prog:' + m[1], e.t);
+  }
+  for (const e of trainingState().log) if (e.prog) add('prog:' + e.prog, new Date(e.date + 'T12:00:00').getTime());
+  return [...seen.entries()].sort((a, b) => b[1] - a[1]).slice(0, max).map(([key, t]) => {
+    const [kind, id] = key.split(':');
+    if (kind === 'lang') { const l = langStatus().find((x) => x.code === id); return l && { key, kind, id, t, title: l.native, sub: l.due ? `${l.due} mot${l.due > 1 ? 's' : ''} à revoir` : `${l.known} mots appris`, dom: 'langue' }; }
+    if (kind === 'know') { const k = knowStatus().find((x) => x.id === id); return k && { key, kind, id, t, title: k.title, sub: k.due ? `${k.due} carte${k.due > 1 ? 's' : ''} à revoir` : `${k.seen} cartes vues`, dom: 'savoir' }; }
+    const p = PROGRAMS.find((x) => x.id === id); return p && { key, kind, id, t, title: p.title.split(' · ')[0], sub: p.place.split(' · ').slice(0, 2).join(' · '), dom: 'corps' };
+  }).filter(Boolean);
+}
+
+// ---------- ce que Lagom apprend sur la personne ----------
+export { TAG_FR };
+export const loadTaste = () => read('lagom-taste', { tags: {}, seen: {}, no: [] });
+const saveTaste = (t) => write('lagom-taste', t);
+export function tagScores(profile) {
+  const t = loadTaste(), sc = { ...t.tags };
+  for (const l of profile.likes || []) if (LIKE_TAG[l]) sc[LIKE_TAG[l]] = (sc[LIKE_TAG[l]] || 0) + 1;
+  for (const g of profile.goals || []) if (GOAL_TAG[g]) sc[GOAL_TAG[g]] = (sc[GOAL_TAG[g]] || 0) + 0.5;
+  return sc;
+}
+// one discovery a day: mostly what fits the person, sometimes something new to widen the circle
+export function dailyDiscovery(profile, shift = 0) {
+  const t = loadTaste(), sc = tagScores(profile);
+  const pool = DISCOVER.filter((d) => !t.no.includes(d.id) && !t.seen[d.id]);
+  if (!pool.length) return null;
+  const explore = hash('explore' + today()) < 0.3; // un jour sur trois environ : un domaine jamais essayé
+  const ranked = pool.map((d) => ({ d, s: (explore ? -(sc[d.tag] || 0) * 0.5 : (sc[d.tag] || 0)) + hash(d.id + today()) * 1.5 })).sort((a, b) => b.s - a.s);
+  return { ...ranked[Math.min(shift, ranked.length - 1)].d, explore };
+}
+export function reactDiscovery(d, how) {
+  const t = loadTaste();
+  t.tags[d.tag] = (t.tags[d.tag] || 0) + (how === 'yes' ? 2 : how === 'no' ? -2 : 0);
+  t.seen[d.id] = how;
+  if (how === 'no') t.no.push(d.id);
+  saveTaste(t);
+  if (how === 'yes') { const p = loadPerso(); if (!p.some((x) => x.id === 'd-' + d.id)) savePerso([...p, { id: 'd-' + d.id, title: `${d.title} : ${d.step}`, min: d.min, tag: d.tag }]); }
+  track('discover-' + how, { id: d.id, dom: d.tag });
+}
+export const discoveryReacted = (d) => !!loadTaste().seen[d.id];
+
+// patterns learnt from what the person does and passes, by domain and moment of the day
+const partOf = (h) => (h < 11 ? 'matin' : h < 14 ? 'midi' : h < 18 ? 'aprem' : h < 21 ? 'soir' : 'nuit');
+export function habits() {
+  const ev = loadEvents().filter((e) => Date.now() - e.t < 30 * 864e5 && (e.type === 'do' || e.type === 'skip') && e.dom);
+  const m = {};
+  for (const e of ev) { const k = e.dom + '|' + partOf(new Date(e.t).getHours()); m[k] = m[k] || { do: 0, skip: 0 }; m[k][e.type]++; }
+  return m;
+}
+export function learnt(profile) {
+  const h = habits(), out = [];
+  const dom = {}; for (const [k, v] of Object.entries(h)) { const d = k.split('|')[0]; dom[d] = dom[d] || { do: 0, skip: 0 }; dom[d].do += v.do; dom[d].skip += v.skip; }
+  const fav = Object.entries(dom).filter(([, v]) => v.do >= 2).sort((a, b) => b[1].do - a[1].do)[0];
+  if (fav) out.push(`Ce que tu fais le plus : ${DOM_FR[fav[0]] || fav[0]}.`);
+  const best = Object.entries(h).filter(([, v]) => v.do >= 2).sort((a, b) => (b[1].do / (b[1].do + b[1].skip)) - (a[1].do / (a[1].do + a[1].skip)))[0];
+  const PART = { matin: 'le matin', midi: 'le midi', aprem: 'l’après-midi', soir: 'le soir', nuit: 'tard le soir' };
+  if (best) out.push(`Tu acceptes surtout ${DOM_FR[best[0].split('|')[0]]?.toLowerCase() || ''} ${PART[best[0].split('|')[1]]}.`);
+  const sc = Object.entries(loadTaste().tags).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([t]) => TAG_FR[t]);
+  if (sc.length) out.push(`Tu t’intéresses à ${sc.join(', ')}.`);
+  return out;
+}

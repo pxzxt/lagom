@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
   today, addDays, parseDay, ymd, toMin, fromMin, nowMin, longDate, fmtDur, DAYS, MONTHS, tasksOn, freeSlots, currentSlot, exportIcs,
-  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, dayStats, streak, loadEvents, DOM_FR,
+  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
 } from './life.js';
 import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
@@ -24,6 +24,8 @@ const IC = {
   cal: sv(<><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M12 13v5M9.5 15.5h5" /></>),
 };
 
+// keep the first snapshot of the day: « Continuer » must not reset the progress
+const lastStartBase = (a) => { const t0 = new Date().setHours(0, 0, 0, 0); const prev = loadEvents().find((e) => e.type === 'start' && e.id === a.id && e.t >= t0); return prev?.base || baseOf(a); };
 const toggle = (list, v) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
 const uid = () => Math.random().toString(36).slice(2, 10);
 const hello = () => { const h = new Date().getHours(); return h < 5 ? 'Bonne nuit' : h < 12 ? 'Bonjour' : h < 18 ? 'Bon après-midi' : 'Bonsoir'; };
@@ -122,8 +124,75 @@ function Card({ a, onDo, onSkip }) {
       <div class="sh-card-top"><span class={'sh-dom d-' + a.dom}>{DOM_FR[a.dom]}{a.screen ? '' : ' · sans écran'}</span><span class="sh-dur num">{fmtDur(a.min)}</span></div>
       <h3 class="sh-card-title">{a.title}</h3>
       <p class="sh-why">{a.why}</p>
-      <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>Faire</button><button class="btn btn-ghost btn-small" onClick={() => onSkip(a)}>Passer</button></div>
+      {a.progress && <div class="sh-prog" role="progressbar" aria-valuemin="0" aria-valuemax={a.progress.total} aria-valuenow={a.progress.n} aria-label="Avancement"><i style={`width:${Math.round((a.progress.n / a.progress.total) * 100)}%`} /><span class="num">{a.progress.total > 1 ? `${a.progress.n} / ${a.progress.total}` : 'Commencée'}</span></div>}
+      <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button></div>
     </article>
+  );
+}
+
+function Recent({ items, onOpen, title = 'Reprendre' }) {
+  if (!items.length) return null;
+  return (
+    <section class="sh-recent">
+      <h2 class="sh-h2">{title}</h2>
+      <div class="sh-recent-row">{items.map((r) => <button class="paper sh-rc" onClick={() => onOpen(r)}><span class={'sh-dom d-' + r.dom}>{DOM_FR[r.dom]}</span><strong>{r.title}</strong><span>{r.sub}</span></button>)}</div>
+    </section>
+  );
+}
+const openRecent = (go) => (r) => { track('open', { id: (r.kind === 'prog' ? 'prog:' : r.kind + ':') + r.id, dom: r.dom }); go(r.kind === 'lang' ? { kind: 'lang', code: r.id } : r.kind === 'know' ? { kind: 'know', id: r.id } : { kind: 'prog', id: r.id }); };
+
+function Challenge({ profile }) {
+  const [shift, setShift] = useState(0);
+  const [, redraw] = useState(0);
+  const c = dailyChallenge(profile, shift);
+  if (!c) return null;
+  const done = challengeDone(c.id);
+  return (
+    <section class={'paper sh-challenge' + (done ? ' done' : '')}>
+      <p class="sh-kicker">Défi du jour · dans la vraie vie</p>
+      <p class="sh-challenge-t">{c.text}</p>
+      {done ? <p class="sh-note">{IC.check} Relevé. Bravo.</p> : (
+        <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom }); redraw((x) => x + 1); }}>C’est fait</button>{shift === 0 && <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); setShift(1); }}>Un autre défi</button>}</div>
+      )}
+    </section>
+  );
+}
+
+function Discovery({ profile, setTab }) {
+  const [shift, setShift] = useState(0);
+  const [said, setSaid] = useState(null);
+  const d = dailyDiscovery(profile, shift);
+  if (!d) return null;
+  const react = (how) => { reactDiscovery(d, how); setSaid(how); };
+  return (
+    <section class="paper sh-discover rise" key={d.id}>
+      <p class="sh-kicker">Découverte du jour{d.explore ? ' · nouveau pour toi' : ''}</p>
+      <h2 class="sh-disc-t">{d.title}</h2>
+      <p class="sh-disc-h">{d.hook}</p>
+      <p class="sh-disc-s"><strong>Premier pas · {fmtDur(d.min)}</strong> {d.step}</p>
+      {said === 'yes' ? <p class="sh-note">Ajouté à ta liste « Quand j’ai du temps ». Lagom te le proposera dans un temps libre. <button class="link-btn" onClick={() => setTab('day')}>Voir</button></p>
+        : said === 'no' ? <p class="sh-note">Noté, Lagom ne te proposera plus ce genre de chose aussi souvent.</p>
+        : <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => react('yes')}>Ça m’intéresse</button><button class="btn btn-ghost btn-small" onClick={() => react('no')}>Pas pour moi</button>{shift < 2 && <button class="link-btn" onClick={() => setShift(shift + 1)}>Une autre</button>}</div>}
+    </section>
+  );
+}
+
+function Evening({ profile, setTab, goTomorrow }) {
+  const [tasks, setT] = useState(loadTasks);
+  const n = nowMin();
+  const open = tasksOn(tasks, today()).filter((t) => !t.done?.[today()] && (!t.time || toMin(t.time) + (t.dur || 30) <= n));
+  const st = dayStats(), sk = streak();
+  const later = (t) => { const tm = addDays(today(), 1); const nt = t.repeat === 'none' ? tasks.map((x) => (x.id === t.id ? { ...x, date: tm } : x)) : tasks.map((x) => (x.id === t.id ? { ...x, skip: { ...(x.skip || {}), [today()]: true } } : x)).concat([{ ...t, id: uid(), date: tm, repeat: 'none', skip: {}, done: {} }]); saveTasks(nt); setT(nt); track('task-later'); };
+  return (
+    <section class="paper sh-box sh-evening">
+      <h2 class="sh-h2">Bilan du soir</h2>
+      <p class="sh-big num">{st.done} <span>activité{st.done > 1 ? 's' : ''} au lieu de scroller · {fmtDur(st.minutes)}{sk ? ` · série de ${sk} jour${sk > 1 ? 's' : ''}` : ''}</span></p>
+      {open.length > 0 && <>
+        <p class="sh-note">Pas encore fait aujourd’hui :</p>
+        {open.map((t) => <div class="sh-perso"><span>{t.title}</span><button class="link-btn" onClick={() => later(t)}>Reporter à demain</button></div>)}
+      </>}
+      <div class="sh-actions" style="margin-top:14px"><button class="btn btn-primary btn-small" onClick={goTomorrow}>Préparer demain</button><button class="link-btn" onClick={() => setTab('me')}>Mon bilan complet</button></div>
+    </section>
   );
 }
 
@@ -131,6 +200,8 @@ function Now({ profile, go, setTab }) {
   const tasks = loadTasks();
   const slot = currentSlot(tasks, profile);
   const ck = loadCheckin();
+  const [ck0] = useState(!!ck);
+  const [editCk, setEditCk] = useState(false);
   const [place, setPlace] = useState(ck?.place || 'maison');
   const [energy, setEnergy] = useState(ck?.energy || 2);
   const [avail, setAvail] = useState(() => (slot?.now ? Math.max(5, snapAvail(Math.min(slot.to - slot.from, 120))) : 30));
@@ -140,33 +211,40 @@ function Now({ profile, go, setTab }) {
   const shown = useRef(new Set());
   useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom }); } }, [list]);
   const ctx = { place, energy };
-  const doIt = (a) => { saveCheckin(ctx); track('do', { id: a.id, dom: a.dom, min: a.min, ...ctx }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now() }); else go(a.action); };
+  const doIt = (a) => { saveCheckin(ctx); track('start', { id: a.id, dom: a.dom, min: a.min, ...ctx, base: lastStartBase(a) }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now() }); else go(a.action); };
   const skip = (a) => { track('skip', { id: a.id, dom: a.dom, ...ctx }); setSkipped((s) => [...s, a.id]); };
   const next = tasksOn(tasks, today()).filter((t) => !t.time || toMin(t.time) + (t.dur || 30) > nowMin()).slice(0, 4);
   const st = dayStats(), sk = streak();
+  const evening = new Date().getHours() >= 19 || nowMin() >= toMin(profile.sleep) - 180;
   return (
     <main class="page sh-page rise">
       <p class="sh-kicker">{longDate(today())}</p>
       <h1 class="sh-h1">{hello()}{profile.name ? `, ${profile.name}` : ''}.</h1>
       <p class="sh-lead">{slot?.now ? <>Tu es libre jusqu’à <strong class="num">{fromMin(slot.to)}</strong>. Voilà ce qui vaut le coup.</> : slot ? <>Prochain temps libre à <strong class="num">{fromMin(slot.from)}</strong>. Si tu as un moment quand même :</> : 'Ta journée est pleine. Si tu as un moment quand même :'}</p>
-      <div class="sh-checkin">
+      {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}</span><em>Modifier</em></button>}
+      {editCk && <div class="sh-checkin">
         <div><span class="sh-label">Où es-tu ?</span><Chips label="Où es-tu" options={PLACES} value={place} onChange={(v) => { setPlace(v); saveCheckin({ place: v, energy }); }} /></div>
         <div><span class="sh-label">Ton énergie</span><Chips label="Énergie" options={ENERGY} value={energy} onChange={(v) => { setEnergy(v); saveCheckin({ place, energy: v }); }} /></div>
         <div><span class="sh-label">Temps devant toi</span><Chips label="Temps disponible" options={AVAIL} value={avail} onChange={setAvail} /></div>
-      </div>
-      {active && <Active a={active} onEnd={(ok) => { track(ok ? 'finish' : 'stop', { id: active.id, dom: active.dom }); setActive(null); }} />}
+        <button class="btn btn-dark btn-small" style="justify-self:start;margin-top:12px" onClick={() => { saveCheckin({ place, energy }); setEditCk(false); }}>OK</button>
+      </div>}
+      {active && <Active a={active} onEnd={(ok) => { if (ok) track('do', { id: active.id, dom: active.dom, min: active.min, ...ctx }); else track('stop', { id: active.id, dom: active.dom }); setActive(null); }} />}
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
+      {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
+      <Challenge profile={profile} />
+      <Discovery profile={profile} setTab={setTab} />
+      <Recent items={recentItems(4)} onOpen={openRecent(go)} title="Reprendre où tu en étais" />
       <div class="sh-two">
         <section class="paper sh-box">
           <div class="sh-box-head"><h2 class="sh-h2">Aujourd’hui</h2><button class="link-btn" onClick={() => setTab('day')}>Ma journée</button></div>
           {next.length ? next.map((t) => <p class="sh-mini"><span class="num">{t.time || '—'}</span>{t.title}</p>) : <p class="sh-note">Rien de prévu. <button class="link-btn" onClick={() => setTab('day')}>Ajouter une tâche</button></p>}
         </section>
-        <section class="paper sh-box">
+        {!evening && <section class="paper sh-box">
           <div class="sh-box-head"><h2 class="sh-h2">Au lieu de scroller</h2><button class="link-btn" onClick={() => setTab('me')}>Bilan</button></div>
           <p class="sh-big num">{st.done} <span>activité{st.done > 1 ? 's' : ''} · {fmtDur(st.minutes)}</span></p>
           <p class="sh-note">{sk ? `Série : ${sk} jour${sk > 1 ? 's' : ''} d’affilée.` : 'Fais une activité pour lancer ta série.'}</p>
-        </section>
+        </section>}
       </div>
     </main>
   );
@@ -180,7 +258,7 @@ function TaskSheet({ init, onSave, onDelete, onClose }) {
   return (
     <div class="sh-sheet-wrap" onClick={(e) => e.target === e.currentTarget && onClose()}>
       <section class="sh-sheet rise" role="dialog" aria-label={isNew ? 'Nouvelle tâche' : 'Modifier la tâche'}>
-        <h2 class="sh-h2">{isNew ? 'Nouvelle tâche' : 'Modifier'}</h2>
+        <div class="sh-sheet-head"><button class="link-btn" onClick={onClose}>Annuler</button><h2 class="sh-h2">{isNew ? 'Nouvelle tâche' : 'Modifier'}</h2><button class="btn btn-primary btn-small" disabled={!t.title.trim()} onClick={() => onSave({ ...t, title: t.title.trim() })}>OK</button></div>
         <label class="sh-field"><span>Quoi ?</span><input value={t.title} placeholder="Appeler le garage, sport, réunion…" onInput={(e) => set('title')(e.currentTarget.value)} /></label>
         <div class="sh-row2">
           <label class="sh-field"><span>Jour</span><input type="date" value={t.date} onInput={(e) => set('date')(e.currentTarget.value)} /></label>
@@ -192,7 +270,6 @@ function TaskSheet({ init, onSave, onDelete, onClose }) {
         <Chips label="Catégorie" options={CATS} value={t.cat} onChange={set('cat')} />
         <div class="sh-actions" style="margin-top:20px">
           <button class="btn btn-primary btn-small" disabled={!t.title.trim()} onClick={() => onSave({ ...t, title: t.title.trim() })}>Enregistrer</button>
-          <button class="btn btn-ghost btn-small" onClick={onClose}>Annuler</button>
           {!isNew && <button class="btn btn-ghost btn-small" onClick={() => exportIcs([t], 'lagom-' + t.title.slice(0, 20).replace(/\W+/g, '-'))}>{IC.cal} Calendrier de l’iPad</button>}
         </div>
         {!isNew && <div class="sh-actions" style="margin-top:10px">
@@ -250,7 +327,7 @@ function Day({ profile, go, startDay }) {
         <strong>{t.title}</strong>
         <span>{t.time ? `${t.time} – ${fromMin(toMin(t.time) + (t.dur || 30))}` : 'Dans la journée'}{t.repeat !== 'none' ? ' · ' + REPEATS.find((r) => r[0] === t.repeat)[1].toLowerCase() : ''}</span>
       </button>
-      {t.action && !t.done?.[day] && <button class="btn btn-ghost btn-small" onClick={() => { track('do', { id: 'task:' + t.id, dom: t.cat, min: t.dur }); go(t.action); }}>Faire</button>}
+      {t.action && !t.done?.[day] && <button class="btn btn-ghost btn-small" onClick={() => { track('start', { id: 'task:' + t.id, dom: t.cat, min: t.dur }); go(t.action); }}>Faire</button>}
     </div>
   );
   return (
@@ -296,17 +373,19 @@ function Day({ profile, go, startDay }) {
 }
 
 // ---------- Apprendre ----------
-function Learn({ know, setKnow }) {
+const BADGE = { culture: '✦', pensee: '?', montagne: '▲', finances: '€', networking: '◎', quotidien: '⌂' };
+function Learn({ know, setKnow, go }) {
+  const [sub, setSub] = useState(null);
   if (know) return <div class="sh-full"><KnowledgeApp id={know} onSwitch={() => setKnow(null)} switchLabel="← Apprendre" /></div>;
   const langs = langStatus(), mods = knowStatus();
   const metaOf = (id) => MODULES.find((m) => m.id === id) || {};
-  return (
+  if (sub === 'langs') return (
     <main class="page sh-page rise">
-      <h1 class="sh-h1">Apprendre</h1>
-      <p class="sh-lead">Tout ton savoir au même endroit. Chaque domaine garde ses progrès et sa mémoire de révision.</p>
-      <h2 class="sh-h2" style="margin-top:26px">Langues</h2>
-      <div class="sh-grid">
-        {langs.map((l) => (
+      <button class="link-btn" onClick={() => setSub(null)}>← Apprendre</button>
+      <h1 class="sh-h1">Langues</h1>
+      <p class="sh-lead">Mots dans l’ordre de fréquence, histoires, dialogues et une voix hors ligne. Chaque langue garde sa progression.</p>
+      <div class="sh-grid" style="margin-top:22px">
+        {[...langs].sort((a, b) => b.known - a.known).map((l) => (
           <button class="paper sh-tile" onClick={() => { track('open', { id: 'lang:' + l.code, dom: 'langue' }); openLanguage(l.code); }}>
             <Flag code={l.code} size={30} />
             <span class="sh-tile-t" lang={l.code}>{l.native}</span>
@@ -315,18 +394,29 @@ function Learn({ know, setKnow }) {
           </button>
         ))}
       </div>
-      <h2 class="sh-h2" style="margin-top:30px">Savoirs et skills</h2>
+    </main>
+  );
+  const started = langs.filter((l) => l.known), dueL = started.reduce((a, l) => a + l.due, 0);
+  return (
+    <main class="page sh-page rise">
+      <h1 class="sh-h1">Apprendre</h1>
+      <Recent items={recentItems(4).filter((r) => r.kind !== 'prog')} onOpen={openRecent(go)} />
+      <h2 class="sh-h2" style="margin-top:26px">Domaines</h2>
       <div class="sh-grid">
+        <button class="paper sh-tile sh-tile-langs" onClick={() => setSub('langs')}>
+          <span class="sh-flags">{langs.map((l) => <Flag code={l.code} size={20} />)}</span>
+          <span class="sh-tile-t">Langues</span>
+          <span class="sh-tile-s">Suédois, russe, français, italien, espagnol, chinois, anglais</span>
+          <span class="sh-tile-m num">{started.length ? `${started.length} commencée${started.length > 1 ? 's' : ''}${dueL ? ` · ${dueL} mot${dueL > 1 ? 's' : ''} à revoir` : ''}` : '7 langues'}</span>
+        </button>
         {mods.map((m) => (
           <button class="paper sh-tile" onClick={() => { track('open', { id: 'know:' + m.id, dom: 'savoir' }); setKnow(m.id); }}>
-            <span class="know-badge" aria-hidden="true">{m.id === 'culture' ? '✦' : m.id === 'pensee' ? '?' : m.id === 'montagne' ? '▲' : '•'}</span>
+            <span class="know-badge" aria-hidden="true">{BADGE[m.id] || '•'}</span>
             <span class="sh-tile-t">{m.title}</span>
             <span class="sh-tile-s">{metaOf(m.id).blurb}</span>
             <span class="sh-tile-m num">{m.seen ? `${m.seen} cartes vues${m.due ? ` · ${m.due} à revoir` : ''}` : 'Découvrir'}</span>
           </button>
         ))}
-        <div class="sh-tile sh-soon"><span class="sh-tile-t">Networking et relations</span><span class="sh-tile-s">Bientôt</span></div>
-        <div class="sh-tile sh-soon"><span class="sh-tile-t">Vie quotidienne</span><span class="sh-tile-s">Bientôt</span></div>
       </div>
     </main>
   );
@@ -334,7 +424,27 @@ function Learn({ know, setKnow }) {
 
 // ---------- Moi ----------
 function Me({ profile, setProfile }) {
+  const [editing, setEditing] = useState(false);
   const set = (k) => (v) => { const p = { ...profile, [k]: v }; saveProfile(p); setProfile(p); };
+  if (editing) return (
+    <main class="page sh-page rise">
+      <button class="link-btn" onClick={() => setEditing(false)}>← Moi</button>
+      <h1 class="sh-h1">Mon profil</h1>
+      <p class="sh-lead">Ce que tu changes ici modifie tout de suite les propositions.</p>
+      <section class="paper sh-box">
+        <label class="sh-field"><span>Prénom</span><input value={profile.name} onChange={(e) => set('name')(e.currentTarget.value)} /></label>
+        <div class="sh-row2">
+          <label class="sh-field"><span>Lever</span><input type="time" value={profile.wake} onChange={(e) => set('wake')(e.currentTarget.value)} /></label>
+          <label class="sh-field"><span>Coucher</span><input type="time" value={profile.sleep} onChange={(e) => set('sleep')(e.currentTarget.value)} /></label>
+        </div>
+      </section>
+      <section class="paper sh-box"><h2 class="sh-h2">Objectifs</h2><Chips label="Objectifs" multi options={GOALS} value={profile.goals} onChange={set('goals')} /></section>
+      <section class="paper sh-box"><h2 class="sh-h2">Ce que tu aimes</h2><Chips label="Goûts" multi options={LIKES} value={profile.likes} onChange={set('likes')} /></section>
+      <section class="paper sh-box"><h2 class="sh-h2">Matériel de sport</h2><Chips label="Matériel" multi options={MATERIAL} value={profile.material} onChange={set('material')} /></section>
+      <section class="paper sh-box"><h2 class="sh-h2">Langues</h2><Chips label="Langues" multi options={langStatus().map((l) => [l.code, l.name[0].toUpperCase() + l.name.slice(1)])} value={profile.langs} onChange={set('langs')} /></section>
+      <section class="paper sh-box"><h2 class="sh-h2">Zones à ménager</h2><p class="sh-note" style="margin:-4px 0 10px">Reste sur cet appareil.</p><Chips label="Zones" multi options={ZONES} value={profile.zones} onChange={set('zones')} /></section>
+    </main>
+  );
   const st = dayStats(), sk = streak();
   const days = Array.from({ length: 7 }, (_, i) => addDays(today(), i - 6));
   const per = days.map((d) => dayStats(d).minutes); const max = Math.max(30, ...per);
@@ -353,21 +463,16 @@ function Me({ profile, setProfile }) {
       <section class="paper sh-box">
         <h2 class="sh-h2">Tes propositions sur 7 jours</h2>
         <p class="sh-note num">{dos} faite{dos > 1 ? "s" : ""} · {skips} passée{skips > 1 ? "s" : ""}{dos + skips ? ` · ${Math.round((dos / (dos + skips)) * 100)} % acceptées` : ''}</p>
+        <p class="sh-note num">{ev.filter((e) => e.type === 'challenge-done').length} défi(s) relevé(s) dans la vraie vie</p>
         {top.length > 0 && <p class="sh-note">Ce que tu fais le plus : {top.map(([d, n]) => `${DOM_FR[d] || d} (${n})`).join(', ')}.</p>}
       </section>
       <section class="paper sh-box">
-        <h2 class="sh-h2">Ton profil</h2>
-        <label class="sh-field"><span>Prénom</span><input value={profile.name} onChange={(e) => set('name')(e.currentTarget.value)} /></label>
-        <div class="sh-row2">
-          <label class="sh-field"><span>Lever</span><input type="time" value={profile.wake} onChange={(e) => set('wake')(e.currentTarget.value)} /></label>
-          <label class="sh-field"><span>Coucher</span><input type="time" value={profile.sleep} onChange={(e) => set('sleep')(e.currentTarget.value)} /></label>
-        </div>
-        <span class="sh-label">Objectifs</span><Chips label="Objectifs" multi options={GOALS} value={profile.goals} onChange={set('goals')} />
-        <span class="sh-label">Goûts</span><Chips label="Goûts" multi options={LIKES} value={profile.likes} onChange={set('likes')} />
-        <span class="sh-label">Matériel</span><Chips label="Matériel" multi options={MATERIAL} value={profile.material} onChange={set('material')} />
-        <span class="sh-label">Langues</span><Chips label="Langues" multi options={langStatus().map((l) => [l.code, l.name])} value={profile.langs} onChange={set('langs')} />
-        <span class="sh-label">Zones à ménager</span><Chips label="Zones" multi options={ZONES} value={profile.zones} onChange={set('zones')} />
+        <h2 class="sh-h2">Ce que Lagom a appris sur toi</h2>
+        {learnt(profile).length ? learnt(profile).map((l) => <p class="sh-mini" style="margin-top:8px">{l}</p>) : <p class="sh-note">Encore un peu tôt. Chaque proposition faite ou passée, chaque découverte aimée ou non, affine ce que Lagom te propose.</p>}
       </section>
+      <button class="paper sh-row" onClick={() => setEditing(true)}>
+        <span><strong>Mon profil</strong><em>{[profile.name, `${profile.wake}–${profile.sleep}`, `${profile.goals.length} objectif${profile.goals.length > 1 ? 's' : ''}`, profile.material.length ? profile.material.map((m) => MATERIAL.find((x) => x[0] === m)?.[1]).join(', ') : 'sans matériel'].join(' · ')}</em></span>{IC.right}
+      </button>
       <section class="paper sh-box">
         <h2 class="sh-h2">Calendrier et données</h2>
         <button class="btn btn-ghost btn-small" disabled={!loadTasks().length} onClick={() => exportIcs(loadTasks(), 'lagom-agenda')}>{IC.cal} Envoyer mes tâches au calendrier de l’iPad</button>
@@ -390,7 +495,7 @@ export function Shell() {
   const go = (a) => {
     if (a.kind === 'lang') return openLanguage(a.code, a.start);
     if (a.kind === 'know') { setKnow(a.id); setTab0('learn'); return; }
-    if (a.kind === 'prog') { try { sessionStorage.setItem('lagom-open-prog', a.id); } catch (e) {} setBodyKey((k) => k + 1); setTab0('body'); return; }
+    if (a.kind === 'prog') { track('open', { id: 'prog:' + a.id, dom: 'corps' }); try { sessionStorage.setItem('lagom-open-prog', a.id); } catch (e) {} setBodyKey((k) => k + 1); setTab0('body'); return; }
     if (a.kind === 'tab') { if (a.tomorrow) setDayStart(addDays(today(), 1)); setTab0(a.tab); }
   };
   const item = (id, label, icon) => <button class="nav-item" aria-current={tab === id ? 'page' : undefined} onClick={() => { if (id === 'body' && tab === 'body') setBodyKey((k) => k + 1); setTab(id); }}>{icon}{label}</button>;
@@ -407,7 +512,7 @@ export function Shell() {
       </nav>
       {tab === 'now' && <Now profile={profile} go={go} setTab={setTab} />}
       {tab === 'day' && <Day profile={profile} go={go} startDay={dayStart} key={dayStart || 'd'} />}
-      {tab === 'learn' && <Learn know={know} setKnow={setKnow} />}
+      {tab === 'learn' && <Learn know={know} setKnow={setKnow} go={go} />}
       {tab === 'body' && <div class="sh-full"><TrainingApp key={bodyKey} /></div>}
       {tab === 'me' && <Me profile={profile} setProfile={setProfile} />}
     </div>

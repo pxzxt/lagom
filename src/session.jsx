@@ -653,9 +653,16 @@ function Order({ item, known, onAnswer, onNext }) {
 
 /* ---------- write the word from memory ---------- */
 // Chinese has no keyboard here: the gap is filled by choosing the right word among four
-function Write(props) { return L.noTyping ? <WritePick {...props} /> : <WriteType {...props} />; }
+// by default the gap is filled by choosing among words; typing stays available for those who want it
+const typingOn = () => { try { return localStorage.getItem('lagom-typing') === '1'; } catch (e) { return false; } };
+function Write(props) {
+  const [typing, setTyping] = useState(typingOn);
+  const set = (v) => { try { localStorage.setItem('lagom-typing', v ? '1' : '0'); } catch (e) {} setTyping(v); };
+  if (L.noTyping) return <WritePick {...props} />;
+  return typing ? <WriteType {...props} onPickMode={() => set(false)} /> : <WritePick {...props} onTypeMode={() => set(true)} />;
+}
 
-function WritePick({ item, known, onAnswer, onNext }) {
+function WritePick({ item, known, onAnswer, onNext, onTypeMode }) {
   const w = words[item.w];
   const ex = w.ex[item.ex] || w.ex[0];
   const options = useMemo(() => {
@@ -664,6 +671,12 @@ function WritePick({ item, known, onAnswer, onNext }) {
       .filter((o) => o.f !== ans && o.f.length === ans.length);
     const pick = [];
     for (const o of [...pool.filter((o) => o.same).sort(() => Math.random() - 0.5), ...pool.sort(() => Math.random() - 0.5)]) { if (!pick.includes(o.f)) pick.push(o.f); if (pick.length >= 3) break; }
+    if (pick.length < 3) {
+      // short or rare forms: fall back to words of a close length, same kind first
+      const near = words.filter((x) => x.id !== w.id && (known.has(x.id) || x.id < w.id + 80)).flatMap((x) => x.forms.map((f) => ({ f, same: x.kind.split(' ')[0] === kind })))
+        .filter((o) => o.f !== ans && !/\s/.test(o.f) && Math.abs(o.f.length - ans.length) <= 2);
+      for (const o of [...near.filter((o) => o.same).sort(() => Math.random() - 0.5), ...near.sort(() => Math.random() - 0.5)]) { if (!pick.includes(o.f)) pick.push(o.f); if (pick.length >= 3) break; }
+    }
     return [ans, ...pick].sort(() => Math.random() - 0.5);
   }, [item]);
   const [pick, setPick] = useState(null);
@@ -684,12 +697,13 @@ function WritePick({ item, known, onAnswer, onNext }) {
         {pick !== null && pick !== ex.answer && <p class="rise" role="status" style="margin:10px 0 0;font-size:18px;color:var(--wrong)">It's <strong lang={L.code} class="sv" style="font-size:24px">{rb(ex.answer)}</strong> — {w.en.split(';')[0]}.</p>}
         {pick !== null && pick !== ex.answer && <Mixup right={w.id} other={wordOfForm(pick)} />}
       </div>
+      {pick === null && onTypeMode && <button class="link-btn" style="margin-top:auto" onClick={onTypeMode}>Type the word instead</button>}
       {pick !== null && pick !== ex.answer && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={onNext} autoFocus>Next {Icon.arrow}</button>}
     </div>
   );
 }
 
-function WriteType({ item, known, onAnswer, onNext }) {
+function WriteType({ item, known, onAnswer, onNext, onPickMode }) {
   const w = words[item.w];
   const ex = w.ex[item.ex] || w.ex[0];
   const [val, setVal] = useState('');
@@ -734,6 +748,7 @@ function WriteType({ item, known, onAnswer, onNext }) {
         <div role="group" aria-label="Special letters" style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center">
           {!L.cyrillic && L.keys.map((c) => <button type="button" class="key" aria-label={`Type ${c}`} onMouseDown={(e) => e.preventDefault()} onClick={() => type(c)}>{c}</button>)}
           <button type="button" class="link-btn" disabled={hint} onMouseDown={(e) => e.preventDefault()} onClick={() => { setHint(true); setVal(ex.answer.slice(0, 1)); input.current && input.current.focus(); }}>First letter</button>
+          {onPickMode && <button type="button" class="link-btn" onClick={onPickMode}>Choose from words</button>}
         </div>
       )}
       <div style="min-height:90px;margin-top:24px;max-width:640px">

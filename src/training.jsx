@@ -187,7 +187,7 @@ function Workout({ s, prog, day, onEnd }) {
               <Btn onClick={() => logSet(ex.load ? { kg, reps } : { reps })} style="margin-top:18px;width:100%">Série faite {Icon.arrow}</Btn>
             </>}
             {ex.alt.length > 0 && <div style="margin-top:14px;text-align:center">
-              {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>Machine prise ? Remplacer</button>
+              {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>{ex.place === 'salle' ? 'Machine prise ? Remplacer' : 'Remplacer cet exercice'}</button>
                 : <div class="tr-alts">{ex.alt.map((a) => <button class="choice" onClick={() => replace(a)}>{EX[a].name}</button>)}</div>}
             </div>}
             <MuscleMap id={slot.ex} />
@@ -278,8 +278,8 @@ export function TrainingApp({ onSwitch }) {
   useEffect(() => { load().then(setRaw); }, []);
   if (!s) return <div style="min-height:100vh;background:var(--wall)" />;
   const update = (f) => setRaw((x) => { const v = f(x); save(v); return v; });
-  if (done) return <div class="tr-shell"><Done entry={done} onHome={() => setDone(null)} /></div>;
-  if (run) return <div class="tr-shell"><Workout key={run.day.id + run.n} s={s} prog={run.prog} day={run.day} onEnd={(entry) => {
+  if (done) return <div class="tr-shell tr-run"><Done entry={done} onHome={() => setDone(null)} /></div>;
+  if (run) return <div class="tr-shell tr-run"><Workout key={run.day.id + run.n} s={s} prog={run.prog} day={run.day} onEnd={(entry) => {
     setRun(null);
     if (!entry.ex.length) return;
     const days = run.prog.days; const k = days.findIndex((d) => d.id === run.day.id);
@@ -293,12 +293,10 @@ export function TrainingApp({ onSwitch }) {
     <div class="tr-shell">
       <main class="tr-page rise">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-          <p class="know-kicker" style="margin:0">Corps</p>
+          <h1 class="tr-h1" style="margin:0">Corps</h1>
+          <span class="tr-mini-stat num">{week} séance{week > 1 ? 's' : ''} · 7 jours</span>
           {onSwitch && <button class="btn btn-ghost" style="padding:8px 14px;font-size:14px" onClick={onSwitch}>Changer de matière</button>}
         </div>
-        <h1 class="tr-h1">Musculation et mobilité</h1>
-        <p class="tr-blurb">Des programmes pour la salle et pour la maison, une routine pour ton épaule droite, une pour la nuque et le haut du dos, un corps à toucher pour trouver les bons exercices, un minuteur de repos et un carnet qui te dit quand augmenter la charge.</p>
-        <div class="tr-stats" style="margin-top:14px"><div class="know-stat"><strong class="num">{week}</strong><span>séances sur 7 jours</span></div><div class="know-stat"><strong class="num">{s.log.length}</strong><span>séances en tout</span></div></div>
         <div class="tr-tabs" role="tablist">{[['body', 'Carte du corps'], ['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
         {tab === 'prog' && <div class="tr-grid" style="margin-top:14px">{PROGRAMS.map((p) => <button class={'paper tr-prog' + (p.id === 'epaule' ? ' sh' : '')} onClick={() => setProg(p)}><strong>{p.title}</strong><span class="tr-meta">{p.place}</span><span>{p.blurb}</span></button>)}</div>}
         {tab === 'body' && <BodyExplorer onOpen={setExq} onProg={(id) => setProg(PROGRAMS.find((p) => p.id === id))} />}
