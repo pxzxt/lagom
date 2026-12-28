@@ -5,7 +5,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--use-gl=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     for (w,h,tag) in [(1180,820,'pad'),(390,844,'phone')]:
         ctx=b.new_context(viewport={'width':w,'height':h}, service_workers='block'); pg=ctx.new_page(); pg.on('pageerror', lambda e: errors.append(str(e)))
-        pg.goto('http://localhost:4173/'); pg.wait_for_timeout(400)
+        pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.wait_for_timeout(400)
         pg.evaluate("() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','t:muscu'); }"); pg.reload(); pg.wait_for_timeout(1500)
         pg.screenshot(path=f'/tmp/shots/bx-{tag}-0.png', full_page=True)
         pg.get_by_role('button', name=re.compile('mal ou')).click()

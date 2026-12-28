@@ -4,7 +4,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
     ctx=b.new_context(viewport={'width':390,'height':844}, service_workers='block'); pg=ctx.new_page()
     pg.on('pageerror', lambda e: errors.append(str(e)))
-    pg.goto('http://localhost:4173/'); pg.wait_for_timeout(300)
+    pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.wait_for_timeout(300)
     pg.evaluate("""() => { localStorage.clear(); localStorage.setItem('lagom-profile', JSON.stringify({name:'Tyvan',done:true,goals:['social','forme','langues'],langs:['it','ru'],likes:[],material:[],zones:[]}));
       localStorage.setItem('lagom-events', JSON.stringify([{type:'open',id:'lang:ru',t:Date.now()-1e6},{type:'open',id:'know:finances',t:Date.now()-2e6},{type:'open',id:'lang:it',t:Date.now()-3e6},{type:'open',id:'know:montagne',t:Date.now()-4e6}])); }""")
     pg.reload(); pg.wait_for_timeout(900)

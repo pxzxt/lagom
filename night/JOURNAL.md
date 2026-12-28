@@ -15,3 +15,6 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Un passage de simulation a été faussé par un `git stash` pendant la compilation (v2 = v1) : refait, résultat identique au premier.
 - Tests exécutés : `node tools/tests/engine2.mjs` errors [] ; `python3 tools/tests/engine2ui.py` errors [] ; `python3 tools/tests/shell.py` errors [].
 - Reste : ligne « Pour toi en ce moment » dans Apprendre et Corps ; question à Tyvan (v2 par défaut ? `mood` dans la liste blanche de telemetry.js).
+- 00:4x : après fusion avec 558cd9a (statistiques à deux niveaux, autre session), `shell.py` échouait : la bannière « Statistiques anonymes » bloque les clics. Échec reproduit sur 558cd9a seul (sans le moteur v2), donc il ne vient pas de la 1b. Correctif dans les tests seulement : chaque test Playwright répond « non » aux statistiques (`lagom-stats = no`) avant d'ouvrir l'app, ce qui évite aussi tout envoi pendant les tests. L'app n'est pas modifiée.
+- Constaté pendant les tests : sans réglage, l'app tente d'envoyer à eu.i.posthog.com (connexion bloquée par le bac à sable). Question ajoutée dans QUESTIONS.md (contraire aux lignes rouges de RUN.md).
+- Suite complète exécutée sur le code fusionné : shell.py, auto.py, know.py quotidien, learnq.py, engine2ui.py : errors [] ; country.mjs et engine2.mjs : errors [].

@@ -9,7 +9,7 @@ with sync_playwright() as p:
         ctx=b.new_context(viewport={'width':w,'height':h}, service_workers='block'); pg=ctx.new_page()
         pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.on('console', lambda m: errors.append('console:'+m.text) if m.type=='error' and 'Failed to load resource' not in m.text else None)
-        pg.goto('http://localhost:4173/'); pg.wait_for_timeout(300)
+        pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.wait_for_timeout(300)
         pg.evaluate("""() => { localStorage.setItem('lagom-profile', JSON.stringify({name:'Tyvan', done:true, goals:['calme','langues'], langs:['sv'], material:[], zones:[], likes:['dehors'], engine:'v2'})); }""")
         pg.reload(); pg.wait_for_timeout(800)
         pg.get_by_role('button', name='Maintenant', exact=True).click(); pg.wait_for_timeout(300)

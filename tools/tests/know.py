@@ -4,7 +4,7 @@ mod=sys.argv[1]; errors=[]; seen={}
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
     pg=b.new_context(viewport={'width':1180,'height':820}, service_workers='block').new_page(); pg.on('pageerror', lambda e: errors.append(str(e)))
-    pg.goto('http://localhost:4173/'); pg.wait_for_timeout(500)
+    pg.add_init_script("try{localStorage.getItem('lagom-stats')||localStorage.setItem('lagom-stats','no')}catch(e){}"); pg.goto('http://localhost:4173/'); pg.wait_for_timeout(500)
     pg.evaluate("m => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','k:'+m); }", mod); pg.reload(); pg.wait_for_timeout(1200)
     pg.screenshot(path=f'/tmp/shots/know-{mod}-home.png')
     for rnd in range(2):
