@@ -5,6 +5,7 @@ import { get, set } from 'idb-keyval';
 import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
 import { Icon } from './ui.jsx';
 import { Demo } from './demo.jsx';
+import { MuscleMap } from './musclemap.jsx';
 import { lazy, Suspense } from 'preact/compat';
 const Demo3D = lazy(() => import('./demo3d.jsx').then((m) => ({ default: m.Demo3D })));
 const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
@@ -189,6 +190,7 @@ function Workout({ s, prog, day, onEnd }) {
               {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>Machine prise ? Remplacer</button>
                 : <div class="tr-alts">{ex.alt.map((a) => <button class="choice" onClick={() => replace(a)}>{EX[a].name}</button>)}</div>}
             </div>}
+            <MuscleMap id={slot.ex} />
           </div>
         </div>
       </div>
@@ -240,9 +242,9 @@ function Program({ s, prog, onStart, onBack }) {
 function Library() {
   const [q, setQ] = useState(null);
   const groups = [['Épaule (stabilité et mobilité)', (e) => e.shoulder], ['Salle et maison', (e) => !e.shoulder]];
-  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Move id={q} /><HowTo ex={EX[q]} open /></main>;
+  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Move id={q} /><MuscleMap id={q} /><HowTo ex={EX[q]} open /></main>;
   return (
-    <div>{groups.map(([t, f]) => <section style="margin-top:18px"><h2 class="tr-h2">{t}</h2><div class="tr-grid">{Object.entries(EX).filter(([, e]) => f(e)).map(([id, e]) => <button class="paper tr-ex" onClick={() => setQ(id)}><strong>{e.name}</strong><span>{e.muscles}</span></button>)}</div></section>)}</div>
+    <div>{groups.map(([t, f]) => <section style="margin-top:18px"><h2 class="tr-h2">{t}</h2><div class="tr-grid">{Object.entries(EX).filter(([, e]) => f(e)).map(([id, e]) => <button class="paper tr-ex" onClick={() => setQ(id)}><MuscleMap id={id} compact /><strong>{e.name}</strong><span>{e.muscles}</span></button>)}</div></section>)}</div>
   );
 }
 function History({ s }) {
@@ -283,7 +285,7 @@ export function TrainingApp({ onSwitch }) {
         {tab === 'prog' && <div class="tr-grid" style="margin-top:14px">{PROGRAMS.map((p) => <button class={'paper tr-prog' + (p.id === 'epaule' ? ' sh' : '')} onClick={() => setProg(p)}><strong>{p.title}</strong><span class="tr-meta">{p.place}</span><span>{p.blurb}</span></button>)}</div>}
         {tab === 'lib' && <Library />}
         {tab === 'hist' && <History s={s} />}
-        {tab === 'why' && <div style="margin-top:14px">{PRINCIPLES.map(([t, d]) => <section class="paper tr-why"><h2>{t}</h2><p>{d}</p></section>)}<p class="tr-note">Ces conseils sont généraux. En cas de douleur, ou pour adapter ton programme à ton épaule, ton kiné reste la meilleure référence.</p></div>}
+        {tab === 'why' && <div style="margin-top:14px">{PRINCIPLES.map(([t, d]) => <section class="paper tr-why"><h2>{t}</h2><p>{d}</p></section>)}<p class="tr-note">Ces conseils sont généraux. En cas de douleur, ou pour adapter ton programme à ton épaule, ton kiné reste la meilleure référence.</p><p class="tr-meta" style="font-size:12px">Carte des muscles : dessins de react-body-highlighter, © 2020 GV79, licence MIT.</p></div>}
       </main>
     </div>
   );

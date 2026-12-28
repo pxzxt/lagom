@@ -43,8 +43,8 @@ export const POSES = {
     marks: [{ at: 'back', text: 'Dos plat, jamais arrondi' }, { at: 'hip', text: 'Fesses vers l’arrière' }, { at: 'hand', text: 'Haltères près des jambes' }] },
   legcurl: { view: 'side', tempo: [1, 2], props: ['benchlow', 'pad'],
     frames: [
-      { hip: [124, 138], t: -96, a: [-150, -100], l: [96, 96] },
-      { hip: [124, 138], t: -96, a: [-150, -100], l: [96, 200] },
+      { hip: [124, 138], t: -96, a: [-70, -40], l: [96, 96] },
+      { hip: [124, 138], t: -96, a: [-70, -40], l: [96, 200] },
     ],
     marks: [{ at: 'hip', text: 'Bassin plaqué sur le banc' }, { at: 'knee', text: 'Genoux sur l’axe de la machine' }] },
   legext: { view: 'side', tempo: [1, 2], props: ['seat', 'back', 'pad'],

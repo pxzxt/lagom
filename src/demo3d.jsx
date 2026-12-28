@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { POSES } from './demo-poses.js';
 import { sideJoints, frontJoints, mix, ease } from './demo.jsx';
-import { EX } from './training-data.js';
+import { TARGET } from './training-data.js';
 
 const SKIN = 0xc9ccc4, JOINT = 0xb7bbb2, HOT = 0xc2412d, WARM = 0xe0895a, PROPC = 0x8f948c, METAL = 0x3a3f3c, BAND = 0xd98e1f;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -70,7 +70,7 @@ function joints3D(D, p) {
   // whole-body placement: lying face down (Y-T-W) or on the side (rotation couché)
   let rot = null, lift = 0;
   if (D.props.includes('prone')) { rot = new THREE.Quaternion().setFromAxisAngle(V(0, 0, 1), -Math.PI / 2); lift = 0.18; }
-  if (D.props.includes('lying')) { rot = new THREE.Quaternion().setFromAxisAngle(V(1, 0, 0), Math.PI / 2).premultiply(new THREE.Quaternion().setFromAxisAngle(V(0, 1, 0), 0)); lift = 0.22; }
+  if (D.props.includes('lying')) { rot = new THREE.Quaternion().setFromAxisAngle(V(1, 0, 0), -Math.PI / 2); lift = 0.24; }
   if (rot) {
     const pivot = J.hip.clone();
     for (const k of Object.keys(J)) { if (k === 'fwd') { J[k].applyQuaternion(rot); continue; } J[k].sub(pivot).applyQuaternion(rot).add(V(0, lift, 0)); }
@@ -80,17 +80,19 @@ function joints3D(D, p) {
 }
 
 // ---------- the mannequin ----------
-function region(ex) {
-  const m = (ex.muscles || '').toLowerCase();
-  const has = (...w) => w.some((x) => m.includes(x));
+// 0 = not used, 1 = helps, 2 = main muscle
+function region(id) {
+  const t = TARGET[id] || { p: [], s: [] };
+  const lv = (...m) => (m.some((x) => t.p.includes(x)) ? 2 : m.some((x) => t.s.includes(x)) ? 1 : 0);
   return {
-    thighF: has('cuisse', 'quadri'), thighB: has('ischio', 'cuisse'), glute: has('fessier'), calf: has('mollet'),
-    chest: has('pector'), back: has('dos', 'dorsal', 'trapèze', 'omoplate', 'dentelé'), abs: has('abdo', 'gainage'),
-    shoulder: has('épaule', 'deltoïde', 'coiffe', 'rotateur'), biceps: has('biceps'), triceps: has('triceps'),
+    thighF: lv('quadriceps', 'adductor', 'abductors'), thighB: lv('hamstring'), glute: lv('gluteal'), calf: lv('calves', 'left-soleus', 'right-soleus'),
+    chest: lv('chest'), back: lv('upper-back', 'trapezius', 'lower-back'), abs: lv('abs', 'obliques'),
+    shoulder: lv('front-deltoids', 'back-deltoids'), biceps: lv('biceps'), triceps: lv('triceps'), forearm: lv('forearm'),
   };
 }
 function buildBody(scene, hot) {
-  const mat = (on, warm) => new THREE.MeshStandardMaterial({ color: on ? (warm ? WARM : HOT) : SKIN, roughness: 0.62, metalness: 0.04 });
+  const mat = (level) => new THREE.MeshStandardMaterial({ color: level === 2 ? HOT : level === 1 ? WARM : SKIN, roughness: 0.6, metalness: 0.04 });
+  const mx = (...l) => Math.max(...l.map((x) => x || 0));
   const jointMat = new THREE.MeshStandardMaterial({ color: JOINT, roughness: 0.7 });
   const cyl = new THREE.CylinderGeometry(1, 1, 1, 24, 1);
   const sph = new THREE.SphereGeometry(1, 28, 20);
@@ -98,23 +100,24 @@ function buildBody(scene, hot) {
   const limb = (a, b, r0, r1, m) => { const g = new THREE.CylinderGeometry(r1, r0, 1, 24, 1); const mesh = new THREE.Mesh(g, m); mesh.castShadow = true; scene.add(mesh); limbs.push({ mesh, a, b }); };
   const ball = (k, r, m) => { const s = new THREE.Mesh(sph, m || jointMat); s.scale.setScalar(r); s.castShadow = true; scene.add(s); limbs.push({ ball: s, k }); };
   // legs
-  limb('hiR', 'knR', 0.075, 0.055, mat(hot.thighF || hot.glute)); limb('knR', 'anR', 0.052, 0.035, mat(hot.calf));
-  limb('hiL', 'knL', 0.075, 0.055, mat(hot.thighF || hot.glute)); limb('knL', 'anL', 0.052, 0.035, mat(hot.calf));
+  const th = mat(mx(hot.thighF, hot.thighB)), cf = mat(hot.calf);
+  limb('hiR', 'knR', 0.075, 0.055, th); limb('knR', 'anR', 0.052, 0.035, cf);
+  limb('hiL', 'knL', 0.075, 0.055, th); limb('knL', 'anL', 0.052, 0.035, cf);
   limb('anR', 'toR', 0.035, 0.03, jointMat); limb('anL', 'toL', 0.035, 0.03, jointMat);
   ball('knR', 0.056); ball('knL', 0.056); ball('anR', 0.037); ball('anL', 0.037);
   // arms
-  const armM = mat(hot.biceps || hot.triceps, true);
-  limb('shR', 'elR', 0.05, 0.04, armM); limb('elR', 'haR', 0.04, 0.03, mat(false));
-  limb('shL', 'elL', 0.05, 0.04, armM); limb('elL', 'haL', 0.04, 0.03, mat(false));
+  const armM = mat(mx(hot.biceps, hot.triceps)), foreM = mat(hot.forearm);
+  limb('shR', 'elR', 0.05, 0.04, armM); limb('elR', 'haR', 0.04, 0.03, foreM);
+  limb('shL', 'elL', 0.05, 0.04, armM); limb('elL', 'haL', 0.04, 0.03, foreM);
   ball('shR', 0.066, mat(hot.shoulder)); ball('shL', 0.066, mat(hot.shoulder)); ball('elR', 0.042); ball('elL', 0.042); ball('haR', 0.04); ball('haL', 0.04);
   // torso: a tapered body from the hips to the shoulders, plus chest, belly and back panels
-  const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.115, 1, 32, 1), mat(false)); torso.castShadow = true; scene.add(torso);
+  const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.115, 1, 32, 1), mat(0)); torso.castShadow = true; scene.add(torso);
   const pelvis = new THREE.Mesh(sph, mat(hot.glute)); pelvis.scale.set(0.12, 0.09, 0.14); scene.add(pelvis);
   const chest = new THREE.Mesh(sph, mat(hot.chest)); chest.scale.set(0.07, 0.11, 0.16); scene.add(chest);
-  const abs = new THREE.Mesh(sph, mat(hot.abs, true)); abs.scale.set(0.05, 0.13, 0.1); scene.add(abs);
+  const abs = new THREE.Mesh(sph, mat(hot.abs)); abs.scale.set(0.05, 0.13, 0.1); scene.add(abs);
   const back = new THREE.Mesh(sph, mat(hot.back)); back.scale.set(0.06, 0.17, 0.16); scene.add(back);
   const neck = new THREE.Mesh(cyl, jointMat); neck.scale.set(0.045, 0.1, 0.045); scene.add(neck);
-  const head = new THREE.Mesh(sph, mat(false)); head.scale.set(0.1, 0.12, 0.095); head.castShadow = true; scene.add(head);
+  const head = new THREE.Mesh(sph, mat(0)); head.scale.set(0.1, 0.12, 0.095); head.castShadow = true; scene.add(head);
   const tmp = new THREE.Vector3(), Y = V(0, 1, 0);
   return (J) => {
     for (const l of limbs) {
@@ -237,7 +240,7 @@ export function Demo3D({ id, at }) {
     const floor = new THREE.Mesh(new THREE.CircleGeometry(2.2, 48), new THREE.ShadowMaterial({ opacity: 0.18 }));
     floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
     const ring = new THREE.Mesh(new THREE.RingGeometry(1.15, 1.17, 64), new THREE.MeshBasicMaterial({ color: 0xd4d8cf })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.002; scene.add(ring);
-    const hot = region(EX[id] || {});
+    const hot = region(id);
     const setBody = buildBody(scene, hot);
     // bounding box over the movement, to frame the camera
     const bb = new THREE.Box3();
@@ -247,7 +250,7 @@ export function Demo3D({ id, at }) {
     const center = bb.getCenter(new THREE.Vector3()); const size = bb.getSize(new THREE.Vector3());
     const camera = new THREE.PerspectiveCamera(32, w / h, 0.05, 50);
     const dist = Math.max(size.x * 1.1, size.y * 1.3, size.z) * 1.55 + 0.55;
-    const dir = D.view === 'side' ? V(0.42, 0.28, 1).normalize() : V(1, 0.3, 0.55).normalize();
+    const dir = D.view === 'side' ? V(0.42, 0.28, 1).normalize() : D.props.includes('wallf') ? V(-1, 0.3, 0.5).normalize() : D.props.includes('lying') ? V(0.5, 1.1, 0.4).normalize() : V(1, 0.3, 0.55).normalize();
     camera.position.copy(center).addScaledVector(dir, dist);
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.target.copy(center); controls.enableDamping = true; controls.enablePan = false; controls.minDistance = dist * 0.6; controls.maxDistance = dist * 1.6;
