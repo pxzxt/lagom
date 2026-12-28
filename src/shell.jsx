@@ -443,7 +443,7 @@ function Learn({ know, setKnow, go }) {
         </button>
         {mods.map((m) => (
           <button class="paper sh-tile" onClick={() => { track('open', { id: 'know:' + m.id, dom: 'savoir' }); setKnow(m.id); }}>
-            <span class="know-badge" aria-hidden="true">{BADGE[m.id] || '•'}</span>
+            <span class="sh-tile-e" aria-hidden="true">{KNOW_ICON[m.id] || '💡'}</span>
             <span class="sh-tile-t">{m.title}</span>
             <span class="sh-tile-s">{metaOf(m.id).blurb}</span>
             <span class="sh-tile-m num">{m.seen ? `${m.seen} cartes vues${m.due ? ` · ${m.due} à revoir` : ''}` : 'Découvrir'}</span>
@@ -492,21 +492,19 @@ function Me({ profile, setProfile }) {
     <main class="page sh-page rise">
       <h1 class="sh-h1">Moi</h1>
       <section class="paper sh-box">
-        <h2 class="sh-h2">Bilan du jour</h2>
-        <p class="sh-big num">{st.done} <span>activité{st.done > 1 ? 's' : ''} au lieu de scroller · {fmtDur(st.minutes)}</span></p>
-        <p class="sh-note">{Object.entries(st.byDom).map(([d, n]) => `${DOM_FR[d] || d} : ${n}`).join(' · ') || 'Rien encore aujourd’hui.'}{sk ? ` · Série : ${sk} jour${sk > 1 ? 's' : ''}` : ''}</p>
-        <div class="sh-bars" aria-label="Minutes par jour sur 7 jours">{days.map((d, i) => <div class="sh-bar"><i style={`height:${Math.round((per[i] / max) * 100)}%`} /><span>{DAYS[parseDay(d).getDay()]}</span></div>)}</div>
-      </section>
-      <section class="paper sh-box">
-        <h2 class="sh-h2">Tes propositions sur 7 jours</h2>
-        <p class="sh-note num">{dos} faite{dos > 1 ? "s" : ""} · {skips} passée{skips > 1 ? "s" : ""}{dos + skips ? ` · ${Math.round((dos / (dos + skips)) * 100)} % acceptées` : ''}</p>
-        <p class="sh-note num">{ev.filter((e) => e.type === 'challenge-done').length} défi(s) relevé(s) dans la vraie vie</p>
+        <div class="sh-kpis num">
+          <div><span>🔥</span><strong>{sk}</strong><em>jour{sk > 1 ? 's' : ''} de suite</em></div>
+          <div><span>✅</span><strong>{dos}</strong><em>activités · 7 j</em></div>
+          <div><span>⏱️</span><strong>{fmtDur(per.reduce((a, b) => a + b, 0))}</strong><em>au lieu de scroller</em></div>
+          <div><span>🏆</span><strong>{ev.filter((e) => e.type === 'challenge-done').length}</strong><em>défis · 7 j</em></div>
+        </div>
+        {per.some((x) => x > 0) && <div class="sh-bars" aria-label="Minutes par jour sur 7 jours">{days.map((d, i) => <div class="sh-bar"><i style={`height:${Math.round((per[i] / max) * 100)}%`} /><span>{DAYS[parseDay(d).getDay()]}</span></div>)}</div>}
         {top.length > 0 && <p class="sh-note">Ce que tu fais le plus : {top.map(([d, n]) => `${DOM_FR[d] || d} (${n})`).join(', ')}.</p>}
       </section>
-      <section class="paper sh-box">
-        <h2 class="sh-h2">Ce que Lagom a appris sur toi</h2>
-        {learnt(profile).length ? learnt(profile).map((l) => <p class="sh-mini" style="margin-top:8px">{l}</p>) : <p class="sh-note">Encore un peu tôt. Chaque proposition faite ou passée, chaque découverte aimée ou non, affine ce que Lagom te propose.</p>}
-      </section>
+      {learnt(profile).length > 0 && <section class="paper sh-box">
+        <h2 class="sh-h2">Ce que Lagom a compris de toi</h2>
+        {learnt(profile).map((l) => <p class="sh-mini" style="margin-top:8px">{l}</p>)}
+      </section>}
       <button class="paper sh-row" onClick={() => setEditing(true)}>
         <span><strong>Mon profil</strong><em>{[profile.name, `${profile.wake}–${profile.sleep}`, `${profile.goals.length} objectif${profile.goals.length > 1 ? 's' : ''}`, profile.material.length ? profile.material.map((m) => MATERIAL.find((x) => x[0] === m)?.[1]).join(', ') : 'sans matériel'].join(' · ')}</em></span>{IC.right}
       </button>

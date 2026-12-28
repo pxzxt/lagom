@@ -308,6 +308,13 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     s += -0.45 * skips + 0.15 * Math.min(dos, 4);
     const hb = learned[a.dom + '|' + part]; if (hb && hb.do + hb.skip >= 3) s += ((hb.do + 1) / (hb.do + hb.skip + 2) - 0.5) * 2;
     if (a.tag && tags[a.tag]) s += Math.max(-1, Math.min(1.5, tags[a.tag] * 0.3));
+    // profil : situation et envie de nouveauté
+    const LIFE_BOOST = { etudes: { pensee: 0.6, culture: 0.4 }, salarie: { networking: 0.6, finances: 0.4 }, independant: { networking: 0.8, finances: 0.6 }, autre: {} };
+    const kid = a.action?.kind === 'know' ? a.action.id : null;
+    if (kid && LIFE_BOOST[profile.life]?.[kid]) s += LIFE_BOOST[profile.life][kid];
+    if (profile.vibe === 'audace' && /^k:new|^l:new|découvrir/i.test(a.id + ' ' + a.title)) s += 0.5;
+    if (profile.vibe === 'doux' && a.min > 30) s -= 0.4;
+    if (profile.age === '50+' && a.dom === 'corps' && a.energy >= 3) s -= 0.4;
     s += 0.5 * hash(a.id + today() + hour); // variété d'un jour à l'autre
     scored.push({ ...a, score: s });
   }
@@ -377,7 +384,7 @@ export function dailyDiscovery(profile, shift = 0) {
   const t = loadTaste(), sc = tagScores(profile);
   const pool = DISCOVER.filter((d) => !t.no.includes(d.id) && !t.seen[d.id]);
   if (!pool.length) return null;
-  const explore = hash('explore' + today()) < 0.3; // un jour sur trois environ : un domaine jamais essayé
+  const explore = hash('explore' + today()) < ({ doux: 0.15, ambitieux: 0.3, audace: 0.5 }[profile.vibe] || 0.3); // un domaine jamais essayé, plus souvent si la personne aime sortir de sa zone
   const ranked = pool.map((d) => ({ d, s: (explore ? -(sc[d.tag] || 0) * 0.5 : (sc[d.tag] || 0)) + hash(d.id + today()) * 1.5 })).sort((a, b) => b.s - a.s);
   return { ...ranked[Math.min(shift, ranked.length - 1)].d, explore };
 }

@@ -358,21 +358,14 @@ function Home({ mod, s, start, extra, onSwitch, switchLabel }) {
   return (
     <main class="page know-home">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-        <p style="margin:0;font-size:14px;font-weight:600;color:var(--sage-deep);text-transform:uppercase;letter-spacing:.06em">Lagom · au-delà des langues</p>
         {onSwitch && <button class="btn btn-ghost btn-small" onClick={onSwitch}>{switchLabel || 'Changer de matière'}</button>}
       </div>
       <h1 style="margin:14px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{mod.title}</h1>
-      <p style="margin:10px 0 0;font-size:18px;color:var(--ink-2);max-width:56ch;line-height:1.5">{mod.blurb}</p>
-      <div class="know-panel">
-        <div class="know-stat"><strong class="num">{due}</strong><span>à revoir</span></div>
-        <div class="know-stat"><strong class="num">{left}</strong><span>nouvelles aujourd'hui</span></div>
-        <div class="know-stat"><strong class="num">{Math.round((d.ms || 0) / 60000)}</strong><span>min aujourd'hui</span></div>
-        {st > 1 && <div class="know-stat"><strong class="num">{st}</strong><span>jours d'affilée</span></div>}
-      </div>
+      <p class="know-blurb">{mod.blurb}</p>
+      <p class="know-line num">{left ? <span><strong>{left}</strong> nouvelles</span> : null}{due ? <span><strong>{due}</strong> à revoir</span> : null}{d.ms ? <span><strong>{Math.round(d.ms / 60000)}</strong> min aujourd’hui</span> : null}{st > 1 ? <span>🔥 <strong>{st}</strong> jours</span> : null}</p>
       {due || left ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={start}>Commencer {Icon.arrow}</button>
         : intro.size < mod.cards.length ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={extra}>C'est fait pour aujourd'hui · 6 de plus {Icon.arrow}</button>
         : <p style="margin:20px 0 0;font-size:16px">Tout est appris. Les révisions reviendront au bon moment.</p>}
-      <p style="margin:12px 0 0;font-size:14px;color:var(--muted);max-width:60ch;line-height:1.5">Chaque carte revient juste avant que tu l'oublies. Se forcer à retrouver la réponse, plutôt que la relire, est ce qui fixe le mieux les souvenirs.</p>
       <h2 style="margin:36px 0 0;font-size:20px">Les thèmes</h2>
       <ul class="know-decks">
         {mod.decks.map((dk) => {

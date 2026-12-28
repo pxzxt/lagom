@@ -3,6 +3,7 @@ import { orderable, words, Rating, grade, checkAnswer, compareSentence, sentence
 import { pictureSvg, hasPicture, sceneSvg } from './pictures.js';
 import { grammarFor, notes } from './grammar.js';
 import { L } from './lang.js';
+import { langFact } from './langfacts.js';
 import { acc, accText } from './accent.js';
 import { CyrKeys } from './cyrillic.jsx';
 import { Sv, Icon, speak, speakAll, useSwedishVoice, SpeakBtn, Latin, Aloud, rb } from './ui.jsx';
@@ -933,6 +934,7 @@ function RoundEnd({ state, session, before, stats, onNext, onClose, onPractice }
         <div><dt style="font-size:14px;color:var(--muted)">Mots connus</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{state.introduced.length}</dd></div>
         <div><dt style="font-size:14px;color:var(--muted)">Temps</dt><dd class="num" style="margin:4px 0 0;font-size:28px;font-weight:700;letter-spacing:-0.02em">{mins} min</dd></div>
       </dl>
+      {langFact(L.code, 'fin' + state.introduced.length) && <aside class="tr-fact" style="margin-top:22px"><strong>Le savais-tu ?</strong> {langFact(L.code, 'fin' + state.introduced.length)}</aside>}
       <div style="margin-top:auto;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px">
         <button class="btn btn-ghost" style="min-width:200px" disabled={!armed} onClick={onClose}>Arrêter pour l’instant</button>
         {!practice && hasNext ? <button class="btn btn-primary" style="min-width:300px" disabled={!armed} onClick={onNext}>Série suivante · {moreNew ? `${moreNew} nouveaux mots` : `${Math.min(due, ROUND_REVIEWS)} révisions`} {Icon.arrow}</button>

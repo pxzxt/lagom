@@ -9,6 +9,7 @@ import { DialogueList } from './dialogue.jsx';
 import { MODULES, knowProgress } from './knowledge.jsx';
 import { Sv, Icon, SpeakBtn, swedishVoices, setVoiceName, speak, useAudioProgress, prefetchAudio, isPhone, isStandalone, isIOS, calendarReminder } from './ui.jsx';
 import { exportFile, importFile, mergeStates } from './store.js';
+import { langFact } from './langfacts.js';
 
 export function Rail({ route, go }) {
   const item = (id, label, icon) => (
@@ -122,6 +123,7 @@ export function Today({ state, setState, start, startBusy, startExtra, practise,
           <button class="link-btn" onClick={() => go('stories')}>Lire une histoire à la place</button>
           <button class="link-btn" onClick={() => go('path')}>Passer ce que tu sais</button>
         </div>
+        {langFact(L.code) && <aside class="tr-fact"><strong>Le savais-tu ?</strong> {langFact(L.code)}</aside>}
 
         <WeekCard state={state} />
         <div style="margin-top:auto;padding-top:24px">
