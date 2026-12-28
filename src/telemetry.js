@@ -184,6 +184,7 @@ function banner() {
 }
 
 export function startTelemetry() {
+  window.lagomTrack = (e, p) => send(e, p || {});
   set(K_OPENS, String(Number(get(K_OPENS) || 0) + 1));
   send('app_open');
   setTimeout(flush, 3000);

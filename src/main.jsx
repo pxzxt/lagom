@@ -4,6 +4,8 @@ import './styles.css';
 import { registerSW } from 'virtual:pwa-register';
 import { startTelemetry } from './telemetry.js';
 startTelemetry();
+import { startAccount } from './account.js';
+startAccount();
 
 // Check for a new version on every launch and whenever the app comes back to the screen.
 registerSW({

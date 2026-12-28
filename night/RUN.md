@@ -59,3 +59,4 @@ Ne pas attendre le déploiement après chaque tâche. Une seule fois, en fin de 
 - `src/telemetry.js` envoie à PostHog (Europe), seulement avec accord, les nouveaux éléments de `lagom-events`. Ne pas le supprimer.
 - Garder dans chaque événement un champ `t` (horodatage en ms) et un champ `type`. Mettre les infos utiles à plat ou dans `ctx` / `act` / `out` : la liste blanche lit ces endroits.
 - Ne jamais mettre de zone du corps, douleur ou argent dans un événement.
+- `src/account.js` : compte Lagom (Supabase Europe, code par email). Inactif tant que `EMAIL_READY` est à false. Ne pas le supprimer ni le réactiver sans Tyvan.

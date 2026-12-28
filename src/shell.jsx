@@ -1,5 +1,6 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
 import { statsConsent, setStatsConsent } from './telemetry.js';
+import { account, openSignup, signOut, backup, accountReady } from './account.js';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -519,6 +520,7 @@ function Me({ profile, setProfile }) {
         <span class="sh-label">Pays</span><Chips label="Pays" options={COUNTRIES} value={profile.country} onChange={set('country')} />
         <p class="sh-note" style="margin:6px 0 0">Change seulement les numéros d’urgence, les règles de papiers et la monnaie. Le reste est le même pour tout le monde.</p>
       </section>
+      <AccountBox />
       <StatsBox />
       <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
         <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
@@ -570,6 +572,20 @@ function Me({ profile, setProfile }) {
 }
 
 // ---------- la coquille ----------
+function AccountBox() {
+  const [a, setA] = useState(account());
+  const [msg, setMsg] = useState('');
+  if (!accountReady()) return null;
+  if (!a) return <section class="paper sh-box"><h2 class="sh-h2">Ton compte</h2>
+    <p class="sh-note" style="margin:0 0 10px">Sauvegarde tes progrès et retrouve-les sur un autre appareil. Un code par email, pas de mot de passe.</p>
+    <button class="chip" onClick={() => openSignup(true)}>Créer mon compte</button></section>;
+  return <section class="paper sh-box"><h2 class="sh-h2">Ton compte</h2>
+    <p class="sh-note" style="margin:0 0 10px">{a.email || a.phone}{(() => { const s = localStorage.getItem('lagom-account-saved'); return s ? ` · sauvegardé le ${new Date(s).toLocaleDateString('fr-FR')}` : ''; })()}</p>
+    <div class="sh-chips"><button class="chip" onClick={async () => { setMsg('Sauvegarde…'); setMsg((await backup().catch(() => false)) ? 'Sauvegardé.' : 'Sauvegarde impossible, réessaie plus tard.'); }}>Sauvegarder maintenant</button>
+    <button class="chip" onClick={() => { signOut(); setA(null); }}>Me déconnecter</button></div>
+    {msg && <p class="sh-note" aria-live="polite" style="margin:8px 0 0">{msg}</p>}</section>;
+}
+
 function StatsBox() {
   const [v, setV] = useState(statsConsent() || 'base');
   const pick = (k) => { setStatsConsent(k); setV(k); };
