@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
 import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
 import { Icon } from './ui.jsx';
+import { Demo } from './demo.jsx';
 
 const KEY = 'lagom-training';
 const empty = () => ({ v: 1, log: [], next: {} });
@@ -160,25 +161,32 @@ function Workout({ s, prog, day, onEnd }) {
         <span class="num" style="font-size:14px;color:var(--muted)">{i + 1} / {queue.length}</span>
         <button class="skip-btn" onClick={skip} title="Plus tard : l’exercice revient à la fin">Plus tard</button>
       </header>
-      <div class="stage know-stage" style="text-align:left;align-items:stretch">
+      <div class="stage know-stage tr-stage">
         <p class="know-kicker" style="text-align:center">{ex.muscles}</p>
         <h1 class="know-big" style="text-align:center">{ex.name}</h1>
-        <p class="tr-target">Série {setNo} sur {slot.sets} · {target(slot)}{ex.each ? ' par côté' : ''}</p>
-        {ex.load && sug.last && <p class="tr-last">La dernière fois : {sug.last.sets.map((x) => `${x.kg ? kgText(x.kg) + ' kg × ' : ''}${x.reps || ''}`).join(' · ')}{sug.up && <strong> → tu peux monter à {kgText(sug.kg)} kg</strong>}</p>}
-        <HowTo ex={ex} open={!sug.last} />
-        {slot.secs ? (
-          <div style="display:flex;justify-content:center;margin-top:18px"><Timed key={`${i}-${setNo}`} secs={slot.secs} onDone={() => logSet({ secs: slot.secs })} /></div>
-        ) : <>
-          <div class="tr-inputs">
-            {ex.load && <Stepper label="Charge" unit="kg" value={kg} step={kg >= 20 ? 2.5 : 1} onChange={setKg} />}
-            <Stepper label="Répétitions" unit="" value={reps} step={1} onChange={setReps} />
+        <div class="tr-body">
+          <div class="tr-left">
+            <Demo key={slot.ex} id={slot.ex} />
+            <HowTo ex={ex} open={false} />
           </div>
-          <Btn onClick={() => logSet(ex.load ? { kg, reps } : { reps })} style="margin-top:18px;width:100%">Série faite {Icon.arrow}</Btn>
-        </>}
-        {ex.alt.length > 0 && <div style="margin-top:14px;text-align:center">
-          {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>Machine prise ? Remplacer</button>
-            : <div class="tr-alts">{ex.alt.map((a) => <button class="choice" onClick={() => replace(a)}>{EX[a].name}</button>)}</div>}
-        </div>}
+          <div class="tr-right">
+            <p class="tr-target">Série {setNo} sur {slot.sets} · {target(slot)}{ex.each ? ' par côté' : ''}</p>
+            {ex.load && sug.last && <p class="tr-last">La dernière fois : {sug.last.sets.map((x) => `${x.kg ? kgText(x.kg) + ' kg × ' : ''}${x.reps || ''}`).join(' · ')}{sug.up && <strong> → tu peux monter à {kgText(sug.kg)} kg</strong>}</p>}
+            {slot.secs ? (
+              <div style="display:flex;justify-content:center;margin-top:18px"><Timed key={`${i}-${setNo}`} secs={slot.secs} onDone={() => logSet({ secs: slot.secs })} /></div>
+            ) : <>
+              <div class="tr-inputs">
+                {ex.load && <Stepper label="Charge" unit="kg" value={kg} step={kg >= 20 ? 2.5 : 1} onChange={setKg} />}
+                <Stepper label="Répétitions" unit="" value={reps} step={1} onChange={setReps} />
+              </div>
+              <Btn onClick={() => logSet(ex.load ? { kg, reps } : { reps })} style="margin-top:18px;width:100%">Série faite {Icon.arrow}</Btn>
+            </>}
+            {ex.alt.length > 0 && <div style="margin-top:14px;text-align:center">
+              {!swap ? <button class="link-btn" onClick={() => setSwap(true)}>Machine prise ? Remplacer</button>
+                : <div class="tr-alts">{ex.alt.map((a) => <button class="choice" onClick={() => replace(a)}>{EX[a].name}</button>)}</div>}
+            </div>}
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -228,7 +236,7 @@ function Program({ s, prog, onStart, onBack }) {
 function Library() {
   const [q, setQ] = useState(null);
   const groups = [['Épaule (stabilité et mobilité)', (e) => e.shoulder], ['Salle et maison', (e) => !e.shoulder]];
-  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><HowTo ex={EX[q]} open /></main>;
+  if (q) return <main class="tr-page rise"><button class="link-btn" onClick={() => setQ(null)}>← Tous les exercices</button><h1 class="tr-h1">{EX[q].name}</h1><p class="tr-meta">{EX[q].muscles} · {EX[q].place === 'both' ? 'salle ou maison' : EX[q].place}</p><Demo key={q} id={q} /><HowTo ex={EX[q]} open /></main>;
   return (
     <div>{groups.map(([t, f]) => <section style="margin-top:18px"><h2 class="tr-h2">{t}</h2><div class="tr-grid">{Object.entries(EX).filter(([, e]) => f(e)).map(([id, e]) => <button class="paper tr-ex" onClick={() => setQ(id)}><strong>{e.name}</strong><span>{e.muscles}</span></button>)}</div></section>)}</div>
   );

@@ -385,3 +385,17 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .tr-alts { display: flex; flex-direction: column; gap: 8px; max-width: 420px; margin: 0 auto; }
 .tr-big { margin: 18px 0; font-size: 84px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
 .tr-stats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: inherit; }
+/* movement demos */
+.demo { margin: 14px auto 0; width: 100%; max-width: 420px; }
+.demo svg { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line-2); }
+.demo.small { margin: 0; max-width: none; }
+.demo-marks { margin: 10px 0 0; padding-left: 1.6em; text-align: left; font-size: 15px; line-height: 1.45; color: var(--ink); }
+.demo-marks li::marker { color: var(--falu); font-weight: 700; }
+.demo-foot { margin-top: 6px; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.tr-workout .demo { max-width: 320px; } .tr-workout .demo-marks { font-size: 14px; }
+
+.tr-stage { max-width: 1040px; align-items: stretch; text-align: left; }
+.tr-body { margin-top: 8px; display: flex; flex-direction: column; gap: 8px; }
+@media (min-width: 860px) { .tr-body { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; } .tr-right { padding-top: 24px; } }
+@media (min-width: 860px) { .tr-workout .demo { max-width: 460px; } }
+@media (max-width: 520px) { .tr-step-btn { width: 42px; height: 46px; font-size: 22px; } .tr-step-val { min-width: 62px; font-size: 24px; } .tr-inputs { gap: 8px; flex-wrap: nowrap; } }
