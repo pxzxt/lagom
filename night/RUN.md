@@ -15,7 +15,7 @@ Tu es une session de travail autonome sur Lagom (app web Preact + Vite, PWA hors
 
 ## Principe directeur
 
-Lagom ne montre pas tout d'un coup : les nouveautés s'ouvrent petit à petit, choisies par l'algorithme (tâche 0, `src/unlock.js`). Chaque fonctionnalité que tu ajoutes passe par ce déverrouillage progressif.
+Il y a énormément de choses à faire dans Lagom et tout reste accessible, mais c'est l'algorithme qui propose petit à petit du nouveau selon le temps libre, les envies, l'humeur, l'énergie et ce que la personne fait (tâche 0, `src/reveal.js`). Rien n'est verrouillé : chaque fonctionnalité que tu ajoutes est disponible, et le moteur décide quand la mettre en avant.
 
 ## Démarrer
 
