@@ -1,16 +1,21 @@
-// Statistiques anonymes, seulement avec l'accord de la personne.
-// Lit le journal local `lagom-events` (quel que soit son format), garde une liste blanche de champs
-// et envoie les nouveaux événements à PostHog (région Europe). Aucun nom, aucun email,
-// jamais de zone du corps, de douleur ni d'argent.
+// Statistiques Lagom, envoyées à PostHog (région Europe, adresse IP supprimée côté PostHog).
+// Deux niveaux :
+//  · 'base' (par défaut, sans accord) : mesure d'audience anonyme seulement — ouvertures, écrans vus,
+//    durée de visite, activités commencées / finies / passées (domaine et durée). C'est la limite légale
+//    sans consentement (exemption « mesure d'audience »). Ne rien ajouter ici sans relire cette règle.
+//  · 'yes' (après accord) : tout le reste — chaque champ des événements, temps de réponse, erreurs, raisons,
+//    ressenti, réponses au profil, clics, contexte de l'appareil, moments de la journée.
+//  · 'no' : rien du tout.
+// Jamais, à aucun niveau : nom, texte libre tapé, zone du corps, douleur, argent.
 
-const KEY = 'phc_ohHPoCHBe6eBKUEiW3bdEaNuWokebUvHLVuQpjs2ewEa';                                  // clé publique du projet PostHog (faite pour être dans le code)
+const KEY = 'phc_ohHPoCHBe6eBKUEiW3bdEaNuWokebUvHLVuQpjs2ewEa'; // clé publique du projet (faite pour être dans le code)
 const HOST = 'https://eu.i.posthog.com';
-const K_CONSENT = 'lagom-stats';                 // 'yes' = détail accepté · 'base' = minimum · 'no' = rien
-// Deux niveaux : le minimum (mesure d'audience anonyme : ouvertures, activités commencées ou finies, domaine, durée)
-// est compté par défaut, refusable dans Moi ; le détail (temps de réponse, erreurs, raisons, ressenti, réponses au profil)
-// seulement après un « Oui ».
+const VERSION = 2;
+const K_CONSENT = 'lagom-stats';     // 'yes' | 'base' | 'no' (absent = 'base', bandeau pas encore vu)
 const K_DEVICE = 'lagom-device';
-const K_SENT = 'lagom-stats-sent';               // horodatage du dernier événement envoyé
+const K_SENT = 'lagom-stats-sent';
+const K_OPENS = 'lagom-stats-opens';
+const K_SNAP = 'lagom-stats-snap';
 
 const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
@@ -21,7 +26,7 @@ export function setStatsConsent(v) {
   const was = level();
   set(K_CONSENT, v);
   if (v !== 'no' && was === 'no') set(K_SENT, String(Date.now() - 1));
-  if (v !== 'no') { send('stats_' + v); flush(); }
+  if (v !== 'no') { send('stats_' + v); if (v === 'yes') { set(K_SENT, '0'); snapshot(true); } flush(); }
 }
 
 function device() {
@@ -30,34 +35,62 @@ function device() {
   return d;
 }
 
-const NUM = ['min', 'rank', 'score', 'feeling', 'rt', 'n', 'of', 'done', 'confidence', 'free_min', 'energy'];
-const TXT = ['dom', 'reason', 'choice', 'how', 'kind', 'lang', 'part', 'place', 'err_type', 'mood', 'skip', 'k', 'v'];
-const BLOCK = /zone|corps|body|douleur|pain|epaule|épaule|nuque|dos|money|argent|salaire|budget|euro|chf/i;
+// mots et clés qui ne partent jamais
+const BLOCK = /zone|corps|body|douleur|pain|bless|epaule|épaule|nuque|\bdos\b|trap[eè]z|omoplate|money|argent|salaire|revenu|budget|dette|euro|€|chf|\$|name|\bnom\b|pr[eé]nom|email|mail|phone|t[eé]l[eé]phone|text|note|perso/i;
+const okKey = (k) => !BLOCK.test(k);
+const okVal = (v) => typeof v !== 'string' || (v.length <= 60 && !BLOCK.test(v));
+
+// niveau détail : tous les champs simples, à plat, sous liste noire
+function flatten(obj, pre = '', out = {}, depth = 0) {
+  if (!obj || typeof obj !== 'object' || depth > 2) return out;
+  for (const [k, v] of Object.entries(obj)) {
+    const key = pre ? `${pre}_${k}` : k;
+    if (!okKey(k) || key.length > 40) continue;
+    if (v && typeof v === 'object' && !Array.isArray(v)) flatten(v, key, out, depth + 1);
+    else if (Array.isArray(v)) { const a = v.filter((x) => typeof x === 'string' || typeof x === 'number').filter(okVal).slice(0, 20); if (a.length) out[key] = a; }
+    else if (typeof v === 'number' && isFinite(v)) out[key] = v;
+    else if (typeof v === 'boolean') out[key] = v;
+    else if (typeof v === 'string' && okVal(v)) out[key] = v;
+  }
+  return out;
+}
 
 function clean(ev) {
-  const p = {};
-  if (level() !== 'yes') {
-    const src = { ...ev, ...(ev.act || {}), ...(ev.out || {}) };
-    if (typeof src.dom === 'string' && src.dom.length < 20) p.dom = src.dom;
-    if (typeof src.min === 'number' && isFinite(src.min)) p.min = src.min;
-    if (typeof src.done === 'boolean') p.done = src.done;
+  if (level() === 'yes') {
+    const p = flatten(ev);
+    delete p.t; delete p.type;
+    if (ev.dom === 'corps' && p.id) { p.activity_kind = 'corps'; delete p.id; }
+    else if (p.id) { p.activity = p.id; delete p.id; }
     return p;
   }
-  const src = { ...ev, ...(ev.ctx || {}), ...(ev.act || {}), ...(ev.out || {}) };
-  for (const k of NUM) if (typeof src[k] === 'number' && isFinite(src[k])) p[k] = src[k];
-  for (const k of TXT) if (typeof src[k] === 'string' && src[k].length < 40 && !BLOCK.test(src[k])) p[k] = src[k];
+  // niveau base : seulement le domaine, la durée et fait / pas fait
+  const src = { ...ev, ...(ev.act || {}), ...(ev.out || {}) };
+  const p = {};
+  if (typeof src.dom === 'string' && src.dom.length < 20) p.dom = src.dom;
+  if (typeof src.min === 'number' && isFinite(src.min)) p.min = src.min;
   if (typeof src.done === 'boolean') p.done = src.done;
-  // l'identifiant d'activité n'est envoyé que hors du corps, et sans mot sensible
-  if (typeof src.id === 'string' && src.dom !== 'corps' && !BLOCK.test(src.id) && src.id.length < 60) p.activity = src.id;
   return p;
 }
 
+const part = (h) => (h < 6 ? 'nuit' : h < 12 ? 'matin' : h < 14 ? 'midi' : h < 18 ? 'après-midi' : h < 22 ? 'soir' : 'nuit');
+
 function base() {
-  return {
-    distinct_id: device(), $process_person_profile: false, $ip: null,
+  const p = {
+    distinct_id: device(), $process_person_profile: false, $ip: null, app_version: VERSION,
     standalone: !!(navigator.standalone || matchMedia('(display-mode: standalone)').matches),
-    screen: innerWidth < 700 ? 'phone' : 'tablet', app_version: 1,
+    screen_kind: innerWidth < 700 ? 'phone' : 'tablet', level: level(),
   };
+  if (level() === 'yes') {
+    const d = new Date(), ua = navigator.userAgent;
+    Object.assign(p, {
+      tz: Intl.DateTimeFormat().resolvedOptions().timeZone, locale: navigator.language,
+      os: /iPad|Macintosh/.test(ua) && navigator.maxTouchPoints > 1 ? 'iPadOS' : /iPhone/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Mac/.test(ua) ? 'macOS' : /Win/.test(ua) ? 'Windows' : 'autre',
+      vw: innerWidth, vh: innerHeight, dpr: devicePixelRatio, dark: matchMedia('(prefers-color-scheme: dark)').matches,
+      hour: d.getHours(), weekday: d.getDay(), day_part: part(d.getHours()), online: navigator.onLine,
+      opens: Number(get(K_OPENS) || 0),
+    });
+  }
+  return p;
 }
 
 function post(batch) {
@@ -69,8 +102,9 @@ function post(batch) {
   } catch {}
 }
 
-export function send(event, props = {}) {
-  if (level() === 'no') return;
+export function send(event, props = {}, detailOnly = false) {
+  const l = level();
+  if (l === 'no' || (detailOnly && l !== 'yes')) return;
   post([{ event, properties: { ...base(), ...props }, timestamp: new Date().toISOString() }]);
 }
 
@@ -79,21 +113,69 @@ export function flush() {
   let evs = [];
   try { evs = JSON.parse(get('lagom-events') || '[]'); } catch {}
   const since = Number(get(K_SENT) || 0);
-  const fresh = evs.filter((e) => e && typeof e.t === 'number' && e.t > since).slice(-200);
+  const fresh = evs.filter((e) => e && typeof e.t === 'number' && e.t > since).slice(level() === 'yes' ? -400 : -200);
   if (!fresh.length) return;
   const b = base();
-  post(fresh.map((e) => ({ event: String(e.type || 'event').slice(0, 40), properties: { ...b, ...clean(e) }, timestamp: new Date(e.t).toISOString() })));
+  for (let i = 0; i < fresh.length; i += 100) {
+    post(fresh.slice(i, i + 100).map((e) => ({ event: String(e.type || 'event').slice(0, 40), properties: { ...b, ...clean(e) }, timestamp: new Date(e.t).toISOString() })));
+  }
   set(K_SENT, String(fresh.at(-1).t));
 }
 
-// petit bandeau d'accord, une seule fois, sans toucher aux écrans de l'app
+// niveau détail : photo du profil et du volume de progrès, une fois par jour
+function snapshot(force) {
+  if (level() !== 'yes') return;
+  const day = new Date().toISOString().slice(0, 10);
+  if (!force && get(K_SNAP) === day) return;
+  set(K_SNAP, day);
+  let prof = {}; try { prof = JSON.parse(get('lagom-profile') || '{}'); } catch {}
+  const progress = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!/-mirror$/.test(k)) continue;
+      progress[k.replace(/-mirror$/, '').replace(/^lagom-?/, '').slice(0, 30) || 'sv'] = Math.round((get(k) || '').length / 100);
+    }
+  } catch {}
+  let evs = []; try { evs = JSON.parse(get('lagom-events') || '[]'); } catch {}
+  const first = evs[0]?.t;
+  send('profile_snapshot', {
+    ...flatten(prof, 'p'),
+    events_total: evs.length, days_since_first: first ? Math.round((Date.now() - first) / 864e5) : 0,
+    ...Object.fromEntries(Object.entries(progress).map(([k, v]) => [`progress_${k}`, v])),
+  }, true);
+}
+
+// écrans (audience) et clics (détail)
+let openedAt = Date.now(), screen = 'Maintenant', screenAt = Date.now();
+function onClick(e) {
+  const btn = e.target?.closest?.('button, a, [role="tab"]');
+  if (!btn || btn.closest('.stats-banner')) return;
+  const label = (btn.getAttribute('aria-label') || btn.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+  if (btn.classList.contains('nav-item')) {
+    send('screen_leave', { screen, seconds: Math.round((Date.now() - screenAt) / 1000) });
+    screen = label || 'onglet'; screenAt = Date.now();
+    send('screen_view', { screen });
+    return;
+  }
+  if (level() === 'yes' && label && okVal(label)) {
+    send('click', { label, screen, role: btn.getAttribute('role') || btn.tagName.toLowerCase(), cls: String(btn.className || '').split(' ')[0].slice(0, 30) }, true);
+  }
+}
+
+// demande d'accord : après que Lagom a déjà servi (2e ouverture ou une activité finie), courte, deux choix égaux
+function shouldAsk() {
+  if (statsConsent() || !KEY) return false;
+  let evs = []; try { evs = JSON.parse(get('lagom-events') || '[]'); } catch {}
+  return Number(get(K_OPENS) || 0) >= 2 || evs.some((e) => e?.type === 'do' || e?.out?.done === true);
+}
 function banner() {
-  if (statsConsent() || !KEY) return;
+  if (!shouldAsk() || document.querySelector('.stats-banner')) return;
   const el = document.createElement('div');
   el.className = 'stats-banner';
   el.setAttribute('role', 'dialog');
-  el.setAttribute('aria-label', 'Statistiques anonymes');
-  el.innerHTML = '<p><b>Aider Lagom à mieux te proposer ?</b> Lagom compte déjà, sans savoir qui tu es, les ouvertures et les activités finies. Tu peux aussi partager le détail : temps de réponse, erreurs, ce qui te fait passer. Jamais ton nom, ton corps ni ton argent. Modifiable dans Moi.</p><div><button data-a="base">Juste le minimum</button><button data-a="yes" class="on">Oui, le détail</button></div>';
+  el.setAttribute('aria-label', 'Rendre Lagom plus juste');
+  el.innerHTML = '<p><b>Lagom apprend de toi pour mieux te proposer.</b> Tu partages tes statistiques d’usage, anonymes ? <a href="./confidentialite.html" target="_blank" rel="noopener">En savoir plus</a></p><div><button data-a="base">Non</button><button data-a="yes">Oui, adapte Lagom</button></div>';
   el.addEventListener('click', (e) => {
     const a = e.target?.dataset?.a; if (!a) return;
     setStatsConsent(a); el.remove();
@@ -102,9 +184,18 @@ function banner() {
 }
 
 export function startTelemetry() {
-  setTimeout(banner, 4000);
+  set(K_OPENS, String(Number(get(K_OPENS) || 0) + 1));
   send('app_open');
   setTimeout(flush, 3000);
-  setInterval(flush, 60000);
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { send('app_hide'); flush(); } });
+  setTimeout(() => snapshot(false), 5000);
+  setTimeout(banner, 6000);
+  setInterval(() => { flush(); banner(); }, 60000);
+  document.addEventListener('click', onClick, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') {
+      send('screen_leave', { screen, seconds: Math.round((Date.now() - screenAt) / 1000) });
+      send('app_hide', { session_s: Math.round((Date.now() - openedAt) / 1000) });
+      flush();
+    } else { openedAt = Date.now(); screenAt = Date.now(); send('app_open'); }
+  });
 }

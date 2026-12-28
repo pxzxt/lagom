@@ -567,7 +567,8 @@ function StatsBox() {
   const pick = (k) => { setStatsConsent(k); setV(k); };
   return <section class="paper sh-box"><h2 class="sh-h2">Statistiques anonymes</h2>
     <Chips label="Statistiques anonymes" options={[['yes', 'Le détail'], ['base', 'Le minimum'], ['no', 'Rien']]} value={v} onChange={pick} />
-    <p class="sh-note" style="margin:6px 0 0">Le minimum : ouvertures et activités finies. Le détail : en plus, temps de réponse, erreurs et raisons de passer. Toujours avec un numéro au hasard, jamais ton nom, ton corps ni ton argent.</p>
+    <p class="sh-note" style="margin:6px 0 0">Le minimum : combien de fois tu ouvres Lagom, quels onglets, ce que tu finis. Le détail : en plus, comment tu apprends (temps de réponse, erreurs, ce qui te fait passer, tes réponses au profil) pour que Lagom te propose plus juste. Toujours avec un numéro au hasard : jamais ton nom, ce que tu tapes, ton corps ni ton argent. <a href="./confidentialite.html" target="_blank" rel="noopener">Tout le détail</a></p>
+    <p class="sh-note" style="margin:4px 0 0">Ton numéro anonyme : {(() => { try { return (localStorage.getItem('lagom-device') || '—').slice(0, 8); } catch { return '—'; } })()}</p>
   </section>;
 }
 
