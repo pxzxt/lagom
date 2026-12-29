@@ -50,7 +50,7 @@ Il y a **énormément de choses disponibles et à faire** dans Lagom, et tout re
 
 ## Finition
 
-- [ ] **13. Illustrations cohérentes** — Remplacer les émojis des cartes, tuiles et programmes par un jeu d'icônes SVG au trait, même épaisseur, couleurs Lagom (fichier `src/icons.jsx`). Vérifier sur captures iPad et téléphone.
+- [~] (début 14:03) **13. Illustrations cohérentes** — Remplacer les émojis des cartes, tuiles et programmes par un jeu d'icônes SVG au trait, même épaisseur, couleurs Lagom (fichier `src/icons.jsx`). Vérifier sur captures iPad et téléphone.
 - [ ] **14. Confidentialité et testeurs** — Écran « Confidentialité » dans Moi (ce qui est stocké, où, comment tout effacer, en langage simple) + brouillon `night/politique-confidentialite.md` à faire relire par un juriste. Un écran « Rejoindre les testeurs » qui explique l'essai à venir de l'app iPhone (sans collecte : un lien mailto vers une adresse que Tyvan renseignera — mettre un emplacement `TODO_EMAIL`).
 
 - [ ] **15. Le guide (personnage)** — Un personnage qui parle dans les propositions, les nouveautés et les fins de séance : ton exigeant, drôle, bienveillant, tutoiement. Un nom court et une illustration simple au trait dans le style Lagom (créer un personnage original, aucune ressemblance avec une mascotte existante). Banque de 80 répliques variées par situation (`src/guide.js`), jamais deux fois de suite la même, jamais culpabilisantes.

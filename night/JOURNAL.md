@@ -322,7 +322,7 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 
 - Correction (14:01) : les heures des verrous 7, 7b, 8, 10 et 11 (« début HH:MM » dans les messages de commit) étaient estimées et en avance de 1 à 2 minutes ; les plages ci-dessus sont celles des commits (`git log`).
 
-## 29/12/2026 14:01 → 14:06 — tâche 12 (paquet Swift → spécification)
+## 29/12/2026 14:01 → 14:02 — tâche 12 (paquet Swift → spécification)
 - Essayé : `curl -sI https://download.swift.org/...` → 403 du proxy (hôte non autorisé) ; `apt-cache search ^swift` → seulement OpenStack Swift. Pas de compilateur, donc pas de paquet.
 - Fait : `native/ENGINE-SPEC.md` (ce que `LagomEngine` doit reproduire, et comment le tester sur `native/engine-golden.json`).
 - Reste : le portage lui-même (Xcode sur le Mac de Tyvan) ; pour isoler les écarts, ajouter aux références la liste des candidats après filtres.
