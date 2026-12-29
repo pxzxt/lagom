@@ -3,12 +3,12 @@ from playwright.sync_api import sync_playwright
 errors=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    for mod, vp in [('culture',(390,844)),('pensee',(1180,820))]:
+    for mod, vp in [('culture',(390,844)),('pensee',(1180,820)),('art',(390,844))]:
         pg=b.new_context(viewport={'width':vp[0],'height':vp[1]}, service_workers='block').new_page(); pg.add_init_script("try{localStorage.setItem('lagom-stats','no');localStorage.setItem('lagom-account-later','twice')}catch(e){}"); pg.route(re.compile(r'posthog|supabase'), lambda r: r.abort()); pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.goto('http://localhost:4173/'); pg.wait_for_timeout(500)
         pg.evaluate("m => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','k:'+m); }", mod); pg.reload(); pg.wait_for_timeout(1200)
         before=pg.evaluate("m => localStorage.getItem('lagom-know-'+m+'-mirror')", mod)
-        pg.locator('button', has_text='Mode jeu').click(); pg.wait_for_timeout(400)
+        pg.locator('.km-play').click(); pg.wait_for_timeout(400)
         pg.screenshot(path=f'/tmp/shots/play-{mod}-q.png')
         for k in range(8):
             pg.locator('.stage button.choice').first.click(); pg.wait_for_timeout(120)

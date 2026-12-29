@@ -8,7 +8,7 @@ with sync_playwright() as p:
     pg.evaluate("m => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','k:'+m); }", mod); pg.reload(); pg.wait_for_timeout(1200)
     pg.screenshot(path=f'/tmp/shots/know-{mod}-home.png')
     for rnd in range(2):
-        pg.locator('button', has_text=re.compile('Commencer|Une autre série|6 de plus')).first.click(); pg.wait_for_timeout(400)
+        (pg.locator('.km-learn').first if pg.locator('.km-learn').count() and rnd==0 else pg.locator('button', has_text='Une autre série').first).click(); pg.wait_for_timeout(400)
         for k in range(80):
             if pg.get_by_text('Bien joué.').count(): break
             kick=pg.locator('.know-kicker').first.inner_text() if pg.locator('.know-kicker').count() else (pg.locator('h1').first.inner_text()[:30])

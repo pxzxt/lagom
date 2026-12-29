@@ -1,0 +1,1231 @@
+{
+"id": "art",
+"title": "Art et artistes",
+"blurb": "Grands maîtres, art moderne, contemporain et artistes plus confidentiels : les histoires, les anecdotes et les mots pour en parler.",
+"decks": [
+{
+"id": "contemporain",
+"title": "Contemporain et niche"
+},
+{
+"id": "modernes",
+"title": "Les modernes"
+},
+{
+"id": "maitres",
+"title": "Grands maîtres"
+},
+{
+"id": "formes",
+"title": "Photo, design, architecture"
+},
+{
+"id": "marche",
+"title": "Marché et musées"
+},
+{
+"id": "mouvements",
+"title": "Les mouvements"
+},
+{
+"id": "techniques",
+"title": "Techniques et mots"
+},
+{
+"id": "dates",
+"title": "Dates clés"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Sous quel nom Jean-Michel Basquiat signait-il ses graffitis à New York avec Al Diaz ?",
+"a": "SAMO",
+"wrong": [
+"CRASH",
+"REVS",
+"TAKI 183"
+],
+"note": "SAMO voulait dire « Same Old Shit ». Les phrases énigmatiques sur les murs de SoHo ont lancé sa légende avant ses toiles.",
+"id": "contemporain-eeaff77f"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel symbole revient sans cesse dans les toiles de Basquiat ?",
+"a": "Une couronne à trois pointes",
+"wrong": [
+"Une étoile rouge",
+"Un œil ouvert",
+"Une main levée"
+],
+"note": "La couronne honore ses héros, souvent des boxeurs et musiciens noirs, et parfois lui-même.",
+"id": "contemporain-787fcdab"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Avec quel artiste Basquiat a-t-il peint à quatre mains en 1984 et 1985 ?",
+"a": "Andy Warhol",
+"wrong": [
+"Keith Haring",
+"Roy Lichtenstein",
+"David Hockney"
+],
+"note": "Leur collaboration a produit plus de 150 toiles. Une critique sévère de leur exposition commune a refroidi leur amitié.",
+"id": "contemporain-858b5135"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Combien a été vendu « Untitled » (1982), le crâne de Basquiat, chez Sotheby's en 2017 ?",
+"a": "Environ 110 millions de dollars",
+"wrong": [
+"Environ 11 millions de dollars",
+"Environ 45 millions de dollars",
+"Environ 300 millions de dollars"
+],
+"note": "L'acheteur, le Japonais Yusaku Maezawa, l'avait vue comme un coup de foudre. Basquiat l'avait peinte à 21 ans.",
+"id": "contemporain-2d38f94b"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Où se trouve la chapelle Rothko, ornée de 14 toiles sombres du peintre ?",
+"a": "À Houston",
+"wrong": [
+"À New York",
+"À Bâle",
+"À Londres"
+],
+"note": "Ouverte en 1971, un an après la mort de Rothko, elle est ouverte à toutes les croyances.",
+"id": "contemporain-9c8fa7fe"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Pour quel lieu Rothko a-t-il peint les « Seagram Murals » avant de les refuser ?",
+"a": "Un restaurant chic de New York",
+"wrong": [
+"Une église de Rome",
+"Une banque de Zurich",
+"Un aéroport"
+],
+"note": "Il voulait, disait-il, gâcher l'appétit des riches clients. Il a finalement rendu l'argent ; une partie des toiles est à la Tate, à Londres.",
+"id": "contemporain-ff7981bc"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que devait-on faire, selon Rothko, devant ses grandes toiles ?",
+"a": "S'approcher, à environ 45 cm",
+"wrong": [
+"Reculer à 5 mètres",
+"Les regarder de profil",
+"Fermer les yeux"
+],
+"note": "Il voulait que la couleur enveloppe le spectateur, comme une présence plutôt qu'un tableau.",
+"id": "contemporain-8f22333b"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que s'est-il passé juste après la vente de « Girl with Balloon » de Banksy en 2018 ?",
+"a": "La toile s'est autodétruite en partie",
+"wrong": [
+"Elle a été volée",
+"Elle a pris feu",
+"L'acheteur s'est rétracté"
+],
+"note": "Une déchiqueteuse cachée dans le cadre l'a coupée à moitié. Rebaptisée « Love is in the Bin », elle a été revendue près de 25 fois plus cher en 2021.",
+"id": "contemporain-173410c0"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Où Keith Haring a-t-il fait ses premiers dessins connus ?",
+"a": "Sur les panneaux noirs du métro de New York",
+"wrong": [
+"Sur les murs du Louvre",
+"Dans des carnets d'école",
+"Sur des voitures"
+],
+"note": "Il dessinait à la craie sur les espaces publicitaires vides, parfois des dizaines par jour, et se faisait arrêter.",
+"id": "contemporain-14c6e3df"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qu'a fait Maurizio Cattelan avec « Comedian » à Art Basel Miami en 2019 ?",
+"a": "Scotché une banane au mur",
+"wrong": [
+"Exposé une toile blanche",
+"Suspendu une voiture",
+"Enterré une sculpture"
+],
+"note": "Vendue 120 000 dollars, une banane a même été mangée par un visiteur. En 2024, une version a été adjugée 6,2 millions.",
+"id": "contemporain-375b796a"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que contient l'œuvre de Damien Hirst « L'Impossibilité physique de la mort dans l'esprit d'un vivant » (1991) ?",
+"a": "Un requin dans du formol",
+"wrong": [
+"Un crâne en diamants",
+"Une vache coupée en deux",
+"Des papillons vivants"
+],
+"note": "Le requin d'origine s'est dégradé et a dû être remplacé, ce qui a relancé la question : est-ce encore la même œuvre ?",
+"id": "contemporain-6d69576c"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qui a obtenu en 2016 l'usage exclusif du Vantablack, le noir le plus noir, pour l'art ?",
+"a": "Anish Kapoor",
+"wrong": [
+"Pierre Soulages",
+"Damien Hirst",
+"Yves Klein"
+],
+"note": "Furieux, l'artiste Stuart Semple a créé le « rose le plus rose » en vente à tous… sauf à Anish Kapoor.",
+"id": "contemporain-a1aefc88"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Comment Pierre Soulages appelait-il la lumière qui naît de ses toiles noires ?",
+"a": "L'outrenoir",
+"wrong": [
+"Le noir absolu",
+"Le contre-jour",
+"La nuit claire"
+],
+"note": "Ce n'est pas le noir qui compte, disait-il, mais la lumière qu'il reflète selon les stries de la peinture.",
+"id": "contemporain-45dde74a"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle couleur Yves Klein a-t-il fait enregistrer en 1960 ?",
+"a": "Un bleu outremer intense",
+"wrong": [
+"Un rouge vermillon",
+"Un or mat",
+"Un vert émeraude"
+],
+"note": "L'IKB, International Klein Blue, garde l'éclat du pigment grâce à un liant spécial.",
+"id": "contemporain-00ee335d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel motif a rendu célèbre l'artiste japonaise Yayoi Kusama ?",
+"a": "Les pois",
+"wrong": [
+"Les rayures",
+"Les spirales",
+"Les damiers"
+],
+"note": "Ses « Infinity Mirror Rooms », couvertes de pois et de miroirs, attirent des files d'attente de plusieurs heures.",
+"id": "contemporain-5315127c"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle toile de David Hockney a battu en 2018 le record d'un artiste vivant ?",
+"a": "Un portrait avec une piscine",
+"wrong": [
+"Un paysage de neige",
+"Un autoportrait",
+"Une nature morte"
+],
+"note": "« Portrait of an Artist (Pool with Two Figures) » a dépassé 90 millions de dollars. Le record est passé à Jeff Koons dès 2019.",
+"id": "contemporain-621d93e9"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle œuvre de Jeff Koons a dépassé 91 millions de dollars en 2019 ?",
+"a": "Un lapin en acier brillant",
+"wrong": [
+"Un chien en ballons gonflables",
+"Un cœur suspendu",
+"Un homard"
+],
+"note": "« Rabbit » (1986) ressemble à un lapin gonflable mais pèse plusieurs dizaines de kilos d'acier inoxydable.",
+"id": "contemporain-a5c8c55e"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que pouvait-on faire avec l'œuvre de Felix Gonzalez-Torres faite de 79 kg de bonbons ?",
+"a": "En prendre un",
+"wrong": [
+"La goûter avec les yeux bandés",
+"La piétiner",
+"La photographier interdit"
+],
+"note": "Le tas pèse le poids idéal de son compagnon mort du sida. Il fond à mesure qu'on se sert, puis il est réapprovisionné.",
+"id": "contemporain-1945c526"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Combien de temps Marina Abramović est-elle restée assise face au public au MoMA en 2010 ?",
+"a": "Près de 3 mois, tous les jours d'ouverture",
+"wrong": [
+"Une nuit",
+"Une semaine",
+"Un an sans interruption"
+],
+"note": "« The Artist Is Present » : plus de 1 500 inconnus se sont assis en silence face à elle. Son ancien compagnon Ulay est venu, elle a pleuré.",
+"id": "contemporain-b19cb0db"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle grande sculpture de Louise Bourgeois représente une araignée ?",
+"a": "Maman",
+"wrong": [
+"Mère Nature",
+"La Tisseuse",
+"Veuve noire"
+],
+"note": "L'araignée est un hommage à sa mère, restauratrice de tapisseries : patiente, protectrice et habile.",
+"id": "contemporain-60e2f54d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qui a réalisé le portrait officiel de Barack Obama sur fond de feuillage fleuri ?",
+"a": "Kehinde Wiley",
+"wrong": [
+"Amy Sherald",
+"Kerry James Marshall",
+"Banksy"
+],
+"note": "Les fleurs évoquent les lieux de sa vie : chrysanthèmes de Chicago, jasmin d'Hawaï, lys africains pour le Kenya de son père.",
+"id": "contemporain-d58730a5"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste français colle des mosaïques de jeux vidéo des années 80 dans les villes du monde ?",
+"a": "Invader",
+"wrong": [
+"JR",
+"Blek le Rat",
+"Miss.Tic"
+],
+"note": "Ses envahisseurs inspirés de Space Invaders sont plus de 4 000. Il en a même envoyé un dans la Station spatiale internationale.",
+"id": "contemporain-8713e5e3"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qu'a exposé Ai Weiwei dans le hall de la Tate Modern en 2010 ?",
+"a": "Des millions de graines de tournesol en porcelaine",
+"wrong": [
+"Une forêt de vélos",
+"Des gilets de sauvetage",
+"Un temple en bois"
+],
+"note": "Environ 100 millions de graines, peintes une à une par 1 600 artisans de Jingdezhen.",
+"id": "contemporain-02177945"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Comment Gerhard Richter fait-il beaucoup de ses tableaux abstraits ?",
+"a": "En raclant la peinture avec une grande raclette",
+"wrong": [
+"En la projetant au pistolet",
+"En la brûlant",
+"En peignant les yeux fermés"
+],
+"note": "Ses « Abstrakte Bilder » naissent de couches raclées puis arrachées, entre hasard et contrôle.",
+"id": "contemporain-4c4686c7"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qu'a fait Joseph Beuys pendant trois jours à New York en 1974 ?",
+"a": "Vivre enfermé avec un coyote",
+"wrong": [
+"Jeûner sur un toit",
+"Peindre en continu",
+"Dormir dans une vitrine"
+],
+"note": "« I Like America and America Likes Me » : il est arrivé et reparti en ambulance, sans poser le pied sur le sol américain.",
+"id": "contemporain-19e73dba"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Comment le mouvement de Jean Dubuffet appelait-il l'art des autodidactes, des enfants et des marginaux ?",
+"a": "L'art brut",
+"wrong": [
+"L'art naïf",
+"L'art pauvre",
+"L'art libre"
+],
+"note": "Dubuffet y voyait un art « indemne de culture artistique », plus vrai que l'art des écoles.",
+"id": "contemporain-86b26274"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste suédoise a peint des toiles abstraites dès 1906, avant Kandinsky ?",
+"a": "Hilma af Klint",
+"wrong": [
+"Sonia Delaunay",
+"Agnes Martin",
+"Georgia O'Keeffe"
+],
+"note": "Elle a demandé que ses œuvres restent cachées 20 ans après sa mort. Redécouverte tardivement, elle bouscule l'histoire officielle de l'abstraction.",
+"id": "contemporain-6ffabad0"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel couple a emballé le Pont-Neuf en 1985, puis l'Arc de Triomphe en 2021 ?",
+"a": "Christo et Jeanne-Claude",
+"wrong": [
+"Gilbert et George",
+"Les Lalanne",
+"Niki de Saint Phalle et Tinguely"
+],
+"note": "L'Arc de Triomphe a été emballé après leur mort, selon leur projet. Ils finançaient tout eux-mêmes en vendant leurs dessins.",
+"id": "contemporain-24d0f800"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste a créé les « Nanas », grandes femmes colorées et joyeuses ?",
+"a": "Niki de Saint Phalle",
+"wrong": [
+"Louise Bourgeois",
+"Frida Kahlo",
+"Sophie Calle"
+],
+"note": "Avant les Nanas, elle tirait à la carabine sur des poches de peinture cachées dans ses œuvres : les « Tirs ».",
+"id": "contemporain-51cdada0"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que représente le célèbre crâne de Damien Hirst « For the Love of God » (2007) ?",
+"a": "Un crâne humain couvert de diamants",
+"wrong": [
+"Un crâne en chocolat",
+"Un crâne de cristal",
+"Un crâne en or massif"
+],
+"note": "Il porte 8 601 diamants sur un moulage en platine. Il est devenu le symbole d'un marché de l'art qui s'emballe.",
+"id": "contemporain-2a513f7a"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel tableau a donné son nom à l'impressionnisme ?",
+"a": "« Impression, soleil levant » de Monet",
+"wrong": [
+"« Le Déjeuner sur l'herbe » de Manet",
+"« Les Nymphéas » de Monet",
+"« Bal du moulin de la Galette » de Renoir"
+],
+"note": "Un critique s'en est moqué en 1874 en traitant le groupe d'« impressionnistes ». Les peintres ont gardé le mot.",
+"id": "modernes-0dd44a30"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Combien de toiles Van Gogh a-t-il vendues de son vivant, de façon documentée ?",
+"a": "Une seule, ou presque",
+"wrong": [
+"Une centaine",
+"Aucune",
+"Environ trente"
+],
+"note": "La vente sûre est « La Vigne rouge », achetée en 1890 par la peintre Anna Boch. Il a peint plus de 850 toiles en dix ans.",
+"id": "modernes-744fce7a"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qu'est-ce que Marcel Duchamp a exposé sous le titre « Fontaine » en 1917 ?",
+"a": "Un urinoir signé « R. Mutt »",
+"wrong": [
+"Une fontaine de jardin",
+"Un robinet doré",
+"Un seau d'eau"
+],
+"note": "Refusé par le salon, ce « ready-made » est devenu l'une des œuvres les plus influentes du XXe siècle.",
+"id": "modernes-5208a220"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qu'a ajouté Duchamp sur une reproduction de la Joconde en 1919 ?",
+"a": "Une moustache et un bouc",
+"wrong": [
+"Des lunettes",
+"Un chapeau",
+"Une cigarette"
+],
+"note": "Il l'a intitulée « L.H.O.O.Q. ». Lu à voix haute en français, le titre fait un jeu de mots grivois.",
+"id": "modernes-fe391938"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Que dit la phrase peinte sous la pipe de Magritte ?",
+"a": "Ceci n'est pas une pipe.",
+"wrong": [
+"Ceci est une pipe.",
+"La pipe est un rêve.",
+"Fumer tue."
+],
+"note": "Ce n'est en effet pas une pipe : c'est l'image d'une pipe. Le titre du tableau est « La Trahison des images ».",
+"id": "modernes-054ca92d"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Que représente le « Carré noir » de Malevitch (1915) ?",
+"a": "Un carré noir sur fond blanc, rien d'autre",
+"wrong": [
+"Une fenêtre la nuit",
+"Un tableau brûlé",
+"Une tombe"
+],
+"note": "Il voulait atteindre « le degré zéro de la peinture ». Il l'a accroché dans le coin du mur, à la place traditionnelle d'une icône russe.",
+"id": "modernes-5828b11e"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle technique Jackson Pollock a-t-il rendue célèbre ?",
+"a": "Faire couler la peinture sur une toile posée au sol",
+"wrong": [
+"Peindre avec les doigts",
+"Coller des journaux",
+"Peindre au couteau"
+],
+"note": "Le « dripping » : il tournait autour de la toile, comme une danse. Le photographe Hans Namuth l'a filmé.",
+"id": "modernes-70cf1094"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle peintre mexicaine a peint 55 autoportraits ?",
+"a": "Frida Kahlo",
+"wrong": [
+"Leonora Carrington",
+"Tamara de Lempicka",
+"Remedios Varo"
+],
+"note": "« Je me peins parce que je suis le sujet que je connais le mieux », disait-elle.",
+"id": "modernes-0714bfa7"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Que représente « Nighthawks » d'Edward Hopper (1942) ?",
+"a": "Un bar de nuit vu de la rue",
+"wrong": [
+"Des faucons en vol",
+"Une gare déserte",
+"Une plage au matin"
+],
+"note": "Le diner n'a pas de porte visible : les clients semblent enfermés dans leur solitude. Le tableau est à l'Art Institute de Chicago.",
+"id": "modernes-5d920db3"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle boîte de conserve Andy Warhol a-t-il peinte 32 fois en 1962 ?",
+"a": "La soupe Campbell's",
+"wrong": [
+"Le Coca-Cola",
+"Le ketchup Heinz",
+"Les haricots Del Monte"
+],
+"note": "Une toile par parfum de soupe en vente à l'époque. Warhol disait en avoir mangé à midi pendant 20 ans.",
+"id": "modernes-2f1b4bd9"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Pourquoi le procès « Brancusi contre les États-Unis » (1928) est-il célèbre ?",
+"a": "La douane refusait de voir une sculpture comme de l'art",
+"wrong": [
+"Brancusi avait copié une œuvre",
+"Une sculpture avait blessé quelqu'un",
+"Il refusait de payer son atelier"
+],
+"note": "La douane voulait taxer « L'Oiseau dans l'espace » comme un objet de métal. Le tribunal a donné raison à l'artiste : l'art abstrait était reconnu.",
+"id": "modernes-de31e178"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Pourquoi le tableau « Portrait d'Adele Bloch-Bauer I » de Klimt est-il célèbre en dehors de l'art ?",
+"a": "Il a été rendu aux héritiers après avoir été volé par les nazis",
+"wrong": [
+"Il a été retrouvé dans un grenier",
+"Il a été peint en une nuit",
+"Il a été coupé en deux"
+],
+"note": "Après des années de procès, l'Autriche l'a rendu en 2006 à Maria Altmann. L'histoire a inspiré le film « La Femme au tableau ».",
+"id": "modernes-c48b9b71"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Que représente « Guernica » de Picasso (1937) ?",
+"a": "Le bombardement d'une ville basque",
+"wrong": [
+"Une corrida",
+"La prise de Madrid",
+"Un rêve d'enfant"
+],
+"note": "Peinte en noir, gris et blanc, la toile a été gardée à New York jusqu'au retour de la démocratie en Espagne. Elle est à Madrid depuis 1981.",
+"id": "modernes-a27d8b1b"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Combien de versions du « Cri » Edvard Munch a-t-il réalisées ?",
+"a": "Plusieurs : peintures, pastels et gravures",
+"wrong": [
+"Une seule",
+"Exactement deux",
+"Cent"
+],
+"note": "Il existe deux peintures, deux pastels et des lithographies. Un pastel a été vendu près de 120 millions de dollars en 2012.",
+"id": "modernes-fd366cb8"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre posait des petits points de couleur pure côte à côte ?",
+"a": "Georges Seurat",
+"wrong": [
+"Paul Cézanne",
+"Edgar Degas",
+"Henri Matisse"
+],
+"note": "C'est le pointillisme : l'œil mélange les couleurs de loin. « Un dimanche après-midi à l'île de la Grande Jatte » lui a pris deux ans.",
+"id": "modernes-62dc5c19"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a dit vouloir « étonner Paris avec une pomme » ?",
+"a": "Paul Cézanne",
+"wrong": [
+"Claude Monet",
+"Auguste Renoir",
+"Gustave Courbet"
+],
+"note": "Ses natures mortes de pommes, construites par plans de couleur, ont ouvert la voie au cubisme.",
+"id": "modernes-ef38263e"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle œuvre de Giacometti a dépassé 100 millions de dollars en 2010 ?",
+"a": "« L'Homme qui marche I »",
+"wrong": [
+"« Le Chien »",
+"« La Cage »",
+"« Femme debout »"
+],
+"note": "Une silhouette filiforme et fragile, en marche. Elle figurait sur l'ancien billet suisse de 100 francs.",
+"id": "modernes-ac478c07"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a volé la Joconde au Louvre en 1911 ?",
+"a": "Un vitrier italien qui y avait travaillé",
+"wrong": [
+"Pablo Picasso",
+"Un collectionneur américain",
+"Un gardien du musée"
+],
+"note": "Vincenzo Peruggia l'a cachée deux ans sous son lit. Le vol a rendu le tableau mondialement célèbre ; Picasso a même été interrogé.",
+"id": "maitres-f7dc0a25"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Combien a été vendu le « Salvator Mundi » attribué à Léonard de Vinci en 2017 ?",
+"a": "Environ 450 millions de dollars",
+"wrong": [
+"Environ 45 millions de dollars",
+"Environ 1 milliard de dollars",
+"Environ 100 millions de dollars"
+],
+"note": "C'est le tableau le plus cher jamais vendu. Son attribution reste discutée et on ne sait pas où il est exposé.",
+"id": "maitres-52b988ed"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Combien de temps Michel-Ange a-t-il mis à peindre le plafond de la chapelle Sixtine ?",
+"a": "Environ quatre ans",
+"wrong": [
+"Six mois",
+"Quinze ans",
+"Un an"
+],
+"note": "De 1508 à 1512. Contrairement à la légende, il ne peignait pas couché mais debout, la tête renversée.",
+"id": "maitres-c8d084fb"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre baroque a tué un homme lors d'une rixe à Rome en 1606 ?",
+"a": "Le Caravage",
+"wrong": [
+"Rembrandt",
+"Vélasquez",
+"Rubens"
+],
+"note": "Condamné à mort, il a fui à Naples, Malte et en Sicile. Ses toiles sont célèbres pour leurs contrastes violents de lumière.",
+"id": "maitres-be2b9aab"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Dans quel musée se trouve « La Jeune Fille à la perle » de Vermeer ?",
+"a": "Le Mauritshuis, à La Haye",
+"wrong": [
+"Le Rijksmuseum, à Amsterdam",
+"Le Louvre",
+"La National Gallery, à Londres"
+],
+"note": "Ce n'est pas un portrait mais une « tronie », une tête de fantaisie. On ignore qui a posé.",
+"id": "maitres-41336150"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel est le tableau le plus volé de l'histoire, selon la plupart des historiens ?",
+"a": "Le retable de l'Agneau mystique, à Gand",
+"wrong": [
+"La Joconde",
+"Le Cri",
+"La Ronde de nuit"
+],
+"note": "Peint par les frères Van Eyck, il a été volé ou déplacé de nombreuses fois. Un de ses panneaux, volé en 1934, n'a jamais été retrouvé.",
+"id": "maitres-7d217f7e"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quelle peintre du XVIIe siècle s'est représentée en Judith décapitant Holopherne ?",
+"a": "Artemisia Gentileschi",
+"wrong": [
+"Élisabeth Vigée Le Brun",
+"Sofonisba Anguissola",
+"Judith Leyster"
+],
+"note": "Rare femme peintre reconnue de son temps, elle a été la première femme admise à l'Académie de dessin de Florence.",
+"id": "maitres-51e7a6e7"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quelle portraitiste peignait Marie-Antoinette ?",
+"a": "Élisabeth Vigée Le Brun",
+"wrong": [
+"Rosalba Carriera",
+"Angelica Kauffmann",
+"Berthe Morisot"
+],
+"note": "Elle a fui la Révolution et a fait carrière dans toute l'Europe. Elle a peint plus de 600 portraits.",
+"id": "maitres-20c76fd8"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Comment s'appelle l'œuvre de Rembrandt longtemps crue nocturne à cause d'un vernis noirci ?",
+"a": "La Ronde de nuit",
+"wrong": [
+"La Leçon d'anatomie",
+"Le Retour du fils prodigue",
+"Les Syndics"
+],
+"note": "Son vrai sujet est une compagnie de milice en plein jour. Elle a même été découpée sur les côtés pour entrer dans une salle.",
+"id": "maitres-7a127912"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quelle estampe japonaise montre une énorme vague devant le mont Fuji ?",
+"a": "« La Grande Vague de Kanagawa » d'Hokusai",
+"wrong": [
+"« Le Pont sous la pluie » d'Hiroshige",
+"« Le Pin » de Tōhaku",
+"« Fleurs de prunier » de Kōrin"
+],
+"note": "Tirée à des milliers d'exemplaires vers 1831, elle a fasciné Monet, Van Gogh et Debussy.",
+"id": "maitres-6129d54a"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quelle sculptrice a travaillé avec Rodin, puis a été oubliée pendant des décennies ?",
+"a": "Camille Claudel",
+"wrong": [
+"Germaine Richier",
+"Berthe Morisot",
+"Rosa Bonheur"
+],
+"note": "Son œuvre « La Valse » montre son génie propre. Un musée lui est consacré à Nogent-sur-Seine depuis 2017.",
+"id": "maitres-12e1b9fd"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "De quoi « Le Penseur » de Rodin devait-il faire partie à l'origine ?",
+"a": "Une immense porte inspirée de Dante",
+"wrong": [
+"Un monument aux morts",
+"La façade d'une université",
+"Une fontaine"
+],
+"note": "Il trônait en haut de « La Porte de l'Enfer » et représentait Dante méditant sur son poème.",
+"id": "maitres-3ac932ee"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel photographe a parlé de « l'instant décisif » ?",
+"a": "Henri Cartier-Bresson",
+"wrong": [
+"Robert Doisneau",
+"Man Ray",
+"Robert Capa"
+],
+"note": "Saisir, en une fraction de seconde, la forme parfaite d'un événement. Il a cofondé l'agence Magnum en 1947.",
+"id": "formes-16fe5c80"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Comment l'œuvre de la photographe Vivian Maier a-t-elle été découverte ?",
+"a": "Ses négatifs ont été achetés aux enchères par hasard",
+"wrong": [
+"Elle a gagné un prix",
+"Un musée l'a exposée de son vivant",
+"Sa famille les a publiés"
+],
+"note": "Nourrice à Chicago, elle avait pris plus de 100 000 photos sans jamais les montrer. John Maloof les a trouvées en 2007.",
+"id": "formes-ba97ddc9"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Dans quelle ville est né le Bauhaus en 1919 ?",
+"a": "Weimar",
+"wrong": [
+"Berlin",
+"Vienne",
+"Milan"
+],
+"note": "Walter Gropius voulait réunir art et artisanat. L'école a déménagé à Dessau, puis à Berlin, avant d'être fermée par les nazis en 1933.",
+"id": "formes-090660ab"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Depuis quand construit-on la Sagrada Família, à Barcelone ?",
+"a": "1882",
+"wrong": [
+"1950",
+"1910",
+"1789"
+],
+"note": "Gaudí y a travaillé plus de 40 ans. « Mon client n'est pas pressé », disait-il en parlant de Dieu.",
+"id": "formes-ed8a5729"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel architecte suisse a imaginé la « machine à habiter » ?",
+"a": "Le Corbusier",
+"wrong": [
+"Mario Botta",
+"Peter Zumthor",
+"Herzog & de Meuron"
+],
+"note": "Né à La Chaux-de-Fonds sous le nom de Charles-Édouard Jeanneret, il figurait sur l'ancien billet de 10 francs suisses.",
+"id": "formes-5d3de2b9"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel artiste a lancé en 1890 l'affiche moderne avec ses images du Moulin-Rouge ?",
+"a": "Henri de Toulouse-Lautrec",
+"wrong": [
+"Alfons Mucha",
+"Jules Chéret",
+"Edgar Degas"
+],
+"note": "Son affiche « La Goulue » a été collée partout dans Paris. On dit que les gens la décollaient la nuit pour la garder.",
+"id": "formes-3d84a6a4"
+},
+{
+"type": "fact",
+"deck": "marche",
+"q": "Qu'est-ce que la « prime acheteur » dans une vente aux enchères ?",
+"a": "Des frais ajoutés au prix d'adjudication",
+"wrong": [
+"Un cadeau offert au gagnant",
+"Une remise pour les premiers enchérisseurs",
+"Une assurance gratuite"
+],
+"note": "Elle dépasse souvent 20 % : une œuvre « adjugée » 1 million coûte bien plus à l'acheteur.",
+"id": "marche-e31ffe1c"
+},
+{
+"type": "fact",
+"deck": "marche",
+"q": "Quelles sont les deux plus grandes maisons de vente aux enchères d'art ?",
+"a": "Christie's et Sotheby's",
+"wrong": [
+"Drouot et Artcurial",
+"Bonhams et Phillips",
+"Dorotheum et Lempertz"
+],
+"note": "Toutes deux sont nées à Londres au XVIIIe siècle. Sotheby's a vendu d'abord… des livres.",
+"id": "marche-b1ef6d77"
+},
+{
+"type": "fact",
+"deck": "marche",
+"q": "Quel est le musée d'art le plus visité au monde ?",
+"a": "Le Louvre",
+"wrong": [
+"Le Metropolitan Museum",
+"Le British Museum",
+"Les musées du Vatican"
+],
+"note": "Il a dépassé 8 millions de visiteurs certaines années. La plupart viennent voir la Joconde, protégée derrière une vitre blindée.",
+"id": "marche-de3c2d7f"
+},
+{
+"type": "fact",
+"deck": "marche",
+"q": "Quelle foire d'art est considérée comme la plus importante du monde ?",
+"a": "Art Basel",
+"wrong": [
+"La Biennale de Venise",
+"Frieze",
+"La FIAC"
+],
+"note": "Fondée en 1970 à Bâle, elle a des éditions à Miami Beach, Hong Kong et Paris.",
+"id": "marche-f0c7140e"
+},
+{
+"type": "fact",
+"deck": "marche",
+"q": "Que signifie la « provenance » d'une œuvre ?",
+"a": "L'histoire de ses propriétaires successifs",
+"wrong": [
+"Le pays de l'artiste",
+"La matière utilisée",
+"Le musée qui l'expose"
+],
+"note": "Une provenance claire rassure sur l'authenticité. Un trou dans les années 1933 à 1945 doit alerter : spoliation possible.",
+"id": "marche-f050a267"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Impressionnisme",
+"def": "Peindre en plein air la lumière et l'instant, par touches rapides.",
+"ex": "Monet peint la même cathédrale de Rouen à toutes les heures du jour.",
+"id": "mouvements-0fe866f6"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Fauvisme",
+"def": "Couleurs pures et violentes, libérées de la réalité.",
+"ex": "Matisse peint un visage avec une raie verte sur le nez.",
+"id": "mouvements-dccc64d1"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Cubisme",
+"def": "Montrer un objet sous plusieurs angles à la fois, en formes géométriques.",
+"ex": "« Les Demoiselles d'Avignon » de Picasso, 1907.",
+"id": "mouvements-d8526c41"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Dadaïsme",
+"def": "Mouvement né pendant la guerre pour se moquer de l'art et de la logique.",
+"ex": "Lancé en 1916 au Cabaret Voltaire, à Zurich.",
+"id": "mouvements-716ae803"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Surréalisme",
+"def": "Laisser parler le rêve et l'inconscient.",
+"ex": "Les montres molles de Dalí.",
+"id": "mouvements-5b0b0bf6"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Expressionnisme abstrait",
+"def": "Grandes toiles abstraites où le geste ou la couleur exprime l'émotion.",
+"ex": "Pollock, Rothko, de Kooning à New York après 1945.",
+"id": "mouvements-866a921a"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Pop art",
+"def": "Utiliser les images de la pub, des stars et de la BD.",
+"ex": "Les portraits de Marilyn par Warhol.",
+"id": "mouvements-d2404c12"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Minimalisme",
+"def": "Réduire l'œuvre à des formes simples et répétées.",
+"ex": "Les cubes de métal de Donald Judd.",
+"id": "mouvements-c779e0af"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Art conceptuel",
+"def": "L'idée compte plus que l'objet réalisé.",
+"ex": "Une œuvre faite seulement d'instructions écrites.",
+"id": "mouvements-d24ba727"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Street art",
+"def": "Art fait dans la rue, souvent sans autorisation.",
+"ex": "Les pochoirs de Banksy.",
+"id": "mouvements-e30079b0"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Color field",
+"def": "Grandes surfaces de couleur unie qui enveloppent le regard.",
+"ex": "Les rectangles flottants de Rothko.",
+"id": "mouvements-be2eb6c2"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Art brut",
+"def": "Art des autodidactes, hors des écoles et du marché.",
+"ex": "La collection de Dubuffet, à Lausanne.",
+"id": "mouvements-577dd587"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Clair-obscur",
+"def": "Contraste fort entre ombre et lumière pour sculpter les formes.",
+"ex": "Les visages éclairés dans le noir chez le Caravage.",
+"id": "techniques-fe50fbfd"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Sfumato",
+"def": "Contours flous et passages doux, comme une brume.",
+"ex": "Le sourire de la Joconde.",
+"id": "techniques-9e9a3d6a"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Trompe-l'œil",
+"def": "Peinture si réaliste qu'on la prend pour un vrai objet.",
+"ex": "Une fausse fenêtre peinte sur un mur aveugle.",
+"id": "techniques-43d162af"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Ready-made",
+"def": "Objet ordinaire choisi et exposé comme œuvre d'art.",
+"ex": "La roue de bicyclette de Duchamp.",
+"id": "techniques-ad022cab"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Vanité",
+"def": "Nature morte qui rappelle que la vie est brève.",
+"ex": "Un crâne, une bougie éteinte, un sablier.",
+"id": "techniques-86415798"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Fresque",
+"def": "Peinture sur un enduit encore frais, qui fait corps avec le mur.",
+"ex": "Le plafond de la chapelle Sixtine.",
+"id": "techniques-bdf10ccf"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Perspective linéaire",
+"def": "Lignes qui convergent vers un point pour donner la profondeur.",
+"ex": "Mise au point à Florence au XVe siècle.",
+"id": "techniques-25d00f46"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Contrapposto",
+"def": "Pose où le poids repose sur une jambe, le corps en léger S.",
+"ex": "Le David de Michel-Ange.",
+"id": "techniques-1988295f"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Catalogue raisonné",
+"def": "Liste de toutes les œuvres connues d'un artiste, avec leur histoire.",
+"ex": "Indispensable pour prouver qu'une toile est authentique.",
+"id": "techniques-20ff7b9b"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Pochoir",
+"def": "Forme découpée par laquelle on projette la peinture.",
+"ex": "Technique rapide des artistes de rue.",
+"id": "techniques-b9772c7e"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1508,
+"event": "Michel-Ange commence le plafond de la chapelle Sixtine",
+"note": "Il le termine en 1512.",
+"id": "dates-b70b127b"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1503,
+"event": "Léonard de Vinci commence la Joconde",
+"note": "Il la garde et la retouche jusqu'à sa mort en 1519.",
+"id": "dates-bacb5c70"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1642,
+"event": "Rembrandt achève « La Ronde de nuit »",
+"note": "Une commande d'une milice d'Amsterdam.",
+"id": "dates-4d8a6a61"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1874,
+"event": "Première exposition des impressionnistes, à Paris",
+"note": "Chez le photographe Nadar, boulevard des Capucines.",
+"id": "dates-cff481ed"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1907,
+"event": "Picasso peint « Les Demoiselles d'Avignon »",
+"note": "Le point de départ du cubisme.",
+"id": "dates-a366b204"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1911,
+"event": "La Joconde est volée au Louvre",
+"note": "Elle revient en 1913.",
+"id": "dates-05d517e7"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1917,
+"event": "Duchamp présente « Fontaine »",
+"note": "Un urinoir qui change l'idée même d'œuvre d'art.",
+"id": "dates-7f06d318"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1937,
+"event": "Picasso peint « Guernica »",
+"note": "Pour le pavillon espagnol de l'Exposition de Paris.",
+"id": "dates-a4e18e4d"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1962,
+"event": "Warhol peint les « Campbell's Soup Cans »",
+"note": "Le pop art devient célèbre.",
+"id": "dates-8b63a36c"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1971,
+"event": "Ouverture de la chapelle Rothko à Houston",
+"note": "Un an après la mort du peintre.",
+"id": "dates-5ffbd38f"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1977,
+"event": "Ouverture du Centre Pompidou",
+"note": "Ses tuyaux colorés sont dehors : bleu pour l'air, vert pour l'eau, jaune pour l'électricité.",
+"id": "dates-369ddd59"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1988,
+"event": "Mort de Jean-Michel Basquiat",
+"note": "À 27 ans, après seulement huit ans de carrière.",
+"id": "dates-cc2aa43c"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 2018,
+"event": "Le tableau de Banksy s'autodétruit en pleine vente",
+"note": "« Girl with Balloon » devient « Love is in the Bin ».",
+"id": "dates-2a1d6f79"
+}
+]
+}

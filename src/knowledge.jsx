@@ -387,10 +387,16 @@ function Home({ mod, s, start, extra, play, onSwitch, switchLabel }) {
       <h1 style="margin:14px 0 0;font-weight:700;font-size:clamp(34px,5vw,44px);letter-spacing:-0.025em;line-height:1.1">{mod.title}</h1>
       <p class="know-blurb">{mod.blurb}</p>
       <p class="know-line num">{left ? <span><strong>{left}</strong> nouvelles</span> : null}{due ? <span><strong>{due}</strong> à revoir</span> : null}{d.ms ? <span><strong>{Math.round(d.ms / 60000)}</strong> min aujourd’hui</span> : null}{st > 1 ? <span>🔥 <strong>{st}</strong> jours</span> : null}</p>
-      {due || left ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={start}>Commencer {Icon.arrow}</button>
-        : intro.size < mod.cards.length ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={extra}>C'est fait pour aujourd'hui · 6 de plus {Icon.arrow}</button>
-        : <p style="margin:20px 0 0;font-size:16px">Tout est appris. Les révisions reviendront au bon moment.</p>}
-      <button class="btn btn-ghost know-play" style="margin-top:12px;min-width:320px" onClick={play}>Mode jeu : juste des questions, sans note</button>
+      <div class="know-modes">
+        <button class="know-mode km-learn" onClick={due || left ? start : extra} disabled={!due && !left && intro.size >= mod.cards.length}>
+          <span class="km-t">Apprendre {Icon.arrow}</span>
+          <span class="km-s">{due || left ? `${left ? `${left} nouvelles` : ''}${left && due ? ' · ' : ''}${due ? `${due} à revoir` : ''}` : intro.size < mod.cards.length ? "C'est fait pour aujourd'hui · 6 de plus" : 'Tout est appris, les révisions reviendront'}</span>
+        </button>
+        <button class="know-mode km-play" onClick={play}>
+          <span class="km-t">Jouer {Icon.arrow}</span>
+          <span class="km-s">Des questions pour le plaisir, sans note ni révision</span>
+        </button>
+      </div>
       <h2 style="margin:36px 0 0;font-size:20px">Les thèmes</h2>
       <ul class="know-decks">
         {mod.decks.map((dk) => {

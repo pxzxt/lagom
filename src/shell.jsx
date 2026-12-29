@@ -140,7 +140,7 @@ function Card({ a, onDo, onSkip }) {
 }
 
 const LANG_FLAG = { sv: '🇸🇪', ru: '🇷🇺', fr: '🇫🇷', it: '🇮🇹', es: '🇪🇸', zh: '🇨🇳', en: '🇬🇧' };
-const KNOW_ICON = { culture: '🏛️', finances: '💶', montagne: '⛰️', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
+const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
 export const itemIcon = (r) => (r.kind === 'lang' ? LANG_FLAG[r.id] : r.kind === 'know' ? KNOW_ICON[r.id] : '💪') || '✦';
 const DUE = (sub) => { const m = /^(\d+) \S+ à revoir/.exec(sub || ''); return m ? +m[1] : 0; };
 function Recent({ items, onOpen, title = 'Reprendre' }) {
@@ -435,7 +435,7 @@ function Day({ profile, go, startDay }) {
 }
 
 // ---------- Apprendre ----------
-const BADGE = { culture: '✦', pensee: '?', montagne: '▲', finances: '€', networking: '◎', quotidien: '⌂' };
+const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', finances: '€', networking: '◎', quotidien: '⌂' };
 function Learn({ know, setKnow, go }) {
   const [sub, setSub] = useState(null);
   if (know) return <div class="sh-full"><KnowledgeApp id={know} onSwitch={() => setKnow(null)} switchLabel="← Apprendre" /></div>;
