@@ -4081,6 +4081,1282 @@
 ],
 "note": "Il transportait des canots pour à peine plus de la moitié des passagers.",
 "id": "histoire-2d13497b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": -490,
+"event": "Bataille de Marathon : les Athéniens repoussent les Perses",
+"note": "La légende du coureur venu annoncer la victoire a inspiré le marathon moderne.",
+"id": "histoire-959cdd44"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": -52,
+"event": "Alésia : Vercingétorix se rend à Jules César",
+"note": "Fin de la résistance gauloise organisée face à Rome.",
+"id": "histoire-f0db857f"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 79,
+"event": "Éruption du Vésuve : Pompéi est ensevelie",
+"note": "Les cendres ont conservé la ville presque intacte, redécouverte au XVIIIe siècle.",
+"id": "histoire-323c3df0"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 313,
+"event": "Édit de Milan : l'empereur Constantin autorise le christianisme",
+"note": "Les chrétiens ne sont plus persécutés dans l'Empire romain.",
+"id": "histoire-986b1c1e"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 732,
+"event": "Bataille de Poitiers : Charles Martel arrête une armée omeyyade",
+"note": "Son petit-fils sera Charlemagne.",
+"id": "histoire-e091bfef"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 987,
+"event": "Hugues Capet devient roi des Francs",
+"note": "Début de la dynastie des Capétiens, dont descendent les rois de France jusqu'à Louis XVI.",
+"id": "histoire-0444af8f"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1163,
+"event": "Début de la construction de Notre-Dame de Paris",
+"note": "Le chantier dure près de deux siècles.",
+"id": "histoire-d5383e38"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1291,
+"event": "Pacte fédéral entre Uri, Schwytz et Unterwald",
+"note": "Date retenue comme naissance de la Confédération suisse, fêtée le 1er août.",
+"id": "histoire-1544d41a"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1415,
+"event": "Bataille d'Azincourt pendant la guerre de Cent Ans",
+"note": "Les archers anglais déciment la chevalerie française.",
+"id": "histoire-cb9c8e23"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1429,
+"event": "Jeanne d'Arc délivre Orléans assiégée",
+"note": "La même année, elle fait sacrer Charles VII à Reims.",
+"id": "histoire-1eadd5a6"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1515,
+"event": "Bataille de Marignan, victoire de François Ier",
+"note": "Après cette défaite, les Suisses se tournent peu à peu vers la neutralité.",
+"id": "histoire-55f015a1"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1539,
+"event": "Ordonnance de Villers-Cotterêts : le français devient la langue des actes officiels",
+"note": "Elle remplace le latin dans la justice et l'administration.",
+"id": "histoire-8d3d5901"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1608,
+"event": "Samuel de Champlain fonde Québec",
+"note": "Début de la Nouvelle-France sur le Saint-Laurent.",
+"id": "histoire-f9377894"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1620,
+"event": "Le Mayflower débarque des colons anglais en Amérique du Nord",
+"note": "Ces « Pères pèlerins » sont à l'origine de la fête de Thanksgiving.",
+"id": "histoire-98a5819b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1682,
+"event": "Louis XIV installe la cour à Versailles",
+"note": "Le château devient le centre du pouvoir pendant plus d'un siècle.",
+"id": "histoire-9e122792"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1715,
+"event": "Mort de Louis XIV après 72 ans de règne",
+"note": "Le plus long règne de l'histoire de France.",
+"id": "histoire-332531bd"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1755,
+"event": "Tremblement de terre de Lisbonne",
+"note": "Il détruit la ville et pousse Voltaire et les philosophes à débattre du mal et de la Providence.",
+"id": "histoire-e4ea4b66"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1783,
+"event": "Premier vol humain en montgolfière, au-dessus de Paris",
+"note": "Pilâtre de Rozier et le marquis d'Arlandes volent environ 25 minutes.",
+"id": "histoire-ffe3f226"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1792,
+"event": "Proclamation de la Première République française",
+"note": "La monarchie est abolie le 21 septembre, la République proclamée le lendemain.",
+"id": "histoire-541dc3e7"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1799,
+"event": "Coup d'État du 18 Brumaire de Napoléon Bonaparte",
+"note": "Fin de la Révolution ; Bonaparte devient Premier consul.",
+"id": "histoire-50c1bf35"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1804,
+"event": "Promulgation du Code civil",
+"note": "Il inspire encore le droit de nombreux pays.",
+"id": "histoire-54cfb2be"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1812,
+"event": "Campagne de Russie et retraite de la Grande Armée",
+"note": "Le froid, la faim et les combats déciment l'armée de Napoléon.",
+"id": "histoire-2137a804"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1865,
+"event": "Le 13e amendement abolit l'esclavage aux États-Unis",
+"note": "Quelques mois après la fin de la guerre de Sécession.",
+"id": "histoire-5c970780"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1870,
+"event": "Proclamation de la IIIe République en France",
+"note": "Le 4 septembre, après la défaite de Sedan.",
+"id": "histoire-33878267"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1889,
+"event": "Inauguration de la tour Eiffel pour l'Exposition universelle",
+"note": "Pour le centenaire de la Révolution française.",
+"id": "histoire-f9f1059f"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1896,
+"event": "Premiers Jeux olympiques modernes, à Athènes",
+"note": "Voulus par Pierre de Coubertin.",
+"id": "histoire-30934bbb"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1936,
+"event": "Premiers congés payés en France",
+"note": "Deux semaines par an, sous le Front populaire.",
+"id": "histoire-6355bdc3"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1944,
+"event": "Les femmes obtiennent le droit de vote en France",
+"note": "Elles votent pour la première fois en 1945.",
+"id": "histoire-d167e6f8"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1955,
+"event": "Rosa Parks refuse de céder sa place dans un bus de Montgomery",
+"note": "Son arrestation lance le boycott des bus, moment clé du mouvement des droits civiques.",
+"id": "histoire-397c5e5d"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1961,
+"event": "Construction du mur de Berlin",
+"note": "Il coupe la ville en deux jusqu'en 1989.",
+"id": "histoire-c7b6c8dc"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1971,
+"event": "Les Suissesses obtiennent le droit de vote au niveau fédéral",
+"note": "Le dernier canton, Appenzell Rhodes-Intérieures, a dû l'accorder en 1990, sur décision du Tribunal fédéral.",
+"id": "histoire-f0f5a36d"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1981,
+"event": "Abolition de la peine de mort en France",
+"note": "Loi portée par le ministre de la Justice Robert Badinter.",
+"id": "histoire-d25e2e07"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1986,
+"event": "Accident nucléaire de Tchernobyl",
+"note": "Dans l'actuelle Ukraine ; une zone d'exclusion entoure encore la centrale.",
+"id": "histoire-e9143d1e"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1992,
+"event": "Signature du traité de Maastricht",
+"note": "Il crée l'Union européenne et prépare l'euro.",
+"id": "histoire-58648a7e"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 2015,
+"event": "Accord de Paris sur le climat",
+"note": "Les pays s'engagent à contenir le réchauffement nettement en dessous de 2 °C.",
+"id": "histoire-0c4e711b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1453,
+"event": "Fin de la guerre de Cent Ans, avec la bataille de Castillon",
+"note": "Les Anglais ne gardent en France que Calais.",
+"id": "histoire-53849a76"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Myanmar (Birmanie) ?",
+"a": "Naypyidaw",
+"wrong": [
+"Rangoun",
+"Mandalay",
+"Bangkok"
+],
+"note": "La capitale a été déplacée de Rangoun vers cette ville nouvelle au milieu des années 2000.",
+"id": "geo-df9dd317"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Kazakhstan ?",
+"a": "Astana",
+"wrong": [
+"Almaty",
+"Tachkent",
+"Bichkek"
+],
+"note": "Elle s'est appelée Noursoultan de 2019 à 2022, puis a repris le nom d'Astana.",
+"id": "geo-4a9b1144"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale constitutionnelle de la Bolivie ?",
+"a": "Sucre",
+"wrong": [
+"La Paz",
+"Santa Cruz",
+"Cochabamba"
+],
+"note": "Le gouvernement siège pourtant à La Paz.",
+"id": "geo-21100a08"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Côte d'Ivoire ?",
+"a": "Yamoussoukro",
+"wrong": [
+"Abidjan",
+"Bouaké",
+"Dakar"
+],
+"note": "Abidjan reste la plus grande ville et le cœur économique.",
+"id": "geo-52d2acb3"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Tanzanie ?",
+"a": "Dodoma",
+"wrong": [
+"Dar es Salaam",
+"Zanzibar",
+"Arusha"
+],
+"note": "Dar es Salaam, sur la côte, est la plus grande ville.",
+"id": "geo-f077849a"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Islande ?",
+"a": "Reykjavik",
+"wrong": [
+"Akureyri",
+"Nuuk",
+"Tórshavn"
+],
+"note": "C'est la capitale d'État la plus au nord du monde.",
+"id": "geo-ee93fdbb"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Finlande ?",
+"a": "Helsinki",
+"wrong": [
+"Turku",
+"Tampere",
+"Tallinn"
+],
+"note": "Elle est à deux heures de bateau de Tallinn, en Estonie.",
+"id": "geo-eca1f6d9"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Danemark ?",
+"a": "Copenhague",
+"wrong": [
+"Aarhus",
+"Odense",
+"Malmö"
+],
+"note": "Un pont relie la région de Copenhague à Malmö, en Suède.",
+"id": "geo-c86dccb9"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Écosse ?",
+"a": "Édimbourg",
+"wrong": [
+"Glasgow",
+"Aberdeen",
+"Inverness"
+],
+"note": "Glasgow est pourtant la plus grande ville d'Écosse.",
+"id": "geo-69def6d3"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Pérou ?",
+"a": "Lima",
+"wrong": [
+"Cuzco",
+"Arequipa",
+"Quito"
+],
+"note": "Cuzco était la capitale de l'Empire inca.",
+"id": "geo-eecf8ecb"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Éthiopie ?",
+"a": "Addis-Abeba",
+"wrong": [
+"Asmara",
+"Nairobi",
+"Khartoum"
+],
+"note": "Elle accueille le siège de l'Union africaine.",
+"id": "geo-33caabf4"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Sénégal ?",
+"a": "Dakar",
+"wrong": [
+"Saint-Louis",
+"Bamako",
+"Conakry"
+],
+"note": "C'est la ville la plus à l'ouest de l'Afrique continentale.",
+"id": "geo-3fdb05c4"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Roumanie ?",
+"a": "Bucarest",
+"wrong": [
+"Budapest",
+"Sofia",
+"Cluj-Napoca"
+],
+"note": "Ne pas confondre avec Budapest, capitale de la Hongrie.",
+"id": "geo-76874743"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Croatie ?",
+"a": "Zagreb",
+"wrong": [
+"Split",
+"Dubrovnik",
+"Ljubljana"
+],
+"note": "Ljubljana est la capitale de la Slovénie voisine.",
+"id": "geo-a4c4880d"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Mongolie ?",
+"a": "Oulan-Bator",
+"wrong": [
+"Astana",
+"Pékin",
+"Irkoutsk"
+],
+"note": "On la cite souvent comme la capitale la plus froide du monde.",
+"id": "geo-717ae1e7"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Liechtenstein ?",
+"a": "Vaduz",
+"wrong": [
+"Schaan",
+"Feldkirch",
+"Coire"
+],
+"note": "Le pays est coincé entre la Suisse et l'Autriche.",
+"id": "geo-14e967d6"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Ghana ?",
+"a": "Accra",
+"wrong": [
+"Kumasi",
+"Lomé",
+"Abuja"
+],
+"note": "Le Ghana a été en 1957 la première colonie d'Afrique subsaharienne à devenir indépendante.",
+"id": "geo-48224516"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale des Philippines ?",
+"a": "Manille",
+"wrong": [
+"Cebu",
+"Davao",
+"Jakarta"
+],
+"note": "Le pays compte plus de 7 000 îles.",
+"id": "geo-567c451a"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus long fleuve de France ?",
+"a": "La Loire",
+"wrong": [
+"La Seine",
+"Le Rhône",
+"La Garonne"
+],
+"note": "Environ 1 000 km, de l'Ardèche jusqu'à l'Atlantique.",
+"id": "geo-c5dd52f7"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus haut sommet de Suisse ?",
+"a": "La pointe Dufour, au mont Rose",
+"wrong": [
+"Le Cervin",
+"La Jungfrau",
+"Le Dom"
+],
+"note": "Elle culmine à 4 634 m, à la frontière italienne.",
+"id": "geo-4c63ee00"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus grand lac entièrement suisse ?",
+"a": "Le lac de Neuchâtel",
+"wrong": [
+"Le Léman",
+"Le lac de Constance",
+"Le lac des Quatre-Cantons"
+],
+"note": "Le Léman est plus grand, mais il est partagé avec la France.",
+"id": "geo-2ee892b5"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel fleuve sort du Léman à Genève ?",
+"a": "Le Rhône",
+"wrong": [
+"Le Rhin",
+"L'Arve",
+"L'Aar"
+],
+"note": "L'Arve le rejoint juste en aval : on voit les deux couleurs d'eau côte à côte.",
+"id": "geo-656f833b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel détroit sépare l'Europe et l'Asie à Istanbul ?",
+"a": "Le Bosphore",
+"wrong": [
+"Les Dardanelles",
+"Le détroit de Gibraltar",
+"Le détroit d'Ormuz"
+],
+"note": "Istanbul est à cheval sur deux continents.",
+"id": "geo-f0614195"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quels océans le canal de Panama relie-t-il ?",
+"a": "L'Atlantique et le Pacifique",
+"wrong": [
+"L'Atlantique et l'océan Indien",
+"Le Pacifique et l'Arctique",
+"La Méditerranée et la mer Rouge"
+],
+"note": "Il a ouvert en 1914 et évite le long détour par le cap Horn.",
+"id": "geo-1afd6dec"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la plus grande île du monde ?",
+"a": "Le Groenland",
+"wrong": [
+"Madagascar",
+"Bornéo",
+"La Nouvelle-Guinée"
+],
+"note": "L'Australie est considérée comme un continent, pas comme une île.",
+"id": "geo-fc6aa44b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la plus grande île de la Méditerranée ?",
+"a": "La Sicile",
+"wrong": [
+"La Sardaigne",
+"La Corse",
+"Chypre"
+],
+"note": "Elle abrite l'Etna, l'un des volcans les plus actifs du monde.",
+"id": "geo-52e36e81"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la plus haute montagne d'Afrique ?",
+"a": "Le Kilimandjaro",
+"wrong": [
+"Le mont Kenya",
+"Le Ruwenzori",
+"Le mont Cameroun"
+],
+"note": "Il se trouve en Tanzanie et culmine à près de 5 900 m.",
+"id": "geo-3db8466b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus haut sommet des Amériques ?",
+"a": "L'Aconcagua",
+"wrong": [
+"Le Denali",
+"Le Chimborazo",
+"Le Huascarán"
+],
+"note": "Il est en Argentine, dans les Andes, à près de 7 000 m.",
+"id": "geo-39e6c97a"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus long fleuve d'Asie ?",
+"a": "Le Yangzi",
+"wrong": [
+"Le Gange",
+"Le Mékong",
+"L'Indus"
+],
+"note": "Il traverse la Chine d'ouest en est jusqu'à Shanghai.",
+"id": "geo-6a893a5c"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Combien de pays ont une frontière terrestre avec la France métropolitaine ?",
+"a": "8",
+"wrong": [
+"5",
+"6",
+"10"
+],
+"note": "Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Andorre et Espagne.",
+"id": "geo-5b28547e"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus grand pays d'Amérique du Sud ?",
+"a": "Le Brésil",
+"wrong": [
+"L'Argentine",
+"Le Pérou",
+"La Colombie"
+],
+"note": "Il occupe près de la moitié du continent.",
+"id": "geo-664e4b69"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel fleuve traverse Rome ?",
+"a": "Le Tibre",
+"wrong": [
+"Le Pô",
+"L'Arno",
+"Le Danube"
+],
+"note": "L'Arno, lui, traverse Florence.",
+"id": "geo-24106ba1"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel fleuve traverse Londres ?",
+"a": "La Tamise",
+"wrong": [
+"La Severn",
+"Le Shannon",
+"La Clyde"
+],
+"note": "Elle est soumise aux marées jusque dans Londres.",
+"id": "geo-79ffac5f"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus grand pays situé entièrement en Europe ?",
+"a": "L'Ukraine",
+"wrong": [
+"La France",
+"L'Espagne",
+"L'Allemagne"
+],
+"note": "La Russie est plus grande, mais elle s'étend aussi en Asie.",
+"id": "geo-a9e801d8"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Dans quel pays se trouve le désert du Namib ?",
+"a": "La Namibie",
+"wrong": [
+"Le Maroc",
+"L'Égypte",
+"Le Botswana"
+],
+"note": "On le cite comme l'un des plus vieux déserts du monde, avec ses dunes rouges géantes.",
+"id": "geo-95c0ee3b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle chaîne de montagnes sépare l'Europe de l'Asie, en Russie ?",
+"a": "L'Oural",
+"wrong": [
+"Le Caucase",
+"Les Carpates",
+"L'Altaï"
+],
+"note": "Elle s'étend sur environ 2 500 km du nord au sud.",
+"id": "geo-d314440c"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel pays est traversé par la ligne de l'équateur et porte son nom ?",
+"a": "L'Équateur",
+"wrong": [
+"Le Gabon",
+"La Colombie",
+"Le Kenya"
+],
+"note": "Sa capitale, Quito, est à quelques kilomètres de la ligne.",
+"id": "geo-dbdec1a4"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Combien de pays compte l'Union européenne en 2026 ?",
+"a": "27",
+"wrong": [
+"25",
+"28",
+"30"
+],
+"note": "Le Royaume-Uni en est sorti en 2020.",
+"id": "geo-68e63127"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle mer borde à la fois la Turquie, l'Ukraine et la Roumanie ?",
+"a": "La mer Noire",
+"wrong": [
+"La mer Caspienne",
+"La mer Égée",
+"L'Adriatique"
+],
+"note": "Elle est reliée à la Méditerranée par le Bosphore.",
+"id": "geo-7e6eb79d"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Ukraine ?",
+"a": "Kyiv (Kiev)",
+"wrong": [
+"Kharkiv",
+"Odessa",
+"Lviv"
+],
+"note": "Elle est traversée par le Dniepr.",
+"id": "geo-6acdfcc6"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est le symbole chimique du fer ?",
+"a": "Fe",
+"wrong": [
+"F",
+"Fr",
+"Ir"
+],
+"note": "Du latin ferrum.",
+"id": "sciences-f1cfd04b"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est le symbole chimique du sodium ?",
+"a": "Na",
+"wrong": [
+"So",
+"Sd",
+"S"
+],
+"note": "Du latin natrium.",
+"id": "sciences-060da091"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est le symbole chimique de l'argent ?",
+"a": "Ag",
+"wrong": [
+"Ar",
+"Au",
+"Si"
+],
+"note": "Du latin argentum. Au, c'est l'or.",
+"id": "sciences-71f23262"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel gaz fait briller en rouge-orangé les enseignes lumineuses ?",
+"a": "Le néon",
+"wrong": [
+"L'hélium",
+"L'azote",
+"Le chlore"
+],
+"note": "D'autres gaz donnent d'autres couleurs, mais on appelle souvent tous ces tubes des néons.",
+"id": "sciences-31cccb16"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "De quoi est fait un diamant ?",
+"a": "De carbone",
+"wrong": [
+"De silicium",
+"De quartz",
+"De verre volcanique"
+],
+"note": "Le graphite des crayons est aussi du carbone, arrangé autrement.",
+"id": "sciences-9b920d3b"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est l'unité de mesure de la force ?",
+"a": "Le newton",
+"wrong": [
+"Le joule",
+"Le watt",
+"Le pascal"
+],
+"note": "En hommage à Isaac Newton.",
+"id": "sciences-df230115"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est l'unité de mesure de l'énergie ?",
+"a": "Le joule",
+"wrong": [
+"Le newton",
+"Le volt",
+"L'ampère"
+],
+"note": "La calorie est une autre unité, encore utilisée pour l'alimentation.",
+"id": "sciences-14e361ec"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est l'unité de mesure de la résistance électrique ?",
+"a": "L'ohm",
+"wrong": [
+"Le volt",
+"Le watt",
+"Le hertz"
+],
+"note": "Du physicien allemand Georg Ohm.",
+"id": "sciences-eb154a18"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "À quelle vitesse le son voyage-t-il dans l'air, environ ?",
+"a": "340 mètres par seconde",
+"wrong": [
+"34 mètres par seconde",
+"3 400 mètres par seconde",
+"300 000 km par seconde"
+],
+"note": "Compte les secondes entre l'éclair et le tonnerre, divise par 3 : tu as la distance de l'orage en kilomètres.",
+"id": "sciences-883804c0"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est le minéral naturel le plus dur ?",
+"a": "Le diamant",
+"wrong": [
+"Le quartz",
+"Le granite",
+"L'acier"
+],
+"note": "Il est à 10, le maximum, sur l'échelle de Mohs.",
+"id": "sciences-2cc85eef"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qui a découvert la radioactivité, en 1896 ?",
+"a": "Henri Becquerel",
+"wrong": [
+"Marie Curie",
+"Albert Einstein",
+"Ernest Rutherford"
+],
+"note": "Il a partagé le prix Nobel de 1903 avec Pierre et Marie Curie.",
+"id": "sciences-b446d655"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qui a créé le tableau périodique des éléments, en 1869 ?",
+"a": "Dmitri Mendeleïev",
+"wrong": [
+"Antoine Lavoisier",
+"John Dalton",
+"Niels Bohr"
+],
+"note": "Il avait laissé des cases vides pour des éléments pas encore découverts, et il avait raison.",
+"id": "sciences-899ed62a"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel naturaliste a eu l'idée de la sélection naturelle en même temps que Darwin ?",
+"a": "Alfred Russel Wallace",
+"wrong": [
+"Jean-Baptiste Lamarck",
+"Gregor Mendel",
+"Carl von Linné"
+],
+"note": "Leurs deux textes ont été présentés ensemble en 1858.",
+"id": "sciences-da839432"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel organe produit l'insuline ?",
+"a": "Le pancréas",
+"wrong": [
+"Le foie",
+"La rate",
+"Les reins"
+],
+"note": "L'insuline permet au sucre du sang d'entrer dans les cellules.",
+"id": "sciences-cb0d301f"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est la plus grosse cellule du corps humain ?",
+"a": "L'ovule",
+"wrong": [
+"Le neurone",
+"Le globule rouge",
+"La cellule de peau"
+],
+"note": "Elle est à peine visible à l'œil nu.",
+"id": "sciences-d5b7297c"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est le nerf le plus long du corps humain ?",
+"a": "Le nerf sciatique",
+"wrong": [
+"Le nerf optique",
+"Le nerf vague",
+"Le nerf facial"
+],
+"note": "Il descend du bas du dos jusqu'au pied.",
+"id": "sciences-4499472e"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien de dents a un adulte, avec les dents de sagesse ?",
+"a": "32",
+"wrong": [
+"28",
+"20",
+"36"
+],
+"note": "Un enfant a 20 dents de lait.",
+"id": "sciences-0fa56092"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle vitamine la peau fabrique-t-elle grâce au soleil ?",
+"a": "La vitamine D",
+"wrong": [
+"La vitamine C",
+"La vitamine A",
+"La vitamine B12"
+],
+"note": "Elle aide le corps à fixer le calcium dans les os.",
+"id": "sciences-e7267539"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "L'eau de mer gèle-t-elle à 0 °C ?",
+"a": "Non, plus bas, vers −2 °C",
+"wrong": [
+"Oui, exactement",
+"Non, vers +4 °C",
+"Elle ne gèle jamais"
+],
+"note": "Le sel abaisse la température de congélation : c'est pour ça qu'on sale les routes.",
+"id": "sciences-1a074de7"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est la formule du sel de table ?",
+"a": "NaCl",
+"wrong": [
+"H2O",
+"CO2",
+"KCl"
+],
+"note": "Chlorure de sodium : un atome de sodium, un de chlore.",
+"id": "sciences-0c3e7d84"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est la formule du dioxyde de carbone ?",
+"a": "CO2",
+"wrong": [
+"CO",
+"O2",
+"CH4"
+],
+"note": "CH4, c'est le méthane.",
+"id": "sciences-9477b02d"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien de temps met la Terre pour faire un tour sur elle-même par rapport aux étoiles ?",
+"a": "23 h 56 min",
+"wrong": [
+"24 h exactement",
+"24 h 30 min",
+"12 h"
+],
+"note": "La journée de 24 h compte par rapport au Soleil : la Terre avance aussi sur son orbite.",
+"id": "sciences-7d9ab813"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelles planètes ont des anneaux ?",
+"a": "Les quatre géantes : Jupiter, Saturne, Uranus, Neptune",
+"wrong": [
+"Saturne seulement",
+"Saturne et Mars",
+"Aucune autre que Saturne et la Terre"
+],
+"note": "Ceux de Saturne sont simplement les plus visibles.",
+"id": "sciences-4e555c49"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Pourquoi le ciel est-il bleu ?",
+"a": "L'air disperse davantage la lumière bleue que la rouge",
+"wrong": [
+"Il reflète les océans",
+"L'air est bleu",
+"À cause de l'ozone seulement"
+],
+"note": "C'est la diffusion de Rayleigh. Au coucher du soleil, la lumière traverse plus d'air : il reste surtout le rouge et l'orange.",
+"id": "sciences-b02b8d6d"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qui a décrit la structure en double hélice de l'ADN, en 1953 ?",
+"a": "James Watson et Francis Crick",
+"wrong": [
+"Louis Pasteur et Robert Koch",
+"Marie et Pierre Curie",
+"Gregor Mendel et Charles Darwin"
+],
+"note": "Ils se sont appuyés sur une image aux rayons X obtenue par Rosalind Franklin.",
+"id": "sciences-ec32fa28"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Lequel de ces nombres est premier ?",
+"a": "17",
+"wrong": [
+"21",
+"27",
+"51"
+],
+"note": "Un nombre premier n'est divisible que par 1 et par lui-même. 51 = 3 × 17.",
+"id": "sciences-b0044d26"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien vaut la somme des angles d'un triangle ?",
+"a": "180°",
+"wrong": [
+"90°",
+"360°",
+"270°"
+],
+"note": "Sur une surface plane. Sur une sphère, c'est plus.",
+"id": "sciences-9dd8d83d"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Que dit le théorème de Pythagore ?",
+"a": "Dans un triangle rectangle, le carré de l'hypoténuse égale la somme des carrés des deux autres côtés",
+"wrong": [
+"Les trois angles d'un triangle sont égaux",
+"Le périmètre d'un cercle vaut 2πr",
+"Deux droites parallèles ne se croisent jamais"
+],
+"note": "Un triangle de côtés 3, 4 et 5 est rectangle : 9 + 16 = 25.",
+"id": "sciences-c222a92b"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qui a inventé le paratonnerre ?",
+"a": "Benjamin Franklin",
+"wrong": [
+"Thomas Edison",
+"Alessandro Volta",
+"Nikola Tesla"
+],
+"note": "Il a montré que la foudre est de l'électricité, avec une célèbre expérience de cerf-volant.",
+"id": "sciences-bf453452"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle part de l'air est faite d'oxygène ?",
+"a": "Environ 21 %",
+"wrong": [
+"Environ 78 %",
+"Environ 50 %",
+"Environ 1 %"
+],
+"note": "L'essentiel du reste est de l'azote, environ 78 %.",
+"id": "sciences-a59de0ea"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelles particules forment le noyau d'un atome ?",
+"a": "Les protons et les neutrons",
+"wrong": [
+"Les électrons seulement",
+"Les photons",
+"Les électrons et les protons"
+],
+"note": "Les électrons tournent autour du noyau.",
+"id": "sciences-678cdec9"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est l'animal le plus rapide du monde ?",
+"a": "Le faucon pèlerin, en piqué",
+"wrong": [
+"Le guépard",
+"L'espadon",
+"Le lévrier"
+],
+"note": "Il dépasse les 300 km/h quand il plonge sur sa proie. Sur terre, c'est le guépard.",
+"id": "sciences-c92930e1"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qu'a montré Newton en faisant passer la lumière dans un prisme ?",
+"a": "La lumière blanche est un mélange de couleurs",
+"wrong": [
+"La lumière est une onde sonore",
+"Le verre fabrique les couleurs",
+"La lumière va en ligne courbe"
+],
+"note": "Un second prisme pouvait les recombiner en lumière blanche.",
+"id": "sciences-c4a4ca0c"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien vaut le nombre π (pi), environ ?",
+"a": "3,14",
+"wrong": [
+"2,72",
+"1,62",
+"3,41"
+],
+"note": "C'est le rapport entre le périmètre d'un cercle et son diamètre.",
+"id": "sciences-6a1640e3"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien pèse environ un litre d'eau ?",
+"a": "Un kilogramme",
+"wrong": [
+"Cent grammes",
+"Dix kilogrammes",
+"Cinq cents grammes"
+],
+"note": "Le kilogramme a d'abord été défini à partir de l'eau.",
+"id": "sciences-ec3f901e"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Qu'est-ce qu'un aimant attire ?",
+"a": "Le fer, le nickel et le cobalt",
+"wrong": [
+"Tous les métaux",
+"L'aluminium et le cuivre",
+"Le bois sec"
+],
+"note": "Une canette en aluminium ne colle pas à un aimant.",
+"id": "sciences-1615fb3b"
 }
 ]
 }
