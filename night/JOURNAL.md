@@ -190,3 +190,10 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-surf.json` (61 cartes : priorités 8, courants et sécurité 13, lire les vagues 10, technique 7, vocabulaire 15, histoires 8), index, icône, badge, objectif. Couleurs des drapeaux de plage non utilisées (images non lues dans le guide).
 - Exécuté : build OK ; `surf.py` (nouveau) errors [] ; `know.py surf`, `shell.py` errors [].
 - Reste dans S1 : plongée.
+
+## 29/12/2026 05:46 → 05:59 — tâche S1 (fin) : plongée, univers « Sports de mer », suite complète
+- Sources plongée (deuxième recherche) : ministère de la Mer « Loisirs sous-marins » (mars 2025, lu en entier), DIRM Nord Atlantique-Manche Ouest « Plongée sous-marine » (2024, lu en entier), FFESSM manuel niveau 1 (déc. 2025), FFESSM remontées anormales (oct. 2024). Affiche de la préfecture du Var illisible ; instruction SGMer trop abîmée à l'extraction, non utilisée.
+- Fait : `src/know-plongee.json` (60 cartes : sécurité 18, palanquée et signes 7, matériel 10, vocabulaire 10, vie sous l'eau 8, histoires 7). Rien sur le délai avant l'avion, la vitesse de remontée conseillée ou les signes d'accident : absents des sources lues.
+- Régression trouvée par la suite complète et réparée dans le code : `learn_uni.py` refusait « Sports à apprendre » à 8 parties (règle d'A1 : 6 au plus). Choix pris seul (réversible) : nouvel univers « Sports de mer » (🌊 voile, surf, plongée) ; « Sports à apprendre » garde 5 parties avec un nouveau sous-titre. Tests voile, surf, plongée mis à jour (univers `mer`).
+- Exécuté : build OK ; suite complète : shell, auto, know quotidien, learnq, play, play_formats, learn_uni, learn_picks, lindex, bedtime, duel, culturesport, escalade, skirando, voile, parapente, surf, plongee, footprint, journal errors [] ; catalog, atlas, engine2, engine3, engine4 .mjs errors [] ; country.mjs exit 0. Capture téléphone de l'accueil d'Apprendre (6 univers) regardée.
+- S1 passée à `[x]`. Prochaine tâche libre : 1c « Le contre-feed ».

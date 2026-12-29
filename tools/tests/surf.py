@@ -23,7 +23,7 @@ with sync_playwright() as p:
     pg.evaluate("() => localStorage.setItem('lagom-profile', JSON.stringify({name:'Tyvan', done:true, goals:[], langs:[], material:[], zones:[], likes:[]}))")
     pg.reload(); pg.wait_for_timeout(800)
     pg.get_by_role('button', name='Apprendre', exact=True).click(); pg.wait_for_timeout(300)
-    t=pg.locator('.sh-tile-uni[data-u=sport]'); print('tuile', t.inner_text().replace('\n',' | '))
+    t=pg.locator('.sh-tile-uni[data-u=mer]'); print('tuile', t.inner_text().replace('\n',' | '))
     t.click(); pg.wait_for_timeout(300)
     pg.screenshot(path='/tmp/shots/surf-phone-sport.png', full_page=True)
     tile=pg.locator('.sh-tile', has_text='Surf')

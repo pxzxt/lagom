@@ -219,7 +219,7 @@ export function knowStatus() {
 function trainingState() { return read('lagom-training-mirror', { log: [], next: {} }); }
 const progMin = (id) => { const p = PROGRAMS.find((x) => x.id === id); const m = p && /(\d+) min/.exec(p.place); return m ? +m[1] : 30; };
 
-const KNOW_GOAL = { networking: 'social', quotidien: 'orga', finances: 'skills', montagne: 'skills', culturesport: 'culture', escalade: 'skills', skirando: 'skills', voile: 'skills', parapente: 'skills', surf: 'skills', culture: 'culture', pensee: 'culture', art: 'culture', vin: 'culture' };
+const KNOW_GOAL = { networking: 'social', quotidien: 'orga', finances: 'skills', montagne: 'skills', culturesport: 'culture', escalade: 'skills', skirando: 'skills', voile: 'skills', parapente: 'skills', surf: 'skills', plongee: 'skills', culture: 'culture', pensee: 'culture', art: 'culture', vin: 'culture' };
 
 // ---------- défis du jour : une action concrète, hors de l'écran ----------
 // Défi du jour : choisi selon le profil (âge, situation, niveau voulu), les objectifs,
