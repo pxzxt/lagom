@@ -184,3 +184,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-parapente.json` (61 cartes : évitement 10, avant de décoller 10, secours 10, aérologie 10, vocabulaire 16, histoires 5), index, icône, badge, objectif.
 - Exécuté : build OK ; `parapente.py` (nouveau) errors [] (9 cartes sourcées vues sur 20) ; `know.py parapente`, `shell.py` errors [].
 - Reste dans S1 : plongée (sources insuffisantes), surf.
+
+## 29/12/2026 05:43 → 05:46 — tâche S1 (suite) : surf
+- Sources : ministère de la Mer, « Guide des loisirs nautiques en mer » (pages baignade, glisse, urgences) ; guide Surf Prévention (2008, lu en entier) utilisé seulement pour les règles de priorité et deux conseils de chute ; aucun de ses chiffres d'accidents repris. Fiche du Gers sans intérêt (consignes COVID). Page mer.gouv.fr HTML illisible.
+- Fait : `src/know-surf.json` (61 cartes : priorités 8, courants et sécurité 13, lire les vagues 10, technique 7, vocabulaire 15, histoires 8), index, icône, badge, objectif. Couleurs des drapeaux de plage non utilisées (images non lues dans le guide).
+- Exécuté : build OK ; `surf.py` (nouveau) errors [] ; `know.py surf`, `shell.py` errors [].
+- Reste dans S1 : plongée.

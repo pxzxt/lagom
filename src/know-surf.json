@@ -1,0 +1,722 @@
+{
+"id": "surf",
+"title": "Surf",
+"blurb": "Priorités, courants et baïnes, sécurité, vagues, matériel et vocabulaire du surf. Les règles de sécurité viennent du ministère de la Mer, les règles de priorité du guide Surf Prévention. Ne remplace pas une formation avec un moniteur.",
+"decks": [
+{
+"id": "priorites",
+"title": "Priorités à l'eau"
+},
+{
+"id": "securite",
+"title": "Courants et sécurité"
+},
+{
+"id": "vagues",
+"title": "Lire les vagues"
+},
+{
+"id": "technique",
+"title": "La technique"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "histoire",
+"title": "Histoires du surf"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Combien de surfeurs par vague ?",
+"a": "Un seul",
+"wrong": [
+"Deux, un de chaque côté",
+"Autant qu'il y a de place",
+"Trois au maximum"
+],
+"note": "Le premier en action, le plus près du pic ou levé avant les autres, est prioritaire sur toute sa vague.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-468ec72a"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Qui est prioritaire : le surfeur sur la vague ou celui qui rame vers le large ?",
+"a": "Le surfeur sur la vague",
+"wrong": [
+"Celui qui rame",
+"Le plus âgé",
+"Celui qui a la plus grande planche"
+],
+"note": "Celui qui rame s'écarte de la trajectoire du surfeur.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-4a331e1d"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Comment remonter au pic sans gêner ?",
+"a": "En contournant la zone de surf par l'intérieur des vagues, pas par leur épaule",
+"wrong": [
+"En passant au milieu de la vague surfée",
+"En ramant droit sur le surfeur",
+"En attendant devant le groupe"
+],
+"note": "L'épaule est là où le surfeur va passer.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-d1c2b6e1"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Où ne faut-il pas attendre au line-up ?",
+"a": "Devant le groupe qui attend les vagues",
+"wrong": [
+"Sur le côté",
+"Derrière le pic",
+"Au bord, sur le sable"
+],
+"note": "Quand la série arrive, on se retrouve dans la zone d'impact et on gêne les départs.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-40d3c6ee"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Au pic, la vague part à gauche et à droite : qui part où ?",
+"a": "Le premier choisit son côté, un second peut partir de l'autre sans le croiser",
+"wrong": [
+"Les deux partent du même côté",
+"Personne ne part",
+"Le plus fort choisit"
+],
+"note": "Quand deux pics se rejoignent, chacun sort de la vague avant le point de rencontre.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-8414feb8"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Un surfeur arrive vers toi pendant que tu rames : que faire ?",
+"a": "Te signaler, garder ta planche et ramer à l'opposé du déferlement",
+"wrong": [
+"Lâcher ta planche et plonger",
+"Rester immobile au milieu",
+"Lui crier de tomber"
+],
+"note": "Une planche lâchée peut blesser ceux qui sont derrière.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "priorites-0b73538f"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Peut-on surfer dans la zone réservée à la baignade ?",
+"a": "Non, c'est interdit",
+"wrong": [
+"Oui, si on fait attention",
+"Oui, le matin",
+"Oui, avec un leash"
+],
+"note": "Les zones de surf sont souvent signalées par des fanions : on se renseigne sur place.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "priorites-e8bdb95b"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Que fait le surfeur prioritaire s'il risque de percuter quelqu'un ?",
+"a": "Il essaie de passer derrière et fait tout pour éviter le choc",
+"wrong": [
+"Il fonce, c'est sa vague",
+"Il saute de sa planche vers l'autre",
+"Il crie et continue"
+],
+"note": "Avoir la priorité ne dispense jamais d'éviter la collision.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "priorites-d4bd3f5c"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Qu'est-ce qu'une baïne ?",
+"a": "Une cuvette d'eau près du bord qui se vide à marée descendante et crée un fort courant vers le large",
+"wrong": [
+"Un rocher dangereux",
+"Une vague géante",
+"Une zone surveillée"
+],
+"note": "Calme en apparence, elle est piégeuse. Sur la Manche, on parle de « bâches ».",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-3f14ae8e"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Tu es emporté par un courant vers le large : que faire ?",
+"a": "Ne pas lutter contre, sortir du courant puis rejoindre le bord et appeler à l'aide",
+"wrong": [
+"Nager de toutes tes forces vers la plage",
+"Plonger au fond",
+"Lâcher ta planche pour nager plus vite"
+],
+"note": "Nager à contre-courant épuise. On ne cherche pas à revenir au point de départ.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-a3c7830a"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quel numéro appeler pour une urgence en mer, depuis un téléphone ?",
+"a": "Le 196",
+"wrong": [
+"Le 17",
+"Le 3615",
+"Le 0800"
+],
+"note": "Il alerte le CROSS. Pour une urgence à terre (plage, rochers) : le 18 ou le 112.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-a91b08d1"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pour une urgence sur la plage ou les rochers, quels numéros ?",
+"a": "Le 18 ou le 112",
+"wrong": [
+"Le 196 uniquement",
+"Le 3615",
+"Le 0800"
+],
+"note": "Le 196, lui, est réservé aux urgences en mer.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-e81a3502"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Où attacher le leash ?",
+"a": "À la cheville, toujours",
+"wrong": [
+"Au poignet",
+"À la taille",
+"Nulle part, c'est facultatif"
+],
+"note": "Mais tout leash peut casser : il faut savoir regagner le bord à la nage.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-96d7c5b2"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant d'aller surfer, qui prévenir ?",
+"a": "Son entourage",
+"wrong": [
+"Personne",
+"Seulement le CROSS",
+"Le maire"
+],
+"note": "On vérifie aussi que son niveau correspond au spot, en demandant aux clubs et aux surfeurs du coin.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-e5aef7a6"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi choisir un repère sur la plage avant d'entrer dans l'eau ?",
+"a": "Pour revenir toujours en face et ne pas dériver vers une zone dangereuse",
+"wrong": [
+"Pour la photo",
+"Pour mesurer les vagues",
+"Parce que c'est obligatoire"
+],
+"note": "Un drapeau ou un bâtiment font de bons repères.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-f8474ff6"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi vérifier la température de l'eau ?",
+"a": "Dans une eau trop froide, les capacités physiques baissent",
+"wrong": [
+"Pour choisir sa planche",
+"Pour savoir s'il y a des vagues",
+"Ça n'a pas d'importance"
+],
+"note": "Le froid est l'un des dangers des sports de glisse : on choisit une combinaison adaptée.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-02a134b0"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire si tu perds ta planche en mer et rentres à la nage ?",
+"a": "Prévenir le CROSS",
+"wrong": [
+"Rien",
+"La signaler à la mairie l'an prochain",
+"Aller la chercher de nuit"
+],
+"note": "Une planche seule à la dérive peut déclencher des recherches inutiles.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-9dabf6fd"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Sur une plage surveillée, quand peut-on se baigner ?",
+"a": "Pendant les horaires de surveillance, quand le drapeau n'est pas rouge",
+"wrong": [
+"À toute heure",
+"Seulement drapeau rouge",
+"Seulement la nuit"
+],
+"note": "On choisit une zone autorisée et surveillée.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-7961d93e"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire si le shore break est violent ?",
+"a": "Ne pas y surfer et ne jamais tourner le dos à l'océan",
+"wrong": [
+"S'y entraîner pour progresser",
+"S'asseoir dedans",
+"Y laisser jouer les enfants"
+],
+"note": "Le guide Surf Prévention note que la plupart des accidents graves s'y produisent.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "securite-397b4da3"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En tombant de la planche, que faut-il éviter à tout prix ?",
+"a": "Partir tête la première vers le fond",
+"wrong": [
+"Tomber à plat",
+"Se protéger la tête",
+"Retomber sur les pieds"
+],
+"note": "En remontant, on protège sa tête avec les mains : la planche peut revenir.",
+"src": "Guide Surf Prévention, règles de priorité (surf-prevention.com)",
+"id": "securite-7ce0a203"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Pic",
+"def": "Point où la vague commence à déferler en premier.",
+"ex": "Elle se place au pic pour avoir la priorité.",
+"id": "vagues-d971abab"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Série",
+"def": "Groupe de vagues plus grosses qui arrivent ensemble, séparées par des moments calmes.",
+"ex": "Il observe au moins deux séries avant d'entrer dans l'eau.",
+"id": "vagues-3ef09a15"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Épaule",
+"def": "Partie de la vague pas encore déferlée, sur laquelle on glisse.",
+"ex": "Il file sur l'épaule de la droite.",
+"id": "vagues-5882a007"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Droite et gauche",
+"def": "Sens de la vague vu par le surfeur qui la prend : une droite déroule vers sa droite.",
+"ex": "Sur ce spot, c'est une gauche.",
+"id": "vagues-aa03e921"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Houle",
+"def": "Ondulation née d'un vent lointain qui voyage au large et devient vague près des côtes.",
+"ex": "La houle annoncée vient d'une tempête au milieu de l'Atlantique.",
+"id": "vagues-d8af9d3c"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Offshore",
+"def": "Vent qui souffle de la terre vers la mer et creuse les vagues.",
+"ex": "Matin calme et léger offshore : les vagues sont parfaites.",
+"id": "vagues-95c98f2b"
+},
+{
+"type": "concept",
+"deck": "vagues",
+"name": "Shore break",
+"def": "Vague qui casse directement sur le bord, sur très peu d'eau ; très dangereuse.",
+"ex": "Ce matin, le shore break est violent : ils restent sur le sable.",
+"id": "vagues-9b4966f1"
+},
+{
+"type": "fact",
+"deck": "vagues",
+"q": "Comment appelle-t-on le groupe de vagues plus grosses qui arrivent ensemble ?",
+"a": "Une série",
+"wrong": [
+"Un set de table",
+"Une marée",
+"Un pic"
+],
+"note": "Entre deux séries, la mer se calme un moment : c'est le moment de remonter au pic.",
+"id": "vagues-6c464c29"
+},
+{
+"type": "fact",
+"deck": "vagues",
+"q": "Quel vent rend les vagues plus belles, creuses et propres ?",
+"a": "Un vent de terre léger (offshore)",
+"wrong": [
+"Un fort vent de mer",
+"Un vent de tempête",
+"Pas de vent du tout, toujours"
+],
+"note": "Le vent de mer (onshore) les rend désordonnées.",
+"id": "vagues-62961408"
+},
+{
+"type": "fact",
+"deck": "vagues",
+"q": "D'où vient la houle ?",
+"a": "D'un vent qui a soufflé loin au large",
+"wrong": [
+"Des bateaux",
+"Des marées seulement",
+"Des poissons"
+],
+"note": "Plus le vent souffle fort, longtemps et sur une grande distance, plus la houle est grosse.",
+"id": "vagues-2ae5caed"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Take-off",
+"def": "Moment où le surfeur passe de la position allongée à debout sur la vague.",
+"ex": "Elle rame fort, sent la vague la porter et fait son take-off.",
+"id": "technique-c0dc11d7"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Canard",
+"def": "Technique pour passer sous une vague en enfonçant la planche sous l'eau.",
+"ex": "Avec sa planche courte, il passe les vagues en canard.",
+"id": "technique-fe0a4aaf"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Ramer",
+"def": "Avancer allongé sur la planche en pagayant avec les bras.",
+"ex": "Il rame vingt minutes pour atteindre le line-up.",
+"id": "technique-491e646e"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Bottom turn",
+"def": "Virage en bas de la vague qui donne la vitesse pour remonter.",
+"ex": "Un bon bottom turn et la voilà en haut de la vague.",
+"id": "technique-a3127fe5"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Tortue",
+"def": "Pour une planche trop grosse pour le canard : on se retourne sous la planche en la tenant pendant que la vague passe.",
+"ex": "Sur son longboard, il fait la tortue.",
+"id": "technique-0ee4761e"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "Comment passe-t-on sous une vague avec une planche courte ?",
+"a": "En faisant le canard",
+"wrong": [
+"En faisant la tortue",
+"En sautant par-dessus",
+"En lâchant la planche"
+],
+"note": "Avec une grande planche, on fait plutôt la tortue.",
+"id": "technique-a99909a6"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "Quelle planche est conseillée pour débuter ?",
+"a": "Une planche en mousse, large et longue",
+"wrong": [
+"Une planche courte et pointue",
+"Une planche de compétition",
+"Une planche à voile"
+],
+"note": "Elle flotte, se rame facilement et blesse moins en cas de choc.",
+"id": "technique-508d83a1"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Line-up",
+"def": "Zone au large du déferlement où les surfeurs attendent les vagues.",
+"ex": "Ils s'assoient au line-up et attendent la série.",
+"id": "vocab-8be52724"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Leash",
+"def": "Cordon qui relie la planche à la cheville du surfeur.",
+"ex": "Il vérifie son leash avant d'entrer.",
+"id": "vocab-df853b20"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Spot",
+"def": "Endroit où l'on surfe.",
+"ex": "Ce spot marche à marée montante.",
+"id": "vocab-6c9d6b8a"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Longboard",
+"def": "Grande planche (souvent plus de 2,7 m) qui permet de prendre des vagues petites et de marcher dessus.",
+"ex": "Les petites vagues du matin, c'est pour le longboard.",
+"id": "vocab-3d4c28bc"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Shortboard",
+"def": "Planche courte et maniable, pour les surfeurs confirmés.",
+"ex": "En shortboard, elle enchaîne les manœuvres.",
+"id": "vocab-9a04831c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Ailerons (dérives)",
+"def": "Petites pièces sous l'arrière de la planche qui la guident.",
+"ex": "Il change ses dérives pour plus de tenue.",
+"id": "vocab-36c5514b"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Wax",
+"def": "Cire qu'on frotte sur le dessus de la planche pour ne pas glisser.",
+"ex": "Avant d'aller à l'eau, elle met du wax.",
+"id": "vocab-a664ffeb"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Tube",
+"def": "Quand la vague se creuse et que le surfeur glisse à l'intérieur de sa lèvre.",
+"ex": "Son premier tube ne dure qu'une seconde, mais il s'en souviendra toute sa vie.",
+"id": "vocab-d70188f9"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Lip (lèvre)",
+"def": "Le haut de la vague qui se jette vers l'avant en déferlant.",
+"ex": "Il frappe la lèvre avant de redescendre.",
+"id": "vocab-0c686a76"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Goofy et regular",
+"def": "Regular : pied gauche devant. Goofy : pied droit devant.",
+"ex": "Elle est goofy, elle surfe face aux gauches.",
+"id": "vocab-f2b4adfa"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment appelle-t-on la zone où l'on attend les vagues ?",
+"a": "Le line-up",
+"wrong": [
+"Le shore break",
+"Le parking",
+"Le bottom"
+],
+"note": "Il est au-delà de la zone où les vagues cassent.",
+"id": "vocab-72f2c5ed"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Un surfeur « goofy » met quel pied devant ?",
+"a": "Le droit",
+"wrong": [
+"Le gauche",
+"Les deux",
+"Aucun, il est à genoux"
+],
+"note": "Celui qui met le pied gauche devant est « regular ».",
+"id": "vocab-4db998a0"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "À quoi sert le wax ?",
+"a": "À ne pas glisser sur la planche",
+"wrong": [
+"À aller plus vite",
+"À réparer la planche",
+"À protéger du soleil"
+],
+"note": "C'est une cire qu'on frotte sur le pont.",
+"id": "vocab-773e5f45"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "De quel archipel le surf est-il originaire ?",
+"a": "Hawaï (et la Polynésie)",
+"wrong": [
+"Les Canaries",
+"Les Açores",
+"Les Baléares"
+],
+"note": "Les Polynésiens surfaient bien avant l'arrivée des Européens.",
+"id": "histoire-ad23b123"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel nageur hawaïen a fait connaître le surf dans le monde au début du XXe siècle ?",
+"a": "Duke Kahanamoku",
+"wrong": [
+"Kelly Slater",
+"Eddie Aikau",
+"Laird Hamilton"
+],
+"note": "Champion olympique de natation, il a fait des démonstrations de surf en Australie et aux États-Unis.",
+"id": "histoire-50a73a2c"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Où se sont tenues les épreuves de surf des Jeux olympiques de Paris 2024 ?",
+"a": "À Teahupoo, à Tahiti",
+"wrong": [
+"À Biarritz",
+"À Hossegor",
+"À Lacanau"
+],
+"note": "À plus de 15 000 km de Paris, sur l'une des vagues les plus impressionnantes du monde.",
+"id": "histoire-45f96f35"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel surfeur américain a été champion du monde onze fois ?",
+"a": "Kelly Slater",
+"wrong": [
+"Duke Kahanamoku",
+"Gabriel Medina",
+"John John Florence"
+],
+"note": "Il a gagné son premier titre en 1992 et son onzième en 2011.",
+"id": "histoire-799640df"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle ville française est souvent vue comme le berceau du surf en Europe ?",
+"a": "Biarritz",
+"wrong": [
+"Brest",
+"Nice",
+"Saint-Malo"
+],
+"note": "On y surfe depuis la fin des années 1950.",
+"id": "histoire-8347c778"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 2021,
+"event": "Le surf fait son entrée aux Jeux olympiques, à Tokyo",
+"note": "Les Jeux de Tokyo 2020 ont eu lieu en 2021, sur la plage de Tsurigasaki.",
+"id": "histoire-e640da57"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi vérifier les courants et les marées avant d'aller à l'eau ?",
+"a": "Ils peuvent empêcher de rejoindre la rive",
+"wrong": [
+"Pour choisir la couleur de sa combinaison",
+"Pour savoir s'il fera beau",
+"Ça ne sert qu'aux pêcheurs"
+],
+"note": "Les endroits où les vagues se brisent sont aussi les plus risqués pour qui nage.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-ad61a472"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel surfeur a remporté l'or olympique pour la France à Teahupoo, en 2024 ?",
+"a": "Kauli Vaast",
+"wrong": [
+"Jérémy Florès",
+"Joan Duru",
+"Michel Bourez"
+],
+"note": "Il est né à Tahiti et surfe Teahupoo depuis l'enfance.",
+"id": "histoire-6e4c2408"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle surfeuse française a gagné le bronze olympique en 2024 ?",
+"a": "Johanne Defay",
+"wrong": [
+"Pauline Ado",
+"Justine Dupont",
+"Vahine Fierro"
+],
+"note": "L'or est allé à l'Américaine Caroline Marks.",
+"id": "histoire-e514244b"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bodyboard",
+"def": "Petite planche en mousse sur laquelle on glisse allongé, souvent avec des palmes.",
+"ex": "Son frère préfère le bodyboard, avec ses palmes courtes.",
+"id": "vocab-ed04cb0c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Session",
+"def": "Une sortie de surf, du moment où l'on entre dans l'eau à celui où l'on sort.",
+"ex": "Une session d'une heure, et elle rentre avant d'être épuisée.",
+"id": "vocab-71c7ae29"
+}
+]
+}
