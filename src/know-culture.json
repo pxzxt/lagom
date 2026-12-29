@@ -6709,6 +6709,682 @@
 ],
 "note": "Il naît dans les Grisons et passe par Bâle.",
 "id": "geo-8b851bac"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle reine d'Égypte s'est alliée à Jules César, puis à Marc Antoine ?",
+"a": "Cléopâtre VII",
+"wrong": [
+"Néfertiti",
+"Hatchepsout",
+"Néfertari"
+],
+"note": "Dernière souveraine de l'Égypte des Ptolémées, elle parlait, dit-on, plusieurs langues, dont l'égyptien que ses ancêtres grecs ignoraient.",
+"id": "histoire-f23292fd"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle femme pharaon se faisait représenter avec une barbe postiche, au XVe siècle avant notre ère ?",
+"a": "Hatchepsout",
+"wrong": [
+"Cléopâtre VII",
+"Néfertiti",
+"Ankhésenamon"
+],
+"note": "La barbe était un attribut du pouvoir royal. Son temple de Deir el-Bahari, en terrasses, est l'un des plus beaux d'Égypte.",
+"id": "histoire-33d7e680"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel peuple a fondé Tenochtitlan, sur un lac, à l'emplacement de l'actuelle Mexico ?",
+"a": "Les Aztèques",
+"wrong": [
+"Les Mayas",
+"Les Incas",
+"Les Olmèques"
+],
+"note": "La ville avait des canaux et des jardins flottants. Les Espagnols l'ont comparée à Venise.",
+"id": "histoire-689e7318"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel conquistador a fait tomber l'empire aztèque pour l'Espagne, entre 1519 et 1521 ?",
+"a": "Hernán Cortés",
+"wrong": [
+"Francisco Pizarro",
+"Vasco Núñez de Balboa",
+"Pedro Álvares Cabral"
+],
+"note": "Pizarro, lui, a conquis l'empire inca quelques années plus tard.",
+"id": "histoire-06850d84"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle ville était la capitale de l'empire inca ?",
+"a": "Cuzco",
+"wrong": [
+"Lima",
+"Quito",
+"La Paz"
+],
+"note": "Lima a été fondée par les Espagnols en 1535. Cuzco, dans les Andes, est à plus de 3 000 mètres d'altitude.",
+"id": "histoire-bf46044b"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel roi des Francs s'est fait baptiser à Reims, vers l'an 500 ?",
+"a": "Clovis",
+"wrong": [
+"Charlemagne",
+"Pépin le Bref",
+"Dagobert Ier"
+],
+"note": "Ce baptême a fait de Reims la ville du sacre des rois de France pendant des siècles.",
+"id": "histoire-5d04e5f6"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui dirigeait les bolcheviks lors de la révolution d'octobre 1917 ?",
+"a": "Lénine",
+"wrong": [
+"Staline",
+"Nicolas II",
+"Alexandre Kerenski"
+],
+"note": "Kerenski dirigeait le gouvernement provisoire renversé. Lénine avait vécu en exil en Suisse, notamment à Zurich.",
+"id": "histoire-2a375045"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel dernier tsar de Russie a abdiqué en mars 1917 ?",
+"a": "Nicolas II",
+"wrong": [
+"Alexandre III",
+"Alexandre II",
+"Pierre le Grand"
+],
+"note": "Il a été tué avec sa famille par les bolcheviks à Iekaterinbourg, en juillet 1918.",
+"id": "histoire-a4e567a4"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel Genevois a lancé l'idée de la Croix-Rouge après la bataille de Solferino ?",
+"a": "Henry Dunant",
+"wrong": [
+"Jean Calvin",
+"Jean-Jacques Rousseau",
+"Horace-Bénédict de Saussure"
+],
+"note": "Il a raconté les blessés abandonnés dans « Un souvenir de Solferino » (1862) et a reçu le premier prix Nobel de la paix, en 1901.",
+"id": "histoire-73720201"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel réformateur a fait de Genève la « Rome protestante » ?",
+"a": "Jean Calvin",
+"wrong": [
+"Ulrich Zwingli",
+"Martin Luther",
+"Guillaume Farel"
+],
+"note": "Né en Picardie, Calvin s'installe à Genève en 1536. Zwingli, lui, a mené la Réforme à Zurich.",
+"id": "histoire-4b116228"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel réformateur a lancé la Réforme protestante à Zurich ?",
+"a": "Ulrich Zwingli",
+"wrong": [
+"Jean Calvin",
+"Martin Luther",
+"Théodore de Bèze"
+],
+"note": "Prêtre au Grossmünster dès 1519, il est mort en 1531 à la bataille de Kappel, contre les cantons catholiques.",
+"id": "histoire-aa864cf7"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel héros de légende suisse aurait tiré à l'arbalète sur une pomme posée sur la tête de son fils ?",
+"a": "Guillaume Tell",
+"wrong": [
+"Arnold Winkelried",
+"Nicolas de Flue",
+"Walter Fürst"
+],
+"note": "C'est une légende, sans preuve historique. Schiller en a fait une pièce en 1804, et Rossini un opéra en 1829.",
+"id": "histoire-e27c1c79"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "En quelle année la Suisse est-elle devenue un État fédéral, avec sa première Constitution fédérale ?",
+"a": "1848",
+"wrong": [
+"1291",
+"1815",
+"1874"
+],
+"note": "La Constitution a été révisée en 1874, puis entièrement refaite : celle d'aujourd'hui date de 1999.",
+"id": "histoire-89e5a762"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "En quelle année la Suisse est-elle devenue membre de l'ONU ?",
+"a": "2002",
+"wrong": [
+"1945",
+"1971",
+"1992"
+],
+"note": "Le peuple et les cantons ont dit oui en votation en mars 2002. Genève accueillait déjà le siège européen de l'ONU.",
+"id": "histoire-a3c78ec1"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel général a commandé l'armée suisse pendant la Seconde Guerre mondiale ?",
+"a": "Henri Guisan",
+"wrong": [
+"Guillaume-Henri Dufour",
+"Ulrich Wille",
+"Hans Herzog"
+],
+"note": "Le Vaudois a réuni ses officiers sur la prairie du Grütli en juillet 1940. Ulrich Wille commandait pendant la Première Guerre mondiale.",
+"id": "histoire-987ac849"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle reine de France a été guillotinée en octobre 1793 ?",
+"a": "Marie-Antoinette",
+"wrong": [
+"Catherine de Médicis",
+"Anne d'Autriche",
+"Joséphine de Beauharnais"
+],
+"note": "Née archiduchesse d'Autriche à Vienne, elle avait épousé le futur Louis XVI à 14 ans.",
+"id": "histoire-1eef01c5"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a été la première femme Première ministre du Royaume-Uni, en 1979 ?",
+"a": "Margaret Thatcher",
+"wrong": [
+"Theresa May",
+"Élisabeth II",
+"Indira Gandhi"
+],
+"note": "On l'a surnommée la « Dame de fer ». Elle est restée en poste onze ans.",
+"id": "histoire-6793d22b"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a mené la lutte non violente pour l'indépendance de l'Inde ?",
+"a": "Mahatma Gandhi",
+"wrong": [
+"Jawaharlal Nehru",
+"Muhammad Ali Jinnah",
+"Subhas Chandra Bose"
+],
+"note": "Sa marche du sel, en 1930, a parcouru près de 400 km. Nehru est devenu le premier Premier ministre de l'Inde indépendante.",
+"id": "histoire-cff77eb4"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Combien d'années Nelson Mandela a-t-il passées en prison ?",
+"a": "27 ans",
+"wrong": [
+"5 ans",
+"12 ans",
+"40 ans"
+],
+"note": "Libéré en 1990, il a reçu le prix Nobel de la paix en 1993 avec Frederik de Klerk, puis a été élu président en 1994.",
+"id": "histoire-8e804cdd"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton du Jura ?",
+"a": "Delémont",
+"wrong": [
+"Porrentruy",
+"Saignelégier",
+"Bassecourt"
+],
+"note": "Le Jura est le plus jeune canton suisse : il existe depuis 1979, après s'être séparé du canton de Berne.",
+"id": "geo-7455cb6a"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton des Grisons ?",
+"a": "Coire",
+"wrong": [
+"Davos",
+"Saint-Moritz",
+"Ilanz"
+],
+"note": "Les Grisons ont trois langues officielles : l'allemand, le romanche et l'italien.",
+"id": "geo-365b7013"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton d'Argovie ?",
+"a": "Aarau",
+"wrong": [
+"Baden",
+"Brugg",
+"Lenzbourg"
+],
+"note": "Aarau a été en 1798 la première capitale de la République helvétique, pendant quelques mois.",
+"id": "geo-2350e3c8"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton de Thurgovie ?",
+"a": "Frauenfeld",
+"wrong": [
+"Arbon",
+"Kreuzlingen",
+"Weinfelden"
+],
+"note": "La Thurgovie borde le lac de Constance ; elle est connue pour ses vergers de pommes.",
+"id": "geo-210b762c"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton de Bâle-Campagne ?",
+"a": "Liestal",
+"wrong": [
+"Allschwil",
+"Muttenz",
+"Pratteln"
+],
+"note": "Bâle-Campagne s'est séparé de Bâle-Ville en 1833, après des affrontements entre la ville et la campagne.",
+"id": "geo-14f25e94"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton d'Uri ?",
+"a": "Altdorf",
+"wrong": [
+"Andermatt",
+"Flüelen",
+"Erstfeld"
+],
+"note": "Une statue de Guillaume Tell et de son fils se dresse sur la place du village depuis 1895.",
+"id": "geo-99dad49a"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton de Nidwald ?",
+"a": "Stans",
+"wrong": [
+"Hergiswil",
+"Beckenried",
+"Buochs"
+],
+"note": "En 1481, la diète de Stans a évité une guerre entre Confédérés, grâce, selon la tradition, aux conseils de Nicolas de Flue.",
+"id": "geo-22718ccf"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton d'Obwald ?",
+"a": "Sarnen",
+"wrong": [
+"Engelberg",
+"Alpnach",
+"Giswil"
+],
+"note": "On y garde le « Livre blanc de Sarnen », manuscrit du XVe siècle qui raconte les débuts de la Confédération.",
+"id": "geo-e9be3747"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Irlande ?",
+"a": "Dublin",
+"wrong": [
+"Cork",
+"Belfast",
+"Galway"
+],
+"note": "Belfast est la capitale de l'Irlande du Nord, qui fait partie du Royaume-Uni.",
+"id": "geo-c9254269"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Chili ?",
+"a": "Santiago",
+"wrong": [
+"Valparaíso",
+"Concepción",
+"Antofagasta"
+],
+"note": "Le Congrès chilien, lui, siège à Valparaíso, au bord du Pacifique.",
+"id": "geo-e2b2194d"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus haut sommet situé entièrement en Suisse ?",
+"a": "Le Dom, 4 545 m",
+"wrong": [
+"Le Cervin",
+"Le Weisshorn",
+"Le Finsteraarhorn"
+],
+"note": "La pointe Dufour est plus haute (4 634 m), mais le massif du mont Rose est partagé avec l'Italie.",
+"id": "geo-b0a2e23c"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le plus long glacier des Alpes ?",
+"a": "Le grand glacier d'Aletsch",
+"wrong": [
+"La mer de Glace",
+"Le glacier du Rhône",
+"Le glacier du Gorner"
+],
+"note": "Il mesure une vingtaine de kilomètres, en Valais, et fait partie d'un site inscrit au patrimoine mondial de l'UNESCO.",
+"id": "geo-d2b80ba4"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel col entre le Valais et l'Italie est célèbre pour son hospice et ses chiens ?",
+"a": "Le col du Grand-Saint-Bernard",
+"wrong": [
+"Le col du Simplon",
+"Le col du Saint-Gothard",
+"Le col du Nufenen"
+],
+"note": "Les chanoines de l'hospice y accueillent les voyageurs depuis le XIe siècle ; les chiens saint-bernard portent son nom.",
+"id": "geo-d6676c32"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel astronome a montré que les planètes tournent autour du Soleil sur des ellipses ?",
+"a": "Johannes Kepler",
+"wrong": [
+"Nicolas Copernic",
+"Galilée",
+"Tycho Brahe"
+],
+"note": "Copernic avait placé le Soleil au centre, avec des cercles. Kepler, en étudiant Mars, a découvert que les orbites sont des ellipses.",
+"id": "sciences-fd9e9628"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle est la plus grande lune du système solaire ?",
+"a": "Ganymède, autour de Jupiter",
+"wrong": [
+"Titan, autour de Saturne",
+"La Lune",
+"Callisto, autour de Jupiter"
+],
+"note": "Ganymède est plus grande que la planète Mercure. Galilée l'a découverte en 1610.",
+"id": "sciences-e39b9f43"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quelle particule de l'atome porte une charge électrique négative ?",
+"a": "L'électron",
+"wrong": [
+"Le proton",
+"Le neutron",
+"Le photon"
+],
+"note": "Le proton est positif, le neutron n'a pas de charge. Le courant électrique dans un fil, ce sont des électrons qui se déplacent.",
+"id": "sciences-4763a0ca"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel savant suédois a donné son nom à l'échelle où l'eau gèle à 0 et bout à 100 ?",
+"a": "Anders Celsius",
+"wrong": [
+"Daniel Gabriel Fahrenheit",
+"Lord Kelvin",
+"René-Antoine de Réaumur"
+],
+"note": "Au départ, en 1742, son échelle était à l'envers : 100 pour la glace et 0 pour l'eau bouillante. On l'a retournée après sa mort.",
+"id": "sciences-1b91f6d0"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel gaz, plus léger que l'air et ininflammable, gonfle les ballons qui s'envolent ?",
+"a": "L'hélium",
+"wrong": [
+"L'argon",
+"Le néon",
+"Le krypton"
+],
+"note": "Il a d'abord été découvert dans la lumière du Soleil, en 1868 : son nom vient du grec « hélios », le soleil.",
+"id": "sciences-2bbcecaa"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est l'animal le plus grand de tous les temps connus, dinosaures compris ?",
+"a": "La baleine bleue",
+"wrong": [
+"Le brachiosaure",
+"Le mammouth",
+"Le requin-baleine"
+],
+"note": "Elle peut dépasser 25 mètres. Elle se nourrit pourtant presque uniquement de krill, de minuscules crustacés.",
+"id": "sciences-0fd02a0c"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Combien de pattes a une araignée ?",
+"a": "8",
+"wrong": [
+"6",
+"10",
+"12"
+],
+"note": "Les insectes en ont 6 : l'araignée n'est donc pas un insecte, c'est un arachnide, comme le scorpion.",
+"id": "sciences-3f7b79ba"
+},
+{
+"type": "fact",
+"deck": "sciences",
+"q": "Quel est l'animal terrestre le plus haut ?",
+"a": "La girafe",
+"wrong": [
+"L'éléphant d'Afrique",
+"Le chameau",
+"L'autruche"
+],
+"note": "Malgré son long cou, elle a autant de vertèbres cervicales que nous : sept, mais très longues.",
+"id": "sciences-dddbadc1"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit « Heidi », la petite fille des montagnes grisonnes ?",
+"a": "Johanna Spyri",
+"wrong": [
+"Astrid Lindgren",
+"Selma Lagerlöf",
+"Jeremias Gotthelf"
+],
+"note": "La Zurichoise l'a publié en 1880. C'est l'un des livres suisses les plus traduits au monde.",
+"id": "litterature-74afd2f1"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Quel écrivain vaudois a écrit « Derborence », sur un éboulement dans les Alpes valaisannes ?",
+"a": "Charles-Ferdinand Ramuz",
+"wrong": [
+"Blaise Cendrars",
+"Jacques Chessex",
+"Maurice Chappaz"
+],
+"note": "Publié en 1934, le roman part d'un vrai éboulement du XVIIIe siècle. Ramuz figurait sur l'ancien billet de 200 francs.",
+"id": "litterature-42f5214e"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Quel écrivain suisse a écrit la pièce « La Visite de la vieille dame » ?",
+"a": "Friedrich Dürrenmatt",
+"wrong": [
+"Max Frisch",
+"Robert Walser",
+"Hermann Hesse"
+],
+"note": "En 1956 : une milliardaire revient dans son village et offre une fortune contre la mort de l'homme qui l'a trahie.",
+"id": "litterature-40bd393e"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit « Siddhartha » et « Le Loup des steppes » ?",
+"a": "Hermann Hesse",
+"wrong": [
+"Thomas Mann",
+"Stefan Zweig",
+"Rainer Maria Rilke"
+],
+"note": "Né en Allemagne, il est devenu citoyen suisse et a vécu au Tessin. Il a reçu le prix Nobel de littérature en 1946.",
+"id": "litterature-591b0c38"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit les pièces « Les Trois Sœurs » et « La Cerisaie » ?",
+"a": "Anton Tchekhov",
+"wrong": [
+"Maxime Gorki",
+"Ivan Tourgueniev",
+"Nicolas Gogol"
+],
+"note": "Médecin de métier, Tchekhov disait que la médecine était sa femme et la littérature sa maîtresse.",
+"id": "litterature-4d2dd159"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit « Mrs Dalloway », le récit d'une seule journée à Londres ?",
+"a": "Virginia Woolf",
+"wrong": [
+"Jane Austen",
+"Agatha Christie",
+"Mary Shelley"
+],
+"note": "Elle a aussi écrit « Une chambre à soi » : pour écrire, une femme a besoin d'argent et d'une pièce à elle.",
+"id": "litterature-9d80ef1c"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Quel compositeur a créé « Le Sacre du printemps », qui a fait scandale à Paris en 1913 ?",
+"a": "Igor Stravinsky",
+"wrong": [
+"Maurice Ravel",
+"Claude Debussy",
+"Sergueï Prokofiev"
+],
+"note": "Rythmes brutaux, danse étrange : le public a sifflé et crié dès les premières minutes, au théâtre des Champs-Élysées.",
+"id": "musique-acd2f9e6"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé « La Moldau », qui suit le cours d'une rivière de Bohême ?",
+"a": "Bedřich Smetana",
+"wrong": [
+"Antonín Dvořák",
+"Leoš Janáček",
+"Franz Liszt"
+],
+"note": "C'est un des six poèmes de « Ma patrie ». Smetana était devenu sourd quand il l'a composé.",
+"id": "musique-631df6bb"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé la Symphonie « du Nouveau Monde » ?",
+"a": "Antonín Dvořák",
+"wrong": [
+"Bedřich Smetana",
+"Gustav Mahler",
+"Johannes Brahms"
+],
+"note": "Il l'a écrite en 1893 à New York, où il dirigeait un conservatoire. Elle a été jouée pour la première fois en décembre 1893, au Carnegie Hall.",
+"id": "musique-09a3a5e3"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé l'opéra « Madame Butterfly » ?",
+"a": "Giacomo Puccini",
+"wrong": [
+"Giuseppe Verdi",
+"Gioachino Rossini",
+"Pietro Mascagni"
+],
+"note": "Puccini a aussi écrit « La Bohème » et « Tosca ». « Madame Butterfly » se passe à Nagasaki.",
+"id": "musique-5b3cb5a7"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Quel chanteur belge a chanté « Ne me quitte pas », en 1959 ?",
+"a": "Jacques Brel",
+"wrong": [
+"Georges Brassens",
+"Charles Aznavour",
+"Léo Ferré"
+],
+"note": "Né à Bruxelles, Brel a fini sa vie aux îles Marquises, où il est enterré près de Paul Gauguin.",
+"id": "musique-7a13fe6e"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe est devenu professeur à l'université de Bâle à seulement 24 ans ?",
+"a": "Friedrich Nietzsche",
+"wrong": [
+"Arthur Schopenhauer",
+"Martin Heidegger",
+"Karl Jaspers"
+],
+"note": "Nommé en 1869, il y a enseigné la philologie grecque une dizaine d'années, avant d'écrire « Ainsi parlait Zarathoustra ».",
+"id": "philo-37d1c037"
 }
 ]
 }
