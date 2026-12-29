@@ -100,3 +100,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-insolite.json` (154 faits, 10 thèmes, dont les mythes formulés en question avec la vraie réponse) et son entrée dans `know-index.json`. Retirés avant publication les détails dont je n'étais pas sûr (population de la Papouasie, « record toujours valable en 2026 » pour Bolt). Un univers d'une seule partie ouvre maintenant directement son module (`src/shell.jsx`).
 - Exécuté : build OK ; `tools/tests/insolite.py` (nouveau) errors [] ; `know.py insolite` errors [] ; learn_uni.py (mis à jour pour l'ouverture directe), learn_picks.py, vin.py, shell.py errors [].
 - Vu en passant, pas corrigé : Maintenant affiche « 5 minutes de anglais » (élision manquante, `src/life.js`).
+
+## 29/12/2026 02:37 → 02:54 — tâche C1 (beaucoup plus de questions), en partie
+- Fait : culture 338 → 554, art 151 → 191, pensée critique 128 → 170, par lots avec `tools/add_cards.py` (rendu indépendant du chemin du clone, aide `D()` ajoutée). Rien sur la santé, l'argent ou la sécurité ; une note de cas sur le rhume réécrite pour ne pas donner de durée. Une faute (« Qui a été les premiers… ») corrigée et l'id recalculé.
+- Exécuté : `know.py culture`, `know.py art`, `know.py pensee`, `play.py`, `learnq.py` errors [] après chaque lot.
+- Suite complète avant le dernier push (02:49–02:54) : shell, auto, learnq, learn_uni, learn_picks, vin, insolite, play, engine2ui, engine4ui : errors [] ; journal, journal_lang, footprint : fails [] errors [] ; know.py quotidien et culture : errors [] ; country.mjs exit 0 ; engine2/3/4.mjs et atlas.mjs : errors [].
+- Reste : C1 repassée en `[ ]` avec la note « En partie » ; prochain lot : culture (+46 pour 600), art (+59 pour 250) ; finances, quotidien et networking demandent des sources officielles.

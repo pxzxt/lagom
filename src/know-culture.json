@@ -6215,6 +6215,500 @@
 ],
 "note": "C'est un mausolée de marbre blanc, à Agra, en Inde.",
 "id": "oeuvres-306e0967"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a été le premier président des États-Unis ?",
+"a": "George Washington",
+"wrong": [
+"Thomas Jefferson",
+"Abraham Lincoln",
+"Benjamin Franklin"
+],
+"note": "Il a pris ses fonctions en 1789 et refusé un troisième mandat.",
+"id": "histoire-109782bc"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel tombeau de pharaon, presque intact, a été découvert en 1922 ?",
+"a": "Celui de Toutânkhamon",
+"wrong": [
+"Celui de Ramsès II",
+"Celui de Khéops",
+"Celui d'Akhenaton"
+],
+"note": "Découvert par Howard Carter dans la Vallée des Rois.",
+"id": "histoire-735d7879"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel roi de France était surnommé le Roi-Soleil ?",
+"a": "Louis XIV",
+"wrong": [
+"Louis XIII",
+"Louis XV",
+"Henri IV"
+],
+"note": "Il avait choisi le soleil comme emblème.",
+"id": "histoire-f23a0f77"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a mené l'expédition des Mille et ses « Chemises rouges » pour unifier l'Italie ?",
+"a": "Giuseppe Garibaldi",
+"wrong": [
+"Camillo Cavour",
+"Victor-Emmanuel II",
+"Giuseppe Mazzini"
+],
+"note": "L'expédition débarque en Sicile en 1860.",
+"id": "histoire-5e17787f"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a été le premier à atteindre le pôle Sud, en 1911 ?",
+"a": "Roald Amundsen",
+"wrong": [
+"Robert Falcon Scott",
+"Ernest Shackleton",
+"Paul-Émile Victor"
+],
+"note": "Le Britannique Scott arrive cinq semaines plus tard et meurt au retour.",
+"id": "histoire-06f910d1"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui ont été les premiers au sommet de l'Everest, en 1953 ?",
+"a": "Edmund Hillary et Tenzing Norgay",
+"wrong": [
+"George Mallory et Andrew Irvine",
+"Reinhold Messner et Peter Habeler",
+"Maurice Herzog et Louis Lachenal"
+],
+"note": "Herzog et Lachenal, eux, ont gravi l'Annapurna en 1950, premier sommet de plus de 8 000 m.",
+"id": "histoire-08c01199"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a gravi le premier le mont Blanc, en 1786 ?",
+"a": "Jacques Balmat et Michel-Gabriel Paccard",
+"wrong": [
+"Horace-Bénédict de Saussure",
+"Edward Whymper",
+"Jacques Cartier"
+],
+"note": "Saussure, qui avait promis une récompense, monte l'année suivante.",
+"id": "histoire-198ad711"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel empire avait Constantinople pour capitale jusqu'en 1453 ?",
+"a": "L'Empire byzantin",
+"wrong": [
+"L'Empire perse",
+"Le Saint-Empire romain germanique",
+"L'Empire mongol"
+],
+"note": "C'était l'Empire romain d'Orient, qui a duré mille ans après la chute de Rome.",
+"id": "histoire-05e0fe55"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Avec qui Karl Marx a-t-il écrit le Manifeste du parti communiste, en 1848 ?",
+"a": "Friedrich Engels",
+"wrong": [
+"Lénine",
+"Pierre-Joseph Proudhon",
+"Adam Smith"
+],
+"note": "Engels a aussi aidé Marx à vivre pendant des années.",
+"id": "histoire-83d2aa7c"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel président américain a mené l'abolition de l'esclavage pendant la guerre de Sécession ?",
+"a": "Abraham Lincoln",
+"wrong": [
+"George Washington",
+"Theodore Roosevelt",
+"Ulysses Grant"
+],
+"note": "Il a été assassiné en 1865, quelques jours après la fin de la guerre.",
+"id": "histoire-10e15b7e"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle femme a reçu la première un prix Nobel, en 1903 ?",
+"a": "Marie Curie",
+"wrong": [
+"Irène Joliot-Curie",
+"Bertha von Suttner",
+"Selma Lagerlöf"
+],
+"note": "Le prix de physique, partagé avec Pierre Curie et Henri Becquerel.",
+"id": "histoire-150d701c"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel général carthaginois a traversé les Alpes avec des éléphants ?",
+"a": "Hannibal",
+"wrong": [
+"Scipion",
+"Spartacus",
+"Vercingétorix"
+],
+"note": "En 218 av. J.-C., pour attaquer Rome par le nord.",
+"id": "histoire-7b98a532"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel empereur chinois a été enterré avec une armée de soldats en terre cuite ?",
+"a": "Qin Shi Huang",
+"wrong": [
+"Kubilai Khan",
+"Kangxi",
+"Wu Zetian"
+],
+"note": "Les statues, des milliers, ont été découvertes par des paysans en 1974.",
+"id": "histoire-0a70037a"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel traité a fixé la paix avec l'Allemagne après la Première Guerre mondiale ?",
+"a": "Le traité de Versailles, en 1919",
+"wrong": [
+"Le traité de Rome",
+"Le traité de Westphalie",
+"Le traité de Maastricht"
+],
+"note": "Signé dans la galerie des Glaces.",
+"id": "histoire-3663c79e"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "D'où le général de Gaulle a-t-il lancé son appel du 18 juin 1940 ?",
+"a": "De Londres, à la radio de la BBC",
+"wrong": [
+"D'Alger",
+"De Paris",
+"De New York"
+],
+"note": "Peu de Français l'ont entendu en direct ; il a surtout été connu ensuite.",
+"id": "histoire-4b16f52d"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel peuple a bâti la cité de Chichén Itzá, au Mexique ?",
+"a": "Les Mayas",
+"wrong": [
+"Les Aztèques",
+"Les Incas",
+"Les Olmèques"
+],
+"note": "Sa pyramide de Kukulcán dessine un serpent d'ombre aux équinoxes.",
+"id": "histoire-369d3583"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel marchand vénitien a raconté son voyage en Chine dans Le Devisement du monde ?",
+"a": "Marco Polo",
+"wrong": [
+"Christophe Colomb",
+"Ibn Battûta",
+"Amerigo Vespucci"
+],
+"note": "Il l'aurait dicté en prison, à la fin du XIIIe siècle.",
+"id": "histoire-928d843c"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel roi a fait construire le château de Chambord ?",
+"a": "François Ier",
+"wrong": [
+"Louis XIV",
+"Henri IV",
+"Louis XII"
+],
+"note": "Son escalier à double révolution est parfois attribué à une idée de Léonard de Vinci.",
+"id": "histoire-6d49f6d7"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui était le premier chancelier de l'Empire allemand, en 1871 ?",
+"a": "Otto von Bismarck",
+"wrong": [
+"Guillaume II",
+"Frédéric le Grand",
+"Konrad Adenauer"
+],
+"note": "On l'appelait le « chancelier de fer ».",
+"id": "histoire-e3051e01"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Autriche ?",
+"a": "Vienne",
+"wrong": [
+"Salzbourg",
+"Graz",
+"Innsbruck"
+],
+"note": "Mozart, Beethoven et Freud y ont vécu.",
+"id": "geo-35111784"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Tchéquie ?",
+"a": "Prague",
+"wrong": [
+"Brno",
+"Bratislava",
+"Ostrava"
+],
+"note": "Bratislava est la capitale de la Slovaquie voisine.",
+"id": "geo-cb112c81"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Serbie ?",
+"a": "Belgrade",
+"wrong": [
+"Sarajevo",
+"Zagreb",
+"Skopje"
+],
+"note": "Elle est au confluent du Danube et de la Save.",
+"id": "geo-6679c7bf"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la Bulgarie ?",
+"a": "Sofia",
+"wrong": [
+"Varna",
+"Bucarest",
+"Plovdiv"
+],
+"note": "Elle est au pied du massif du Vitocha.",
+"id": "geo-2869e95b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de Cuba ?",
+"a": "La Havane",
+"wrong": [
+"Santiago de Cuba",
+"Varadero",
+"Kingston"
+],
+"note": "Kingston est la capitale de la Jamaïque.",
+"id": "geo-d992d755"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Arabie saoudite ?",
+"a": "Riyad",
+"wrong": [
+"Djeddah",
+"La Mecque",
+"Doha"
+],
+"note": "Doha est la capitale du Qatar.",
+"id": "geo-95470b9f"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Bangladesh ?",
+"a": "Dacca",
+"wrong": [
+"Calcutta",
+"Chittagong",
+"Katmandou"
+],
+"note": "Katmandou est la capitale du Népal.",
+"id": "geo-32e809cd"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de Madagascar ?",
+"a": "Antananarivo",
+"wrong": [
+"Toamasina",
+"Mahajanga",
+"Port-Louis"
+],
+"note": "Port-Louis est la capitale de l'île Maurice.",
+"id": "geo-3c2454db"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Cameroun ?",
+"a": "Yaoundé",
+"wrong": [
+"Douala",
+"Libreville",
+"Abuja"
+],
+"note": "Douala, sur la côte, est la plus grande ville et le grand port.",
+"id": "geo-57cbbff9"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale du Népal ?",
+"a": "Katmandou",
+"wrong": [
+"Pokhara",
+"Thimphou",
+"Lhassa"
+],
+"note": "Thimphou est la capitale du Bhoutan.",
+"id": "geo-c8c2fcbc"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton du Valais ?",
+"a": "Sion",
+"wrong": [
+"Martigny",
+"Sierre",
+"Brigue"
+],
+"note": "Ses deux collines portent les châteaux de Valère et de Tourbillon.",
+"id": "geo-0a33a0c2"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton du Tessin ?",
+"a": "Bellinzone",
+"wrong": [
+"Lugano",
+"Locarno",
+"Mendrisio"
+],
+"note": "Ses trois châteaux sont inscrits au patrimoine mondial de l'UNESCO.",
+"id": "geo-d2177b8b"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la plus grande ville de Suisse ?",
+"a": "Zurich",
+"wrong": [
+"Genève",
+"Berne",
+"Bâle"
+],
+"note": "Berne est la ville fédérale, siège du gouvernement.",
+"id": "geo-e76bc78c"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel est le chef-lieu du canton de Vaud ?",
+"a": "Lausanne",
+"wrong": [
+"Montreux",
+"Yverdon-les-Bains",
+"Nyon"
+],
+"note": "Elle accueille le siège du Comité international olympique.",
+"id": "geo-f0cd6579"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de la province de Québec ?",
+"a": "Québec",
+"wrong": [
+"Montréal",
+"Gatineau",
+"Trois-Rivières"
+],
+"note": "Montréal est plus grande, mais le parlement est à Québec.",
+"id": "geo-42caf120"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quelle est la capitale de l'Algérie ?",
+"a": "Alger",
+"wrong": [
+"Oran",
+"Constantine",
+"Tunis"
+],
+"note": "Le pays est le plus vaste d'Afrique.",
+"id": "geo-8fa31510"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Quel fleuve traverse Vienne, Budapest et Belgrade ?",
+"a": "Le Danube",
+"wrong": [
+"Le Rhin",
+"L'Elbe",
+"Le Dniepr"
+],
+"note": "Il traverse ou longe dix pays avant la mer Noire.",
+"id": "geo-6cfcce72"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Dans quelle mer se jette le Rhône ?",
+"a": "La Méditerranée",
+"wrong": [
+"L'Atlantique",
+"La mer du Nord",
+"L'Adriatique"
+],
+"note": "Il naît dans le glacier du Rhône, en Valais.",
+"id": "geo-e6d0712f"
+},
+{
+"type": "fact",
+"deck": "geo",
+"q": "Dans quelle mer se jette le Rhin ?",
+"a": "La mer du Nord",
+"wrong": [
+"La mer Baltique",
+"La Méditerranée",
+"La mer Noire"
+],
+"note": "Il naît dans les Grisons et passe par Bâle.",
+"id": "geo-8b851bac"
 }
 ]
 }
