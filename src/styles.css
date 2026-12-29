@@ -852,3 +852,14 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sp-t { margin: 0; font-size: 17px; line-height: 1.5; }
 .sp-big { margin: 0 0 4px; font-family: var(--serif); font-size: 34px; line-height: 1.1; }
 .sp-n { margin: 8px 0 0; font-size: 15px; color: var(--muted); }
+
+/* ---------- Ta semaine : progrès offert, objectif proche (3) ---------- */
+.wk { margin-top: 16px; }
+.wk-head { display: flex; justify-content: space-between; align-items: baseline; }
+.wk-n { margin: 0; font-weight: 700; font-size: 18px; }
+.wk-bar { display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px; margin: 10px 0 8px; }
+.wk-bar i { height: 12px; border-radius: 6px; background: var(--line-2); }
+.wk-bar i.gift { background: var(--sage-mid); }
+.wk-bar i.on { background: var(--sage); }
+.wk-note { margin: 0; }
+.wk-near { margin: 10px 0 0; font-weight: 600; color: var(--falu); }

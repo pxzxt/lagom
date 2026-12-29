@@ -226,3 +226,10 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/surprise.jsx`, branché sur les trois écrans de fin existants (langue, savoir, corps) sans les remplacer : leurs textes et boutons ne changent pas (les tests qui attendent « Bien joué. » passent).
 - Choix pris seuls (réversibles) : la surprise est fermée et s'ouvre d'un geste (l'imprévu fait partie de la récompense) ; à la fin d'une série de langue, qui montre déjà un « Le savais-tu ? », la surprise est un mot rare ou une découverte ; une séance de moins d'une minute affiche « 1 min » (même arrondi que la langue). Les fins du mode jeu ne sont pas touchées (pas demandé).
 - Exécuté : build OK ; `surprise.py` (nouveau) errors [] ; `know.py quotidien`, `train.py`, `learnq.py`, `shell.py`, `level2b_ui.py` errors []. Captures téléphone (savoir, mot rare ouvert) et iPad (corps) regardées.
+
+## 29/12/2026 06:39 → 06:44 — tâche 3 (progrès offert + objectif proche)
+- Verrou à 06:39 (885ccf0).
+- Référence vérifiée (recherche web, IDEAS/RePEc et OUP) : Nunes et Drèze (2006), « The Endowed Progress Effect », Journal of Consumer Research 32(4), 504–512.
+- Fait : `src/goal.jsx` et l'encadré « Ta semaine » sous les propositions de Maintenant. Les objectifs sont des paliers calculés sur les données de l'appareil (aucun chiffre inventé).
+- Choix pris seuls (réversibles) : semaine de 10 pas avec 2 offerts (le rapport de l'étude) ; la semaine commence le lundi ; paliers 10, 25, 50, 75, 100, 150… pour les mots et cartes, 1, 3, 5, 10… pour séances et défis ; pas de « bilan épaule » (il n'existe pas encore).
+- Exécuté : build OK ; `goal.py` (nouveau), `shell.py`, `auto.py`, `plan.py` errors []. Captures téléphone regardées.

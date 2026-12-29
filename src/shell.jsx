@@ -19,6 +19,7 @@ import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
 import { FeedEntry } from './feed.jsx';
 import { PlanButton, PlanCheck } from './plan.jsx';
 import { Labo } from './labo.jsx';
+import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
 
@@ -316,6 +317,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <BedtimeEntry profile={profile} />
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} profile={profile} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
+      <WeekGoal profile={profile} />
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
       <LearnQ profile={profile} setProfile={setProfile} />
       <ForYou profile={profile} setProfile={setProfile} setTab={setTab} />
