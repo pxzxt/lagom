@@ -129,3 +129,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/bedtime.jsx` (rituel, banque de 20 énigmes, entrée et réponse du lendemain), branché dans `src/shell.jsx` (Maintenant et Apprendre), styles à la fin de `src/styles.css`. Choix pris seul (réversible) : pas encore de module de sport, donc la 4e carte est une révision due d'un savoir, sinon une carte de montagne ; la fenêtre reste ouverte jusqu'à 2 h après l'heure de coucher. Événement `react` : id de la carte + réaction, contexte à null ; ni humeur, ni corps, ni argent.
 - Exécuté : build OK ; `tools/tests/bedtime.py` (nouveau, téléphone et iPad) errors [] ; captures des cartes, de « Bonne nuit » et de la réponse du lendemain regardées : rien à corriger. Suite complète avant push : shell, auto, know quotidien, learnq, play, bedtime errors [] ; country.mjs exit 0.
 - Reste : A5 « Formats de jeu » est la prochaine tâche libre.
+
+## 29/12/2026 04:28 → 04:34 — tâche A5 (formats de jeu)
+- Verrou à 04:28 (69c4f94).
+- Fait : `src/play.jsx` réécrit autour d'une « manche » par format (classique, vrai ou faux, plus ou moins, qui suis-je ?, chronologie, série de 10, au hasard par défaut) ; styles à la fin de `src/styles.css`. Choix pris seul : « Plus ou moins » ne compare que des dates ; 11 idées reçues (fausses, expliquées) ajoutées au vrai ou faux de Culture et Insolite, dont un chiffre adouci avant publication (foudre sur l'Empire State Building : « une vingtaine de fois par an »).
+- Exécuté : build OK ; `play_formats.py` (nouveau) errors [] ; `play.py` adapté à la chronologie, errors [] ; `shell.py`, `learnq.py` errors []. Captures téléphone de Qui suis-je ?, Chronologie (avant, après) et Vrai ou faux regardées ; indices réalignés à gauche.
+- Reste : A6 « Duel entre amis » est la prochaine tâche libre.

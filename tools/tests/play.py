@@ -11,7 +11,9 @@ with sync_playwright() as p:
         pg.locator('.km-play').click(); pg.wait_for_timeout(400)
         pg.screenshot(path=f'/tmp/shots/play-{mod}-q.png')
         for k in range(8):
-            pg.locator('.stage button.choice').first.click(); pg.wait_for_timeout(120)
+            for _ in range(5):  # chronologie (A5) : plusieurs touches avant la réponse
+                pg.locator('.stage button.choice:enabled').first.click(); pg.wait_for_timeout(120)
+                if pg.get_by_role('button', name=re.compile('Question suivante')).count(): break
             if k==0: pg.screenshot(path=f'/tmp/shots/play-{mod}-a.png')
             pg.get_by_role('button', name=re.compile('Question suivante')).click(); pg.wait_for_timeout(120)
         if mod=='pensee':
