@@ -90,3 +90,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `CULTURE_PARTS` dans `src/shell.jsx` (Histoire, Géographie, Sciences, Lettres et idées, en plus d'Art) ; toucher une partie enregistre ses thèmes via `saveDecks` (exporté de `src/knowledge.jsx`) puis ouvre le module ; « Lagom te propose » (`learnPicks`, `LearnPicks`) en haut d'Apprendre, tiré de `suggest()`.
 - Exécuté : `npm ci`, `npx vite build` OK ; `tools/tests/learn_picks.py` (nouveau) errors [] ; learn_uni.py, shell.py, auto.py, play.py errors []. Captures regardées : accueil au téléphone (3 propositions lisibles), Culture sur iPad (5 parties) : rien à corriger.
 - Reste : rien pour A1. Les images de l'Art demandent toujours commons.wikimedia.org (refusé ici), voir QUESTIONS.md.
+
+## 29/12/2026 02:23 → 02:28 — tâche A2 (module Vin et spiritueux)
+- Fait : `src/know-vin.json` (135 cartes, 10 thèmes), entrée dans `know-index.json`, `KNOW_GOAL` complété pour vin et art. Faits choisis seulement parmi ceux que je connais avec certitude (dates d'UNESCO, règles d'appellation, âges légaux de cognac, scotch et bourbon, ADN des cépages) ; aucun prix, aucune note de critique.
+- Exécuté : build OK ; `tools/tests/vin.py` (nouveau) errors [] ; `know.py vin` errors [] ; learn_uni.py (Culture = 6 parties : Histoire, Géographie, Sciences, Lettres et idées, Art, Vin), learn_picks.py, shell.py, play.py errors []. Captures : présentation du module (iPad), carte et question au téléphone ; corrigé : deux-points rejeté en début de ligne (espaces insécables).
+- Reste : l'univers Culture est à 6 parties, la limite d'A1 : un futur module de culture devra se ranger dans une partie existante.
