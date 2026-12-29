@@ -1824,6 +1824,441 @@
 ],
 "note": "Ils voulaient qu'il ressemble à « un gant de baseball bien porté ».",
 "id": "formes-915a41d7"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint La Liberté guidant le peuple, en 1830 ?",
+"a": "Eugène Delacroix",
+"wrong": [
+"Jacques-Louis David",
+"Théodore Géricault",
+"Gustave Courbet"
+],
+"note": "Elle célèbre les Trois Glorieuses, la révolution de juillet 1830.",
+"id": "maitres-504acba6"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint Le Radeau de La Méduse ?",
+"a": "Théodore Géricault",
+"wrong": [
+"Eugène Delacroix",
+"Jean-Auguste-Dominique Ingres",
+"Antoine-Jean Gros"
+],
+"note": "Il s'inspire d'un vrai naufrage de 1816. Il a interrogé des survivants pour le peindre.",
+"id": "maitres-0a0af6c5"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint La Laitière ?",
+"a": "Johannes Vermeer",
+"wrong": [
+"Rembrandt",
+"Frans Hals",
+"Pieter de Hooch"
+],
+"note": "Elle est au Rijksmuseum d'Amsterdam.",
+"id": "maitres-fc2b7b8f"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint Le Sacre de Napoléon ?",
+"a": "Jacques-Louis David",
+"wrong": [
+"Eugène Delacroix",
+"Antoine-Jean Gros",
+"Ingres"
+],
+"note": "Une toile immense, d'environ 10 mètres de large, au Louvre.",
+"id": "maitres-b52a0b02"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "D'où vient l'expression « violon d'Ingres » ?",
+"a": "Le peintre Ingres jouait du violon en amateur",
+"wrong": [
+"Ingres a peint un célèbre violon",
+"Ingres fabriquait des violons",
+"Un violoniste s'appelait Ingres"
+],
+"note": "Elle désigne une passion pratiquée à côté de son métier.",
+"id": "maitres-e1c9661a"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint Les Glaneuses ?",
+"a": "Jean-François Millet",
+"wrong": [
+"Gustave Courbet",
+"Camille Corot",
+"Jules Breton"
+],
+"note": "Trois paysannes ramassent les épis restés après la moisson.",
+"id": "maitres-9924d308"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint Le Déjeuner des canotiers ?",
+"a": "Pierre-Auguste Renoir",
+"wrong": [
+"Claude Monet",
+"Édouard Manet",
+"Gustave Caillebotte"
+],
+"note": "Ses amis posent sur une terrasse au bord de la Seine.",
+"id": "maitres-25e5c580"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Où se trouve La Cène de Léonard de Vinci ?",
+"a": "À Milan, dans le réfectoire d'un couvent",
+"wrong": [
+"Au Louvre",
+"Au Vatican",
+"À Florence, aux Offices"
+],
+"note": "Léonard a testé une technique sur mur sec qui s'est vite abîmée.",
+"id": "maitres-e33bc0c5"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Dans quelle ville le peintre Titien a-t-il fait sa carrière ?",
+"a": "Venise",
+"wrong": [
+"Florence",
+"Rome",
+"Milan"
+],
+"note": "Il est célèbre pour ses couleurs, au point qu'on parle de « blond vénitien ».",
+"id": "maitres-19534954"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre flamand baroque a donné son nom aux formes généreuses (« rubénienne ») ?",
+"a": "Pierre Paul Rubens",
+"wrong": [
+"Antoine van Dyck",
+"Jan van Eyck",
+"Pieter Bruegel"
+],
+"note": "Il dirigeait un grand atelier à Anvers.",
+"id": "maitres-d6d39ad1"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle montagne Cézanne a-t-il peinte des dizaines de fois ?",
+"a": "La montagne Sainte-Victoire",
+"wrong": [
+"Le mont Blanc",
+"Le mont Ventoux",
+"Le Fuji"
+],
+"note": "Elle domine sa région d'Aix-en-Provence.",
+"id": "modernes-a124eb47"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre est célèbre pour ses danseuses de l'Opéra ?",
+"a": "Edgar Degas",
+"wrong": [
+"Henri de Toulouse-Lautrec",
+"Auguste Renoir",
+"Claude Monet"
+],
+"note": "Il a aussi sculpté La Petite Danseuse de quatorze ans.",
+"id": "modernes-26140a68"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre russe est vu comme l'un des pionniers de l'art abstrait ?",
+"a": "Vassily Kandinsky",
+"wrong": [
+"Marc Chagall",
+"Kasimir Malevitch",
+"Ilya Repine"
+],
+"note": "Il comparait les couleurs à des sons de musique.",
+"id": "modernes-aee123ec"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qui a peint le plafond de l'Opéra Garnier, en 1964 ?",
+"a": "Marc Chagall",
+"wrong": [
+"Pablo Picasso",
+"Henri Matisse",
+"Joan Miró"
+],
+"note": "Il rend hommage à de grands compositeurs.",
+"id": "modernes-4b05f40e"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre est connu pour ses portraits aux cous très allongés ?",
+"a": "Amedeo Modigliani",
+"wrong": [
+"Fernand Léger",
+"Henri Rousseau",
+"Paul Klee"
+],
+"note": "Italien installé à Paris, il est mort à 35 ans.",
+"id": "modernes-f0967a41"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel muraliste mexicain était le mari de Frida Kahlo ?",
+"a": "Diego Rivera",
+"wrong": [
+"David Alfaro Siqueiros",
+"José Clemente Orozco",
+"Rufino Tamayo"
+],
+"note": "Il peignait d'immenses fresques sur l'histoire du Mexique.",
+"id": "modernes-e4a4b2f5"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle période de Picasso doit son nom à une couleur, après la mort de son ami Casagemas ?",
+"a": "La période bleue",
+"wrong": [
+"La période rose",
+"La période noire",
+"La période verte"
+],
+"note": "Des pauvres, des mendiants, dans des tons froids. La période rose a suivi.",
+"id": "modernes-4db9cf5a"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Avec qui Picasso a-t-il inventé le cubisme ?",
+"a": "Georges Braque",
+"wrong": [
+"Henri Matisse",
+"Fernand Léger",
+"Juan Gris"
+],
+"note": "Leurs tableaux de 1910-1911 sont parfois difficiles à distinguer.",
+"id": "modernes-a0432ef0"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Art nouveau",
+"def": "Style de la fin du XIXe siècle aux lignes courbes inspirées des plantes, en architecture comme dans les objets.",
+"ex": "Les entrées de métro d'Hector Guimard à Paris.",
+"id": "mouvements-b6f78084"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Baroque",
+"def": "Art du XVIIe siècle qui cherche le mouvement, le contraste et l'émotion.",
+"ex": "Les sculptures du Bernin à Rome.",
+"id": "mouvements-079fad6d"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Romantisme",
+"def": "Mouvement du début du XIXe siècle qui place l'émotion, la nature sauvage et l'individu au centre.",
+"ex": "Le Voyageur contemplant une mer de nuages, de Caspar David Friedrich.",
+"id": "mouvements-4e97d872"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Pointillisme",
+"def": "Peindre par petites touches de couleurs pures que l'œil mélange à distance.",
+"ex": "Un dimanche après-midi à l'île de la Grande Jatte, de Seurat.",
+"id": "mouvements-f729169f"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Futurisme",
+"def": "Mouvement italien de 1909 qui célèbre la vitesse, les machines et la ville moderne.",
+"ex": "Les sculptures en mouvement d'Umberto Boccioni.",
+"id": "mouvements-58d8b154"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Renaissance",
+"def": "Renouveau des arts en Italie aux XVe et XVIe siècles, inspiré de l'Antiquité, avec la perspective et l'étude du corps.",
+"ex": "Léonard de Vinci, Michel-Ange, Raphaël.",
+"id": "mouvements-bf1cc759"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Peinture à l'huile",
+"def": "Pigments mélangés à de l'huile : elle sèche lentement, ce qui permet de fondre les couleurs et de superposer des glacis.",
+"ex": "Les primitifs flamands comme Van Eyck l'ont perfectionnée.",
+"id": "techniques-94a6ea54"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Aquarelle",
+"def": "Peinture à l'eau, transparente, où le blanc du papier sert de lumière.",
+"ex": "Les paysages de William Turner en voyage.",
+"id": "techniques-bf14166d"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Tempera",
+"def": "Pigments liés au jaune d'œuf, très utilisés avant la peinture à l'huile.",
+"ex": "La Naissance de Vénus de Botticelli.",
+"id": "techniques-b6d5d085"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Gravure",
+"def": "Creuser une plaque de bois ou de métal pour imprimer une image en plusieurs exemplaires.",
+"ex": "Les eaux-fortes de Rembrandt.",
+"id": "techniques-b0e862e7"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Collage",
+"def": "Coller sur l'œuvre des papiers, des tissus ou des objets.",
+"ex": "Picasso et Braque y collent du papier journal dès 1912.",
+"id": "techniques-c2afbd3c"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Mosaïque",
+"def": "Image faite de petits morceaux de pierre, de verre ou de céramique.",
+"ex": "Les mosaïques byzantines de Ravenne.",
+"id": "techniques-afefb852"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel photographe de guerre a cofondé l'agence Magnum en 1947, avec Henri Cartier-Bresson ?",
+"a": "Robert Capa",
+"wrong": [
+"Robert Doisneau",
+"Willy Ronis",
+"Sebastião Salgado"
+],
+"note": "Il a photographié le débarquement en Normandie.",
+"id": "formes-4732d0a0"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Qui a conçu la pyramide du Louvre ?",
+"a": "Ieoh Ming Pei",
+"wrong": [
+"Jean Nouvel",
+"Renzo Piano",
+"Frank Gehry"
+],
+"note": "Inaugurée en 1989, elle a d'abord fait scandale.",
+"id": "formes-d194c3c9"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Qui a conçu l'opéra de Sydney ?",
+"a": "Jørn Utzon",
+"wrong": [
+"Frank Lloyd Wright",
+"Oscar Niemeyer",
+"Zaha Hadid"
+],
+"note": "L'architecte danois a quitté le chantier avant la fin, après des disputes.",
+"id": "formes-c795ced5"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quels architectes ont conçu le Centre Pompidou ?",
+"a": "Renzo Piano et Richard Rogers",
+"wrong": [
+"Jean Nouvel et Philippe Starck",
+"Le Corbusier et Pierre Jeanneret",
+"Norman Foster et Frank Gehry"
+],
+"note": "Les tuyaux et escaliers sont dehors : chaque couleur a une fonction (bleu pour l'air, vert pour l'eau).",
+"id": "formes-53453f34"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel architecte a conçu le musée Guggenheim de New York, en spirale ?",
+"a": "Frank Lloyd Wright",
+"wrong": [
+"Frank Gehry",
+"Mies van der Rohe",
+"Louis Kahn"
+],
+"note": "On visite en descendant une longue rampe.",
+"id": "formes-ad67118d"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1793,
+"event": "Le Louvre ouvre comme musée public",
+"note": "Pendant la Révolution, les collections royales deviennent celles de la nation.",
+"id": "dates-518efdc4"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1905,
+"event": "Les « fauves » font scandale au Salon d'automne",
+"note": "Un critique parle de « cage aux fauves » devant les couleurs pures de Matisse et Derain.",
+"id": "dates-0e4d4036"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1989,
+"event": "Inauguration de la pyramide du Louvre",
+"note": "Conçue par Ieoh Ming Pei.",
+"id": "dates-53fe293f"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1959,
+"event": "Ouverture du musée Guggenheim de New York",
+"note": "Frank Lloyd Wright meurt quelques mois avant l'ouverture.",
+"id": "dates-10156217"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1863,
+"event": "Salon des refusés à Paris",
+"note": "Napoléon III permet d'exposer les œuvres refusées par le Salon officiel, dont Le Déjeuner sur l'herbe de Manet.",
+"id": "dates-bb3b882f"
 }
 ]
 }
