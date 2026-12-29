@@ -284,38 +284,40 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Déploiement : run 52516852176 « Publish Lagom » success sur e431e84 (5d, contient tout le reste) ; le log ne lance plus build-knowledge et le module networking déployé pèse 78 ko (200 cartes). Les runs « cancelled » ont été remplacés par le push suivant.
 - Prochaine tâche libre : 6 « Bilan hebdomadaire partageable ».
 
-## 29/12/2026 13:36 → 13:43 — tâche 6 (bilan hebdomadaire partageable)
+## 29/12/2026 13:36 → 13:42 — tâche 6 (bilan hebdomadaire partageable)
 - Fait : `src/weekcard.jsx` (calcul de la semaine, carte canvas 1080×1920, partage Web Share ou téléchargement PNG), branché dans Moi et le dimanche soir sur Maintenant ; `progress()` de `lindex.js` accepte une durée (7 jours pour la carte, 30 par défaut, inchangé ailleurs).
 - Choix : pas d'événement `share` (tout ce qui entre dans `lagom-events` peut partir au niveau « minimum ») ; « jours actifs » à la place d'une série à 0 ; minutes = activités finies (même calcul que « au lieu de scroller » dans Moi).
 - Exécuté : build OK ; `tools/tests/weekcard.py` (nouveau) errors [] ; shell, auto, lindex errors []. Captures regardées : /tmp/shots/weekcard-full.png, weekcard-now-phone, weekcard-moi-ipad.
 - Reste : le moteur pourrait proposer le bilan comme activité ; sur iPhone le partage dépend de Safari (repli téléchargement testé).
 
-## 29/12/2026 13:44 → 13:50 — tâche 7 (points Lagom + cercle d'amis sans serveur)
+## 29/12/2026 13:42 → 13:49 — tâche 7 (points Lagom + cercle d'amis sans serveur)
 - Fait : `src/circle.jsx` (points plafonnés à 60 par jour, lien #ami, cercle et classement, défi partagé avec jauge entamée), branché dans `main.jsx` (lecture du lien), Maintenant (`CircleNow`), Moi (`CircleBox`) et le défi du jour (`ShareChallenge`).
 - Choix : le plafond s'applique au total du jour (pas seulement aux minutes) pour qu'aucun bonus ne récompense l'excès ; pas d'événement de partage ni d'ajout d'ami (aucun nouvel envoi) ; l'ami n'est ajouté qu'après un clic ; la ligue de niveau (7b) reste à faire.
 - Exécuté : build OK ; `tools/tests/circle.py` (nouveau) errors [] ; shell, auto, weekcard, duel, surprise errors []. Captures : circle-moi-phone/ipad, circle-inv-*, circle-now-*, circle-defi-phone.
 - Reste : mettre les points sur la carte du bilan (6) si Tyvan le veut ; le lien ne prouve rien (un ami peut modifier ses points à la main), acceptable entre amis.
 
-## 29/12/2026 13:51 → 13:53 — tâche 7b (ligues prêtes pour le serveur)
+## 29/12/2026 13:49 → 13:52 — tâche 7b (ligues prêtes pour le serveur)
 - Fait : `src/league.js` (logique), `src/league.jsx` (« Ma ligue » dans Moi, sans concurrent), `night/LIGUES-SERVEUR.md` (API, UE, consentement, bien-être).
 - Choix : aucun appel réseau ; les données de test ne vivent que dans `tools/tests/league.mjs` ; la vue avec classement (`LeagueView`) n'apparaît que si `LEAGUE_SERVER` est défini.
 - Exécuté : build OK ; `league.mjs` errors [] ; `league_ui.py` errors [] ; shell errors [].
 - Reste : décision de Tyvan sur l'envoi vers un serveur (voir LIGUES-SERVEUR.md).
 
-## 29/12/2026 13:54 → 13:57 — tâche 8 (premier lancement en 90 secondes)
+## 29/12/2026 13:52 → 13:56 — tâche 8 (premier lancement en 90 secondes)
 - Fait : `src/firstrun.jsx` (nouvel accueil + `ProfileNudge`), ancien `Onboarding` retiré de `shell.jsx` ; `tools/tests/shell.py` suit le nouveau parcours puis règle le profil comme avant pour la suite du test.
 - Choix : les 3 mots par langue sont écrits à la main (salut, merci, s'il te plaît ; « fika » en suédois) pour ne pas charger tout le contenu de la langue ; les questions de savoir viennent des JSON existants (contenu déjà vérifié) ; aucun « do » écrit pour les 3 minutes (pas de nouvel envoi), donc Moi ne les compte pas.
 - Exécuté : build OK ; `firstrun.py` (nouveau) errors [] (2,1 s machine, 9 clics) ; shell, auto errors [].
 - Reste : faire passer les 3 cartes de savoir dans la mémoire du module (aujourd'hui elles ne sont pas enregistrées comme vues).
 
-## 29/12/2026 13:58 → 14:00 — tâche 10 (contenu en JSON neutre)
+## 29/12/2026 13:56 → 13:59 — tâche 10 (contenu en JSON neutre)
 - Fait : `tools/export-native.mjs` + `tools/native-content-README.md` → `native/content/` (37 fichiers, 7,5 Mo, commités).
 - Choix : les JSON déjà en JSON (savoirs, langues, carte des muscles) sont copiés tels quels ; le reste est regroupé par thème avec un en-tête `lagom-content-v1`. Le dossier `native/` n'entre pas dans le build web.
 - Exécuté : export OK ; `native.mjs` (nouveau) errors [] ; build OK ; country.mjs exit 0 ; shell errors [].
 - Reste : relancer l'export quand le contenu change (pas automatique dans la CI).
 
-## 29/12/2026 14:01 → 14:04 — tâche 11 (cas de référence du moteur)
+## 29/12/2026 13:59 → 14:00 — tâche 11 (cas de référence du moteur)
 - Fait : `tools/engine-golden.mjs` → `native/engine-golden.json` (50 cas, 265 ko).
 - Choix : les entrées contiennent le localStorage complet (profil, événements, humeur) pour que le moteur Swift puisse rejouer exactement ; fuseau Europe/Zurich (les heures locales comptent dans le moteur).
 - Exécuté : génération OK ; `--check` 0 différence, exit 0.
 - Reste : régénérer le fichier à chaque changement voulu du moteur (sinon `--check` signale la différence, c'est son rôle).
+
+- Correction (14:01) : les heures des verrous 7, 7b, 8, 10 et 11 (« début HH:MM » dans les messages de commit) étaient estimées et en avance de 1 à 2 minutes ; les plages ci-dessus sont celles des commits (`git log`).

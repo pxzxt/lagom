@@ -10,7 +10,7 @@
 - **Moteur v4 (bandit) :** en simulation, pas de gagnant net entre v2, v3 et v4 (voir `night/MOTEUR-V2-RESULTATS.md`, section 1b3). On garde les trois en essai et la v1 par défaut, ou tu veux réduire le choix dans Moi à « Classique » et un seul moteur qui apprend ?
 
 
-- **Ligues sur serveur ?** (tâche 7b, 29/12 13:53) La logique et l'écran « Ma ligue » sont prêts, sans aucun envoi : l'écran dit « Les ligues ouvrent avec l'app iPhone ». Les brancher demande un serveur qui reçoit un pseudo et des points par semaine, donc un nouvel envoi de données (interdit aujourd'hui par RUN.md). Proposition détaillée dans `night/LIGUES-SERVEUR.md` : tu valides le principe ?
+- **Ligues sur serveur ?** (tâche 7b, 29/12 13:52) La logique et l'écran « Ma ligue » sont prêts, sans aucun envoi : l'écran dit « Les ligues ouvrent avec l'app iPhone ». Les brancher demande un serveur qui reçoit un pseudo et des points par semaine, donc un nouvel envoi de données (interdit aujourd'hui par RUN.md). Proposition détaillée dans `night/LIGUES-SERVEUR.md` : tu valides le principe ?
 
 ## Réponses (29.12, 10:50, Tyvan a dit « continue »)
 - Moteur v2 par défaut : fait (ENGINE_DEFAULT = 'v2' ; les profils qui avaient choisi un moteur gardent leur choix).
