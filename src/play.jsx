@@ -5,14 +5,18 @@ import { useState, useMemo } from 'preact/hooks';
 import { Icon } from './ui.jsx';
 import { track } from './life.js';
 
-const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+// hasard remplaçable : une graine rend une série rejouable à l'identique (duel entre amis, A6)
+let RAND = Math.random;
+const seeded = (a) => () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+function withSeed(seed, fn) { const old = RAND; RAND = seeded(seed); try { return fn(); } finally { RAND = old; } }
+const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(RAND() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const yearTxt = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
 
 function yearOptions(y) {
   const span = Math.abs(y) > 1500 || y < 0 ? 300 : Math.abs(2026 - y) > 300 ? 60 : 15;
   const set = new Set([y]);
   for (let k = 0; set.size < 4 && k < 50; k++) {
-    const d = Math.round((Math.random() * 2 - 1) * span) || span;
+    const d = Math.round((RAND() * 2 - 1) * span) || span;
     const v = Math.round((y + d) / (span > 50 ? 10 : 1)) * (span > 50 ? 10 : 1);
     if (v !== y && v <= 2026) set.add(v);
   }
@@ -58,7 +62,7 @@ const MYTHS = [
   ['Marie-Antoinette a dit : « Qu’ils mangent de la brioche ! »', 'Aucune source ne le prouve : la phrase circulait déjà avant elle.'],
 ];
 const FORMATS = [['hasard', 'Au hasard'], ['classique', 'Classique'], ['vf', 'Vrai ou faux'], ['pm', 'Plus ou moins'], ['qui', 'Qui suis-je ?'], ['chrono', 'Chronologie'], ['serie', 'Série de 10']];
-const rnd = (a) => a[Math.floor(Math.random() * a.length)];
+const rnd = (a) => a[Math.floor(RAND() * a.length)];
 const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const datesOf = (cards) => { const seen = new Set(); return shuffle(cards.filter((c) => c.type === 'date' && typeof c.year === 'number')).filter((c) => (seen.has(c.year) ? false : seen.add(c.year))); };
 // cache le nom (et ses mots longs) dans un indice
@@ -97,6 +101,24 @@ function makeRound(mod, cards, fmt) {
   if (fmt === 'hasard') { for (const f of shuffle(['classique', 'vf', 'pm', 'qui', 'chrono'])) { const r = make[f](); if (r) return r; } return null; }
   return make[fmt]() || classicRound(mod, cards);
 }
+// série de 10 tirée d'une graine, sur tout le module : un ami qui ouvre le lien a les mêmes questions
+export function buildSerie(mod, seed) {
+  return withSeed(seed, () => { const out = []; for (const c of shuffle(mod.cards)) { const q = toQuestion(mod, c); if (q) out.push({ kind: 'choice', fmt: 'serie', ...q }); if (out.length >= 10) break; } return out; });
+}
+export const duelLink = (seed, modId, ok) => `${location.origin}${location.pathname}#duel=${seed >>> 0}-${modId}-${ok}`;
+// lien de duel ouvert au démarrage (main.jsx le range dans sessionStorage)
+export function takeDuel(modId) {
+  try { const d = JSON.parse(sessionStorage.getItem('lagom-duel')); if (d && d.mod === modId) { sessionStorage.removeItem('lagom-duel'); return d; } } catch (e) {}
+  return null;
+}
+export function parseDuel(hash) { const m = /^#duel=(\d{1,10})-([a-z]{2,20})-(\d{1,2})$/.exec(hash || ''); return m ? { seed: +m[1] >>> 0, mod: m[2], score: Math.min(10, +m[3]) } : null; }
+async function shareDuel(mod, seed, ok, setMsg) {
+  const url = duelLink(seed, mod.id, ok), text = `J’ai fait ${ok} sur 10 en ${mod.title} sur Lagom. Les mêmes 10 questions pour toi : à toi de jouer !`;
+  track('duel_share', { mod: mod.id });
+  if (navigator.share) { try { await navigator.share({ title: 'Défi Lagom', text, url }); setMsg({ ok: true, t: 'Défi envoyé.' }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(`${text} ${url}`); setMsg({ ok: true, t: 'Lien copié : colle-le dans un message.', url }); } catch (e) { setMsg({ ok: false, t: 'Copie ce lien et envoie-le :', url }); }
+}
+
 // formats possibles pour ce module (on cache ceux qui n'ont pas de matière)
 function formatsOf(mod) {
   const c = mod.cards, nd = new Set(c.filter((x) => x.type === 'date').map((x) => x.year)).size;
@@ -104,16 +126,21 @@ function formatsOf(mod) {
   return FORMATS.filter(([k]) => ok[k]);
 }
 
-export function Play({ mod, onExit, decks: chosen = [] }) {
+export function Play({ mod, onExit, decks: chosen = [], duel = null }) {
+  const [dl, setDl] = useState(duel);
   const [deck, setDeck] = useState('all');
-  const [fmt, setFmt] = useState('hasard');
+  const [fmt, setFmt] = useState(dl ? 'serie' : 'hasard');
+  const [serie, setSerie] = useState(() => (dl ? { seed: dl.seed, qs: buildSerie(mod, dl.seed), k: 0 } : null));
+  const [msg, setMsg] = useState(null);
+  const newSerie = () => { const seed = (Math.random() * 4294967296) >>> 0; setSerie({ seed, qs: buildSerie(mod, seed), k: 0 }); };
   // « Tout » = les thèmes cochés dans le module (A1), ou tous s'il n'y en a aucun
   const cards = useMemo(() => {
     const make = (ch) => mod.cards.filter((c) => (deck === 'all' ? !ch.length || ch.includes(c.deck) : c.deck === deck));
     const l = make(chosen); return l.some((c) => toQuestion(mod, c)) || !chosen.length ? l : make([]); // thèmes cochés sans question jouable : tout
   }, [mod, deck]);
   const [i, setI] = useState(0);
-  const q = useMemo(() => makeRound(mod, cards, fmt), [cards, fmt, i]);
+  const rq = useMemo(() => (fmt === 'serie' ? null : makeRound(mod, cards, fmt)), [cards, fmt, i]);
+  const q = fmt === 'serie' ? serie?.qs[serie.k] || null : rq;
   const [picked, setPicked] = useState(null);
   const [clue, setClue] = useState(1);
   const [order, setOrder] = useState([]);
@@ -138,20 +165,25 @@ export function Play({ mod, onExit, decks: chosen = [] }) {
     const o = [...order, id]; setOrder(o);
     if (o.length === q.items.length) { const ok = o.join() === q.sorted.join(); setPicked(ok ? 'ok' : 'ko'); finish(ok); }
   };
-  const quit = () => { if (score.n) { track('play_end', { mod: mod.id, n: score.n, ok: score.ok, fmt }); setOver(true); } else onExit(); };
-  const next = () => { reset(); if (fmt === 'serie' && score.n >= 10) { quit(); return; } setI((k) => k + 1); };
-  const chooseFmt = (f) => { setFmt(f); setI((k) => k + 1); reset(); if (f === 'serie') setScore({ n: 0, ok: 0, pts: 0 }); };
+  const quit = () => { if (score.n) { track('play_end', { mod: mod.id, n: score.n, ok: score.ok, fmt }); if (dl && fmt === 'serie' && score.n >= 10) track('duel_end', { mod: mod.id, ok: score.ok, friend: dl.score }); setOver(true); } else onExit(); };
+  const next = () => { reset(); if (fmt === 'serie' && (score.n >= 10 || !serie?.qs[serie.k + 1])) { quit(); return; } if (fmt === 'serie') setSerie((x) => ({ ...x, k: x.k + 1 })); setI((k) => k + 1); };
+  const chooseFmt = (f) => { setDl(null); setFmt(f); setI((k) => k + 1); reset(); if (f === 'serie') { setScore({ n: 0, ok: 0, pts: 0 }); newSerie(); } };
 
   if (over) return (
     <div class="session"><div class="stage know-stage" style="text-align:left">
-      <p class="know-kicker">{fmt === 'serie' ? 'Série de 10' : 'Mode jeu'}</p>
-      <h1 class="know-big">{score.ok} sur {score.n}.</h1>
+      <p class="know-kicker">{dl && fmt === 'serie' ? 'Duel' : fmt === 'serie' ? 'Série de 10' : 'Mode jeu'}</p>
+      {dl && fmt === 'serie' && score.n >= 10 ? <>
+        <h1 class="know-big duel-res">Toi {score.ok}, ton ami {dl.score}.</h1>
+        <p style="margin:10px 0 0;font-size:19px">{score.ok > dl.score ? 'Tu gagnes ce duel. Renvoie-lui la balle !' : score.ok < dl.score ? 'Ton ami gagne celui-ci. La revanche est à un lien d’ici.' : 'Égalité parfaite.'}</p>
+      </> : <h1 class="know-big">{score.ok} sur {score.n}.</h1>}
       {score.pts > 0 && <p class="num" style="margin:8px 0 0;font-size:19px">{score.pts} point{score.pts > 1 ? 's' : ''} en « Qui suis-je ? »</p>}
       <p style="margin:12px 0 0;font-size:19px;color:var(--muted)">Juste pour le plaisir : rien n’est noté, rien ne revient en révision.</p>
       <div style="margin-top:auto;display:flex;gap:12px;flex-wrap:wrap">
         <button class="btn btn-ghost" style="min-width:200px" onClick={onExit}>Retour</button>
-        <button class="btn btn-primary" style="min-width:240px" onClick={() => { setOver(false); setScore({ n: 0, ok: 0, pts: 0 }); reset(); setI((k) => k + 1); }}>Encore {Icon.arrow}</button>
+        {fmt === 'serie' && serie && score.n >= 10 && <button class="btn btn-dark duel-btn" style="min-width:220px" onClick={() => shareDuel(mod, serie.seed, score.ok, setMsg)}>{dl ? 'Renvoyer le défi' : 'Défier un ami'}</button>}
+        <button class="btn btn-primary" style="min-width:240px" onClick={() => { setOver(false); setScore({ n: 0, ok: 0, pts: 0 }); reset(); setMsg(null); setDl(null); if (fmt === 'serie') newSerie(); setI((k) => k + 1); }}>Encore {Icon.arrow}</button>
       </div>
+      {msg && <div class="know-note duel-msg" role="status" style="width:100%;max-width:620px"><strong>{msg.t}</strong>{msg.url && <input class="duel-url" readOnly value={msg.url} onFocus={(e) => e.currentTarget.select()} aria-label="Lien du défi" />}</div>}
     </div></div>
   );
 
@@ -160,20 +192,20 @@ export function Play({ mod, onExit, decks: chosen = [] }) {
     <div class="session">
       <header class="sbar">
         <button class="icon-btn" aria-label="Arrêter le jeu" onClick={quit}>{Icon.close}</button>
-        <span style="font-size:15px;font-weight:600">Mode jeu</span>
+        <span style="font-size:15px;font-weight:600">{dl && fmt === 'serie' ? `Duel · ton ami a fait ${dl.score} sur 10` : 'Mode jeu'}</span>
         <span class="num" style="margin-left:auto;font-size:14px;color:var(--muted)">{fmt === 'serie' ? `${Math.min(score.n + (picked === null ? 1 : 0), 10)} / 10` : score.n ? `${score.ok} / ${score.n}` : 'sans note'}</span>
       </header>
-      <div class="play-fmts" role="group" aria-label="Format" style="display:flex;gap:8px;margin:4px 0 0;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px">
+      {!(dl && fmt === 'serie') && <div class="play-fmts" role="group" aria-label="Format" style="display:flex;gap:8px;margin:4px 0 0;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px">
         {fmts.map(([k, l]) => <button class="chip play-chip play-fmt" aria-pressed={fmt === k} onClick={() => chooseFmt(k)}>{l}</button>)}
-      </div>
-      {decks.length > 1 && (
+      </div>}
+      {decks.length > 1 && fmt !== 'serie' && (
         <div class="sh-chips" role="group" aria-label="Thème" style="margin:4px 0 0;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px">
           <button class="chip play-chip" aria-pressed={deck === 'all'} onClick={() => { setDeck('all'); setI(0); reset(); }}>Tout</button>
           {decks.map((d) => <button class="chip play-chip" aria-pressed={deck === d.id} onClick={() => { setDeck(d.id); setI(0); reset(); }}>{d.title}</button>)}
         </div>
       )}
       {!q ? <div class="stage know-stage"><p>Pas encore de questions pour ce thème.</p></div> : (
-        <div class="stage know-stage" key={`${fmt}-${i}`} data-kind={q.kind} data-fmt={q.fmt || q.kind}>
+        <div class="stage know-stage" key={`${fmt}-${i}`} data-kind={q.kind} data-fmt={q.fmt || q.kind} data-id={q.id}>
           {q.kicker && <p class="know-kicker">{q.kicker}</p>}
           {q.kind === 'who' ? <ol class="play-clues">{q.clues.slice(0, picked !== null ? q.clues.length : clue).map((t) => <li class="rise">{t}</li>)}</ol>
             : <h1 class="know-q" style={q.q.length > 90 ? 'font-size:24px;line-height:1.45' : ''}>{q.q}</h1>}

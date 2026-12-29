@@ -22,6 +22,9 @@ import { buildRound, buildPractice, buildCheck, nextStory, loadContent, content,
 import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
 import { KnowledgeApp } from './knowledge.jsx';
+import { parseDuel } from './play.jsx';
+import KNOW_INDEX from './know-index.json';
+const KNOW_IDS = KNOW_INDEX.map((m) => m.id);
 import { TrainingApp } from './training.jsx';
 import { Shell } from './shell.jsx';
 import { loadProfile } from './life.js';
@@ -125,6 +128,13 @@ async function boot() {
   let code = savedLang();
   if (!code && hasSwedishProgress()) { code = 'sv'; saveLang('sv'); }
   let view = null; try { view = localStorage.getItem('lagom-view'); } catch (e) {}
+  // lien de duel (A6) : #duel=<graine>-<module>-<score>, rien ne passe par un serveur
+  const duel = parseDuel(location.hash);
+  if (duel && KNOW_IDS.includes(duel.mod)) {
+    try { sessionStorage.setItem('lagom-duel', JSON.stringify(duel)); sessionStorage.setItem('lagom-tab', 'learn'); sessionStorage.setItem('lagom-open-know', duel.mod); localStorage.setItem('lagom-view', 'shell'); } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.search);
+    view = 'shell';
+  }
   // older installs opened a subject directly: bring them to the shell, on the right tab
   if (code && (code.startsWith('k:') || code.startsWith('t:'))) {
     try { if (code.startsWith('k:')) { sessionStorage.setItem('lagom-tab', 'learn'); sessionStorage.setItem('lagom-open-know', code.slice(2)); } else sessionStorage.setItem('lagom-tab', 'body'); localStorage.removeItem('lagom-lang'); localStorage.setItem('lagom-view', 'shell'); } catch (e) {}

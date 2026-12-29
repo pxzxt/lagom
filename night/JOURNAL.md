@@ -135,3 +135,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/play.jsx` réécrit autour d'une « manche » par format (classique, vrai ou faux, plus ou moins, qui suis-je ?, chronologie, série de 10, au hasard par défaut) ; styles à la fin de `src/styles.css`. Choix pris seul : « Plus ou moins » ne compare que des dates ; 11 idées reçues (fausses, expliquées) ajoutées au vrai ou faux de Culture et Insolite, dont un chiffre adouci avant publication (foudre sur l'Empire State Building : « une vingtaine de fois par an »).
 - Exécuté : build OK ; `play_formats.py` (nouveau) errors [] ; `play.py` adapté à la chronologie, errors [] ; `shell.py`, `learnq.py` errors []. Captures téléphone de Qui suis-je ?, Chronologie (avant, après) et Vrai ou faux regardées ; indices réalignés à gauche.
 - Reste : A6 « Duel entre amis » est la prochaine tâche libre.
+
+## 29/12/2026 04:34 → 04:41 — tâche A6 (duel entre amis)
+- Verrou à 04:34.
+- Fait : hasard à graine dans `src/play.jsx` (série de 10 reproductible, `buildSerie`, `parseDuel`, `takeDuel`, partage), lecture du lien `#duel=…` dans `src/main.jsx`, ouverture directe du duel dans `src/knowledge.jsx`. Choix pris seul : la série porte sur tout le module (le lien ne contient pas les thèmes cochés, comme demandé par le format du lien). Événements ajoutés : `duel_share` (module) et `duel_end` (module, score, score de l'ami) ; aucune donnée de corps ni d'argent.
+- Exécuté : build OK ; `duel.py` (nouveau) errors [] ; suite complète avant push : shell, auto, know quotidien, learnq, play, play_formats, bedtime, duel errors [] ; country.mjs exit 0. Captures du partage, du duel chez l'ami et du résultat regardées.
+- Reste : A7 « Indice Lagom » est la prochaine tâche libre.

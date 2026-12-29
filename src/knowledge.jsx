@@ -6,7 +6,7 @@ import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fs
 import { Icon } from './ui.jsx';
 import INDEX from './know-index.json';
 import { localizeModule } from './country.js';
-import { Play } from './play.jsx';
+import { Play, takeDuel } from './play.jsx';
 import { trackAnswer, track, onceEvery, knowLevel } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 
@@ -444,7 +444,8 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   const [session, setSession] = useState(null);
   const [end, setEnd] = useState(null);
   const [n, setN] = useState(0);
-  const [playing, setPlaying] = useState(false);
+  const [duel, setDuel] = useState(() => takeDuel(id));
+  const [playing, setPlaying] = useState(() => !!duel);
   const [decks, setDecks0] = useState(() => loadDecks(id));
   const setDecks = (l) => { setDecks0(l); saveDecks(id, l); };
   const ref = useRef(null);
@@ -452,7 +453,7 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
   const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, { ...opts, decks: decks.filter((d) => mod.decks.some((x) => x.id === d)) })); setN((k) => k + 1); };
-  if (playing) return <Play mod={mod} decks={decks} onExit={() => setPlaying(false)} />;
+  if (playing) return <Play mod={mod} decks={decks} duel={duel} onExit={() => { setPlaying(false); setDuel(null); }} />;
   if (end) return <End stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
   if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
   return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} decks={decks} setDecks={setDecks} />;
