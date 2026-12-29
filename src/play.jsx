@@ -32,18 +32,18 @@ function toQuestion(mod, c) {
     const out = []; for (const x of pool) { if (!out.includes(x.name)) out.push(x.name); if (out.length >= 3) break; }
     return out;
   };
-  if (c.type === 'fact' && c.q && c.a && c.wrong?.length) return { id: c.id, kicker: null, q: c.q, right: c.a, options: shuffle([c.a, ...c.wrong.slice(0, 3)]), note: c.note };
+  if (c.type === 'fact' && c.q && c.a && c.wrong?.length) return { id: c.id, kicker: null, q: c.q, right: c.a, options: shuffle([c.a, ...c.wrong.slice(0, 3)]), note: c.note, src: c.src };
   if (c.type === 'date' && typeof c.year === 'number') {
     const opts = yearOptions(c.year);
     return { id: c.id, kicker: 'En quelle année ?', q: c.event, right: yearTxt(c.year), options: opts.map(yearTxt), note: c.note };
   }
   if (c.type === 'concept' && c.name && c.def) {
     const o = others(c.name, c.deck); if (o.length < 2) return null;
-    return { id: c.id, kicker: 'Comment ça s’appelle ?', q: c.def, right: c.name, options: shuffle([c.name, ...o]), note: c.ex ? `Exemple : ${c.ex}` : c.tip || '' };
+    return { id: c.id, kicker: 'Comment ça s’appelle ?', q: c.def, right: c.name, options: shuffle([c.name, ...o]), note: c.ex ? `Exemple : ${c.ex}` : c.tip || '', src: c.src };
   }
   if (c.type === 'case' && c.text && c.answer) {
     const o = others(c.answer, null); if (o.length < 2) return null;
-    return { id: c.id, kicker: 'Qu’est-ce qui se passe ?', q: c.text, right: c.answer, options: shuffle([c.answer, ...o]), note: c.note };
+    return { id: c.id, kicker: 'Qu’est-ce qui se passe ?', q: c.text, right: c.answer, options: shuffle([c.answer, ...o]), note: c.note, src: c.src };
   }
   return null;
 }
@@ -83,7 +83,7 @@ function vfRound(mod, cards) {
   if ((mod.id === 'culture' || mod.id === 'insolite') && Math.random() < 0.2) { const k = Math.floor(Math.random() * MYTHS.length); return { kind: 'choice', fmt: 'vf', id: `myth-${k}`, kicker: 'Vrai ou faux ?', q: MYTHS[k][0], right: 'Faux', options: ['Vrai', 'Faux'], reveal: 'C’est faux, une idée reçue.', note: MYTHS[k][1] }; }
   const facts = cards.filter((c) => c.type === 'fact' && c.q && c.a && c.wrong?.length); if (!facts.length) return null;
   const c = rnd(facts), yes = Math.random() < 0.5, prop = yes ? c.a : rnd(c.wrong);
-  return { kind: 'choice', fmt: 'vf', id: c.id, kicker: 'Vrai ou faux ?', q: c.q, sub: `« ${prop} »`, right: yes ? 'Vrai' : 'Faux', options: ['Vrai', 'Faux'], reveal: yes ? 'C’est vrai.' : `C’est faux : la réponse est ${c.a}.`, note: c.note };
+  return { kind: 'choice', fmt: 'vf', id: c.id, kicker: 'Vrai ou faux ?', q: c.q, sub: `« ${prop} »`, right: yes ? 'Vrai' : 'Faux', options: ['Vrai', 'Faux'], reveal: yes ? 'C’est vrai.' : `C’est faux : la réponse est ${c.a}.`, note: c.note, src: c.src };
 }
 function pmRound(cards) {
   const d = datesOf(cards); if (d.length < 2) return null;
@@ -228,7 +228,7 @@ export function Play({ mod, onExit, decks: chosen = [], duel = null }) {
             </div>
           )}
           {picked !== null && <div class="rise know-note" style={!right ? 'border-color:var(--wrong-soft)' : ''}>
-            <strong>{q.kind === 'chrono' ? (right ? 'Dans l’ordre !' : 'Voilà le bon ordre.') : q.kind === 'who' ? (right ? `Oui ! +${5 - clue} point${5 - clue > 1 ? 's' : ''}.` : `C’était : ${q.right}.`) : q.reveal ? (right ? 'Oui !' : 'Non.') : right ? 'Oui !' : `C’était : ${q.right}.`}</strong> {q.reveal ? `${q.reveal} ` : ''}{q.note}
+            <strong>{q.kind === 'chrono' ? (right ? 'Dans l’ordre !' : 'Voilà le bon ordre.') : q.kind === 'who' ? (right ? `Oui ! +${5 - clue} point${5 - clue > 1 ? 's' : ''}.` : `C’était : ${q.right}.`) : q.reveal ? (right ? 'Oui !' : 'Non.') : right ? 'Oui !' : `C’était : ${q.right}.`}</strong> {q.reveal ? `${q.reveal} ` : ''}{q.note}{q.src && <span class="know-src">Source : {q.src}. Ne remplace pas une formation avec un moniteur.</span>}
           </div>}
           {picked !== null && <button class="btn btn-primary" style="margin-top:auto;width:100%;max-width:540px" onClick={next} autoFocus>{fmt === 'serie' && score.n >= 10 ? 'Voir le résultat' : 'Question suivante'} {Icon.arrow}</button>}
         </div>

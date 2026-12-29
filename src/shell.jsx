@@ -145,7 +145,7 @@ function Card({ a, onDo, onSkip }) {
 }
 
 const LANG_FLAG = { sv: '🇸🇪', ru: '🇷🇺', fr: '🇫🇷', it: '🇮🇹', es: '🇪🇸', zh: '🇨🇳', en: '🇬🇧' };
-const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', culturesport: '🏅', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
+const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', culturesport: '🏅', escalade: '🧗', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
 export const itemIcon = (r) => (r.kind === 'lang' ? LANG_FLAG[r.id] : r.kind === 'know' ? KNOW_ICON[r.id] : '💪') || '✦';
 const DUE = (sub) => { const m = /^(\d+) \S+ à revoir/.exec(sub || ''); return m ? +m[1] : 0; };
 function Recent({ items, onOpen, title = 'Reprendre' }) {
@@ -442,7 +442,7 @@ function Day({ profile, go, startDay }) {
 }
 
 // ---------- Apprendre ----------
-const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', culturesport: '◉', finances: '€', networking: '◎', quotidien: '⌂' };
+const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', culturesport: '◉', escalade: '△', finances: '€', networking: '◎', quotidien: '⌂' };
 // A1 : peu de menus, bien rangés. Apprendre = univers → partie (module, avec ses cartes « Apprendre » et « Jouer »).
 // Un module absent du dépôt n'apparaît pas ; un module nouveau sans univers va dans « Autres ».
 const UNIVERSES = [

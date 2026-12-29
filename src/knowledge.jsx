@@ -137,7 +137,8 @@ function Pic({ c }) {
     </figure>
   );
 }
-const Note = ({ children, ok }) => <div class="rise know-note" style={ok === false ? 'border-color:var(--wrong-soft)' : ''}>{children}</div>;
+// S1 : une carte de sécurité porte sa source officielle (champ src), affichée avec la mention « moniteur ».
+const Note = ({ children, ok, src }) => <div class="rise know-note" style={ok === false ? 'border-color:var(--wrong-soft)' : ''}>{children}{src && <span class="know-src">Source : {src}. Ne remplace pas une formation avec un moniteur.</span>}</div>;
 const yearText = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
 
 function Learn({ c, mod, onNext }) {
@@ -176,7 +177,7 @@ function MC({ c, onAnswer, onNext }) {
       {(c.img || p !== null) && <Pic c={c} />}
       <h1 class="know-q">{c.q}</h1>
       <Choices options={options} right={c.a} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.a ? 'right' : 'wrong', { picked: o }); }} />
-      {p !== null && <Note ok={p === c.a}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
+      {p !== null && <Note ok={p === c.a} src={c.src}><strong>{p === c.a ? 'Exact.' : `C'est : ${c.a}.`}</strong> {c.note}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
   );
@@ -292,7 +293,7 @@ function NameIt({ c, mod, s, onAnswer, onNext }) {
       <h1 class="know-q" style="font-size:24px">{c.def}</h1>
       {c.ex && <p class="know-sub">Exemple : {c.ex}</p>}
       <Choices options={options} right={c.name} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.name ? 'right' : 'wrong', { picked: o }); }} />
-      {p !== null && <Note ok={p === c.name}><strong>{c.name}.</strong> {c.tip && <>{mod.tipLabel || "Pour s'en protéger"} : {c.tip}</>}</Note>}
+      {p !== null && <Note ok={p === c.name} src={c.src}><strong>{c.name}.</strong> {c.tip && <>{mod.tipLabel || "Pour s'en protéger"} : {c.tip}</>}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
   );
@@ -307,7 +308,7 @@ function Case({ c, mod, s, onAnswer, onNext }) {
       <p class="know-kicker">Quel est le piège ?</p>
       <h1 class="know-q" style="font-size:24px;line-height:1.45">{c.text}</h1>
       <Choices options={options} right={c.answer} picked={p} onPick={(o) => { setP(o); onAnswer(o === c.answer ? 'right' : 'wrong', { picked: o }); }} />
-      {p !== null && <Note ok={p === c.answer}><strong>{c.answer}.</strong> {c.note} {concept && <span style="display:block;margin-top:6px;color:var(--muted)">{concept.def}</span>}</Note>}
+      {p !== null && <Note ok={p === c.answer} src={c.src}><strong>{c.answer}.</strong> {c.note} {concept && <span style="display:block;margin-top:6px;color:var(--muted)">{concept.def}</span>}</Note>}
       {p !== null && <Next onNext={onNext} />}
     </div>
   );
