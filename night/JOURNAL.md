@@ -178,3 +178,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-voile.json` (67 cartes : sécurité 16, priorités 11, vent et allures 11, manœuvres 10, vocabulaire 13, courses et histoires 6), index, icône, badge, objectif.
 - Exécuté : build OK ; `voile.py` (nouveau) errors [] (10 cartes sourcées vues sur 20) ; `know.py voile`, `shell.py` errors []. Capture téléphone de l'univers Sports (5 modules) regardée.
 - Reste dans S1 : plongée (sources insuffisantes), parapente, surf.
+
+## 29/12/2026 05:38 → 05:41 — tâche S1 (suite) : parapente
+- Sources : FSVL « Règles d'évitement pour le vol libre » (lue en entier ; règles du droit suisse et européen), FSVL commentaire de la fiche de contrôle de formation (2018, la moitié lue mot à mot, seule cette partie utilisée : contrôle en 5 points, ligne d'interruption, secours), FFVL dépliant « Secours vol libre » (2016, lu en entier), fiche coactivité CNFAS 2025 (finesse, visibilité). Aucun chiffre de vent limite (absent des sources), aucun nom de brevet.
+- Fait : `src/know-parapente.json` (61 cartes : évitement 10, avant de décoller 10, secours 10, aérologie 10, vocabulaire 16, histoires 5), index, icône, badge, objectif.
+- Exécuté : build OK ; `parapente.py` (nouveau) errors [] (9 cartes sourcées vues sur 20) ; `know.py parapente`, `shell.py` errors [].
+- Reste dans S1 : plongée (sources insuffisantes), surf.
