@@ -393,3 +393,11 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Essayé : télécharger une image depuis upload.wikimedia.org → 403 du proxy. Repli prévu par Tyvan appliqué : la page publique `public/confidentialite.html` parle maintenant de Wikimedia (l'écran Confidentialité de l'app et le brouillon de politique le disaient déjà). Ajout aussi de « Ton humeur » dans « Ce qui ne part jamais ».
 - Exécuté : build OK ; page ouverte dans Chrome sans écran (390×844 et 1180×820), textes présents, aucune erreur ; capture téléphone regardée ; shell.py, privacy.py errors [].
 - Reste : copier les images dans `public/art/` depuis une machine qui a accès à Wikimedia (vérifier la licence de chaque image), puis retirer la mention.
+
+## 29/12/2026 17:01 — fin de session de jour (20) : vérification globale
+- `npm ci` (une fois, au démarrage, exit 0) ; `npx vite build` OK.
+- Suite complète lancée une fois en fin de session (16:45 → 17:00) : 53 scripts .py de tools/tests (tous sauf know.py, full.py, frsess.py) errors [] ; know.py quotidien, culture, insolite, networking errors [] ; 14 .mjs errors [] (streak.mjs relancé avec `npx vite-node` : lancé avec `node`, il échoue sur l'import JSON, c'est attendu) ; country.mjs exit 0 ; `engine-golden.mjs --check` 50 cas, 0 différence. Photo de test `/tmp/shots/sky.jpg` générée avant (wonder.py).
+- Déploiement : run GitHub Actions 52554472611 « Publish Lagom » success sur 8806501 (tâche 20) ; le run du verrou (52554144178) « cancelled », remplacé par le push suivant. Site en ligne non ouvert (pas joignable d'ici).
+- Constaté (déjà connu) : connexions refusées par le bac à sable vers eu.i.posthog.com et commons.wikimedia.org pendant les tests ; pas touché à telemetry.js ni account.js.
+- Note : l'horloge de la machine de session avance de façon irrégulière ; les heures ci-dessus sont celles de `date`.
+- Plus aucune tâche `[ ]` dans night/BACKLOG.md.
