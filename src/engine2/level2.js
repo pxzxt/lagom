@@ -12,7 +12,7 @@ const dayKey = (t) => { const d = new Date(t); return d.getFullYear() * 400 + d.
 export function hourModel(events, now = Date.now()) {
   const m = { wk: new Array(24).fill(0), we: new Array(24).fill(0) };
   let last = 0;
-  for (const e of events || []) {
+  for (const e of [...(events || [])].sort((x, y) => (x?.t || 0) - (y?.t || 0))) { // dans l'ordre du temps, même si l'export a été trié autrement
     if (!e?.t || e.t > now || !/^(show|shown|open|start|urge)$/.test(e.type)) continue;
     if (e.t - last < 10 * 6e4) continue; // une ouverture = des événements à moins de 10 min d'écart
     last = e.t;
@@ -44,6 +44,27 @@ export function mrtEffect(rows) { // rows : [{ arm: 'a'|'b', y: 0..1 }]
   return { enough: true, nA: A.n, nB: B.n, diff: d, lo: d - 1.96 * se, hi: d + 1.96 * se };
 }
 
+// expérience en continu (tâche 1b2) : « court ou long ? ». Bras a = activités courtes (≤ 10 min) mises en avant,
+// bras b = activités plus longues (≥ 15 min). Le bras est noté dans l'événement « show » (act.mrt = 'court:a' | 'court:b').
+// Résultat y = l'activité montrée a été commencée dans les 3 heures (1) ou non (0).
+export const MRT_KEY = 'court';
+export function mrtRows(events, key = MRT_KEY) {
+  const starts = []; for (const e of events || []) if (e && e.type === 'start') starts.push(e);
+  const rows = [];
+  for (const e of events || []) {
+    const m = e?.act?.mrt; if (e?.type !== 'show' || typeof m !== 'string' || !m.startsWith(key + ':')) continue;
+    const id = e.act.id ?? e.id; const arm = m.slice(key.length + 1);
+    rows.push({ arm, y: starts.some((s) => (s.act?.id ?? s.id) === id && s.t >= e.t && s.t - e.t < 3 * 3600e3) ? 1 : 0 });
+  }
+  return rows;
+}
+const isShort = (a) => (a.min || 0) <= 10, isLong = (a) => (a.min || 0) >= 15;
+// poids pour cette personne : seulement si l'intervalle à 95 % exclut zéro ; bonus borné (±25 %)
+export function mrtWeight(eff) {
+  if (!eff?.enough || (eff.lo <= 0 && eff.hi >= 0)) return 0;
+  return clamp(eff.diff, -0.25, 0.25);
+}
+
 // 3. règle des 85 % : format plus dur au-dessus de 92 % de réussite sur les 20 derniers, plus facile sous 75 %
 export function difficulty(results) { // results : booléens, du plus ancien au plus récent
   const r = (results || []).slice(-20); if (r.length < 8) return { level: 'normal', rate: null };
@@ -51,10 +72,18 @@ export function difficulty(results) { // results : booléens, du plus ancien au 
   return { level: rate > 0.92 ? 'plus-dur' : rate < 0.75 ? 'plus-facile' : 'normal', rate };
 }
 
+// niveau pour une langue ou un module : réponses de lagom-events-fine dont act.id commence par `prefix`
+// (ex. « lang:sv: », « know:networking: ») ; les reprises après une erreur ne comptent pas
+export function levelFor(fine, prefix) {
+  const r = []; for (const e of fine || []) { const id = e?.act?.id ?? e?.id; if (typeof id === 'string' && id.startsWith(prefix) && typeof e?.out?.ok === 'boolean' && !e.out.retry) r.push(e.out.ok); }
+  return difficulty(r);
+}
+
 // le reste lit les événements normalisés
 export function learn2(events, now = Date.now()) {
   const ev = []; for (const e of events || []) { const n = normalize(e); if (n && n.t <= now) ev.push(n); }
   const L = { chain: {}, chainFrom: {}, sat: { early: { n: 0, s: 0 }, late: { n: 0, s: 0 } }, lt: {}, n: 0 };
+  L.mrt = mrtEffect(mrtRows(events)); L.mrtW = mrtWeight(L.mrt);
   // enchaînements : « fini » puis « commencé » dans les 90 minutes
   let lastDone = null; const perDay = {}; const doneDays = {}; const feelByDay = {};
   for (const e of ev) {
@@ -140,6 +169,10 @@ export function adjust(a, L, ctx, profile) {
   }
   // valeur à long terme : ce qui fait revenir avec plaisir
   const lt = L.lt[a.id]; if (lt && lt.n >= 2) { const p = (lt.s + 1) / (lt.n + 2); add += TUNE2.lt * (p - 0.5); if (p >= 0.75 && lt.n >= 3) why.push('Ça te fait revenir avec plaisir le lendemain'); }
+  // micro-randomisation : la variante tirée pour ce moment, puis le poids appris pour cette personne
+  if (ctx.mrtArm === 'a' && isShort(a)) mul *= 1.3;
+  if (ctx.mrtArm === 'b' && isLong(a)) mul *= 1.3;
+  if (L.mrtW) { if (isShort(a)) mul *= 1 + L.mrtW; else if (isLong(a)) mul *= 1 - L.mrtW; }
   return { mul, add, why: why[0] || null };
 }
 const DOM_AFTER = { corps: 'le sport', langue: 'les langues', savoir: 'le savoir', vie: 'ça', perso: 'ta liste' };

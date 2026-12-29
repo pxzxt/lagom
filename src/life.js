@@ -5,12 +5,24 @@ import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
 import { CHALLENGES, CH_ICON } from './challenges.js';
 import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
-import { learn2, adjust as adjustL2, hourModel, peaks, reminderAt } from './engine2/level2.js';
+import { learn2, adjust as adjustL2, hourModel, peaks, reminderAt, mrtDraw, MRT_KEY, levelFor } from './engine2/level2.js';
 import { rank as rankV2, rng as rngV2, partOf as partOfV2, understood as understoodV2, MOODS } from './engine2/index.js';
 export { MOODS };
 export { TUNE as ENGINE2_TUNE } from './engine2/index.js';
 export { TUNE2 as ENGINE3_TUNE } from './engine2/level2.js';
 // pics d'envie et heure du seul rappel du jour (minutes depuis minuit), appris sur l'appareil
+// le seul rappel du jour (option) : un événement de calendrier quotidien à l'heure du pic, avec l'alarme 10 min avant
+// (exportIcs met toujours l'alarme à -10 min) et la proposition déjà prête dans le titre
+export function peakReminder(profile, at = new Date()) {
+  const { peaks: pk, reminder } = cravingPeaks([0, 6].includes(at.getDay()));
+  if (reminder == null) return null;
+  const h = pk[0].h; const top = suggest({ profile, hour: h, count: 1, avail: 15 })[0];
+  const d = new Date(at); if (d.getHours() * 60 + d.getMinutes() >= reminder) d.setDate(d.getDate() + 1);
+  return { id: 'lagom-peak-' + h, date: ymd(d), time: pad(h) + ':00', dur: 15, repeat: 'daily', remind: fromMin(reminder), title: top ? `Lagom : ${top.title}` : 'Lagom : 10 minutes pour toi' };
+}
+// règle des 85 % pour un module de savoir : 'plus-dur' | 'normal' | 'plus-facile' (night/MOTEUR-V2.md §10.3)
+export const knowLevel = (modId) => levelFor(loadFineEvents(), 'know:' + modId + ':').level;
+export function mrtSummary() { const L = learn2(loadEvents()); return { ...L.mrt, weight: L.mrtW }; }
 export function cravingPeaks(weekend = [0, 6].includes(new Date().getDay())) { const pk = peaks(hourModel(loadEvents()), weekend); return { peaks: pk, reminder: reminderAt(pk) }; }
 
 // ---------- stockage ----------
@@ -371,8 +383,15 @@ function suggestV2({ profile, place, energy, avail, exclude, count, hour, mood }
   const evs = withMood(all.filter((e) => now - e.t < 120 * 864e5));
   // v3 = v2 + niveau supérieur (enchaînements, satiété, valeur à long terme, démarrage à froid) : night/MOTEUR-V2.md §10
   const opts = { count, random: rngV2(seed) };
-  if (engineOf(profile) === 'v3') { const L2 = learn2(evs, now); opts.adjust = (a, c) => adjustL2(a, L2, c, profile); }
-  return rankV2(cands, evs, ctx, opts);
+  let arm = null;
+  if (engineOf(profile) === 'v3') {
+    const L2 = learn2(evs, now);
+    // micro-randomisation : à 10 % des moments de décision, une variante tirée au hasard (night/MOTEUR-V2.md §10.2)
+    arm = mrtDraw(rngV2(seed ^ 0x5bd1e995), Number(read('lagom-mrt-p', 0.1)));
+    opts.adjust = (a, c) => adjustL2(a, L2, { ...c, mrtArm: arm }, profile);
+  }
+  const out = rankV2(cands, evs, ctx, opts);
+  return arm ? out.map((a) => ({ ...a, mrt: MRT_KEY + ':' + arm })) : out;
 }
 export function understood(profile) { return understoodV2(catalog(profile), withMood(loadEvents())); }
 // l'humeur : jamais dans lagom-events (règle de night/MOTEUR-V2.md §9 : elle ne quitte jamais l'appareil).

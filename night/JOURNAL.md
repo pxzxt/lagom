@@ -6,6 +6,14 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Backlog de 14 tâches créé, mode d'emploi `night/RUN.md`, tests copiés dans `tools/tests/`.
 - Sessions de nuit programmées toutes les heures de 00:15 à 06:15 (heure de Paris).
 
+## 29/12/2026 01:12 → 01:26 — tâche 1b2, fin (rappel, micro-randomisation, règle des 85 %)
+- Pris la 1b2 (première `[ ]`, aucun verrou actif) ; verrou poussé à 01:12 (1062e81).
+- Fait : `peakReminder()` et `mrtSummary()` (`src/life.js`), affichés dans Moi → Mon profil → Les propositions ; `mrtRows`, `mrtWeight`, `levelFor` (`src/engine2/level2.js`) ; variante tirée dans `suggestV2` (v3 seulement, 10 %, clé locale `lagom-mrt-p` pour les tests), notée dans `act.mrt` ; `langLevel()` + `reviewType` dans `src/engine.js` ; `wrongCount()` dans `src/knowledge.jsx` ; `hourModel` trie par date (mes données de test étaient dans l'ordre inverse et cassaient les pics : bug de robustesse corrigé).
+- Exécuté : build OK ; `node tools/tests/level2b.mjs` errors [] ; `node tools/tests/lang85.mjs` (nouveau, compile engine.js avec rolldown, vraie série de suédois) errors [] ; `python3 tools/tests/level2b_ui.py` (nouveau) errors [] après correction de deux assertions du test (ordre des données, questions à choix fixes) ; suite complète : shell, auto, know quotidien, learnq, engine2ui, journal, journal_lang, footprint errors [] ; country, engine2, engine3, atlas exit 0.
+- Note données : la variante `court:a|b` est dans `act`, donc envoyée par `telemetry.js` seulement au niveau « Oui, le détail » (le niveau de base ne lit que dom, min, done). Rien de corps ni d'humeur.
+- Reste : ajuster le volume des séances de corps selon l'effort ressenti (pas encore de mesure d'effort ressenti). Prochaine tâche : 1b3.
+- Fusion avec ba7dc04 (mode jeu des savoirs) et 9793b20 (verrou 1b3, autre session) : conflits BACKLOG et import de knowledge.jsx résolus en gardant les deux. Retestés après fusion : shell, know quotidien, level2b_ui, learnq, auto, engine2ui errors [] ; level2b, lang85, engine3, engine2, country exit 0.
+
 ## 29/12/2026 00:17 → 00:40 — tâche 1b (moteur v2)
 - Tâche 1 verrouillée par une autre session (00:10) : pris la 1b.
 - Écrit `src/engine2/index.js` (fonctions pures), branché dans `suggest()` de `src/life.js` derrière `profile.engine = 'v2'` ; v1 inchangée et toujours par défaut (`ENGINE_DEFAULT = 'v1'`).

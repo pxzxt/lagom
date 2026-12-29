@@ -7,7 +7,7 @@ import { Icon } from './ui.jsx';
 import INDEX from './know-index.json';
 import { localizeModule } from './country.js';
 import { Play } from './play.jsx';
-import { trackAnswer, track, onceEvery } from './life.js';
+import { trackAnswer, track, onceEvery, knowLevel } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 
 export const MODULES = INDEX;
@@ -202,7 +202,8 @@ function Recall({ c, onAnswer, onNext }) {
 function Year({ c, mod, onAnswer, onNext }) {
   const options = useMemo(() => {
     const others = [...new Set(mod.cards.filter((x) => x.type === 'date' && x.year !== c.year).map((x) => x.year))].sort((a, b) => Math.abs(a - c.year) - Math.abs(b - c.year)).slice(0, 6);
-    return shuffle([c.year, ...shuffle(others).slice(0, 3)]);
+    const n = wrongCount(mod); // plus dur : les dates les plus proches
+    return shuffle([c.year, ...(n === 4 ? others.slice(0, 4) : shuffle(others).slice(0, n))]);
   }, [c]);
   const [p, setP] = useState(null);
   return (
@@ -261,12 +262,15 @@ function Seq({ c, onAnswer, onNext }) {
   );
 }
 
+// règle des 85 % : 5 choix si tu réussis plus de 92 % des 20 dernières réponses du module, 3 choix sous 75 %, sinon 4
+const wrongCount = (mod) => { const l = knowLevel(mod.id); return l === 'plus-dur' ? 4 : l === 'plus-facile' ? 2 : 3; };
 function conceptOptions(mod, s, right, deckFirst) {
+  const want = wrongCount(mod);
   const all = mod.cards.filter((x) => x.type === 'concept' && x.name !== right.name);
   const intro = new Set(s.introduced);
   const pool = [...shuffle(all.filter((x) => intro.has(x.id) && (!deckFirst || x.deck === right.deck))), ...shuffle(all)];
   const names = [];
-  for (const x of pool) { if (!names.includes(x.name)) names.push(x.name); if (names.length >= 3) break; }
+  for (const x of pool) { if (!names.includes(x.name)) names.push(x.name); if (names.length >= want) break; }
   return shuffle([right.name, ...names]);
 }
 

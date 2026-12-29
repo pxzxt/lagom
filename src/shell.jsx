@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   loadProfile, saveProfile, nextLearnQ, loadTasks, saveTasks, loadPerso, savePerso, loadCheckin, saveCheckin, track, knownName,
   today, addDays, parseDay, ymd, toMin, fromMin, nowMin, longDate, fmtDur, DAYS, MONTHS, tasksOn, freeSlots, currentSlot, exportIcs,
-  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, MOODS, saveMood, currentMood, engineOf, understood, cravingPeaks, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
+  REPEATS, CATS, GOALS, MATERIAL, ZONES, LIKES, PLACES, ENERGY, langStatus, knowStatus, suggest, MOODS, saveMood, currentMood, engineOf, understood, cravingPeaks, peakReminder, mrtSummary, dayStats, streak, loadEvents, DOM_FR, dailyChallenge, challengeDone, recentItems, baseOf, startedToday, dailyDiscovery, reactDiscovery, discoveryReacted, learnt,
 } from './life.js';
 import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
@@ -276,7 +276,7 @@ function Now({ profile, setProfile, go, setTab }) {
   const list = useMemo(() => suggest({ profile, place, energy, avail, exclude: skipped, mood }), [place, energy, avail, mood, skipped.join()]);
   const shown = useRef(new Set());
   const ctx = { place, energy, free_min: avail };
-  const rankOf = (a) => ({ rank: list.findIndex((x) => x.id === a.id) + 1, reason: a.why || null });
+  const rankOf = (a) => ({ rank: list.findIndex((x) => x.id === a.id) + 1, reason: a.why || null, ...(a.mrt ? { act: { mrt: a.mrt } } : {}) });
   useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom, ...ctx, ...rankOf(a) }); } }, [list]);
   const [why, setWhy] = useState(null);
   const [feel, setFeel] = useState(() => feelingDue());
@@ -490,16 +490,21 @@ function EngineBox({ profile, set }) {
   const v2 = engineOf(profile) !== 'v1';
   const u = v2 ? understood(profile) : null;
   const pk = v2 ? cravingPeaks().peaks : [];
+  const mrt = engineOf(profile) === 'v3' ? mrtSummary() : null;
+  const rem = v2 ? peakReminder(profile) : null;
   return (
     <section class="paper sh-box sh-engine"><h2 class="sh-h2">Les propositions</h2>
       <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi (en essai)'], ['v3', 'Qui apprend aussi tes habitudes (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
       <p class="sh-note" style="margin:6px 0 0">{v2 ? 'Lagom apprend ce que tu fais, quand, et ce qui te fait du bien selon ton humeur. Tout reste sur cet appareil.' : 'Les propositions suivent ton profil et ce que tu fais souvent.'}</p>
       {u && <div class="sh-understood"><h3 class="sh-h3">Ce que Lagom a compris de toi</h3>
-        {!u.top.length && !u.parts.length && !u.moods.length && !pk.length && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
+        {!u.top.length && !u.parts.length && !u.moods.length && !pk.length && !rem && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
         {u.top.length > 0 && <p>Ce que tu choisis le plus : {u.top.join(', ')}.</p>}
         {u.parts.length > 0 && <p>Tu es le plus actif {u.parts.join(' et ')}.</p>}
         {pk.length > 0 && <p>Tu ouvres Lagom surtout vers {pk.map((p) => `${p.h} h`).join(' et ')}.</p>}
         {u.moods.map((m) => <p>Quand tu es {m.mood} : {m.title.toLowerCase()} te fait du bien.</p>)}
+        {mrt && <p class="sh-mrt">Ton expérience « court ou long ? » : {!mrt.enough ? `pas encore assez de données (${mrt.nA + mrt.nB} moment${mrt.nA + mrt.nB > 1 ? 's' : ''} mesuré${mrt.nA + mrt.nB > 1 ? 's' : ''}, il en faut au moins 5 de chaque).` : mrt.weight > 0 ? `tu te lances plus souvent quand c’est court (${mrt.nA + mrt.nB} moments mesurés) : Lagom en propose davantage.` : mrt.weight < 0 ? `tu te lances plus souvent quand c’est plus long (${mrt.nA + mrt.nB} moments mesurés) : Lagom en propose davantage.` : `pas de différence nette pour l’instant (${mrt.nA + mrt.nB} moments mesurés).`}</p>}
+        {rem && <div class="sh-peakrem"><p>Un seul rappel par jour, juste avant ton moment d’envie : <strong class="num">{rem.remind}</strong>, avec « {rem.title.replace('Lagom : ', '')} » déjà prêt.</p>
+          <button class="btn btn-ghost btn-small" onClick={() => exportIcs([rem], 'lagom-rappel')}>{IC.cal} Mettre ce rappel dans mon calendrier</button></div>}
       </div>}
     </section>
   );

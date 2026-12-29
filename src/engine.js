@@ -4,6 +4,7 @@ import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fs
 import { hasPicture } from './pictures.js';
 import { wordsOf, strip, noMarks } from './tokens.js';
 import { L } from './lang.js';
+import { levelFor } from './engine2/level2.js';
 
 export { Rating };
 // content of the language being learnt, loaded once at start-up
@@ -200,7 +201,18 @@ export function newToday(state) {
 }
 
 // Which exercise a review gets: alternate between producing the word and recognising its meaning.
-function reviewType(state, id) {
+// règle des 85 % (night/MOTEUR-V2.md §10.3) : au-dessus de 92 % de réussite sur les 20 dernières réponses de cette langue,
+// les révisions de reconnaissance deviennent des rappels écrits ; sous 75 %, les rappels écrits redeviennent des choix multiples
+export function langLevel() {
+  try { return levelFor(JSON.parse(localStorage.getItem('lagom-events-fine') || '[]'), 'lang:' + L.code + ':').level; } catch (e) { return 'normal'; }
+}
+function reviewType(state, id, level = 'normal') {
+  const t = reviewType0(state, id);
+  if (level === 'plus-dur' && (t === 'meaning' || t === 'picture') && !L.noTyping) return 'write';
+  if (level === 'plus-facile' && state.cards[id] && (t === 'write' || t === 'translate' || t === 'ending' || t === 'order')) return 'meaning';
+  return t;
+}
+function reviewType0(state, id) {
   const c = state.cards[id];
   if (!c) return 'write';
   const m = c.reps % 3;
@@ -285,7 +297,8 @@ export function buildRound(state, { extra = 0, voice = false, short = false, bus
   const cap = size.fresh;
   const want = extra || Math.min(cap, newLeftToday(state));
   const fresh = nextNewWords(state, want);
-  const reviews = shuffle(due).map((id) => { const type = reviewType(state, id); return { type, w: id, ex: type === 'translate' ? 0 : type === 'ending' ? endingExample(id) : pickExample(id) }; });
+  const lvl = langLevel();
+  const reviews = shuffle(due).map((id) => { const type = reviewType(state, id, lvl); return { type, w: id, ex: type === 'translate' ? 0 : type === 'ending' ? endingExample(id) : pickExample(id) }; });
   const items = [];
   let r = 0;
   fresh.forEach((id) => {
