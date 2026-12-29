@@ -6,6 +6,7 @@ import { fsrs, generatorParameters, createEmptyCard, Rating, State } from 'ts-fs
 import { Icon } from './ui.jsx';
 import INDEX from './know-index.json';
 import { localizeModule } from './country.js';
+import { Play } from './play.jsx';
 import { trackAnswer, track, onceEvery } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 
@@ -368,7 +369,7 @@ function streak(s) {
   return n;
 }
 
-function Home({ mod, s, start, extra, onSwitch, switchLabel }) {
+function Home({ mod, s, start, extra, play, onSwitch, switchLabel }) {
   const due = dueIds(s).length;
   const left = Math.min(freshLeft(s), mod.cards.length - s.introduced.length);
   const intro = new Set(s.introduced);
@@ -385,6 +386,7 @@ function Home({ mod, s, start, extra, onSwitch, switchLabel }) {
       {due || left ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={start}>Commencer {Icon.arrow}</button>
         : intro.size < mod.cards.length ? <button class="btn btn-primary" style="margin-top:20px;min-width:320px" onClick={extra}>C'est fait pour aujourd'hui · 6 de plus {Icon.arrow}</button>
         : <p style="margin:20px 0 0;font-size:16px">Tout est appris. Les révisions reviendront au bon moment.</p>}
+      <button class="btn btn-ghost know-play" style="margin-top:12px;min-width:320px" onClick={play}>Mode jeu : juste des questions, sans note</button>
       <h2 style="margin:36px 0 0;font-size:20px">Les thèmes</h2>
       <ul class="know-decks">
         {mod.decks.map((dk) => {
@@ -423,12 +425,14 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   const [session, setSession] = useState(null);
   const [end, setEnd] = useState(null);
   const [n, setN] = useState(0);
+  const [playing, setPlaying] = useState(false);
   const ref = useRef(null);
   useEffect(() => { Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); prefetchImages(m); ref.current = st; setRaw(st); }); }, [id]);
   const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
   const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, opts)); setN((k) => k + 1); };
+  if (playing) return <Play mod={mod} onExit={() => setPlaying(false)} />;
   if (end) return <End stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
   if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
-  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} onSwitch={onSwitch} switchLabel={switchLabel} />;
+  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} />;
 }
