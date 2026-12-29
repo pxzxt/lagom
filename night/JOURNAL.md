@@ -278,3 +278,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/wonder.jsx` branché sous le plaisir couplé sur Maintenant. Photo réduite et gardée dans IndexedDB, jamais envoyée ; événement local `wonder` (fini, minutes, photo oui/non).
 - Exécuté : build OK ; `tools/tests/wonder.py` (nouveau, horloge Playwright simulée) errors [] ; shell, auto, rhythm, bundle, transfer, backup errors []. Captures regardées.
 - Reste : galerie « Tes émerveillements » dans Moi (`wonderPhotos()` est prêt) ; ajouter les photos à l'export des progrès (aujourd'hui seulement les clés localStorage) ; laisser le moteur la proposer (activité du catalogue) plutôt qu'une règle de jours fixe.
+
+## 29/12/2026 13:34 — fin de session (correctif CI, 5, 5b, 5c, 5d)
+- Suite complète lancée une fois en fin de session : 52 scripts avec errors [] (tous les .py de tools/tests sauf know.py, lancé à part sur quotidien, culture, insolite et networking, et full.py / frsess.py, obsolètes, voir l'entrée du 29/12 matin), plus atlas, catalog, curiosity, engine2/3/4, labo, lang85, level2b, streak .mjs errors [] et country.mjs exit 0.
+- Déploiement : run 52516852176 « Publish Lagom » success sur e431e84 (5d, contient tout le reste) ; le log ne lance plus build-knowledge et le module networking déployé pèse 78 ko (200 cartes). Les runs « cancelled » ont été remplacés par le push suivant.
+- Prochaine tâche libre : 6 « Bilan hebdomadaire partageable ».
