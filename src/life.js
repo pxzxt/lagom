@@ -500,13 +500,23 @@ export function dayStats(day = today()) {
   const dos = ev.filter((e) => e.type === 'do');
   return { done: dos.length, skipped: ev.filter((e) => e.type === 'skip').length, minutes: dos.reduce((a, e) => a + (e.min || 0), 0), byDom: dos.reduce((m, e) => ({ ...m, [e.dom]: (m[e.dom] || 0) + 1 }), {}) };
 }
-export function streak() {
+// Série bienveillante (tâche 4) : un jour manqué par semaine (lundi → dimanche) est pardonné automatiquement ;
+// la série se met en pause au lieu de tomber à zéro. Aujourd'hui pas encore fait ne casse rien.
+const weekKey = (d) => { const x = new Date(d + 'T12:00:00'); const dow = (x.getDay() + 6) % 7; return addDays(d, -dow); };
+export function streakInfo() {
   const days = new Set(loadEvents().filter((e) => e.type === 'do').map((e) => ymd(new Date(e.t))));
-  let n = 0, d = today();
+  let n = 0, d = today(); const graced = new Set(); let usedThisWeek = false, paused = false;
   if (!days.has(d)) d = addDays(d, -1);
-  while (days.has(d)) { n++; d = addDays(d, -1); }
-  return n;
+  for (let guard = 0; guard < 3660; guard++) {
+    if (days.has(d)) { n++; d = addDays(d, -1); continue; }
+    const wk = weekKey(d);
+    if (!graced.has(wk) && days.has(addDays(d, -1))) { graced.add(wk); if (wk === weekKey(today())) usedThisWeek = true; d = addDays(d, -1); continue; }
+    break;
+  }
+  if (!days.has(today()) && !days.has(addDays(today(), -1)) && n > 0) paused = true;
+  return { n, usedThisWeek, paused };
 }
+export function streak() { return streakInfo().n; }
 export const DOM_FR = { langue: 'Langues', savoir: 'Savoir', corps: 'Corps', vie: 'Quotidien', perso: 'Ma liste' };
 
 // ---------- en cours / récent : ce qu'on a ouvert ces 14 derniers jours ----------

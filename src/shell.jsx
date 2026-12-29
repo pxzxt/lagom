@@ -2,6 +2,7 @@
 import { statsConsent, setStatsConsent } from './telemetry.js';
 import { account, openSignup, signOut, backup, accountReady } from './account.js';
 import { exportFile, parseBackup, restore } from './backup.js';
+import { Rhythm } from './rhythm.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -301,6 +302,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <p class="sh-kicker">{longDate(today())}</p>
       <h1 class="sh-h1">{hello()}{profile.name ? `, ${profile.name}` : ''}.</h1>
       <p class="sh-lead">{slot?.now ? <>Tu es libre jusqu’à <strong class="num">{fromMin(slot.to)}</strong>. Voilà ce qui vaut le coup.</> : slot ? <>Prochain temps libre à <strong class="num">{fromMin(slot.from)}</strong>. Si tu as un moment quand même :</> : 'Ta journée est pleine. Si tu as un moment quand même :'}</p>
+      <Rhythm profile={profile} />
       <FeedEntry profile={profile} />
       {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
       {editCk && <div class="sh-checkin">
@@ -625,6 +627,8 @@ function Me({ profile, setProfile }) {
         </div>
         <span class="sh-label">Pays</span><Chips label="Pays" options={COUNTRIES} value={profile.country} onChange={set('country')} />
         <p class="sh-note" style="margin:6px 0 0">Change seulement les numéros d’urgence, les règles de papiers et la monnaie. Le reste est le même pour tout le monde.</p>
+          <label class="sh-field" style="margin-top:14px"><span>Ton anniversaire (facultatif)</span><input type="date" value={profile.birthday ? `2000-${profile.birthday}` : ''} onInput={(e) => set('birthday')(e.currentTarget.value ? e.currentTarget.value.slice(5) : undefined)} /></label>
+          <p class="sh-note" style="margin:4px 0 0">Seulement le jour et le mois, pour un petit mot ce jour-là. Il reste sur ton appareil.</p>
       </section>
       <AccountBox />
       <BackupBox />
