@@ -367,7 +367,7 @@ function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.ch
 
 // moteur v2 (night/MOTEUR-V2.md) : mêmes filtres durs, puis apprentissage, exploration et explication
 export const engineOf = (profile) => profile.engine || ENGINE_DEFAULT;
-export const ENGINE_DEFAULT = 'v1';
+export const ENGINE_DEFAULT = 'v2';   // décision de Tyvan le 29.12 (simulation : +21 % d'acceptation)
 function suggestV2({ profile, place, energy, avail, exclude, count, hour, mood }) {
   const started = startedToday();
   const all = loadEvents();

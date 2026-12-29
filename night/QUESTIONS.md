@@ -8,3 +8,10 @@
 - **Compte et sauvegarde sur serveur (commit 6ff0896, 29/12 ~00:50, autre session)** : inscription par code et sauvegarde des progrès chez Supabase (Europe), inactive tant que l'envoi d'emails n'est pas branché. Même question que pour les statistiques : c'est contraire à la ligne rouge actuelle de RUN.md ; à confirmer, et à décrire dans la politique de confidentialité si tu le gardes. (Noté par la session de la tâche 1f, qui n'y a pas touché.)
 - **Images de l'Art chargées depuis Wikimedia** (constaté par la session 1b3/A1, 29/12 01:52) : le module Art fait des requêtes vers commons.wikimedia.org pendant les tests. Aucune donnée de l'utilisateur n'est envoyée, mais l'adresse IP de l'appareil est vue par Wikimedia et ces images ne marchent pas hors ligne. Faut-il les copier dans le dépôt (en respectant les licences) ?
 - **Moteur v4 (bandit) :** en simulation, pas de gagnant net entre v2, v3 et v4 (voir `night/MOTEUR-V2-RESULTATS.md`, section 1b3). On garde les trois en essai et la v1 par défaut, ou tu veux réduire le choix dans Moi à « Classique » et un seul moteur qui apprend ?
+
+
+## Réponses (29.12, 10:50, Tyvan a dit « continue »)
+- Moteur v2 par défaut : fait (ENGINE_DEFAULT = 'v2' ; les profils qui avaient choisi un moteur gardent leur choix).
+- Humeur : bloquée dans les statistiques, même au niveau détail (`mood`, `humeur` dans la liste noire de telemetry.js).
+- Statistiques minimum par défaut : laissé tel quel en attendant la décision de Tyvan.
+- Images de l'Art : à mettre dans l'app (public/art/) si une session peut les télécharger ; sinon laisser Wikimedia et le dire dans la page de confidentialité.

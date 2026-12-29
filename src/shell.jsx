@@ -592,7 +592,7 @@ function EngineBox({ profile, set }) {
   const rem = v2 ? peakReminder(profile) : null;
   return (
     <section class="paper sh-box sh-engine"><h2 class="sh-h2">Les propositions</h2>
-      <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi (en essai)'], ['v3', 'Qui apprend aussi tes habitudes (en essai)'], ['v4', 'Qui teste ce qui marche pour toi (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
+      <Chips label="Moteur" options={[['v1', 'Classique'], ['v2', 'Qui apprend de toi'], ['v3', 'Qui apprend aussi tes habitudes (en essai)'], ['v4', 'Qui teste ce qui marche pour toi (en essai)']]} value={engineOf(profile)} onChange={set('engine')} />
       <p class="sh-note" style="margin:6px 0 0">{v2 ? 'Lagom apprend ce que tu fais, quand, et ce qui te fait du bien selon ton humeur. Tout reste sur cet appareil.' : 'Les propositions suivent ton profil et ce que tu fais souvent.'}</p>
       {u && <div class="sh-understood"><h3 class="sh-h3">Ce que Lagom a compris de toi</h3>
         {!u.top.length && !u.parts.length && !u.moods.length && !pk.length && !rem && <p class="sh-note">Pas encore assez de données : fais quelques activités et il apprendra.</p>}
