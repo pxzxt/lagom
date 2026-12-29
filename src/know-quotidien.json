@@ -1213,6 +1213,619 @@
 "answer": "Loi de Parkinson",
 "note": "Se fixer un délai court et précis évite que le travail s'étire.",
 "id": "orga-4061dcf4"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Revue hebdomadaire",
+"def": "Un moment fixe chaque semaine pour vider ses notes, revoir ses listes et choisir les priorités de la semaine suivante.",
+"ex": "Le vendredi à 16 h, 20 minutes avec son agenda et sa liste.",
+"tip": "Idée popularisée par David Allen dans « S'organiser pour réussir » (Getting Things Done, 2001).",
+"id": "orga-a52bad06"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Prochaine action",
+"def": "La toute première chose concrète et visible à faire pour avancer un projet.",
+"ex": "Pas « organiser les vacances », mais « envoyer un message à Lou pour fixer les dates ».",
+"tip": "Une tâche floue se repousse ; une action précise se fait.",
+"id": "orga-aea180bd"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Manger la grenouille",
+"def": "Faire en premier, le matin, la tâche la plus pénible de la journée.",
+"ex": "Appeler l'assurance à 8 h 30, avant d'ouvrir ses mails.",
+"tip": "Le reste de la journée paraît plus léger une fois la grenouille avalée. Image reprise par Brian Tracy dans un livre de 2001.",
+"id": "orga-ef54ced6"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Erreur de planification",
+"def": "La tendance à sous-estimer le temps qu'une tâche va prendre, même quand on a déjà vécu des retards.",
+"ex": "On prévoit deux heures pour un dossier qui en prend cinq, comme la dernière fois.",
+"tip": "Décrite par Daniel Kahneman et Amos Tversky en 1979. Regarde combien de temps ça a vraiment pris les fois précédentes.",
+"id": "orga-6777c8f6"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Loi de Hofstadter",
+"def": "« Il faut toujours plus de temps que prévu, même en tenant compte de la loi de Hofstadter. »",
+"ex": "Un déménagement prévu sur une journée qui en prend deux, malgré la marge.",
+"tip": "Formulée en 1979 par Douglas Hofstadter, avec humour. Ajoute une vraie marge à tes plannings.",
+"id": "orga-0639ade6"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Principe de Pareto",
+"def": "Souvent, une petite partie des causes produit la plus grande partie des effets (on dit « 80/20 »).",
+"ex": "Quelques tâches apportent l'essentiel du résultat d'une journée.",
+"tip": "Le nom vient de l'économiste Vilfredo Pareto. Le « 80/20 » est une image, pas une loi exacte.",
+"id": "orga-ddb59e05"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Communication non violente",
+"def": "Exprimer un désaccord en quatre temps : ce que j'observe, ce que je ressens, ce dont j'ai besoin, ce que je demande.",
+"ex": "« Quand la vaisselle reste dans l'évier, je suis agacé, j'ai besoin d'une cuisine rangée : tu pourrais la faire ce soir ? »",
+"tip": "Méthode de Marshall Rosenberg. Décrire un fait plutôt que juger la personne change tout.",
+"id": "parole-b5b804d0"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Excuses complètes",
+"def": "Reconnaître ce qu'on a fait, en assumer la responsabilité, et proposer de réparer, sans « mais ».",
+"ex": "« J'ai oublié ton anniversaire, c'est ma faute. Je t'invite samedi pour me rattraper. »",
+"tip": "« Désolé si tu as été blessé » n'est pas une excuse : ça renvoie le problème à l'autre.",
+"id": "parole-88969d72"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Laisser retomber la colère",
+"def": "Face à quelqu'un d'énervé, le laisser finir, reconnaître son émotion, puis seulement chercher une solution.",
+"ex": "« Je comprends que ce soit énervant d'attendre depuis une heure. Voyons ce que je peux faire. »",
+"tip": "Une personne en colère n'entend pas les arguments tant qu'elle ne se sent pas entendue.",
+"id": "parole-e3eee459"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Hameçonnage",
+"def": "Un faux message (mail, SMS, appel) qui imite une banque, la poste ou un service pour voler des codes ou de l'argent.",
+"ex": "Un SMS « Votre colis est bloqué, payez 2 francs de frais » avec un lien.",
+"tip": "Le signe le plus fréquent : l'urgence. Ne clique pas, va toi-même sur le site officiel.",
+"id": "admin-1514743e"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Sauvegarde 3-2-1",
+"def": "Garder 3 copies de ses fichiers importants, sur 2 supports différents, dont 1 hors de chez soi.",
+"ex": "Les photos sur l'ordinateur, sur un disque externe, et dans un stockage en ligne.",
+"tip": "Une seule copie, c'est zéro copie le jour où l'ordinateur tombe.",
+"id": "admin-cf4c1bae"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Phrase de passe",
+"def": "Un mot de passe fait de plusieurs mots au hasard : long, donc solide, et facile à retenir.",
+"ex": "« girafe-tram-violon-soupe »",
+"tip": "La longueur compte plus que les symboles compliqués. Un mot de passe différent par site reste indispensable.",
+"id": "admin-c2ea1ea5"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Méthode KonMari",
+"def": "Ranger par catégorie (vêtements, livres, papiers…) et ne garder que ce qui sert ou fait vraiment plaisir.",
+"ex": "Mettre tous ses vêtements en tas sur le lit, puis les reprendre un par un.",
+"tip": "Méthode de Marie Kondo. Ranger par catégorie plutôt que pièce par pièce montre d'un coup tout ce qu'on possède.",
+"id": "maison-bf11c014"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Purger un radiateur",
+"def": "Faire sortir l'air coincé dans un radiateur à eau, avec une petite clé, pour qu'il chauffe partout.",
+"ex": "Un radiateur froid en haut et chaud en bas a souvent de l'air dedans.",
+"tip": "Fais-le chauffage coupé et radiateur froid, avec un chiffon sous la vis.",
+"id": "maison-7475a481"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la « revue hebdomadaire » de la méthode Getting Things Done ?",
+"a": "Un moment fixe pour revoir ses listes et choisir ses priorités",
+"wrong": [
+"Un bilan de santé chaque semaine",
+"Une réunion d'équipe obligatoire",
+"Le tri de ses photos du week-end"
+],
+"note": "David Allen en fait la pièce qui tient tout le système : sans elle, les listes vieillissent et on ne leur fait plus confiance.",
+"id": "orga-05d1034c"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'appelle-t-on la « prochaine action » d'un projet ?",
+"a": "La première chose concrète et visible à faire",
+"wrong": [
+"La dernière étape du projet",
+"La tâche la plus importante",
+"Ce qu'un collègue doit faire"
+],
+"note": "« Réserver le restaurant » se repousse moins que « organiser l'anniversaire ».",
+"id": "orga-49ec1be9"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que veut dire « manger la grenouille » ?",
+"a": "Faire en premier la tâche la plus pénible",
+"wrong": [
+"Commencer par les tâches faciles",
+"Déléguer ce qu'on n'aime pas",
+"Faire une pause gourmande"
+],
+"note": "Une fois la tâche redoutée faite, elle ne pèse plus sur le reste de la journée.",
+"id": "orga-ef28b51c"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que l'« erreur de planification » ?",
+"a": "Sous-estimer le temps qu'une tâche va prendre",
+"wrong": [
+"Oublier un rendez-vous",
+"Planifier trop de pauses",
+"Se tromper de jour dans son agenda"
+],
+"note": "Même les experts la font. Le meilleur correctif : regarder combien de temps ça a vraiment pris la dernière fois.",
+"id": "orga-284a161e"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit, avec humour, la loi de Hofstadter ?",
+"a": "Ça prend toujours plus de temps que prévu, même en en tenant compte",
+"wrong": [
+"Le travail remplit le temps disponible",
+"Ce qui peut mal tourner tournera mal",
+"Il faut 21 jours pour prendre une habitude"
+],
+"note": "La loi de Parkinson, elle, dit que le travail s'étale pour remplir le temps disponible.",
+"id": "orga-6a15dc10"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit le principe de Pareto, appelé aussi « 80/20 » ?",
+"a": "Une petite partie des causes produit souvent la plus grande partie des effets",
+"wrong": [
+"Il faut travailler 80 % du temps et se reposer 20 %",
+"80 % des projets échouent",
+"Il faut finir 80 % d'une tâche avant de la montrer"
+],
+"note": "Repère les quelques tâches qui comptent le plus et fais-les d'abord. Le « 80/20 » est une image, pas un chiffre exact.",
+"id": "orga-361672bb"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi noter une tâche dès qu'elle te vient en tête ?",
+"a": "Pour libérer ton esprit : il n'a plus à s'en souvenir",
+"wrong": [
+"Pour la faire plus vite",
+"Pour la montrer à ton chef",
+"Parce qu'on oublie tout en cinq minutes"
+],
+"note": "Une liste fiable évite de ruminer ce qu'il ne faut pas oublier.",
+"id": "orga-185cd2c8"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que faire quand ta liste de tâches devient trop longue pour la journée ?",
+"a": "Choisir trois priorités et reporter le reste sans culpabiliser",
+"wrong": [
+"Tout faire plus vite",
+"Dormir moins",
+"Tout recommencer sur une nouvelle liste"
+],
+"note": "Une journée réussie, c'est l'essentiel fait, pas une liste vide.",
+"id": "orga-585b2d58"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi couper les notifications pendant une tâche qui demande de la concentration ?",
+"a": "Chaque interruption oblige à se reconcentrer",
+"wrong": [
+"Pour économiser la batterie",
+"Parce que c'est obligatoire au travail",
+"Pour que les messages arrivent plus tard plus vite"
+],
+"note": "Regarde tes messages à des moments choisis plutôt qu'au fil de l'eau.",
+"id": "orga-d479e503"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelles sont les quatre étapes de la communication non violente ?",
+"a": "Observation, sentiment, besoin, demande",
+"wrong": [
+"Reproche, preuve, menace, sanction",
+"Écoute, silence, oubli, pardon",
+"Question, réponse, débat, vote"
+],
+"note": "Marshall Rosenberg proposait de décrire les faits sans les juger, puis de dire ce qu'on ressent et ce qu'on demande.",
+"id": "parole-52a62c13"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelle formule gâche des excuses ?",
+"a": "« Désolé si tu l'as mal pris »",
+"wrong": [
+"« C'est ma faute »",
+"« Comment je peux réparer ? »",
+"« Je n'aurais pas dû dire ça »"
+],
+"note": "Elle rejette le problème sur l'autre. De vraies excuses parlent de ce qu'on a fait, pas de la réaction de l'autre.",
+"id": "parole-fb91cb9a"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelqu'un est très en colère contre toi. Que faire en premier ?",
+"a": "Le laisser finir et reconnaître son émotion",
+"wrong": [
+"Lui expliquer tout de suite qu'il a tort",
+"Lui demander de se calmer",
+"Hausser le ton pour couvrir sa voix"
+],
+"note": "« Je vois que ça t'énerve vraiment » ouvre la discussion ; « calme-toi » la ferme presque toujours.",
+"id": "parole-1851cb23"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment refuser un démarchage téléphonique sans y passer dix minutes ?",
+"a": "« Non merci, ça ne m'intéresse pas. Au revoir. » puis raccrocher",
+"wrong": [
+"Écouter jusqu'au bout par politesse",
+"Donner une excuse détaillée",
+"Dire « rappelez plus tard »"
+],
+"note": "Tu n'as pas à te justifier. « Rappelez plus tard » garantit… qu'ils rappellent.",
+"id": "parole-d372aace"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Pourquoi commencer un reproche par un fait plutôt que par « tu es » ?",
+"a": "Un fait se discute, un jugement fait se défendre",
+"wrong": [
+"Parce que c'est plus court",
+"Pour avoir l'air plus sévère",
+"Pour éviter d'en parler vraiment"
+],
+"note": "« Tu es arrivé à 21 h » se discute ; « tu es toujours en retard » déclenche une dispute.",
+"id": "parole-b9da40e5"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Un SMS dit que ton colis est bloqué et demande de payer de petits frais via un lien. Que faire ?",
+"a": "Ne pas cliquer, et vérifier sur le site officiel du transporteur",
+"wrong": [
+"Payer, c'est une petite somme",
+"Répondre pour demander des détails",
+"Transférer le SMS à tes amis pour les prévenir"
+],
+"note": "C'est une forme d'hameçonnage très répandue. Le montant est petit pour que tu n'hésites pas : le but est de voler ta carte.",
+"id": "admin-df4b3984"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Ta banque peut-elle te demander ton mot de passe ou ton code par email ou SMS ?",
+"a": "Non : un tel message est une arnaque",
+"wrong": [
+"Oui, pour une vérification de routine",
+"Oui, si le message porte son logo",
+"Oui, en cas de mise à jour"
+],
+"note": "Les banques le répètent : elles ne demandent jamais tes codes. En cas de doute, appelle-la au numéro de ta carte.",
+"id": "admin-3f288711"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Que veut dire la règle de sauvegarde « 3-2-1 » ?",
+"a": "3 copies, sur 2 supports différents, dont 1 hors de chez soi",
+"wrong": [
+"3 mots de passe, 2 comptes, 1 téléphone",
+"Sauvegarder 3 fois par jour, 2 jours sur 1",
+"3 fichiers, 2 dossiers, 1 ordinateur"
+],
+"note": "Ainsi, un vol, un incendie ou une panne ne fait pas tout disparaître.",
+"id": "admin-9fda7d32"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi installer les mises à jour de son téléphone et de son ordinateur ?",
+"a": "Elles corrigent souvent des failles de sécurité",
+"wrong": [
+"Elles ralentissent l'appareil volontairement",
+"Elles servent surtout à changer les couleurs",
+"Elles sont obligatoires par la loi"
+],
+"note": "Les pirates exploitent surtout les failles déjà connues sur les appareils pas à jour.",
+"id": "admin-311459b7"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce qui rend un mot de passe le plus solide ?",
+"a": "Sa longueur, par exemple plusieurs mots au hasard",
+"wrong": [
+"Un seul mot avec un chiffre à la fin",
+"Ta date de naissance à l'envers",
+"Le même partout, mais compliqué"
+],
+"note": "Une phrase de passe longue est à la fois solide et facile à retenir. Et un mot de passe différent par site.",
+"id": "admin-99951874"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Un proche t'écrit depuis un nouveau numéro : il a perdu son téléphone et doit payer d'urgence. Que faire ?",
+"a": "L'appeler sur son ancien numéro ou passer par quelqu'un qui le connaît",
+"wrong": [
+"Payer vite, c'est urgent",
+"Lui demander son code postal pour vérifier",
+"Répondre avec tes coordonnées bancaires"
+],
+"note": "L'urgence et le nouveau numéro sont les deux signes classiques de cette arnaque.",
+"id": "admin-d6ca0c06"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Quelqu'un t'appelle de la part d'une grande marque d'informatique : ton ordinateur serait infecté. Que faire ?",
+"a": "Raccrocher : c'est une arnaque au faux support",
+"wrong": [
+"Le laisser prendre la main sur l'ordinateur",
+"Lui donner ton mot de passe",
+"Payer l'abonnement de protection proposé"
+],
+"note": "Ces entreprises n'appellent pas les gens d'elles-mêmes pour un virus. Le but est d'accéder à ton ordinateur ou à ton argent.",
+"id": "admin-afd3b60f"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "En Suisse, que signifie l'astérisque (*) à côté d'un nom dans l'annuaire ?",
+"a": "La personne ne veut pas recevoir de publicité ni de démarchage",
+"wrong": [
+"La personne est sur liste rouge",
+"Le numéro est professionnel",
+"Le numéro a changé récemment"
+],
+"note": "Appeler quand même pour vendre quelque chose est interdit par la loi sur la concurrence déloyale. Tu peux demander à ton opérateur d'ajouter l'astérisque.",
+"id": "admin-49d399fd"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Depuis quand la nouvelle loi suisse sur la protection des données (nLPD) est-elle en vigueur ?",
+"a": "Depuis le 1er septembre 2023",
+"wrong": [
+"Depuis le 1er janvier 2000",
+"Depuis le 25 mai 2018",
+"Depuis le 1er janvier 2026"
+],
+"note": "Le 25 mai 2018, c'est l'entrée en application du RGPD dans l'Union européenne. Les deux textes donnent le droit de savoir quelles données une entreprise garde sur toi.",
+"id": "admin-ac2235b0"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment déboucher un évier sans produit chimique ?",
+"a": "Avec une ventouse, ou en démontant et nettoyant le siphon",
+"wrong": [
+"En versant de l'huile",
+"En ajoutant de l'eau froide",
+"En attendant quelques jours"
+],
+"note": "Pose une bassine sous le siphon avant de le dévisser : il est plein d'eau.",
+"id": "maison-7a707d87"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Que faire avant de percer un mur ?",
+"a": "Vérifier qu'aucun câble ou tuyau ne passe à cet endroit",
+"wrong": [
+"Mouiller le mur",
+"Percer d'abord avec une petite mèche au hasard",
+"Rien, les murs sont vides"
+],
+"note": "Un détecteur de matériaux permet de le vérifier. En cas de doute, demande au propriétaire ou à un professionnel.",
+"id": "maison-a0184145"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment décoller proprement une étiquette autocollante ?",
+"a": "La chauffer au sèche-cheveux, puis frotter les restes avec un peu d'huile",
+"wrong": [
+"La gratter au couteau",
+"La mouiller à l'eau froide",
+"La recouvrir de scotch"
+],
+"note": "La chaleur ramollit la colle ; l'huile dissout ce qui reste. Un peu de savon enlève l'huile ensuite.",
+"id": "maison-2f02e52e"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment enlever de la cire de bougie tombée sur un tissu ?",
+"a": "Laisser durcir, gratter, puis repasser à fer tiède entre deux papiers absorbants",
+"wrong": [
+"Frotter tout de suite quand elle est chaude",
+"Mettre directement en machine à 90 °C",
+"La couvrir de sel"
+],
+"note": "Le papier absorbe la cire qui fond. Change de papier jusqu'à ce qu'il ne se tache plus.",
+"id": "maison-dc857f77"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Ton radiateur est froid en haut et chaud en bas. Pourquoi ?",
+"a": "De l'air est coincé dedans : il faut le purger",
+"wrong": [
+"Il est trop neuf",
+"La chaudière est trop puissante",
+"C'est normal pour tous les radiateurs"
+],
+"note": "Ouvre la vis de purge avec une petite clé, chauffage coupé, jusqu'à ce que l'eau sorte.",
+"id": "maison-07fad781"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Ta machine à laver sent mauvais. Que faire ?",
+"a": "Lancer un cycle chaud à vide et laisser le hublot ouvert entre les lavages",
+"wrong": [
+"Mettre plus de parfum",
+"Laver seulement à froid",
+"Fermer le hublot pour garder l'odeur dedans"
+],
+"note": "L'humidité enfermée fait se développer les odeurs. Nettoie aussi le joint et le bac à lessive.",
+"id": "maison-1fae5cec"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Selon la méthode de Marie Kondo, comment ranger ?",
+"a": "Par catégorie, en ne gardant que ce qui sert ou fait plaisir",
+"wrong": [
+"Pièce par pièce, un peu chaque jour",
+"En achetant d'abord des boîtes",
+"En jetant tout ce qui a plus d'un an"
+],
+"note": "Mettre tous les objets d'une catégorie au même endroit montre d'un coup ce qu'on possède en double.",
+"id": "maison-6994a97e"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Pour « préparer le déménagement », Inès ne sait pas par où commencer. Elle écrit à la place : « Appeler deux entreprises pour un devis ».",
+"answer": "Prochaine action",
+"note": "Une tâche floue paralyse ; une action précise et visible se fait tout de suite.",
+"id": "orga-ee2bd6ca"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Chaque vendredi à 16 h, Marc prend 20 minutes pour vider ses notes, regarder son agenda et choisir ses trois priorités de la semaine suivante.",
+"answer": "Revue hebdomadaire",
+"note": "Ce moment fixe garde ses listes à jour, et il commence le lundi sans se demander quoi faire.",
+"id": "orga-28905c29"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Léo redoute d'appeler son assurance. Il le fait à 8 h 30, avant d'ouvrir ses mails, et sa journée lui paraît bien plus légère.",
+"answer": "Manger la grenouille",
+"note": "La tâche pénible faite en premier ne pèse plus sur tout le reste.",
+"id": "orga-fbde7990"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Comme chaque fois, Nina prévoit une soirée pour sa déclaration d'impôts. Comme chaque fois, il lui en faut trois.",
+"answer": "Erreur de planification",
+"note": "On sous-estime le temps nécessaire, même en ayant vécu les mêmes retards. Regarder le temps réel des fois précédentes aide.",
+"id": "orga-4e2b148b"
+},
+{
+"type": "case",
+"deck": "parole",
+"text": "Plutôt que « Tu ne fais jamais rien », Karim dit : « Quand la vaisselle reste jusqu'au soir, je suis agacé. J'ai besoin d'une cuisine rangée : tu pourrais t'en occuper après le dîner ? »",
+"answer": "Communication non violente",
+"note": "Un fait, un ressenti, un besoin et une demande claire : l'autre peut répondre sans se défendre.",
+"id": "parole-64fafa9f"
+},
+{
+"type": "case",
+"deck": "parole",
+"text": "Lise a oublié le rendez-vous de son ami. Elle lui dit : « J'ai oublié, c'est ma faute. Je t'invite au restaurant vendredi pour me rattraper. »",
+"answer": "Excuses complètes",
+"note": "Elle reconnaît, assume et répare, sans « mais » ni excuse qui renverrait la faute ailleurs.",
+"id": "parole-27ba27c9"
+},
+{
+"type": "case",
+"deck": "admin",
+"text": "Paul reçoit un SMS : « Votre colis est en attente, réglez 1,99 de frais ici ». Il ne clique pas et vérifie son suivi sur le site du transporteur : aucun colis.",
+"answer": "Hameçonnage",
+"note": "Urgence, petit montant, lien inconnu : les signes classiques d'une arnaque pour voler une carte bancaire.",
+"id": "admin-106bb49b"
+},
+{
+"type": "case",
+"deck": "admin",
+"text": "Le disque de l'ordinateur de Mia lâche. Elle ne perd rien : ses photos étaient aussi sur un disque externe et dans un stockage en ligne.",
+"answer": "Sauvegarde 3-2-1",
+"note": "Trois copies sur deux supports, dont une ailleurs : une panne ne suffit plus à tout effacer.",
+"id": "admin-860e02ad"
+},
+{
+"type": "case",
+"deck": "maison",
+"text": "Pour ranger, Sophie met tous ses vêtements en tas sur son lit. Elle découvre qu'elle a sept pulls gris et n'en garde que trois.",
+"answer": "Méthode KonMari",
+"note": "Ranger par catégorie montre d'un coup tout ce qu'on possède, et les doublons sautent aux yeux.",
+"id": "maison-fe792342"
+},
+{
+"type": "steps",
+"deck": "admin",
+"name": "Vérifier un message qui te demande de payer ou de cliquer",
+"steps": [
+"Ne pas cliquer sur le lien",
+"Regarder l'adresse ou le numéro de l'expéditeur",
+"Te demander : y a-t-il une urgence inhabituelle ?",
+"Aller toi-même sur le site officiel, ou appeler le numéro que tu connais",
+"Supprimer le message s'il est faux"
+],
+"id": "admin-85ef6bd0"
+},
+{
+"type": "steps",
+"deck": "orga",
+"name": "Faire ta revue de la semaine en 20 minutes",
+"steps": [
+"Vider tes notes et ta boîte de réception dans ta liste",
+"Regarder l'agenda de la semaine passée et de la suivante",
+"Barrer ce qui est fait, supprimer ce qui ne compte plus",
+"Choisir trois priorités pour la semaine qui vient"
+],
+"id": "orga-7d595c3a"
 }
 ],
 "tipLabel": "À retenir"
