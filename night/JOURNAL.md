@@ -301,3 +301,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : aucun appel réseau ; les données de test ne vivent que dans `tools/tests/league.mjs` ; la vue avec classement (`LeagueView`) n'apparaît que si `LEAGUE_SERVER` est défini.
 - Exécuté : build OK ; `league.mjs` errors [] ; `league_ui.py` errors [] ; shell errors [].
 - Reste : décision de Tyvan sur l'envoi vers un serveur (voir LIGUES-SERVEUR.md).
+
+## 29/12/2026 13:54 → 13:57 — tâche 8 (premier lancement en 90 secondes)
+- Fait : `src/firstrun.jsx` (nouvel accueil + `ProfileNudge`), ancien `Onboarding` retiré de `shell.jsx` ; `tools/tests/shell.py` suit le nouveau parcours puis règle le profil comme avant pour la suite du test.
+- Choix : les 3 mots par langue sont écrits à la main (salut, merci, s'il te plaît ; « fika » en suédois) pour ne pas charger tout le contenu de la langue ; les questions de savoir viennent des JSON existants (contenu déjà vérifié) ; aucun « do » écrit pour les 3 minutes (pas de nouvel envoi), donc Moi ne les compte pas.
+- Exécuté : build OK ; `firstrun.py` (nouveau) errors [] (2,1 s machine, 9 clics) ; shell, auto errors [].
+- Reste : faire passer les 3 cartes de savoir dans la mémoire du module (aujourd'hui elles ne sont pas enregistrées comme vues).

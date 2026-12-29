@@ -13,11 +13,14 @@ with sync_playwright() as p:
         pg.evaluate("""() => { localStorage.setItem('lagom-lang','t:muscu'); localStorage.setItem('lagom-progress-en-mirror', JSON.stringify({settings:{name:'Tyvan'}, introduced:['w1','w2'], cards:{w1:{due:0},w2:{due:9e15}}})); }""")
         pg.reload(); pg.wait_for_timeout(900); S(pg,f'{tag}-onb1')
         assert pg.locator('input').first.input_value()=='Tyvan', 'name prefilled'
+        # premier lancement en 90 s (tâche 8) : prénom, un choix, mini-série de 3, puis « Tu viens de reprendre 3 minutes »
         pg.get_by_role('button', name='Continuer').click(); pg.wait_for_timeout(200)
-        for t in ['Plus cultivé','En forme','Les langues','Être dehors']: pg.get_by_role('button', name=t, exact=True).click()
-        S(pg,f'{tag}-onb2'); pg.get_by_role('button', name='Continuer').click(); pg.wait_for_timeout(200)
-        for t in ['Élastiques','Haltères','Salle de sport','Épaule','Nuque']: pg.get_by_role('button', name=t, exact=True).click()
-        S(pg,f'{tag}-onb3'); pg.get_by_role('button', name='Commencer').click(); pg.wait_for_timeout(600); print(tag,'landed', pg.locator('h1').first.inner_text()); pg.get_by_role('button', name='Maintenant', exact=True).click(); pg.wait_for_timeout(300)
+        S(pg,f'{tag}-onb2'); pg.get_by_role('button', name='Bouger un peu', exact=True).click(); pg.wait_for_timeout(200)
+        for k in range(3): pg.get_by_role('button', name='C’est fait').click(); pg.wait_for_timeout(150)
+        S(pg,f'{tag}-onb3'); pg.get_by_role('button', name='Commencer').click(); pg.wait_for_timeout(600); print(tag,'landed', pg.locator('h1').first.inner_text())
+        # le reste du profil arrive au fil des jours : on le règle ici comme avant pour la suite du test
+        pg.evaluate("""() => { const p = JSON.parse(localStorage.getItem('lagom-profile')); Object.assign(p, { goals: ['culture','forme','langues'], likes: ['dehors'], material: ['elastiques','halteres','salle'], zones: ['epaule','nuque'], pending: [] }); localStorage.setItem('lagom-profile', JSON.stringify(p)); }""")
+        pg.reload(); pg.wait_for_timeout(900); pg.get_by_role('button', name='Maintenant', exact=True).click(); pg.wait_for_timeout(300)
         S(pg,f'{tag}-now')
         n=pg.locator('.sh-card').count(); titles=[pg.locator('.sh-card-title').nth(i).inner_text() for i in range(n)]
         print(tag,'cards',n,titles)

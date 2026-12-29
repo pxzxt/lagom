@@ -8,6 +8,7 @@ import { WonderNow } from './wonder.jsx';
 import { WeekCardBox, WeekCardNow } from './weekcard.jsx';
 import { CircleBox, CircleNow, ShareChallenge } from './circle.jsx';
 import { LeagueBox } from './league.jsx';
+import { Onboarding, ProfileNudge } from './firstrun.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -68,51 +69,7 @@ export function openLanguage(code, start) {
   location.reload();
 }
 
-// ---------- premier lancement ----------
-function Onboarding({ onDone }) {
-  const [p, setP] = useState(() => { const x = loadProfile(); const started = langStatus().filter((l) => l.known).map((l) => l.code); return { ...x, name: x.name || knownName(), langs: x.langs.length ? x.langs : started }; });
-  const [step, setStep] = useState(0);
-  const set = (k) => (v) => setP((x) => ({ ...x, [k]: v }));
-  const steps = [
-    <>
-      <h1 class="sh-h1">Bienvenue dans Lagom.</h1>
-      <p class="sh-lead">Au lieu de scroller, Lagom te propose à chaque moment libre quelque chose qui vaut le coup. Deux minutes pour la régler.</p>
-      <label class="sh-field"><span>Ton prénom</span><input value={p.name} onInput={(e) => set('name')(e.currentTarget.value)} autocomplete="given-name" /></label>
-      <div class="sh-row2">
-        <label class="sh-field"><span>Tu te lèves vers</span><input type="time" value={p.wake} onInput={(e) => set('wake')(e.currentTarget.value)} /></label>
-        <label class="sh-field"><span>Tu te couches vers</span><input type="time" value={p.sleep} onInput={(e) => set('sleep')(e.currentTarget.value)} /></label>
-      </div>
-    </>,
-    <>
-      <h1 class="sh-h1">Qu’est-ce que tu veux devenir ?</h1>
-      <p class="sh-lead">Coche tout ce qui compte. Les propositions suivront.</p>
-      <Chips label="Objectifs" multi options={GOALS} value={p.goals} onChange={set('goals')} />
-      <h2 class="sh-h2" style="margin-top:28px">Ce que tu aimes</h2>
-      <Chips label="Goûts" multi options={LIKES} value={p.likes} onChange={set('likes')} />
-    </>,
-    <>
-      <h1 class="sh-h1">Ton terrain de jeu.</h1>
-      <h2 class="sh-h2">Ton matériel de sport</h2>
-      <Chips label="Matériel" multi options={MATERIAL} value={p.material} onChange={set('material')} />
-      <h2 class="sh-h2" style="margin-top:24px">Les langues qui t’intéressent</h2>
-      <Chips label="Langues" multi options={langStatus().map((l) => [l.code, l.name[0].toUpperCase() + l.name.slice(1)])} value={p.langs} onChange={set('langs')} />
-      <h2 class="sh-h2" style="margin-top:24px">Des zones à ménager ?</h2>
-      <p class="sh-note">Ça reste sur cet appareil et sert seulement à choisir les bons exercices.</p>
-      <Chips label="Zones sensibles" multi options={ZONES} value={p.zones} onChange={set('zones')} />
-    </>,
-  ];
-  const ok = step > 0 || p.name.trim();
-  return (
-    <main class="sh-onb rise" key={step}>
-      <div class="sh-dots" aria-label={`Étape ${step + 1} sur 3`}>{[0, 1, 2].map((i) => <span class={i <= step ? 'on' : ''} />)}</div>
-      {steps[step]}
-      <div class="sh-onb-foot">
-        {step > 0 && <button class="btn btn-ghost" onClick={() => setStep(step - 1)}>Retour</button>}
-        <button class="btn btn-primary" disabled={!ok} onClick={() => { if (step < 2) setStep(step + 1); else { const np = { ...p, name: p.name.trim(), done: true }; saveProfile(np); track('onboarded'); onDone(np); } }}>{step < 2 ? 'Continuer' : 'Commencer'}</button>
-      </div>
-    </main>
-  );
-}
+// ---------- premier lancement : src/firstrun.jsx (tâche 8) ----------
 
 // ---------- Maintenant ----------
 const AVAIL = [[5, '5 min'], [15, '15 min'], [30, '30 min'], [60, '1 h'], [120, '2 h']];
@@ -332,6 +289,7 @@ function Now({ profile, setProfile, go, setTab }) {
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       <WeekGoal profile={profile} />
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
+      <ProfileNudge profile={profile} setProfile={setProfile} />
       <LearnQ profile={profile} setProfile={setProfile} />
       <ForYou profile={profile} setProfile={setProfile} setTab={setTab} />
       <Recent items={recentItems(6)} onOpen={openRecent(go)} title="Reprendre" />
