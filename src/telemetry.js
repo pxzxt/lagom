@@ -36,7 +36,7 @@ function device() {
 }
 
 // mots et clés qui ne partent jamais
-const BLOCK = /zone|corps|body|douleur|pain|bless|epaule|épaule|nuque|\bdos\b|trap[eè]z|omoplate|money|argent|salaire|revenu|budget|dette|euro|€|chf|\$|name|\bnom\b|pr[eé]nom|email|mail|phone|t[eé]l[eé]phone|text|note|perso/i;
+const BLOCK = /zone|corps|body|douleur|pain|bless|epaule|épaule|nuque|\bdos\b|trap[eè]z|omoplate|money|argent|salaire|revenu|budget|dette|euro|€|chf|\$|name|\bnom\b|pr[eé]nom|email|mail|phone|t[eé]l[eé]phone|text|note|perso|mood|humeur/i;
 const okKey = (k) => !BLOCK.test(k);
 const okVal = (v) => typeof v !== 'string' || (v.length <= 60 && !BLOCK.test(v));
 
