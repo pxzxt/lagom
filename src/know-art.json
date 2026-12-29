@@ -2259,6 +2259,840 @@
 "event": "Salon des refusés à Paris",
 "note": "Napoléon III permet d'exposer les œuvres refusées par le Salon officiel, dont Le Déjeuner sur l'herbe de Manet.",
 "id": "dates-bb3b882f"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre a peint « Le Printemps » (la Primavera), conservé aux Offices de Florence ?",
+"a": "Sandro Botticelli",
+"wrong": [
+"Fra Angelico",
+"Raphaël",
+"Giotto"
+],
+"note": "Peint vers 1480 pour les Médicis, il montre Vénus dans un jardin d'orangers, entourée des Grâces et de Flore.",
+"id": "maitres-12c729ca"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre a couvert de fresques la chapelle des Scrovegni, à Padoue ?",
+"a": "Giotto",
+"wrong": [
+"Masaccio",
+"Cimabue",
+"Piero della Francesca"
+],
+"note": "Vers 1305, Giotto donne aux personnages du poids et des émotions : on y voit souvent le début de la peinture moderne en Occident.",
+"id": "maitres-6aed0962"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Dans quel musée se trouve « La Naissance de Vénus » de Botticelli ?",
+"a": "Les Offices, à Florence",
+"wrong": [
+"Le Louvre, à Paris",
+"Le Prado, à Madrid",
+"Les musées du Vatican"
+],
+"note": "Les Offices étaient à l'origine des bureaux (« uffici ») construits pour les Médicis.",
+"id": "maitres-a256b6b5"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Dans quel musée de Madrid se trouvent « Les Ménines » de Vélasquez ?",
+"a": "Le Prado",
+"wrong": [
+"Le musée Reina Sofía",
+"Le musée Thyssen-Bornemisza",
+"Le palais royal"
+],
+"note": "Le Prado garde la grande collection des rois d'Espagne : Vélasquez, Goya, Titien, Bosch.",
+"id": "maitres-6a73f5bd"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Où est exposé « Guernica » de Picasso aujourd'hui ?",
+"a": "Au musée Reina Sofía, à Madrid",
+"wrong": [
+"Au MoMA, à New York",
+"Au musée Picasso, à Paris",
+"Au Prado, à Madrid"
+],
+"note": "Le tableau est resté au MoMA jusqu'en 1981 : Picasso voulait qu'il n'aille en Espagne qu'une fois la démocratie revenue.",
+"id": "maitres-7a077f72"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a sculpté le « David » en marbre de Florence, haut de plus de 5 mètres ?",
+"a": "Michel-Ange",
+"wrong": [
+"Donatello",
+"Le Bernin",
+"Benvenuto Cellini"
+],
+"note": "Michel-Ange l'a taillé de 1501 à 1504 dans un bloc de marbre abandonné. Donatello avait fait avant lui un David, en bronze.",
+"id": "maitres-97d0b684"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel sculpteur baroque a réalisé « L'Extase de sainte Thérèse », à Rome ?",
+"a": "Le Bernin",
+"wrong": [
+"Michel-Ange",
+"Antonio Canova",
+"Francesco Borromini"
+],
+"note": "Le Bernin met en scène la sculpture comme au théâtre : lumière cachée, rayons dorés, spectateurs sculptés dans des loges.",
+"id": "maitres-103648c2"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint « Les Ambassadeurs », avec un crâne déformé au premier plan ?",
+"a": "Hans Holbein le Jeune",
+"wrong": [
+"Albrecht Dürer",
+"Jan van Eyck",
+"Pieter Bruegel l'Ancien"
+],
+"note": "Peint en 1533, il est à la National Gallery de Londres. Le crâne n'apparaît bien qu'en regardant le tableau de biais.",
+"id": "maitres-07dd3c4d"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint « La Leçon d'anatomie du docteur Tulp » ?",
+"a": "Rembrandt",
+"wrong": [
+"Frans Hals",
+"Johannes Vermeer",
+"Pierre Paul Rubens"
+],
+"note": "Rembrandt avait 26 ans, en 1632. Le tableau est au Mauritshuis de La Haye, comme la Jeune Fille à la perle.",
+"id": "maitres-1c469584"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint « Le Serment des Horaces », en 1784 ?",
+"a": "Jacques-Louis David",
+"wrong": [
+"Jean-Auguste-Dominique Ingres",
+"Eugène Delacroix",
+"Nicolas Poussin"
+],
+"note": "Trois frères jurent de se battre pour Rome : lignes nettes, vertu, sujet antique. C'est le manifeste du néoclassicisme.",
+"id": "maitres-20c6a6e9"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre a peint « La Grande Odalisque », au dos jugé trop long ?",
+"a": "Jean-Auguste-Dominique Ingres",
+"wrong": [
+"Eugène Delacroix",
+"Jacques-Louis David",
+"Gustave Courbet"
+],
+"note": "Les critiques de 1819 ont dit qu'elle avait des vertèbres en trop. Ingres allongeait les corps pour la beauté de la ligne.",
+"id": "maitres-5a462375"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre réaliste a peint « Un enterrement à Ornans » ?",
+"a": "Gustave Courbet",
+"wrong": [
+"Jean-François Millet",
+"Édouard Manet",
+"Honoré Daumier"
+],
+"note": "Un enterrement de village, à la taille d'un tableau d'histoire : le choc vient de là. Ornans était sa ville natale.",
+"id": "maitres-82b4e9da"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre vénitien est célèbre pour ses vues très précises de Venise ?",
+"a": "Canaletto",
+"wrong": [
+"Titien",
+"Le Tintoret",
+"Véronèse"
+],
+"note": "Ses « vedute » étaient les cartes postales des riches Anglais qui faisaient le « Grand Tour » au XVIIIe siècle.",
+"id": "maitres-0bc23629"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Qui a peint « La Charrette de foin » (The Hay Wain), en 1821 ?",
+"a": "John Constable",
+"wrong": [
+"William Turner",
+"Thomas Gainsborough",
+"William Hogarth"
+],
+"note": "Constable peignait la campagne du Suffolk en études à l'huile faites dehors, bien avant les impressionnistes.",
+"id": "maitres-fa94c5fe"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel est le plus grand tableau du Louvre, face à la Joconde dans la même salle ?",
+"a": "« Les Noces de Cana », de Véronèse",
+"wrong": [
+"« Le Sacre de Napoléon », de David",
+"« Le Radeau de la Méduse », de Géricault",
+"« La Liberté guidant le peuple », de Delacroix"
+],
+"note": "Il mesure presque 7 mètres sur 10. Napoléon l'avait fait rapporter de Venise en 1797.",
+"id": "maitres-901dc391"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Combien de tableaux de Vermeer connaît-on aujourd'hui, environ ?",
+"a": "Environ 35",
+"wrong": [
+"Environ 120",
+"Environ 350",
+"Environ 800"
+],
+"note": "Vermeer peignait lentement et peu : souvent des intérieurs calmes, éclairés par une fenêtre à gauche.",
+"id": "maitres-e3051077"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre suisse a peint « Le Bûcheron » et de grands paysages de lacs et de montagnes ?",
+"a": "Ferdinand Hodler",
+"wrong": [
+"Albert Anker",
+"Giovanni Segantini",
+"Félix Vallotton"
+],
+"note": "Hodler (1853-1918) répétait des formes semblables, en symétrie : il appelait cela le « parallélisme ».",
+"id": "modernes-e04cf83f"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre suisse, né à Anet (Ins), a peint avec tendresse les enfants et la vie des villages ?",
+"a": "Albert Anker",
+"wrong": [
+"Ferdinand Hodler",
+"Cuno Amiet",
+"Paul Klee"
+],
+"note": "Ses scènes d'école et de grands-parents sont parmi les images les plus aimées en Suisse.",
+"id": "modernes-87276610"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre né à Lausanne a fait partie des Nabis et a renouvelé la gravure sur bois ?",
+"a": "Félix Vallotton",
+"wrong": [
+"Pierre Bonnard",
+"Édouard Vuillard",
+"Ferdinand Hodler"
+],
+"note": "Ses gravures en grands aplats noirs et blancs, publiées dans les journaux parisiens des années 1890, ont fait sa réputation.",
+"id": "modernes-e155c071"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a peint « Les Joueurs de cartes » en plusieurs versions ?",
+"a": "Paul Cézanne",
+"wrong": [
+"Edgar Degas",
+"Gustave Courbet",
+"Vincent van Gogh"
+],
+"note": "Il en a peint cinq versions au début des années 1890, avec des paysans de son domaine près d'Aix-en-Provence.",
+"id": "modernes-c477fc99"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qui a peint « Un bar aux Folies-Bergère », avec une serveuse devant un miroir ?",
+"a": "Édouard Manet",
+"wrong": [
+"Edgar Degas",
+"Pierre-Auguste Renoir",
+"Henri de Toulouse-Lautrec"
+],
+"note": "C'est son dernier grand tableau, en 1882. Le reflet dans le miroir ne correspond pas tout à fait à la scène : c'est voulu.",
+"id": "modernes-1251c2fa"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre impressionniste a peint « Rue de Paris, temps de pluie », en 1877 ?",
+"a": "Gustave Caillebotte",
+"wrong": [
+"Camille Pissarro",
+"Alfred Sisley",
+"Claude Monet"
+],
+"note": "Riche, Caillebotte achetait aussi les toiles de ses amis impressionnistes ; il les a léguées à l'État.",
+"id": "modernes-584e2060"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a peint « La Danse », une ronde de cinq corps rouges sur fond bleu et vert ?",
+"a": "Henri Matisse",
+"wrong": [
+"André Derain",
+"Pablo Picasso",
+"Paul Gauguin"
+],
+"note": "Commandé en 1909 par un collectionneur russe, le tableau est aujourd'hui au musée de l'Ermitage, à Saint-Pétersbourg.",
+"id": "modernes-7f512b7d"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qui a peint « Le Fils de l'homme », un homme au chapeau melon avec une pomme devant le visage ?",
+"a": "René Magritte",
+"wrong": [
+"Salvador Dalí",
+"Giorgio de Chirico",
+"Paul Delvaux"
+],
+"note": "Magritte disait que tout ce qu'on voit cache autre chose, et qu'on a toujours envie de voir ce qui est caché.",
+"id": "modernes-6111cade"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre italien a peint des places vides et inquiétantes, la « peinture métaphysique » ?",
+"a": "Giorgio de Chirico",
+"wrong": [
+"Giorgio Morandi",
+"Amedeo Modigliani",
+"Umberto Boccioni"
+],
+"note": "Arcades, ombres longues, statues : les surréalistes l'ont vu comme leur précurseur.",
+"id": "modernes-fa6a2549"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre italien a peint presque toute sa vie les mêmes bouteilles et les mêmes bols ?",
+"a": "Giorgio Morandi",
+"wrong": [
+"Giorgio de Chirico",
+"Amedeo Modigliani",
+"Carlo Carrà"
+],
+"note": "Il laissait la poussière se déposer sur ses objets pour que la lumière y soit plus douce.",
+"id": "modernes-f8892fc6"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Qui a peint « American Gothic », un fermier à la fourche devant sa maison ?",
+"a": "Grant Wood",
+"wrong": [
+"Edward Hopper",
+"Norman Rockwell",
+"Andrew Wyeth"
+],
+"note": "Peint en 1930, il est à l'Art Institute de Chicago. Les modèles étaient la sœur et le dentiste du peintre.",
+"id": "modernes-8cd8e0d5"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre fauve a peint la Tamise et les ponts de Londres en couleurs vives, en 1906 ?",
+"a": "André Derain",
+"wrong": [
+"Maurice de Vlaminck",
+"Henri Matisse",
+"Raoul Dufy"
+],
+"note": "Son marchand l'avait envoyé à Londres pour répondre aux vues de la Tamise peintes par Monet.",
+"id": "modernes-f6c17c97"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre allemand peignait des chevaux bleus et a fondé le Cavalier bleu avec Kandinsky ?",
+"a": "Franz Marc",
+"wrong": [
+"Ernst Ludwig Kirchner",
+"Otto Dix",
+"Max Beckmann"
+],
+"note": "Pour lui, le bleu était la couleur du spirituel. Il est mort à Verdun en 1916.",
+"id": "modernes-142844b2"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste a créé « The Dinner Party », une table triangulaire dressée pour 39 femmes de l'histoire ?",
+"a": "Judy Chicago",
+"wrong": [
+"Cindy Sherman",
+"Barbara Kruger",
+"Louise Bourgeois"
+],
+"note": "Chaque couvert rend hommage à une femme, de déesses antiques à Virginia Woolf. L'œuvre est au Brooklyn Museum.",
+"id": "contemporain-88550887"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle photographe se met en scène en héroïnes de films imaginaires, dans les « Untitled Film Stills » ?",
+"a": "Cindy Sherman",
+"wrong": [
+"Nan Goldin",
+"Diane Arbus",
+"Annie Leibovitz"
+],
+"note": "De 1977 à 1980, elle a fait 70 photos où elle est à la fois modèle, costumière et photographe.",
+"id": "contemporain-8d3ec99a"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste colle des slogans en lettres blanches sur bandeau rouge, comme « I shop therefore I am » ?",
+"a": "Barbara Kruger",
+"wrong": [
+"Jenny Holzer",
+"Cindy Sherman",
+"Sophie Calle"
+],
+"note": "Elle avait travaillé comme graphiste dans des magazines : elle détourne le langage de la publicité.",
+"id": "contemporain-5bfca13d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel peintre allemand peint ses personnages la tête en bas ?",
+"a": "Georg Baselitz",
+"wrong": [
+"Gerhard Richter",
+"Anselm Kiefer",
+"Sigmar Polke"
+],
+"note": "Depuis 1969, il retourne ses motifs pour qu'on regarde la peinture elle-même, et pas seulement ce qu'elle représente.",
+"id": "contemporain-e827919b"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel sculpteur a créé « L'Ange du Nord », grande figure d'acier près de Gateshead, en Angleterre ?",
+"a": "Antony Gormley",
+"wrong": [
+"Anish Kapoor",
+"Henry Moore",
+"Damien Hirst"
+],
+"note": "Installé en 1998, il a des ailes de 54 mètres d'envergure. Gormley part souvent du moulage de son propre corps.",
+"id": "contemporain-37442d19"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste britannique a exposé son propre lit défait, « My Bed », en 1999 ?",
+"a": "Tracey Emin",
+"wrong": [
+"Sarah Lucas",
+"Rachel Whiteread",
+"Bridget Riley"
+],
+"note": "Draps froissés, bouteilles, mouchoirs : elle montrait une période de crise de sa vie. L'œuvre a été sélectionnée pour le prix Turner.",
+"id": "contemporain-65655a25"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste a créé la sculpture « LOVE », aux lettres rouges empilées avec un O penché ?",
+"a": "Robert Indiana",
+"wrong": [
+"Keith Haring",
+"Roy Lichtenstein",
+"Claes Oldenburg"
+],
+"note": "L'image a d'abord servi de carte de vœux pour le MoMA, en 1965. Il ne l'avait pas protégée par un droit d'auteur : elle a été copiée partout.",
+"id": "contemporain-0734d766"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel duo d'artistes zurichois a filmé « Der Lauf der Dinge », une réaction en chaîne d'objets du quotidien ?",
+"a": "Peter Fischli et David Weiss",
+"wrong": [
+"Gilbert et George",
+"Christo et Jeanne-Claude",
+"Jean Tinguely et Niki de Saint Phalle"
+],
+"note": "Le film de 1987 dure une demi-heure : pneus, bouteilles et flammes se déclenchent les uns les autres, sans trucage visible.",
+"id": "contemporain-6221193e"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste suisse fait de grandes installations en carton, papier d'aluminium et ruban adhésif ?",
+"a": "Thomas Hirschhorn",
+"wrong": [
+"Ugo Rondinone",
+"Urs Fischer",
+"Pipilotti Rist"
+],
+"note": "Il construit souvent avec les habitants, comme son « Gramsci Monument » dans le Bronx, à New York, en 2013.",
+"id": "contemporain-97a6566d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle vidéaste suisse projette des images colorées et rêveuses sur des murs entiers, comme au MoMA en 2008 ?",
+"a": "Pipilotti Rist",
+"wrong": [
+"Sophie Calle",
+"Shirin Neshat",
+"Bill Viola"
+],
+"note": "Née dans la vallée du Rhin saint-galloise, elle invite souvent à regarder ses vidéos couché sur des coussins.",
+"id": "contemporain-98209b56"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel photographe américain a photographié les parcs nationaux en noir et blanc, comme Yosemite ?",
+"a": "Ansel Adams",
+"wrong": [
+"Walker Evans",
+"Edward Weston",
+"Robert Frank"
+],
+"note": "Il a mis au point avec un ami le « zone system », une méthode pour régler l'exposition du blanc pur au noir profond.",
+"id": "formes-3cf3f246"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quelle photographe a fait « Migrant Mother », pendant la Grande Dépression ?",
+"a": "Dorothea Lange",
+"wrong": [
+"Margaret Bourke-White",
+"Diane Arbus",
+"Berenice Abbott"
+],
+"note": "Prise en 1936 en Californie pour une agence publique, la photo est devenue le visage de la crise des années 1930.",
+"id": "formes-ecf44242"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Qui a pris la photo des soldats qui plantent le drapeau américain à Iwo Jima, en 1945 ?",
+"a": "Joe Rosenthal",
+"wrong": [
+"Robert Capa",
+"Alfred Eisenstaedt",
+"Eddie Adams"
+],
+"note": "La photo a reçu le prix Pulitzer la même année et a servi de modèle à un grand mémorial près de Washington.",
+"id": "formes-6673cf08"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel architecte allemand a rendu célèbre la formule « Less is more » ?",
+"a": "Ludwig Mies van der Rohe",
+"wrong": [
+"Walter Gropius",
+"Le Corbusier",
+"Adolf Loos"
+],
+"note": "Verre, acier, presque rien d'autre. Adolf Loos, lui, avait écrit en 1908 un texte au titre provocant : « Ornement et crime ».",
+"id": "formes-3028a7cd"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel architecte a fondé le Bauhaus, en 1919 ?",
+"a": "Walter Gropius",
+"wrong": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright"
+],
+"note": "L'école voulait réunir l'art et l'artisanat. Mies van der Rohe en a été le dernier directeur, avant sa fermeture en 1933.",
+"id": "formes-b0feacc2"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quelle architecte a été la première femme à recevoir le prix Pritzker, en 2004 ?",
+"a": "Zaha Hadid",
+"wrong": [
+"Kazuyo Sejima",
+"Lina Bo Bardi",
+"Denise Scott Brown"
+],
+"note": "Née à Bagdad, installée à Londres, elle est connue pour ses bâtiments tout en courbes, comme le centre aquatique des Jeux de Londres.",
+"id": "formes-480557c7"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quels architectes bâlois ont transformé une ancienne centrale électrique en Tate Modern ?",
+"a": "Herzog & de Meuron",
+"wrong": [
+"Diener & Diener",
+"Renzo Piano et Richard Rogers",
+"Peter Zumthor et Mario Botta"
+],
+"note": "Ouverte en 2000 à Londres, la Tate Modern garde l'immense salle des turbines. Ils ont aussi conçu le stade « nid d'oiseau » de Pékin.",
+"id": "formes-6222bb7d"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel architecte suisse a conçu les thermes de pierre de Vals, dans les Grisons ?",
+"a": "Peter Zumthor",
+"wrong": [
+"Mario Botta",
+"Le Corbusier",
+"Jacques Herzog"
+],
+"note": "Ouverts en 1996, ils sont faits de quartzite du village. Zumthor a reçu le prix Pritzker en 2009.",
+"id": "formes-ddb72274"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel ingénieur a conçu la structure de fer à l'intérieur de la statue de la Liberté ?",
+"a": "Gustave Eiffel",
+"wrong": [
+"Auguste Bartholdi",
+"Eugène Viollet-le-Duc",
+"Georges Haussmann"
+],
+"note": "Bartholdi a sculpté la statue ; l'entreprise d'Eiffel a construit le squelette qui la tient debout face au vent.",
+"id": "formes-fc689358"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel designer danois a créé la chaise « Fourmi » et la chaise « Série 7 » ?",
+"a": "Arne Jacobsen",
+"wrong": [
+"Hans Wegner",
+"Alvar Aalto",
+"Verner Panton"
+],
+"note": "Ces chaises en bois moulé, légères et empilables, sont parmi les plus vendues du design du XXe siècle.",
+"id": "formes-3cd12180"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel ingénieur du MIT a photographié une balle traversant une pomme, grâce au stroboscope ?",
+"a": "Harold Edgerton",
+"wrong": [
+"Eadweard Muybridge",
+"Man Ray",
+"Étienne-Jules Marey"
+],
+"note": "Ses éclairs d'un millionième de seconde ont figé une goutte de lait en couronne et une balle en plein vol.",
+"id": "formes-2b7150b2"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Pastel",
+"def": "Bâtonnets de pigment presque pur, qu'on frotte sur le papier : couleurs vives, aspect poudreux.",
+"ex": "Degas a fait beaucoup de ses danseuses au pastel.",
+"id": "techniques-3a466d37"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Fusain",
+"def": "Bâton de charbon de bois pour dessiner, qui s'efface et s'estompe facilement.",
+"ex": "Les peintres l'utilisent pour esquisser une composition avant de peindre.",
+"id": "techniques-a0d4aec3"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Glacis",
+"def": "Couche de peinture très fine et transparente, posée sur une couche sèche pour donner de la profondeur.",
+"ex": "Titien superposait les glacis pour faire briller la peau de l'intérieur.",
+"id": "techniques-d596eae3"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Empâtement",
+"def": "Peinture posée en couche épaisse, qui garde en relief la trace du pinceau ou du couteau.",
+"ex": "Les ciels tourbillonnants de Van Gogh se lisent presque au toucher.",
+"id": "techniques-5b97f220"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Anamorphose",
+"def": "Image déformée qui ne se lit correctement que d'un angle précis ou dans un miroir.",
+"ex": "Le crâne étiré des « Ambassadeurs » d'Holbein apparaît quand on regarde le tableau de biais.",
+"id": "techniques-7502c757"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Grisaille",
+"def": "Peinture en nuances de gris seulement, souvent pour imiter la sculpture.",
+"ex": "Les volets fermés de « L'Agneau mystique » de Van Eyck montrent des saints peints comme des statues.",
+"id": "techniques-76915b47"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Lithographie",
+"def": "Impression à partir d'un dessin fait à l'encre grasse sur une pierre calcaire.",
+"ex": "Les affiches de Toulouse-Lautrec pour le Moulin-Rouge sont des lithographies en couleur.",
+"id": "techniques-90f32983"
+},
+{
+"type": "concept",
+"deck": "techniques",
+"name": "Nature morte",
+"def": "Genre qui représente des objets immobiles : fruits, vaisselle, fleurs, gibier.",
+"ex": "Cézanne a fait de simples pommes sur une table un sujet de recherche sur la forme.",
+"id": "techniques-55c9291e"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Néoclassicisme",
+"def": "Retour à l'Antiquité, à la vertu et aux lignes nettes, à la fin du XVIIIe siècle.",
+"ex": "« Le Serment des Horaces » de David, en 1784.",
+"id": "mouvements-d5db460e"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Réalisme",
+"def": "Peindre la vie ordinaire telle qu'elle est, sans l'embellir, au milieu du XIXe siècle.",
+"ex": "Courbet peint un enterrement de village à la taille d'un tableau d'histoire.",
+"id": "mouvements-351913c5"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Nabis",
+"def": "Groupe de jeunes peintres parisiens des années 1890, aux aplats de couleur et aux motifs décoratifs.",
+"ex": "Pierre Bonnard, Édouard Vuillard et le Lausannois Félix Vallotton.",
+"id": "mouvements-80b7356c"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Constructivisme",
+"def": "Art russe des années 1920 qui met les formes géométriques au service de la société.",
+"ex": "Les affiches et photomontages d'Alexandre Rodtchenko.",
+"id": "mouvements-bfef0380"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Op art",
+"def": "Art optique qui crée avec des formes et des lignes l'illusion que l'image bouge.",
+"ex": "Les damiers déformés de Victor Vasarely et les ondulations noires et blanches de Bridget Riley.",
+"id": "mouvements-11305b0f"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Expressionnisme",
+"def": "Déformer les formes et forcer les couleurs pour exprimer une émotion intérieure.",
+"ex": "Le groupe allemand Die Brücke, avec Ernst Ludwig Kirchner, dès 1905.",
+"id": "mouvements-782c562e"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Hyperréalisme",
+"def": "Peinture ou sculpture si précise qu'on la prend pour une photographie ou pour une vraie personne.",
+"ex": "Les sculptures de touristes de Duane Hanson, qu'on croise dans les musées sans les remarquer.",
+"id": "mouvements-3e57bd52"
+},
+{
+"type": "concept",
+"deck": "mouvements",
+"name": "Land art",
+"def": "Œuvres faites dans la nature, avec la terre, les pierres ou l'eau du lieu.",
+"ex": "« Spiral Jetty » de Robert Smithson, une spirale de roches dans le Grand Lac Salé, en 1970.",
+"id": "mouvements-4352de66"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1504,
+"event": "Michel-Ange achève le « David » de Florence",
+"note": "Il a travaillé trois ans sur ce bloc de marbre que d'autres sculpteurs avaient abandonné.",
+"id": "dates-0ff2906e"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1872,
+"event": "Monet peint « Impression, soleil levant »",
+"note": "Le tableau, montré en 1874, donnera par moquerie son nom à l'impressionnisme.",
+"id": "dates-87cb4ad2"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1929,
+"event": "Ouverture du MoMA à New York",
+"note": "Le Museum of Modern Art est fondé par trois collectionneuses, dont Abby Rockefeller.",
+"id": "dates-37a8e612"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1986,
+"event": "Ouverture du musée d'Orsay, dans une ancienne gare",
+"note": "La gare avait été construite pour l'Exposition universelle de 1900.",
+"id": "dates-187818b1"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 1997,
+"event": "Ouverture du musée Guggenheim de Bilbao",
+"note": "Son succès a donné un nom aux musées qui relancent une ville : « l'effet Bilbao ».",
+"id": "dates-ed07a2ca"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 2000,
+"event": "Ouverture de la Tate Modern à Londres",
+"note": "Elle occupe l'ancienne centrale électrique de Bankside, au bord de la Tamise.",
+"id": "dates-80a4cf73"
+},
+{
+"type": "date",
+"deck": "dates",
+"year": 2017,
+"event": "Ouverture du Louvre Abu Dhabi",
+"note": "Le musée, conçu par Jean Nouvel, est couvert d'un grand dôme ajouré qui filtre le soleil.",
+"id": "dates-8fd41a14"
 }
 ]
 }
