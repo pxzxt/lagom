@@ -1,1 +1,1475 @@
-{"id":"pensee","title":"Pensée critique","blurb":"Les pièges de l'esprit, les arguments trompeurs et les chiffres qui induisent en erreur.","decks":[{"id":"biais","title":"Biais cognitifs"},{"id":"sophismes","title":"Arguments trompeurs"},{"id":"chiffres","title":"Les chiffres qui trompent"},{"id":"cas","title":"Repérer le piège"},{"id":"methode","title":"La méthode scientifique"},{"id":"outils","title":"Outils pour mieux penser"}],"cards":[{"type":"concept","name":"Biais de confirmation","def":"Chercher, remarquer et retenir surtout ce qui confirme ce que l'on pense déjà.","ex":"On lit seulement les articles qui vont dans notre sens.","tip":"Chercher activement des arguments contraires.","deck":"biais","id":"biais-3b935f22"},{"type":"concept","name":"Effet d'ancrage","def":"Se laisser influencer par le premier chiffre entendu, même s'il n'a aucun rapport.","ex":"Un prix « barré » à 200 € fait paraître 120 € bon marché.","tip":"Se demander quelle serait sa propre estimation sans ce premier chiffre.","deck":"biais","id":"biais-e089be1b"},{"type":"concept","name":"Biais de disponibilité","def":"Juger qu'une chose est fréquente parce qu'on s'en souvient facilement.","ex":"Avoir peur de l'avion après des images d'accident, alors que la voiture est bien plus risquée.","tip":"Chercher les vraies statistiques.","deck":"biais","id":"biais-1e1e833e"},{"type":"concept","name":"Effet de halo","def":"Une qualité visible (beauté, charisme) fait croire que la personne a aussi d'autres qualités.","ex":"Penser qu'un candidat élégant est forcément compétent.","tip":"Juger chaque qualité séparément.","deck":"biais","id":"biais-fec39c4a"},{"type":"concept","name":"Effet Dunning-Kruger","def":"Quand on débute dans un domaine, on a tendance à surestimer ce qu'on sait.","ex":"Après une vidéo de dix minutes, se croire expert en économie.","tip":"Se demander : « Qu'est-ce que je ne sais pas encore ? »","deck":"biais","id":"biais-58076e9b"},{"type":"concept","name":"Biais du survivant","def":"Ne regarder que ceux qui ont réussi et oublier tous ceux qui ont échoué.","ex":"« Il a arrêté ses études et il est devenu milliardaire » : on ne parle pas des milliers d'autres.","tip":"Se demander où sont ceux qu'on ne voit pas.","deck":"biais","id":"biais-b82f5fbf"},{"type":"concept","name":"Coûts irrécupérables","def":"Continuer quelque chose parce qu'on y a déjà investi, même si ça ne vaut plus la peine.","ex":"Rester jusqu'au bout d'un film nul parce qu'on a payé la place.","tip":"Décider en regardant seulement l'avenir.","deck":"biais","id":"biais-260bf5b7"},{"type":"concept","name":"Effet de cadrage","def":"La même information fait un autre effet selon la façon dont elle est présentée.","ex":"« 90 % de survie » rassure plus que « 10 % de mortalité ».","tip":"Reformuler l'information dans l'autre sens.","deck":"biais","id":"biais-2527f0df"},{"type":"concept","name":"Biais rétrospectif","def":"Après coup, croire qu'on « savait depuis le début » ce qui allait arriver.","ex":"« C'était évident que ce couple allait divorcer ! »","tip":"Noter ses prévisions avant de connaître le résultat.","deck":"biais","id":"biais-5cfe0c5e"},{"type":"concept","name":"Aversion à la perte","def":"Perdre quelque chose fait plus mal que gagner la même chose ne fait plaisir.","ex":"Refuser un pari équitable par peur de perdre.","tip":"Comparer gains et pertes avec les mêmes chiffres.","deck":"biais","id":"biais-2b0c7ced"},{"type":"concept","name":"Conformisme","def":"Penser ou agir comme le groupe, pour ne pas se sentir à part.","ex":"Donner une réponse fausse parce que tout le monde l'a donnée avant nous.","tip":"Se faire son avis avant d'écouter les autres.","deck":"biais","id":"biais-c7c72095"},{"type":"concept","name":"Biais d'autorité","def":"Croire quelqu'un surtout parce qu'il a un titre ou un statut.","ex":"Croire un acteur en blouse blanche dans une publicité.","tip":"Se demander si la personne est experte de ce sujet précis.","deck":"biais","id":"biais-fd83c50c"},{"type":"concept","name":"Erreur fondamentale d'attribution","def":"Expliquer le comportement des autres par leur caractère, et le nôtre par les circonstances.","ex":"« Il est en retard parce qu'il est désorganisé ; moi, c'était les bouchons. »","tip":"Se demander quelles circonstances pourraient l'expliquer.","deck":"biais","id":"biais-16a65984"},{"type":"concept","name":"Erreur du joueur","def":"Croire qu'un événement au hasard devient plus probable parce qu'il n'est pas arrivé depuis longtemps.","ex":"« Rouge est sorti cinq fois, noir va forcément sortir. »","tip":"Se rappeler que le hasard n'a pas de mémoire.","deck":"biais","id":"biais-8520eb24"},{"type":"concept","name":"Biais d'optimisme","def":"Croire que les malheurs arrivent plutôt aux autres.","ex":"Ne pas mettre sa ceinture « parce qu'il ne m'arrivera rien ».","tip":"Regarder les statistiques qui nous concernent.","deck":"biais","id":"biais-2ff3d0e2"},{"type":"concept","name":"Biais du statu quo","def":"Préférer que rien ne change, même quand le changement serait meilleur.","ex":"Garder un abonnement cher simplement parce qu'on l'a déjà.","tip":"Imaginer qu'on part de zéro : choisirait-on la même chose ?","deck":"biais","id":"biais-8e42941c"},{"type":"concept","name":"Homme de paille","def":"Déformer l'argument de l'autre pour l'attaquer plus facilement.","ex":"« Tu veux moins de voitures en ville ? Donc tu veux qu'on retourne à l'âge de pierre ! »","tip":"Reformuler l'argument de l'autre avant d'y répondre.","deck":"sophismes","id":"sophismes-979678ff"},{"type":"concept","name":"Attaque personnelle","def":"Attaquer la personne au lieu de répondre à son argument.","ex":"« Tu ne peux pas parler d'écologie, tu as une voiture. »","tip":"Revenir à la question : l'argument est-il vrai ou faux ?","deck":"sophismes","id":"sophismes-9db812ec"},{"type":"concept","name":"Faux dilemme","def":"Présenter seulement deux choix alors qu'il en existe d'autres.","ex":"« Soit tu es avec nous, soit tu es contre nous. »","tip":"Chercher une troisième option.","deck":"sophismes","id":"sophismes-fa227e84"},{"type":"concept","name":"Pente glissante","def":"Affirmer qu'un petit pas mènera forcément à une catastrophe, sans le prouver.","ex":"« Si on autorise les jeux vidéo, bientôt les enfants ne liront plus jamais. »","tip":"Demander la preuve de chaque étape.","deck":"sophismes","id":"sophismes-cb0fddb7"},{"type":"concept","name":"Appel à la popularité","def":"Dire qu'une chose est vraie ou bonne parce que beaucoup de gens y croient.","ex":"« Des millions de personnes l'utilisent, c'est forcément efficace. »","tip":"Se rappeler que le nombre ne fait pas la vérité.","deck":"sophismes","id":"sophismes-51cd25b0"},{"type":"concept","name":"Appel à la tradition","def":"Dire qu'une chose est bonne parce qu'on l'a toujours faite ainsi.","ex":"« On a toujours fait comme ça, pourquoi changer ? »","tip":"Se demander si les raisons d'origine existent encore.","deck":"sophismes","id":"sophismes-cf9acf28"},{"type":"concept","name":"Généralisation hâtive","def":"Tirer une règle générale à partir de très peu de cas.","ex":"« Deux de mes clients ont payé en retard : les clients ne paient jamais à l'heure. »","tip":"Se demander combien de cas on a vraiment vus.","deck":"sophismes","id":"sophismes-93d302c1"},{"type":"concept","name":"Raisonnement circulaire","def":"Utiliser comme preuve ce qu'on veut justement démontrer.","ex":"« Ce livre dit la vérité, car il est écrit dans le livre qu'il dit la vérité. »","tip":"Chercher une preuve indépendante.","deck":"sophismes","id":"sophismes-0093ab40"},{"type":"concept","name":"Appel à l'émotion","def":"Chercher à convaincre en jouant sur la peur, la pitié ou la colère plutôt que sur des faits.","ex":"Une publicité qui montre des enfants en pleurs pour vendre une alarme.","tip":"Se demander quels sont les faits derrière l'émotion.","deck":"sophismes","id":"sophismes-636583e8"},{"type":"concept","name":"Corrélation n'est pas causalité","def":"Croire que si deux choses arrivent ensemble, l'une cause forcément l'autre.","ex":"Les ventes de glaces et les noyades augmentent ensemble… à cause de la chaleur.","tip":"Chercher une troisième cause commune.","deck":"sophismes","id":"sophismes-310d6627"},{"type":"concept","name":"Renversement de la charge de la preuve","def":"Demander aux autres de prouver qu'on a tort, au lieu de prouver qu'on a raison.","ex":"« Prouve-moi que les fantômes n'existent pas ! »","tip":"Rappeler que c'est à celui qui affirme de prouver.","deck":"sophismes","id":"sophismes-818478e7"},{"type":"concept","name":"Appel à la nature","def":"Dire qu'une chose est bonne parce qu'elle est naturelle, ou mauvaise parce qu'elle ne l'est pas.","ex":"« C'est naturel, donc sans danger. »","tip":"Se rappeler que de nombreux poisons sont naturels.","deck":"sophismes","id":"sophismes-929fbc73"},{"type":"concept","name":"Et toi alors ?","def":"Répondre à une critique en accusant l'autre de faire pareil.","ex":"« Tu me reproches de mentir ? Mais toi aussi tu mens ! »","tip":"Ramener la discussion au sujet de départ.","deck":"sophismes","id":"sophismes-2d24825d"},{"type":"concept","name":"Risque relatif et risque absolu","def":"« Le risque double » peut vouloir dire passer de 1 sur 10 000 à 2 sur 10 000.","ex":"« Ce produit double le risque de maladie » : le risque reste minuscule.","tip":"Toujours demander : « Combien de personnes sur combien ? »","deck":"chiffres","id":"chiffres-34fd5074"},{"type":"concept","name":"Moyenne ou médiane","def":"La moyenne peut être tirée par quelques valeurs extrêmes ; la médiane coupe le groupe en deux moitiés.","ex":"Si un milliardaire entre dans un café, le revenu moyen explose, mais pas le revenu médian.","tip":"Demander la médiane quand on parle de salaires ou de prix.","deck":"chiffres","id":"chiffres-ddcf0324"},{"type":"concept","name":"Petit échantillon","def":"Un résultat tiré de très peu de cas peut être dû au hasard.","ex":"« Dans notre étude sur 12 personnes, le produit marche à 100 %. »","tip":"Regarder combien de personnes ont été étudiées.","deck":"chiffres","id":"chiffres-d56c1da0"},{"type":"concept","name":"Pourcentage et points de pourcentage","def":"Passer de 10 % à 15 %, c'est +5 points, mais +50 %.","ex":"Un parti qui passe de 2 % à 4 % des voix « double » son score.","tip":"Vérifier de quel pourcentage on parle.","deck":"chiffres","id":"chiffres-719d9e5b"},{"type":"concept","name":"Oubli du taux de base","def":"Oublier à quel point une chose est rare au départ quand on interprète un résultat.","ex":"Un test fiable à 99 % pour une maladie très rare donne surtout… des faux positifs.","tip":"Se demander combien de cas il y a dans la population.","deck":"chiffres","id":"chiffres-03fb55c8"},{"type":"concept","name":"Graphique trompeur","def":"Un axe qui ne commence pas à zéro peut faire paraître énorme une petite différence.","ex":"Une barre deux fois plus haute pour une différence de 2 %.","tip":"Regarder les chiffres sur les axes.","deck":"chiffres","id":"chiffres-b8afe0d5"},{"type":"case","text":"Léa est convaincue que son horoscope est juste. Elle se souvient des jours où il avait raison et oublie les autres.","answer":"Biais de confirmation","note":"Elle ne retient que ce qui confirme son idée de départ.","deck":"cas","id":"cas-7b20b831"},{"type":"case","text":"Un vendeur annonce d'abord une voiture à 30 000 €, puis propose « exceptionnellement » 24 000 €. Le client trouve que c'est une affaire.","answer":"Effet d'ancrage","note":"Le premier prix sert de point de repère, même s'il était artificiel.","deck":"cas","id":"cas-7c70f538"},{"type":"case","text":"Après avoir vu plusieurs reportages sur des requins, Tom refuse de se baigner. Pourtant, les accidents de requin sont extrêmement rares.","answer":"Biais de disponibilité","note":"Des images marquantes font paraître un risque plus fréquent qu'il ne l'est.","deck":"cas","id":"cas-328dbca3"},{"type":"case","text":"« Ces cinq entrepreneurs ont quitté l'école et sont devenus riches. L'école ne sert donc à rien. »","answer":"Biais du survivant","note":"On oublie tous ceux qui ont quitté l'école et n'ont pas réussi.","deck":"cas","id":"cas-9b0573cc"},{"type":"case","text":"Marc a déjà mis 3 000 € dans une vieille voiture qui tombe toujours en panne. Il dépense encore 1 000 € « pour ne pas avoir payé tout ça pour rien ».","answer":"Coûts irrécupérables","note":"L'argent déjà dépensé est perdu quoi qu'il arrive ; seul l'avenir compte.","deck":"cas","id":"cas-13fe9ea6"},{"type":"case","text":"Un yaourt est présenté comme « 95 % sans matière grasse » plutôt que « contient 5 % de matière grasse ».","answer":"Effet de cadrage","note":"C'est la même information, mais présentée de façon plus séduisante.","deck":"cas","id":"cas-761407da"},{"type":"case","text":"Au casino, Julie voit que le noir est sorti six fois de suite. Elle mise tout sur le rouge : « Ça ne peut pas durer ! »","answer":"Erreur du joueur","note":"Chaque tirage est indépendant : la roue ne se souvient pas des tirages précédents.","deck":"cas","id":"cas-dc6a6251"},{"type":"case","text":"« Les écologistes veulent qu'on vive tous dans des grottes sans électricité. »","answer":"Homme de paille","note":"On caricature la position des autres pour la rendre ridicule.","deck":"cas","id":"cas-79bd9aff"},{"type":"case","text":"« Pourquoi écouter ce que dit cette chercheuse sur le climat ? Elle a raté son permis de conduire trois fois. »","answer":"Attaque personnelle","note":"Son permis n'a aucun rapport avec la qualité de ses recherches.","deck":"cas","id":"cas-b256f126"},{"type":"case","text":"« Soit on interdit complètement les voitures, soit on accepte la pollution. »","answer":"Faux dilemme","note":"Il existe beaucoup de solutions entre les deux.","deck":"cas","id":"cas-f69d278b"},{"type":"case","text":"« Si on laisse les élèves utiliser une calculatrice, bientôt plus personne ne saura compter, et l'économie s'effondrera. »","answer":"Pente glissante","note":"Chaque étape de cette chaîne catastrophique n'est pas prouvée.","deck":"cas","id":"cas-1b028ed0"},{"type":"case","text":"« Ce restaurant doit être excellent : il y a toujours une énorme file d'attente. »","answer":"Appel à la popularité","note":"Une foule n'est pas une preuve de qualité (même si c'est un indice).","deck":"cas","id":"cas-a7b1f5a9"},{"type":"case","text":"« Dans les villes où il y a plus de pompiers, il y a plus d'incendies. Les pompiers causent donc les incendies. »","answer":"Corrélation n'est pas causalité","note":"Les grandes villes ont à la fois plus de pompiers et plus d'incendies.","deck":"cas","id":"cas-a03d681d"},{"type":"case","text":"« Ce remède est 100 % naturel, il ne peut donc pas avoir d'effets secondaires. »","answer":"Appel à la nature","note":"Naturel ne veut pas dire sans danger.","deck":"cas","id":"cas-e5f797f7"},{"type":"case","text":"Un article titre : « Manger de la viande rouge augmente le risque de cancer de 18 % ! » sans dire quel est le risque de départ.","answer":"Risque relatif et risque absolu","note":"18 % de plus d'un petit risque reste un petit risque : il faut connaître le chiffre de départ.","deck":"cas","id":"cas-acaf7379"},{"type":"case","text":"Dans une entreprise, le salaire moyen est de 8 000 € par mois, mais la plupart des employés gagnent 2 500 €.","answer":"Moyenne ou médiane","note":"Quelques très gros salaires tirent la moyenne vers le haut.","deck":"cas","id":"cas-6d145896"},{"type":"case","text":"Une publicité affirme : « Testé sur 10 personnes : 9 sont satisfaites ! »","answer":"Petit échantillon","note":"Dix personnes, c'est beaucoup trop peu pour conclure.","deck":"cas","id":"cas-fb6fd095"},{"type":"case","text":"Après la victoire de son équipe, Ahmed déclare : « Je l'avais dit, c'était évident ! » Pourtant, la veille, il hésitait.","answer":"Biais rétrospectif","note":"Après coup, l'issue semble avoir été prévisible.","deck":"cas","id":"cas-1d15c2f0"},{"type":"case","text":"« Ce dentifrice est recommandé par un ancien champion olympique. »","answer":"Biais d'autorité","note":"Un champion de sport n'est pas un expert en santé dentaire.","deck":"cas","id":"cas-7114f4f3"},{"type":"case","text":"Paul garde le même forfait téléphonique cher depuis dix ans, alors que des offres moins chères existent.","answer":"Biais du statu quo","note":"Changer demande un effort, alors on garde ce qu'on a.","deck":"cas","id":"cas-66893bfa"},{"type":"case","text":"« Tu me dis de fumer moins ? Mais ton père fume bien, lui ! »","answer":"Et toi alors ?","note":"Le comportement des autres ne répond pas à la critique.","deck":"cas","id":"cas-be79dc88"},{"type":"case","text":"Lors d'une réunion, tout le monde soutient un projet. Sophie a des doutes, mais elle vote pour, comme les autres.","answer":"Conformisme","note":"La pression du groupe passe avant son propre jugement.","deck":"cas","id":"cas-b71c36d7"},{"type":"case","text":"Un test de dépistage est fiable à 99 %, mais la maladie ne touche qu'une personne sur 10 000. Un test positif est donc le plus souvent une erreur.","answer":"Oubli du taux de base","note":"Comme la maladie est très rare, les faux positifs sont bien plus nombreux que les vrais.","deck":"cas","id":"cas-d0e2ef14"},{"type":"case","text":"Un graphique montre deux barres : l'une semble deux fois plus haute que l'autre, mais l'axe commence à 95 %.","answer":"Graphique trompeur","note":"La différence réelle est minuscule ; c'est l'axe qui l'agrandit.","deck":"cas","id":"cas-f34fffd4"},{"type":"concept","name":"Excès de confiance","def":"Être plus sûr de soi que ce que les faits permettent.","ex":"Être « certain à 90 % » de réponses dont seulement 60 % sont justes.","tip":"Se demander : « Combien de fois ai-je eu tort en étant aussi sûr ? »","deck":"biais","id":"biais-265c58d0"},{"type":"concept","name":"Erreur de planification","def":"Sous-estimer le temps et l'argent qu'un projet va demander, même quand on a déjà vécu des retards.","ex":"Prévoir deux semaines pour un travail qui en prend toujours cinq.","tip":"Regarder combien ont pris des projets semblables, puis ajouter une marge.","deck":"biais","id":"biais-8a0e058b"},{"type":"concept","name":"Biais d'information","def":"Chercher toujours plus d'informations alors qu'elles ne changeront pas la décision.","ex":"Lire vingt avis de plus pour choisir entre deux grille-pain presque identiques.","tip":"Se demander : « Quelle information me ferait changer d'avis ? » Si aucune, décider.","deck":"biais","id":"biais-ba16ad12"},{"type":"concept","name":"Effet de simple exposition","def":"Aimer davantage une chose simplement parce qu'on l'a vue souvent.","ex":"Une chanson qu'on trouvait banale finit par plaire après l'avoir entendue partout.","tip":"Se demander si on aime la chose ou seulement sa familiarité.","deck":"biais","id":"biais-779913a7"},{"type":"concept","name":"Effet Barnum","def":"Croire qu'une description très générale s'applique particulièrement à soi.","ex":"« Vous avez parfois des doutes, mais vous savez être fort » : tout le monde s'y reconnaît.","tip":"Se demander si la phrase pourrait décrire n'importe qui.","deck":"biais","id":"biais-6875eba0"},{"type":"concept","name":"Biais de négativité","def":"Accorder plus de poids aux mauvaises nouvelles qu'aux bonnes.","ex":"Retenir la seule critique d'une évaluation par ailleurs excellente.","tip":"Compter les bons et les mauvais éléments, noir sur blanc.","deck":"biais","id":"biais-b455b437"},{"type":"concept","name":"Biais de projection","def":"Croire que les autres pensent et ressentent comme soi.","ex":"Être sûr que tout le monde va adorer le cadeau qui nous plairait à nous.","tip":"Demander, plutôt que supposer.","deck":"biais","id":"biais-ec4df6d7"},{"type":"concept","name":"Effet de dotation","def":"Donner plus de valeur à une chose simplement parce qu'elle nous appartient.","ex":"Refuser de vendre une vieille voiture au prix qu'on ne paierait jamais pour l'acheter.","tip":"Se demander : « Si je ne l'avais pas, l'achèterais-je à ce prix ? »","deck":"biais","id":"biais-e625b0e8"},{"type":"concept","name":"Biais d'action","def":"Préférer agir pour agir, même quand attendre serait plus sage.","ex":"Un gardien de but plonge presque toujours d'un côté, alors que rester au centre serait parfois plus efficace.","tip":"Comparer, à froid, « agir » et « ne rien faire » comme deux vraies options.","deck":"biais","id":"biais-6aa2fc69"},{"type":"concept","name":"Raisonnement motivé","def":"Juger un argument selon qu'il nous arrange, pas selon sa qualité.","ex":"Trouver une étude « sérieuse » quand elle nous donne raison, et « biaisée » sinon.","tip":"Appliquer exactement les mêmes critères aux arguments des deux côtés.","deck":"biais","id":"biais-a311f0d9"},{"type":"concept","name":"Effet IKEA","def":"Surestimer la valeur de ce qu'on a fabriqué soi-même.","ex":"Trouver son meuble monté de travers plus beau que celui du magasin.","tip":"Demander l'avis de quelqu'un qui n'a pas participé.","deck":"biais","id":"biais-4253c6f5"},{"type":"concept","name":"Paradoxe du choix","def":"Trop d'options rendent la décision plus difficile et le choix final moins satisfaisant.","ex":"Hésiter une heure devant 40 confitures et repartir sans rien.","tip":"Fixer d'avance deux ou trois critères et éliminer vite.","deck":"biais","id":"biais-53e8aca1"},{"type":"concept","name":"Appel à l'ignorance","def":"Dire qu'une chose est vraie parce qu'on n'a pas prouvé qu'elle est fausse (ou l'inverse).","ex":"« Personne n'a prouvé que les fantômes n'existent pas, donc ils existent. »","tip":"L'absence de preuve contre une idée n'est pas une preuve pour elle.","deck":"sophismes","id":"sophismes-ab0b9c97"},{"type":"concept","name":"Faux compromis","def":"Croire que la vérité se trouve forcément au milieu de deux positions.","ex":"« L'un dit que la Terre est ronde, l'autre plate : elle est sans doute un peu des deux. »","tip":"Juger les preuves de chaque position, pas leur distance au milieu.","deck":"sophismes","id":"sophismes-4169c32c"},{"type":"concept","name":"Diversion","def":"Changer de sujet pour éviter de répondre.","ex":"On demande à un élu pourquoi le budget a explosé ; il parle des réussites de l'équipe de foot locale.","tip":"Revenir calmement à la question posée.","deck":"sophismes","id":"sophismes-3e0fc198"},{"type":"concept","name":"Question piège","def":"Poser une question qui contient déjà une accusation non prouvée.","ex":"« As-tu arrêté de tricher aux examens ? » : oui ou non, on admet avoir triché.","tip":"Contester la supposition cachée avant de répondre.","deck":"sophismes","id":"sophismes-bbd35cc1"},{"type":"concept","name":"Déplacement des buts","def":"Changer les critères dès qu'ils sont remplis, pour ne jamais admettre avoir tort.","ex":"« Montre-moi une étude. » Puis : « Une seule étude, ça ne compte pas. » Puis : « Ces chercheurs sont payés… »","tip":"Fixer à l'avance ce qui ferait changer d'avis.","deck":"sophismes","id":"sophismes-ab3e0dc7"},{"type":"concept","name":"Anecdote contre statistiques","def":"Opposer un cas personnel à des données sur des milliers de personnes.","ex":"« Mon grand-père a fumé toute sa vie et a vécu jusqu'à 95 ans. »","tip":"Un cas peut exister ; il ne dit rien de ce qui arrive en général.","deck":"sophismes","id":"sophismes-95daced9"},{"type":"concept","name":"Prophétie autoréalisatrice","def":"Une croyance provoque elle-même ce qu'elle annonce.","ex":"Une rumeur de faillite pousse tous les clients à retirer leur argent, ce qui fait faire faillite à la banque.","tip":"Se demander si la prédiction influence le résultat.","deck":"sophismes","id":"sophismes-c8a1b253"},{"type":"concept","name":"Argument d'incrédulité","def":"Rejeter une idée parce qu'on n'arrive pas à l'imaginer.","ex":"« Je ne vois pas comment l'œil a pu se former par évolution, donc c'est impossible. »","tip":"Ce qui nous paraît incroyable n'est pas pour autant faux.","deck":"sophismes","id":"sophismes-9cc222d0"},{"type":"concept","name":"Régression vers la moyenne","def":"Après un résultat extrême, le suivant est souvent plus proche de la normale, par simple hasard.","ex":"Une équipe qui fait sa meilleure saison « déçoit » l'année suivante ; on accuse l'entraîneur.","tip":"Avant de chercher une cause, se demander si le premier résultat n'était pas exceptionnel.","deck":"chiffres","id":"chiffres-b422ae99"},{"type":"concept","name":"Paradoxe de Simpson","def":"Une tendance présente dans chaque groupe peut s'inverser quand on mélange les groupes.","ex":"Un hôpital guérit mieux dans chaque catégorie de patients, mais moins bien au total, parce qu'il reçoit les cas les plus graves.","tip":"Regarder les chiffres groupe par groupe.","deck":"chiffres","id":"chiffres-304eca5f"},{"type":"concept","name":"Biais de sélection","def":"Les personnes étudiées ne représentent pas tout le monde.","ex":"Un sondage en ligne sur l'usage d'Internet conclut que « 100 % des gens sont connectés ».","tip":"Demander : qui a été interrogé, et qui manque ?","deck":"chiffres","id":"chiffres-ff88e6ec"},{"type":"concept","name":"Chiffre sans comparaison","def":"Un nombre impressionnant ne veut rien dire sans point de comparaison.","ex":"« 2 000 accidents dans ce type de voiture ! » Sur combien de voitures ? Et les autres modèles ?","tip":"Demander toujours : par rapport à quoi ?","deck":"chiffres","id":"chiffres-8346836c"},{"type":"concept","name":"Faux positifs","def":"Même un bon test se trompe parfois ; si ce qu'on cherche est rare, la plupart des alertes sont fausses.","ex":"Un détecteur de fraude fiable à 99 % signale surtout des clients honnêtes s'il y a très peu de fraudeurs.","tip":"Penser au nombre total de personnes testées.","deck":"chiffres","id":"chiffres-de667cd7"},{"type":"concept","name":"Extrapolation abusive","def":"Prolonger une tendance bien au-delà de ce que les données montrent.","ex":"« Il a grandi de 10 cm cette année : à 40 ans, il mesurera 4 mètres. »","tip":"Se demander si la tendance peut vraiment continuer.","deck":"chiffres","id":"chiffres-bf21f0e5"},{"type":"concept","name":"Hypothèse réfutable","def":"Une idée scientifique doit pouvoir être prouvée fausse par une observation.","ex":"« Tous les cygnes sont blancs » est réfutable : il suffit d'un cygne noir. « Les esprits agissent quand on ne regarde pas » ne l'est pas.","tip":"Demander : « Qu'est-ce qui prouverait que c'est faux ? »","deck":"methode","id":"methode-8dac5ccd"},{"type":"concept","name":"Groupe témoin","def":"Comparer ceux qui reçoivent un traitement à un groupe semblable qui ne le reçoit pas.","ex":"Sans groupe témoin, on ne sait pas si les malades auraient guéri tout seuls.","tip":"Demander : « Comparé à quoi ? »","deck":"methode","id":"methode-6ffb0902"},{"type":"concept","name":"Effet placebo","def":"Se sentir mieux simplement parce qu'on croit recevoir un traitement.","ex":"Une pilule de sucre soulage une partie des patients qui croient prendre un médicament.","tip":"C'est pour cela qu'on compare un traitement à un faux traitement.","deck":"methode","id":"methode-01d3359f"},{"type":"concept","name":"Double aveugle","def":"Ni les participants ni les chercheurs ne savent qui reçoit le vrai traitement.","ex":"Ainsi, ni les attentes du patient ni celles du médecin ne faussent les résultats.","tip":"Se méfier des études où tout le monde savait qui recevait quoi.","deck":"methode","id":"methode-f7bb1152"},{"type":"concept","name":"Tirage au sort","def":"Répartir les participants au hasard entre les groupes, pour que les groupes se ressemblent.","ex":"Sinon, on risque de mettre les patients les plus solides dans le groupe traité.","tip":"Chercher les mots « randomisé » ou « tiré au sort ».","deck":"methode","id":"methode-eff9465d"},{"type":"concept","name":"Réplication","def":"Un résultat devient solide quand d'autres équipes le retrouvent de leur côté.","ex":"Plusieurs résultats célèbres de psychologie n'ont pas été retrouvés quand on a refait les expériences.","tip":"Se méfier d'une seule étude, surtout si elle est spectaculaire.","deck":"methode","id":"methode-e1ebf167"},{"type":"concept","name":"Méta-analyse","def":"Une étude qui rassemble les résultats de nombreuses études sur la même question.","ex":"Elle pèse bien plus lourd qu'une étude isolée.","tip":"Pour une question importante, chercher s'il en existe une.","deck":"methode","id":"methode-ad5c4177"},{"type":"concept","name":"Variable cachée","def":"Un troisième facteur explique à la fois deux choses qui semblent liées.","ex":"Les ventes de glaces et les noyades augmentent ensemble : la chaleur explique les deux.","tip":"Chercher ce qui pourrait causer les deux.","deck":"methode","id":"methode-21d9cb68"},{"type":"concept","name":"Biais de publication","def":"Les études qui trouvent un effet sont plus souvent publiées que celles qui n'en trouvent pas.","ex":"Vingt équipes testent un produit ; une seule trouve un effet par hasard, et c'est elle qu'on publie.","tip":"Se demander combien d'essais négatifs sont restés dans les tiroirs.","deck":"methode","id":"methode-feeacf63"},{"type":"concept","name":"Charge de la preuve","def":"C'est à celui qui affirme quelque chose de nouveau d'apporter les preuves.","ex":"« Des affirmations extraordinaires demandent des preuves extraordinaires » (Carl Sagan).","tip":"Demander les preuves avant de chercher à réfuter.","deck":"methode","id":"methode-37f1aec6"},{"type":"concept","name":"Pré-mortem","def":"Imaginer que le projet a échoué, puis chercher pourquoi, avant de commencer.","ex":"« Nous sommes dans un an et c'est un fiasco : que s'est-il passé ? » On repère des risques qu'on n'osait pas dire.","tip":"À faire avant toute décision importante.","deck":"outils","id":"outils-0f91116f"},{"type":"concept","name":"Homme d'acier","def":"Reformuler l'argument adverse dans sa version la plus forte avant d'y répondre.","ex":"« Si je comprends bien, ton meilleur argument est… » L'inverse de l'homme de paille.","tip":"Si l'autre ne valide pas ta reformulation, tu ne l'as pas encore compris.","deck":"outils","id":"outils-0160829c"},{"type":"concept","name":"Estimation de Fermi","def":"Estimer un nombre inconnu en le découpant en petits morceaux qu'on sait estimer.","ex":"Combien d'accordeurs de pianos à Paris ? Habitants, foyers avec piano, accords par an, travail d'un accordeur…","tip":"Utile pour vérifier si un chiffre annoncé est plausible.","deck":"outils","id":"outils-c11c4c64"},{"type":"concept","name":"Penser par principes premiers","def":"Repartir des faits de base plutôt que copier ce qui se fait d'habitude.","ex":"Au lieu de dire « une fusée coûte cher », chercher le prix des matériaux qui la composent.","tip":"Demander : « Qu'est-ce qui est vraiment certain ici ? »","deck":"outils","id":"outils-6c4ea87f"},{"type":"concept","name":"Inversion","def":"Pour atteindre un but, se demander ce qui garantirait l'échec, et l'éviter.","ex":"Pour bien dormir : qu'est-ce qui m'empêche à coup sûr de dormir ? Écrans, café le soir…","tip":"Retourner la question quand on bloque.","deck":"outils","id":"outils-9cd2bd97"},{"type":"concept","name":"Effets de second ordre","def":"Penser aux conséquences des conséquences.","ex":"Bloquer les loyers aide les locataires actuels, mais peut réduire le nombre de logements proposés.","tip":"Se demander : « Et ensuite, que se passe-t-il ? »","deck":"outils","id":"outils-f01f5820"},{"type":"concept","name":"Coût d'opportunité","def":"Le vrai coût d'un choix, c'est la meilleure option à laquelle on renonce.","ex":"Une soirée devant une série coûte aussi la soirée de sport ou de lecture qu'on n'a pas faite.","tip":"Comparer chaque choix à la meilleure alternative, pas à « rien ».","deck":"outils","id":"outils-3ebcb36f"},{"type":"concept","name":"Rasoir de Hanlon","def":"Ne pas attribuer à la malveillance ce qui s'explique par la maladresse ou l'oubli.","ex":"Un collègue ne répond pas : il est sans doute débordé, pas en train de t'ignorer.","tip":"Chercher d'abord l'explication la plus banale.","deck":"outils","id":"outils-5631d3b6"},{"type":"concept","name":"Penser en probabilités","def":"Remplacer « oui » ou « non » par un degré de confiance, et l'ajuster avec les nouvelles preuves.","ex":"« Je suis sûr à 70 % que le projet sera prêt », puis 50 % après un retard du fournisseur.","tip":"Se demander : « À combien je parierais ? »","deck":"outils","id":"outils-410c56a0"},{"type":"concept","name":"La carte n'est pas le territoire","def":"Un modèle, un résumé ou un chiffre simplifie toujours la réalité.","ex":"Un PIB qui monte ne dit pas si la vie de chacun s'améliore.","tip":"Se demander ce que le modèle laisse de côté.","deck":"outils","id":"outils-3b866e4a"},{"type":"concept","name":"Les cinq pourquoi","def":"Demander « pourquoi ? » plusieurs fois de suite pour remonter à la vraie cause d'un problème.","ex":"La machine s'arrête → un fusible a sauté → surcharge → pièce mal graissée → pas de planning d'entretien.","tip":"Ne pas s'arrêter à la première cause trouvée.","deck":"outils","id":"outils-181a879b"},{"type":"case","text":"Nora prévoit de rénover sa cuisine en trois semaines. Ses amis ont tous mis plusieurs mois pour des travaux semblables, mais « pour elle ce sera différent ».","answer":"Erreur de planification","note":"Le temps qu'ont pris des projets semblables est la meilleure prévision ; on pense toujours être l'exception.","deck":"cas","id":"cas-e48a291b"},{"type":"case","text":"Avant d'acheter un aspirateur, Hugo a lu 60 avis. Il hésite encore entre deux modèles qui ont les mêmes notes et le même prix.","answer":"Biais d'information","note":"Plus aucune information ne changera grand-chose : n'importe lequel des deux fera l'affaire.","deck":"cas","id":"cas-2ac51d6b"},{"type":"case","text":"Un voyant dit à Claire : « Vous êtes quelqu'un qui cache parfois ses vraies émotions. » Elle est bluffée par sa précision.","answer":"Effet Barnum","note":"Cette phrase s'applique à presque tout le monde.","deck":"cas","id":"cas-0638c471"},{"type":"case","text":"Sur vingt commentaires élogieux et un commentaire négatif, Yanis ne pense plus qu'au commentaire négatif.","answer":"Biais de négativité","note":"Le mauvais pèse plus lourd dans l'esprit que le bon ; en réalité, le bilan est excellent.","deck":"cas","id":"cas-bd41a9dd"},{"type":"case","text":"Bastien refuse de vendre sa collection de BD 500 €, mais il n'aurait jamais payé plus de 200 € pour l'acheter.","answer":"Effet de dotation","note":"Le simple fait de posséder un objet en augmente la valeur à nos yeux.","deck":"cas","id":"cas-b6964d3b"},{"type":"case","text":"Inès lit deux études sur le café : celle qui confirme que le café est bon pour la santé lui paraît solide, l'autre « mal faite ». Elle boit cinq cafés par jour.","answer":"Raisonnement motivé","note":"Elle juge les études selon leur conclusion, pas selon leur méthode.","deck":"cas","id":"cas-d5c4195a"},{"type":"case","text":"« On n'a jamais prouvé que ce complément alimentaire était inefficace, donc il marche. »","answer":"Appel à l'ignorance","note":"L'absence de preuve contre une idée n'est pas une preuve qu'elle est vraie.","deck":"cas","id":"cas-218b9fef"},{"type":"case","text":"Pendant un débat, on demande à une candidate son plan pour les hôpitaux. Elle répond longuement sur les erreurs de son adversaire il y a dix ans.","answer":"Diversion","note":"Elle change de sujet au lieu de répondre à la question posée.","deck":"cas","id":"cas-fd6f04b2"},{"type":"case","text":"« Pourquoi as-tu menti à tes parents sur tes notes ? » demande-t-on à Lucas, qui n'a jamais menti.","answer":"Question piège","note":"La question suppose déjà le mensonge.","deck":"cas","id":"cas-afd1531f"},{"type":"case","text":"« Mon oncle n'a jamais mis sa ceinture et il n'a jamais eu de problème. La ceinture ne sert à rien. »","answer":"Anecdote contre statistiques","note":"Un cas chanceux ne dit rien des milliers d'accidents où la ceinture a sauvé des vies.","deck":"cas","id":"cas-cbe0502e"},{"type":"case","text":"L'élève qui a eu la pire note au premier contrôle progresse au suivant ; le professeur pense que ses reproches ont fonctionné.","answer":"Régression vers la moyenne","note":"Un résultat très mauvais est souvent suivi d'un résultat plus normal, même sans rien changer.","deck":"cas","id":"cas-b63a640d"},{"type":"case","text":"Un magazine de voyage demande à ses lecteurs combien de fois par an ils prennent l'avion, et conclut que les Français voyagent énormément.","answer":"Biais de sélection","note":"Les lecteurs d'un magazine de voyage ne représentent pas tous les Français.","deck":"cas","id":"cas-d410e140"},{"type":"case","text":"« 300 personnes se sont plaintes de ce médicament ! »","answer":"Chiffre sans comparaison","note":"Sur combien de patients ? Et combien se plaignent d'un faux traitement ?","deck":"cas","id":"cas-76a84b12"},{"type":"case","text":"Une boisson « booste la concentration » selon une étude où les participants savaient qu'ils recevaient la boisson et l'avaient choisie eux-mêmes.","answer":"Effet placebo","note":"Sans groupe recevant une fausse boisson, on ne peut pas séparer l'effet de la boisson de l'effet de l'attente.","deck":"cas","id":"cas-b1421f90"},{"type":"case","text":"Les enfants qui ont beaucoup de livres à la maison ont de meilleures notes. Une ville décide d'envoyer des livres à toutes les familles en espérant augmenter les notes.","answer":"Variable cachée","note":"Les familles qui ont beaucoup de livres ont souvent aussi plus de temps, d'argent ou de diplômes ; ce sont peut-être ces facteurs qui comptent.","deck":"cas","id":"cas-13dd95f3"},{"type":"case","text":"Une seule petite étude, jamais refaite, annonce qu'une posture de deux minutes change le niveau d'hormones. Tout le monde en parle.","answer":"Réplication","note":"Un résultat isolé et spectaculaire doit être retrouvé par d'autres équipes avant qu'on s'y fie.","deck":"cas","id":"cas-0ceb7edf"},{"type":"case","text":"Avant de lancer son entreprise, Samia réunit son équipe et demande : « Imaginons qu'on ait fait faillite dans deux ans. Qu'est-ce qui aurait mal tourné ? »","answer":"Pré-mortem","note":"Imaginer l'échec à l'avance fait apparaître des risques que personne n'osait évoquer.","deck":"cas","id":"cas-6ad07366"},{"type":"case","text":"Un article affirme que 50 000 boulangers travaillent dans une ville de 100 000 habitants. Théo calcule rapidement qu'il faudrait que la moitié des habitants fasse du pain.","answer":"Estimation de Fermi","note":"Un calcul rapide par ordre de grandeur suffit à repérer un chiffre impossible.","deck":"cas","id":"cas-385e81c5"},{"type":"case","text":"Avant de répondre à sa collègue, Mia dit : « Si je résume, ton argument le plus fort, c'est que le projet coûtera moins cher sur cinq ans. C'est bien ça ? »","answer":"Homme d'acier","note":"Elle reformule l'argument dans sa meilleure version avant d'y répondre.","deck":"cas","id":"cas-ecb68155"},{"type":"case","text":"Sa voisine ne lui a pas dit bonjour ce matin ; Karim pense qu'elle lui en veut. En fait, elle n'avait pas ses lunettes.","answer":"Rasoir de Hanlon","note":"L'explication la plus banale est souvent la bonne.","deck":"cas","id":"cas-77b3e42f"},{"type":"case","text":"Léo hésite à accepter un deuxième travail le soir pour 400 € par mois. Il réalise que cela lui coûterait ses entraînements et ses soirées avec ses enfants.","answer":"Coût d'opportunité","note":"Le vrai prix d'un choix inclut ce à quoi on renonce.","deck":"cas","id":"cas-aa6b45b0"},{"type":"case","text":"Une ville rend les parkings du centre gratuits pour aider les commerces. Résultat : les places sont toujours occupées par les mêmes voitures et les clients ne trouvent plus où se garer.","answer":"Effets de second ordre","note":"Une mesure a des conséquences indirectes qu'il faut anticiper.","deck":"cas","id":"cas-dc2243ca"}]}
+{
+"id": "pensee",
+"title": "Pensée critique",
+"blurb": "Les pièges de l'esprit, les arguments trompeurs et les chiffres qui induisent en erreur.",
+"decks": [
+{
+"id": "biais",
+"title": "Biais cognitifs"
+},
+{
+"id": "sophismes",
+"title": "Arguments trompeurs"
+},
+{
+"id": "chiffres",
+"title": "Les chiffres qui trompent"
+},
+{
+"id": "cas",
+"title": "Repérer le piège"
+},
+{
+"id": "methode",
+"title": "La méthode scientifique"
+},
+{
+"id": "outils",
+"title": "Outils pour mieux penser"
+}
+],
+"cards": [
+{
+"type": "concept",
+"name": "Biais de confirmation",
+"def": "Chercher, remarquer et retenir surtout ce qui confirme ce que l'on pense déjà.",
+"ex": "On lit seulement les articles qui vont dans notre sens.",
+"tip": "Chercher activement des arguments contraires.",
+"deck": "biais",
+"id": "biais-3b935f22"
+},
+{
+"type": "concept",
+"name": "Effet d'ancrage",
+"def": "Se laisser influencer par le premier chiffre entendu, même s'il n'a aucun rapport.",
+"ex": "Un prix « barré » à 200 € fait paraître 120 € bon marché.",
+"tip": "Se demander quelle serait sa propre estimation sans ce premier chiffre.",
+"deck": "biais",
+"id": "biais-e089be1b"
+},
+{
+"type": "concept",
+"name": "Biais de disponibilité",
+"def": "Juger qu'une chose est fréquente parce qu'on s'en souvient facilement.",
+"ex": "Avoir peur de l'avion après des images d'accident, alors que la voiture est bien plus risquée.",
+"tip": "Chercher les vraies statistiques.",
+"deck": "biais",
+"id": "biais-1e1e833e"
+},
+{
+"type": "concept",
+"name": "Effet de halo",
+"def": "Une qualité visible (beauté, charisme) fait croire que la personne a aussi d'autres qualités.",
+"ex": "Penser qu'un candidat élégant est forcément compétent.",
+"tip": "Juger chaque qualité séparément.",
+"deck": "biais",
+"id": "biais-fec39c4a"
+},
+{
+"type": "concept",
+"name": "Effet Dunning-Kruger",
+"def": "Quand on débute dans un domaine, on a tendance à surestimer ce qu'on sait.",
+"ex": "Après une vidéo de dix minutes, se croire expert en économie.",
+"tip": "Se demander : « Qu'est-ce que je ne sais pas encore ? »",
+"deck": "biais",
+"id": "biais-58076e9b"
+},
+{
+"type": "concept",
+"name": "Biais du survivant",
+"def": "Ne regarder que ceux qui ont réussi et oublier tous ceux qui ont échoué.",
+"ex": "« Il a arrêté ses études et il est devenu milliardaire » : on ne parle pas des milliers d'autres.",
+"tip": "Se demander où sont ceux qu'on ne voit pas.",
+"deck": "biais",
+"id": "biais-b82f5fbf"
+},
+{
+"type": "concept",
+"name": "Coûts irrécupérables",
+"def": "Continuer quelque chose parce qu'on y a déjà investi, même si ça ne vaut plus la peine.",
+"ex": "Rester jusqu'au bout d'un film nul parce qu'on a payé la place.",
+"tip": "Décider en regardant seulement l'avenir.",
+"deck": "biais",
+"id": "biais-260bf5b7"
+},
+{
+"type": "concept",
+"name": "Effet de cadrage",
+"def": "La même information fait un autre effet selon la façon dont elle est présentée.",
+"ex": "« 90 % de survie » rassure plus que « 10 % de mortalité ».",
+"tip": "Reformuler l'information dans l'autre sens.",
+"deck": "biais",
+"id": "biais-2527f0df"
+},
+{
+"type": "concept",
+"name": "Biais rétrospectif",
+"def": "Après coup, croire qu'on « savait depuis le début » ce qui allait arriver.",
+"ex": "« C'était évident que ce couple allait divorcer ! »",
+"tip": "Noter ses prévisions avant de connaître le résultat.",
+"deck": "biais",
+"id": "biais-5cfe0c5e"
+},
+{
+"type": "concept",
+"name": "Aversion à la perte",
+"def": "Perdre quelque chose fait plus mal que gagner la même chose ne fait plaisir.",
+"ex": "Refuser un pari équitable par peur de perdre.",
+"tip": "Comparer gains et pertes avec les mêmes chiffres.",
+"deck": "biais",
+"id": "biais-2b0c7ced"
+},
+{
+"type": "concept",
+"name": "Conformisme",
+"def": "Penser ou agir comme le groupe, pour ne pas se sentir à part.",
+"ex": "Donner une réponse fausse parce que tout le monde l'a donnée avant nous.",
+"tip": "Se faire son avis avant d'écouter les autres.",
+"deck": "biais",
+"id": "biais-c7c72095"
+},
+{
+"type": "concept",
+"name": "Biais d'autorité",
+"def": "Croire quelqu'un surtout parce qu'il a un titre ou un statut.",
+"ex": "Croire un acteur en blouse blanche dans une publicité.",
+"tip": "Se demander si la personne est experte de ce sujet précis.",
+"deck": "biais",
+"id": "biais-fd83c50c"
+},
+{
+"type": "concept",
+"name": "Erreur fondamentale d'attribution",
+"def": "Expliquer le comportement des autres par leur caractère, et le nôtre par les circonstances.",
+"ex": "« Il est en retard parce qu'il est désorganisé ; moi, c'était les bouchons. »",
+"tip": "Se demander quelles circonstances pourraient l'expliquer.",
+"deck": "biais",
+"id": "biais-16a65984"
+},
+{
+"type": "concept",
+"name": "Erreur du joueur",
+"def": "Croire qu'un événement au hasard devient plus probable parce qu'il n'est pas arrivé depuis longtemps.",
+"ex": "« Rouge est sorti cinq fois, noir va forcément sortir. »",
+"tip": "Se rappeler que le hasard n'a pas de mémoire.",
+"deck": "biais",
+"id": "biais-8520eb24"
+},
+{
+"type": "concept",
+"name": "Biais d'optimisme",
+"def": "Croire que les malheurs arrivent plutôt aux autres.",
+"ex": "Ne pas mettre sa ceinture « parce qu'il ne m'arrivera rien ».",
+"tip": "Regarder les statistiques qui nous concernent.",
+"deck": "biais",
+"id": "biais-2ff3d0e2"
+},
+{
+"type": "concept",
+"name": "Biais du statu quo",
+"def": "Préférer que rien ne change, même quand le changement serait meilleur.",
+"ex": "Garder un abonnement cher simplement parce qu'on l'a déjà.",
+"tip": "Imaginer qu'on part de zéro : choisirait-on la même chose ?",
+"deck": "biais",
+"id": "biais-8e42941c"
+},
+{
+"type": "concept",
+"name": "Homme de paille",
+"def": "Déformer l'argument de l'autre pour l'attaquer plus facilement.",
+"ex": "« Tu veux moins de voitures en ville ? Donc tu veux qu'on retourne à l'âge de pierre ! »",
+"tip": "Reformuler l'argument de l'autre avant d'y répondre.",
+"deck": "sophismes",
+"id": "sophismes-979678ff"
+},
+{
+"type": "concept",
+"name": "Attaque personnelle",
+"def": "Attaquer la personne au lieu de répondre à son argument.",
+"ex": "« Tu ne peux pas parler d'écologie, tu as une voiture. »",
+"tip": "Revenir à la question : l'argument est-il vrai ou faux ?",
+"deck": "sophismes",
+"id": "sophismes-9db812ec"
+},
+{
+"type": "concept",
+"name": "Faux dilemme",
+"def": "Présenter seulement deux choix alors qu'il en existe d'autres.",
+"ex": "« Soit tu es avec nous, soit tu es contre nous. »",
+"tip": "Chercher une troisième option.",
+"deck": "sophismes",
+"id": "sophismes-fa227e84"
+},
+{
+"type": "concept",
+"name": "Pente glissante",
+"def": "Affirmer qu'un petit pas mènera forcément à une catastrophe, sans le prouver.",
+"ex": "« Si on autorise les jeux vidéo, bientôt les enfants ne liront plus jamais. »",
+"tip": "Demander la preuve de chaque étape.",
+"deck": "sophismes",
+"id": "sophismes-cb0fddb7"
+},
+{
+"type": "concept",
+"name": "Appel à la popularité",
+"def": "Dire qu'une chose est vraie ou bonne parce que beaucoup de gens y croient.",
+"ex": "« Des millions de personnes l'utilisent, c'est forcément efficace. »",
+"tip": "Se rappeler que le nombre ne fait pas la vérité.",
+"deck": "sophismes",
+"id": "sophismes-51cd25b0"
+},
+{
+"type": "concept",
+"name": "Appel à la tradition",
+"def": "Dire qu'une chose est bonne parce qu'on l'a toujours faite ainsi.",
+"ex": "« On a toujours fait comme ça, pourquoi changer ? »",
+"tip": "Se demander si les raisons d'origine existent encore.",
+"deck": "sophismes",
+"id": "sophismes-cf9acf28"
+},
+{
+"type": "concept",
+"name": "Généralisation hâtive",
+"def": "Tirer une règle générale à partir de très peu de cas.",
+"ex": "« Deux de mes clients ont payé en retard : les clients ne paient jamais à l'heure. »",
+"tip": "Se demander combien de cas on a vraiment vus.",
+"deck": "sophismes",
+"id": "sophismes-93d302c1"
+},
+{
+"type": "concept",
+"name": "Raisonnement circulaire",
+"def": "Utiliser comme preuve ce qu'on veut justement démontrer.",
+"ex": "« Ce livre dit la vérité, car il est écrit dans le livre qu'il dit la vérité. »",
+"tip": "Chercher une preuve indépendante.",
+"deck": "sophismes",
+"id": "sophismes-0093ab40"
+},
+{
+"type": "concept",
+"name": "Appel à l'émotion",
+"def": "Chercher à convaincre en jouant sur la peur, la pitié ou la colère plutôt que sur des faits.",
+"ex": "Une publicité qui montre des enfants en pleurs pour vendre une alarme.",
+"tip": "Se demander quels sont les faits derrière l'émotion.",
+"deck": "sophismes",
+"id": "sophismes-636583e8"
+},
+{
+"type": "concept",
+"name": "Corrélation n'est pas causalité",
+"def": "Croire que si deux choses arrivent ensemble, l'une cause forcément l'autre.",
+"ex": "Les ventes de glaces et les noyades augmentent ensemble… à cause de la chaleur.",
+"tip": "Chercher une troisième cause commune.",
+"deck": "sophismes",
+"id": "sophismes-310d6627"
+},
+{
+"type": "concept",
+"name": "Renversement de la charge de la preuve",
+"def": "Demander aux autres de prouver qu'on a tort, au lieu de prouver qu'on a raison.",
+"ex": "« Prouve-moi que les fantômes n'existent pas ! »",
+"tip": "Rappeler que c'est à celui qui affirme de prouver.",
+"deck": "sophismes",
+"id": "sophismes-818478e7"
+},
+{
+"type": "concept",
+"name": "Appel à la nature",
+"def": "Dire qu'une chose est bonne parce qu'elle est naturelle, ou mauvaise parce qu'elle ne l'est pas.",
+"ex": "« C'est naturel, donc sans danger. »",
+"tip": "Se rappeler que de nombreux poisons sont naturels.",
+"deck": "sophismes",
+"id": "sophismes-929fbc73"
+},
+{
+"type": "concept",
+"name": "Et toi alors ?",
+"def": "Répondre à une critique en accusant l'autre de faire pareil.",
+"ex": "« Tu me reproches de mentir ? Mais toi aussi tu mens ! »",
+"tip": "Ramener la discussion au sujet de départ.",
+"deck": "sophismes",
+"id": "sophismes-2d24825d"
+},
+{
+"type": "concept",
+"name": "Risque relatif et risque absolu",
+"def": "« Le risque double » peut vouloir dire passer de 1 sur 10 000 à 2 sur 10 000.",
+"ex": "« Ce produit double le risque de maladie » : le risque reste minuscule.",
+"tip": "Toujours demander : « Combien de personnes sur combien ? »",
+"deck": "chiffres",
+"id": "chiffres-34fd5074"
+},
+{
+"type": "concept",
+"name": "Moyenne ou médiane",
+"def": "La moyenne peut être tirée par quelques valeurs extrêmes ; la médiane coupe le groupe en deux moitiés.",
+"ex": "Si un milliardaire entre dans un café, le revenu moyen explose, mais pas le revenu médian.",
+"tip": "Demander la médiane quand on parle de salaires ou de prix.",
+"deck": "chiffres",
+"id": "chiffres-ddcf0324"
+},
+{
+"type": "concept",
+"name": "Petit échantillon",
+"def": "Un résultat tiré de très peu de cas peut être dû au hasard.",
+"ex": "« Dans notre étude sur 12 personnes, le produit marche à 100 %. »",
+"tip": "Regarder combien de personnes ont été étudiées.",
+"deck": "chiffres",
+"id": "chiffres-d56c1da0"
+},
+{
+"type": "concept",
+"name": "Pourcentage et points de pourcentage",
+"def": "Passer de 10 % à 15 %, c'est +5 points, mais +50 %.",
+"ex": "Un parti qui passe de 2 % à 4 % des voix « double » son score.",
+"tip": "Vérifier de quel pourcentage on parle.",
+"deck": "chiffres",
+"id": "chiffres-719d9e5b"
+},
+{
+"type": "concept",
+"name": "Oubli du taux de base",
+"def": "Oublier à quel point une chose est rare au départ quand on interprète un résultat.",
+"ex": "Un test fiable à 99 % pour une maladie très rare donne surtout… des faux positifs.",
+"tip": "Se demander combien de cas il y a dans la population.",
+"deck": "chiffres",
+"id": "chiffres-03fb55c8"
+},
+{
+"type": "concept",
+"name": "Graphique trompeur",
+"def": "Un axe qui ne commence pas à zéro peut faire paraître énorme une petite différence.",
+"ex": "Une barre deux fois plus haute pour une différence de 2 %.",
+"tip": "Regarder les chiffres sur les axes.",
+"deck": "chiffres",
+"id": "chiffres-b8afe0d5"
+},
+{
+"type": "case",
+"text": "Léa est convaincue que son horoscope est juste. Elle se souvient des jours où il avait raison et oublie les autres.",
+"answer": "Biais de confirmation",
+"note": "Elle ne retient que ce qui confirme son idée de départ.",
+"deck": "cas",
+"id": "cas-7b20b831"
+},
+{
+"type": "case",
+"text": "Un vendeur annonce d'abord une voiture à 30 000 €, puis propose « exceptionnellement » 24 000 €. Le client trouve que c'est une affaire.",
+"answer": "Effet d'ancrage",
+"note": "Le premier prix sert de point de repère, même s'il était artificiel.",
+"deck": "cas",
+"id": "cas-7c70f538"
+},
+{
+"type": "case",
+"text": "Après avoir vu plusieurs reportages sur des requins, Tom refuse de se baigner. Pourtant, les accidents de requin sont extrêmement rares.",
+"answer": "Biais de disponibilité",
+"note": "Des images marquantes font paraître un risque plus fréquent qu'il ne l'est.",
+"deck": "cas",
+"id": "cas-328dbca3"
+},
+{
+"type": "case",
+"text": "« Ces cinq entrepreneurs ont quitté l'école et sont devenus riches. L'école ne sert donc à rien. »",
+"answer": "Biais du survivant",
+"note": "On oublie tous ceux qui ont quitté l'école et n'ont pas réussi.",
+"deck": "cas",
+"id": "cas-9b0573cc"
+},
+{
+"type": "case",
+"text": "Marc a déjà mis 3 000 € dans une vieille voiture qui tombe toujours en panne. Il dépense encore 1 000 € « pour ne pas avoir payé tout ça pour rien ».",
+"answer": "Coûts irrécupérables",
+"note": "L'argent déjà dépensé est perdu quoi qu'il arrive ; seul l'avenir compte.",
+"deck": "cas",
+"id": "cas-13fe9ea6"
+},
+{
+"type": "case",
+"text": "Un yaourt est présenté comme « 95 % sans matière grasse » plutôt que « contient 5 % de matière grasse ».",
+"answer": "Effet de cadrage",
+"note": "C'est la même information, mais présentée de façon plus séduisante.",
+"deck": "cas",
+"id": "cas-761407da"
+},
+{
+"type": "case",
+"text": "Au casino, Julie voit que le noir est sorti six fois de suite. Elle mise tout sur le rouge : « Ça ne peut pas durer ! »",
+"answer": "Erreur du joueur",
+"note": "Chaque tirage est indépendant : la roue ne se souvient pas des tirages précédents.",
+"deck": "cas",
+"id": "cas-dc6a6251"
+},
+{
+"type": "case",
+"text": "« Les écologistes veulent qu'on vive tous dans des grottes sans électricité. »",
+"answer": "Homme de paille",
+"note": "On caricature la position des autres pour la rendre ridicule.",
+"deck": "cas",
+"id": "cas-79bd9aff"
+},
+{
+"type": "case",
+"text": "« Pourquoi écouter ce que dit cette chercheuse sur le climat ? Elle a raté son permis de conduire trois fois. »",
+"answer": "Attaque personnelle",
+"note": "Son permis n'a aucun rapport avec la qualité de ses recherches.",
+"deck": "cas",
+"id": "cas-b256f126"
+},
+{
+"type": "case",
+"text": "« Soit on interdit complètement les voitures, soit on accepte la pollution. »",
+"answer": "Faux dilemme",
+"note": "Il existe beaucoup de solutions entre les deux.",
+"deck": "cas",
+"id": "cas-f69d278b"
+},
+{
+"type": "case",
+"text": "« Si on laisse les élèves utiliser une calculatrice, bientôt plus personne ne saura compter, et l'économie s'effondrera. »",
+"answer": "Pente glissante",
+"note": "Chaque étape de cette chaîne catastrophique n'est pas prouvée.",
+"deck": "cas",
+"id": "cas-1b028ed0"
+},
+{
+"type": "case",
+"text": "« Ce restaurant doit être excellent : il y a toujours une énorme file d'attente. »",
+"answer": "Appel à la popularité",
+"note": "Une foule n'est pas une preuve de qualité (même si c'est un indice).",
+"deck": "cas",
+"id": "cas-a7b1f5a9"
+},
+{
+"type": "case",
+"text": "« Dans les villes où il y a plus de pompiers, il y a plus d'incendies. Les pompiers causent donc les incendies. »",
+"answer": "Corrélation n'est pas causalité",
+"note": "Les grandes villes ont à la fois plus de pompiers et plus d'incendies.",
+"deck": "cas",
+"id": "cas-a03d681d"
+},
+{
+"type": "case",
+"text": "« Ce remède est 100 % naturel, il ne peut donc pas avoir d'effets secondaires. »",
+"answer": "Appel à la nature",
+"note": "Naturel ne veut pas dire sans danger.",
+"deck": "cas",
+"id": "cas-e5f797f7"
+},
+{
+"type": "case",
+"text": "Un article titre : « Manger de la viande rouge augmente le risque de cancer de 18 % ! » sans dire quel est le risque de départ.",
+"answer": "Risque relatif et risque absolu",
+"note": "18 % de plus d'un petit risque reste un petit risque : il faut connaître le chiffre de départ.",
+"deck": "cas",
+"id": "cas-acaf7379"
+},
+{
+"type": "case",
+"text": "Dans une entreprise, le salaire moyen est de 8 000 € par mois, mais la plupart des employés gagnent 2 500 €.",
+"answer": "Moyenne ou médiane",
+"note": "Quelques très gros salaires tirent la moyenne vers le haut.",
+"deck": "cas",
+"id": "cas-6d145896"
+},
+{
+"type": "case",
+"text": "Une publicité affirme : « Testé sur 10 personnes : 9 sont satisfaites ! »",
+"answer": "Petit échantillon",
+"note": "Dix personnes, c'est beaucoup trop peu pour conclure.",
+"deck": "cas",
+"id": "cas-fb6fd095"
+},
+{
+"type": "case",
+"text": "Après la victoire de son équipe, Ahmed déclare : « Je l'avais dit, c'était évident ! » Pourtant, la veille, il hésitait.",
+"answer": "Biais rétrospectif",
+"note": "Après coup, l'issue semble avoir été prévisible.",
+"deck": "cas",
+"id": "cas-1d15c2f0"
+},
+{
+"type": "case",
+"text": "« Ce dentifrice est recommandé par un ancien champion olympique. »",
+"answer": "Biais d'autorité",
+"note": "Un champion de sport n'est pas un expert en santé dentaire.",
+"deck": "cas",
+"id": "cas-7114f4f3"
+},
+{
+"type": "case",
+"text": "Paul garde le même forfait téléphonique cher depuis dix ans, alors que des offres moins chères existent.",
+"answer": "Biais du statu quo",
+"note": "Changer demande un effort, alors on garde ce qu'on a.",
+"deck": "cas",
+"id": "cas-66893bfa"
+},
+{
+"type": "case",
+"text": "« Tu me dis de fumer moins ? Mais ton père fume bien, lui ! »",
+"answer": "Et toi alors ?",
+"note": "Le comportement des autres ne répond pas à la critique.",
+"deck": "cas",
+"id": "cas-be79dc88"
+},
+{
+"type": "case",
+"text": "Lors d'une réunion, tout le monde soutient un projet. Sophie a des doutes, mais elle vote pour, comme les autres.",
+"answer": "Conformisme",
+"note": "La pression du groupe passe avant son propre jugement.",
+"deck": "cas",
+"id": "cas-b71c36d7"
+},
+{
+"type": "case",
+"text": "Un test de dépistage est fiable à 99 %, mais la maladie ne touche qu'une personne sur 10 000. Un test positif est donc le plus souvent une erreur.",
+"answer": "Oubli du taux de base",
+"note": "Comme la maladie est très rare, les faux positifs sont bien plus nombreux que les vrais.",
+"deck": "cas",
+"id": "cas-d0e2ef14"
+},
+{
+"type": "case",
+"text": "Un graphique montre deux barres : l'une semble deux fois plus haute que l'autre, mais l'axe commence à 95 %.",
+"answer": "Graphique trompeur",
+"note": "La différence réelle est minuscule ; c'est l'axe qui l'agrandit.",
+"deck": "cas",
+"id": "cas-f34fffd4"
+},
+{
+"type": "concept",
+"name": "Excès de confiance",
+"def": "Être plus sûr de soi que ce que les faits permettent.",
+"ex": "Être « certain à 90 % » de réponses dont seulement 60 % sont justes.",
+"tip": "Se demander : « Combien de fois ai-je eu tort en étant aussi sûr ? »",
+"deck": "biais",
+"id": "biais-265c58d0"
+},
+{
+"type": "concept",
+"name": "Erreur de planification",
+"def": "Sous-estimer le temps et l'argent qu'un projet va demander, même quand on a déjà vécu des retards.",
+"ex": "Prévoir deux semaines pour un travail qui en prend toujours cinq.",
+"tip": "Regarder combien ont pris des projets semblables, puis ajouter une marge.",
+"deck": "biais",
+"id": "biais-8a0e058b"
+},
+{
+"type": "concept",
+"name": "Biais d'information",
+"def": "Chercher toujours plus d'informations alors qu'elles ne changeront pas la décision.",
+"ex": "Lire vingt avis de plus pour choisir entre deux grille-pain presque identiques.",
+"tip": "Se demander : « Quelle information me ferait changer d'avis ? » Si aucune, décider.",
+"deck": "biais",
+"id": "biais-ba16ad12"
+},
+{
+"type": "concept",
+"name": "Effet de simple exposition",
+"def": "Aimer davantage une chose simplement parce qu'on l'a vue souvent.",
+"ex": "Une chanson qu'on trouvait banale finit par plaire après l'avoir entendue partout.",
+"tip": "Se demander si on aime la chose ou seulement sa familiarité.",
+"deck": "biais",
+"id": "biais-779913a7"
+},
+{
+"type": "concept",
+"name": "Effet Barnum",
+"def": "Croire qu'une description très générale s'applique particulièrement à soi.",
+"ex": "« Vous avez parfois des doutes, mais vous savez être fort » : tout le monde s'y reconnaît.",
+"tip": "Se demander si la phrase pourrait décrire n'importe qui.",
+"deck": "biais",
+"id": "biais-6875eba0"
+},
+{
+"type": "concept",
+"name": "Biais de négativité",
+"def": "Accorder plus de poids aux mauvaises nouvelles qu'aux bonnes.",
+"ex": "Retenir la seule critique d'une évaluation par ailleurs excellente.",
+"tip": "Compter les bons et les mauvais éléments, noir sur blanc.",
+"deck": "biais",
+"id": "biais-b455b437"
+},
+{
+"type": "concept",
+"name": "Biais de projection",
+"def": "Croire que les autres pensent et ressentent comme soi.",
+"ex": "Être sûr que tout le monde va adorer le cadeau qui nous plairait à nous.",
+"tip": "Demander, plutôt que supposer.",
+"deck": "biais",
+"id": "biais-ec4df6d7"
+},
+{
+"type": "concept",
+"name": "Effet de dotation",
+"def": "Donner plus de valeur à une chose simplement parce qu'elle nous appartient.",
+"ex": "Refuser de vendre une vieille voiture au prix qu'on ne paierait jamais pour l'acheter.",
+"tip": "Se demander : « Si je ne l'avais pas, l'achèterais-je à ce prix ? »",
+"deck": "biais",
+"id": "biais-e625b0e8"
+},
+{
+"type": "concept",
+"name": "Biais d'action",
+"def": "Préférer agir pour agir, même quand attendre serait plus sage.",
+"ex": "Un gardien de but plonge presque toujours d'un côté, alors que rester au centre serait parfois plus efficace.",
+"tip": "Comparer, à froid, « agir » et « ne rien faire » comme deux vraies options.",
+"deck": "biais",
+"id": "biais-6aa2fc69"
+},
+{
+"type": "concept",
+"name": "Raisonnement motivé",
+"def": "Juger un argument selon qu'il nous arrange, pas selon sa qualité.",
+"ex": "Trouver une étude « sérieuse » quand elle nous donne raison, et « biaisée » sinon.",
+"tip": "Appliquer exactement les mêmes critères aux arguments des deux côtés.",
+"deck": "biais",
+"id": "biais-a311f0d9"
+},
+{
+"type": "concept",
+"name": "Effet IKEA",
+"def": "Surestimer la valeur de ce qu'on a fabriqué soi-même.",
+"ex": "Trouver son meuble monté de travers plus beau que celui du magasin.",
+"tip": "Demander l'avis de quelqu'un qui n'a pas participé.",
+"deck": "biais",
+"id": "biais-4253c6f5"
+},
+{
+"type": "concept",
+"name": "Paradoxe du choix",
+"def": "Trop d'options rendent la décision plus difficile et le choix final moins satisfaisant.",
+"ex": "Hésiter une heure devant 40 confitures et repartir sans rien.",
+"tip": "Fixer d'avance deux ou trois critères et éliminer vite.",
+"deck": "biais",
+"id": "biais-53e8aca1"
+},
+{
+"type": "concept",
+"name": "Appel à l'ignorance",
+"def": "Dire qu'une chose est vraie parce qu'on n'a pas prouvé qu'elle est fausse (ou l'inverse).",
+"ex": "« Personne n'a prouvé que les fantômes n'existent pas, donc ils existent. »",
+"tip": "L'absence de preuve contre une idée n'est pas une preuve pour elle.",
+"deck": "sophismes",
+"id": "sophismes-ab0b9c97"
+},
+{
+"type": "concept",
+"name": "Faux compromis",
+"def": "Croire que la vérité se trouve forcément au milieu de deux positions.",
+"ex": "« L'un dit que la Terre est ronde, l'autre plate : elle est sans doute un peu des deux. »",
+"tip": "Juger les preuves de chaque position, pas leur distance au milieu.",
+"deck": "sophismes",
+"id": "sophismes-4169c32c"
+},
+{
+"type": "concept",
+"name": "Diversion",
+"def": "Changer de sujet pour éviter de répondre.",
+"ex": "On demande à un élu pourquoi le budget a explosé ; il parle des réussites de l'équipe de foot locale.",
+"tip": "Revenir calmement à la question posée.",
+"deck": "sophismes",
+"id": "sophismes-3e0fc198"
+},
+{
+"type": "concept",
+"name": "Question piège",
+"def": "Poser une question qui contient déjà une accusation non prouvée.",
+"ex": "« As-tu arrêté de tricher aux examens ? » : oui ou non, on admet avoir triché.",
+"tip": "Contester la supposition cachée avant de répondre.",
+"deck": "sophismes",
+"id": "sophismes-bbd35cc1"
+},
+{
+"type": "concept",
+"name": "Déplacement des buts",
+"def": "Changer les critères dès qu'ils sont remplis, pour ne jamais admettre avoir tort.",
+"ex": "« Montre-moi une étude. » Puis : « Une seule étude, ça ne compte pas. » Puis : « Ces chercheurs sont payés… »",
+"tip": "Fixer à l'avance ce qui ferait changer d'avis.",
+"deck": "sophismes",
+"id": "sophismes-ab3e0dc7"
+},
+{
+"type": "concept",
+"name": "Anecdote contre statistiques",
+"def": "Opposer un cas personnel à des données sur des milliers de personnes.",
+"ex": "« Mon grand-père a fumé toute sa vie et a vécu jusqu'à 95 ans. »",
+"tip": "Un cas peut exister ; il ne dit rien de ce qui arrive en général.",
+"deck": "sophismes",
+"id": "sophismes-95daced9"
+},
+{
+"type": "concept",
+"name": "Prophétie autoréalisatrice",
+"def": "Une croyance provoque elle-même ce qu'elle annonce.",
+"ex": "Une rumeur de faillite pousse tous les clients à retirer leur argent, ce qui fait faire faillite à la banque.",
+"tip": "Se demander si la prédiction influence le résultat.",
+"deck": "sophismes",
+"id": "sophismes-c8a1b253"
+},
+{
+"type": "concept",
+"name": "Argument d'incrédulité",
+"def": "Rejeter une idée parce qu'on n'arrive pas à l'imaginer.",
+"ex": "« Je ne vois pas comment l'œil a pu se former par évolution, donc c'est impossible. »",
+"tip": "Ce qui nous paraît incroyable n'est pas pour autant faux.",
+"deck": "sophismes",
+"id": "sophismes-9cc222d0"
+},
+{
+"type": "concept",
+"name": "Régression vers la moyenne",
+"def": "Après un résultat extrême, le suivant est souvent plus proche de la normale, par simple hasard.",
+"ex": "Une équipe qui fait sa meilleure saison « déçoit » l'année suivante ; on accuse l'entraîneur.",
+"tip": "Avant de chercher une cause, se demander si le premier résultat n'était pas exceptionnel.",
+"deck": "chiffres",
+"id": "chiffres-b422ae99"
+},
+{
+"type": "concept",
+"name": "Paradoxe de Simpson",
+"def": "Une tendance présente dans chaque groupe peut s'inverser quand on mélange les groupes.",
+"ex": "Un hôpital guérit mieux dans chaque catégorie de patients, mais moins bien au total, parce qu'il reçoit les cas les plus graves.",
+"tip": "Regarder les chiffres groupe par groupe.",
+"deck": "chiffres",
+"id": "chiffres-304eca5f"
+},
+{
+"type": "concept",
+"name": "Biais de sélection",
+"def": "Les personnes étudiées ne représentent pas tout le monde.",
+"ex": "Un sondage en ligne sur l'usage d'Internet conclut que « 100 % des gens sont connectés ».",
+"tip": "Demander : qui a été interrogé, et qui manque ?",
+"deck": "chiffres",
+"id": "chiffres-ff88e6ec"
+},
+{
+"type": "concept",
+"name": "Chiffre sans comparaison",
+"def": "Un nombre impressionnant ne veut rien dire sans point de comparaison.",
+"ex": "« 2 000 accidents dans ce type de voiture ! » Sur combien de voitures ? Et les autres modèles ?",
+"tip": "Demander toujours : par rapport à quoi ?",
+"deck": "chiffres",
+"id": "chiffres-8346836c"
+},
+{
+"type": "concept",
+"name": "Faux positifs",
+"def": "Même un bon test se trompe parfois ; si ce qu'on cherche est rare, la plupart des alertes sont fausses.",
+"ex": "Un détecteur de fraude fiable à 99 % signale surtout des clients honnêtes s'il y a très peu de fraudeurs.",
+"tip": "Penser au nombre total de personnes testées.",
+"deck": "chiffres",
+"id": "chiffres-de667cd7"
+},
+{
+"type": "concept",
+"name": "Extrapolation abusive",
+"def": "Prolonger une tendance bien au-delà de ce que les données montrent.",
+"ex": "« Il a grandi de 10 cm cette année : à 40 ans, il mesurera 4 mètres. »",
+"tip": "Se demander si la tendance peut vraiment continuer.",
+"deck": "chiffres",
+"id": "chiffres-bf21f0e5"
+},
+{
+"type": "concept",
+"name": "Hypothèse réfutable",
+"def": "Une idée scientifique doit pouvoir être prouvée fausse par une observation.",
+"ex": "« Tous les cygnes sont blancs » est réfutable : il suffit d'un cygne noir. « Les esprits agissent quand on ne regarde pas » ne l'est pas.",
+"tip": "Demander : « Qu'est-ce qui prouverait que c'est faux ? »",
+"deck": "methode",
+"id": "methode-8dac5ccd"
+},
+{
+"type": "concept",
+"name": "Groupe témoin",
+"def": "Comparer ceux qui reçoivent un traitement à un groupe semblable qui ne le reçoit pas.",
+"ex": "Sans groupe témoin, on ne sait pas si les malades auraient guéri tout seuls.",
+"tip": "Demander : « Comparé à quoi ? »",
+"deck": "methode",
+"id": "methode-6ffb0902"
+},
+{
+"type": "concept",
+"name": "Effet placebo",
+"def": "Se sentir mieux simplement parce qu'on croit recevoir un traitement.",
+"ex": "Une pilule de sucre soulage une partie des patients qui croient prendre un médicament.",
+"tip": "C'est pour cela qu'on compare un traitement à un faux traitement.",
+"deck": "methode",
+"id": "methode-01d3359f"
+},
+{
+"type": "concept",
+"name": "Double aveugle",
+"def": "Ni les participants ni les chercheurs ne savent qui reçoit le vrai traitement.",
+"ex": "Ainsi, ni les attentes du patient ni celles du médecin ne faussent les résultats.",
+"tip": "Se méfier des études où tout le monde savait qui recevait quoi.",
+"deck": "methode",
+"id": "methode-f7bb1152"
+},
+{
+"type": "concept",
+"name": "Tirage au sort",
+"def": "Répartir les participants au hasard entre les groupes, pour que les groupes se ressemblent.",
+"ex": "Sinon, on risque de mettre les patients les plus solides dans le groupe traité.",
+"tip": "Chercher les mots « randomisé » ou « tiré au sort ».",
+"deck": "methode",
+"id": "methode-eff9465d"
+},
+{
+"type": "concept",
+"name": "Réplication",
+"def": "Un résultat devient solide quand d'autres équipes le retrouvent de leur côté.",
+"ex": "Plusieurs résultats célèbres de psychologie n'ont pas été retrouvés quand on a refait les expériences.",
+"tip": "Se méfier d'une seule étude, surtout si elle est spectaculaire.",
+"deck": "methode",
+"id": "methode-e1ebf167"
+},
+{
+"type": "concept",
+"name": "Méta-analyse",
+"def": "Une étude qui rassemble les résultats de nombreuses études sur la même question.",
+"ex": "Elle pèse bien plus lourd qu'une étude isolée.",
+"tip": "Pour une question importante, chercher s'il en existe une.",
+"deck": "methode",
+"id": "methode-ad5c4177"
+},
+{
+"type": "concept",
+"name": "Variable cachée",
+"def": "Un troisième facteur explique à la fois deux choses qui semblent liées.",
+"ex": "Les ventes de glaces et les noyades augmentent ensemble : la chaleur explique les deux.",
+"tip": "Chercher ce qui pourrait causer les deux.",
+"deck": "methode",
+"id": "methode-21d9cb68"
+},
+{
+"type": "concept",
+"name": "Biais de publication",
+"def": "Les études qui trouvent un effet sont plus souvent publiées que celles qui n'en trouvent pas.",
+"ex": "Vingt équipes testent un produit ; une seule trouve un effet par hasard, et c'est elle qu'on publie.",
+"tip": "Se demander combien d'essais négatifs sont restés dans les tiroirs.",
+"deck": "methode",
+"id": "methode-feeacf63"
+},
+{
+"type": "concept",
+"name": "Charge de la preuve",
+"def": "C'est à celui qui affirme quelque chose de nouveau d'apporter les preuves.",
+"ex": "« Des affirmations extraordinaires demandent des preuves extraordinaires » (Carl Sagan).",
+"tip": "Demander les preuves avant de chercher à réfuter.",
+"deck": "methode",
+"id": "methode-37f1aec6"
+},
+{
+"type": "concept",
+"name": "Pré-mortem",
+"def": "Imaginer que le projet a échoué, puis chercher pourquoi, avant de commencer.",
+"ex": "« Nous sommes dans un an et c'est un fiasco : que s'est-il passé ? » On repère des risques qu'on n'osait pas dire.",
+"tip": "À faire avant toute décision importante.",
+"deck": "outils",
+"id": "outils-0f91116f"
+},
+{
+"type": "concept",
+"name": "Homme d'acier",
+"def": "Reformuler l'argument adverse dans sa version la plus forte avant d'y répondre.",
+"ex": "« Si je comprends bien, ton meilleur argument est… » L'inverse de l'homme de paille.",
+"tip": "Si l'autre ne valide pas ta reformulation, tu ne l'as pas encore compris.",
+"deck": "outils",
+"id": "outils-0160829c"
+},
+{
+"type": "concept",
+"name": "Estimation de Fermi",
+"def": "Estimer un nombre inconnu en le découpant en petits morceaux qu'on sait estimer.",
+"ex": "Combien d'accordeurs de pianos à Paris ? Habitants, foyers avec piano, accords par an, travail d'un accordeur…",
+"tip": "Utile pour vérifier si un chiffre annoncé est plausible.",
+"deck": "outils",
+"id": "outils-c11c4c64"
+},
+{
+"type": "concept",
+"name": "Penser par principes premiers",
+"def": "Repartir des faits de base plutôt que copier ce qui se fait d'habitude.",
+"ex": "Au lieu de dire « une fusée coûte cher », chercher le prix des matériaux qui la composent.",
+"tip": "Demander : « Qu'est-ce qui est vraiment certain ici ? »",
+"deck": "outils",
+"id": "outils-6c4ea87f"
+},
+{
+"type": "concept",
+"name": "Inversion",
+"def": "Pour atteindre un but, se demander ce qui garantirait l'échec, et l'éviter.",
+"ex": "Pour bien dormir : qu'est-ce qui m'empêche à coup sûr de dormir ? Écrans, café le soir…",
+"tip": "Retourner la question quand on bloque.",
+"deck": "outils",
+"id": "outils-9cd2bd97"
+},
+{
+"type": "concept",
+"name": "Effets de second ordre",
+"def": "Penser aux conséquences des conséquences.",
+"ex": "Bloquer les loyers aide les locataires actuels, mais peut réduire le nombre de logements proposés.",
+"tip": "Se demander : « Et ensuite, que se passe-t-il ? »",
+"deck": "outils",
+"id": "outils-f01f5820"
+},
+{
+"type": "concept",
+"name": "Coût d'opportunité",
+"def": "Le vrai coût d'un choix, c'est la meilleure option à laquelle on renonce.",
+"ex": "Une soirée devant une série coûte aussi la soirée de sport ou de lecture qu'on n'a pas faite.",
+"tip": "Comparer chaque choix à la meilleure alternative, pas à « rien ».",
+"deck": "outils",
+"id": "outils-3ebcb36f"
+},
+{
+"type": "concept",
+"name": "Rasoir de Hanlon",
+"def": "Ne pas attribuer à la malveillance ce qui s'explique par la maladresse ou l'oubli.",
+"ex": "Un collègue ne répond pas : il est sans doute débordé, pas en train de t'ignorer.",
+"tip": "Chercher d'abord l'explication la plus banale.",
+"deck": "outils",
+"id": "outils-5631d3b6"
+},
+{
+"type": "concept",
+"name": "Penser en probabilités",
+"def": "Remplacer « oui » ou « non » par un degré de confiance, et l'ajuster avec les nouvelles preuves.",
+"ex": "« Je suis sûr à 70 % que le projet sera prêt », puis 50 % après un retard du fournisseur.",
+"tip": "Se demander : « À combien je parierais ? »",
+"deck": "outils",
+"id": "outils-410c56a0"
+},
+{
+"type": "concept",
+"name": "La carte n'est pas le territoire",
+"def": "Un modèle, un résumé ou un chiffre simplifie toujours la réalité.",
+"ex": "Un PIB qui monte ne dit pas si la vie de chacun s'améliore.",
+"tip": "Se demander ce que le modèle laisse de côté.",
+"deck": "outils",
+"id": "outils-3b866e4a"
+},
+{
+"type": "concept",
+"name": "Les cinq pourquoi",
+"def": "Demander « pourquoi ? » plusieurs fois de suite pour remonter à la vraie cause d'un problème.",
+"ex": "La machine s'arrête → un fusible a sauté → surcharge → pièce mal graissée → pas de planning d'entretien.",
+"tip": "Ne pas s'arrêter à la première cause trouvée.",
+"deck": "outils",
+"id": "outils-181a879b"
+},
+{
+"type": "case",
+"text": "Nora prévoit de rénover sa cuisine en trois semaines. Ses amis ont tous mis plusieurs mois pour des travaux semblables, mais « pour elle ce sera différent ».",
+"answer": "Erreur de planification",
+"note": "Le temps qu'ont pris des projets semblables est la meilleure prévision ; on pense toujours être l'exception.",
+"deck": "cas",
+"id": "cas-e48a291b"
+},
+{
+"type": "case",
+"text": "Avant d'acheter un aspirateur, Hugo a lu 60 avis. Il hésite encore entre deux modèles qui ont les mêmes notes et le même prix.",
+"answer": "Biais d'information",
+"note": "Plus aucune information ne changera grand-chose : n'importe lequel des deux fera l'affaire.",
+"deck": "cas",
+"id": "cas-2ac51d6b"
+},
+{
+"type": "case",
+"text": "Un voyant dit à Claire : « Vous êtes quelqu'un qui cache parfois ses vraies émotions. » Elle est bluffée par sa précision.",
+"answer": "Effet Barnum",
+"note": "Cette phrase s'applique à presque tout le monde.",
+"deck": "cas",
+"id": "cas-0638c471"
+},
+{
+"type": "case",
+"text": "Sur vingt commentaires élogieux et un commentaire négatif, Yanis ne pense plus qu'au commentaire négatif.",
+"answer": "Biais de négativité",
+"note": "Le mauvais pèse plus lourd dans l'esprit que le bon ; en réalité, le bilan est excellent.",
+"deck": "cas",
+"id": "cas-bd41a9dd"
+},
+{
+"type": "case",
+"text": "Bastien refuse de vendre sa collection de BD 500 €, mais il n'aurait jamais payé plus de 200 € pour l'acheter.",
+"answer": "Effet de dotation",
+"note": "Le simple fait de posséder un objet en augmente la valeur à nos yeux.",
+"deck": "cas",
+"id": "cas-b6964d3b"
+},
+{
+"type": "case",
+"text": "Inès lit deux études sur le café : celle qui confirme que le café est bon pour la santé lui paraît solide, l'autre « mal faite ». Elle boit cinq cafés par jour.",
+"answer": "Raisonnement motivé",
+"note": "Elle juge les études selon leur conclusion, pas selon leur méthode.",
+"deck": "cas",
+"id": "cas-d5c4195a"
+},
+{
+"type": "case",
+"text": "« On n'a jamais prouvé que ce complément alimentaire était inefficace, donc il marche. »",
+"answer": "Appel à l'ignorance",
+"note": "L'absence de preuve contre une idée n'est pas une preuve qu'elle est vraie.",
+"deck": "cas",
+"id": "cas-218b9fef"
+},
+{
+"type": "case",
+"text": "Pendant un débat, on demande à une candidate son plan pour les hôpitaux. Elle répond longuement sur les erreurs de son adversaire il y a dix ans.",
+"answer": "Diversion",
+"note": "Elle change de sujet au lieu de répondre à la question posée.",
+"deck": "cas",
+"id": "cas-fd6f04b2"
+},
+{
+"type": "case",
+"text": "« Pourquoi as-tu menti à tes parents sur tes notes ? » demande-t-on à Lucas, qui n'a jamais menti.",
+"answer": "Question piège",
+"note": "La question suppose déjà le mensonge.",
+"deck": "cas",
+"id": "cas-afd1531f"
+},
+{
+"type": "case",
+"text": "« Mon oncle n'a jamais mis sa ceinture et il n'a jamais eu de problème. La ceinture ne sert à rien. »",
+"answer": "Anecdote contre statistiques",
+"note": "Un cas chanceux ne dit rien des milliers d'accidents où la ceinture a sauvé des vies.",
+"deck": "cas",
+"id": "cas-cbe0502e"
+},
+{
+"type": "case",
+"text": "L'élève qui a eu la pire note au premier contrôle progresse au suivant ; le professeur pense que ses reproches ont fonctionné.",
+"answer": "Régression vers la moyenne",
+"note": "Un résultat très mauvais est souvent suivi d'un résultat plus normal, même sans rien changer.",
+"deck": "cas",
+"id": "cas-b63a640d"
+},
+{
+"type": "case",
+"text": "Un magazine de voyage demande à ses lecteurs combien de fois par an ils prennent l'avion, et conclut que les Français voyagent énormément.",
+"answer": "Biais de sélection",
+"note": "Les lecteurs d'un magazine de voyage ne représentent pas tous les Français.",
+"deck": "cas",
+"id": "cas-d410e140"
+},
+{
+"type": "case",
+"text": "« 300 personnes se sont plaintes de ce médicament ! »",
+"answer": "Chiffre sans comparaison",
+"note": "Sur combien de patients ? Et combien se plaignent d'un faux traitement ?",
+"deck": "cas",
+"id": "cas-76a84b12"
+},
+{
+"type": "case",
+"text": "Une boisson « booste la concentration » selon une étude où les participants savaient qu'ils recevaient la boisson et l'avaient choisie eux-mêmes.",
+"answer": "Effet placebo",
+"note": "Sans groupe recevant une fausse boisson, on ne peut pas séparer l'effet de la boisson de l'effet de l'attente.",
+"deck": "cas",
+"id": "cas-b1421f90"
+},
+{
+"type": "case",
+"text": "Les enfants qui ont beaucoup de livres à la maison ont de meilleures notes. Une ville décide d'envoyer des livres à toutes les familles en espérant augmenter les notes.",
+"answer": "Variable cachée",
+"note": "Les familles qui ont beaucoup de livres ont souvent aussi plus de temps, d'argent ou de diplômes ; ce sont peut-être ces facteurs qui comptent.",
+"deck": "cas",
+"id": "cas-13dd95f3"
+},
+{
+"type": "case",
+"text": "Une seule petite étude, jamais refaite, annonce qu'une posture de deux minutes change le niveau d'hormones. Tout le monde en parle.",
+"answer": "Réplication",
+"note": "Un résultat isolé et spectaculaire doit être retrouvé par d'autres équipes avant qu'on s'y fie.",
+"deck": "cas",
+"id": "cas-0ceb7edf"
+},
+{
+"type": "case",
+"text": "Avant de lancer son entreprise, Samia réunit son équipe et demande : « Imaginons qu'on ait fait faillite dans deux ans. Qu'est-ce qui aurait mal tourné ? »",
+"answer": "Pré-mortem",
+"note": "Imaginer l'échec à l'avance fait apparaître des risques que personne n'osait évoquer.",
+"deck": "cas",
+"id": "cas-6ad07366"
+},
+{
+"type": "case",
+"text": "Un article affirme que 50 000 boulangers travaillent dans une ville de 100 000 habitants. Théo calcule rapidement qu'il faudrait que la moitié des habitants fasse du pain.",
+"answer": "Estimation de Fermi",
+"note": "Un calcul rapide par ordre de grandeur suffit à repérer un chiffre impossible.",
+"deck": "cas",
+"id": "cas-385e81c5"
+},
+{
+"type": "case",
+"text": "Avant de répondre à sa collègue, Mia dit : « Si je résume, ton argument le plus fort, c'est que le projet coûtera moins cher sur cinq ans. C'est bien ça ? »",
+"answer": "Homme d'acier",
+"note": "Elle reformule l'argument dans sa meilleure version avant d'y répondre.",
+"deck": "cas",
+"id": "cas-ecb68155"
+},
+{
+"type": "case",
+"text": "Sa voisine ne lui a pas dit bonjour ce matin ; Karim pense qu'elle lui en veut. En fait, elle n'avait pas ses lunettes.",
+"answer": "Rasoir de Hanlon",
+"note": "L'explication la plus banale est souvent la bonne.",
+"deck": "cas",
+"id": "cas-77b3e42f"
+},
+{
+"type": "case",
+"text": "Léo hésite à accepter un deuxième travail le soir pour 400 € par mois. Il réalise que cela lui coûterait ses entraînements et ses soirées avec ses enfants.",
+"answer": "Coût d'opportunité",
+"note": "Le vrai prix d'un choix inclut ce à quoi on renonce.",
+"deck": "cas",
+"id": "cas-aa6b45b0"
+},
+{
+"type": "case",
+"text": "Une ville rend les parkings du centre gratuits pour aider les commerces. Résultat : les places sont toujours occupées par les mêmes voitures et les clients ne trouvent plus où se garer.",
+"answer": "Effets de second ordre",
+"note": "Une mesure a des conséquences indirectes qu'il faut anticiper.",
+"deck": "cas",
+"id": "cas-dc2243ca"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Favoritisme de groupe",
+"def": "Juger plus favorablement les membres de son propre groupe que les autres.",
+"ex": "Trouver normal qu'un joueur de son équipe fasse une faute, mais scandaleux qu'un adversaire fasse la même.",
+"id": "biais-247298e4"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Effet du témoin",
+"def": "Plus il y a de témoins d'une situation d'urgence, moins chacun se sent obligé d'intervenir.",
+"ex": "Dans une foule, chacun pense que quelqu'un d'autre a déjà appelé les secours.",
+"id": "biais-c4ce00d3"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Effet de récence",
+"def": "Se souvenir mieux et donner plus de poids aux dernières informations reçues.",
+"ex": "Juger toute l'année d'un collègue sur ses deux dernières semaines.",
+"id": "biais-42eb0458"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Effet de primauté",
+"def": "Donner plus de poids aux premières informations reçues.",
+"ex": "La première impression en entretien colore tout le reste.",
+"id": "biais-6a9fa1f8"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Illusion de contrôle",
+"def": "Croire qu'on influence des événements qui relèvent du hasard.",
+"ex": "Lancer les dés plus fort quand on veut un grand nombre.",
+"id": "biais-25dc55ef"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Pensée de groupe",
+"def": "Quand un groupe cherche tellement l'accord qu'il étouffe les doutes et prend de mauvaises décisions.",
+"ex": "Personne n'ose dire que le projet est trop risqué, parce que tout le monde semble d'accord.",
+"id": "biais-da58fe2c"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Angle mort des biais",
+"def": "Voir facilement les biais des autres, mais se croire soi-même peu influencé.",
+"ex": "« Moi, la publicité ne me fait aucun effet. »",
+"id": "biais-8a7106ea"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Effet leurre",
+"def": "Une troisième option, faite pour être moins bonne, rend l'une des deux autres plus attirante.",
+"ex": "Un popcorn moyen presque aussi cher que le grand fait choisir le grand.",
+"id": "biais-e6796b99"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Paréidolie",
+"def": "Voir des formes familières, souvent des visages, là où il n'y a que du hasard.",
+"ex": "Un visage dans une prise électrique ou dans les nuages.",
+"id": "biais-e42abe33"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Illusion de la main chaude",
+"def": "Croire qu'une réussite en appelle d'autres, même quand chaque essai est indépendant.",
+"ex": "« Il a marqué trois paniers, passez-lui le ballon, il est en feu ! »",
+"id": "biais-f7bc2030"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Avant donc à cause de",
+"def": "Croire que ce qui arrive après un événement est causé par lui.",
+"ex": "« J'ai porté mon pull porte-bonheur et on a gagné : c'est grâce au pull. »",
+"id": "sophismes-cb5cd92a"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Le vrai Écossais",
+"def": "Changer la définition d'un groupe pour écarter un contre-exemple gênant.",
+"ex": "« Aucun vrai cycliste ne roule sur le trottoir. » « Mon voisin le fait. » « Alors ce n'est pas un vrai cycliste. »",
+"id": "sophismes-1ce7899c"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Tireur d'élite texan",
+"def": "Choisir après coup les données qui vont dans son sens, comme on peindrait la cible autour des impacts.",
+"ex": "Repérer une poignée de cas groupés et en tirer une règle, sans regarder tous les autres.",
+"id": "sophismes-e4da32e2"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Appel à la nouveauté",
+"def": "Croire qu'une chose est meilleure parce qu'elle est récente.",
+"ex": "« C'est la toute nouvelle méthode, donc elle marche mieux. »",
+"id": "sophismes-7142449c"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Sophisme génétique",
+"def": "Juger une idée sur son origine plutôt que sur ses arguments.",
+"ex": "« Cette idée vient d'une entreprise, donc elle est forcément fausse. »",
+"id": "sophismes-235b0e7f"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Appel à la peur",
+"def": "Faire accepter une idée en effrayant plutôt qu'en prouvant.",
+"ex": "« Si tu n'achètes pas cette alarme, tu seras cambriolé cette année. »",
+"id": "sophismes-d9ab4050"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Équivoque",
+"def": "Jouer sur deux sens d'un même mot au milieu d'un raisonnement.",
+"ex": "« Les lois de la nature ne se discutent pas ; or la loi sur les impôts est une loi ; donc elle ne se discute pas. »",
+"id": "sophismes-b93f9215"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Marge d'erreur",
+"def": "L'écart possible entre le résultat d'un sondage et la réalité, dû au hasard de l'échantillon.",
+"ex": "51 % contre 49 % avec une marge de 3 points : on ne peut pas dire qui est en tête.",
+"id": "chiffres-f954d980"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Valeur aberrante",
+"def": "Une donnée très éloignée des autres, qui peut fausser une moyenne.",
+"ex": "Un milliardaire entre dans un bar : le revenu moyen explose, la médiane bouge à peine.",
+"id": "chiffres-b679baf5"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Significatif n'est pas important",
+"def": "Un effet « statistiquement significatif » peut être minuscule dans la vie réelle.",
+"ex": "Une pilule qui fait perdre 200 g en un an peut être « significative » sur 10 000 personnes.",
+"id": "chiffres-ae14abc9"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Fausse précision",
+"def": "Un chiffre très précis donne une impression de sérieux qu'il ne mérite pas.",
+"ex": "« 73,4 % des gens » sur un sondage de 30 personnes.",
+"id": "chiffres-55de613d"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Revue par les pairs",
+"def": "Avant d'être publiée, une étude est relue et critiquée par d'autres spécialistes du domaine.",
+"ex": "Une prépublication n'a pas encore passé cette étape.",
+"id": "methode-24fe146d"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Étude d'observation",
+"def": "On observe des gens sans changer leur situation : elle montre des liens, pas des causes.",
+"ex": "Les buveurs de café vivent plus longtemps ? Peut-être parce qu'ils ont d'autres habitudes.",
+"id": "methode-3b30b37b"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Effet nocebo",
+"def": "Ressentir des effets négatifs parce qu'on s'y attend, même avec un produit sans effet.",
+"ex": "Lire la longue liste d'effets secondaires et en ressentir certains avec une pilule de sucre.",
+"id": "methode-9c4560f4"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Préenregistrement",
+"def": "Annoncer à l'avance ce qu'on va mesurer et comment, pour ne pas choisir après coup les résultats qui arrangent.",
+"ex": "Les essais cliniques sérieux sont enregistrés avant de commencer.",
+"id": "methode-b052db31"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Échantillon représentatif",
+"def": "Un groupe étudié qui ressemble à la population sur laquelle on veut conclure.",
+"ex": "Un sondage fait seulement à la sortie d'un stade ne dit rien de tout le pays.",
+"id": "methode-646c7503"
+},
+{
+"type": "concept",
+"deck": "outils",
+"name": "Principe de charité",
+"def": "Comprendre l'argument de l'autre dans sa version la plus raisonnable avant d'y répondre.",
+"ex": "« Si je comprends bien, tu veux dire que… c'est bien ça ? »",
+"id": "outils-0662c3d7"
+},
+{
+"type": "concept",
+"deck": "outils",
+"name": "Lecture latérale",
+"def": "Pour juger une source, quitter la page et regarder ce que d'autres sources fiables en disent.",
+"ex": "Avant de partager un article, chercher le nom du site dans un nouvel onglet.",
+"id": "outils-318fdd9e"
+},
+{
+"type": "concept",
+"deck": "outils",
+"name": "Doute méthodique",
+"def": "Mettre volontairement en doute ce qu'on croit savoir, pour ne garder que ce qui résiste.",
+"ex": "La démarche de Descartes dans le Discours de la méthode.",
+"id": "outils-cb166aa3"
+},
+{
+"type": "concept",
+"deck": "outils",
+"name": "Expérience de pensée",
+"def": "Imaginer une situation pour tester une idée, sans la réaliser.",
+"ex": "Einstein s'imaginant chevaucher un rayon de lumière.",
+"id": "outils-308404d2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Dans une rue animée, un homme fait un malaise. Des dizaines de passants le voient, mais personne n'appelle les secours.",
+"answer": "Effet du témoin",
+"note": "Chacun pense qu'un autre va agir. Le bon réflexe : désigner une personne précise pour appeler.",
+"id": "cas-e5808e09"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Au cinéma, le popcorn moyen coûte presque autant que le grand. Presque tout le monde prend le grand.",
+"answer": "Effet leurre",
+"note": "Le moyen n'est pas fait pour être acheté : il sert à rendre le grand avantageux.",
+"id": "cas-b97989ac"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "« J'ai pris ce sirop et le lendemain mon rhume allait mieux : c'est la preuve qu'il marche. »",
+"answer": "Avant donc à cause de",
+"note": "Un rhume guérit le plus souvent tout seul, sirop ou pas : l'amélioration serait sans doute venue de toute façon.",
+"id": "cas-90a761c5"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En réunion, personne n'ose dire que le planning est irréaliste, car le chef et tous les autres ont l'air enthousiastes.",
+"answer": "Pensée de groupe",
+"note": "Donner la parole à quelqu'un chargé de critiquer le projet aide à l'éviter.",
+"id": "cas-facaa405"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Un sondage donne 52 % pour le oui et 48 % pour le non, avec une marge d'erreur de 3 points. Un journal titre : « Le oui gagnera ».",
+"answer": "Marge d'erreur",
+"note": "Avec cette marge, les deux résultats peuvent s'inverser.",
+"id": "cas-651b52d9"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "« Je suis sûr que les autres sont influencés par la publicité, mais pas moi. »",
+"answer": "Angle mort des biais",
+"note": "Presque tout le monde pense être moins influencé que la moyenne : c'est impossible pour tous.",
+"id": "cas-668d112f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Avant de partager un article choc venu d'un site inconnu, Yanis tape le nom du site dans un moteur de recherche.",
+"answer": "Lecture latérale",
+"note": "C'est ce que font les vérificateurs de faits professionnels : ils sortent de la page.",
+"id": "cas-386975f2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Un ami tire trois fois pile à la suite et dit : « Je suis en forme, je vais encore faire pile. »",
+"answer": "Illusion de la main chaude",
+"note": "Chaque lancer est indépendant : la pièce ne se souvient de rien.",
+"id": "cas-bf788264"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "« Aucun vrai amateur de vin ne met de glaçons. » « Mon oncle, grand amateur, en met l'été. » « Alors ce n'est pas un vrai amateur. »",
+"answer": "Le vrai Écossais",
+"note": "La définition change juste pour écarter le contre-exemple.",
+"id": "cas-78bb8cc2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Une étude montre qu'un produit fait baisser un chiffre de façon « significative » : de 0,1 %, sur 50 000 personnes.",
+"answer": "Significatif n'est pas important",
+"note": "Significatif veut dire « probablement pas dû au hasard », pas « grand ».",
+"id": "cas-b5779898"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Après avoir lu la notice, Emma ressent des maux de tête avec un comprimé qui, elle l'apprendra ensuite, ne contenait que du sucre.",
+"answer": "Effet nocebo",
+"note": "L'attente d'un effet suffit parfois à le faire ressentir.",
+"id": "cas-95a6a284"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Avant de répondre à son collègue qui critique son idée, Sami reformule : « Si je comprends bien, tu crains surtout le coût ? »",
+"answer": "Principe de charité",
+"note": "On répond mieux à un argument quand on l'a compris dans sa meilleure version.",
+"id": "cas-acaa3e47"
+}
+]
+}
