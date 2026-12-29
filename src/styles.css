@@ -1001,3 +1001,13 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .ms-reward { margin: 10px 0; }
 .ms-win { margin: 0 0 8px; font-size: 15px; }
 .ms-next { margin: 4px 0 8px; font-size: 14px; color: var(--muted); }
+
+/* Tâche 18 : sensations de réussite (560 ms au plus) */
+.ch-cheer { position: relative; display: block; width: 72px; height: 0; margin: 0 auto; overflow: visible; pointer-events: none; z-index: 2; }
+.ch-ring { position: absolute; inset: 18px; border-radius: 50%; border: 3px solid var(--sage, #8fa88c); opacity: 0; animation: ch-ring 560ms ease-out forwards; }
+.ch-dot { position: absolute; left: 33px; top: 33px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent, #8b2e24); opacity: 0; transform: rotate(var(--a)) translateY(0); animation: ch-dot 560ms cubic-bezier(.2,.7,.3,1) forwards; }
+.ch-dot:nth-child(odd) { background: var(--sage, #8fa88c); }
+.ch-palier .ch-ring { border-color: var(--accent, #8b2e24); }
+@keyframes ch-ring { 0% { opacity: .9; transform: scale(.3); } 100% { opacity: 0; transform: scale(1.4); } }
+@keyframes ch-dot { 0% { opacity: 1; transform: rotate(var(--a)) translateY(0) scale(1); } 100% { opacity: 0; transform: rotate(var(--a)) translateY(-30px) scale(.6); } }
+@media (prefers-reduced-motion: reduce) { .ch-cheer { display: none; } }

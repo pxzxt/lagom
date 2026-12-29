@@ -6,6 +6,8 @@
 // 2. Toujours un objectif à moins de 10 actions, calculé sur les vraies données de l'appareil
 //    (mots d'une langue, cartes d'un savoir, séances de corps, défis relevés, ou la jauge elle-même).
 import { loadEvents, langStatus, knowStatus, today, addDays, parseDay } from './life.js';
+import { useState } from 'preact/hooks';
+import { Cheer } from './celebrate.jsx';
 
 export const WEEK_GOAL = 10, GIFT = 2;
 const MILESTONES = [10, 25, 50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1500, 2000, 3000];
@@ -55,12 +57,21 @@ export function nearGoal(profile, { events = loadEvents(), training = read('lago
   return { ...ok[0], label: ok[0].text(ok[0].left) };
 }
 
+// palier (tâche 18) : une seule fois par semaine, quand la semaine vient d'être remplie
+function firstFull(full) {
+  if (!full) return false;
+  const w = weekStart();
+  try { if (localStorage.getItem('lagom-cheer-week') === w) return false; localStorage.setItem('lagom-cheer-week', w); } catch (e) { return false; }
+  return true;
+}
 export function WeekGoal({ profile }) {
   const g = weekGauge(profile);
   const near = nearGoal(profile);
   const full = g.value >= g.goal;
+  const [cheer] = useState(() => firstFull(full));
   return (
     <section class="paper sh-box wk" aria-label="Ta semaine">
+      {cheer && <Cheer kind="palier" />}
       <div class="wk-head"><p class="sh-kicker">Ta semaine</p><p class="wk-n num">{g.value} / {g.goal}</p></div>
       <div class="wk-bar" role="progressbar" aria-valuemin="0" aria-valuemax={g.goal} aria-valuenow={g.value}>
         {Array.from({ length: g.goal }, (_, i) => <i class={i < g.gift ? 'gift' : i < g.value ? 'on' : ''} />)}

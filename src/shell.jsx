@@ -32,6 +32,7 @@ import { PrivacyScreen, TestersScreen } from './privacy.jsx';
 import { GuideSays } from './guide.jsx';
 import { SleepEntry, MorningEntry } from './sleepmode.jsx';
 import { MissionSteps, MissionReward } from './mission.jsx';
+import { soundsOn, setSounds, playWin } from './celebrate.jsx';
 import { proposeSit } from './guide.js';
 import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
@@ -614,6 +615,7 @@ function Me({ profile, setProfile }) {
       <AccountBox />
       <BackupBox />
       <StatsBox />
+      <SoundsBox />
       <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
         <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
         <span class="sh-label">Situation</span><Chips label="Situation" options={LIVES} value={profile.life} onChange={set('life')} />
@@ -708,6 +710,15 @@ function BackupBox() {
       <div class="sh-chips"><button class="chip" onClick={() => { const n = restore(pending); setPending(null); setMsg(`${n} éléments restaurés. Lagom redémarre…`); setTimeout(() => location.reload(), 900); }}>Remplacer par cette sauvegarde</button>
       <button class="chip" onClick={() => setPending(null)}>Annuler</button></div></div>}
     {msg && <p class="sh-note" aria-live="polite" style="margin:8px 0 0">{msg}</p>}
+  </section>;
+}
+
+function SoundsBox() {
+  const [v, setV] = useState(soundsOn() ? 'on' : 'off');
+  const pick = (k) => { setSounds(k === 'on'); setV(k); if (k === 'on') playWin('fin'); };
+  return <section class="paper sh-box" id="sons"><h2 class="sh-h2">Sons de réussite</h2>
+    <Chips label="Sons de réussite" options={[['on', 'Oui'], ['off', 'Non']]} value={v} onChange={pick} />
+    <p class="sh-note" style="margin:6px 0 0">Un petit son seulement quand tu finis une activité, une mission ou ta semaine. Jamais à d’autres moments. Coupé au départ : l’app ne peut pas savoir si ton téléphone est en silencieux.</p>
   </section>;
 }
 

@@ -362,3 +362,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Constat : après un défi relevé, `dailyChallenge()` l'exclut aussitôt (30 jours) et en montre un autre ; l'ancien message « Relevé… » ne s'affichait donc presque jamais. La récompense est gardée en mémoire et s'affiche au-dessus de la mission suivante. Pas touché à la logique de choix des défis.
 - Exécuté : build OK ; mission.py, foryou.py, plan.py, goal.py, shell.py errors [].
 - Reste : les défis envoyés par un ami (circle.jsx) n'ont pas encore les étapes ; les photos-souvenirs ne sont pas encore dans l'export (comme les photos de la marche d'émerveillement, IndexedDB).
+
+## 29/12/2026 14:58 → 15:02 — tâche 18 (sensations de réussite)
+- Fait : `src/celebrate.jsx`, branché dans surprise.jsx (fin de toute activité) et goal.jsx (palier de la semaine), réglage `SoundsBox` dans Moi → Mon profil, styles `.ch-*`, test `tools/tests/celebrate.py`.
+- Choix : sons coupés par défaut (la consigne dit « coupés si le téléphone est en silencieux quand c'est détectable » ; sur le web ça ne l'est pas, donc on ne sonne pas sans accord). Pas de fichier audio : notes synthétisées, rien à télécharger.
+- Exécuté : build OK ; celebrate.py, goal.py, surprise.py, shell.py errors [].
+- Reste : les fins d'activités du catalogue (minuteur « J'ai fini » sur Maintenant) n'ont pas l'écran de fin commun, donc pas d'animation ; à brancher si on veut.
