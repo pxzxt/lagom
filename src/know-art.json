@@ -1226,6 +1226,604 @@
 "event": "Le tableau de Banksy s'autodétruit en pleine vente",
 "note": "« Girl with Balloon » devient « Love is in the Bin ».",
 "id": "dates-2a1d6f79"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste a gravé ou dessiné des écritures et griffonnages sur de grandes toiles, souvent comparés à des tableaux noirs ?",
+"a": "Cy Twombly",
+"wrong": [
+"Mark Rothko",
+"Franz Kline",
+"Robert Rauschenberg"
+],
+"note": "Ses « Blackboard paintings » des années 60 ressemblent à des boucles d'écriture à la craie. L'une a dépassé 70 millions de dollars en 2015.",
+"id": "contemporain-d3f435ae"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qu'a fait Robert Rauschenberg avec un dessin de Willem de Kooning en 1953 ?",
+"a": "Il l'a effacé, avec son accord",
+"wrong": [
+"Il l'a brûlé",
+"Il l'a signé",
+"Il l'a découpé"
+],
+"note": "« Erased de Kooning Drawing » : un mois de gomme. De Kooning avait choisi un dessin difficile à effacer exprès.",
+"id": "contemporain-9cb17ca8"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que peignait Agnes Martin, presque toute sa vie ?",
+"a": "Des grilles et des bandes très douces",
+"wrong": [
+"Des portraits",
+"Des paysages de neige",
+"Des scènes de rue"
+],
+"note": "Des lignes tracées à la main sur fond pâle. Elle voulait peindre l'innocence et la joie, pas des formes.",
+"id": "contemporain-87d103f6"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste japonaise couvre des salles entières de fils rouges ou noirs ?",
+"a": "Chiharu Shiota",
+"wrong": [
+"Yayoi Kusama",
+"Mariko Mori",
+"Yoko Ono"
+],
+"note": "Ses fils tissés comme des toiles d'araignée parlent de mémoire et de liens. Elle a représenté le Japon à la Biennale de Venise en 2015.",
+"id": "contemporain-343508ee"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste photographie des foules et collait des portraits géants dans les villes, comme sur la pyramide du Louvre ?",
+"a": "JR",
+"wrong": [
+"Invader",
+"Banksy",
+"Shepard Fairey"
+],
+"note": "En 2016, il a fait « disparaître » la pyramide du Louvre en l'habillant d'une photo de l'ancien palais.",
+"id": "contemporain-2e55601f"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste a créé l'affiche « Hope » de Barack Obama en 2008 ?",
+"a": "Shepard Fairey",
+"wrong": [
+"Banksy",
+"Kehinde Wiley",
+"Keith Haring"
+],
+"note": "Fondateur de la marque OBEY, née d'un autocollant du catcheur André le Géant.",
+"id": "contemporain-5592d17c"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste française suit des inconnus ou se fait suivre par un détective pour en faire des œuvres ?",
+"a": "Sophie Calle",
+"wrong": [
+"Annette Messager",
+"Orlan",
+"Louise Bourgeois"
+],
+"note": "Dans « La Filature » (1981), sa mère avait engagé un détective pour la suivre ; elle exposait ensuite son rapport et ses photos.",
+"id": "contemporain-7efc140d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que représentent les « Flowers » et les ballons géants de Takashi Murakami ?",
+"a": "Un art « superflat » mêlant manga et art japonais ancien",
+"wrong": [
+"Des œuvres religieuses",
+"Des paysages réalistes",
+"Des affiches politiques"
+],
+"note": "Il a collaboré avec Louis Vuitton et le rappeur Kanye West, brouillant art et mode.",
+"id": "contemporain-62208923"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel peintre britannique peignait des corps nus massifs et sans complaisance, petit-fils de Sigmund Freud ?",
+"a": "Lucian Freud",
+"wrong": [
+"Francis Bacon",
+"David Hockney",
+"Frank Auerbach"
+],
+"note": "Il a même peint la reine Élisabeth II en 2001, dans un petit portrait très discuté.",
+"id": "contemporain-0d2e1bea"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel peintre irlandais a peint des papes hurlants d'après Vélasquez ?",
+"a": "Francis Bacon",
+"wrong": [
+"Lucian Freud",
+"Jack B. Yeats",
+"Gerhard Richter"
+],
+"note": "Son atelier londonien, d'un désordre légendaire, a été reconstitué pièce par pièce à Dublin.",
+"id": "contemporain-983ba2d6"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que fait l'artiste Olafur Eliasson avec « The Weather Project » à la Tate en 2003 ?",
+"a": "Un faux soleil géant dans une brume",
+"wrong": [
+"Une pluie artificielle",
+"Une forêt de glace",
+"Un arc-en-ciel au plafond"
+],
+"note": "Les visiteurs s'allongeaient au sol pour se voir dans un miroir au plafond. Plus de 2 millions de personnes sont venues.",
+"id": "contemporain-8496b59b"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle artiste américaine a peint des fleurs en très gros plan et les paysages du Nouveau-Mexique ?",
+"a": "Georgia O'Keeffe",
+"wrong": [
+"Agnes Martin",
+"Frida Kahlo",
+"Mary Cassatt"
+],
+"note": "Sa toile « Jimson Weed/White Flower No. 1 » a été vendue 44,4 millions de dollars en 2014, record pour une femme à l'époque.",
+"id": "contemporain-04adc1c1"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste a créé l'énorme haricot en miroir « Cloud Gate », à Chicago ?",
+"a": "Anish Kapoor",
+"wrong": [
+"Jeff Koons",
+"Richard Serra",
+"Claes Oldenburg"
+],
+"note": "Les habitants l'ont tout de suite surnommé « The Bean ». Il pèse environ 100 tonnes.",
+"id": "contemporain-80a76ead"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que faisait Richard Serra avec l'acier ?",
+"a": "D'immenses plaques courbes dans lesquelles on marche",
+"wrong": [
+"Des bijoux",
+"Des robots",
+"Des petites statuettes"
+],
+"note": "Son œuvre « La Matière du temps » occupe une salle entière du Guggenheim de Bilbao.",
+"id": "contemporain-d91e3acd"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Comment s'appelle le musée au bâtiment de titane conçu par Frank Gehry ?",
+"a": "Le Guggenheim de Bilbao",
+"wrong": [
+"La Fondation Louis Vuitton",
+"Le Getty Center",
+"Le MoMA"
+],
+"note": "Ouvert en 1997, il a tellement transformé la ville qu'on parle d'« effet Bilbao ».",
+"id": "contemporain-43b5874d"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quelle œuvre de Banksy est apparue sur le mur de séparation en Cisjordanie en 2005, entre autres ?",
+"a": "Une fillette fouillant un soldat",
+"wrong": [
+"Un rat géant",
+"Une Joconde",
+"Un astronaute"
+],
+"note": "Il a même ouvert en 2017 un hôtel face au mur, le Walled Off Hotel, avec « la pire vue du monde ».",
+"id": "contemporain-902ed4c0"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel sculpteur américain fait des œuvres géantes d'objets du quotidien, comme une pince à linge de 14 m ?",
+"a": "Claes Oldenburg",
+"wrong": [
+"Jeff Koons",
+"Alexander Calder",
+"Richard Serra"
+],
+"note": "Sa « Clothespin » est à Philadelphie. Il a travaillé avec sa femme, Coosje van Bruggen.",
+"id": "contemporain-39290e6b"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Qui a inventé le mobile, la sculpture suspendue qui bouge avec l'air ?",
+"a": "Alexander Calder",
+"wrong": [
+"Marcel Duchamp",
+"Jean Tinguely",
+"Joan Miró"
+],
+"note": "Le mot « mobile » a été trouvé par Duchamp en 1931 pour désigner ses œuvres.",
+"id": "contemporain-0b2c5712"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Quel artiste suisse fabriquait des machines absurdes qui s'autodétruisaient ?",
+"a": "Jean Tinguely",
+"wrong": [
+"Alberto Giacometti",
+"Paul Klee",
+"Daniel Spoerri"
+],
+"note": "« Hommage à New York » (1960) s'est détruite elle-même dans le jardin du MoMA. Un musée lui est consacré à Bâle.",
+"id": "contemporain-af2f88fa"
+},
+{
+"type": "fact",
+"deck": "contemporain",
+"q": "Que représentent les « Tableaux-pièges » de Daniel Spoerri ?",
+"a": "Des restes de repas collés sur la table, accrochés au mur",
+"wrong": [
+"Des pièges à souris",
+"Des trompe-l'œil",
+"Des cartes à jouer"
+],
+"note": "Assiettes, verres et mégots figés tels quels : un instant de vie ordinaire devient œuvre.",
+"id": "contemporain-29779cdb"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre suisse a dit que « l'art ne reproduit pas le visible, il rend visible » ?",
+"a": "Paul Klee",
+"wrong": [
+"Ferdinand Hodler",
+"Félix Vallotton",
+"Le Corbusier"
+],
+"note": "Né près de Berne, il a enseigné au Bauhaus. Le Zentrum Paul Klee de Berne garde environ 4 000 de ses œuvres.",
+"id": "modernes-166ff8f1"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a coupé une partie de son oreille en 1888 ?",
+"a": "Vincent van Gogh",
+"wrong": [
+"Paul Gauguin",
+"Edvard Munch",
+"Egon Schiele"
+],
+"note": "C'était à Arles, après une dispute avec Gauguin. Il s'est peint ensuite avec un bandage.",
+"id": "modernes-57c7e154"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre est parti vivre à Tahiti en 1891 ?",
+"a": "Paul Gauguin",
+"wrong": [
+"Henri Matisse",
+"Paul Cézanne",
+"Henri Rousseau"
+],
+"note": "Il cherchait un monde « primitif » ; ses toiles colorées de Polynésie ont influencé les fauves.",
+"id": "modernes-9e69bacc"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre autodidacte, appelé « le Douanier », peignait des jungles qu'il n'avait jamais vues ?",
+"a": "Henri Rousseau",
+"wrong": [
+"Henri Matisse",
+"Paul Gauguin",
+"Maurice Utrillo"
+],
+"note": "Il s'inspirait du Jardin des plantes de Paris. Picasso a organisé un banquet en son honneur en 1908.",
+"id": "modernes-0eca161e"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a découpé du papier gouaché pour faire « Les Nus bleus » à la fin de sa vie ?",
+"a": "Henri Matisse",
+"wrong": [
+"Pablo Picasso",
+"Joan Miró",
+"Fernand Léger"
+],
+"note": "Malade et en fauteuil, il « dessinait avec des ciseaux ». Il appelait cela « découper dans la couleur ».",
+"id": "modernes-cbb22ccf"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre autrichien est connu pour des corps tordus et nerveux, mort à 28 ans en 1918 ?",
+"a": "Egon Schiele",
+"wrong": [
+"Gustav Klimt",
+"Oskar Kokoschka",
+"Koloman Moser"
+],
+"note": "Il est mort de la grippe espagnole trois jours après sa femme, enceinte.",
+"id": "modernes-486baa40"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Que représentent les nombreuses toiles de « Nymphéas » de Monet ?",
+"a": "Le bassin de son jardin à Giverny",
+"wrong": [
+"La Seine à Paris",
+"La mer en Normandie",
+"Un lac suisse"
+],
+"note": "Les grandes toiles de l'Orangerie, à Paris, ont été données à l'État au lendemain de l'armistice de 1918.",
+"id": "modernes-d173c6f8"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quelle peintre impressionniste a été la première femme à exposer avec le groupe ?",
+"a": "Berthe Morisot",
+"wrong": [
+"Mary Cassatt",
+"Suzanne Valadon",
+"Eva Gonzalès"
+],
+"note": "Elle a participé à la première exposition de 1874. Elle était la belle-sœur de Manet.",
+"id": "modernes-79ddaab7"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel tableau de Manet a fait scandale au Salon des refusés de 1863 ?",
+"a": "« Le Déjeuner sur l'herbe »",
+"wrong": [
+"« Olympia »",
+"« Le Fifre »",
+"« Un bar aux Folies Bergère »"
+],
+"note": "Une femme nue pique-nique avec deux hommes habillés : le public a été choqué par la scène, contemporaine et sans prétexte mythologique.",
+"id": "modernes-d1ba5184"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel artiste espagnol a peint « La Persistance de la mémoire », avec des montres molles ?",
+"a": "Salvador Dalí",
+"wrong": [
+"Joan Miró",
+"Pablo Picasso",
+"Francis Picabia"
+],
+"note": "La toile est petite : environ 24 × 33 cm. Elle est au MoMA de New York.",
+"id": "modernes-9fbbe129"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre néerlandais a peint des grilles de lignes noires et de carrés rouges, jaunes et bleus ?",
+"a": "Piet Mondrian",
+"wrong": [
+"Theo van Doesburg",
+"Kasimir Malevitch",
+"Josef Albers"
+],
+"note": "Yves Saint Laurent a repris ses compositions sur une célèbre robe en 1965.",
+"id": "modernes-48b5e362"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel peintre a fait des « Combine paintings » mêlant toile, objets et même une chèvre empaillée ?",
+"a": "Robert Rauschenberg",
+"wrong": [
+"Jasper Johns",
+"Andy Warhol",
+"Jim Dine"
+],
+"note": "« Monogram » (1959) : une chèvre angora entourée d'un pneu, posée sur une toile.",
+"id": "modernes-e1464aaf"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel artiste a peint un drapeau américain avec de la cire mêlée à de la peinture en 1954 ?",
+"a": "Jasper Johns",
+"wrong": [
+"Andy Warhol",
+"Robert Indiana",
+"Roy Lichtenstein"
+],
+"note": "Il raconte en avoir rêvé. La technique à l'encaustique laisse voir les bouts de journaux dessous.",
+"id": "modernes-85430647"
+},
+{
+"type": "fact",
+"deck": "modernes",
+"q": "Quel artiste reproduisait des cases de bandes dessinées avec des points d'imprimerie peints ?",
+"a": "Roy Lichtenstein",
+"wrong": [
+"Andy Warhol",
+"Keith Haring",
+"Tom Wesselmann"
+],
+"note": "Les points Ben-Day imitaient l'impression bon marché des comics. « Whaam! » est à la Tate.",
+"id": "modernes-f03adc9f"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre flamand a peint « Les Époux Arnolfini » avec un miroir où il s'est glissé ?",
+"a": "Jan van Eyck",
+"wrong": [
+"Pieter Bruegel",
+"Hans Memling",
+"Rogier van der Weyden"
+],
+"note": "Au-dessus du miroir, il a écrit « Jan van Eyck fut ici. 1434 », comme une signature de témoin.",
+"id": "maitres-9f5e8b36"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre a créé « Le Jardin des délices », plein de créatures étranges ?",
+"a": "Jérôme Bosch",
+"wrong": [
+"Pieter Bruegel",
+"Albrecht Dürer",
+"Matthias Grünewald"
+],
+"note": "Vers 1500. Le triptyque est au Prado, à Madrid. On y trouve même une partition peinte sur des fesses.",
+"id": "maitres-64ea52c3"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre espagnol a peint « Les Ménines », où il apparaît lui-même avec son pinceau ?",
+"a": "Diego Vélasquez",
+"wrong": [
+"Francisco de Goya",
+"Le Greco",
+"Murillo"
+],
+"note": "Le roi et la reine se reflètent dans un miroir au fond : on ne sait pas vraiment qui regarde qui.",
+"id": "maitres-40c75058"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre espagnol a peint une série de « peintures noires » sur les murs de sa maison ?",
+"a": "Francisco de Goya",
+"wrong": [
+"Diego Vélasquez",
+"Le Greco",
+"Zurbarán"
+],
+"note": "Dont « Saturne dévorant un de ses fils ». Elles ont été transférées sur toile et sont au Prado.",
+"id": "maitres-6f592b66"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel artiste allemand de la Renaissance a gravé un rhinocéros sans l'avoir jamais vu ?",
+"a": "Albrecht Dürer",
+"wrong": [
+"Hans Holbein",
+"Lucas Cranach",
+"Matthias Grünewald"
+],
+"note": "En 1515, d'après une description et un croquis. Sa gravure, fausse mais célèbre, a servi de modèle pendant des siècles.",
+"id": "maitres-be398b93"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre a réalisé « La Naissance de Vénus », sortant d'un coquillage ?",
+"a": "Sandro Botticelli",
+"wrong": [
+"Raphaël",
+"Titien",
+"Léonard de Vinci"
+],
+"note": "Vers 1485, pour les Médicis. Le tableau est aux Offices, à Florence.",
+"id": "maitres-00c92910"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre de la Renaissance a peint « L'École d'Athènes » au Vatican ?",
+"a": "Raphaël",
+"wrong": [
+"Michel-Ange",
+"Le Pérugin",
+"Titien"
+],
+"note": "Il y aurait donné à Platon le visage de Léonard de Vinci, et à Héraclite celui de Michel-Ange.",
+"id": "maitres-20eebfbb"
+},
+{
+"type": "fact",
+"deck": "maitres",
+"q": "Quel peintre anglais peignait des tempêtes et des ciels de feu, au point de se faire attacher au mât d'un bateau ?",
+"a": "William Turner",
+"wrong": [
+"John Constable",
+"Thomas Gainsborough",
+"William Blake"
+],
+"note": "C'est lui qui le raconte à propos de « Tempête de neige » (1842). Son portrait figure sur le billet de 20 livres.",
+"id": "maitres-3522fbef"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel photographe a fait la célèbre photo « Le Baiser de l'hôtel de ville » ?",
+"a": "Robert Doisneau",
+"wrong": [
+"Henri Cartier-Bresson",
+"Willy Ronis",
+"Brassaï"
+],
+"note": "Elle était mise en scène avec deux figurants, ce que Doisneau a dû reconnaître lors d'un procès dans les années 1990.",
+"id": "formes-b1485079"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Qui a pris la photo du Che Guevara la plus reproduite au monde ?",
+"a": "Alberto Korda",
+"wrong": [
+"Robert Capa",
+"Richard Avedon",
+"Annie Leibovitz"
+],
+"note": "Prise à La Havane en 1960, la photo n'a pas rapporté de droits à Korda pendant des décennies.",
+"id": "formes-89f0a5f7"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel designer français a dessiné le presse-agrumes « Juicy Salif » en forme d'araignée ?",
+"a": "Philippe Starck",
+"wrong": [
+"Pierre Paulin",
+"Jean Prouvé",
+"Ronan Bouroullec"
+],
+"note": "Il dit l'avoir dessiné sur une nappe en mangeant des calamars. Il presse assez mal les citrons, c'est devenu une blague.",
+"id": "formes-2ebff4ac"
+},
+{
+"type": "fact",
+"deck": "formes",
+"q": "Quel couple de designers américains a créé le célèbre fauteuil lounge en cuir et contreplaqué de 1956 ?",
+"a": "Charles et Ray Eames",
+"wrong": [
+"Florence et Hans Knoll",
+"Alvar et Aino Aalto",
+"Robin et Lucienne Day"
+],
+"note": "Ils voulaient qu'il ressemble à « un gant de baseball bien porté ».",
+"id": "formes-915a41d7"
 }
 ]
 }
