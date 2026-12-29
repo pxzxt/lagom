@@ -839,3 +839,16 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .lb-unit { margin: 6px 0 0; font-size: 13px; }
 .lb-verdict { margin: 10px 0 6px; font-size: 16px; line-height: 1.45; }
 .lb-start { margin-top: 10px; }
+
+/* ---------- Fin en beauté (2) ---------- */
+.sp { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; max-width: 620px; }
+.sp-min { margin: 0; font-size: 18px; color: var(--sage-deep); }
+.sp-gift { display: flex; align-items: center; gap: 14px; text-align: left; min-height: 64px; padding: 12px 18px; border-radius: 16px; border: 1.5px dashed var(--saffron); background: var(--saffron-soft); color: var(--ink); font: inherit; cursor: pointer; }
+.sp-gift strong { display: block; font-size: 17px; }
+.sp-gift em { font-style: normal; font-size: 14px; color: var(--saffron-ink); }
+.sp-gift-i { font-size: 26px; color: var(--saffron-ink); }
+.sp-open { padding: 16px 18px; border-radius: 16px; background: var(--paper); box-shadow: var(--lift); }
+.sp-k { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--saffron-ink); }
+.sp-t { margin: 0; font-size: 17px; line-height: 1.5; }
+.sp-big { margin: 0 0 4px; font-family: var(--serif); font-size: 34px; line-height: 1.1; }
+.sp-n { margin: 8px 0 0; font-size: 15px; color: var(--muted); }

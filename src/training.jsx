@@ -1,5 +1,6 @@
 // Entraînement : a small training app inside Lagom — programmes, a workout player with rest timer,
 // a log with double progression, an exercise library and the principles. French UI. Offline, stored on the device.
+import { Surprise } from './surprise.jsx';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
 import { EX, PROGRAMS, PRINCIPLES } from './training-data.js';
@@ -223,6 +224,7 @@ function Done({ entry, onHome }) {
         {tonnage > 0 && <div class="know-stat"><strong class="num">{Math.round(tonnage)}</strong><span>kg soulevés</span></div>}
       </div>
       <p class="know-sub" style="margin-top:18px">Tout est noté : la prochaine fois, l’app te proposera la bonne charge.</p>
+      <Surprise dom="corps" mins={Math.max(1, entry.mins || 0)} />
       <Btn onClick={onHome} style="margin-top:auto;width:100%;max-width:540px">Retour {Icon.arrow}</Btn>
     </div>
   );

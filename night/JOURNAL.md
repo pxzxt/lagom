@@ -220,3 +220,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/labo.js` (pur, sans import de life.js, testable sous Node), `src/labo.jsx` (encadré dans Moi), bonus dans le moteur classique (`src/life.js`, une ligne + import). Tout dans `lagom-labo`, sur l'appareil ; événements `labo` (start, stop, result avec l'état), sans texte ni zone.
 - Choix pris seuls (réversibles) : mesure de la révision = taux de bonnes réponses aux heures de la condition (le « retenu à J7 » demanderait de suivre chaque carte, à faire plus tard) ; seuils : 30 réponses, 5 jours ou 3 ressentis par semaine ; écarts minimaux 5 points, 0,5 activité par jour, 0,5 de ressenti ; texte « une piste, pas une certitude ». Les moteurs v2 à v4 (en essai) ne lisent pas encore le Labo.
 - Exécuté : build OK ; `labo.mjs` (nouveau) et `labo_ui.py` (nouveau) errors [] ; shell, auto, engine2ui, engine4ui errors [] ; engine2/3/4.mjs, catalog.mjs errors []. Captures téléphone (expérience en cours, verdict) regardées.
+
+## 29/12/2026 06:34 → 06:38 — tâche 2 (surprise après l'effort, fin en beauté)
+- Verrou à 06:34 (5e0e0db).
+- Fait : `src/surprise.jsx`, branché sur les trois écrans de fin existants (langue, savoir, corps) sans les remplacer : leurs textes et boutons ne changent pas (les tests qui attendent « Bien joué. » passent).
+- Choix pris seuls (réversibles) : la surprise est fermée et s'ouvre d'un geste (l'imprévu fait partie de la récompense) ; à la fin d'une série de langue, qui montre déjà un « Le savais-tu ? », la surprise est un mot rare ou une découverte ; une séance de moins d'une minute affiche « 1 min » (même arrondi que la langue). Les fins du mode jeu ne sont pas touchées (pas demandé).
+- Exécuté : build OK ; `surprise.py` (nouveau) errors [] ; `know.py quotidien`, `train.py`, `learnq.py`, `shell.py`, `level2b_ui.py` errors []. Captures téléphone (savoir, mot rare ouvert) et iPad (corps) regardées.

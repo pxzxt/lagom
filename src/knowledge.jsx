@@ -9,6 +9,7 @@ import { localizeModule } from './country.js';
 import { Play, takeDuel } from './play.jsx';
 import { snapIndex } from './lindex.js';
 import { IndexLine } from './lindexui.jsx';
+import { Surprise } from './surprise.jsx';
 import { trackAnswer, track, onceEvery, knowLevel } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 
@@ -434,6 +435,7 @@ function End({ stats, onAgain, onHome, modId }) {
       <h1 class="know-big">Bien joué.</h1>
       <p style="margin:12px 0 0;font-size:19px;color:var(--muted)">{stats.right} sur {stats.total} justes. Ce que tu as raté reviendra bientôt, sous une autre forme.</p>
       <IndexLine modId={modId} />
+      <Surprise dom="savoir" mins={stats.mins || 0} />
       <div style="margin-top:auto;display:flex;gap:12px;flex-wrap:wrap">
         <button class="btn btn-ghost" style="min-width:200px" onClick={onHome}>Arrêter pour aujourd'hui</button>
         <button class="btn btn-primary" style="min-width:260px" onClick={onAgain}>Une autre série {Icon.arrow}</button>
@@ -456,9 +458,9 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   useEffect(() => { try { snapIndex(); } catch (e) {} Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); prefetchImages(m); ref.current = st; setRaw(st); }); }, [id]);
   const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
-  const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, { ...opts, decks: decks.filter((d) => mod.decks.some((x) => x.id === d)) })); setN((k) => k + 1); };
+  const open = (opts) => { setEnd(null); setSession({ ...buildKnowSession(mod, ref.current, { ...opts, decks: decks.filter((d) => mod.decks.some((x) => x.id === d)) }), started: Date.now() }); setN((k) => k + 1); };
   if (playing) return <Play mod={mod} decks={decks} duel={duel} onExit={() => { setPlaying(false); setDuel(null); }} />;
   if (end) return <End modId={id} stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
-  if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
+  if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd({ ...st, mins: session.started ? Math.max(1, Math.round((Date.now() - session.started) / 60000)) : 0 }); }} />;
   return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} decks={decks} setDecks={setDecks} />;
 }
