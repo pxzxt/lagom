@@ -28,7 +28,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Quel nœud la FFME recommande-t-elle pour s'encorder au harnais ?",
+"q": "Quel nœud la FFME recommande-t-elle pour s'encorder au harnais ?",
 "a": "Le nœud de huit tressé",
 "wrong": [
 "Le nœud de chaise simple",
@@ -42,7 +42,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Avec quoi sécurise-t-on le nœud de huit, serré contre lui ?",
+"q": "Avec quoi sécurise-t-on le nœud de huit, serré contre lui ?",
 "a": "Un demi-nœud de pêcheur",
 "wrong": [
 "Un nœud plat",
@@ -56,7 +56,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Qui doit contrôler le nœud d'encordement avant le départ ?",
+"q": "Qui doit contrôler le nœud d'encordement avant le départ ?",
 "a": "Le grimpeur et son partenaire",
 "wrong": [
 "Le grimpeur seul",
@@ -70,7 +70,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Quelles annonces doivent précéder le départ du grimpeur ?",
+"q": "Quelles annonces doivent précéder le départ du grimpeur ?",
 "a": "« Nœud OK ! » et « Assurage OK ! »",
 "wrong": [
 "« Prêt ! » seulement",
@@ -84,7 +84,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "À quoi sert le nœud au bout du brin libre de la corde ?",
+"q": "À quoi sert le nœud au bout du brin libre de la corde ?",
 "a": "À empêcher la corde de sortir du système d'assurage",
 "wrong": [
 "À marquer le milieu de la corde",
@@ -98,7 +98,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Pendant que son grimpeur est dans la voie, que ne doit jamais faire l'assureur ?",
+"q": "Pendant que son grimpeur est dans la voie, que ne doit jamais faire l'assureur ?",
 "a": "Lâcher le brin sous le système de freinage",
 "wrong": [
 "Regarder le grimpeur",
@@ -112,7 +112,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Où l'assureur se place-t-il au pied de la voie ?",
+"q": "Où l'assureur se place-t-il au pied de la voie ?",
 "a": "Proche de la paroi, légèrement décalé de l'axe de la voie",
 "wrong": [
 "À plusieurs mètres en arrière, bien dans l'axe",
@@ -126,7 +126,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Selon la FFME, peut-on assurer assis par terre ?",
+"q": "Selon la FFME, peut-on assurer assis par terre ?",
 "a": "Non, ni assis ni allongé",
 "wrong": [
 "Oui, si la voie est facile",
@@ -140,7 +140,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Pourquoi ne faut-il pas laisser une grande boucle de mou à l'assurage ?",
+"q": "Pourquoi ne faut-il pas laisser une grande boucle de mou à l'assurage ?",
 "a": "Elle peut provoquer une chute jusqu'au sol",
 "wrong": [
 "Elle use la corde plus vite",
@@ -154,7 +154,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "En tête, que se passe-t-il si le grimpeur saute un point d'assurage sans y passer la corde ?",
+"q": "En tête, que se passe-t-il si le grimpeur saute un point d'assurage sans y passer la corde ?",
 "a": "La hauteur de chute augmente",
 "wrong": [
 "Rien, s'il est à l'aise",
@@ -168,7 +168,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Où ne doit pas passer la corde quand on grimpe en tête ?",
+"q": "Où ne doit pas passer la corde quand on grimpe en tête ?",
 "a": "Derrière une jambe",
 "wrong": [
 "Devant le ventre",
@@ -182,7 +182,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Quelle longueur de corde la FFME demande-t-elle en salle (SAE) ?",
+"q": "Quelle longueur de corde la FFME demande-t-elle en salle (SAE) ?",
 "a": "Au moins 2,5 à 3 fois la plus grande hauteur du mur",
 "wrong": [
 "Exactement la hauteur du mur",
@@ -196,7 +196,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "En falaise, lors d'une sortie organisée par la FFME, qui doit porter un casque ?",
+"q": "En falaise, lors d'une sortie organisée par la FFME, qui doit porter un casque ?",
 "a": "Tout le monde : grimpeurs, assureurs et encadrants",
 "wrong": [
 "Seulement le grimpeur en tête",
@@ -210,7 +210,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Avant de lâcher sa longe au relais pour redescendre, que doit attendre le grimpeur ?",
+"q": "Avant de lâcher sa longe au relais pour redescendre, que doit attendre le grimpeur ?",
 "a": "Que l'assureur ait mis la corde en tension",
 "wrong": [
 "Que la voie voisine soit libre",
@@ -224,7 +224,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Que veut dire « Avale ! » entre grimpeur et assureur ?",
+"q": "Que veut dire « Avale ! » entre grimpeur et assureur ?",
 "a": "Reprends de la corde",
 "wrong": [
 "Donne-moi du mou",
@@ -238,7 +238,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Avant de faire une chute volontaire, que doit faire le grimpeur ?",
+"q": "Avant de faire une chute volontaire, que doit faire le grimpeur ?",
 "a": "Prévenir son assureur",
 "wrong": [
 "Rien, l'assureur doit toujours être prêt",
@@ -252,7 +252,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "En bloc, que faut-il vérifier avant de passer sous un autre grimpeur ou d'y attendre ?",
+"q": "En bloc, que faut-il vérifier avant de passer sous un autre grimpeur ou d'y attendre ?",
 "a": "Qu'aucun grimpeur n'est au-dessus de soi",
 "wrong": [
 "Que le tapis est bien propre",
@@ -266,7 +266,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Comment se réceptionner après une chute en bloc ?",
+"q": "Comment se réceptionner après une chute en bloc ?",
 "a": "Sur les pieds, en amortissant avec les jambes, éventuellement en roulant",
 "wrong": [
 "Bras tendus vers le sol",
@@ -280,7 +280,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Selon la FFME, qu'est-ce qui rend la parade inefficace ?",
+"q": "Selon la FFME, qu'est-ce qui rend la parade inefficace ?",
 "a": "L'inexpérience",
 "wrong": [
 "Les chaussons neufs",
@@ -294,7 +294,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Pourquoi ne faut-il jamais mettre un doigt dans l'œil d'un ancrage ?",
+"q": "Pourquoi ne faut-il jamais mettre un doigt dans l'œil d'un ancrage ?",
 "a": "Il peut s'y coincer en cas de chute",
 "wrong": [
 "Ça abîme l'ancrage",
@@ -308,7 +308,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Pourquoi éviter de grimper sur des dégaines laissées en place en falaise ?",
+"q": "Pourquoi éviter de grimper sur des dégaines laissées en place en falaise ?",
 "a": "Soleil et intempéries les usent, surtout le mousqueton du bas",
 "wrong": [
 "Elles appartiennent à d'autres",
@@ -322,7 +322,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Que faire si un maillon rapide de relais paraît très usé ?",
+"q": "Que faire si un maillon rapide de relais paraît très usé ?",
 "a": "Le doubler par une dégaine ou un mousqueton de sécurité et prévenir le gestionnaire",
 "wrong": [
 "Continuer, il tiendra",
@@ -336,7 +336,7 @@
 {
 "type": "fact",
 "deck": "securite",
-"q": "Changer d'appareil d'assurage : quelles sont les deux « règles d'or » de la FFME ?",
+"q": "Changer d'appareil d'assurage : quelles sont les deux « règles d'or » de la FFME ?",
 "a": "Se faire accompagner et progresser petit à petit",
 "wrong": [
 "Lire la boîte et essayer en tête",
@@ -368,7 +368,7 @@
 {
 "type": "fact",
 "deck": "materiel",
-"q": "Quel marquage doit porter le matériel d'escalade (équipement de protection) ?",
+"q": "Quel marquage doit porter le matériel d'escalade (équipement de protection) ?",
 "a": "Le marquage CE",
 "wrong": [
 "Le marquage NF Sport",
@@ -382,7 +382,7 @@
 {
 "type": "fact",
 "deck": "materiel",
-"q": "Quand vérifier l'état de son matériel ?",
+"q": "Quand vérifier l'état de son matériel ?",
 "a": "À chaque utilisation",
 "wrong": [
 "Une fois par an",
@@ -396,7 +396,7 @@
 {
 "type": "fact",
 "deck": "materiel",
-"q": "Quel type de corde utilise-t-on pour grimper en tête ?",
+"q": "Quel type de corde utilise-t-on pour grimper en tête ?",
 "a": "Une corde dynamique",
 "wrong": [
 "Une corde statique",
@@ -410,7 +410,7 @@
 {
 "type": "fact",
 "deck": "materiel",
-"q": "Comment porter le harnais ?",
+"q": "Comment porter le harnais ?",
 "a": "Au-dessus des vêtements, sangles serrées au-dessus des hanches et autour des cuisses, sans vrille",
 "wrong": [
 "Sous les vêtements pour qu'il ne bouge pas",
@@ -472,7 +472,7 @@
 {
 "type": "fact",
 "deck": "materiel",
-"q": "À quoi sert la longe que le grimpeur garde au harnais ?",
+"q": "À quoi sert la longe que le grimpeur garde au harnais ?",
 "a": "À s'attacher au relais en haut de la voie",
 "wrong": [
 "À porter son sac",
@@ -549,7 +549,7 @@
 {
 "type": "fact",
 "deck": "technique",
-"q": "En escalade, quels membres doivent porter l'essentiel du poids du corps ?",
+"q": "En escalade, quels membres doivent porter l'essentiel du poids du corps ?",
 "a": "Les jambes",
 "wrong": [
 "Les bras",
@@ -679,7 +679,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Dans la cotation française, quelle voie est la plus difficile ?",
+"q": "Dans la cotation française, quelle voie est la plus difficile ?",
 "a": "7a",
 "wrong": [
 "6c+",
@@ -692,7 +692,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Quelle forêt près de Paris est célèbre dans le monde entier pour le bloc ?",
+"q": "Quelle forêt près de Paris est célèbre dans le monde entier pour le bloc ?",
 "a": "Fontainebleau",
 "wrong": [
 "Rambouillet",
@@ -705,7 +705,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "À quels Jeux olympiques l'escalade a-t-elle fait son entrée ?",
+"q": "À quels Jeux olympiques l'escalade a-t-elle fait son entrée ?",
 "a": "Tokyo 2020",
 "wrong": [
 "Londres 2012",
@@ -718,7 +718,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Qui a gravi El Capitan, dans le parc de Yosemite, sans corde ni protection, en 2017 ?",
+"q": "Qui a gravi El Capitan, dans le parc de Yosemite, sans corde ni protection, en 2017 ?",
 "a": "Alex Honnold",
 "wrong": [
 "Adam Ondra",
@@ -731,7 +731,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Quelle grimpeuse slovène a gagné l'or olympique en escalade à Tokyo puis à Paris ?",
+"q": "Quelle grimpeuse slovène a gagné l'or olympique en escalade à Tokyo puis à Paris ?",
 "a": "Janja Garnbret",
 "wrong": [
 "Brooke Raboutou",
@@ -744,7 +744,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Quel grimpeur tchèque a réalisé en 2017 « Silence », en Norvège, première voie cotée 9c ?",
+"q": "Quel grimpeur tchèque a réalisé en 2017 « Silence », en Norvège, première voie cotée 9c ?",
 "a": "Adam Ondra",
 "wrong": [
 "Alex Megos",
@@ -757,7 +757,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Quelle grimpeuse américaine a été la première à gravir « The Nose » d'El Capitan en libre, en 1993 ?",
+"q": "Quelle grimpeuse américaine a été la première à gravir « The Nose » d'El Capitan en libre, en 1993 ?",
 "a": "Lynn Hill",
 "wrong": [
 "Catherine Destivelle",
@@ -770,7 +770,7 @@
 {
 "type": "fact",
 "deck": "histoire",
-"q": "Quel grimpeur français a rendu l'escalade célèbre avec le film « La vie au bout des doigts » (1982) ?",
+"q": "Quel grimpeur français a rendu l'escalade célèbre avec le film « La vie au bout des doigts » (1982) ?",
 "a": "Patrick Edlinger",
 "wrong": [
 "Gaston Rébuffat",

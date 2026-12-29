@@ -164,3 +164,11 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-escalade.json` (69 cartes : sécurité 25, matériel 11, technique 10, vocabulaire 13, cotations et histoires 10), entrée dans `know-index.json`, icône, badge et objectif ; champ `src` affiché sous la réponse avec « Ne remplace pas une formation avec un moniteur » (`src/knowledge.jsx`, `src/play.jsx`, style `.know-src`). Aucun chiffre de santé.
 - Exécuté : build OK ; `escalade.py` (nouveau) errors [] (8 cartes de sécurité rencontrées sur 20, source présente à chaque fois) ; `know.py escalade`, `shell.py`, `learn_uni.py`, `play.py`, `play_formats.py`, `duel.py`, `lindex.py` errors []. Captures téléphone (univers Sports, question avec source) et iPad (accueil du module) regardées.
 - Reste dans S1 : skirando, plongée, voile, parapente, surf.
+
+## 29/12/2026 05:27 → 05:33 — tâche S1 (suite) : ski de randonnée
+- Sources lues en entier (agent de lecture web) : FFME « Recommandations de sécurité et de pratique en ski-alpinisme et ski de randonnée » (2024), FFME lettre sécurité hivernale (nov. 2025), Suva « Mieux évaluer le risque d'avalanche », BPA brève hors-pistes (mars 2026). Images (échelle de risque) non lues, donc le sens des niveaux 1, 2, 4, 5 n'est pas utilisé.
+- Fait : `src/know-skirando.json` (63 cartes : avalanches 17, préparer sa sortie 11, matériel 8, technique 9, vocabulaire 12, courses et histoires 6), entrée d'index, icône, badge, objectif. Espace insécable avant « ? » dans les questions des deux nouveaux modules.
+- Test corrigé : `escalade.py` signalait à tort une source sur une notion de sécurité (le test ne regardait que les faits) ; il reconnaît maintenant faits et notions. Code inchangé.
+- Exécuté : build OK ; `skirando.py` (nouveau) errors [] (12 cartes de sécurité vues sur 20) ; `escalade.py` deux fois, `know.py skirando`, `shell.py`, `learn_uni.py` errors []. Capture téléphone d'une question avec source regardée.
+- Plongée mise de côté : les documents FFESSM et du Code du sport lus ne donnent ni vitesse de remontée, ni délai avant l'avion, ni procédure d'alerte, et le flyer de la préfecture de l'Hérault est illisible depuis la session. Je ne l'invente pas.
+- Reste dans S1 : plongée, voile, parapente, surf.

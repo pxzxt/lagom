@@ -36,7 +36,7 @@ with sync_playwright() as p:
         pg.locator('.stage button.choice').first.click(); pg.wait_for_timeout(200)
         pg.screenshot(path='/tmp/shots/esc-phone-q.png')
         if not pg.locator('.know-note').count(): errors.append('pas de note après la réponse')
-        srcnotes={c['note'] for c in cards if c.get('src') and c['type']=='fact'}
+        srcnotes={(c.get('note') or c.get('ex') or c.get('tip')) for c in cards if c.get('src')}
         seen=0
         for i in range(20):
             if i: pg.get_by_role('button', name='Question suivante').click(); pg.wait_for_timeout(150); pg.locator('.stage button.choice').first.click(); pg.wait_for_timeout(150)
