@@ -1,0 +1,3226 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "byLang": {
+  "sv": [
+   {
+    "id": "verb-same",
+    "at": "är",
+    "tag": "verbs",
+    "title": "Une seule forme de verbe pour tout le monde",
+    "rule": "Les verbes suédois ne changent pas selon la personne. Je suis, tu es, elle est : c’est toujours är.",
+    "ex": [
+     [
+      "Jag *är* här.",
+      "Je suis ici."
+     ],
+     [
+      "Du *är* här.",
+      "Tu es ici."
+     ],
+     [
+      "Hon *är* här.",
+      "Elle est ici."
+     ]
+    ],
+    "tip": "Une chose de moins à apprendre qu’en français ou en anglais."
+   },
+   {
+    "id": "en-ett",
+    "at": "en",
+    "tag": "nouns",
+    "title": "Deux sortes de noms : en et ett",
+    "rule": "Chaque nom est soit un mot en, soit un mot ett. Environ 3 sur 4 sont des mots en. Il n’y a pas de règle fiable : apprends chaque nom avec son petit mot.",
+    "ex": [
+     [
+      "*en* man",
+      "un homme"
+     ],
+     [
+      "*en* kvinna",
+      "une femme"
+     ],
+     [
+      "*ett* hus",
+      "une maison"
+     ],
+     [
+      "*ett* barn",
+      "un enfant"
+     ]
+    ],
+    "tip": "Lagom montre toujours le nom avec en ou ett : dis-les ensemble, comme un seul mot."
+   },
+   {
+    "id": "inte",
+    "at": "inte",
+    "tag": "word order",
+    "title": "Inte se place après le verbe",
+    "rule": "Pour dire « ne… pas », mets inte juste après le verbe.",
+    "ex": [
+     [
+      "Jag är *inte* Sara.",
+      "Je ne suis pas Sara."
+     ],
+     [
+      "Han är *inte* här.",
+      "Il n’est pas ici."
+     ]
+    ],
+    "tip": "Pas d’auxiliaire « do » en suédois : Jag vet inte = je ne sais pas (mot à mot « je sais pas »)."
+   },
+   {
+    "id": "question",
+    "at": "var",
+    "tag": "questions",
+    "title": "Questions : le verbe passe devant",
+    "rule": "Pour une question en oui/non, commence par le verbe. Avec un mot interrogatif (vad, var, vem…), le verbe vient juste après.",
+    "ex": [
+     [
+      "*Är* du Sara?",
+      "Tu es Sara ?"
+     ],
+     [
+      "Var *är* du?",
+      "Tu es où ?"
+     ],
+     [
+      "Vad *är* det?",
+      "Qu’est-ce que c’est ?"
+     ]
+    ]
+   },
+   {
+    "id": "definite",
+    "at": "man",
+    "tag": "nouns",
+    "title": "« Le », « la » se collent à la fin",
+    "rule": "Le suédois n’a pas de mot séparé pour « le/la ». On ajoute -en ou -et à la fin du nom : -en pour les mots en, -et pour les mots ett.",
+    "ex": [
+     [
+      "en man → *mannen*",
+      "un homme → l’homme"
+     ],
+     [
+      "ett hus → *huset*",
+      "une maison → la maison"
+     ],
+     [
+      "ett barn → *barnet*",
+      "un enfant → l’enfant"
+     ]
+    ]
+   },
+   {
+    "id": "present-r",
+    "at": "har",
+    "tag": "verbs",
+    "title": "Au présent, le verbe finit en -r",
+    "rule": "Presque tous les verbes au présent finissent en -r : har, gör, går, talar. Cette seule terminaison couvre « j’ai », « je suis en train d’avoir » et toutes les personnes.",
+    "ex": [
+     [
+      "Jag *har* ett barn.",
+      "J’ai un enfant."
+     ],
+     [
+      "Vi *har* tid.",
+      "Nous avons le temps."
+     ]
+    ]
+   },
+   {
+    "id": "modal",
+    "at": "vill",
+    "tag": "verbs",
+    "title": "Vill, kan, ska + un verbe",
+    "rule": "Après vill (vouloir), kan (pouvoir), ska (futur, devoir) et måste (devoir), le verbe suivant est à la forme de base : pas de -r, et pas de « att ».",
+    "ex": [
+     [
+      "Jag *vill äta*.",
+      "Je veux manger."
+     ],
+     [
+      "Hon *kan komma*.",
+      "Elle peut venir."
+     ],
+     [
+      "Vi *ska gå*.",
+      "Nous allons partir."
+     ]
+    ]
+   },
+   {
+    "id": "possessive",
+    "at": "min",
+    "tag": "pronouns",
+    "title": "Min, mitt, mina",
+    "rule": "« Mon/ton » s’accorde avec le nom : min avec les mots en, mitt avec les mots ett, mina au pluriel. Pareil pour din, ditt, dina.",
+    "ex": [
+     [
+      "*min* bror",
+      "mon frère"
+     ],
+     [
+      "*mitt* hus",
+      "ma maison"
+     ],
+     [
+      "*mina* barn",
+      "mes enfants"
+     ]
+    ]
+   },
+   {
+    "id": "object",
+    "at": "mig",
+    "tag": "pronouns",
+    "title": "Jag → mig, du → dig",
+    "rule": "Après un verbe ou un petit mot comme med ou till, le pronom change, comme je → me/moi en français.",
+    "ex": [
+     [
+      "Hon ser *mig*.",
+      "Elle me voit."
+     ],
+     [
+      "Jag älskar *dig*.",
+      "Je t’aime."
+     ],
+     [
+      "Kom med *oss*!",
+      "Viens avec nous !"
+     ]
+    ],
+    "tip": "Mig et dig se prononcent « méj » et « déj »."
+   },
+   {
+    "id": "past",
+    "at": "gå",
+    "tag": "verbs",
+    "title": "Le passé : -de, -te ou une nouvelle voyelle",
+    "rule": "Les verbes réguliers ajoutent -de ou -te (jobbade, köpte). Les verbes les plus courants changent plutôt de voyelle (går → gick, ser → såg, tar → tog). Apprends-les au fur et à mesure : Lagom les affiche sur chaque mot.",
+    "ex": [
+     [
+      "Jag *gick* hem.",
+      "Je suis rentré à la maison."
+     ],
+     [
+      "Vi *jobbade* i går.",
+      "Nous avons travaillé hier."
+     ]
+    ]
+   },
+   {
+    "id": "v2",
+    "at": "sedan",
+    "tag": "word order",
+    "title": "Le verbe est toujours en deuxième position",
+    "rule": "Dans une phrase affirmative, le verbe est le deuxième élément. Si tu commences par un moment ou un lieu, le sujet passe après le verbe.",
+    "ex": [
+     [
+      "Jag *dricker* kaffe nu.",
+      "Je bois un café maintenant."
+     ],
+     [
+      "Nu *dricker* jag kaffe.",
+      "Maintenant, je bois un café."
+     ],
+     [
+      "Sedan *kommer* Erik.",
+      "Puis Erik arrive."
+     ]
+    ],
+    "tip": "C’est la règle la plus typique du suédois. Les exercices d’ordre des mots entraînent exactement ça."
+   },
+   {
+    "id": "plural",
+    "at": "kvinna",
+    "tag": "nouns",
+    "title": "Pluriels : -ar, -or, -er ou rien",
+    "rule": "La plupart des mots en ajoutent -ar ou -or, beaucoup ajoutent -er, et les mots ett terminés par une consonne restent souvent identiques. Lagom affiche le pluriel de chaque nom.",
+    "ex": [
+     [
+      "en kvinna → två *kvinnor*",
+      "une femme → deux femmes"
+     ],
+     [
+      "en bil → två *bilar*",
+      "une voiture → deux voitures"
+     ],
+     [
+      "ett barn → två *barn*",
+      "un enfant → deux enfants"
+     ]
+    ]
+   },
+   {
+    "id": "adjective",
+    "at": "stor",
+    "tag": "adjectives",
+    "title": "Les adjectifs s’accordent : stor, stort, stora",
+    "rule": "Les adjectifs prennent -t avec les mots ett et -a au pluriel, et aussi -a après « le/la », « mon », « ce ».",
+    "ex": [
+     [
+      "en *stor* bil",
+      "une grande voiture"
+     ],
+     [
+      "ett *stort* hus",
+      "une grande maison"
+     ],
+     [
+      "*stora* hus",
+      "de grandes maisons"
+     ],
+     [
+      "det *stora* huset",
+      "la grande maison"
+     ]
+    ]
+   },
+   {
+    "id": "future",
+    "at": "ska",
+    "tag": "verbs",
+    "title": "Parler du futur",
+    "rule": "Utilise ska pour les projets (« aller faire »), ou simplement le présent avec un mot de temps. Kommer att sert aux prévisions.",
+    "ex": [
+     [
+      "Jag *ska* resa i morgon.",
+      "Je vais partir en voyage demain."
+     ],
+     [
+      "Jag *reser* i morgon.",
+      "Je pars demain."
+     ]
+    ]
+   },
+   {
+    "id": "reflexive",
+    "at": "sig",
+    "tag": "verbs",
+    "title": "Les verbes avec sig",
+    "rule": "Certains verbes vont avec un pronom « se » : mig, dig, sig, oss, er. Sätta sig = s’asseoir, lära sig = apprendre.",
+    "ex": [
+     [
+      "Jag lär *mig* svenska.",
+      "J’apprends le suédois."
+     ],
+     [
+      "Hon sätter *sig*.",
+      "Elle s’assoit."
+     ]
+    ]
+   },
+   {
+    "id": "perfect",
+    "at": "hinna",
+    "tag": "verbs",
+    "title": "Har + une forme spéciale du verbe",
+    "rule": "Pour « avoir fait », utilise har + le supin, qui finit souvent en -t : har gjort, har sett, har hunnit.",
+    "ex": [
+     [
+      "Jag *har sett* den.",
+      "Je l’ai vu."
+     ],
+     [
+      "Har du *ätit*?",
+      "Tu as mangé ?"
+     ]
+    ]
+   },
+   {
+    "id": "finns",
+    "at": "finnas",
+    "tag": "useful",
+    "title": "Det finns = il y a",
+    "rule": "Pour dire que quelque chose existe, utilise det finns. Det är veut dire « c’est ».",
+    "ex": [
+     [
+      "*Det finns* kaffe.",
+      "Il y a du café."
+     ],
+     [
+      "*Finns det* ett apotek här?",
+      "Il y a une pharmacie ici ?"
+     ]
+    ]
+   },
+   {
+    "id": "compare",
+    "at": "bättre",
+    "tag": "adjectives",
+    "title": "Plus grand, le plus grand : -are, -ast",
+    "rule": "Ajoute -are pour « plus », -ast pour « le plus ». Quelques mots courants sont irréguliers : bra → bättre → bäst.",
+    "ex": [
+     [
+      "varm → *varmare* → *varmast*",
+      "chaud → plus chaud → le plus chaud"
+     ],
+     [
+      "bra → *bättre* → *bäst*",
+      "bon → meilleur → le meilleur"
+     ]
+    ]
+   },
+   {
+    "id": "subclause",
+    "at": "eftersom",
+    "tag": "word order",
+    "title": "Après eftersom, att, om : inte remonte",
+    "rule": "Dans une proposition qui commence par eftersom (parce que), att (que), om (si)…, inte se place avant le verbe.",
+    "ex": [
+     [
+      "Jag stannar hemma eftersom jag *inte är* frisk.",
+      "Je reste à la maison parce que je ne vais pas bien."
+     ],
+     [
+      "Han säger att han *inte vet*.",
+      "Il dit qu’il ne sait pas."
+     ]
+    ]
+   },
+   {
+    "id": "sin",
+    "at": "sin",
+    "tag": "pronouns",
+    "title": "Sin : son propre",
+    "rule": "Quand « son/sa/leur » renvoie au sujet, le suédois utilise sin/sitt/sina. Hans et hennes désignent quelqu’un d’autre.",
+    "ex": [
+     [
+      "Erik ringer *sin* mamma.",
+      "Erik appelle sa (propre) maman."
+     ],
+     [
+      "Erik ringer *hans* mamma.",
+      "Erik appelle sa maman (celle d’un autre homme)."
+     ]
+    ]
+   },
+   {
+    "id": "sv-length",
+    "at": "tack",
+    "tag": "sounds",
+    "title": "Long ou bref : la consonne double te le dit",
+    "rule": "Chaque syllabe accentuée a un son long. Une voyelle devant une seule consonne est longue ; devant une consonne double (ou deux consonnes), elle est brève et c’est la consonne qu’on tient.",
+    "ex": [
+     [
+      "ta*k* — ta*ck*",
+      "taak (toit) — tak (merci)"
+     ],
+     [
+      "ve*t* — ve*tt*",
+      "véét (sait) — vett (bon sens)"
+     ],
+     [
+      "gla*s*",
+      "glaas (verre)"
+     ]
+    ],
+    "tip": "Tiens vraiment longtemps les voyelles longues : c’est ce qui donne au suédois son accent."
+   },
+   {
+    "id": "sv-aao",
+    "at": "två",
+    "tag": "sounds",
+    "title": "Å, ä, ö : trois voyelles en plus",
+    "rule": "Å se prononce comme le o de « côte », ä comme le è de « mère », ö comme le eu de « peur » (lèvres arrondies). Ce sont des lettres à part, à la fin de l’alphabet.",
+    "ex": [
+     [
+      "tv*å*, p*å*",
+      "tvô, pô"
+     ],
+     [
+      "*ä*r, b*ä*ttre",
+      "èr, bèt-tre"
+     ],
+     [
+      "k*ö*k, s*ö*t",
+      "cheuk, seut"
+     ]
+    ]
+   },
+   {
+    "id": "sv-soft",
+    "at": "göra",
+    "tag": "sounds",
+    "title": "K et g s’adoucissent devant e, i, y, ä, ö",
+    "rule": "Devant les voyelles douces e, i, y, ä, ö, k se prononce comme un « ch » doux (le son tj) et g comme un « y ». Devant a, o, u, å, ils restent durs.",
+    "ex": [
+     [
+      "*k*ök, *k*yrka",
+      "cheuk, churka"
+     ],
+     [
+      "*g*öra, *g*e",
+      "yeura, yé"
+     ],
+     [
+      "*k*affe, *g*å",
+      "kaffé, gô (durs)"
+     ]
+    ]
+   },
+   {
+    "id": "sv-sj",
+    "at": "sju",
+    "tag": "sounds",
+    "title": "Le son sj",
+    "rule": "Sj, skj, stj, et sk devant e, i, y, ä, ö, donnent tous un même son soufflé, comme un « ch » chuchoté avec les lèvres arrondies. Beaucoup de Suédois disent simplement un « ch » doux.",
+    "ex": [
+     [
+      "*sj*u, *sj*uk",
+      "chu, chuk"
+     ],
+     [
+      "*sk*ön, *sk*ina",
+      "cheun, chiina"
+     ],
+     [
+      "*stj*ärna",
+      "chèrna"
+     ]
+    ]
+   },
+   {
+    "id": "sv-tj",
+    "at": "tjugo",
+    "tag": "sounds",
+    "title": "Le son tj",
+    "rule": "Tj, kj, et k devant une voyelle douce donnent un son léger entre « ch » et le ch allemand de « ich », langue haute.",
+    "ex": [
+     [
+      "*tj*ugo",
+      "chuugo"
+     ],
+     [
+      "*k*är, *k*yrka",
+      "chèr, churka"
+     ],
+     [
+      "*kj*ol",
+      "choul"
+     ]
+    ]
+   },
+   {
+    "id": "sv-accent",
+    "at": "skola",
+    "tag": "sounds",
+    "title": "Deux mélodies de mots",
+    "rule": "La plupart des mots de deux syllabes ont une mélodie descendante puis montante (accent 2), comme une petite chanson ; les mots d’une syllabe et beaucoup de mots en -en/-er ont une seule descente (accent 1). La mélodie peut changer le sens.",
+    "ex": [
+     [
+      "anden (accent 1)",
+      "le canard"
+     ],
+     [
+      "anden (accent 2)",
+      "l’esprit"
+     ],
+     [
+      "skola, flicka",
+      "chantant : SKOU-la"
+     ]
+    ],
+    "tip": "Pas besoin de l’étudier : écoute la voix et copie la mélodie des mots entiers."
+   }
+  ],
+  "ru": [
+   {
+    "id": "ru-no-be",
+    "at": "я",
+    "tag": "sentences",
+    "title": "Pas de « suis, est, sont »",
+    "rule": "Au présent, le russe supprime tout simplement le verbe « être ». « Moi Anna » veut dire « je suis Anna ».",
+    "ex": [
+     [
+      "Я Анна.",
+      "Je suis Anna."
+     ],
+     [
+      "Он здесь.",
+      "Il est ici."
+     ],
+     [
+      "Это мой дом.",
+      "C’est ma maison."
+     ]
+    ],
+    "tip": "À l’écrit, un tiret remplace parfois « est » : Москва – большой город."
+   },
+   {
+    "id": "ru-ne",
+    "at": "не",
+    "tag": "sentences",
+    "title": "Не se place juste avant ce qu’il nie",
+    "rule": "Mets не juste devant le mot que tu nies, en général le verbe.",
+    "ex": [
+     [
+      "Я *не* знаю.",
+      "Je ne sais pas."
+     ],
+     [
+      "Это *не* Иван.",
+      "Ce n’est pas Ivan."
+     ]
+    ]
+   },
+   {
+    "id": "ru-question",
+    "at": "кто",
+    "tag": "questions",
+    "title": "Les questions gardent le même ordre",
+    "rule": "Une question en oui/non, c’est la même phrase avec une voix qui monte. Avec un mot interrogatif, il se met simplement en tête.",
+    "ex": [
+     [
+      "Ты Иван?",
+      "Tu es Ivan ?"
+     ],
+     [
+      "*Кто* это?",
+      "Qui est-ce ?"
+     ],
+     [
+      "*Где* ты?",
+      "Tu es où ?"
+     ]
+    ]
+   },
+   {
+    "id": "ru-gender",
+    "at": "мужчина",
+    "tag": "nouns",
+    "title": "Trois genres, indiqués par la terminaison",
+    "rule": "La plupart des noms terminés par une consonne sont masculins, ceux en -а/-я féminins, ceux en -о/-е neutres. Il n’y a pas de mots pour « un » ou « le ».",
+    "ex": [
+     [
+      "дом",
+      "une maison / la maison (masc.)"
+     ],
+     [
+      "мам*а*",
+      "maman (fém.)"
+     ],
+     [
+      "окн*о*",
+      "fenêtre (neutre)"
+     ]
+    ],
+    "tip": "Quelques mots comme мужчина et папа finissent en -а mais sont masculins, parce que ce sont des hommes."
+   },
+   {
+    "id": "ru-my",
+    "at": "мой",
+    "tag": "pronouns",
+    "title": "Мой, моя, моё, мои",
+    "rule": "« Mon » et « ton » s’accordent avec le nom : мой au masculin, моя au féminin, моё au neutre, мои au pluriel. Его (son, à lui), её (son, à elle) et их (leur) ne changent jamais.",
+    "ex": [
+     [
+      "*мой* дом",
+      "ma maison"
+     ],
+     [
+      "*моя* мама",
+      "ma maman"
+     ],
+     [
+      "*мои* дети",
+      "mes enfants"
+     ],
+     [
+      "*его* мама",
+      "sa maman (à lui)"
+     ]
+    ]
+   },
+   {
+    "id": "ru-have",
+    "at": "у",
+    "tag": "useful",
+    "title": "Avoir : у меня есть",
+    "rule": "Le russe dit « chez moi il y a ». у + la personne (меня, тебя, него, неё, Анны…) + есть + la chose.",
+    "ex": [
+     [
+      "*У меня есть* брат.",
+      "J’ai un frère."
+     ],
+     [
+      "*У тебя есть* дети?",
+      "Tu as des enfants ?"
+     ],
+     [
+      "*У Анны есть* сын.",
+      "Anna a un fils."
+     ]
+    ]
+   },
+   {
+    "id": "ru-present",
+    "at": "знать",
+    "tag": "verbs",
+    "title": "Le présent : six terminaisons",
+    "rule": "Les verbes changent selon la personne. Pour la plupart des verbes comme знать : -ю, -ешь, -ет, -ем, -ете, -ют. Les verbes comme говорить prennent -ю, -ишь, -ит, -им, -ите, -ят.",
+    "ex": [
+     [
+      "я зна*ю*, ты зна*ешь*",
+      "je sais, tu sais"
+     ],
+     [
+      "он зна*ет*, мы зна*ем*",
+      "il sait, nous savons"
+     ],
+     [
+      "вы зна*ете*, они зна*ют*",
+      "vous savez, ils savent"
+     ]
+    ],
+    "tip": "Lagom affiche toutes les formes de chaque verbe : touche un mot pour les voir."
+   },
+   {
+    "id": "ru-in",
+    "at": "в",
+    "tag": "cases",
+    "title": "Où ? в / на + -е",
+    "rule": "Pour dire où se trouve quelque chose, utilise в (dans) ou на (sur, à) et change en général la terminaison en -е. C’est le prépositionnel.",
+    "ex": [
+     [
+      "в Москв*е*",
+      "à Moscou"
+     ],
+     [
+      "на работ*е*",
+      "au travail"
+     ],
+     [
+      "в магазин*е*",
+      "au magasin"
+     ]
+    ]
+   },
+   {
+    "id": "ru-to",
+    "at": "идти",
+    "tag": "cases",
+    "title": "Vers où ? в / на + -у",
+    "rule": "Pour une direction, в et на prennent l’accusatif : le féminin -а devient -у ; les masculins ne changent pas.",
+    "ex": [
+     [
+      "Я иду в школ*у*.",
+      "Je vais à l’école."
+     ],
+     [
+      "Я иду на работ*у*.",
+      "Je vais au travail."
+     ],
+     [
+      "Мама идёт в магазин.",
+      "Maman va au magasin."
+     ]
+    ]
+   },
+   {
+    "id": "ru-with",
+    "at": "с",
+    "tag": "cases",
+    "title": "Avec : с + -ом / -ой",
+    "rule": "Après с (avec), les noms prennent l’instrumental : -ом au masculin et au neutre, -ой au féminin.",
+    "ex": [
+     [
+      "кофе с молок*ом*",
+      "café au lait"
+     ],
+     [
+      "Я иду с мам*ой*.",
+      "J’y vais avec maman."
+     ],
+     [
+      "Анна с Иван*ом*.",
+      "Anna est avec Ivan."
+     ]
+    ]
+   },
+   {
+    "id": "ru-past",
+    "at": "быть",
+    "tag": "verbs",
+    "title": "Le passé : -л, -ла, -ло, -ли",
+    "rule": "Le passé change selon le genre du sujet, pas selon la personne : -л pour un homme, -ла pour une femme, -ли pour plusieurs personnes.",
+    "ex": [
+     [
+      "Я *был* дома.",
+      "J’étais à la maison (c’est un homme qui parle)."
+     ],
+     [
+      "Я *была* дома.",
+      "J’étais à la maison (c’est une femme qui parle)."
+     ],
+     [
+      "Мы *были* дома.",
+      "Nous étions à la maison."
+     ]
+    ]
+   },
+   {
+    "id": "ru-numbers",
+    "at": "два",
+    "tag": "numbers",
+    "title": "Après un nombre, le nom change",
+    "rule": "Après 2, 3, 4, le nom prend le génitif singulier (-а, -ы). À partir de 5, le génitif pluriel.",
+    "ex": [
+     [
+      "один брат",
+      "un frère"
+     ],
+     [
+      "два брат*а*",
+      "deux frères"
+     ],
+     [
+      "пять минут",
+      "cinq minutes"
+     ]
+    ]
+   },
+   {
+    "id": "ru-need",
+    "at": "надо",
+    "tag": "useful",
+    "title": "Мне надо : « à moi, il faut »",
+    "rule": "Avec надо, нужно, можно, холодно…, la personne est au datif : мне, тебе, ему, ей, нам.",
+    "ex": [
+     [
+      "*Мне* надо идти.",
+      "Je dois y aller."
+     ],
+     [
+      "*Тебе* нужно есть.",
+      "Tu dois manger."
+     ],
+     [
+      "*Мне* холодно.",
+      "J’ai froid."
+     ]
+    ]
+   },
+   {
+    "id": "ru-aspect",
+    "at": "сделать",
+    "tag": "verbs",
+    "title": "Deux verbes pour une action",
+    "rule": "La plupart des verbes vont par paires. делать, c’est l’action en cours ou l’habitude ; сделать, un résultat fini. Le verbe « fini » n’a pas de présent : ses formes de présent ont un sens futur.",
+    "ex": [
+     [
+      "Что ты *делаешь*?",
+      "Qu’est-ce que tu fais ?"
+     ],
+     [
+      "Я это *сделаю*.",
+      "Je vais le faire."
+     ],
+     [
+      "Что ты *сделал*?",
+      "Qu’est-ce que tu as fait ?"
+     ]
+    ]
+   },
+   {
+    "id": "ru-adj",
+    "at": "хороший",
+    "tag": "adjectives",
+    "title": "Les adjectifs s’accordent aussi",
+    "rule": "Les adjectifs suivent le genre du nom : -ый/-ой/-ий (masc.), -ая (fém.), -ое (neutre), -ые/-ие (pluriel).",
+    "ex": [
+     [
+      "хорош*ий* друг",
+      "un bon ami"
+     ],
+     [
+      "хорош*ая* работа",
+      "un bon travail"
+     ],
+     [
+      "нов*ое* окно",
+      "une nouvelle fenêtre"
+     ],
+     [
+      "нов*ые* дети",
+      "de nouveaux enfants"
+     ]
+    ]
+   },
+   {
+    "id": "ru-name",
+    "at": "звать",
+    "tag": "useful",
+    "title": "Je m’appelle : меня зовут",
+    "rule": "Mot à mot « on m’appelle ». Pour demander : как тебя зовут ? ou, poliment, как вас зовут ?",
+    "ex": [
+     [
+      "Как тебя *зовут*?",
+      "Comment tu t’appelles ?"
+     ],
+     [
+      "Меня *зовут* Анна.",
+      "Je m’appelle Anna."
+     ]
+    ]
+   },
+   {
+    "id": "ru-go",
+    "at": "ехать",
+    "tag": "verbs",
+    "title": "Идти ou ехать ?",
+    "rule": "Le russe précise toujours comment on se déplace : идти à pied, ехать en véhicule. Les deux désignent un trajet dans un seul sens, en ce moment.",
+    "ex": [
+     [
+      "Я *иду* в магазин.",
+      "Je vais au magasin à pied."
+     ],
+     [
+      "Я *еду* на работу.",
+      "Je vais au travail (en voiture, en transport)."
+     ]
+    ]
+   },
+   {
+    "id": "ru-without",
+    "at": "без",
+    "tag": "cases",
+    "title": "Нет, без, у + génitif",
+    "rule": "Après нет (il n’y a pas), без (sans), у (chez) et beaucoup d’autres, les noms prennent le génitif : -а au masculin, -ы/-и au féminin.",
+    "ex": [
+     [
+      "кофе без молок*а*",
+      "café sans lait"
+     ],
+     [
+      "У меня нет врем*ени*.",
+      "Je n’ai pas le temps."
+     ],
+     [
+      "У Анн*ы* есть сын.",
+      "Anna a un fils."
+     ]
+    ]
+   },
+   {
+    "id": "ru-like",
+    "at": "нравиться",
+    "tag": "useful",
+    "title": "J’aime : мне нравится",
+    "rule": "Mot à mot « ça me plaît ». La chose aimée est le sujet ; utilise нравятся pour plusieurs choses.",
+    "ex": [
+     [
+      "Мне *нравится* этот город.",
+      "J’aime cette ville."
+     ],
+     [
+      "Тебе *нравится* чай?",
+      "Tu aimes le thé ?"
+     ]
+    ]
+   },
+   {
+    "id": "ru-svoy",
+    "at": "свой",
+    "tag": "pronouns",
+    "title": "Свой : son propre",
+    "rule": "Quand le possesseur est le sujet de la phrase, le russe utilise свой (своя, своё, свои) pour toutes les personnes : mon, ton, son, notre.",
+    "ex": [
+     [
+      "Он любит *свою* работу.",
+      "Il aime son (propre) travail."
+     ],
+     [
+      "Я иду к *своей* маме.",
+      "Je vais chez ma maman."
+     ]
+    ]
+   },
+   {
+    "id": "ru-would",
+    "at": "бы",
+    "tag": "verbs",
+    "title": "Le conditionnel : passé + бы",
+    "rule": "Pour le conditionnel, prends la forme du passé et ajoute бы. C’est aussi la façon polie de demander quelque chose.",
+    "ex": [
+     [
+      "Я *бы хотел* кофе.",
+      "Je voudrais un café."
+     ],
+     [
+      "Что *бы* я *делал* без тебя?",
+      "Qu’est-ce que je ferais sans toi ?"
+     ]
+    ]
+   },
+   {
+    "id": "ru-lets",
+    "at": "давать",
+    "tag": "verbs",
+    "title": "Allons… : давай + verbe",
+    "rule": "Давай (à un ami) ou давайте (poli, à plusieurs) + un verbe veut dire « allons… ».",
+    "ex": [
+     [
+      "*Давай* пить чай!",
+      "Prenons le thé !"
+     ],
+     [
+      "*Давайте* пойдём домой.",
+      "Rentrons."
+     ]
+    ]
+   },
+   {
+    "id": "ru-must",
+    "at": "должен",
+    "tag": "verbs",
+    "title": "Должен : devoir",
+    "rule": "Должен s’accorde avec la personne qui parle, comme un adjectif : должен (homme), должна (femme), должны (plusieurs).",
+    "ex": [
+     [
+      "Я *должен* идти.",
+      "Je dois y aller (homme)."
+     ],
+     [
+      "Я *должна* идти.",
+      "Je dois y aller (femme)."
+     ],
+     [
+      "Мы *должны* идти.",
+      "Nous devons y aller."
+     ]
+    ]
+   },
+   {
+    "id": "ru-motion2",
+    "at": "ходить",
+    "tag": "verbs",
+    "title": "Идти ou ходить ?",
+    "rule": "Идти / ехать : on y va en ce moment, dans un sens. Ходить / ездить : on y va régulièrement, ou aller-retour.",
+    "ex": [
+     [
+      "Я *иду* на работу.",
+      "Je suis en route pour le travail."
+     ],
+     [
+      "Я *хожу* на работу каждый день.",
+      "Je vais au travail tous les jours."
+     ],
+     [
+      "Мы *ездили* в Москву.",
+      "Nous sommes allés à Moscou (et revenus)."
+     ]
+    ]
+   },
+   {
+    "id": "ru-prefix",
+    "at": "приехать",
+    "tag": "verbs",
+    "title": "Les préfixes donnent la direction",
+    "rule": "При- = arriver, у- = partir, вы- = sortir, в- = entrer. Les mêmes préfixes fonctionnent avec идти et ехать.",
+    "ex": [
+     [
+      "Мама *приехала*.",
+      "Maman est arrivée."
+     ],
+     [
+      "Он *уехал*.",
+      "Il est parti."
+     ],
+     [
+      "Он *вышел* из дома.",
+      "Il est sorti de la maison."
+     ]
+    ]
+   },
+   {
+    "id": "ru-sya",
+    "at": "вернуться",
+    "tag": "verbs",
+    "title": "Les verbes en -ся",
+    "rule": "-ся (-сь après une voyelle) rend un verbe pronominal ou intransitif : вернуться = revenir, учиться = étudier, смеяться = rire.",
+    "ex": [
+     [
+      "Я *вернусь* через час.",
+      "Je reviens dans une heure."
+     ],
+     [
+      "Дети *смеются*.",
+      "Les enfants rient."
+     ]
+    ]
+   },
+   {
+    "id": "ru-days",
+    "at": "понедельник",
+    "tag": "time",
+    "title": "Le lundi : в + jour",
+    "rule": "Utilise в (во devant вторник) + le jour. Les jours féminins prennent -у : в среду, в пятницу, в субботу.",
+    "ex": [
+     [
+      "*в* понедельник",
+      "lundi"
+     ],
+     [
+      "*во* вторник",
+      "mardi"
+     ],
+     [
+      "в пятниц*у*",
+      "vendredi"
+     ]
+    ]
+   },
+   {
+    "id": "ru-which",
+    "at": "который",
+    "tag": "sentences",
+    "title": "Который : qui, que, lequel",
+    "rule": "Который relie deux phrases et s’accorde avec le nom auquel il renvoie, comme un adjectif.",
+    "ex": [
+     [
+      "Это друг, *который* живёт в Москве.",
+      "C’est un ami qui habite à Moscou."
+     ],
+     [
+      "*Который* час?",
+      "Quelle heure est-il ?"
+     ]
+    ]
+   },
+   {
+    "id": "ru-compare",
+    "at": "лучше",
+    "tag": "adjectives",
+    "title": "Mieux, plus : лучше, больше",
+    "rule": "Les comparatifs les plus courants sont irréguliers : хорошо → лучше, плохо → хуже, много → больше, мало → меньше. « Que » se dit чем.",
+    "ex": [
+     [
+      "Так *лучше*.",
+      "C’est mieux."
+     ],
+     [
+      "Сегодня *хуже*, *чем* вчера.",
+      "Aujourd’hui, c’est pire qu’hier."
+     ]
+    ]
+   },
+   {
+    "id": "ru-mne",
+    "at": "хотеться",
+    "tag": "useful",
+    "title": "Мне холодно, мне хочется : les sensations « à moi »",
+    "rule": "Beaucoup de sensations se disent « à moi » : la personne est au datif (мне, тебе, ему, ей, нам) et le verbe reste à une forme neutre en -о ou -ся.",
+    "ex": [
+     [
+      "*Мне* скучно.",
+      "Je m’ennuie."
+     ],
+     [
+      "*Мне* хочется спать.",
+      "J’ai envie de dormir."
+     ],
+     [
+      "*Мне* повезло!",
+      "J’ai eu de la chance !"
+     ],
+     [
+      "*Нам* было весело.",
+      "On s’est bien amusés."
+     ]
+    ],
+    "tip": "Compare : Я устал (je suis fatigué) mais Мне грустно (à moi, c’est triste)."
+   },
+   {
+    "id": "ru-imper",
+    "at": "повторить",
+    "tag": "verbs",
+    "title": "Dire à quelqu’un de faire quelque chose",
+    "rule": "L’impératif finit en général par -и ou -й. Ajoute -те quand tu vouvoies ou que tu parles à plusieurs.",
+    "ex": [
+     [
+      "Повтор*и*!",
+      "Répète ! (à un ami)"
+     ],
+     [
+      "Повтор*ите*, пожалуйста.",
+      "Répétez, s’il vous plaît. (poli)"
+     ],
+     [
+      "Не бо*йся*!",
+      "N’aie pas peur !"
+     ]
+    ],
+    "tip": "Avec не, le russe utilise en général le verbe imperfectif : Не кричи ! Не ври !"
+   }
+  ],
+  "fr": [
+   {
+    "id": "fr-etre",
+    "at": "être",
+    "tag": "verbs",
+    "title": "Être : le verbe « être »",
+    "rule": "Le verbe le plus courant, et il est irrégulier. Apprends-le comme une petite chanson.",
+    "ex": [
+     [
+      "je *suis*, tu *es*",
+      "je suis, tu es"
+     ],
+     [
+      "il / elle *est*",
+      "il / elle est"
+     ],
+     [
+      "nous *sommes*, vous *êtes*, ils *sont*",
+      "nous sommes, vous êtes, ils sont"
+     ]
+    ]
+   },
+   {
+    "id": "fr-elision",
+    "at": "ce",
+    "tag": "spelling",
+    "title": "C’est, j’ai, l’eau : l’apostrophe",
+    "rule": "Les petits mots en -e ou -a perdent cette voyelle devant une voyelle ou un h muet, et prennent une apostrophe : ce → c’, je → j’, le / la → l’, de → d’, ne → n’, que → qu’.",
+    "ex": [
+     [
+      "*C’*est Anna.",
+      "C’est Anna."
+     ],
+     [
+      "*J’*habite à Paris.",
+      "J’habite à Paris."
+     ],
+     [
+      "*l’*homme, *l’*eau",
+      "l’homme, l’eau"
+     ]
+    ]
+   },
+   {
+    "id": "fr-neg",
+    "at": "pas",
+    "tag": "sentences",
+    "title": "Ne … pas : la négation encadre le verbe",
+    "rule": "Mets ne avant le verbe et pas après. À l’oral, on laisse souvent tomber le ne.",
+    "ex": [
+     [
+      "Je *ne* suis *pas* Marie.",
+      "Je ne suis pas Marie."
+     ],
+     [
+      "Ce *n’*est *pas* Paul.",
+      "Ce n’est pas Paul."
+     ],
+     [
+      "Je sais *pas*. (spoken)",
+      "Sais pas."
+     ]
+    ]
+   },
+   {
+    "id": "fr-gender",
+    "at": "un",
+    "tag": "nouns",
+    "title": "Chaque nom est masculin ou féminin",
+    "rule": "Un et le vont avec les noms masculins, une et la avec les féminins. Pas de règle fiable : Lagom montre toujours le nom avec son petit mot, apprends-les ensemble.",
+    "ex": [
+     [
+      "*un* homme, *le* café",
+      "un homme, le café"
+     ],
+     [
+      "*une* femme, *la* maison",
+      "une femme, la maison"
+     ],
+     [
+      "*les* enfants",
+      "les enfants (pluriel, les deux genres)"
+     ]
+    ]
+   },
+   {
+    "id": "fr-au",
+    "at": "à",
+    "tag": "little words",
+    "title": "à + le = au, de + le = du",
+    "rule": "À et de fusionnent avec le et les. Avec la et l’, ils restent séparés.",
+    "ex": [
+     [
+      "Je vais *au* magasin.",
+      "Je vais au magasin."
+     ],
+     [
+      "Je suis *à la* maison.",
+      "Je suis à la maison."
+     ],
+     [
+      "Je bois *du* café.",
+      "Je bois du café."
+     ]
+    ]
+   },
+   {
+    "id": "fr-mon",
+    "at": "mon",
+    "tag": "pronouns",
+    "title": "Mon, ma, mes",
+    "rule": "Le possessif s’accorde avec la chose possédée, pas avec le possesseur : mon (masc.), ma (fém.), mes (pluriel). Pareil pour ton/ta/tes et son/sa/ses : sa maison veut dire « la maison de lui » comme « la maison d’elle ».",
+    "ex": [
+     [
+      "*mon* frère",
+      "mon frère"
+     ],
+     [
+      "*ma* sœur",
+      "ma sœur"
+     ],
+     [
+      "*ses* enfants",
+      "ses enfants (à lui / à elle)"
+     ]
+    ]
+   },
+   {
+    "id": "fr-avoir",
+    "at": "avoir",
+    "tag": "verbs",
+    "title": "Avoir",
+    "rule": "L’autre verbe clé. Le français utilise avoir là où l’anglais dit « être » : avoir faim, froid, peur, vingt ans.",
+    "ex": [
+     [
+      "j’*ai*, tu *as*, il *a*",
+      "j’ai, tu as, il a"
+     ],
+     [
+      "nous *avons*, vous *avez*, ils *ont*",
+      "nous avons, vous avez, ils ont"
+     ],
+     [
+      "J’*ai* vingt ans.",
+      "J’ai vingt ans."
+     ]
+    ]
+   },
+   {
+    "id": "fr-ilya",
+    "at": "y",
+    "tag": "useful",
+    "title": "Il y a",
+    "rule": "Une seule expression, au singulier comme au pluriel.",
+    "ex": [
+     [
+      "*Il y a* un enfant ici.",
+      "Il y a un enfant ici."
+     ],
+     [
+      "*Il y a* du pain ?",
+      "Il y a du pain ?"
+     ]
+    ]
+   },
+   {
+    "id": "fr-partitive",
+    "at": "eau",
+    "tag": "little words",
+    "title": "Du, de la, de l’, des",
+    "rule": "Le français met presque toujours un petit mot devant la nourriture et les boissons : du (masc.), de la (fém.), de l’ (devant une voyelle), des (pluriel). Après une négation, ça devient simplement de.",
+    "ex": [
+     [
+      "Je bois *de l’*eau.",
+      "Je bois de l’eau."
+     ],
+     [
+      "Je mange *du* pain.",
+      "Je mange du pain."
+     ],
+     [
+      "Je ne mange pas *de* viande.",
+      "Je ne mange pas de viande."
+     ]
+    ]
+   },
+   {
+    "id": "fr-question",
+    "at": "que",
+    "tag": "questions",
+    "title": "Trois façons de poser une question",
+    "rule": "Monte la voix à la fin (le plus courant), commence par est-ce que, ou inverse le verbe (soutenu).",
+    "ex": [
+     [
+      "Tu viens ?",
+      "Tu viens ? (oral)"
+     ],
+     [
+      "*Est-ce que* tu viens ?",
+      "Est-ce que tu viens ?"
+     ],
+     [
+      "*Qu’est-ce que* tu fais ?",
+      "Qu’est-ce que tu fais ?"
+     ]
+    ]
+   },
+   {
+    "id": "fr-er",
+    "at": "parler",
+    "tag": "verbs",
+    "title": "Les verbes en -er : un modèle pour des milliers",
+    "rule": "Enlève -er et ajoute -e, -es, -e, -ons, -ez, -ent. Quatre des six formes se prononcent exactement pareil.",
+    "ex": [
+     [
+      "je parl*e*, tu parl*es*, il parl*e*",
+      "je parle, tu parles, il parle"
+     ],
+     [
+      "nous parl*ons*, vous parl*ez*",
+      "nous parlons, vous parlez"
+     ],
+     [
+      "ils parl*ent*",
+      "ils parlent (le -ent est muet)"
+     ]
+    ]
+   },
+   {
+    "id": "fr-aller",
+    "at": "aller",
+    "tag": "verbs",
+    "title": "Aller + verbe = futur proche",
+    "rule": "Le futur le plus simple : une forme d’aller suivie du verbe tel quel.",
+    "ex": [
+     [
+      "Je *vais manger*.",
+      "Je vais manger."
+     ],
+     [
+      "On *va partir*.",
+      "Nous allons partir."
+     ]
+    ]
+   },
+   {
+    "id": "fr-on",
+    "at": "on",
+    "tag": "pronouns",
+    "title": "On = nous (dans le français de tous les jours)",
+    "rule": "On prend la même forme que il, et à l’oral il remplace nous presque partout.",
+    "ex": [
+     [
+      "*On* mange ?",
+      "On mange ?"
+     ],
+     [
+      "*On* va à la maison.",
+      "On rentre à la maison."
+     ]
+    ]
+   },
+   {
+    "id": "fr-never",
+    "at": "jamais",
+    "tag": "sentences",
+    "title": "Ne … jamais, ne … plus, ne … rien",
+    "rule": "Ils fonctionnent comme ne … pas : ne avant le verbe, l’autre mot après.",
+    "ex": [
+     [
+      "Je *ne* bois *jamais* de café.",
+      "Je ne bois jamais de café."
+     ],
+     [
+      "Je *n’*habite *plus* à Paris.",
+      "Je n’habite plus à Paris."
+     ],
+     [
+      "Je *ne* sais *rien*.",
+      "Je ne sais rien."
+     ]
+    ]
+   },
+   {
+    "id": "fr-past",
+    "at": "déjà",
+    "tag": "verbs",
+    "title": "Le passé : avoir + participe passé",
+    "rule": "Pour une action faite, utilise avoir + le participe passé : les verbes en -er finissent en -é. Quelques verbes de mouvement prennent être (je suis allé).",
+    "ex": [
+     [
+      "J’*ai mangé*.",
+      "J’ai mangé."
+     ],
+     [
+      "Tu *as trouvé* ton sac ?",
+      "Tu as trouvé ton sac ?"
+     ],
+     [
+      "Je *suis allé* à Paris.",
+      "Je suis allé à Paris."
+     ]
+    ]
+   },
+   {
+    "id": "fr-adj",
+    "at": "grand",
+    "tag": "adjectives",
+    "title": "Les adjectifs s’accordent et se placent souvent après",
+    "rule": "Ajoute -e au féminin et -s au pluriel. La plupart des adjectifs viennent après le nom, mais les courts et fréquents (grand, petit, bon, beau, nouveau, vieux) viennent avant.",
+    "ex": [
+     [
+      "une *grande* maison",
+      "une grande maison"
+     ],
+     [
+      "une ville *intéressante*",
+      "une ville intéressante"
+     ],
+     [
+      "les enfants sont *petits*",
+      "les enfants sont petits"
+     ]
+    ]
+   },
+   {
+    "id": "fr-weather",
+    "at": "beau",
+    "tag": "useful",
+    "title": "Il fait beau : la météo",
+    "rule": "Pour le temps qu’il fait, on dit il fait : il fait beau, chaud, froid. Pour la pluie et la neige : il pleut, il neige.",
+    "ex": [
+     [
+      "*Il fait* beau.",
+      "Il fait beau."
+     ],
+     [
+      "*Il fait* froid.",
+      "Il fait froid."
+     ]
+    ]
+   },
+   {
+    "id": "fr-chez",
+    "at": "chez",
+    "tag": "little words",
+    "title": "Chez = à la maison de quelqu’un",
+    "rule": "Un petit mot pour « à la maison ou au commerce de ».",
+    "ex": [
+     [
+      "Je suis *chez* moi.",
+      "Je suis à la maison."
+     ],
+     [
+      "On va *chez* Paul.",
+      "On va chez Paul."
+     ],
+     [
+      "*chez* le médecin",
+      "chez le médecin"
+     ]
+    ]
+   },
+   {
+    "id": "fr-faim",
+    "at": "faim",
+    "tag": "useful",
+    "title": "J’ai faim",
+    "rule": "La faim, la soif, la peur, le chaud et le froid, en français, on les « a ».",
+    "ex": [
+     [
+      "J’*ai faim*.",
+      "J’ai faim."
+     ],
+     [
+      "J’*ai froid*.",
+      "J’ai froid."
+     ],
+     [
+      "N’aie pas *peur* !",
+      "N’aie pas peur !"
+     ]
+    ]
+   },
+   {
+    "id": "fr-silent",
+    "at": "nous",
+    "tag": "sounds",
+    "title": "La dernière lettre est souvent muette",
+    "rule": "La plupart des consonnes finales ne se prononcent pas : le s de nous, le t de petit, le d de grand. La terminaison -ent des verbes (ils parlent) est muette aussi. C, r, f et l en fin de mot se prononcent en général : avec, bonjour, neuf, il.",
+    "ex": [
+     [
+      "nou*s*, vou*s*",
+      "nou, vou"
+     ],
+     [
+      "peti*t*, gran*d*",
+      "peti, gran"
+     ],
+     [
+      "ils parl*ent*",
+      "il parl"
+     ]
+    ],
+    "tip": "Écoute d’abord, lis ensuite : l’orthographe garde des lettres que la voix a perdues il y a longtemps."
+   },
+   {
+    "id": "fr-liaison",
+    "at": "les",
+    "tag": "sounds",
+    "title": "La liaison : une lettre muette se réveille",
+    "rule": "Une consonne finale muette se prononce quand le mot suivant commence par un son voyelle. Le s se prononce z.",
+    "ex": [
+     [
+      "le*s* enfants",
+      "lé-z-anfan"
+     ],
+     [
+      "nou*s* avons",
+      "nou-z-avon"
+     ],
+     [
+      "un ami",
+      "un-n-ami"
+     ]
+    ]
+   },
+   {
+    "id": "fr-nasal",
+    "at": "enfant",
+    "tag": "sounds",
+    "title": "Les voyelles nasales : an, on, in",
+    "rule": "Une voyelle suivie de n ou m (sans voyelle après) se dit par le nez, et le n lui-même ne se prononce pas. Il y en a trois principales : an/en, on, in/ain/un.",
+    "ex": [
+     [
+      "enf*an*t, t*em*ps",
+      "an (par le nez)"
+     ],
+     [
+      "n*on*, bonj*our*",
+      "on"
+     ],
+     [
+      "v*in*, p*ain*",
+      "in (par le nez)"
+     ]
+    ]
+   },
+   {
+    "id": "fr-emuet",
+    "at": "samedi",
+    "tag": "sounds",
+    "title": "Le e qui disparaît",
+    "rule": "Un e non accentué au milieu ou à la fin d’un mot ne se prononce souvent pas du tout, surtout à l’oral.",
+    "ex": [
+     [
+      "sam*e*di",
+      "sam-di"
+     ],
+     [
+      "p*e*tit",
+      "pti (en parlant vite)"
+     ],
+     [
+      "un*e* femm*e*",
+      "un’ fam’"
+     ]
+    ]
+   },
+   {
+    "id": "fr-reflexive",
+    "at": "réveiller",
+    "tag": "verbs",
+    "title": "Je me lève : les verbes avec me, te, se",
+    "rule": "Beaucoup de verbes du quotidien prennent un pronom qui renvoie au sujet : me, te, se, nous, vous, se. Devant une voyelle : m’, t’, s’.",
+    "ex": [
+     [
+      "Je *me* lève.",
+      "Je me lève."
+     ],
+     [
+      "Tu *te* couches tard.",
+      "Tu te couches tard."
+     ],
+     [
+      "Il *s’*habille.",
+      "Il s’habille."
+     ]
+    ]
+   },
+   {
+    "id": "fr-imparfait",
+    "at": "époque",
+    "tag": "verbs",
+    "title": "J’habitais : comment c’était avant",
+    "rule": "L’imparfait décrit le passé comme un décor ou une habitude. Prends la forme nous, enlève -ons, ajoute -ais, -ais, -ait, -ions, -iez, -aient.",
+    "ex": [
+     [
+      "J’*habitais* à Lyon.",
+      "J’habitais à Lyon."
+     ],
+     [
+      "Il *faisait* beau.",
+      "Il faisait beau."
+     ],
+     [
+      "C’*était* facile.",
+      "C’était facile."
+     ]
+    ],
+    "tip": "Passé composé pour ce qui s’est passé (j’ai mangé) ; imparfait pour comment c’était (il faisait froid)."
+   }
+  ],
+  "it": [
+   {
+    "id": "it-prodrop",
+    "at": "io",
+    "tag": "sentences",
+    "title": "On peut omettre « je »",
+    "rule": "La terminaison du verbe dit déjà qui parle, donc les Italiens laissent tomber io, tu, lui… N’utilise le pronom que pour insister ou opposer.",
+    "ex": [
+     [
+      "*Sono* Anna.",
+      "Je suis Anna."
+     ],
+     [
+      "*Io* sono Anna, e *tu*?",
+      "Moi, c’est Anna. Et toi ?"
+     ]
+    ]
+   },
+   {
+    "id": "it-essere",
+    "at": "essere",
+    "tag": "verbs",
+    "title": "Essere : être",
+    "rule": "Le verbe le plus courant, et il est irrégulier. Apprends-le comme une petite chanson.",
+    "ex": [
+     [
+      "io *sono*, tu *sei*",
+      "je suis, tu es"
+     ],
+     [
+      "lui / lei *è*",
+      "il / elle est"
+     ],
+     [
+      "noi *siamo*, voi *siete*, loro *sono*",
+      "nous sommes, vous êtes, ils sont"
+     ]
+    ],
+    "tip": "È (est, avec accent) n’est pas e (et)."
+   },
+   {
+    "id": "it-lei",
+    "at": "lei",
+    "tag": "pronouns",
+    "title": "Lei : le vouvoiement",
+    "rule": "À un inconnu, les Italiens disent Lei (elle) avec le verbe de « il/elle ». Tu, c’est pour les amis, la famille et les enfants.",
+    "ex": [
+     [
+      "*Lei* è Giulia?",
+      "Vous êtes Giulia ? (poli)"
+     ],
+     [
+      "*Tu* sei Marco?",
+      "Tu es Marco ? (familier)"
+     ]
+    ]
+   },
+   {
+    "id": "it-non",
+    "at": "non",
+    "tag": "sentences",
+    "title": "Non se place avant le verbe",
+    "rule": "Pour la négation, mets non juste avant le verbe. Avec mai ou niente, l’italien garde aussi non : la double négation est correcte.",
+    "ex": [
+     [
+      "*Non* sono Giulia.",
+      "Je ne suis pas Giulia."
+     ],
+     [
+      "*Non* vado mai lì.",
+      "Je n’y vais jamais."
+     ],
+     [
+      "*Non* vedo niente.",
+      "Je ne vois rien."
+     ]
+    ]
+   },
+   {
+    "id": "it-gender",
+    "at": "un",
+    "tag": "nouns",
+    "title": "Masculin et féminin",
+    "rule": "Chaque nom est masculin ou féminin. La plupart des noms en -o sont masculins, la plupart en -a féminins ; les noms en -e peuvent être l’un ou l’autre, apprends-les avec leur article.",
+    "ex": [
+     [
+      "*un* uomo, *un* cane",
+      "un homme, un chien (masc.)"
+     ],
+     [
+      "*una* donna, *una* casa",
+      "une femme, une maison (fém.)"
+     ],
+     [
+      "*un’*amica",
+      "une amie : una → un’ devant une voyelle"
+     ]
+    ]
+   },
+   {
+    "id": "it-articles",
+    "at": "il",
+    "tag": "nouns",
+    "title": "Il, lo, l’, la : l’article défini",
+    "rule": "Masculin : il ; lo devant s + consonne, z, gn ; l’ devant une voyelle. Féminin : la, ou l’ devant une voyelle. Pluriel : i / gli (masc.), le (fém.).",
+    "ex": [
+     [
+      "*il* caffè, *i* gatti",
+      "le café, les chats"
+     ],
+     [
+      "*lo* zio, *l’*uomo, *gli* amici",
+      "l’oncle, l’homme, les amis"
+     ],
+     [
+      "*la* casa, *le* case",
+      "la maison, les maisons"
+     ]
+    ]
+   },
+   {
+    "id": "it-plural",
+    "at": "bambino",
+    "tag": "nouns",
+    "title": "Pluriels : -o → -i, -a → -e",
+    "rule": "Le masculin en -o et les mots en -e prennent -i ; le féminin en -a prend -e. Les mots terminés par un accent (caffè, città) ne changent pas.",
+    "ex": [
+     [
+      "un bambin*o* → due bambin*i*",
+      "un enfant → deux enfants"
+     ],
+     [
+      "una cas*a* → due cas*e*",
+      "une maison → deux maisons"
+     ],
+     [
+      "un caffè → due caffè",
+      "un café → deux cafés"
+     ]
+    ]
+   },
+   {
+    "id": "it-prep",
+    "at": "a",
+    "tag": "little words",
+    "title": "a + il = al, di + la = della",
+    "rule": "Les prépositions a, di, da, in, su fusionnent avec l’article qui suit.",
+    "ex": [
+     [
+      "Vado *al* negozio.",
+      "Je vais au magasin."
+     ],
+     [
+      "Marco è *nella* casa.",
+      "Marco est dans la maison."
+     ],
+     [
+      "Il libro è *sul* tavolo.",
+      "Le livre est sur la table."
+     ]
+    ]
+   },
+   {
+    "id": "it-poss",
+    "at": "mio",
+    "tag": "pronouns",
+    "title": "Il mio, la mia — mais mia madre",
+    "rule": "Le possessif s’accorde avec la chose possédée et s’emploie normalement avec l’article : il mio libro. Avec un seul membre de la famille, on enlève l’article : mia madre, mio fratello.",
+    "ex": [
+     [
+      "*il mio* libro",
+      "mon livre"
+     ],
+     [
+      "*la mia* casa",
+      "ma maison"
+     ],
+     [
+      "*mia* madre",
+      "ma mère (sans article)"
+     ]
+    ]
+   },
+   {
+    "id": "it-avere",
+    "at": "avere",
+    "tag": "verbs",
+    "title": "Avere : avoir, et avoir faim",
+    "rule": "L’italien utilise avere comme le français : avoir faim, soif, chaud, froid, peur, dix ans. Le h est muet.",
+    "ex": [
+     [
+      "*ho*, *hai*, *ha*",
+      "j’ai, tu as, il/elle a"
+     ],
+     [
+      "*Ho* fame.",
+      "J’ai faim."
+     ],
+     [
+      "*Ho* dieci anni.",
+      "J’ai dix ans."
+     ]
+    ]
+   },
+   {
+    "id": "it-ce",
+    "at": "ci",
+    "tag": "useful",
+    "title": "C’è, ci sono : il y a",
+    "rule": "C’è (ci + è) pour une chose, ci sono pour plusieurs.",
+    "ex": [
+     [
+      "*C’è* un cane qui.",
+      "Il y a un chien ici."
+     ],
+     [
+      "*Ci sono* tre gatti.",
+      "Il y a trois chats."
+     ]
+    ]
+   },
+   {
+    "id": "it-mi-chiamo",
+    "at": "mi",
+    "tag": "useful",
+    "title": "Mi chiamo : je m’appelle",
+    "rule": "Mot à mot « je m’appelle ». Le petit pronom se place avant le verbe.",
+    "ex": [
+     [
+      "*Mi chiamo* Anna.",
+      "Je m’appelle Anna."
+     ],
+     [
+      "Come *ti chiami*?",
+      "Comment tu t’appelles ?"
+     ]
+    ]
+   },
+   {
+    "id": "it-are",
+    "at": "parlare",
+    "tag": "verbs",
+    "title": "Les verbes réguliers en -are",
+    "rule": "Enlève -are et ajoute -o, -i, -a, -iamo, -ate, -ano. La plupart des verbes italiens suivent ce modèle.",
+    "ex": [
+     [
+      "parl*o*, parl*i*, parl*a*",
+      "je parle, tu parles, il/elle parle"
+     ],
+     [
+      "parl*iamo*, parl*ate*, parl*ano*",
+      "nous parlons, vous parlez, ils parlent"
+     ]
+    ]
+   },
+   {
+    "id": "it-isc",
+    "at": "capire",
+    "tag": "verbs",
+    "title": "Capire, finire : les verbes en -isc-",
+    "rule": "Beaucoup de verbes en -ire ajoutent -isc- à la plupart des formes, mais pas avec noi et voi.",
+    "ex": [
+     [
+      "cap*isc*o, cap*isc*i, cap*isc*e",
+      "je comprends, tu comprends, il/elle comprend"
+     ],
+     [
+      "capiamo, capite",
+      "nous comprenons, vous comprenez"
+     ]
+    ]
+   },
+   {
+    "id": "it-piacere",
+    "at": "piacere",
+    "tag": "verbs",
+    "title": "Mi piace : « ça me plaît »",
+    "rule": "Pour dire qu’on aime quelque chose, la chose aimée est le sujet : mi piace (une chose), mi piacciono (plusieurs).",
+    "ex": [
+     [
+      "Mi *piace* il caffè.",
+      "J’aime le café."
+     ],
+     [
+      "Mi *piacciono* i gatti.",
+      "J’aime les chats."
+     ],
+     [
+      "Ti *piace* Roma?",
+      "Tu aimes Rome ?"
+     ]
+    ]
+   },
+   {
+    "id": "it-adj",
+    "at": "bello",
+    "tag": "adjectives",
+    "title": "Les adjectifs s’accordent et suivent souvent le nom",
+    "rule": "L’adjectif prend la terminaison de son nom (-o, -a, -i, -e) et se place le plus souvent après. Quelques adjectifs courants (bello, buono, piccolo, grande) viennent souvent avant.",
+    "ex": [
+     [
+      "una macchina *nuova*",
+      "une voiture neuve"
+     ],
+     [
+      "un cane *nero*",
+      "un chien noir"
+     ],
+     [
+      "una *bella* casa",
+      "une belle maison"
+     ]
+    ]
+   },
+   {
+    "id": "it-past",
+    "at": "arrivare",
+    "tag": "verbs",
+    "title": "Ho mangiato, sono arrivato : le passé",
+    "rule": "Le passé courant, c’est avere ou essere + le participe passé (-ato, -uto, -ito). Les verbes de mouvement et de changement prennent essere, et la terminaison s’accorde : arrivato / arrivata.",
+    "ex": [
+     [
+      "*Ho finito*!",
+      "J’ai fini !"
+     ],
+     [
+      "*Sono arrivato*.",
+      "Je suis arrivé. (homme)"
+     ],
+     [
+      "Anna *è arrivata*.",
+      "Anna est arrivée."
+     ]
+    ]
+   },
+   {
+    "id": "it-sounds",
+    "at": "cinque",
+    "tag": "sounds",
+    "title": "C et g : durs ou doux",
+    "rule": "Devant e et i, c se prononce « tch » et g « dj ». Pour les garder durs, l’italien ajoute un h : che, ghi. Ci et gi devant une autre voyelle s’adoucissent simplement : ciao, giorno.",
+    "ex": [
+     [
+      "*c*inque, *c*iao",
+      "TCHINN-koué, tchao"
+     ],
+     [
+      "*ch*e, *ch*i",
+      "ké, ki"
+     ],
+     [
+      "*g*iorno, *g*elato",
+      "DJOR-no, djé-LA-to"
+     ]
+    ]
+   },
+   {
+    "id": "it-double",
+    "at": "notte",
+    "tag": "sounds",
+    "title": "Les consonnes doubles se tiennent plus longtemps",
+    "rule": "Une consonne double se prononce vraiment plus longtemps, et ça peut changer le sens.",
+    "ex": [
+     [
+      "no*tt*e",
+      "NOT-té (nuit)"
+     ],
+     [
+      "ca*s*a — ca*ss*a",
+      "maison — jusqu’à"
+     ],
+     [
+      "pa*p*a — pa*pp*a",
+      "pape — bouillie pour bébé"
+     ]
+    ]
+   },
+   {
+    "id": "it-reflexive",
+    "at": "svegliarsi",
+    "tag": "verbs",
+    "title": "Mi sveglio : les verbes avec mi, ti, si",
+    "rule": "Beaucoup de verbes du quotidien prennent un pronom qui renvoie au sujet : mi, ti, si, ci, vi, si. Au dictionnaire, ils finissent en -si : alzarsi, lavarsi.",
+    "ex": [
+     [
+      "*Mi* alzo presto.",
+      "Je me lève tôt."
+     ],
+     [
+      "*Ti* svegli tardi.",
+      "Tu te réveilles tard."
+     ],
+     [
+      "Lui *si* veste.",
+      "Il s’habille."
+     ]
+    ]
+   },
+   {
+    "id": "it-imperfetto",
+    "at": "epoca",
+    "tag": "verbs",
+    "title": "Abitavo : comment c’était avant",
+    "rule": "L’imparfait décrit le passé comme un décor ou une habitude : -avo, -avi, -ava (et -evo, -ivo). Utilise le passato prossimo (ho mangiato) pour ce qui s’est passé.",
+    "ex": [
+     [
+      "*Abitavo* a Roma.",
+      "J’habitais à Rome."
+     ],
+     [
+      "*Pioveva* spesso.",
+      "Il pleuvait souvent."
+     ],
+     [
+      "*Era* facile.",
+      "C’était facile."
+     ]
+    ]
+   }
+  ],
+  "es": [
+   {
+    "id": "es-sounds",
+    "at": "hola",
+    "tag": "sounds",
+    "title": "L’espagnol se lit comme il s’écrit",
+    "rule": "Chaque lettre a un seul son. À connaître : h est muet, j se prononce comme un r raclé du fond de la gorge, ll et y comme le y de « yaourt », ñ comme « gn », et l’accent écrit (á, é) indique la syllabe forte.",
+    "ex": [
+     [
+      "*h*ola",
+      "O-la (h muet)"
+     ],
+     [
+      "*ll*amo, *y*o",
+      "YA-mo, yo"
+     ],
+     [
+      "ma*ñ*ana",
+      "ma-GNA-na"
+     ]
+    ]
+   },
+   {
+    "id": "es-prodrop",
+    "at": "yo",
+    "tag": "sentences",
+    "title": "On peut omettre « je »",
+    "rule": "La terminaison du verbe dit déjà qui parle, donc l’espagnol laisse en général tomber yo, tú, él… N’utilise le pronom que pour insister ou opposer.",
+    "ex": [
+     [
+      "*Soy* Anna.",
+      "Je suis Anna."
+     ],
+     [
+      "*Yo* soy Anna, ¿y *tú*?",
+      "Moi, c’est Anna. Et toi ?"
+     ]
+    ]
+   },
+   {
+    "id": "es-ser",
+    "at": "ser",
+    "tag": "verbs",
+    "title": "Ser : être (qui, quoi, d’où)",
+    "rule": "Ser dit ce qu’est quelqu’un ou quelque chose : nom, métier, origine, caractère, l’heure. Apprends-le comme une petite chanson.",
+    "ex": [
+     [
+      "yo *soy*, tú *eres*, él *es*",
+      "je suis, tu es, il est"
+     ],
+     [
+      "nosotros *somos*, vosotros *sois*, ellos *son*",
+      "nous sommes, vous êtes, ils sont"
+     ],
+     [
+      "*Soy* de Madrid.",
+      "Je suis de Madrid."
+     ]
+    ]
+   },
+   {
+    "id": "es-usted",
+    "at": "usted",
+    "tag": "pronouns",
+    "title": "Usted : le vouvoiement",
+    "rule": "À un inconnu ou à une personne plus âgée, dis usted avec le verbe de « il/elle ». Tú, c’est pour les amis, la famille et les enfants. En Amérique latine, ustedes est le seul « vous » pluriel.",
+    "ex": [
+     [
+      "¿*Usted* es Lucía?",
+      "Vous êtes Lucía ? (poli)"
+     ],
+     [
+      "¿*Tú* eres Carlos?",
+      "Tu es Carlos ? (familier)"
+     ]
+    ]
+   },
+   {
+    "id": "es-estar",
+    "at": "estar",
+    "tag": "verbs",
+    "title": "Estar : être (où, comment)",
+    "rule": "Estar dit où se trouve quelque chose et comment on se sent en ce moment. Ser pour ce que c’est ; estar pour le lieu ou l’état.",
+    "ex": [
+     [
+      "*Estoy* aquí.",
+      "Je suis ici."
+     ],
+     [
+      "¿Cómo *estás*?",
+      "Comment ça va ?"
+     ],
+     [
+      "Carlos *está* en casa.",
+      "Carlos est à la maison."
+     ]
+    ]
+   },
+   {
+    "id": "es-question",
+    "at": "quién",
+    "tag": "spelling",
+    "title": "¿ et ¡ au début",
+    "rule": "L’espagnol ouvre une question par ¿ et une exclamation par ¡ : on sait dès le début comment lire la phrase. Les mots interrogatifs prennent un accent : qué, quién, dónde, cómo, cuándo.",
+    "ex": [
+     [
+      "*¿*Quién es?",
+      "Qui est-ce ?"
+     ],
+     [
+      "*¡*Hola!",
+      "Salut !"
+     ]
+    ]
+   },
+   {
+    "id": "es-gender",
+    "at": "un",
+    "tag": "nouns",
+    "title": "Masculin et féminin",
+    "rule": "Chaque nom est masculin ou féminin. La plupart des noms en -o sont masculins, la plupart en -a féminins ; les autres s’apprennent avec leur article.",
+    "ex": [
+     [
+      "*un* hombre, *el* perro",
+      "un homme, le chien (masc.)"
+     ],
+     [
+      "*una* mujer, *la* casa",
+      "une femme, la maison (fém.)"
+     ],
+     [
+      "*los* niños, *las* niñas",
+      "les garçons (ou les enfants), les filles"
+     ]
+    ]
+   },
+   {
+    "id": "es-plural",
+    "at": "hombre",
+    "tag": "nouns",
+    "title": "Pluriels : ajoute -s ou -es",
+    "rule": "Les mots terminés par une voyelle ajoutent -s ; ceux terminés par une consonne ajoutent -es.",
+    "ex": [
+     [
+      "un niño → dos niño*s*",
+      "un enfant → deux enfants"
+     ],
+     [
+      "una mujer → dos mujer*es*",
+      "une femme → deux femmes"
+     ],
+     [
+      "un tren → dos tren*es*",
+      "un train → deux trains"
+     ]
+    ]
+   },
+   {
+    "id": "es-del",
+    "at": "de",
+    "tag": "little words",
+    "title": "a + el = al, de + el = del",
+    "rule": "A et de fusionnent avec el (mais pas avec la, los, las).",
+    "ex": [
+     [
+      "Voy *al* trabajo.",
+      "Je vais au travail."
+     ],
+     [
+      "Vengo *del* mercado.",
+      "Je reviens du marché."
+     ],
+     [
+      "Voy *a la* tienda.",
+      "Je vais au magasin."
+     ]
+    ]
+   },
+   {
+    "id": "es-poss",
+    "at": "mi",
+    "tag": "pronouns",
+    "title": "Mi, tu, su",
+    "rule": "« Mon, ton, son » se placent avant le nom sans article et prennent -s au pluriel. Su peut vouloir dire son, sa, leur ou votre (poli).",
+    "ex": [
+     [
+      "*mi* madre, *mis* hermanos",
+      "ma mère, mes frères"
+     ],
+     [
+      "*tu* casa",
+      "ta maison"
+     ],
+     [
+      "*su* hijo",
+      "son fils / leur fils"
+     ]
+    ]
+   },
+   {
+    "id": "es-tener",
+    "at": "tener",
+    "tag": "verbs",
+    "title": "Tener : avoir, et avoir faim",
+    "rule": "L’espagnol utilise tener comme le français « avoir » : avoir faim, soif, chaud, froid, peur, tel âge.",
+    "ex": [
+     [
+      "*tengo*, *tienes*, *tiene*",
+      "j’ai, tu as, il/elle a"
+     ],
+     [
+      "*Tengo* hambre.",
+      "J’ai faim."
+     ],
+     [
+      "*Tengo* diez años.",
+      "J’ai dix ans."
+     ]
+    ]
+   },
+   {
+    "id": "es-hay",
+    "at": "hay",
+    "tag": "useful",
+    "title": "Hay : il y a",
+    "rule": "Un seul mot pour le singulier et le pluriel.",
+    "ex": [
+     [
+      "*Hay* un perro aquí.",
+      "Il y a un chien ici."
+     ],
+     [
+      "*Hay* tres gatos.",
+      "Il y a trois chats."
+     ]
+    ]
+   },
+   {
+    "id": "es-llamo",
+    "at": "me",
+    "tag": "useful",
+    "title": "Me llamo : je m’appelle",
+    "rule": "Mot à mot « je m’appelle ». Le petit pronom se place avant le verbe.",
+    "ex": [
+     [
+      "*Me llamo* Anna.",
+      "Je m’appelle Anna."
+     ],
+     [
+      "¿Cómo *te llamas*?",
+      "Comment tu t’appelles ?"
+     ]
+    ]
+   },
+   {
+    "id": "es-no",
+    "at": "nunca",
+    "tag": "sentences",
+    "title": "No se place avant le verbe",
+    "rule": "Mets no juste avant le verbe. Avec nunca ou nada après le verbe, l’espagnol garde aussi no : la double négation est correcte.",
+    "ex": [
+     [
+      "*No* soy Lucía.",
+      "Je ne suis pas Lucía."
+     ],
+     [
+      "*No* veo *nada*.",
+      "Je ne vois rien."
+     ],
+     [
+      "*Nunca* voy allí.",
+      "Je n’y vais jamais."
+     ]
+    ]
+   },
+   {
+    "id": "es-ar",
+    "at": "trabajar",
+    "tag": "verbs",
+    "title": "Les verbes réguliers en -ar",
+    "rule": "Enlève -ar et ajoute -o, -as, -a, -amos, -áis, -an. La plupart des verbes espagnols suivent ce modèle.",
+    "ex": [
+     [
+      "trabaj*o*, trabaj*as*, trabaj*a*",
+      "je travaille, tu travailles, il/elle travaille"
+     ],
+     [
+      "trabaj*amos*, trabaj*áis*, trabaj*an*",
+      "nous travaillons, vous travaillez, ils travaillent"
+     ]
+    ]
+   },
+   {
+    "id": "es-er",
+    "at": "comer",
+    "tag": "verbs",
+    "title": "Les verbes en -er et -ir",
+    "rule": "Verbes en -er : -o, -es, -e, -emos, -éis, -en. Les verbes en -ir sont pareils sauf -imos, -ís.",
+    "ex": [
+     [
+      "com*o*, com*es*, com*e*",
+      "je mange, tu manges, il/elle mange"
+     ],
+     [
+      "viv*imos*, viv*ís*",
+      "nous vivons, vous vivez"
+     ]
+    ]
+   },
+   {
+    "id": "es-stem",
+    "at": "querer",
+    "tag": "verbs",
+    "title": "Quiero, puedo : les verbes qui changent à l’intérieur",
+    "rule": "Dans beaucoup de verbes, la voyelle du radical change quand elle est accentuée : e → ie, o → ue. Pas avec nosotros et vosotros.",
+    "ex": [
+     [
+      "qu*ie*ro, qu*ie*res — queremos",
+      "je veux, tu veux — nous voulons"
+     ],
+     [
+      "p*ue*do, p*ue*des — podemos",
+      "je peux, tu peux — nous pouvons"
+     ]
+    ]
+   },
+   {
+    "id": "es-gustar",
+    "at": "gustar",
+    "tag": "verbs",
+    "title": "Me gusta : « ça me plaît »",
+    "rule": "Pour dire qu’on aime quelque chose, la chose aimée est le sujet : me gusta (une chose), me gustan (plusieurs).",
+    "ex": [
+     [
+      "Me *gusta* el café.",
+      "J’aime le café."
+     ],
+     [
+      "Me *gustan* los gatos.",
+      "J’aime les chats."
+     ],
+     [
+      "¿Te *gusta* Madrid?",
+      "Tu aimes Madrid ?"
+     ]
+    ]
+   },
+   {
+    "id": "es-adj",
+    "at": "pequeño",
+    "tag": "adjectives",
+    "title": "Les adjectifs s’accordent et suivent souvent le nom",
+    "rule": "L’adjectif prend la terminaison de son nom (-o, -a, -os, -as) et se place en général après.",
+    "ex": [
+     [
+      "un perro *pequeño*",
+      "un petit chien"
+     ],
+     [
+      "una casa *pequeña*",
+      "une petite maison"
+     ],
+     [
+      "coches *nuevos*",
+      "des voitures neuves"
+     ]
+    ]
+   },
+   {
+    "id": "es-rr",
+    "at": "perro",
+    "tag": "sounds",
+    "title": "R et rr",
+    "rule": "Un seul r entre deux voyelles est une petite frappe rapide de la langue, comme un r italien bref. Rr, et r en début de mot, est roulé.",
+    "ex": [
+     [
+      "pe*rr*o",
+      "chien (roulé)"
+     ],
+     [
+      "pe*r*o",
+      "mais (une frappe)"
+     ],
+     [
+      "*r*ojo",
+      "rouge (roulé)"
+     ]
+    ]
+   },
+   {
+    "id": "es-reflexive",
+    "at": "despertarse",
+    "tag": "verbs",
+    "title": "Me levanto : les verbes avec me, te, se",
+    "rule": "Beaucoup de verbes du quotidien prennent un pronom qui renvoie au sujet : me, te, se, nos, os, se. Au dictionnaire, ils finissent en -se : levantarse, lavarse.",
+    "ex": [
+     [
+      "*Me* levanto pronto.",
+      "Je me lève tôt."
+     ],
+     [
+      "*Te* despiertas tarde.",
+      "Tu te réveilles tard."
+     ],
+     [
+      "Él *se* viste.",
+      "Il s’habille."
+     ]
+    ]
+   },
+   {
+    "id": "es-perfect",
+    "at": "haber",
+    "tag": "verbs",
+    "title": "He comido : le passé récent",
+    "rule": "Haber + le participe passé (-ado, -ido) dit ce qui s’est passé, souvent aujourd’hui ou récemment. En Amérique latine, le passé simple (comí) est plus courant.",
+    "ex": [
+     [
+      "*He comido*.",
+      "J’ai mangé."
+     ],
+     [
+      "¿*Has visto* a Carlos?",
+      "Tu as vu Carlos ?"
+     ],
+     [
+      "*Hemos ganado*.",
+      "Nous avons gagné."
+     ]
+    ]
+   },
+   {
+    "id": "es-imperfect",
+    "at": "época",
+    "tag": "verbs",
+    "title": "Vivía : comment c’était avant",
+    "rule": "L’imparfait décrit le passé comme un décor ou une habitude : -aba pour les verbes en -ar, -ía pour les verbes en -er et -ir.",
+    "ex": [
+     [
+      "*Vivía* en Madrid.",
+      "J’habitais à Madrid."
+     ],
+     [
+      "*Llovía* a menudo.",
+      "Il pleuvait souvent."
+     ],
+     [
+      "*Era* fácil.",
+      "C’était facile."
+     ]
+    ]
+   }
+  ],
+  "zh": [
+   {
+    "id": "zh-tones",
+    "at": "你好",
+    "tag": "sounds",
+    "title": "Quatre tons changent le sens",
+    "rule": "Chaque syllabe a une mélodie, indiquée par le signe sur la voyelle en pinyin : ā haut et plat, á montant, ǎ qui descend puis remonte, à descendant. Pas de signe : court et léger.",
+    "ex": [
+     [
+      "mā · má · mǎ · mà",
+      "mère · chanvre · cheval · gronder"
+     ],
+     [
+      "nǐ hǎo",
+      "deux tons descendants-montants : le premier se dit montant, « ní hǎo »"
+     ]
+    ],
+    "tip": "Écoute et copie la mélodie des mots entiers. Le pinyin est affiché au-dessus de chaque caractère pour t’aider."
+   },
+   {
+    "id": "zh-shi",
+    "at": "是",
+    "tag": "verbs",
+    "title": "Les verbes ne changent jamais",
+    "rule": "Les verbes chinois ont une seule forme pour toutes les personnes et tous les temps : aucune terminaison à apprendre. 是 relie deux noms (« A est B »).",
+    "ex": [
+     [
+      "我 *是* 安娜。",
+      "Je suis Anna."
+     ],
+     [
+      "他 *是* 王明。",
+      "Il est Wang Ming."
+     ],
+     [
+      "我们 *是* 朋友。",
+      "Nous sommes amis."
+     ]
+    ]
+   },
+   {
+    "id": "zh-ma",
+    "at": "吗",
+    "tag": "questions",
+    "title": "Ajoute 吗 pour une question en oui/non",
+    "rule": "Garde la phrase telle quelle et mets 吗 à la fin. Pour répondre « oui », répète le verbe.",
+    "ex": [
+     [
+      "你是王明 *吗*？",
+      "Tu es Wang Ming ?"
+     ],
+     [
+      "是。/ 不是。",
+      "Oui (je le suis). / Non (je ne le suis pas)."
+     ]
+    ]
+   },
+   {
+    "id": "zh-bu",
+    "at": "不",
+    "tag": "sentences",
+    "title": "不 veut dire « ne… pas »",
+    "rule": "Mets 不 juste avant le verbe ou l’adjectif. Devant un quatrième ton, il se dit avec un ton montant : bú shì.",
+    "ex": [
+     [
+      "我 *不* 是 王明。",
+      "Je ne suis pas Wang Ming."
+     ],
+     [
+      "我 *不* 喝 咖啡。",
+      "Je ne bois pas de café."
+     ]
+    ]
+   },
+   {
+    "id": "zh-plural",
+    "at": "我们",
+    "tag": "pronouns",
+    "title": "们 met les pronoms au pluriel",
+    "rule": "Ajoute 们 à un pronom pour le pluriel. Les noms restent en général identiques : 朋友, c’est « ami » ou « amis ».",
+    "ex": [
+     [
+      "我 → 我*们*",
+      "je → nous"
+     ],
+     [
+      "你 → 你*们*",
+      "tu → vous (pluriel)"
+     ],
+     [
+      "他 → 他*们*",
+      "il → ils"
+     ]
+    ]
+   },
+   {
+    "id": "zh-hen",
+    "at": "很",
+    "tag": "adjectives",
+    "title": "Pas de « être » devant les adjectifs",
+    "rule": "Les adjectifs fonctionnent comme des verbes : on n’utilise pas 是 avec eux. Un adjectif seul sonne comme une comparaison, donc on ajoute 很 (très), souvent sans vouloir dire « très ».",
+    "ex": [
+     [
+      "我 *很* 好。",
+      "Je vais (très) bien."
+     ],
+     [
+      "这个家 *很* 大。",
+      "Cette maison est grande."
+     ]
+    ]
+   },
+   {
+    "id": "zh-de",
+    "at": "的",
+    "tag": "little words",
+    "title": "的 = « de » (possession)",
+    "rule": "的 relie le possesseur à la chose possédée, dans cet ordre. Avec la famille proche, on l’omet souvent : 我妈妈.",
+    "ex": [
+     [
+      "安娜 *的* 家",
+      "la maison d’Anna"
+     ],
+     [
+      "我 *的* 书",
+      "mon livre"
+     ],
+     [
+      "我妈妈",
+      "ma maman"
+     ]
+    ]
+   },
+   {
+    "id": "zh-measure",
+    "at": "个",
+    "tag": "nouns",
+    "title": "Les classificateurs : 一个人",
+    "rule": "Entre un nombre (ou 这, 那) et un nom, le chinois a besoin d’un classificateur. 个 est le plus général ; les autres dépendent du type d’objet : 本 pour les livres, 只 pour les animaux, 杯 pour les verres de boisson. Lagom affiche le classificateur de chaque nom.",
+    "ex": [
+     [
+      "一 *个* 人",
+      "une personne"
+     ],
+     [
+      "两 *个* 孩子",
+      "deux enfants"
+     ],
+     [
+      "三 *本* 书",
+      "trois livres"
+     ]
+    ],
+    "tip": "Pour « deux » choses, utilise 两, pas 二 : 两个人."
+   },
+   {
+    "id": "zh-meiyou",
+    "at": "没有",
+    "tag": "sentences",
+    "title": "没有 : ne pas avoir",
+    "rule": "有 se nie avec 没, jamais avec 不.",
+    "ex": [
+     [
+      "我 *没有* 姐姐。",
+      "Je n’ai pas de grande sœur."
+     ],
+     [
+      "这儿 *没有* 人。",
+      "Il n’y a personne ici."
+     ]
+    ]
+   },
+   {
+    "id": "zh-wh",
+    "at": "什么",
+    "tag": "questions",
+    "title": "Les mots interrogatifs restent en place",
+    "rule": "Pour demander « quoi, qui, où », mets le mot interrogatif là où irait la réponse. Pas de 吗.",
+    "ex": [
+     [
+      "你叫 *什么* 名字？",
+      "Comment tu t’appelles ? (tu t’appelles quel nom ?)"
+     ],
+     [
+      "他是 *谁*？",
+      "Qui est-ce ?"
+     ],
+     [
+      "你在 *哪儿*？",
+      "Tu es où ?"
+     ]
+    ]
+   },
+   {
+    "id": "zh-zai",
+    "at": "在",
+    "tag": "verbs",
+    "title": "在 : être quelque part",
+    "rule": "Pour un lieu, utilise 在 (pas 是). Devant un autre verbe, 在 + lieu dit où ça se passe.",
+    "ex": [
+     [
+      "我 *在* 家。",
+      "Je suis à la maison."
+     ],
+     [
+      "我 *在* 北京 工作。",
+      "Je travaille à Pékin."
+     ]
+    ]
+   },
+   {
+    "id": "zh-time",
+    "at": "今天",
+    "tag": "sentences",
+    "title": "Le temps vient en premier",
+    "rule": "L’ordre chinois : qui · quand · où · fait quoi. Les mots de temps se placent avant le verbe, souvent tout au début.",
+    "ex": [
+     [
+      "我 *今天* 在家。",
+      "Aujourd’hui, je suis à la maison."
+     ],
+     [
+      "*明天* 他 来。",
+      "Il vient demain."
+     ]
+    ]
+   },
+   {
+    "id": "zh-yi",
+    "at": "一",
+    "tag": "sounds",
+    "title": "一 change de ton",
+    "rule": "Seul ou dans un nombre, 一 se dit yī. Devant un quatrième ton, il monte (yí gè) ; devant les autres tons, il descend (yì tiān). Lagom affiche le ton du dictionnaire.",
+    "ex": [
+     [
+      "一 (yī)",
+      "un"
+     ],
+     [
+      "一个 (yí ge)",
+      "un / une (+ chose)"
+     ],
+     [
+      "一天 (yì tiān)",
+      "un jour"
+     ]
+    ]
+   },
+   {
+    "id": "zh-hui",
+    "at": "会",
+    "tag": "verbs",
+    "title": "会, 能, 想, 要 : savoir, pouvoir, vouloir",
+    "rule": "会, c’est « savoir faire » pour une compétence apprise (parler chinois, conduire). 想, c’est « aimerais », 要 « vouloir / aller faire ». Ils se placent avant le verbe principal.",
+    "ex": [
+     [
+      "我 *会* 说 中文。",
+      "Je sais parler chinois."
+     ],
+     [
+      "我 *想* 喝 水。",
+      "J’aimerais boire un peu d’eau."
+     ]
+    ]
+   },
+   {
+    "id": "zh-le",
+    "at": "了",
+    "tag": "verbs",
+    "title": "了 : c’est arrivé, ou ça a changé",
+    "rule": "Le chinois n’a pas de temps du passé. Après un verbe, 了 dit que l’action est faite. En fin de phrase, 了 dit que quelque chose est nouveau ou a changé.",
+    "ex": [
+     [
+      "我 买 *了* 书。",
+      "J’ai acheté un livre."
+     ],
+     [
+      "他 来 *了*。",
+      "Il est là (il est arrivé)."
+     ],
+     [
+      "太 贵 *了*！",
+      "C’est trop cher !"
+     ]
+    ],
+    "tip": "Pour dire que ça n’a pas eu lieu, utilise 没 et enlève 了 : 我没买书."
+   },
+   {
+    "id": "zh-ba-p",
+    "at": "吧",
+    "tag": "little words",
+    "title": "吧 adoucit : « allons… », « …d’accord ? »",
+    "rule": "Mets 吧 à la fin pour faire une suggestion ou une demande douce, ou pour vérifier quelque chose que tu crois vrai.",
+    "ex": [
+     [
+      "我们 去 *吧*！",
+      "On y va !"
+     ],
+     [
+      "你 休息 一下 *吧*。",
+      "Repose-toi un peu."
+     ],
+     [
+      "你 是 安娜 *吧*？",
+      "Tu es Anna, c’est ça ?"
+     ]
+    ]
+   },
+   {
+    "id": "zh-bi",
+    "at": "比",
+    "tag": "adjectives",
+    "title": "Comparer : A 比 B + adjectif",
+    "rule": "Mets 比 entre les deux choses, puis l’adjectif. N’ajoute pas 很 ici ; pour dire « beaucoup plus », ajoute 多了 à la fin.",
+    "ex": [
+     [
+      "我 *比* 你 大。",
+      "Je suis plus âgé que toi."
+     ],
+     [
+      "今天 *比* 昨天 冷。",
+      "Aujourd’hui, il fait plus froid qu’hier."
+     ],
+     [
+      "北京 *比* 上海 大 多 了。",
+      "Pékin est beaucoup plus grand que Shanghai."
+     ]
+    ]
+   },
+   {
+    "id": "zh-yinwei",
+    "at": "因为",
+    "tag": "sentences",
+    "title": "因为…所以… : parce que… donc…",
+    "rule": "Le chinois aime donner la cause d’abord. 因为 introduit la cause, 所以 la conséquence. Tu peux n’en utiliser qu’un.",
+    "ex": [
+     [
+      "*因为* 下雨，*所以* 我 不 去。",
+      "Comme il pleut, je n’y vais pas."
+     ],
+     [
+      "我 不 去，*因为* 我 很 累。",
+      "Je n’y vais pas parce que je suis fatigué."
+     ]
+    ]
+   },
+   {
+    "id": "zh-de2",
+    "at": "得",
+    "tag": "verbs",
+    "title": "得 : à quel point c’est bien fait",
+    "rule": "Pour dire comment quelqu’un fait quelque chose, mets 得 après le verbe, puis la description.",
+    "ex": [
+     [
+      "你 说 *得* 很 好！",
+      "Tu parles très bien !"
+     ],
+     [
+      "他 走 *得* 很 慢。",
+      "Il marche lentement."
+     ],
+     [
+      "她 跑 *得* 很 快。",
+      "Elle court vite."
+     ]
+    ]
+   },
+   {
+    "id": "zh-guo",
+    "at": "过",
+    "tag": "verbs",
+    "title": "过 : tu l’as déjà fait",
+    "rule": "过 après un verbe parle d’expérience : quelque chose est arrivé au moins une fois dans ta vie.",
+    "ex": [
+     [
+      "我 去 *过* 北京。",
+      "Je suis déjà allé à Pékin."
+     ],
+     [
+      "你 吃 *过* 饺子 吗？",
+      "Tu as déjà mangé des raviolis ?"
+     ],
+     [
+      "我 没 去 *过* 上海。",
+      "Je ne suis jamais allé à Shanghai."
+     ]
+    ]
+   },
+   {
+    "id": "zh-zhe",
+    "at": "着",
+    "tag": "verbs",
+    "title": "着 : un état qui dure",
+    "rule": "着 après un verbe décrit comment sont les choses, ou ce que quelqu’un fait pendant qu’il fait autre chose.",
+    "ex": [
+     [
+      "门 开 *着*。",
+      "La porte est ouverte."
+     ],
+     [
+      "他 坐 *着* 看 书。",
+      "Il lit assis."
+     ],
+     [
+      "她 笑 *着* 说。",
+      "Elle dit en souriant."
+     ]
+    ]
+   },
+   {
+    "id": "zh-ba",
+    "at": "把",
+    "tag": "sentences",
+    "title": "把 : agir sur une chose",
+    "rule": "Quand tu agis sur un objet précis (le poser, le fermer, le prendre), 把 place l’objet avant le verbe, et quelque chose doit suivre le verbe.",
+    "ex": [
+     [
+      "请 *把* 门 关 上。",
+      "Ferme la porte, s’il te plaît."
+     ],
+     [
+      "我 *把* 书 放 在 桌子 上。",
+      "J’ai posé le livre sur la table."
+     ]
+    ]
+   },
+   {
+    "id": "zh-result",
+    "at": "听懂",
+    "tag": "verbs",
+    "title": "Verbe + résultat : 听懂, 找到",
+    "rule": "Un deuxième mot après le verbe dit ce qui en résulte. Mets 不 au milieu pour dire que tu n’y arrives pas : 听不懂.",
+    "ex": [
+     [
+      "听 + 懂 → *听懂*",
+      "écouter et comprendre"
+     ],
+     [
+      "找 + 到 → *找到*",
+      "chercher et trouver"
+     ],
+     [
+      "我 *听不懂*。",
+      "Je ne comprends pas (ce que j’entends)."
+     ]
+    ]
+   },
+   {
+    "id": "zh-dir",
+    "at": "回来",
+    "tag": "verbs",
+    "title": "来 et 去 indiquent la direction",
+    "rule": "Après un verbe de mouvement, 来 veut dire vers celui qui parle, 去 veut dire en s’éloignant.",
+    "ex": [
+     [
+      "*回来*",
+      "revenir (ici)"
+     ],
+     [
+      "*回去*",
+      "retourner (là-bas)"
+     ],
+     [
+      "*进来*！",
+      "Entre !"
+     ]
+    ]
+   }
+  ],
+  "en": [
+   {
+    "id": "en-falsefriends",
+    "at": "actually",
+    "tag": "vocabulary",
+    "title": "Faux amis : même apparence, autre sens",
+    "rule": "Beaucoup de mots anglais ressemblent au français mais veulent dire autre chose. Actually = en fait (actuellement = currently). Eventually = finalement (éventuellement = possibly). Sensible = raisonnable (sensible = sensitive).",
+    "ex": [
+     [
+      "I’m *actually* tired.",
+      "En fait, je suis fatigué."
+     ],
+     [
+      "He’s *currently* in Paris.",
+      "Il est actuellement à Paris."
+     ],
+     [
+      "It may *possibly* rain.",
+      "Il va éventuellement pleuvoir."
+     ]
+    ],
+    "tip": "Quand un mot anglais a l’air trop français pour être vrai, vérifie-le : ce sont les erreurs que les natifs remarquent en premier."
+   },
+   {
+    "id": "en-phrasal",
+    "at": "come up with",
+    "tag": "verbs",
+    "title": "Phrasal verbs : verbe + petit mot = nouveau sens",
+    "rule": "L’anglais fabrique des milliers de verbes avec un verbe simple et une particule (up, out, off, down…). Le sens n’est souvent pas la somme des deux : apprends chacun comme un seul mot.",
+    "ex": [
+     [
+      "*come up with* an idea",
+      "trouver une idée"
+     ],
+     [
+      "*put off* a meeting",
+      "repousser une réunion"
+     ],
+     [
+      "*turn down* an offer",
+      "refuser une offre"
+     ]
+    ],
+    "tip": "Avec un pronom, les verbes séparables se coupent : turn it down, pas « turn down it »."
+   },
+   {
+    "id": "en-to-ing",
+    "at": "look forward to",
+    "tag": "verbs",
+    "title": "Look forward to + -ing",
+    "rule": "Ici, « to » est une préposition, pas la marque de l’infinitif : le verbe prend donc -ing. Pareil pour be used to, object to et when it comes to.",
+    "ex": [
+     [
+      "I look forward to *hearing* from you.",
+      "Dans l’attente de votre réponse."
+     ],
+     [
+      "I’m used to *working* late.",
+      "J’ai l’habitude de travailler tard."
+     ],
+     [
+      "When it comes to *cooking*, he’s hopeless.",
+      "Pour ce qui est de cuisiner, il est nul."
+     ]
+    ]
+   },
+   {
+    "id": "en-contrast",
+    "at": "whereas",
+    "tag": "linking",
+    "title": "Exprimer l’opposition : whereas, while, although, however",
+    "rule": "Whereas / while comparent deux faits dans une même phrase. Although (+ proposition) et despite (+ nom ou -ing) concèdent un point. However et nevertheless commencent une nouvelle phrase ou suivent un point-virgule, avec une virgule.",
+    "ex": [
+     [
+      "He’s tall, *whereas* his brother is short.",
+      "Il est grand, alors que son frère est petit."
+     ],
+     [
+      "*Despite* the rain, we went out.",
+      "Malgré la pluie, nous sommes sortis."
+     ],
+     [
+      "It was late. *However*, nobody left.",
+      "Il était tard. Pourtant, personne n’est parti."
+     ]
+    ],
+    "tip": "Jamais « despite that it rained » : utilise although, ou despite the fact that."
+   },
+   {
+    "id": "en-ensure",
+    "at": "ensure",
+    "tag": "vocabulary",
+    "title": "Ensure, insure, assure",
+    "rule": "Ensure = s’assurer que quelque chose se produit. Insure = assurer (contrat d’assurance). Assure = affirmer à quelqu’un avec assurance, pour lever son doute (assure somebody).",
+    "ex": [
+     [
+      "*Ensure* the door is locked.",
+      "Assure-toi que la porte est fermée."
+     ],
+     [
+      "Is your car *insured*?",
+      "Ta voiture est assurée ?"
+     ],
+     [
+      "I *assure* you it’s true.",
+      "Je t’assure que c’est vrai."
+     ]
+    ]
+   },
+   {
+    "id": "en-hence",
+    "at": "hence",
+    "tag": "linking",
+    "title": "Cause et conséquence en anglais soutenu",
+    "rule": "Hence n’a souvent pas de verbe après (hence the delay). Therefore et thus relient deux propositions. Consequently et as a result commencent une phrase. À l’oral, on dit simplement « so ».",
+    "ex": [
+     [
+      "It snowed, *hence* the delay.",
+      "Il a neigé, d’où le retard."
+     ],
+     [
+      "He was ill and *therefore* absent.",
+      "Il était malade et donc absent."
+     ],
+     [
+      "*As a result*, prices rose.",
+      "Par conséquent, les prix ont augmenté."
+     ]
+    ]
+   },
+   {
+    "id": "en-expr",
+    "at": "on the other hand",
+    "tag": "speaking",
+    "title": "Les expressions toutes faites te rendent fluide",
+    "rule": "Les natifs parlent par blocs tout faits. Apprendre des expressions entières, pas des mots isolés, est le moyen le plus rapide de sonner naturel et de comprendre l’oral rapide.",
+    "ex": [
+     [
+      "*On the other hand*, …",
+      "D’un autre côté, …"
+     ],
+     [
+      "*In the long run*, …",
+      "À long terme, …"
+     ],
+     [
+      "*To some extent*, …",
+      "Dans une certaine mesure, …"
+     ]
+    ]
+   },
+   {
+    "id": "en-hindsight",
+    "at": "hindsight",
+    "tag": "verbs",
+    "title": "Regrets : troisième conditionnel et conditionnel mixte",
+    "rule": "Troisième conditionnel pour un passé irréel : if + had done, would have done. Conditionnel mixte quand le passé change le présent : if + had done, would do (maintenant).",
+    "ex": [
+     [
+      "If I *had left* earlier, I *would have caught* the train.",
+      "Si j’étais parti plus tôt, j’aurais eu le train."
+     ],
+     [
+      "If I *had studied* law, I *would be* a lawyer now.",
+      "Si j’avais fait du droit, je serais avocat aujourd’hui."
+     ],
+     [
+      "I *wish* I *had listened*.",
+      "Si seulement j’avais écouté."
+     ]
+    ]
+   },
+   {
+    "id": "en-inversion",
+    "at": "seldom",
+    "tag": "style",
+    "title": "L’inversion pour insister",
+    "rule": "Après un mot négatif ou restrictif en début de phrase (never, seldom, rarely, hardly, not only, no sooner), l’anglais soutenu place l’auxiliaire avant le sujet, comme dans une question.",
+    "ex": [
+     [
+      "*Seldom have I* seen such talent.",
+      "J’ai rarement vu un tel talent."
+     ],
+     [
+      "*Not only did she* win, she broke the record.",
+      "Non seulement elle a gagné, mais elle a battu le record."
+     ],
+     [
+      "*No sooner had we* arrived than it rained.",
+      "À peine étions-nous arrivés qu’il a plu."
+     ]
+    ]
+   },
+   {
+    "id": "en-albeit",
+    "at": "albeit",
+    "tag": "linking",
+    "title": "Albeit = although (+ adjectif ou groupe de mots)",
+    "rule": "Un mot soutenu qui ajoute une limite sans proposition complète : albeit + adjectif, adverbe ou groupe nominal.",
+    "ex": [
+     [
+      "a small, *albeit* important, change",
+      "un petit changement, quoique important"
+     ],
+     [
+      "He agreed, *albeit* reluctantly.",
+      "Il a accepté, bien qu’à contrecœur."
+     ]
+    ]
+   }
+  ]
+ }
+}

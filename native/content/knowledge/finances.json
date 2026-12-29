@@ -1,0 +1,2156 @@
+{
+"id": "finances",
+"title": "Finances personnelles",
+"blurb": "Budget, épargne, crédit, placements et arnaques : les principes qui comptent toute une vie.",
+"decks": [
+{
+"id": "bases",
+"title": "Les bases"
+},
+{
+"id": "credit",
+"title": "Le crédit"
+},
+{
+"id": "placements",
+"title": "Épargner et investir"
+},
+{
+"id": "pieges",
+"title": "Arnaques et pièges"
+},
+{
+"id": "cas",
+"title": "Repérer le principe"
+}
+],
+"cards": [
+{
+"type": "concept",
+"name": "Budget",
+"def": "Un plan qui répartit à l'avance l'argent qui rentre entre les dépenses, l'épargne et les envies.",
+"ex": "Noter ses revenus, puis ses dépenses fixes (loyer, assurances), puis ce qui reste pour le reste.",
+"tip": "Le plus simple : suivre ses dépenses un mois entier avant de faire des plans.",
+"deck": "bases",
+"id": "bases-7aeba4cd",
+"do": "Note aujourd'hui chacune de tes dépenses, même les plus petites, jusqu'au soir."
+},
+{
+"type": "concept",
+"name": "Se payer en premier",
+"def": "Mettre de côté une part de son revenu dès qu'il arrive, au lieu d'épargner ce qui reste à la fin du mois.",
+"ex": "Un virement automatique vers l'épargne le jour de la paie.",
+"tip": "Un ordre automatique évite d'avoir à se décider chaque mois.",
+"deck": "bases",
+"id": "bases-61bfbcdf",
+"do": "Regarde dans ton appli bancaire comment programmer un virement automatique vers ton épargne le jour de ta paie."
+},
+{
+"type": "concept",
+"name": "Épargne de précaution",
+"def": "Une réserve d'argent disponible tout de suite pour les imprévus.",
+"ex": "On parle souvent de trois à six mois de dépenses courantes, sur un compte sans risque.",
+"tip": "Elle évite de devoir s'endetter cher au premier pépin.",
+"deck": "bases",
+"id": "bases-b05608a9"
+},
+{
+"type": "concept",
+"name": "Intérêts composés",
+"def": "Les intérêts rapportent à leur tour des intérêts ; l'effet grandit avec le temps.",
+"ex": "1 000 € à 5 % par an deviennent environ 1 630 € en 10 ans, et environ 4 300 € en 30 ans.",
+"tip": "Commencer tôt compte souvent plus que le montant de départ.",
+"deck": "bases",
+"id": "bases-2110950c"
+},
+{
+"type": "concept",
+"name": "Inflation",
+"def": "La hausse générale des prix, qui fait baisser ce qu'on peut acheter avec la même somme.",
+"ex": "Avec 2 % d'inflation par an, 100 € n'achètent plus que l'équivalent d'environ 82 € d'aujourd'hui au bout de 10 ans.",
+"tip": "Comparer un rendement à l'inflation : c'est le rendement « réel » qui compte.",
+"deck": "bases",
+"id": "bases-5b4e842d"
+},
+{
+"type": "concept",
+"name": "Règle de 72",
+"def": "Diviser 72 par un taux annuel donne environ le nombre d'années pour doubler une somme.",
+"ex": "À 6 % par an, l'argent double en environ 12 ans ; à 2 %, en environ 36 ans.",
+"tip": "Marche aussi pour l'inflation : à 3 %, les prix doublent en environ 24 ans.",
+"deck": "bases",
+"id": "bases-06f3b2e0"
+},
+{
+"type": "concept",
+"name": "Dépenses fixes et variables",
+"def": "Les fixes reviennent chaque mois au même montant ; les variables changent selon nos choix.",
+"ex": "Loyer et abonnements sont fixes ; restaurants et loisirs sont variables.",
+"tip": "Un abonnement inutile coûte chaque mois : les fixes sont souvent là où on gagne le plus en faisant le tri.",
+"deck": "bases",
+"id": "bases-8797fe67",
+"do": "Fais aujourd'hui la liste de tes dépenses fixes du mois (loyer, assurances, abonnements)."
+},
+{
+"type": "concept",
+"name": "Inflation du train de vie",
+"def": "Augmenter ses dépenses chaque fois que ses revenus augmentent, si bien qu'on n'épargne jamais plus.",
+"ex": "Une augmentation de salaire part entièrement dans un appartement et une voiture plus chers.",
+"tip": "Décider d'avance qu'une partie de chaque augmentation ira à l'épargne.",
+"deck": "bases",
+"id": "bases-a0123dc6"
+},
+{
+"type": "concept",
+"name": "Valeur nette",
+"def": "Ce qu'on possède moins ce qu'on doit.",
+"ex": "Un appartement à 300 000 € avec 200 000 € de crédit restant représente 100 000 € de valeur nette.",
+"tip": "Un gros revenu ne veut pas dire une grande valeur nette, si tout est dépensé.",
+"deck": "bases",
+"id": "bases-b96a8f5f"
+},
+{
+"type": "fact",
+"q": "Que conseille la règle budgétaire « 50/30/20 » ?",
+"a": "50 % besoins, 30 % envies, 20 % épargne",
+"wrong": [
+"50 % épargne, 30 % loyer, 20 % loisirs",
+"50 % impôts, 30 % besoins, 20 % envies",
+"50 % envies, 30 % besoins, 20 % épargne"
+],
+"note": "Un repère simple, à adapter : avec un loyer élevé, les besoins dépassent souvent 50 %.",
+"deck": "bases",
+"id": "bases-f1b8aaf3"
+},
+{
+"type": "fact",
+"q": "Avec 1 000 € placés à 7 % par an, combien a-t-on environ après 10 ans ?",
+"a": "Environ 2 000 €",
+"wrong": [
+"Environ 1 700 €",
+"Environ 1 070 €",
+"Environ 7 000 €"
+],
+"note": "Règle de 72 : 72 ÷ 7 ≈ 10 ans pour doubler. Sans les intérêts composés, on n'aurait que 1 700 €.",
+"deck": "bases",
+"id": "bases-216558a8"
+},
+{
+"type": "fact",
+"q": "Si un compte rapporte 1 % et que l'inflation est de 3 %, que se passe-t-il ?",
+"a": "On perd environ 2 % de pouvoir d'achat par an",
+"wrong": [
+"On gagne 1 %",
+"On gagne 4 %",
+"Rien ne change"
+],
+"note": "Le montant augmente, mais ce qu'il permet d'acheter diminue.",
+"deck": "bases",
+"id": "bases-5b74e6b6"
+},
+{
+"type": "concept",
+"name": "Taux d'intérêt",
+"def": "Le prix de l'argent emprunté, exprimé en pourcentage par an.",
+"ex": "Emprunter 10 000 € à 5 % coûte environ 500 € d'intérêts la première année.",
+"tip": "Comparer les taux sur la même durée.",
+"deck": "credit",
+"id": "credit-f2cc271b"
+},
+{
+"type": "concept",
+"name": "TAEG",
+"def": "Le taux annuel effectif global : il inclut les intérêts et tous les frais obligatoires du crédit.",
+"ex": "Deux crédits à 4 % peuvent avoir des TAEG de 4,3 % et de 5,1 % à cause des frais et assurances.",
+"tip": "C'est le chiffre à comparer entre deux offres (en France ; ailleurs, on parle de « taux effectif »).",
+"deck": "credit",
+"id": "credit-8157a831"
+},
+{
+"type": "concept",
+"name": "Durée d'un crédit",
+"def": "Plus on rembourse sur longtemps, plus la mensualité est petite, mais plus le coût total est élevé.",
+"ex": "20 000 € à 5 % : environ 377 € par mois sur 5 ans (environ 2 600 € d'intérêts), environ 212 € sur 10 ans (environ 5 500 € d'intérêts).",
+"tip": "Regarder le coût total, pas seulement la mensualité.",
+"deck": "credit",
+"id": "credit-b2d19691",
+"do": "Pour un crédit ou un leasing que tu as ou envisages, calcule le coût total (toutes les mensualités additionnées)."
+},
+{
+"type": "concept",
+"name": "Crédit renouvelable",
+"def": "Une réserve d'argent qu'on peut réutiliser à mesure qu'on rembourse, souvent liée à une carte de magasin.",
+"ex": "Des taux souvent bien plus élevés qu'un prêt classique, et des remboursements minimum qui peuvent durer des années.",
+"tip": "À éviter pour les dépenses courantes.",
+"deck": "credit",
+"id": "credit-5a82e001"
+},
+{
+"type": "concept",
+"name": "Mauvaise dette et bonne dette",
+"def": "Une dette qui finance un bien qui garde ou prend de la valeur est moins risquée qu'une dette pour consommer.",
+"ex": "Un crédit pour une formation qui augmente le salaire, contre un crédit pour des vacances.",
+"tip": "Même une « bonne » dette doit rester remboursable si les revenus baissent.",
+"deck": "credit",
+"id": "credit-5f0ce884"
+},
+{
+"type": "concept",
+"name": "Taux d'endettement",
+"def": "La part des revenus qui part chaque mois dans les remboursements de crédits.",
+"ex": "Avec 4 000 € de revenus et 1 200 € de mensualités, le taux est de 30 %.",
+"tip": "Les banques fixent un plafond, souvent autour d’un tiers des revenus (en France, 35 % en général pour un prêt immobilier) : demande la règle de ta banque.",
+"deck": "credit",
+"id": "credit-86eee012"
+},
+{
+"type": "concept",
+"name": "Rembourser la dette la plus chère d'abord",
+"def": "Quand on a plusieurs dettes, rembourser en priorité celle au taux le plus élevé coûte le moins cher au total.",
+"ex": "Une dette de carte à 18 % avant un prêt auto à 4 %.",
+"tip": "Une autre méthode, la « boule de neige », commence par la plus petite dette pour garder la motivation.",
+"deck": "credit",
+"id": "credit-a2094c18"
+},
+{
+"type": "fact",
+"q": "Que comprend le TAEG en plus des intérêts ?",
+"a": "Les frais obligatoires du crédit (dossier, assurances exigées…)",
+"wrong": [
+"Rien de plus",
+"L'inflation",
+"Les impôts sur le revenu"
+],
+"note": "Il sert justement à comparer le vrai coût de deux offres.",
+"deck": "credit",
+"id": "credit-86df5902"
+},
+{
+"type": "fact",
+"q": "Pour un même montant, un crédit plus long coûte en général…",
+"a": "Plus cher au total",
+"wrong": [
+"Moins cher au total",
+"Exactement pareil",
+"Plus cher seulement s'il y a de l'inflation"
+],
+"note": "La mensualité baisse, mais les intérêts courent plus longtemps.",
+"deck": "credit",
+"id": "credit-7b4b4672"
+},
+{
+"type": "fact",
+"q": "Que se passe-t-il si on ne paie que le minimum d'une carte de crédit renouvelable ?",
+"a": "La dette peut durer des années et coûter très cher en intérêts",
+"wrong": [
+"Elle est effacée au bout d'un an",
+"Les intérêts s'arrêtent",
+"La banque ne compte plus d'intérêts"
+],
+"note": "Le minimum couvre parfois à peine les intérêts du mois.",
+"deck": "credit",
+"id": "credit-287bd9f4"
+},
+{
+"type": "concept",
+"name": "Risque et rendement",
+"def": "Plus un placement peut rapporter, plus il peut aussi perdre.",
+"ex": "Un compte d'épargne rapporte peu mais ne baisse pas ; les actions rapportent plus en moyenne sur longtemps, mais peuvent chuter de 30 % ou plus.",
+"tip": "Se méfier de tout placement qui promet beaucoup « sans risque ».",
+"deck": "placements",
+"id": "placements-5dbf9ad3"
+},
+{
+"type": "concept",
+"name": "Diversification",
+"def": "Répartir son argent sur de nombreux placements différents pour qu'un seul échec ne ruine pas tout.",
+"ex": "Posséder un peu de centaines d'entreprises, de plusieurs pays et secteurs, plutôt que d'une seule.",
+"tip": "« Ne pas mettre tous ses œufs dans le même panier. »",
+"deck": "placements",
+"id": "placements-9a00c083"
+},
+{
+"type": "concept",
+"name": "Action",
+"def": "Une part du capital d'une entreprise : on profite de ses bénéfices et de sa croissance, et on en subit les pertes.",
+"ex": "Acheter une action d'une entreprise, c'est en devenir un tout petit propriétaire.",
+"tip": "Une seule action, c'est un risque concentré.",
+"deck": "placements",
+"id": "placements-97c89a4d"
+},
+{
+"type": "concept",
+"name": "Obligation",
+"def": "Un prêt fait à un État ou à une entreprise, qui verse des intérêts puis rembourse à une date fixée.",
+"ex": "Généralement moins risquée qu'une action de la même entreprise, et moins rémunératrice.",
+"tip": "Le risque dépend de la solidité de celui qui emprunte.",
+"deck": "placements",
+"id": "placements-17a86caa"
+},
+{
+"type": "concept",
+"name": "Fonds indiciel (ETF)",
+"def": "Un fonds qui reproduit un indice boursier entier, comme l'ensemble des grandes entreprises d'un pays ou du monde.",
+"ex": "Un seul achat permet d'être diversifié sur des centaines d'entreprises, avec des frais souvent faibles.",
+"tip": "Comparer les frais annuels : même 1 % de différence pèse lourd sur des décennies.",
+"deck": "placements",
+"id": "placements-c06c3f0f"
+},
+{
+"type": "concept",
+"name": "Frais",
+"def": "Les frais prélevés chaque année se cumulent comme des intérêts composés à l'envers.",
+"ex": "Sur 30 ans, 2 % de frais par an au lieu de 0,2 % peuvent coûter plus d’un tiers du capital final.",
+"tip": "Toujours demander le total des frais annuels.",
+"deck": "placements",
+"id": "placements-d83e7c36",
+"do": "Retrouve aujourd'hui les frais annuels d'un compte ou d'un placement que tu as."
+},
+{
+"type": "concept",
+"name": "Horizon de placement",
+"def": "La durée pendant laquelle on peut laisser l'argent placé sans y toucher.",
+"ex": "L'argent nécessaire dans un an ne devrait pas être en actions ; celui de la retraite dans trente ans peut supporter des baisses.",
+"tip": "Plus l'horizon est court, moins on peut prendre de risque.",
+"deck": "placements",
+"id": "placements-a6a0bc90"
+},
+{
+"type": "concept",
+"name": "Investissement progressif",
+"def": "Investir la même somme à intervalles réguliers, quel que soit le prix du moment.",
+"ex": "200 € chaque mois : on achète plus de parts quand les prix sont bas, moins quand ils sont hauts.",
+"tip": "Cela évite de chercher le « bon moment », que presque personne ne trouve.",
+"deck": "placements",
+"id": "placements-eabf235a"
+},
+{
+"type": "concept",
+"name": "Liquidité",
+"def": "La facilité à transformer un placement en argent disponible, rapidement et sans perte.",
+"ex": "Un compte d'épargne est très liquide ; un appartement l'est peu : le vendre prend des mois.",
+"tip": "L'épargne de précaution doit être liquide.",
+"deck": "placements",
+"id": "placements-e7efbf0c"
+},
+{
+"type": "fact",
+"q": "Sur le long terme, quel type de placement a en moyenne le plus rapporté, avec aussi les plus fortes baisses ?",
+"a": "Les actions",
+"wrong": [
+"Les comptes d'épargne",
+"Les obligations d'État",
+"L'argent liquide"
+],
+"note": "Historiquement, sur des décennies, mais avec des chutes parfois de plus de 50 % en cours de route.",
+"deck": "placements",
+"id": "placements-db1711d2"
+},
+{
+"type": "fact",
+"q": "Qu'est-ce que diversifier ?",
+"a": "Répartir son argent sur de nombreux placements différents",
+"wrong": [
+"Tout mettre sur la meilleure entreprise",
+"Changer souvent de placement",
+"Garder tout en liquide"
+],
+"note": "Cela réduit le risque qu'un seul échec fasse tout perdre.",
+"deck": "placements",
+"id": "placements-8d7b33f6"
+},
+{
+"type": "fact",
+"q": "Pourquoi une petite différence de frais compte-t-elle beaucoup sur 30 ans ?",
+"a": "Parce que les frais se cumulent année après année, comme des intérêts composés",
+"wrong": [
+"Parce que les frais augmentent avec l'inflation",
+"Ils ne comptent pas",
+"Parce qu'ils sont prélevés une seule fois"
+],
+"note": "Ce qui est prélevé ne rapporte plus rien pendant toutes les années suivantes.",
+"deck": "placements",
+"id": "placements-0100627c"
+},
+{
+"type": "fact",
+"q": "Quel argent ne devrait pas être placé en actions ?",
+"a": "Celui dont on aura besoin dans les prochains mois",
+"wrong": [
+"Celui de la retraite dans 30 ans",
+"Celui qu'on n'utilisera pas avant longtemps",
+"Aucun"
+],
+"note": "Une baisse peut tomber juste au moment où l'on a besoin de vendre.",
+"deck": "placements",
+"id": "placements-77519fff"
+},
+{
+"type": "concept",
+"name": "Système de Ponzi",
+"def": "Une escroquerie qui paie les anciens investisseurs avec l'argent des nouveaux, jusqu'à l'effondrement.",
+"ex": "Bernard Madoff a ainsi détourné des dizaines de milliards de dollars pendant des décennies, jusqu'en 2008.",
+"tip": "Des rendements élevés et toujours réguliers, quels que soient les marchés, sont un signal d'alarme.",
+"deck": "pieges",
+"id": "pieges-35baec3c"
+},
+{
+"type": "concept",
+"name": "Hameçonnage",
+"def": "Un faux message (e-mail, SMS, appel) qui imite une banque ou une administration pour voler des codes ou de l'argent.",
+"ex": "« Votre compte va être bloqué, cliquez ici pour confirmer vos informations. »",
+"tip": "Une banque ne demande jamais vos codes : raccrocher et rappeler le numéro officiel.",
+"deck": "pieges",
+"id": "pieges-3d165d87",
+"do": "Enregistre dans tes contacts le numéro officiel de ta banque, copié depuis ta carte ou son site."
+},
+{
+"type": "concept",
+"name": "Urgence artificielle",
+"def": "Pousser à décider tout de suite pour empêcher de réfléchir ou de demander conseil.",
+"ex": "« Offre valable seulement aujourd'hui », « il ne reste que 2 places ».",
+"tip": "Une bonne affaire peut presque toujours attendre une nuit de réflexion.",
+"deck": "pieges",
+"id": "pieges-df903f73",
+"do": "Pour le prochain achat non prévu qui te tente, attends demain avant de décider."
+},
+{
+"type": "concept",
+"name": "Rendement garanti trop beau",
+"def": "Un rendement élevé présenté comme sans risque est presque toujours une arnaque ou un mensonge.",
+"ex": "« 15 % par an, garanti, capital protégé. »",
+"tip": "Vérifier que la société est autorisée par l'autorité financière du pays (AMF en France, FINMA en Suisse).",
+"deck": "pieges",
+"id": "pieges-ce4d94fa"
+},
+{
+"type": "concept",
+"name": "Frais cachés",
+"def": "Des coûts peu visibles qui alourdissent le prix réel d'un produit ou d'un service.",
+"ex": "Un abonnement « gratuit » qui devient payant après un mois, ou des frais de change sur une carte à l'étranger.",
+"tip": "Lire le coût total et la date de fin de l'offre d'essai.",
+"deck": "pieges",
+"id": "pieges-0c91de16",
+"do": "Vérifie aujourd'hui si tu as un essai gratuit en cours et note sa date de fin dans ton agenda."
+},
+{
+"type": "concept",
+"name": "Achat impulsif",
+"def": "Acheter sous le coup d'une émotion, sans l'avoir prévu.",
+"ex": "Les bonbons et gadgets près des caisses sont placés là pour ça.",
+"tip": "Se donner 48 heures avant tout achat non prévu au-delà d'une certaine somme.",
+"deck": "pieges",
+"id": "pieges-cbbdf6d1"
+},
+{
+"type": "fact",
+"q": "Une banque peut-elle vous demander votre code secret par téléphone ?",
+"a": "Non, jamais",
+"wrong": [
+"Oui, pour vérifier votre identité",
+"Oui, si c'est urgent",
+"Seulement par SMS"
+],
+"note": "En cas de doute, raccrocher et appeler soi-même le numéro officiel de la banque.",
+"deck": "pieges",
+"id": "pieges-4e690f9d"
+},
+{
+"type": "fact",
+"q": "Quel est le principal signe d'un système de Ponzi ?",
+"a": "Des gains élevés et très réguliers, qui ne baissent jamais",
+"wrong": [
+"Des frais transparents",
+"Des rendements qui varient avec les marchés",
+"Une autorisation de l'autorité financière"
+],
+"note": "Les vrais placements connaissent des hauts et des bas.",
+"deck": "pieges",
+"id": "pieges-5ebe6ca3"
+},
+{
+"type": "case",
+"text": "Chaque fin de mois, Laura veut épargner « ce qui reste », mais il ne reste jamais rien.",
+"answer": "Se payer en premier",
+"note": "Mettre l'épargne de côté dès l'arrivée du salaire, par virement automatique, évite ce piège.",
+"deck": "cas",
+"id": "cas-845067fc"
+},
+{
+"type": "case",
+"text": "Le lave-linge d'Omar tombe en panne. Sans aucune réserve, il paie la réparation avec un crédit à 19 %.",
+"answer": "Épargne de précaution",
+"note": "Une réserve disponible lui aurait évité un crédit cher.",
+"deck": "cas",
+"id": "cas-ccbd32c7"
+},
+{
+"type": "case",
+"text": "Julie a commencé à placer 100 € par mois à 25 ans ; son frère a commencé à 35 ans avec la même somme. À 65 ans, Julie a bien plus que son frère, bien plus que les 12 000 € de versements en plus.",
+"answer": "Intérêts composés",
+"note": "Les gains des premières années ont eu le temps de produire eux-mêmes des gains.",
+"deck": "cas",
+"id": "cas-b0381544"
+},
+{
+"type": "case",
+"text": "Son salaire a augmenté de 800 € par mois, mais Hugo n'épargne pas plus qu'avant : il a changé de voiture et d'appartement.",
+"answer": "Inflation du train de vie",
+"note": "Les dépenses ont suivi les revenus ; une partie de l'augmentation aurait pu aller à l'épargne.",
+"deck": "cas",
+"id": "cas-164a0332"
+},
+{
+"type": "case",
+"text": "Deux banques proposent un prêt au même taux. L'une ajoute des frais de dossier et une assurance obligatoire plus chère.",
+"answer": "TAEG",
+"note": "C'est le taux qui inclut tous ces frais qui permet de comparer.",
+"deck": "cas",
+"id": "cas-45939029"
+},
+{
+"type": "case",
+"text": "Pour baisser sa mensualité, Sami allonge son prêt de 5 à 10 ans. Il paie moins chaque mois, mais beaucoup plus d'intérêts au total.",
+"answer": "Durée d'un crédit",
+"note": "Une mensualité plus faible cache souvent un coût total bien plus élevé.",
+"deck": "cas",
+"id": "cas-7febe62e"
+},
+{
+"type": "case",
+"text": "Clara paie ses courses avec la carte de crédit d'un magasin et ne rembourse que le minimum chaque mois.",
+"answer": "Crédit renouvelable",
+"note": "Ce type de crédit est très cher ; la dette peut durer des années.",
+"deck": "cas",
+"id": "cas-1158cc92"
+},
+{
+"type": "case",
+"text": "Tout l'argent de Marc est placé dans les actions de l'entreprise où il travaille. L'entreprise fait faillite.",
+"answer": "Diversification",
+"note": "Il perd à la fois son emploi et son épargne ; répartir aurait limité les dégâts.",
+"deck": "cas",
+"id": "cas-f87db384"
+},
+{
+"type": "case",
+"text": "Deux fonds suivent le même indice. L'un prend 0,2 % de frais par an, l'autre 1,8 %. Après 30 ans, l'écart de capital est énorme.",
+"answer": "Frais",
+"note": "Les frais se cumulent année après année.",
+"deck": "cas",
+"id": "cas-ede431d5"
+},
+{
+"type": "case",
+"text": "Nadia a placé en actions l'argent de l'apport pour la maison qu'elle achète dans six mois. Les marchés baissent de 20 %.",
+"answer": "Horizon de placement",
+"note": "L'argent nécessaire à court terme ne devrait pas être exposé à de fortes baisses.",
+"deck": "cas",
+"id": "cas-34eb8301"
+},
+{
+"type": "case",
+"text": "Plutôt que d'attendre « le bon moment », Yann investit 150 € le premier de chaque mois, quoi qu'il arrive.",
+"answer": "Investissement progressif",
+"note": "Il achète automatiquement plus quand c'est bas et moins quand c'est haut, sans avoir à deviner.",
+"deck": "cas",
+"id": "cas-35c4ede5"
+},
+{
+"type": "case",
+"text": "Un SMS dit : « Colis bloqué, payez 1,99 € de frais en cliquant ici. » Le lien demande les numéros de carte.",
+"answer": "Hameçonnage",
+"note": "Un faux message qui imite un service connu pour voler des données bancaires.",
+"deck": "cas",
+"id": "cas-6741c88f"
+},
+{
+"type": "case",
+"text": "Un « conseiller » promet 12 % par an, garanti, sans aucune baisse depuis 10 ans, et demande de faire venir des amis.",
+"answer": "Système de Ponzi",
+"note": "Des gains réguliers et élevés quoi qu'il arrive, et le besoin de nouveaux investisseurs, sont les signes typiques.",
+"deck": "cas",
+"id": "cas-2863310f"
+},
+{
+"type": "case",
+"text": "Un vendeur insiste : « Si vous ne signez pas aujourd'hui, le prix augmente de 30 % demain. »",
+"answer": "Urgence artificielle",
+"note": "La pression du temps sert à empêcher de comparer ou de demander conseil.",
+"deck": "cas",
+"id": "cas-9e924ec1"
+},
+{
+"type": "case",
+"text": "Kenza a trois dettes : une carte à 19 %, un prêt étudiant à 2 % et un prêt auto à 5 %. Avec ses 200 € de surplus, elle rembourse en priorité la carte.",
+"answer": "Rembourser la dette la plus chère d'abord",
+"note": "C'est la dette au taux le plus élevé qui coûte le plus chaque mois.",
+"deck": "cas",
+"id": "cas-74392391"
+},
+{
+"type": "case",
+"text": "Son compte rapporte 1 % par an, et Tom est content de « gagner de l'argent ». Pourtant, les prix augmentent de 3 % par an.",
+"answer": "Inflation",
+"note": "En pouvoir d'achat, il perd environ 2 % par an.",
+"deck": "cas",
+"id": "cas-22cdfcd0"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Combien de mois de dépenses conseille-t-on souvent de garder en épargne de précaution ?",
+"a": "Entre 3 et 6 mois",
+"wrong": [
+"Une semaine",
+"Deux ans",
+"Rien, il vaut mieux tout placer"
+],
+"note": "Assez pour encaisser une panne, une perte d'emploi ou une facture imprévue sans s'endetter. Plus si les revenus sont irréguliers.",
+"id": "bases-ea3314e0"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Avec la règle de 72, en combien de temps un placement à 6 % par an double-t-il ?",
+"a": "Environ 12 ans",
+"wrong": [
+"Environ 6 ans",
+"Environ 24 ans",
+"Environ 72 ans"
+],
+"note": "On divise 72 par le taux : 72 / 6 = 12. C'est une estimation rapide, assez juste entre 4 et 12 %.",
+"id": "bases-073eaa72"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Avec une inflation de 2 % par an, que vaut environ 100 € dans 35 ans ?",
+"a": "Environ la moitié en pouvoir d'achat",
+"wrong": [
+"Toujours 100 €",
+"Le double",
+"Presque rien"
+],
+"note": "Règle de 72 : 72 / 2 = 36 ans pour que les prix doublent, donc la même somme achète deux fois moins.",
+"id": "bases-6d9d28ff"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'une « dépense latte » dans les livres de finances perso ?",
+"a": "Une petite dépense répétée qui pèse lourd sur l'année",
+"wrong": [
+"Un café offert par la banque",
+"Une dépense de santé",
+"Un abonnement annuel"
+],
+"note": "4 € par jour ouvré font environ 900 € par an. L'idée n'est pas de se priver mais de choisir en connaissance de cause.",
+"id": "bases-7bc1637f"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Combien de temps faut-il attendre, selon la règle des 24 heures, avant un achat non prévu ?",
+"a": "Une journée",
+"wrong": [
+"Une heure",
+"Un mois",
+"Une semaine exactement"
+],
+"note": "L'envie retombe souvent d'elle-même. Pour les gros achats, certains attendent 30 jours.",
+"id": "bases-9c5821d2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un « fonds d'opportunité » ou « argent de liberté » ?",
+"a": "Une réserve qui permet de dire non à une situation subie",
+"wrong": [
+"Un placement risqué",
+"Un crédit à taux zéro",
+"Une assurance-vie"
+],
+"note": "Assez pour quitter un emploi toxique ou prendre le temps de chercher : on parle aussi de « F-you money » en anglais.",
+"id": "bases-ce2934dc"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Que mesure la « valeur nette » d'une personne ?",
+"a": "Ce qu'elle possède moins ce qu'elle doit",
+"wrong": [
+"Son salaire net",
+"Son épargne du mois",
+"Le prix de sa maison"
+],
+"note": "Un gros salaire avec de grosses dettes peut donner une valeur nette négative. C'est l'indicateur à suivre une fois par an.",
+"id": "bases-349d8961"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi automatiser son épargne le jour de la paie ?",
+"a": "Parce qu'on dépense ce qu'on voit sur son compte",
+"wrong": [
+"Parce que la banque paie plus",
+"Parce que c'est obligatoire",
+"Pour payer moins d'impôts"
+],
+"note": "Un virement automatique enlève la décision. Les études sur les plans d'épargne automatiques montrent une hausse nette de l'épargne.",
+"id": "bases-7c91da4c"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Que signifie un taux d'endettement de 35 % ?",
+"a": "35 % des revenus partent en remboursements de crédits",
+"wrong": [
+"La banque prend 35 % d'intérêts",
+"On doit 35 % du prix de la maison",
+"On peut emprunter 35 fois son salaire"
+],
+"note": "En France, le Haut Conseil de stabilité financière recommande de ne pas dépasser 35 %, assurance comprise.",
+"id": "credit-28593ac1"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce que l'apport personnel dans un achat immobilier ?",
+"a": "L'argent qu'on met soi-même, sans l'emprunter",
+"wrong": [
+"Les frais de notaire offerts",
+"Un prêt de la famille",
+"La part payée par l'employeur"
+],
+"note": "Un apport d'au moins 10 % couvre souvent les frais et rassure la banque.",
+"id": "credit-f2583cee"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pourquoi un crédit « sans frais » en plusieurs fois n'est-il pas toujours gratuit ?",
+"a": "Les retards de paiement entraînent souvent des frais élevés",
+"wrong": [
+"Il est illégal",
+"Il fait baisser le salaire",
+"Il bloque le compte"
+],
+"note": "Le paiement fractionné pousse aussi à acheter plus. Plusieurs petits crédits en même temps deviennent vite difficiles à suivre.",
+"id": "credit-e48ed75f"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce que le « rachat de crédits » ?",
+"a": "Regrouper plusieurs crédits en un seul, souvent plus long",
+"wrong": [
+"Effacer ses dettes",
+"Racheter la banque",
+"Vendre sa maison"
+],
+"note": "La mensualité baisse, mais la durée et souvent le coût total augmentent. À comparer avec un tableau complet.",
+"id": "credit-ca114290"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pour un prêt immobilier, qu'est-ce que l'assurance emprunteur couvre surtout ?",
+"a": "Le remboursement en cas de décès ou d'invalidité",
+"wrong": [
+"La maison en cas d'incendie",
+"Les impayés de loyer",
+"La baisse des prix"
+],
+"note": "En France, la loi Lemoine permet de changer d'assurance emprunteur à tout moment, ce qui peut faire économiser des milliers d'euros.",
+"id": "credit-7850d506"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce qu'un taux variable ?",
+"a": "Un taux qui suit l'évolution des marchés",
+"wrong": [
+"Un taux négocié chaque mois",
+"Un taux qui baisse toujours",
+"Un taux réservé aux jeunes"
+],
+"note": "Avantageux quand les taux baissent, risqué quand ils montent. Certains sont « capés » : la hausse est limitée.",
+"id": "credit-c9ee4703"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'un indice boursier comme le CAC 40 ?",
+"a": "La moyenne de 40 grandes entreprises cotées à Paris",
+"wrong": [
+"Une banque française",
+"Un taux d'intérêt",
+"Une taxe sur les actions"
+],
+"note": "Le S&P 500 suit 500 grandes entreprises américaines, le MSCI World environ 1 500 entreprises de pays développés.",
+"id": "placements-3939af09"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'un dividende ?",
+"a": "Une part du bénéfice versée aux actionnaires",
+"wrong": [
+"Une taxe sur les gains",
+"Un frais de courtage",
+"Un intérêt de prêt"
+],
+"note": "Toutes les entreprises n'en versent pas : certaines réinvestissent tout pour grandir.",
+"id": "placements-b6d9c41b"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que fait un ETF « capitalisant » des dividendes ?",
+"a": "Il les réinvestit automatiquement",
+"wrong": [
+"Il les verse chaque mois",
+"Il les donne à l'État",
+"Il les garde pour payer ses frais"
+],
+"note": "Un ETF « distribuant » les verse à l'investisseur. Capitaliser profite à plein des intérêts composés.",
+"id": "placements-d97381c0"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que s'est-il passé pour un investisseur qui a acheté le MSCI World juste avant la crise de 2008 et a tenu ?",
+"a": "Il a récupéré sa mise après quelques années puis largement gagné",
+"wrong": [
+"Il a tout perdu",
+"Il n'a jamais récupéré",
+"Sa banque l'a remboursé"
+],
+"note": "Les marchés mondiaux ont mis environ 5 ans à revenir à leur niveau. Vendre au plus bas aurait transformé une baisse temporaire en perte réelle.",
+"id": "placements-7f209f3e"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que veut dire « ne pas mettre tous ses œufs dans le même panier » en placement ?",
+"a": "Répartir son argent entre plusieurs placements",
+"wrong": [
+"Acheter une seule action solide",
+"Garder tout en liquide",
+"Changer de banque souvent"
+],
+"note": "Un fonds indiciel mondial donne d'un coup une part de centaines d'entreprises dans des dizaines de pays.",
+"id": "placements-0bef6dec"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que la volatilité ?",
+"a": "L'ampleur des hausses et baisses d'un placement",
+"wrong": [
+"Son rendement garanti",
+"Ses frais annuels",
+"Sa durée de blocage"
+],
+"note": "Plus un placement est volatil, plus il faut un horizon long pour traverser les baisses.",
+"id": "placements-d6d57af6"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que montre l'étude SPIVA, publiée chaque année par S&P ?",
+"a": "La plupart des fonds gérés activement font moins bien que leur indice sur 15 ans",
+"wrong": [
+"Les fonds actifs battent toujours le marché",
+"L'or rapporte plus que les actions",
+"Les banques perdent de l'argent"
+],
+"note": "Sur 15 ans, environ 9 fonds actifs sur 10 font moins bien que l'indice, surtout à cause des frais.",
+"id": "placements-9f534f47"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que conseille-t-on avant de placer en Bourse ?",
+"a": "Avoir une épargne de précaution et pas de dette chère",
+"wrong": [
+"Emprunter pour placer plus",
+"Placer d'abord en cryptomonnaie",
+"Attendre une baisse"
+],
+"note": "Rembourser une carte à 19 % est un « placement » garanti à 19 %.",
+"id": "placements-c192f762"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que le « market timing » ?",
+"a": "Essayer d'acheter au plus bas et vendre au plus haut",
+"wrong": [
+"Investir à heure fixe",
+"Suivre un horaire de Bourse",
+"Placer avant les fêtes"
+],
+"note": "Rater les 10 meilleurs jours de Bourse sur 20 ans peut diviser le rendement par deux, et ces jours arrivent souvent juste après les pires.",
+"id": "placements-49b16910"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'une cryptomonnaie du point de vue du risque ?",
+"a": "Un actif très volatil, qui peut perdre beaucoup en peu de temps",
+"wrong": [
+"Un placement garanti par l'État",
+"Une monnaie protégée par les banques",
+"Un livret d'épargne"
+],
+"note": "Le bitcoin a déjà perdu plus de 70 % de sa valeur plusieurs fois. Si on en achète, c'est avec une somme qu'on accepte de perdre.",
+"id": "placements-9cc7c051"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Quel est le signe d'une arnaque à l'investissement sur les réseaux sociaux ?",
+"a": "Un rendement élevé promis sans risque",
+"wrong": [
+"Un site en français",
+"Des frais affichés",
+"Un conseiller diplômé"
+],
+"note": "Vérifier toujours si l'intermédiaire est enregistré auprès de l'autorité du pays (AMF en France, FINMA en Suisse).",
+"id": "pieges-a16ad4a1"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce que l'arnaque au « faux conseiller bancaire » ?",
+"a": "Un escroc appelle en se faisant passer pour ta banque et demande de valider une opération",
+"wrong": [
+"Un vrai conseiller qui se trompe",
+"Une banque qui ferme",
+"Un prélèvement oublié"
+],
+"note": "Le numéro affiché peut être falsifié. Raccroche et rappelle toi-même le numéro au dos de ta carte.",
+"id": "pieges-8ea30816"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce qu'un « money mule » ?",
+"a": "Une personne qui prête son compte pour faire transiter de l'argent sale",
+"wrong": [
+"Un livret pour enfants",
+"Un placement agricole",
+"Une carte prépayée"
+],
+"note": "Les annonces « gagne 500 € en recevant un virement » recrutent des mules. C'est illégal même si on ignore l'origine des fonds.",
+"id": "pieges-3f4d4bdd"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Pourquoi se méfier d'un abonnement d'essai gratuit qui demande la carte bancaire ?",
+"a": "Il devient souvent payant automatiquement",
+"wrong": [
+"Il est toujours illégal",
+"Il vide le compte d'un coup",
+"Il bloque la carte"
+],
+"note": "Note la date de fin dans ton agenda dès l'inscription, ou annule tout de suite si le service le permet.",
+"id": "pieges-d7e37ac2"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce que l'« arnaque aux sentiments » ?",
+"a": "Un faux amoureux en ligne qui finit par demander de l'argent",
+"wrong": [
+"Une rupture par SMS",
+"Un site de rencontre payant",
+"Un cadeau trop cher"
+],
+"note": "Le scénario est presque toujours le même : relation rapide, impossibilité de se voir, puis urgence financière.",
+"id": "pieges-7f23e977"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Que signifie l'effet « ancrage » dans un magasin ?",
+"a": "Un premier prix élevé fait paraître le suivant bon marché",
+"wrong": [
+"Le vendeur ne bouge pas",
+"Les prix sont fixes",
+"Le produit est lourd"
+],
+"note": "Un « prix barré » sert souvent d'ancre. Compare avec d'autres magasins, pas avec le prix barré.",
+"id": "pieges-8fcc15fb"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Pourquoi les casinos utilisent-ils des jetons au lieu de billets ?",
+"a": "On mise plus facilement quand l'argent ne ressemble pas à de l'argent",
+"wrong": [
+"Pour éviter les faux billets",
+"Par tradition",
+"Pour payer moins d'impôts"
+],
+"note": "Même effet avec les cartes et le paiement sans contact : on dépense plus qu'en espèces, montrent plusieurs études.",
+"id": "pieges-66188a2e"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Coût d'opportunité",
+"def": "Ce qu'on abandonne en choisissant une option plutôt qu'une autre.",
+"ex": "Dépenser 3 000 € en voyage, c'est aussi renoncer à ce que ces 3 000 € auraient rapporté placés.",
+"id": "bases-7e2f1090"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Comptabilité mentale",
+"def": "Traiter l'argent différemment selon son origine, alors que 1 € vaut 1 €.",
+"ex": "Dépenser facilement une prime « tombée du ciel » tout en gardant une dette chère.",
+"id": "bases-d9a1b1b9"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Biais du présent",
+"def": "Préférer un petit plaisir maintenant à un plus grand plus tard.",
+"ex": "Repousser l'épargne retraite à « l'année prochaine », chaque année.",
+"id": "bases-368d6312"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Rééquilibrage",
+"def": "Revenir une fois par an à la répartition prévue entre placements.",
+"ex": "Après une forte hausse des actions, on en revend un peu pour revenir à 70 % actions et 30 % sécurité.",
+"id": "placements-29e3fb97"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Dollar cost averaging",
+"def": "Investir la même somme à intervalles réguliers, quel que soit le prix.",
+"ex": "Acheter pour 100 € d'ETF chaque mois : on achète plus de parts quand c'est bas.",
+"id": "placements-4890d291"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Intérêts simples",
+"def": "Intérêts calculés seulement sur la somme de départ.",
+"ex": "Contrairement aux intérêts composés, ils ne produisent pas d'intérêts sur les intérêts.",
+"id": "placements-4384d1c4"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Effet de rareté",
+"def": "On veut davantage ce qui semble limité ou en voie de disparition.",
+"ex": "« Plus que 2 en stock » sur un site de réservation.",
+"id": "pieges-46d86833"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Coûts irrécupérables",
+"def": "Continuer à dépenser parce qu'on a déjà beaucoup dépensé.",
+"ex": "Garder une voiture qui coûte une fortune en réparations « parce qu'on a déjà mis tant dedans ».",
+"id": "pieges-69148395"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Léo touche une prime de 2 000 € et la dépense en une semaine, alors qu'il rembourse un crédit à 15 %.",
+"answer": "Comptabilité mentale",
+"note": "Une prime est de l'argent comme un autre : rembourser le crédit à 15 % était le meilleur rendement possible.",
+"id": "cas-031622c9"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Après une baisse de 20 % de la Bourse, Emma vend tous ses fonds pour « limiter la casse » et rachète un an plus tard, plus cher.",
+"answer": "Market timing",
+"note": "Elle a vendu bas et racheté haut. Tenir son plan, voire continuer à investir chaque mois, aurait mieux marché.",
+"id": "cas-a44bebee"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Sur un site de voyage, un bandeau rouge dit « 3 personnes regardent cette chambre ». Ali réserve tout de suite, sans comparer.",
+"answer": "Effet de rareté",
+"note": "La pression du temps empêche de comparer. Ferme l'onglet, compare, reviens.",
+"id": "cas-5df2293c"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Inès a déjà payé 600 € de réparations sur une vieille voiture. On lui annonce 900 € de plus ; elle accepte « pour ne pas avoir perdu les 600 € ».",
+"answer": "Coûts irrécupérables",
+"note": "Les 600 € sont dépensés quoi qu'il arrive. La seule question : la voiture vaut-elle 900 € de plus aujourd'hui ?",
+"id": "cas-94f07cf6"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Market timing",
+"def": "Essayer de deviner le bon moment pour acheter ou vendre.",
+"ex": "Vendre pendant une baisse en espérant racheter plus bas.",
+"id": "placements-8f2e6ee5"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Salaire brut et net",
+"def": "Le brut est le salaire avant les cotisations sociales retenues ; le net est ce qui arrive vraiment sur ton compte.",
+"ex": "Un contrat annonce un salaire brut ; la fiche de paie montre les retenues et le net.",
+"tip": "Fais ton budget avec le net, jamais avec le brut.",
+"id": "bases-e3e9cf73"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Taux d'épargne",
+"def": "La part de ton revenu que tu mets de côté chaque mois.",
+"ex": "Sur un revenu de 4 000, mettre 400 de côté, c'est un taux d'épargne de 10 %.",
+"tip": "Suivre ce pourcentage dit plus que le montant : il montre si tu progresses quand ton revenu change.",
+"id": "bases-909d3c56"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Méthode des enveloppes",
+"def": "Répartir son argent du mois en « enveloppes » par usage (courses, sorties, transport) et s'arrêter quand une enveloppe est vide.",
+"ex": "Des sous-comptes ou des catégories dans une appli, un par enveloppe.",
+"tip": "Une enveloppe vide avant la fin du mois montre où le budget est trop serré ou trop généreux.",
+"id": "bases-cca44fce"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Abonnements dormants",
+"def": "Des abonnements qu'on paie chaque mois sans plus vraiment les utiliser.",
+"ex": "Une salle de sport, une appli ou un service de vidéo oubliés.",
+"tip": "Une fois par an, liste tous les prélèvements de ton relevé et résilie ce qui ne sert plus.",
+"id": "bases-2c47b108",
+"do": "Parcours ton dernier relevé de compte et surligne chaque prélèvement : en reconnais-tu un qui ne sert plus ?"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Franchise d'assurance",
+"def": "La part des frais que tu paies toi-même avant que l'assurance commence à rembourser.",
+"ex": "Avec une franchise plus haute, la prime est plus basse, mais tu paies plus de ta poche en cas de pépin.",
+"tip": "Choisis-la selon l'argent que tu as de côté pour absorber ce montant.",
+"id": "bases-8cd48616"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Prime d'assurance",
+"def": "Le prix que tu paies régulièrement pour être assuré, qu'il t'arrive quelque chose ou non.",
+"ex": "La prime mensuelle de l'assurance ménage ou de l'assurance maladie.",
+"tip": "Compare les primes à garanties égales : la moins chère n'est pas toujours la mieux adaptée.",
+"id": "bases-812b93af",
+"do": "Retrouve une de tes polices d'assurance et note ce qu'elle couvre et sa franchise."
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Système des trois piliers",
+"def": "En Suisse, la prévoyance repose sur trois piliers : l'AVS/AI (1er), la prévoyance professionnelle (2e) et la prévoyance individuelle (3e).",
+"ex": "Un salarié cotise à l'AVS et à une caisse de pension, et peut ouvrir un 3e pilier.",
+"tip": "Source : la Confédération décrit ce système sur ch.ch et le site de l'OFAS.",
+"id": "placements-ffbadb5b"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Pilier 3a",
+"def": "Épargne de prévoyance individuelle liée : les versements sont déductibles des impôts, mais l'argent est en principe bloqué jusqu'à la retraite.",
+"ex": "On peut le retirer plus tôt dans des cas prévus par la loi, par exemple pour acheter son logement principal.",
+"tip": "Le montant maximal déductible est fixé chaque année par la Confédération : vérifie-le sur le site officiel avant de verser.",
+"id": "placements-b04733ef"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Amortissement",
+"def": "Le remboursement progressif du capital emprunté, en plus des intérêts.",
+"ex": "Dans une mensualité, une part paie les intérêts, l'autre part amortit la dette.",
+"tip": "Tant que tu n'amortis pas, tu paies des intérêts sur toute la somme empruntée.",
+"id": "credit-65712e0d"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Leasing",
+"def": "Une location de longue durée, souvent d'une voiture, avec parfois une option d'achat à la fin.",
+"ex": "Tu paies chaque mois, mais la voiture appartient à la société de leasing.",
+"tip": "Additionne toutes les mensualités, l'acompte et la valeur de rachat avant de comparer avec un achat.",
+"id": "credit-9e668941"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Ordre à cours limité",
+"def": "Un ordre de Bourse qui fixe le prix maximal auquel tu veux acheter, ou le prix minimal auquel tu veux vendre.",
+"ex": "« Acheter cette action seulement si elle coûte au plus tel prix. »",
+"tip": "Il te protège d'un prix inattendu au moment où l'ordre s'exécute.",
+"id": "placements-4075f310"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Plus-value",
+"def": "Le gain réalisé quand on revend un bien ou un titre plus cher qu'on ne l'a acheté.",
+"ex": "Acheter une part de fonds, la revendre plus cher des années plus tard.",
+"tip": "Tant que tu n'as pas vendu, c'est une plus-value « latente » : elle peut encore disparaître.",
+"id": "placements-5ab5e93c"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Capitalisation boursière",
+"def": "La valeur totale d'une entreprise en Bourse : le prix d'une action multiplié par le nombre d'actions.",
+"ex": "Une entreprise avec beaucoup d'actions bon marché peut valoir plus qu'une autre aux actions chères.",
+"tip": "Le prix d'une seule action ne dit pas si l'entreprise est grande ou petite.",
+"id": "placements-22577cca"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Aversion à la perte",
+"def": "Perdre une somme fait plus mal que gagner la même somme ne fait plaisir.",
+"ex": "Garder un placement en baisse pour ne pas « encaisser » la perte.",
+"tip": "Décrite par Daniel Kahneman et Amos Tversky (1979). Demande-toi : « Est-ce que je l'achèterais aujourd'hui ? »",
+"id": "pieges-32b7b2c2"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Effet de dotation",
+"def": "On accorde plus de valeur à un objet simplement parce qu'il nous appartient.",
+"ex": "Demander pour son vieux canapé bien plus que ce qu'on paierait pour le même.",
+"tip": "Étudié notamment par Richard Thaler. Au moment de vendre, regarde le prix d'objets semblables.",
+"id": "pieges-574dc9ed"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Biais du statu quo",
+"def": "La tendance à garder la situation actuelle, même quand changer serait avantageux.",
+"ex": "Rester des années chez la même assurance sans jamais comparer.",
+"tip": "Mets un rappel annuel pour comparer tes contrats : changer est souvent plus simple qu'on ne le croit.",
+"id": "pieges-fbd251b0",
+"do": "Mets un rappel annuel dans ton agenda pour comparer tes contrats (assurance, téléphone, énergie)."
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Interface piège",
+"def": "Un site ou une appli conçus pour pousser à acheter, ou pour rendre la résiliation difficile.",
+"ex": "Une case cochée d'avance pour une option payante ; un bouton « résilier » introuvable.",
+"tip": "On dit aussi « dark pattern ». Avant de valider, relis le panier et les cases cochées.",
+"id": "pieges-003c1931",
+"do": "Avant ton prochain achat en ligne, relis le panier et décoche toute case ajoutée par défaut."
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Paiement fractionné",
+"def": "Payer un achat en plusieurs fois, souvent présenté comme simple et sans frais.",
+"ex": "« Payez en 4 fois » au moment de régler un panier en ligne.",
+"tip": "Plusieurs petits paiements en même temps font vite une grosse somme ; et un retard coûte souvent des frais.",
+"id": "pieges-1e9b4f59"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Quelle est la différence entre salaire brut et salaire net ?",
+"a": "Le net est ce qui reste après les cotisations sociales retenues",
+"wrong": [
+"Le brut est ce qui reste après les impôts",
+"Le net comprend les primes, pas le brut",
+"Il n'y a aucune différence en Suisse"
+],
+"note": "Le budget se fait toujours sur le net, ce qui arrive vraiment sur le compte.",
+"id": "bases-0d69aaa1"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que le taux d'épargne ?",
+"a": "La part de ton revenu que tu mets de côté",
+"wrong": [
+"Le taux d'intérêt de ton compte épargne",
+"Le montant total de ton épargne",
+"Ce que ta banque garde chaque mois"
+],
+"note": "Suivre ce pourcentage montre si tu épargnes plus quand ton revenu augmente.",
+"id": "bases-1a3aea6d"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Comment fonctionne la méthode des enveloppes ?",
+"a": "On répartit l'argent du mois par usage et on s'arrête quand une enveloppe est vide",
+"wrong": [
+"On met ses factures dans des enveloppes",
+"On épargne tout ce qui reste à la fin du mois",
+"On paie tout en espèces dans une seule enveloppe"
+],
+"note": "Elle rend visibles les limites : tu sais à tout moment ce qu'il reste pour chaque usage.",
+"id": "bases-d5d53d8b"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Comment repérer ses abonnements dormants ?",
+"a": "Lister tous les prélèvements de ses relevés",
+"wrong": [
+"Attendre la fin de l'année",
+"Demander à sa banque de les annuler tous",
+"Changer de carte bancaire"
+],
+"note": "Les petits montants mensuels passent inaperçus ; une liste les fait apparaître d'un coup.",
+"id": "bases-7ce8e282"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la franchise d'une assurance ?",
+"a": "La part des frais que tu paies toi-même avant que l'assurance rembourse",
+"wrong": [
+"Le prix mensuel de l'assurance",
+"Une réduction pour les nouveaux clients",
+"La durée minimale du contrat"
+],
+"note": "Une franchise plus haute fait baisser la prime, mais demande d'avoir de quoi la payer en cas de besoin.",
+"id": "bases-c991f3f8"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la prime d'une assurance ?",
+"a": "Le prix que tu paies régulièrement pour être assuré",
+"wrong": [
+"L'argent que l'assurance te verse en cas de sinistre",
+"Un bonus de fin d'année",
+"La part des frais que tu paies toi-même"
+],
+"note": "Tu la paies qu'il t'arrive quelque chose ou non : c'est le prix de la protection.",
+"id": "bases-4898426a"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, qu'est-ce que le 1er pilier de la prévoyance ?",
+"a": "L'AVS et l'AI, l'assurance publique obligatoire",
+"wrong": [
+"La caisse de pension de l'employeur",
+"L'épargne bancaire volontaire",
+"L'assurance maladie"
+],
+"note": "Il doit couvrir les besoins vitaux à la retraite ou en cas d'invalidité. Source : OFAS et ch.ch.",
+"id": "placements-589ac375"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, qu'est-ce que le 2e pilier ?",
+"a": "La prévoyance professionnelle, versée à une caisse de pension par l'employé et l'employeur",
+"wrong": [
+"L'AVS",
+"Une épargne volontaire déductible des impôts",
+"Un compte épargne jeunesse"
+],
+"note": "Avec le 1er pilier, il doit permettre de garder à peu près son niveau de vie à la retraite. Source : OFAS et ch.ch.",
+"id": "placements-fc3dd88f"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, quel est le principal avantage du pilier 3a ?",
+"a": "Les versements sont déductibles du revenu imposable",
+"wrong": [
+"L'argent est disponible à tout moment",
+"Le rendement est garanti par l'État",
+"Il remplace l'AVS"
+],
+"note": "En contrepartie, l'argent est en principe bloqué jusqu'à la retraite, sauf cas prévus par la loi (logement principal, activité indépendante, départ définitif de Suisse).",
+"id": "placements-2db035ff"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce que l'amortissement d'une dette ?",
+"a": "Le remboursement progressif du capital emprunté",
+"wrong": [
+"Le paiement des seuls intérêts",
+"L'annulation de la dette par la banque",
+"Une pénalité de retard"
+],
+"note": "Plus tu amortis, moins tu paies d'intérêts ensuite, puisqu'ils se calculent sur ce qui reste dû.",
+"id": "credit-72dcd374"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "À la fin d'un leasing, à qui appartient la voiture ?",
+"a": "À la société de leasing, sauf si tu la rachètes",
+"wrong": [
+"À toi, automatiquement",
+"Au garage qui l'a vendue",
+"À l'État"
+],
+"note": "Pendant tout le contrat, tu la loues : tu dois souvent aussi respecter un kilométrage et une assurance précise.",
+"id": "credit-a5e810c3"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pour comparer un leasing et un achat, que faut-il additionner ?",
+"a": "L'acompte, toutes les mensualités et le prix de rachat éventuel",
+"wrong": [
+"Seulement la mensualité",
+"Seulement l'acompte",
+"Le prix de la voiture neuve, rien d'autre"
+],
+"note": "Une petite mensualité peut cacher un coût total élevé.",
+"id": "credit-418d6ce3"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'un « ordre à cours limité » en Bourse ?",
+"a": "Un ordre avec un prix maximal d'achat ou minimal de vente",
+"wrong": [
+"Un ordre limité à une seule action",
+"Un ordre valable une minute",
+"Un ordre réservé aux banques"
+],
+"note": "Avec un ordre « au marché », tu achètes au prix du moment, quel qu'il soit.",
+"id": "placements-fa02e8e2"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'une plus-value ?",
+"a": "Le gain réalisé en revendant plus cher qu'on a acheté",
+"wrong": [
+"Les frais payés à la banque",
+"L'intérêt d'un compte épargne",
+"La valeur ajoutée d'une entreprise"
+],
+"note": "Tant qu'on n'a pas vendu, la plus-value est « latente » : elle peut encore disparaître.",
+"id": "placements-5b51fef4"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que la capitalisation boursière d'une entreprise ?",
+"a": "Le prix d'une action multiplié par le nombre d'actions",
+"wrong": [
+"Son bénéfice annuel",
+"L'argent qu'elle a en banque",
+"Le prix d'une seule action"
+],
+"note": "C'est la valeur que la Bourse donne à l'entreprise entière, à un moment donné.",
+"id": "placements-f56914b3"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'appelle-t-on un krach boursier ?",
+"a": "Une chute brutale et forte des cours de la Bourse",
+"wrong": [
+"La fermeture définitive d'une Bourse",
+"La faillite d'une seule entreprise",
+"Une hausse rapide des prix"
+],
+"note": "Les grands indices se sont relevés des krachs passés, mais parfois après de longues années : c'est pourquoi l'horizon de placement compte.",
+"id": "placements-262d792d"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Que dit l'aversion à la perte ?",
+"a": "Perdre fait plus mal que gagner la même somme ne fait plaisir",
+"wrong": [
+"On perd toujours plus qu'on ne gagne",
+"Il faut éviter tout placement risqué",
+"Les pertes sont déductibles des impôts"
+],
+"note": "Elle pousse à garder trop longtemps ce qui baisse, pour ne pas « rendre la perte réelle ».",
+"id": "pieges-62bd6a2f"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce que l'effet de dotation ?",
+"a": "On surestime la valeur de ce qui nous appartient",
+"wrong": [
+"On hérite toujours d'objets de valeur",
+"On donne trop à ses proches",
+"Les objets prennent de la valeur avec le temps"
+],
+"note": "Au moment de vendre, comparer avec des annonces semblables remet les pieds sur terre.",
+"id": "pieges-109a5caf"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Pourquoi garde-t-on souvent la même assurance pendant des années sans comparer ?",
+"a": "Par biais du statu quo : changer paraît compliqué",
+"wrong": [
+"Parce que c'est interdit de changer",
+"Parce que les prix sont les mêmes partout",
+"Parce que l'ancienneté baisse toujours la prime"
+],
+"note": "Un rappel annuel pour comparer suffit souvent à éviter de payer trop.",
+"id": "pieges-d224e4d3"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce qu'une « interface piège » (dark pattern) ?",
+"a": "Un site conçu pour pousser à acheter ou rendre la résiliation difficile",
+"wrong": [
+"Un site en mode sombre",
+"Un site piraté",
+"Une appli sans publicité"
+],
+"note": "Cases cochées d'avance, compte à rebours, bouton « annuler » caché : relis toujours avant de valider.",
+"id": "pieges-93795d63"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Quel est le risque principal du « paiement en plusieurs fois » proposé en ligne ?",
+"a": "Accumuler plusieurs petits paiements qui font une grosse somme",
+"wrong": [
+"Ne jamais recevoir l'objet",
+"Payer plus d'impôts",
+"Perdre sa carte bancaire"
+],
+"note": "Et un retard de paiement entraîne souvent des frais. Note chaque échéance dans ton budget.",
+"id": "pieges-ea8e3b7e"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le contrat d'Alex annonce un salaire ; il fait son budget avec ce chiffre. Le premier mois, il manque de l'argent : le montant versé est plus bas.",
+"answer": "Salaire brut et net",
+"note": "Il a compté avec le brut. Le budget se fait avec le net, après les cotisations retenues.",
+"id": "cas-0769aa6e"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En relisant ses relevés, Maëlle trouve une salle de sport, deux applis et un service de musique qu'elle n'utilise plus. Elle résilie tout en une soirée.",
+"answer": "Abonnements dormants",
+"note": "Les petits prélèvements oubliés s'additionnent sans qu'on les voie.",
+"id": "cas-5ab5c2c8"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Pour baisser sa prime, Ben choisit la franchise la plus haute. Il garde de côté de quoi la payer s'il en a besoin.",
+"answer": "Franchise d'assurance",
+"note": "Prime plus basse contre plus de frais à sa charge : un bon choix seulement si l'argent de la franchise est disponible.",
+"id": "cas-21f2f8ef"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Chaque année, Sarah verse sur son pilier 3a et déduit ce montant de son revenu imposable. Elle sait que l'argent restera bloqué jusqu'à sa retraite, sauf exceptions.",
+"answer": "Pilier 3a",
+"note": "Avantage fiscal contre argent bloqué : c'est l'échange au cœur du 3e pilier lié.",
+"id": "cas-e3aebedd"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Luc garde depuis trois ans une action qui a perdu la moitié de sa valeur : « Je vendrai quand je serai revenu à zéro. »",
+"answer": "Aversion à la perte",
+"note": "Il refuse de rendre la perte réelle. La vraie question : l'achèterait-il aujourd'hui ?",
+"id": "cas-4bc0dc53"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Paola demande pour son vieux vélo bien plus que les annonces de vélos semblables. Personne n'appelle.",
+"answer": "Effet de dotation",
+"note": "On surestime ce qui nous appartient. Les annonces comparables donnent le vrai prix.",
+"id": "cas-520f244c"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En validant un billet d'avion, Noé remarque une assurance annulation déjà cochée et payante, qu'il n'a pas demandée.",
+"answer": "Interface piège",
+"note": "La case cochée d'avance compte sur l'inattention. Toujours relire le récapitulatif.",
+"id": "cas-a786400c"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Sur trois sites, Lina a choisi « payer en 4 fois ». Le mois suivant, les échéances tombent toutes en même temps.",
+"answer": "Paiement fractionné",
+"note": "Chaque petit paiement paraissait léger ; ensemble, ils pèsent lourd sur le budget.",
+"id": "cas-4febb91e"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Budget base zéro",
+"def": "Donner un rôle à chaque franc du revenu avant le début du mois : dépenses, épargne, projets, jusqu'à ce qu'il ne reste rien « sans mission ».",
+"ex": "Revenu moins loyer, courses, transport, épargne, loisirs : le total doit faire zéro.",
+"tip": "Rien ne reste à dépenser « par défaut » : chaque choix est décidé à l'avance.",
+"id": "bases-3aa34427"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Épargne projet",
+"def": "Mettre de côté un peu chaque mois pour une dépense connue à l'avance.",
+"ex": "Les vacances d'été, les impôts, le changement de pneus.",
+"tip": "Une grosse dépense prévue ne devient plus une mauvaise surprise.",
+"id": "bases-68e0d400"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Prix unitaire",
+"def": "Le prix ramené au kilo, au litre ou à la pièce, pour comparer des emballages différents.",
+"ex": "Un grand paquet n'est pas toujours moins cher au kilo qu'un petit.",
+"tip": "Il est souvent écrit en petit sur l'étiquette du rayon.",
+"id": "bases-e02d1a95",
+"do": "À tes prochaines courses, compare le prix au kilo de deux formats du même produit."
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Réduflation",
+"def": "Un produit dont la quantité baisse alors que le prix et l'emballage restent presque les mêmes.",
+"ex": "Une tablette de chocolat qui passe à moins de grammes, au même prix.",
+"tip": "Le prix unitaire la révèle tout de suite.",
+"id": "bases-f1380a57"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Coût total",
+"def": "Tout ce qu'un achat coûtera sur sa durée de vie : le prix, mais aussi l'entretien, l'énergie et les consommables.",
+"ex": "Une imprimante bon marché dont les cartouches coûtent cher.",
+"tip": "Compare les coûts totaux, pas seulement les prix d'achat.",
+"id": "bases-0b8dc9f2",
+"do": "Pour un objet que tu veux acheter, estime son coût total sur toute sa durée de vie (entretien, consommables)."
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Ordre permanent",
+"def": "Un virement automatique que ta banque fait à date fixe, du même montant.",
+"ex": "Le loyer, ou un versement vers le compte épargne le jour de la paie.",
+"tip": "Idéal pour « se payer en premier » sans y penser.",
+"id": "bases-e81b17b2"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Assurance responsabilité civile",
+"def": "Elle paie les dommages que tu causes involontairement à d'autres personnes ou à leurs biens.",
+"ex": "Tu renverses ton verre sur l'ordinateur d'un ami.",
+"tip": "Elle ne couvre pas tes propres affaires : ça, c'est l'assurance ménage.",
+"id": "bases-0910adf1"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Assurance ménage",
+"def": "Elle couvre tes propres biens à la maison contre le vol, l'incendie ou les dégâts d'eau, selon le contrat.",
+"ex": "Un dégât d'eau abîme ton canapé et tes livres.",
+"tip": "Vérifie la somme assurée : elle doit correspondre à ce que coûterait tout racheter.",
+"id": "bases-96cf4e0f"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Rendement réel",
+"def": "Le rendement d'un placement une fois l'inflation déduite : ce que ton argent gagne vraiment en pouvoir d'achat.",
+"ex": "Un compte qui rapporte moins que l'inflation fait perdre du pouvoir d'achat.",
+"tip": "Compare toujours un rendement à l'inflation de la même période.",
+"id": "placements-a12797cb"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Effet de troupeau",
+"def": "Acheter ou vendre parce que tout le monde le fait, sans raison propre.",
+"ex": "Acheter une cryptomonnaie parce que tous les collègues en parlent.",
+"tip": "Quand tout le monde en parle, une bonne partie de la hausse a souvent déjà eu lieu.",
+"id": "placements-4a05b5f9"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Excès de confiance",
+"def": "Croire qu'on prévoit mieux que les autres l'évolution des marchés.",
+"ex": "Changer souvent de placements en pensant battre la Bourse.",
+"tip": "Les études sur les fonds gérés activement montrent que la plupart ne battent pas leur indice sur la durée.",
+"id": "placements-ca77fea3"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Droits de garde",
+"def": "Des frais que la banque prend pour conserver tes titres (actions, fonds) sur un dépôt.",
+"ex": "Un pourcentage par an ou un forfait, selon la banque.",
+"tip": "Ils s'ajoutent aux frais du fonds : additionne tout avant de choisir.",
+"id": "placements-89569a25"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Commandement de payer",
+"def": "En Suisse, l'acte envoyé par l'office des poursuites pour exiger le paiement d'une dette.",
+"ex": "Une facture impayée depuis longtemps peut aboutir à un commandement de payer.",
+"tip": "On peut y faire opposition si on conteste la dette, dans le délai indiqué sur l'acte. Source : loi fédérale sur la poursuite pour dettes et la faillite (LP).",
+"id": "credit-8a45ea63"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Garantie de loyer",
+"def": "Une somme déposée au début d'un bail pour garantir au bailleur le paiement du loyer et des éventuels dégâts.",
+"ex": "Rendue à la fin du bail si tout est en ordre.",
+"tip": "En Suisse, elle doit être déposée sur un compte bloqué au nom du locataire (Code des obligations, art. 257e).",
+"id": "credit-1bf53c70"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un budget « base zéro » ?",
+"a": "Un budget où chaque franc du revenu reçoit un rôle avant le début du mois",
+"wrong": [
+"Un budget sans aucune dépense",
+"Un budget qu'on recommence de zéro chaque jour",
+"Un budget pour les gens sans revenu"
+],
+"note": "Épargne comprise, tout est attribué : rien ne reste à dépenser sans y avoir pensé.",
+"id": "bases-e0712bb4"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'une « épargne projet » ?",
+"a": "Mettre de côté chaque mois pour une dépense connue à l'avance",
+"wrong": [
+"Un placement à risque",
+"Un crédit pour un projet",
+"L'argent réservé aux urgences"
+],
+"note": "L'épargne de précaution sert aux imprévus ; l'épargne projet sert aux dépenses prévues.",
+"id": "bases-df2e2019"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "En Suisse, si tes impôts ne sont pas prélevés sur ton salaire, pourquoi mettre de côté chaque mois ?",
+"a": "Pour ne pas avoir une grosse facture à payer d'un coup",
+"wrong": [
+"Parce que c'est obligatoire",
+"Pour obtenir un meilleur taux d'impôt",
+"Pour que l'administration te rembourse plus vite"
+],
+"note": "Beaucoup de communes et de cantons proposent aussi de payer des acomptes pendant l'année.",
+"id": "bases-985b7eb2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "À quoi sert le prix unitaire affiché en rayon ?",
+"a": "À comparer des produits vendus en quantités différentes",
+"wrong": [
+"À connaître le prix de gros",
+"À savoir le prix sans la TVA",
+"À voir le prix d'une seule unité du paquet"
+],
+"note": "Au kilo ou au litre, les promotions et les grands formats révèlent leur vrai prix.",
+"id": "bases-5b152b1e"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la réduflation ?",
+"a": "Moins de produit pour le même prix",
+"wrong": [
+"Une baisse générale des prix",
+"Une réduction en caisse",
+"Un produit vendu en plus grand format"
+],
+"note": "Le paquet a souvent la même taille : seul le poids, écrit en petit, change.",
+"id": "bases-8883158f"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi regarder le coût total d'un achat plutôt que son seul prix ?",
+"a": "L'entretien, l'énergie et les consommables peuvent coûter plus que l'achat",
+"wrong": [
+"Parce que le prix affiché est souvent faux",
+"Pour payer moins de TVA",
+"Parce que le prix d'achat ne compte pas"
+],
+"note": "Une imprimante très bon marché avec des cartouches chères peut coûter plus cher qu'une autre.",
+"id": "bases-7fc738e2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un ordre permanent ?",
+"a": "Un virement automatique du même montant à date fixe",
+"wrong": [
+"Un ordre d'achat en Bourse",
+"Une facture qui revient chaque mois",
+"Un découvert autorisé"
+],
+"note": "Programmé le jour de la paie vers l'épargne, il rend l'épargne automatique.",
+"id": "bases-6ed2d8fd"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Que couvre l'assurance responsabilité civile privée ?",
+"a": "Les dommages que tu causes involontairement aux autres",
+"wrong": [
+"Tes propres affaires en cas de vol",
+"Tes frais médicaux",
+"Les dégâts que tu fais exprès"
+],
+"note": "Le verre renversé sur l'ordinateur d'un ami : c'est elle. Ton propre ordinateur volé : c'est l'assurance ménage.",
+"id": "bases-2be642c4"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Que couvre en général l'assurance ménage ?",
+"a": "Tes propres biens à la maison, contre le vol, l'incendie ou les dégâts d'eau",
+"wrong": [
+"Les dommages que tu causes aux voisins",
+"Ta voiture",
+"Ton logement lui-même, murs compris"
+],
+"note": "Les murs relèvent en principe de l'assurance du bâtiment, souscrite par le propriétaire.",
+"id": "bases-9ddbc86a"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi relire ses contrats d'assurance de temps en temps ?",
+"a": "Pour éviter de payer deux fois pour la même couverture",
+"wrong": [
+"Parce qu'ils changent de langue",
+"Parce qu'on doit les renouveler à la main",
+"Pour obtenir un cadeau de fidélité"
+],
+"note": "Une carte bancaire, un abonnement ou une autre assurance couvrent parfois déjà le même risque.",
+"id": "bases-cde05180"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un IBAN ?",
+"a": "L'identifiant international d'un compte bancaire, pour les virements",
+"wrong": [
+"Le code secret de ta carte",
+"Le numéro de ta carte de crédit",
+"Un code pour retirer de l'argent"
+],
+"note": "En Suisse, il commence par CH. Le donner permet de recevoir de l'argent, pas d'en prendre.",
+"id": "bases-b6531a9e"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "En Suisse, qu'est-ce qui a remplacé les bulletins de versement orange et rouges ?",
+"a": "La QR-facture",
+"wrong": [
+"Le chèque",
+"Le paiement par SMS",
+"La carte prépayée"
+],
+"note": "Les anciens bulletins ne sont plus acceptés depuis l'automne 2022. Le code QR se scanne avec l'appli de ta banque.",
+"id": "bases-37253ba4"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que le rendement réel d'un placement ?",
+"a": "Son rendement moins l'inflation",
+"wrong": [
+"Son rendement avant les frais",
+"Son meilleur rendement d'une année",
+"Le rendement promis par la banque"
+],
+"note": "C'est lui qui dit si ton pouvoir d'achat augmente vraiment.",
+"id": "placements-e0234c15"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que l'effet de troupeau en placement ?",
+"a": "Acheter ou vendre parce que tout le monde le fait",
+"wrong": [
+"Investir avec des amis",
+"Acheter des actions d'élevage",
+"Répartir son argent sur beaucoup d'actions"
+],
+"note": "Les bulles et les krachs se nourrissent de ce comportement.",
+"id": "placements-481ab609"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que l'excès de confiance chez un investisseur ?",
+"a": "Croire qu'on prévoit mieux que les autres les marchés",
+"wrong": [
+"Garder ses placements longtemps",
+"Avoir confiance en sa banque",
+"Épargner beaucoup"
+],
+"note": "Il pousse à acheter et vendre trop souvent, ce qui multiplie les frais.",
+"id": "placements-b3ac845b"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que sont les droits de garde ?",
+"a": "Des frais pour conserver tes titres sur un dépôt bancaire",
+"wrong": [
+"Une assurance contre les pertes",
+"Le prix d'un coffre-fort",
+"Une taxe de l'État sur les actions"
+],
+"note": "Ils s'additionnent aux autres frais : compare le total, pas seulement les frais du fonds.",
+"id": "placements-1eaa988f"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Pourquoi se méfier d'un placement dont « tout le monde parle » ?",
+"a": "Une bonne partie de la hausse a souvent déjà eu lieu",
+"wrong": [
+"Parce qu'il est forcément illégal",
+"Parce qu'il ne peut que baisser",
+"Parce que les banques l'interdisent"
+],
+"note": "Quand l'enthousiasme est général, le risque d'acheter au plus haut augmente.",
+"id": "placements-cf91ed60"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "En Suisse, qu'est-ce qu'un commandement de payer ?",
+"a": "Un acte de l'office des poursuites qui exige le paiement d'une dette",
+"wrong": [
+"Une simple facture de rappel",
+"Une amende de police",
+"Une décision de justice définitive"
+],
+"note": "On peut faire opposition si on conteste la dette, dans le délai écrit sur l'acte. Le créancier doit alors aller plus loin pour continuer.",
+"id": "credit-42ae42c5"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pourquoi une régie demande-t-elle souvent un extrait du registre des poursuites ?",
+"a": "Pour vérifier que le candidat n'a pas de dettes impayées en poursuite",
+"wrong": [
+"Pour connaître son salaire",
+"Pour vérifier son casier judiciaire",
+"Pour calculer le loyer"
+],
+"note": "On le commande auprès de l'office des poursuites de son lieu de domicile, souvent en ligne.",
+"id": "credit-e45c6ff3"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "En Suisse, où doit être déposée la garantie de loyer ?",
+"a": "Sur un compte bloqué au nom du locataire",
+"wrong": [
+"Sur le compte personnel du bailleur",
+"En espèces chez la régie",
+"Sur le compte de la commune"
+],
+"note": "C'est prévu par le Code des obligations (art. 257e). Elle est rendue à la fin du bail si tout est réglé.",
+"id": "credit-fbdc1595"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce qu'un acompte ?",
+"a": "Une partie du prix payée d'avance",
+"wrong": [
+"Une réduction accordée en fin d'année",
+"Les intérêts d'un crédit",
+"Une amende pour retard"
+],
+"note": "Garde toujours une preuve écrite de l'acompte versé et de ce qu'il couvre.",
+"id": "credit-4e7e7644"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En début de mois, Ana attribue chaque franc de son salaire : loyer, courses, transport, épargne, sorties. Il ne reste rien « au hasard ».",
+"answer": "Budget base zéro",
+"note": "Chaque dépense est décidée à l'avance, épargne comprise.",
+"id": "cas-b3307d5f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Chaque mois, Lucas met un peu d'argent de côté pour ses impôts et ses vacances. Quand la facture arrive, l'argent est déjà là.",
+"answer": "Épargne projet",
+"note": "Les grosses dépenses prévues ne déséquilibrent plus son budget.",
+"id": "cas-dd1eabec"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Au supermarché, Inès compare le prix au kilo : le « format familial » en promotion est plus cher que deux petits paquets.",
+"answer": "Prix unitaire",
+"note": "Ramené au kilo, le vrai prix apparaît, quelle que soit la taille de l'emballage.",
+"id": "cas-1610b53f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le paquet de céréales de Marco a la même taille et le même prix qu'avant, mais il contient moins de grammes.",
+"answer": "Réduflation",
+"note": "La quantité a baissé sans que le prix bouge : le prix au kilo a donc augmenté.",
+"id": "cas-6863da78"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Tom achète l'imprimante la moins chère du magasin. En un an, il dépense plusieurs fois son prix en cartouches.",
+"answer": "Coût total",
+"note": "Le prix d'achat n'était qu'une petite partie de ce qu'elle coûte vraiment.",
+"id": "cas-af95711f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En jouant au ballon, Elsa casse la fenêtre de son voisin. Son assurance paie la réparation.",
+"answer": "Assurance responsabilité civile",
+"note": "Elle couvre les dommages causés involontairement aux autres.",
+"id": "cas-47970b2d"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Son compte épargne rapporte un peu, mais les prix ont augmenté plus vite. Kim réalise qu'elle peut acheter moins qu'avant avec la même somme.",
+"answer": "Rendement réel",
+"note": "Une fois l'inflation déduite, son épargne a perdu du pouvoir d'achat.",
+"id": "cas-44e580bf"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Tous ses collègues parlent d'une action qui a doublé. David en achète au plus haut ; elle baisse le mois suivant.",
+"answer": "Effet de troupeau",
+"note": "Il a suivi la foule, sans raison propre, au moment où la hausse était déjà faite.",
+"id": "cas-1fafe4c2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Pour signer son nouveau bail, Nadia dépose sa garantie sur un compte bloqué à son nom, comme le prévoit la loi.",
+"answer": "Garantie de loyer",
+"note": "L'argent reste à elle, bloqué ; il lui sera rendu à la fin du bail si tout est en ordre.",
+"id": "cas-a0b1f2e9"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Paul reçoit un commandement de payer pour une facture qu'il a déjà payée. Il fait opposition dans le délai et garde sa preuve de paiement.",
+"answer": "Commandement de payer",
+"note": "L'opposition arrête la poursuite tant que le créancier n'obtient pas qu'elle soit levée par un juge.",
+"id": "cas-1174a35d"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la TVA ?",
+"a": "Un impôt sur la consommation, compris dans le prix payé",
+"wrong": [
+"Une taxe payée seulement par les entreprises",
+"Un impôt sur le salaire",
+"Des frais bancaires"
+],
+"note": "Le commerçant l'encaisse avec le prix et la reverse à l'État. Le ticket de caisse indique souvent sa part.",
+"id": "bases-b6103674"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un découvert bancaire ?",
+"a": "Un solde négatif sur le compte, souvent coûteux",
+"wrong": [
+"Un compte sans frais",
+"Un compte que la banque a fermé",
+"Un bonus de bienvenue"
+],
+"note": "Les intérêts d'un découvert sont en général élevés : mieux vaut l'éviter grâce à une petite réserve.",
+"id": "bases-ec9962c2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Quelle est la différence entre une carte de débit et une carte de crédit ?",
+"a": "La carte de débit prélève directement sur le compte ; la carte de crédit facture plus tard",
+"wrong": [
+"Aucune différence",
+"La carte de crédit est gratuite, la carte de débit payante",
+"La carte de débit ne marche qu'à l'étranger"
+],
+"note": "Avec une carte de crédit, payer la facture en entier et à temps évite les intérêts.",
+"id": "bases-fe8d7718"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi comparer les frais de compte entre banques ?",
+"a": "Ils varient d'une banque à l'autre et s'additionnent chaque année",
+"wrong": [
+"Ils sont fixés par la loi, donc identiques",
+"Parce que les banques en ligne sont interdites",
+"Pour avoir le plus de cartes possible"
+],
+"note": "Tenue de compte, cartes, retraits, paiements à l'étranger : additionne ce que tu utilises vraiment.",
+"id": "bases-6ceaa2f3"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un taux de change ?",
+"a": "Le prix d'une monnaie exprimé dans une autre",
+"wrong": [
+"Les frais pour changer de banque",
+"Le taux d'intérêt d'un compte en devises",
+"Le prix d'un billet de banque neuf"
+],
+"note": "À l'étranger, ta banque ajoute souvent des frais de change en plus du taux : vérifie-les avant de partir.",
+"id": "bases-9a40f1b6"
+}
+]
+}

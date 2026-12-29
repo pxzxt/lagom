@@ -1,0 +1,5120 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "activities": [
+  {
+   "id": "v:m-5sens",
+   "title": "Le 5-4-3-2-1",
+   "why": "Nomme 5 choses que tu vois, 4 que tu entends, 3 que tu touches, 2 que tu sens, 1 que tu goûtes.",
+   "tip": "Dis-les à mi-voix : nommer les choses ancre mieux l’attention que les penser.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports",
+    "bureau",
+    "salle"
+   ],
+   "moods": [
+    "stresse",
+    "triste",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-fenetre",
+   "title": "Deux minutes à la fenêtre",
+   "why": "Ouvre une fenêtre et regarde le point le plus lointain que tu peux voir pendant deux minutes.",
+   "tip": "Regarder loin repose les yeux de l’écran : c’est l’inverse de ce qu’ils font toute la journée.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "stresse",
+    "ennuye",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-eau",
+   "title": "Un verre d’eau, lentement",
+   "why": "Remplis un verre d’eau et bois-le assis, sans rien faire d’autre.",
+   "tip": "Garde le verre plein en vue sur ta table : le geste revient tout seul.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "salle"
+   ],
+   "moods": [
+    "calme",
+    "stresse",
+    "ennuye"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-gratitude",
+   "title": "Trois bonnes choses",
+   "why": "Écris sur un papier trois choses qui se sont bien passées aujourd’hui, et pourquoi.",
+   "tip": "Le « pourquoi » compte plus que la liste : c’est lui qui fait revivre le moment.",
+   "min": 4,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "triste",
+    "calme",
+    "stresse"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-epaules",
+   "title": "Relâcher les épaules",
+   "why": "Monte les épaules vers les oreilles, tiens trois secondes, relâche d’un coup. Cinq fois.",
+   "tip": "Expire au moment où tu relâches : le relâchement est plus net.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "salle"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-soupir",
+   "title": "Le double soupir",
+   "why": "Inspire par le nez, ajoute une petite inspiration par-dessus, puis expire longuement par la bouche. Trois fois.",
+   "tip": "C’est le soupir que fait le corps tout seul quand il se calme ; tu le fais exprès.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "dehors",
+    "salle"
+   ],
+   "moods": [
+    "stresse",
+    "triste"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-ecrire3",
+   "title": "Trois minutes d’écriture libre",
+   "why": "Mets un minuteur de 3 minutes et écris sans t’arrêter, même « je ne sais pas quoi écrire ».",
+   "tip": "Interdis-toi de relire avant la fin : c’est la relecture qui bloque.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "stresse",
+    "ennuye",
+    "triste"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:m-plan",
+   "title": "La prochaine petite action",
+   "why": "Choisis ce qui te tracasse le plus et écris la toute première action physique (ouvrir, appeler, chercher).",
+   "tip": "Une action est bonne si tu peux la commencer en moins de deux minutes.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "stresse",
+    "motive"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:m-etirer",
+   "title": "S’étirer comme au réveil",
+   "why": "Debout, bras au-dessus de la tête, étire-toi le plus haut possible en baillant si ça vient.",
+   "tip": "Bâiller exprès déclenche souvent de vrais bâillements : laisse-les venir.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "salle"
+   ],
+   "moods": [
+    "ennuye",
+    "calme"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:m-escalier",
+   "title": "Prendre l’escalier",
+   "why": "Monte et descends un étage d’escalier à ton rythme, en tenant la rampe.",
+   "tip": "Pose tout le pied sur la marche, pas seulement la pointe : c’est plus stable.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:m-musique1",
+   "title": "Une chanson, les yeux fermés",
+   "why": "Choisis une chanson que tu aimes et écoute-la en entier, yeux fermés, sans rien faire d’autre.",
+   "tip": "Suis un seul instrument du début à la fin : tu découvriras la chanson autrement.",
+   "min": 4,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "triste",
+    "stresse",
+    "joyeux"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:m-danse",
+   "title": "Danser une chanson",
+   "why": "Mets une chanson rythmée et bouge comme tu veux jusqu’à la fin.",
+   "tip": "Commence par bouger seulement la tête et les épaules : le reste suit.",
+   "min": 4,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "triste",
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:m-photo1",
+   "title": "Une photo d’un détail",
+   "why": "Trouve autour de toi un détail que personne ne regarde (une texture, une ombre) et photographie-le de très près.",
+   "tip": "Range le téléphone tout de suite après : une seule photo, pas une série.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "calme"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:m-message",
+   "title": "Un message sans raison",
+   "why": "Envoie à quelqu’un « j’ai pensé à toi en voyant… » avec un détail précis.",
+   "tip": "Le détail précis est ce qui touche : « en passant devant la boulangerie où on allait » vaut mieux que « je pense à toi ».",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau",
+    "dehors"
+   ],
+   "moods": [
+    "triste",
+    "joyeux",
+    "calme"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:m-sourire",
+   "title": "Dire merci en regardant",
+   "why": "À la prochaine personne qui te sert ou t’aide, dis merci en la regardant et en l’appelant par son prénom si tu le vois.",
+   "tip": "Les badges de prénom sont faits pour ça, et peu de gens les lisent.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors",
+    "bureau",
+    "transports",
+    "salle"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:m-liste",
+   "title": "Vider sa tête",
+   "why": "Écris tout ce que tu as en tête, en vrac, pendant 4 minutes. Ne trie rien.",
+   "tip": "Trier vient après : d’abord tout sortir, sinon tu passes ton temps à juger.",
+   "min": 4,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "stresse"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:m-the",
+   "title": "Un thé en pleine conscience",
+   "why": "Prépare un thé ou une tisane et regarde l’eau changer de couleur sans toucher ton téléphone.",
+   "tip": "Respire la vapeur avant la première gorgée : c’est la moitié du goût.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "stresse",
+    "calme",
+    "triste"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-pieds",
+   "title": "Sentir ses pieds",
+   "why": "Debout ou assis, sens le poids de ton corps dans tes pieds, du talon aux orteils, pendant une minute.",
+   "tip": "Bouge un peu les orteils au début : c’est plus facile de sentir ce qui bouge.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "dehors",
+    "salle"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-carte",
+   "title": "Écrire une carte postale",
+   "why": "Écris trois lignes sur une carte ou un papier pour quelqu’un, et mets-la de côté pour l’envoyer.",
+   "tip": "Une carte écrite à la main se garde des années ; un message se perd en une semaine.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "joyeux",
+    "calme",
+    "triste"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:m-plante",
+   "title": "S’occuper d’une plante",
+   "why": "Touche la terre de tes plantes : arrose seulement celles dont la terre est sèche sur un doigt de profondeur.",
+   "tip": "Le doigt dans la terre est plus fiable qu’un calendrier d’arrosage.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:r-sac",
+   "title": "Vider son sac",
+   "why": "Vide entièrement ton sac sur une table, jette les papiers, remets seulement l’utile.",
+   "tip": "Fais-le toujours le même jour de la semaine : ça devient automatique.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye",
+    "stresse"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-tiroir",
+   "title": "Un seul tiroir",
+   "why": "Choisis un tiroir, sors tout, remets seulement ce que tu as utilisé ce mois-ci.",
+   "tip": "Le reste va dans une boîte datée : si tu ne l’as pas ouverte dans trois mois, donne-la.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye",
+    "motive",
+    "stresse"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-frigo",
+   "title": "Le tour du frigo",
+   "why": "Sors du frigo ce qui est périmé, et mets devant ce qu’il faut manger en premier.",
+   "tip": "Une boîte « à manger d’abord » en façade évite de jeter.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-bureau",
+   "title": "Table nette",
+   "why": "Enlève tout de ta table sauf trois objets, essuie-la, remets seulement ce qui sert.",
+   "tip": "Finis toujours ta journée sur une table vide : le lendemain commence plus vite.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "stresse",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-vetements",
+   "title": "Cinq vêtements à donner",
+   "why": "Ouvre ton armoire et sors cinq vêtements que tu n’as pas portés depuis un an.",
+   "tip": "Retourne tous tes cintres dans un sens ; remets-les à l’endroit quand tu portes le vêtement. Ceux qui restent à l’envers parlent d’eux-mêmes.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "ennuye"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-photos",
+   "title": "Supprimer les captures d’écran",
+   "why": "Ouvre l’album « Captures d’écran » et supprime tout ce qui n’a plus d’utilité.",
+   "tip": "Garde un seul album « à garder » : tout le reste peut partir sans regret.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-5objets",
+   "title": "Cinq objets à leur place",
+   "why": "Fais le tour d’une pièce et remets cinq objets à leur place, pas un de plus.",
+   "tip": "S’arrêter à cinq rend la tâche facile à commencer, et souvent tu continues.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "stresse"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-evier",
+   "title": "Évier vide",
+   "why": "Lave ou range tout ce qui est dans l’évier, puis essuie-le.",
+   "tip": "Un évier vide le soir donne envie de le garder vide.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-papiers",
+   "title": "La pile de papiers",
+   "why": "Prends la pile de courrier et trie en trois tas : à faire, à classer, à jeter.",
+   "tip": "Le tas « à faire » va dans Journée, avec une heure : sinon il revient sur la table.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-chargeurs",
+   "title": "Les câbles",
+   "why": "Rassemble tous les câbles et chargeurs de la maison, jette ceux qui ne vont à rien.",
+   "tip": "Une étiquette en ruban adhésif sur chaque câble dit à quoi il sert.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-lit",
+   "title": "Faire son lit",
+   "why": "Fais ton lit maintenant, même tard dans la journée.",
+   "tip": "Tirer la couette depuis le pied du lit d’un seul geste prend dix secondes.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "triste",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-entree",
+   "title": "L’entrée de la maison",
+   "why": "Range les chaussures et les clés de l’entrée, et mets un crochet ou un bol pour les clés.",
+   "tip": "Un seul endroit pour les clés, toujours le même : plus jamais à les chercher.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "ennuye"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-appli",
+   "title": "Trois applis en moins",
+   "why": "Désinstalle trois applis que tu n’as pas ouvertes depuis un mois.",
+   "tip": "Sur l’écran d’accueil, ne garde que ce qui sert tous les jours : le reste dans la bibliothèque.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-mails",
+   "title": "Désabonnement express",
+   "why": "Ouvre tes mails et désabonne-toi de cinq lettres d’information que tu ne lis jamais.",
+   "tip": "Cherche le mot « désabonner » dans ta boîte : tout ce qui sort est candidat.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:r-salle",
+   "title": "La salle de bain en 5 minutes",
+   "why": "Range les produits sur une seule étagère, jette les flacons vides, essuie le lavabo.",
+   "tip": "Garde un chiffon dans la salle de bain : nettoyer devient un geste de 30 secondes.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "rangement",
+   "tags": [
+    "rangement"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:a-grandparent",
+   "title": "Appeler un grand-parent",
+   "why": "Appelle un grand-parent (ou une personne âgée que tu aimes) et demande-lui un souvenir de ses vingt ans.",
+   "tip": "Pose des questions précises (« ton premier travail ? ») : elles rapportent de vraies histoires.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "joyeux"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-ami-loin",
+   "title": "Un ami qui habite loin",
+   "why": "Appelle un ami qui vit dans une autre ville, sans prévenir, juste pour prendre des nouvelles.",
+   "tip": "Un appel imprévu fait souvent plus plaisir qu’on ne le croit.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "joyeux",
+    "triste",
+    "calme"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-vocal",
+   "title": "Un message vocal",
+   "why": "Laisse à quelqu’un un message vocal d’une minute qui raconte un moment de ta journée.",
+   "tip": "Une voix transmet ce qu’un texte ne peut pas : le ton, le rire.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-rdv",
+   "title": "Le rendez-vous repoussé",
+   "why": "Appelle pour prendre le rendez-vous que tu repousses depuis des semaines (médecin, coiffeur, garage).",
+   "tip": "Appelle à l’ouverture : la file d’attente est plus courte.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-parent",
+   "title": "Appeler un parent",
+   "why": "Appelle un de tes parents et raconte-lui une chose que tu as apprise cette semaine.",
+   "tip": "Raconter avant de demander des nouvelles rend l’appel plus léger.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "triste"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-merci",
+   "title": "Un appel pour dire merci",
+   "why": "Appelle quelqu’un qui t’a aidé récemment et dis-lui ce que ça a changé pour toi.",
+   "tip": "Dis la conséquence concrète (« j’ai pu… ») : c’est ce qui touche.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-prevoir",
+   "title": "Fixer une date",
+   "why": "Appelle ou écris à un ami et fixe une date précise pour vous voir dans les deux semaines.",
+   "tip": "Propose deux créneaux précis plutôt que « on se voit bientôt » : ça se fait vraiment.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-ancien",
+   "title": "Un ancien collègue",
+   "why": "Écris à un ancien collègue que tu appréciais et propose un café ou un appel.",
+   "tip": "Rappelle un projet précis que vous avez fait ensemble : la conversation démarre toute seule.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "motive",
+    "calme"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-voisin",
+   "title": "Se présenter à un voisin",
+   "why": "Frappe chez un voisin que tu ne connais pas pour te présenter, ou glisse un mot dans sa boîte.",
+   "tip": "Un prétexte simple aide : un colis reçu, une question sur le quartier.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:a-famille",
+   "title": "Le groupe de la famille",
+   "why": "Envoie à ta famille une photo d’un vieux souvenir et demande qui s’en rappelle.",
+   "tip": "Une vieille photo fait toujours parler, même ceux qui ne répondent jamais.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "triste"
+   ],
+   "tag": "appel",
+   "tags": [
+    "appel"
+   ],
+   "screen": false,
+   "social": "groupe",
+   "gear": [],
+   "avoid": [],
+   "goal": "social"
+  },
+  {
+   "id": "v:a-nouvelle",
+   "title": "Une nouvelle personne",
+   "why": "Pose une vraie question à quelqu’un que tu croises souvent sans lui parler (boulanger, gardien, collègue d’un autre étage).",
+   "tip": "Retiens son prénom et réutilise-le la prochaine fois : c’est ce qui crée le lien.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors",
+    "bureau",
+    "salle"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:m-ciel",
+   "title": "Regarder le ciel",
+   "why": "Sors ou ouvre une fenêtre et regarde le ciel pendant trois minutes : la forme des nuages, leur direction.",
+   "tip": "Les nuages hauts et fins bougent souvent dans une autre direction que les nuages bas.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "bureau"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "stresse"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:m-mains",
+   "title": "Se laver les mains, lentement",
+   "why": "Lave-toi les mains à l’eau tiède en sentant l’eau, le savon, la chaleur, pendant une minute.",
+   "tip": "Un geste banal fait lentement devient une pause : c’est la méditation la plus discrète.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "salle"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:m-ordre",
+   "title": "Les trois priorités de demain",
+   "why": "Écris ce soir les trois choses les plus importantes pour demain, dans l’ordre.",
+   "tip": "Commence demain par la première, avant de lire tes messages.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "stresse",
+    "motive",
+    "calme"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:m-question",
+   "title": "Une question à creuser",
+   "why": "Note une question que tu t’es posée aujourd’hui (« pourquoi le ciel est bleu ? ») pour la chercher plus tard dans un livre ou auprès de quelqu’un.",
+   "tip": "Garde un carnet de questions : il devient vite un trésor de conversations.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-rue",
+   "title": "Une rue jamais prise",
+   "why": "Sors et prends une rue de ton quartier où tu n’es jamais passé, puis reviens par un autre chemin.",
+   "tip": "Lève les yeux au-dessus des vitrines : les étages racontent l’âge des bâtiments.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "triste",
+    "calme"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-marche-tel",
+   "title": "Marcher pendant un appel",
+   "why": "Au prochain appel, sors et marche pendant toute la conversation.",
+   "tip": "Garde un trajet en boucle de dix minutes près de chez toi pour ces appels.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "dehors"
+   ],
+   "moods": [
+    "stresse",
+    "ennuye"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-marche",
+   "title": "Le marché du quartier",
+   "why": "Va au marché ou chez un commerçant que tu ne connais pas et achète un produit de saison.",
+   "tip": "Demande au marchand comment il le cuisine : il a toujours une idée.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye",
+    "calme"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-biblio",
+   "title": "La bibliothèque",
+   "why": "Va à la bibliothèque la plus proche et emprunte un livre pris au hasard dans un rayon que tu ne visites jamais.",
+   "tip": "Les bibliothèques prêtent souvent bien plus que des livres : jeux, outils, instruments. Demande à l’accueil.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "calme",
+    "joyeux"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-musee",
+   "title": "Une seule salle de musée",
+   "why": "Va dans un musée et ne visite qu’une seule salle, mais vraiment.",
+   "tip": "Beaucoup de musées ont des jours ou des heures gratuits : regarde sur leur site avant d’y aller.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "calme",
+    "joyeux"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-banc",
+   "title": "Un banc, dix minutes",
+   "why": "Assieds-toi sur un banc dehors, sans téléphone, et regarde passer les gens.",
+   "tip": "Invente-toi en silence l’histoire d’une personne qui passe : c’est un vieil exercice d’écrivain.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "ennuye"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-lever",
+   "title": "Voir le soleil se coucher",
+   "why": "Regarde l’heure du coucher du soleil dans la météo et sors cinq minutes avant.",
+   "tip": "Les plus belles couleurs arrivent souvent juste après que le soleil a disparu : reste un peu.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors",
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "joyeux"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-parc",
+   "title": "Le tour du parc",
+   "why": "Fais le tour complet d’un parc près de chez toi en remarquant trois arbres différents.",
+   "tip": "Touche l’écorce : chaque espèce a une texture qu’on reconnaît vite.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "stresse",
+    "triste"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-cafe",
+   "title": "Un café en terrasse, seul",
+   "why": "Va prendre un café ou un chocolat dans un café où tu ne vas jamais, sans téléphone sur la table.",
+   "tip": "Emporte un carnet : c’est le lieu rêvé pour écrire deux pages.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:s-gare",
+   "title": "Le bout de la ligne",
+   "why": "Prends un bus ou un tram jusqu’au terminus et reviens à pied une partie du chemin.",
+   "tip": "Regarde la carte du réseau avant : choisis la ligne dont tu ne connais aucun arrêt.",
+   "min": 60,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux",
+    "motive"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-velo",
+   "title": "Un tour à vélo",
+   "why": "Sors ton vélo (ou un vélo en libre-service) et fais une boucle de vingt minutes.",
+   "tip": "Vérifie les pneus en appuyant du pouce avant de partir : un pneu mou fatigue beaucoup.",
+   "min": 25,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "motive",
+    "ennuye"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:s-escaliers",
+   "title": "Monter un point de vue",
+   "why": "Trouve le point le plus haut de ton quartier (colline, escaliers, tour) et monte-y à pied.",
+   "tip": "Les cartes en relief des applis montrent les collines : cherche les lignes serrées.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:s-jardin",
+   "title": "Un jardin botanique",
+   "why": "Va dans un jardin botanique ou une serre publique et lis trois étiquettes de plantes.",
+   "tip": "Les étiquettes donnent l’origine de la plante : fais le tour du monde en une allée.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-eau",
+   "title": "Jusqu’à l’eau",
+   "why": "Marche jusqu’au point d’eau le plus proche (rivière, lac, fontaine) et reste cinq minutes à le regarder.",
+   "tip": "Écoute le bruit de l’eau les yeux fermés une minute : il couvre les pensées.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "stresse",
+    "triste",
+    "calme"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-pluie",
+   "title": "Marcher sous la pluie",
+   "why": "S’il pleut, prends un parapluie ou un imperméable et fais un tour de dix minutes quand même.",
+   "tip": "Les rues sont vides et l’odeur après la pluie a même un nom : le pétrichor.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors",
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "triste"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-nuit",
+   "title": "Regarder les étoiles",
+   "why": "Ce soir, éloigne-toi des lampadaires et laisse tes yeux s’habituer au noir pendant dix minutes.",
+   "tip": "Ne regarde pas ton téléphone pendant ce temps : sa lumière remet les yeux à zéro.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-brocante",
+   "title": "Une brocante",
+   "why": "Cherche une brocante ou un vide-grenier ce week-end et vas-y avec un petit budget fixé à l’avance.",
+   "tip": "Arrive tard plutôt que tôt : les vendeurs baissent les prix pour ne pas tout remballer.",
+   "min": 60,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-cimetiere",
+   "title": "Un vieux cimetière",
+   "why": "Visite un vieux cimetière de ta ville et cherche la tombe la plus ancienne.",
+   "tip": "Beaucoup de grandes villes publient un plan des tombes célèbres de leurs cimetières.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-eglise",
+   "title": "Entrer dans un bâtiment ancien",
+   "why": "Entre dans un bâtiment ancien ouvert au public (église, mairie, gare) et regarde le plafond.",
+   "tip": "Les plafonds sont la partie la moins regardée et souvent la plus travaillée.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-lecture-dehors",
+   "title": "Lire dehors",
+   "why": "Prends un livre et va lire vingt pages dans un parc ou sur un banc.",
+   "tip": "Prends un livre papier : rien ne te tirera vers une notification.",
+   "min": 25,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "triste"
+   ],
+   "tag": "lecture",
+   "tags": [
+    "lecture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "like": "lecture"
+  },
+  {
+   "id": "v:s-carte",
+   "title": "Se perdre exprès",
+   "why": "Sors sans regarder de carte, tourne à droite au premier carrefour, à gauche au suivant, et ainsi de suite pendant quinze minutes.",
+   "tip": "Note ton point de départ sur la carte avant de ranger le téléphone : tu sais toujours revenir.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux",
+    "motive"
+   ],
+   "tag": "dehors",
+   "tags": [
+    "dehors"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-cinema",
+   "title": "Une séance de cinéma seul",
+   "why": "Choisis un film à l’affiche que tu ne connais pas et vas-y seul, à la première séance de la journée.",
+   "tip": "Les séances du matin sont souvent moins chères et presque vides.",
+   "min": 120,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "triste",
+    "calme"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:s-piscine",
+   "title": "Nager à la piscine",
+   "why": "Regarde les horaires de la piscine publique et va nager une demi-heure à ton rythme.",
+   "tip": "Les créneaux de midi et de fin de soirée sont souvent les plus calmes.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "maillot"
+   ],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:s-ramasser",
+   "title": "Ramasser des déchets en marchant",
+   "why": "Prends un sac et des gants, et ramasse les déchets d’une rue ou d’un coin de parc pendant ta marche.",
+   "tip": "Une pince de ramassage rend ça beaucoup plus simple ; certaines mairies en prêtent.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "motive",
+    "ennuye"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "gants"
+   ],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:s-arbre",
+   "title": "Adopter un arbre",
+   "why": "Choisis un arbre sur ton chemin habituel et prends-le en photo aujourd’hui, puis au même endroit chaque mois.",
+   "tip": "Toujours le même cadrage : au bout d’un an, tu as les saisons en douze images.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:d-promenade",
+   "title": "Une marche à deux",
+   "why": "Propose à quelqu’un une marche de vingt minutes plutôt qu’un café.",
+   "tip": "Côte à côte, on parle plus facilement de choses importantes qu’en face à face.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "triste",
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-repas",
+   "title": "Cuisiner ensemble",
+   "why": "Invite quelqu’un à cuisiner avec toi un plat que ni l’un ni l’autre ne sait faire.",
+   "tip": "Partage les rôles dès le début (l’un coupe, l’autre lit la recette) : moins de disputes, plus de rires.",
+   "min": 60,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "motive"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-jeu",
+   "title": "Un jeu de société",
+   "why": "Sors un jeu de société ou un jeu de cartes et propose une partie courte à quelqu’un.",
+   "tip": "Avec un simple jeu de 52 cartes, on peut jouer à des dizaines de jeux : cherches-en un nouveau.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "groupe",
+   "gear": [
+    "jeu"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:d-questions",
+   "title": "Trois vraies questions",
+   "why": "Au prochain repas avec quelqu’un, pose une question que tu ne lui as jamais posée (« ton plus beau souvenir d’enfance ? »).",
+   "tip": "Pose ensuite une deuxième question sur sa réponse : c’est elle qui montre que tu écoutes.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-pique",
+   "title": "Un pique-nique",
+   "why": "Propose un pique-nique simple : pain, fromage, fruits, et une couverture.",
+   "tip": "Un drap de lit fait une excellente nappe de pique-nique.",
+   "min": 60,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "groupe",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-apprendre",
+   "title": "Apprendre quelque chose à quelqu’un",
+   "why": "Montre à quelqu’un un savoir-faire que tu maîtrises (un nœud, une recette, un raccourci) en dix minutes.",
+   "tip": "Fais-le faire à l’autre plutôt que de le faire à sa place : il le retiendra.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "motive"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-lettre",
+   "title": "Lire à voix haute",
+   "why": "Lis à voix haute à quelqu’un un passage de livre que tu aimes.",
+   "tip": "Ralentis aux virgules : lire lentement est ce qui rend la lecture belle à écouter.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-album",
+   "title": "Regarder un vieil album",
+   "why": "Sors un album photo ou une boîte de photos et regarde-le avec quelqu’un de ta famille.",
+   "tip": "Demande « qui a pris cette photo ? » : la réponse ouvre souvent une histoire.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "triste",
+    "calme",
+    "joyeux"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-benevolat",
+   "title": "Chercher une heure de bénévolat",
+   "why": "Cherche une association près de chez toi qui accepte des bénévoles pour une seule fois, et écris-leur.",
+   "tip": "Beaucoup d’associations ont des missions ponctuelles (une collecte, un tri) : pas besoin de s’engager à l’année.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "triste"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-recette-famille",
+   "title": "La recette de famille",
+   "why": "Demande à un proche la recette d’un plat de ton enfance et écris-la sous sa dictée.",
+   "tip": "Demande aussi les gestes (« jusqu’à quand tu remues ? ») : c’est ce qui manque dans les recettes écrites.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "triste",
+    "joyeux",
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-defi-sport",
+   "title": "Bouger avec quelqu’un",
+   "why": "Propose à quelqu’un un rendez-vous de sport simple : une marche rapide, un footing lent, une séance au parc.",
+   "tip": "Fixer l’heure ensemble à l’avance aide énormément à ne pas annuler.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors",
+    "salle"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:d-cadeau",
+   "title": "Un petit cadeau fait main",
+   "why": "Prépare un petit cadeau fait main pour quelqu’un : un mot, un dessin, des biscuits.",
+   "tip": "Le cadeau qui touche le plus est celui qui montre que tu as remarqué un détail de sa vie.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "triste"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-invite",
+   "title": "Inviter à dîner",
+   "why": "Invite quelqu’un à dîner chez toi cette semaine, même pour un plat très simple.",
+   "tip": "Une soupe et du bon pain suffisent : on vient pour la compagnie, pas pour le menu.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "joyeux",
+    "motive"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-quiz",
+   "title": "Un quiz maison",
+   "why": "Écris dix questions sur un thème que tu aimes et pose-les à des amis ou à ta famille.",
+   "tip": "Mélange questions faciles et difficiles : tout le monde doit marquer au moins un point.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "groupe",
+   "gear": [
+    "papier"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:d-ecoute",
+   "title": "Écouter sans conseiller",
+   "why": "La prochaine fois que quelqu’un te raconte un souci, pose seulement des questions, sans donner de conseil.",
+   "tip": "Demande « qu’est-ce qui t’aiderait ? » : souvent, la personne a déjà la réponse.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "bureau"
+   ],
+   "moods": [
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-voisinage",
+   "title": "Proposer un coup de main",
+   "why": "Propose à un voisin ou un proche un coup de main concret : porter des courses, arroser ses plantes.",
+   "tip": "Une offre précise (« je peux faire tes courses samedi ») est plus facile à accepter qu’un vague « si tu as besoin… ».",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-chanson",
+   "title": "Partager une chanson",
+   "why": "Envoie à quelqu’un une chanson qui te fait penser à lui, avec une phrase pour dire pourquoi.",
+   "tip": "Demande-lui de t’en renvoyer une en retour : ça devient un échange.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "triste"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:d-club",
+   "title": "Chercher un club",
+   "why": "Cherche un club près de chez toi (lecture, randonnée, échecs, chorale) et note le jour de sa prochaine séance.",
+   "tip": "Les maisons de quartier et les mairies affichent souvent les clubs locaux.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "ennuye",
+    "triste"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-dessin",
+   "title": "Le portrait en 2 minutes",
+   "why": "Propose à quelqu’un de vous dessiner mutuellement en deux minutes, sans regarder la feuille.",
+   "tip": "Les dessins sans regarder sont toujours ratés et toujours drôles : c’est le but.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:d-souvenir",
+   "title": "Raconter un souvenir commun",
+   "why": "Raconte à un ami un souvenir que vous avez en commun et demande-lui comment il s’en souvient.",
+   "tip": "Les souvenirs ne sont jamais les mêmes des deux côtés : c’est ce qui rend l’échange riche.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors",
+    "transports"
+   ],
+   "moods": [
+    "joyeux",
+    "triste",
+    "calme"
+   ],
+   "tag": "deux",
+   "tags": [
+    "deux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-expo",
+   "title": "Une expo à deux",
+   "why": "Propose à quelqu’un une expo et choisissez chacun votre œuvre préférée sans vous le dire, puis comparez.",
+   "tip": "Expliquer pourquoi on aime une œuvre fait souvent découvrir quelque chose sur soi.",
+   "min": 60,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:d-randonnee",
+   "title": "Préparer une balade en nature",
+   "why": "Choisis avec quelqu’un une balade à moins d’une heure de chez vous et fixe la date.",
+   "tip": "Regarde aussi l’heure du coucher du soleil pour ce jour-là, et dis à quelqu’un d’autre où vous allez.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "joyeux"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:d-film",
+   "title": "Un film choisi par l’autre",
+   "why": "Propose à quelqu’un de te faire découvrir son film préféré, et regardez-le ensemble sans téléphone.",
+   "tip": "Demande-lui avant ce qu’il aime dans ce film : tu le regarderas avec ses yeux.",
+   "min": 120,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "joyeux",
+    "triste"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:d-compliment",
+   "title": "Un compliment au travail",
+   "why": "Dis à un collègue ce qu’il a bien fait cette semaine, précisément, devant lui.",
+   "tip": "Un compliment sur un choix (« ta façon de… ») marque plus qu’un compliment sur un résultat.",
+   "min": 2,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "bureau"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "social",
+   "tags": [
+    "social"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [],
+   "avoid": [],
+   "goal": "social",
+   "like": "gens"
+  },
+  {
+   "id": "v:d-enfance",
+   "title": "Un jeu d’enfance",
+   "why": "Propose à quelqu’un un jeu de ton enfance (morpion, pendu, bataille navale sur papier).",
+   "tip": "Le jeu du « petit bac » marche à tout âge, avec juste un papier et un crayon.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "papier"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:c-objet",
+   "title": "Dessiner un objet de ta table",
+   "why": "Prends un stylo et dessine la tasse ou l’objet devant toi en dix minutes, sans gomme.",
+   "tip": "Dessine les ombres avant les contours : l’objet prend du volume tout de suite.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "ennuye",
+    "stresse"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-haiku",
+   "title": "Écrire un haïku",
+   "why": "Écris trois lignes courtes sur quelque chose que tu vois maintenant : une image, un moment, une saison.",
+   "tip": "Un bon haïku montre au lieu d’expliquer : une image concrète, pas un sentiment nommé.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "joyeux"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-collage",
+   "title": "Un collage",
+   "why": "Découpe des images dans un vieux magazine ou un prospectus et colle-les sur une feuille autour d’un thème.",
+   "tip": "Choisis une seule couleur dominante : le collage paraît tout de suite plus réussi.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux",
+    "triste"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier",
+    "colle"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-carnet",
+   "title": "Le carnet d’une journée",
+   "why": "Sur une page, raconte ta journée en cinq petits dessins, comme une bande dessinée.",
+   "tip": "Des bonshommes bâtons suffisent : c’est l’histoire qui compte, pas le trait.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-lettre-futur",
+   "title": "Une lettre à toi dans un an",
+   "why": "Écris une lettre à la personne que tu seras dans un an : ce que tu vis, ce que tu espères.",
+   "tip": "Mets-la dans une enveloppe avec la date d’ouverture écrite dessus, et un rappel dans Journée.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "motive"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-histoire",
+   "title": "Une histoire en six mots",
+   "why": "Écris une histoire complète en six mots exactement. Puis une deuxième.",
+   "tip": "Commence par la fin de l’histoire et retire tout ce qui n’est pas indispensable.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-aquarelle",
+   "title": "Une aquarelle simple",
+   "why": "Avec de l’aquarelle ou du café dilué, peins un ciel en dégradé : foncé en haut, clair en bas.",
+   "tip": "Mouille d’abord le papier à l’eau claire : la couleur se fond toute seule.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "stresse"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier",
+    "peinture"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-mandala",
+   "title": "Dessiner un motif qui se répète",
+   "why": "Trace un cercle et remplis-le d’un même petit motif qui se répète, de l’intérieur vers l’extérieur.",
+   "tip": "Pas de règle ni de modèle : la répétition fait le calme, pas la perfection.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-pliage",
+   "title": "Un avion en papier qui vole loin",
+   "why": "Plie un avion en papier, lance-le, puis modifie un seul pli et compare.",
+   "tip": "Un avion lourd du nez vole plus droit : plie plusieurs fois la pointe vers l’intérieur.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:c-playlist",
+   "title": "Une playlist pour un moment",
+   "why": "Crée une playlist de cinq chansons pour un moment précis : le dimanche matin, la cuisine, la pluie.",
+   "tip": "Classe-les par énergie croissante : la playlist « monte » d’elle-même.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:c-poeme",
+   "title": "Apprendre un poème",
+   "why": "Choisis un court poème et apprends-en la première strophe par cœur.",
+   "tip": "Apprends vers par vers en le récitant de mémoire avant de relire : c’est le rappel qui fixe, pas la relecture.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "lecture",
+   "tags": [
+    "lecture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "like": "lecture"
+  },
+  {
+   "id": "v:c-photo-theme",
+   "title": "Une photo par couleur",
+   "why": "Pendant ta prochaine sortie, cherche un objet rouge, un bleu, un jaune et photographie-les.",
+   "tip": "Choisir un thème avant de sortir fait voir la ville autrement.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-chanson",
+   "title": "Changer les paroles",
+   "why": "Prends l’air d’une chanson très connue et invente des paroles sur ta journée.",
+   "tip": "Garde la même longueur de vers que l’original, et ça tombe juste tout seul.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:c-pierre",
+   "title": "Peindre un galet",
+   "why": "Ramasse un galet lisse et peins-y un motif simple ou un mot.",
+   "tip": "Laisse-le sur un banc ou au pied d’un arbre : quelqu’un le trouvera.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "calme"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "peinture"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-journal",
+   "title": "Une page de journal",
+   "why": "Écris une page sur ce qui t’a le plus marqué aujourd’hui, même un petit détail.",
+   "tip": "Écris à la main et date chaque page : relire dans un an est un vrai plaisir.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "triste",
+    "calme",
+    "stresse"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-tricot",
+   "title": "Les premières mailles de tricot",
+   "why": "Avec deux crayons et un peu de laine, monte dix mailles en suivant un tutoriel.",
+   "tip": "Commence avec une laine épaisse et claire : on voit mieux les mailles.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "stresse"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "laine"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:c-croquis-gens",
+   "title": "Croquer des silhouettes",
+   "why": "Dans un café ou un transport, dessine trois silhouettes en une minute chacune.",
+   "tip": "Commence par la ligne du dos : elle donne toute l’attitude.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "calme"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:c-lettres",
+   "title": "Dessiner une lettrine",
+   "why": "Dessine en grand la première lettre de ton prénom et décore-la de motifs.",
+   "tip": "Les moines des manuscrits glissaient des petits animaux dans leurs lettres : ajoute le tien.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "creatif",
+   "tags": [
+    "creatif"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "like": "ecrire"
+  },
+  {
+   "id": "v:k-oeuf",
+   "title": "L’œuf mollet parfait",
+   "why": "Plonge un œuf sorti du frigo dans l’eau bouillante et compte six minutes, puis passe-le sous l’eau froide.",
+   "tip": "Écaille-le sous un filet d’eau, en commençant par le gros bout où se trouve la poche d’air.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-soupe",
+   "title": "Une soupe avec ce qui reste",
+   "why": "Coupe les légumes qui traînent, fais-les revenir avec un oignon, couvre d’eau, cuis vingt minutes, mixe.",
+   "tip": "Une cuillère de beurre ou d’huile d’olive à la fin donne une soupe de restaurant.",
+   "min": 35,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "ennuye"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-vinaigrette",
+   "title": "Trois vinaigrettes",
+   "why": "Prépare une vinaigrette de base, puis deux variantes : au miel, au citron.",
+   "tip": "Mets le sel dans le vinaigre avant l’huile : il ne fond pas dans l’huile.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-pates",
+   "title": "Les pâtes à l’italienne",
+   "why": "Fais cuire des pâtes et garde un verre d’eau de cuisson pour lier la sauce.",
+   "tip": "L’eau de cuisson, pleine d’amidon, rend la sauce crémeuse sans crème.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-pain-perdu",
+   "title": "Le pain perdu",
+   "why": "Trempe du pain rassis dans un œuf battu avec du lait, puis dore-le à la poêle.",
+   "tip": "Le pain sec boit mieux le mélange que le pain frais : c’est fait pour lui.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "triste"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-herbes",
+   "title": "Des herbes sur le rebord",
+   "why": "Plante dans un pot un reste de basilic ou de ciboulette du commerce.",
+   "tip": "Coupe le basilic au-dessus d’une paire de feuilles : il repousse en deux tiges.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "pot"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-couteau",
+   "title": "Couper un oignon comme un chef",
+   "why": "Coupe un oignon en deux, garde la racine, entaille-le en lamelles puis en dés.",
+   "tip": "La racine tient l’oignon ensemble : ne la coupe qu’à la fin.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "ennuye"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-compote",
+   "title": "Une compote de fruits abîmés",
+   "why": "Coupe les fruits trop mûrs, cuis-les à feu doux avec un peu d’eau et de cannelle.",
+   "tip": "Pas besoin de sucre avec des fruits bien mûrs : ils sont déjà assez doux.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "triste"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-menu",
+   "title": "Le menu de la semaine",
+   "why": "Écris cinq repas pour la semaine et la liste de courses qui va avec.",
+   "tip": "Prévois un plat « vide-frigo » en fin de semaine pour finir ce qui reste.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-epice",
+   "title": "Une épice inconnue",
+   "why": "Ouvre une épice que tu n’utilises jamais et mets-en une pincée dans ton prochain plat.",
+   "tip": "Fais chauffer les épices quelques secondes dans l’huile avant le reste : elles libèrent leur parfum.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-riz",
+   "title": "Le riz qui ne colle pas",
+   "why": "Rince le riz dans une passoire jusqu’à ce que l’eau soit presque claire, puis cuis-le.",
+   "tip": "Laisse-le reposer couvert hors du feu quelques minutes avant de l’ouvrir : il finit de cuire à la vapeur.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-crepes",
+   "title": "Des crêpes",
+   "why": "Mélange farine, œufs et lait, laisse reposer la pâte, puis fais quelques crêpes.",
+   "tip": "La première crêpe est toujours ratée : elle sert à régler la chaleur de la poêle.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "joyeux",
+    "triste"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "deux",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-sandwich",
+   "title": "Le sandwich du lendemain",
+   "why": "Prépare ce soir ton repas de midi de demain dans une boîte.",
+   "tip": "Mets la sauce à part ou entre deux tranches de fromage : le pain reste croustillant.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-gouter",
+   "title": "Le goûter fait maison",
+   "why": "Fais un goûter simple : pommes au four, yaourt au miel et noix, ou pain grillé et chocolat.",
+   "tip": "Une pomme évidée au four avec un peu de beurre et de cannelle, c’est un dessert de grand-mère en un geste.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "triste",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-legume",
+   "title": "Rôtir des légumes",
+   "why": "Coupe des légumes en morceaux, un filet d’huile, du sel, et au four chaud jusqu’à ce qu’ils dorent.",
+   "tip": "Ne les serre pas sur la plaque : serrés, ils cuisent à la vapeur au lieu de dorer.",
+   "min": 40,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "calme"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:k-pesto",
+   "title": "Un pesto de fanes",
+   "why": "Mixe des fanes de radis ou de carottes avec de l’huile, de l’ail, du fromage râpé et des noix.",
+   "tip": "Les fanes, qu’on jette d’habitude, ont beaucoup de goût : c’est un pesto gratuit.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "cuisine",
+   "tags": [
+    "cuisine"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills",
+   "like": "cuisine"
+  },
+  {
+   "id": "v:h-bouton",
+   "title": "Recoudre un bouton solidement",
+   "why": "Recouds un bouton en passant le fil plusieurs fois, puis enroule-le sous le bouton avant de nouer.",
+   "tip": "Enrouler le fil sous le bouton crée une « tige » : le bouton tient des années.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "fil"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-noeud",
+   "title": "Le nœud de cabestan",
+   "why": "Avec une corde ou un lacet autour d’un pied de chaise, apprends le nœud de cabestan.",
+   "tip": "Il se fait en deux boucles posées l’une sur l’autre : glisse-les sur le poteau, c’est fait.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-velo",
+   "title": "Réparer une crevaison",
+   "why": "Démonte la roue d’un vélo et cherche le trou de la chambre à air dans une bassine d’eau.",
+   "tip": "Les bulles montrent le trou ; marque-le au stylo avant de sortir la chambre de l’eau.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "velo"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-aiguiser",
+   "title": "Affûter un couteau",
+   "why": "Passe un couteau de cuisine sur un fusil ou une pierre, toujours avec le même angle, cinq fois de chaque côté.",
+   "tip": "Colorie le fil au feutre : là où l’encre part, la pierre a bien touché.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cuisine"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-jongle",
+   "title": "Jongler à trois balles",
+   "why": "Avec trois balles (ou trois chaussettes roulées), lance-les une par une au-dessus de ta tête, en croisant.",
+   "tip": "Entraîne-toi face à un lit : tu ramasses moins, tu essaies plus.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-cravate",
+   "title": "Faire un nœud de cravate",
+   "why": "Apprends le nœud de cravate simple devant un miroir, trois fois de suite.",
+   "tip": "Commence avec le grand pan beaucoup plus long que le petit : c’est l’erreur qui rate tous les nœuds.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-cartes",
+   "title": "Un tour de cartes",
+   "why": "Apprends un tour de cartes simple et montre-le à quelqu’un aujourd’hui.",
+   "tip": "Répète-le dix fois seul avant de le montrer : la fluidité fait la magie.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "jeu"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:h-plante",
+   "title": "Bouturer une plante",
+   "why": "Coupe une tige de pothos ou de plante grasse juste sous une feuille et mets-la dans un verre d’eau.",
+   "tip": "Change l’eau chaque semaine : les racines apparaissent en quelques semaines.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "calme",
+    "motive"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:h-repasser",
+   "title": "Repasser une chemise",
+   "why": "Repasse une chemise dans l’ordre : col, poignets, manches, puis le corps.",
+   "tip": "Repasse la chemise encore un peu humide : les plis partent beaucoup plus vite.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-ourlet",
+   "title": "Un ourlet sans machine",
+   "why": "Fais un petit point d’ourlet à la main sur un pantalon ou un torchon.",
+   "tip": "Prends à chaque point un seul fil du tissu côté endroit : la couture devient invisible.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "fil"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-plan",
+   "title": "Dessiner le plan de ta pièce",
+   "why": "Mesure ta pièce avec tes pas ou un mètre et dessine-la à l’échelle sur un papier quadrillé.",
+   "tip": "Un carreau = 50 cm : tu peux ensuite essayer de nouveaux agencements sans rien porter.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-clavier",
+   "title": "Taper sans regarder",
+   "why": "Pose tes index sur les petites bosses des touches F et J et tape une phrase sans regarder le clavier.",
+   "tip": "Les bosses sont là pour ça : tes doigts retrouvent leur place sans les yeux.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "ennuye"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:h-boussole",
+   "title": "Trouver le nord sans téléphone",
+   "why": "Le jour, repère où se lève et se couche le soleil depuis ta fenêtre et déduis-en le nord.",
+   "tip": "Les antennes paraboliques d’un même quartier regardent toutes vers le même satellite : en Europe, plutôt vers le sud.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "mains",
+   "tags": [
+    "mains"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "skills"
+  },
+  {
+   "id": "v:u-siffler",
+   "title": "Apprendre à siffler un air",
+   "why": "Choisis un air très simple (« Au clair de la lune ») et siffle-le en entier.",
+   "tip": "Humidifie tes lèvres et pose le bout de la langue derrière les dents du bas : le son vient plus facilement.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:u-rythme",
+   "title": "Les percussions corporelles",
+   "why": "Fais un rythme en quatre temps : cuisses, cuisses, mains, claquement de doigts. Répète en accélérant.",
+   "tip": "Compte à voix haute au début : la voix guide les mains.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:u-instrument",
+   "title": "Ressortir un vieil instrument",
+   "why": "Ressors un instrument que tu as abandonné et joue la seule chose dont tu te souviens.",
+   "tip": "Cinq minutes par jour valent mieux qu’une heure le dimanche pour retrouver les doigts.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "triste",
+    "joyeux",
+    "calme"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "instrument"
+   ],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:u-chorale",
+   "title": "Chanter à pleine voix",
+   "why": "Mets une chanson que tu connais par cœur et chante-la à pleine voix, seul chez toi.",
+   "tip": "Chante debout, pas assis : la voix sort plus facilement.",
+   "min": 4,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "triste",
+    "joyeux",
+    "stresse"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:u-ecoute",
+   "title": "Écouter un album en entier",
+   "why": "Choisis un album célèbre que tu n’as jamais écouté en entier et écoute-le du début à la fin.",
+   "tip": "Lis le livret ou l’histoire de l’album avant : chaque morceau prend du sens.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "triste",
+    "ennuye"
+   ],
+   "tag": "musique",
+   "tags": [
+    "musique"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "musique"
+  },
+  {
+   "id": "v:g-solitaire",
+   "title": "Une réussite aux cartes",
+   "why": "Sors un jeu de 52 cartes et fais une réussite (un solitaire) sur la table.",
+   "tip": "Il existe des dizaines de réussites différentes : la « Klondike » est la plus connue, essaie la « Spider ».",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "jeu"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:g-sudoku",
+   "title": "Une grille sur papier",
+   "why": "Fais une grille de sudoku ou de mots croisés sur papier (journal, livre de jeux).",
+   "tip": "Au sudoku, commence par les chiffres déjà très présents : ils se placent le plus vite.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:g-rubik",
+   "title": "Le Rubik’s Cube, première face",
+   "why": "Avec un cube, essaie de faire une seule face complète, avec la bonne couleur autour.",
+   "tip": "Commence par la croix blanche au centre : c’est la base de toutes les méthodes.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "cube"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:g-puzzle",
+   "title": "Le puzzle",
+   "why": "Sors un puzzle et fais d’abord tous les bords.",
+   "tip": "Trie les pièces par couleur dans des couvercles : la suite va deux fois plus vite.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "stresse"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "jeu"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:g-echecs",
+   "title": "Un problème d’échecs",
+   "why": "Installe sur un échiquier un problème « mat en deux coups » tiré d’un livre et cherche-le sans aide.",
+   "tip": "Regarde toujours d’abord les échecs au roi possibles : la solution en fait souvent partie.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "motive"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "jeu"
+   ],
+   "avoid": []
+  },
+  {
+   "id": "v:g-memoire",
+   "title": "Le palais de mémoire",
+   "why": "Retiens une liste de dix courses en plaçant chaque objet dans une pièce de ta maison, en imagination.",
+   "tip": "Plus l’image est absurde (un poisson dans la baignoire), mieux elle se retient.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "jeux",
+   "tags": [
+    "jeux"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": []
+  },
+  {
+   "id": "v:l-livre50",
+   "title": "Les 50 premières pages",
+   "why": "Commence un livre que tu repousses et lis seulement jusqu’à la page 50. Ensuite tu décides si tu continues.",
+   "tip": "Avoir le droit d’arrêter rend beaucoup plus facile de commencer.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "lecture",
+   "tags": [
+    "lecture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "like": "lecture"
+  },
+  {
+   "id": "v:l-journal",
+   "title": "Un journal papier",
+   "why": "Achète un journal ou un magazine papier et lis un article long en entier.",
+   "tip": "Lis l’article d’un sujet qui ne t’intéresse pas a priori : ce sont souvent les meilleurs.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "ennuye"
+   ],
+   "tag": "lecture",
+   "tags": [
+    "lecture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "like": "lecture"
+  },
+  {
+   "id": "v:l-dico",
+   "title": "Le dictionnaire au hasard",
+   "why": "Ouvre un dictionnaire au hasard et retiens un mot que tu ne connaissais pas. Utilise-le aujourd’hui.",
+   "tip": "L’origine du mot, souvent donnée en fin d’article, aide à le retenir.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:l-carte",
+   "title": "Lire une carte papier",
+   "why": "Déplie une carte (routière, de randonnée, un atlas) et trouve un endroit que tu ne connais pas.",
+   "tip": "Les lieux-dits sur les cartes de randonnée ont souvent des noms qui racontent l’histoire du coin.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "calme"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:l-poesie",
+   "title": "Un poème à voix haute",
+   "why": "Lis un poème à voix haute, lentement, deux fois.",
+   "tip": "La deuxième lecture est toujours meilleure : tu sais déjà où respirer.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "triste"
+   ],
+   "tag": "lecture",
+   "tags": [
+    "lecture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "livre"
+   ],
+   "avoid": [],
+   "like": "lecture"
+  },
+  {
+   "id": "v:l-recette",
+   "title": "L’histoire d’un plat",
+   "why": "Choisis ton plat préféré et cherche d’où il vient et depuis quand on le mange.",
+   "tip": "Beaucoup de plats « traditionnels » sont bien plus récents qu’on ne le pense.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "ennuye",
+    "joyeux"
+   ],
+   "tag": "culture",
+   "tags": [
+    "culture"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "culture"
+  },
+  {
+   "id": "v:o-semaine",
+   "title": "Le point de la semaine",
+   "why": "Sur une feuille, écris ce qui s’est bien passé cette semaine, ce qui coince, et une chose à changer.",
+   "tip": "Fais-le toujours le même jour, à la même heure : ça devient un rendez-vous avec toi-même.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "calme",
+    "motive",
+    "stresse"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-budget",
+   "title": "Les abonnements",
+   "why": "Liste sur papier tous tes abonnements payants et entoure ceux que tu n’as pas utilisés ce mois-ci.",
+   "tip": "Regarde tes relevés du dernier mois : on oublie toujours un abonnement.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-papiers",
+   "title": "Une pochette « papiers importants »",
+   "why": "Rassemble dans une seule pochette tes papiers importants (identité, contrats, garanties).",
+   "tip": "Écris sur la pochette ce qu’elle contient : en cas d’urgence, tout le monde la trouve.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-anniv",
+   "title": "Le calendrier des anniversaires",
+   "why": "Écris sur une feuille les anniversaires de tes proches, mois par mois, et ajoute-les à Journée.",
+   "tip": "Mets le rappel trois jours avant : le temps d’envoyer une carte.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports"
+   ],
+   "moods": [
+    "calme",
+    "joyeux"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-routine",
+   "title": "Ta routine du soir",
+   "why": "Écris les trois gestes de ta routine du soir idéale (préparer ses affaires, poser le téléphone, lire).",
+   "tip": "Accroche le premier geste à quelque chose que tu fais déjà (« après m’être brossé les dents, je… »).",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "calme",
+    "motive"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-reve",
+   "title": "La liste des envies",
+   "why": "Écris dix choses que tu aimerais faire un jour, même petites (goûter tel plat, voir tel lieu).",
+   "tip": "Entoure celle qui pourrait se faire ce mois-ci et mets-la dans Journée.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "transports",
+    "dehors"
+   ],
+   "moods": [
+    "ennuye",
+    "triste",
+    "motive"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-cle",
+   "title": "Le double des clés",
+   "why": "Vérifie qui a un double de tes clés, et fais-en faire un si personne n’en a.",
+   "tip": "Confie-le à un voisin ou un proche de confiance proche de chez toi.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "motive"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:o-trousse",
+   "title": "Le sac prêt à partir",
+   "why": "Prépare un petit sac avec ce qu’il faut toujours avoir en sortant : chargeur, mouchoirs, gourde.",
+   "tip": "Un sac toujours prêt près de la porte supprime le « j’ai oublié… » du matin.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive",
+    "stresse"
+   ],
+   "tag": "orga",
+   "tags": [
+    "orga"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "orga"
+  },
+  {
+   "id": "v:p-bain",
+   "title": "Un bain de pieds chaud",
+   "why": "Remplis une bassine d’eau chaude, ajoute du sel, et garde les pieds dedans en lisant.",
+   "tip": "Garde une bouilloire à côté pour réchauffer l’eau : le moment dure plus longtemps.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "triste",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-sieste",
+   "title": "Une courte sieste",
+   "why": "Allonge-toi, mets un réveil dans vingt minutes et ferme les yeux, même sans dormir.",
+   "tip": "Garder la sieste courte évite de se réveiller plus fatigué qu’avant.",
+   "min": 20,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "calme",
+    "stresse"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-bougie",
+   "title": "Regarder une flamme",
+   "why": "Allume une bougie et regarde la flamme pendant trois minutes, en respirant lentement.",
+   "tip": "Éteins les autres lumières : la pièce change complètement d’ambiance.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "calme",
+    "triste"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "bougie"
+   ],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-corps",
+   "title": "Le tour du corps",
+   "why": "Allongé, porte ton attention sur chaque partie du corps, des pieds à la tête, pendant dix minutes.",
+   "tip": "Si tu t’endors, ce n’est pas raté : c’est que tu en avais besoin.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-silence",
+   "title": "Cinq minutes de silence",
+   "why": "Éteins toute musique et tout écran, et reste cinq minutes en silence, assis.",
+   "tip": "Compte les sons que tu entends au lieu de chercher à ne penser à rien.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-douche",
+   "title": "La douche qui finit tiède",
+   "why": "Termine ta douche par une minute d’eau tiède en respirant lentement.",
+   "tip": "Concentre-toi sur la sensation de l’eau sur la nuque : c’est la zone la plus apaisante.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "ennuye"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-ecrire-souci",
+   "title": "Mettre un souci sur papier",
+   "why": "Écris ce qui t’inquiète, puis à côté : « ce que je peux faire » et « ce qui ne dépend pas de moi ».",
+   "tip": "Ce qui ne dépend pas de toi, écris-le une fois et laisse-le sur le papier.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "bureau",
+    "transports"
+   ],
+   "moods": [
+    "stresse",
+    "triste"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-chat",
+   "title": "Un moment avec un animal",
+   "why": "Passe dix minutes à jouer avec ou à caresser un animal (le tien, celui d’un voisin ou d’un ami).",
+   "tip": "Laisse l’animal venir à toi : il reste plus longtemps.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "triste",
+    "stresse",
+    "calme"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:p-terre",
+   "title": "Les mains dans la terre",
+   "why": "Rempote une plante ou sème quelques graines dans un pot, à mains nues.",
+   "tip": "Les graines de radis lèvent en quelques jours : idéal pour voir vite le résultat.",
+   "min": 15,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison",
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "triste"
+   ],
+   "tag": "nature",
+   "tags": [
+    "nature"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "pot"
+   ],
+   "avoid": [],
+   "like": "dehors"
+  },
+  {
+   "id": "v:p-lettre-colere",
+   "title": "La lettre qu’on n’envoie pas",
+   "why": "Écris tout ce que tu as sur le cœur à quelqu’un, sans filtre, puis déchire la lettre.",
+   "tip": "Écrire à la main ralentit la colère : on choisit ses mots.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "stresse",
+    "triste"
+   ],
+   "tag": "calme",
+   "tags": [
+    "calme"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "papier"
+   ],
+   "avoid": [],
+   "goal": "calme"
+  },
+  {
+   "id": "v:b-marche-rapide",
+   "title": "Dix minutes de marche rapide",
+   "why": "Marche dix minutes d’un bon pas, comme si tu étais un peu en retard.",
+   "tip": "Balance les bras : le pas s’allonge tout seul.",
+   "min": 10,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "ennuye",
+    "stresse"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-equilibre",
+   "title": "L’équilibre sur un pied",
+   "why": "Pendant que tu te brosses les dents, tiens-toi sur un pied, puis sur l’autre.",
+   "tip": "Fixe un point devant toi : c’est beaucoup plus facile qu’en regardant tes pieds.",
+   "min": 3,
+   "dom": "vie",
+   "energy": 1,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "ennuye",
+    "motive"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-velo-courses",
+   "title": "Les courses à pied ou à vélo",
+   "why": "Fais tes prochaines petites courses à pied ou à vélo, avec un sac à dos.",
+   "tip": "Un sac à dos se porte bien mieux que deux sacs à la main.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "motive",
+    "calme"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-jardinage",
+   "title": "Une heure de jardinage",
+   "why": "Désherbe, taille ou plante dans un jardin, un balcon ou un jardin partagé.",
+   "tip": "Alterne les gestes (à genoux, debout, accroupi) au lieu de rester longtemps dans la même position.",
+   "min": 45,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "calme",
+    "motive"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "gants"
+   ],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-cerf-volant",
+   "title": "Un cerf-volant",
+   "why": "Par un jour de vent, va dans un grand espace dégagé et fais voler un cerf-volant.",
+   "tip": "Dos au vent, laisse le vent prendre le cerf-volant au lieu de courir.",
+   "min": 30,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "dehors"
+   ],
+   "moods": [
+    "joyeux",
+    "ennuye"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "groupe",
+   "gear": [
+    "cerf-volant"
+   ],
+   "avoid": [],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-elastique",
+   "title": "Dix tirages à l’élastique",
+   "why": "Accroche ton élastique à une poignée de porte et fais dix tirages lents vers ta poitrine, coudes près du corps.",
+   "tip": "Compte deux secondes pour tirer et trois pour revenir : le retour lent travaille autant que l’aller.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison",
+    "bureau"
+   ],
+   "moods": [
+    "motive",
+    "ennuye"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "elastiques"
+   ],
+   "avoid": [
+    "epaule"
+   ],
+   "goal": "forme"
+  },
+  {
+   "id": "v:b-haltere",
+   "title": "Une série aux haltères",
+   "why": "Avec des haltères légers, fais une série de dix montées latérales des bras, lentement, jusqu’à hauteur d’épaule.",
+   "tip": "Prends plus léger que tu ne crois : la lenteur compte plus que la charge.",
+   "min": 5,
+   "dom": "vie",
+   "energy": 2,
+   "places": [
+    "maison"
+   ],
+   "moods": [
+    "motive"
+   ],
+   "tag": "bouger",
+   "tags": [
+    "bouger"
+   ],
+   "screen": false,
+   "social": "solo",
+   "gear": [
+    "halteres"
+   ],
+   "avoid": [
+    "epaule"
+   ],
+   "goal": "forme"
+  }
+ ]
+}

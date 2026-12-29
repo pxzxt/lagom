@@ -1,0 +1,750 @@
+{
+"id": "parapente",
+"title": "Parapente",
+"blurb": "Règles d'évitement en vol, contrôle avant le décollage, secours, aérologie, matériel et vocabulaire du vol libre. Les règles de sécurité viennent de la FSVL et de la FFVL. Ne remplace pas une formation avec un moniteur.",
+"decks": [
+{
+"id": "evitement",
+"title": "Règles d'évitement en vol"
+},
+{
+"id": "decollage",
+"title": "Avant de décoller (sécurité)"
+},
+{
+"id": "secours",
+"title": "Secours et incidents"
+},
+{
+"id": "aerologie",
+"title": "Le vent et l'aérologie"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "histoire",
+"title": "Histoires du vol libre"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Deux parapentes arrivent face à face en espace libre : que font-ils ?",
+"a": "Chacun s'écarte vers sa droite",
+"wrong": [
+"Chacun s'écarte vers sa gauche",
+"Le plus haut descend",
+"Le plus lent s'arrête"
+],
+"note": "La règle de base reste de garder toujours une distance suffisante et de tout faire pour éviter une collision.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-e0fb4c5b"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Deux parapentes se croisent : qui doit faire la manœuvre d'évitement ?",
+"a": "Celui qui vient de la gauche",
+"wrong": [
+"Celui qui vient de la droite",
+"Le plus rapide",
+"Le plus récent"
+],
+"note": "C'est la priorité à droite, comme sur la route.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-f0aef15f"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Par quel côté dépasse-t-on un autre parapente ?",
+"a": "Par la droite, avec une distance suffisante",
+"wrong": [
+"Par le dessous, toujours",
+"Par la gauche, toujours",
+"On ne dépasse jamais"
+],
+"note": "Si c'est impossible, par la gauche, toujours avec une distance suffisante.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-ffba6975"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Le long d'une pente, deux pilotes arrivent face à face à la même hauteur : qui s'écarte ?",
+"a": "Celui qui a la pente à sa gauche, vers la droite",
+"wrong": [
+"Celui qui a la pente à sa droite",
+"Le plus haut, en passant dessus",
+"Le plus bas, en passant dessous"
+],
+"note": "Il lui est interdit de passer au-dessus ou au-dessous de l'autre.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-919f11f7"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Le long d'une pente où volent plusieurs pilotes, que faut-il éviter ?",
+"a": "Faire des virages vers la pente",
+"wrong": [
+"Voler à la même hauteur",
+"Parler à la radio",
+"Voler lentement"
+],
+"note": "On fait ses demi-tours en s'éloignant du relief.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-8e85a7dd"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Tu arrives dans un thermique où un pilote tourne déjà : dans quel sens tournes-tu ?",
+"a": "Dans le même sens que lui",
+"wrong": [
+"Dans le sens contraire",
+"Dans le sens des aiguilles d'une montre, toujours",
+"Comme tu veux"
+],
+"note": "Le premier qui tourne donne le sens ; celui qui arrive s'aligne.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-28bc3bda"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "La règle « celui qui monte le plus vite a la priorité » existe-t-elle encore ?",
+"a": "Non, elle a disparu des règles européennes et suisses",
+"wrong": [
+"Oui, partout",
+"Oui, seulement en thermique",
+"Oui, seulement en compétition"
+],
+"note": "C'est la règle de base qui s'applique : garder ses distances et éviter la collision.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-5e0c4b94"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "À l'atterrissage, qui est prioritaire ?",
+"a": "L'aéronef le plus bas",
+"wrong": [
+"Le plus haut",
+"Le plus rapide",
+"Le premier arrivé sur le site"
+],
+"note": "On respecte aussi les règles d'approche propres à chaque site.",
+"src": "FSVL, « Règles d’évitement pour le vol libre » (shv-fsvl.ch)",
+"id": "evitement-60e583e1"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Au moment de décoller, quelle est la dernière vérification ?",
+"a": "Que la piste et l'espace aérien sont libres",
+"wrong": [
+"Que le téléphone a du réseau",
+"Que la photo est prise",
+"Que le sac est fermé"
+],
+"note": "Un regard tout autour, au sol et en l'air.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "evitement-c961b873"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Combien de points compte le contrôle avant décollage enseigné par la FSVL ?",
+"a": "Cinq",
+"wrong": [
+"Deux",
+"Dix",
+"Vingt"
+],
+"note": "Sellette, élévateurs et suspentes, aile, vent, piste et espace aérien libres.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-8a2fb3ab"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Dans le contrôle de la sellette, que vérifie-t-on ?",
+"a": "Cuissardes, ventrale et poitrine fermées, casque fermé, parachute de secours, mousquetons verrouillés",
+"wrong": [
+"Seulement la couleur de l'aile",
+"La batterie du téléphone",
+"Rien, c'est la sellette du moniteur"
+],
+"note": "Le casque, le secours et la ligne d'interruption sont souvent oubliés quand on récite le contrôle trop vite.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-da3c7366"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Que vérifie-t-on sur les suspentes avant de décoller ?",
+"a": "Qu'elles sont bien alignées et dégagées, au moins les A centrales et les freins",
+"wrong": [
+"Qu'elles sont neuves",
+"Qu'elles sont mouillées",
+"Rien, elles se démêlent en l'air"
+],
+"note": "Les élévateurs doivent aussi être bien à plat, sans vrille.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-33e404ee"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Qu'est-ce que la « ligne d'interruption » ?",
+"a": "Un repère au sol au-delà duquel on décolle, sinon on interrompt sans risque",
+"wrong": [
+"La limite de l'espace aérien",
+"Une suspente de couleur",
+"La ligne d'arrivée d'une course"
+],
+"note": "On la fixe dès la reconnaissance du terrain ; au-delà, l'espace doit être libre d'obstacles.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-73a1de6e"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Quand faut-il interrompre un décollage ?",
+"a": "Si l'aile n'est pas bien ouverte ou si on ne contrôle pas sa direction ou sa vitesse",
+"wrong": [
+"Jamais, une fois lancé",
+"Seulement si on a peur",
+"Seulement s'il pleut"
+],
+"note": "Fermeture, nœud, incident imprévu : on arrête avant la ligne d'interruption.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-09c02dc3"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Quand passer en position assise dans la sellette après le décollage ?",
+"a": "Une fois certain d'avoir quitté le sol, après un temps",
+"wrong": [
+"Tout de suite, avant de courir",
+"Pendant le gonflage",
+"Jamais, on reste debout"
+],
+"note": "Le décollage se fait en trois temps : gonflage, contrôle et correction, puis accélération continue.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-0430ea85"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Comment doit être un bon terrain de décollage ?",
+"a": "Plat au départ, puis en pente progressive, dégagé derrière le pilote",
+"wrong": [
+"Le plus raide possible",
+"Plein d'arbres pour s'abriter du vent",
+"Avec un muret au bout"
+],
+"note": "Le vent et le terrain doivent permettre d'interrompre sans danger.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-ecf926ff"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Que faire avant d'aller voler, selon la FFVL ?",
+"a": "S'informer de la météo et prévenir un proche de son site et de son parcours",
+"wrong": [
+"Rien, on improvise en haut",
+"Prévenir seulement par réseau social",
+"Éteindre son téléphone"
+],
+"note": "On consulte aussi les balises et les consignes du site, et on préfère voler à plusieurs.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "decollage-4dd44c83"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Atterrit-on face au vent ou vent dans le dos ?",
+"a": "Face au vent, en ligne droite",
+"wrong": [
+"Vent dans le dos",
+"Vent de côté",
+"Peu importe"
+],
+"note": "Face au vent, la vitesse par rapport au sol est la plus faible.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-5d27474b"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Quand lancer son parachute de secours ?",
+"a": "Immédiatement, dès que la situation paraît incontrôlable",
+"wrong": [
+"Seulement près du sol",
+"Jamais sans l'accord du moniteur",
+"Après avoir tout essayé pendant de longues minutes"
+],
+"note": "Selon la FSVL, l'erreur la plus grave est d'attendre trop longtemps.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "secours-672fc97a"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que ne faut-il pas garder en main quand on lance le secours ?",
+"a": "La poignée de frein",
+"wrong": [
+"La poignée du secours",
+"Rien de particulier",
+"Le casque"
+],
+"note": "Avec un frein en main, l'aile part en virage, voire en vrille.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "secours-1e84a959"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "À quelle fréquence s'exercer à saisir la poignée du secours ?",
+"a": "À chaque vol",
+"wrong": [
+"Une fois par an",
+"Jamais, il faut le garder plié",
+"Seulement en stage"
+],
+"note": "On s'entraîne aussi régulièrement au lancer, par exemple en stage.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "secours-ef02b762"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "En cas d'accident en vol libre, quel numéro appeler ?",
+"a": "Le 112",
+"wrong": [
+"Le 17",
+"Le 911",
+"Le 3615"
+],
+"note": "On reste joignable, on donne sa position GPS et on répond aux questions des secours.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-f7c42e3a"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Pendant une intervention d'hélicoptère sur un site, que doivent faire les autres pilotes ?",
+"a": "Ne plus décoller pendant toute l'intervention",
+"wrong": [
+"Décoller pour aider",
+"Voler au-dessus pour filmer",
+"Continuer comme d'habitude"
+],
+"note": "Une opération de secours peut durer une heure à une heure et demie, avec plusieurs rotations.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-0cc29f83"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Posé dans un arbre ou sur une falaise mais sans blessure, faut-il appeler le 112 ?",
+"a": "Oui, pour signaler sa position et éviter un déplacement inutile",
+"wrong": [
+"Non, jamais",
+"Seulement le lendemain",
+"Seulement si on a faim"
+],
+"note": "Si on a besoin d'aide, on se sécurise en s'attachant solidement avant de se détacher de la sellette.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-17f02e4b"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Pourquoi ne pas laisser longtemps sa voile dépliée hors d'un site ?",
+"a": "Elle peut être prise pour un signal de détresse",
+"wrong": [
+"Elle s'envole toujours",
+"Elle change de couleur",
+"C'est interdit par la loi"
+],
+"note": "Garder son téléphone allumé en vol aide aussi à la localisation.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-cb4859c1"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que contient le petit kit de secours personnel conseillé par la FFVL ?",
+"a": "Une cordelette de 20 m, un sifflet, une sangle avec mousqueton, un couteau",
+"wrong": [
+"Une tente et un réchaud",
+"Un deuxième parapente",
+"Rien, le téléphone suffit"
+],
+"note": "La cordelette sert à hisser du matériel envoyé par les secouristes ; le sifflet à signaler sa position.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-a6cd9a7b"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Après l'ouverture du secours, comment se placer ?",
+"a": "Le plus vite possible en position verticale",
+"wrong": [
+"À plat ventre",
+"Tête en bas",
+"Assis, bras croisés"
+],
+"note": "On vérifie l'ouverture ; à l'atterrissage, on s'attend à un poser rude.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "secours-3a24d8fd"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Thermique",
+"def": "Colonne d'air chaud qui monte depuis un sol chauffé par le soleil ; le pilote y tourne pour gagner de l'altitude.",
+"ex": "Au-dessus du village, elle trouve un thermique et enroule jusqu'au nuage.",
+"id": "aerologie-664b3e68"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Vol dynamique (soaring)",
+"def": "Vol le long d'une pente ou d'une dune où le vent, en remontant le relief, porte l'aile.",
+"ex": "Face à la mer, ils font du dynamique devant la dune pendant une heure.",
+"id": "aerologie-ded9503b"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Cumulus",
+"def": "Petit nuage blanc et bourgeonnant qui marque souvent le sommet d'un thermique.",
+"ex": "Elle vise le cumulus le plus net pour trouver l'ascendance.",
+"id": "aerologie-85cfe94d"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Finesse",
+"def": "Distance parcourue en avant pour un mètre de hauteur perdu, en air calme.",
+"ex": "Avec une finesse de 9, mille mètres de hauteur donnent environ neuf kilomètres.",
+"id": "aerologie-bc790c85"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Brise de vallée",
+"def": "Vent qui remonte les vallées l'après-midi quand le soleil chauffe les pentes, et peut forcir.",
+"ex": "En fin d'après-midi, la brise de vallée rend l'atterrissage plus sportif.",
+"id": "aerologie-fe8af9bc"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Manche à air",
+"def": "Tube de tissu sur un mât qui montre la direction et la force du vent.",
+"ex": "Au décollage, il observe la manche à air pendant plusieurs minutes.",
+"id": "aerologie-c2b1e6e9"
+},
+{
+"type": "concept",
+"deck": "aerologie",
+"name": "Sous le vent",
+"def": "Côté d'un relief abrité du vent, où l'air est turbulent et descendant.",
+"ex": "Elle évite de passer sous le vent de l'arête.",
+"id": "aerologie-86c5db7c"
+},
+{
+"type": "fact",
+"deck": "aerologie",
+"q": "Qu'est-ce qui fait monter un parapente dans un thermique ?",
+"a": "De l'air chauffé par le sol qui s'élève",
+"wrong": [
+"Le moteur de l'aile",
+"Le froid de l'altitude",
+"La pluie"
+],
+"note": "On tourne dans la colonne pour rester dans l'air qui monte.",
+"id": "aerologie-1ae72ebc"
+},
+{
+"type": "fact",
+"deck": "aerologie",
+"q": "Quelle finesse a un parapente selon la fiche de la CNFAS (2025) ?",
+"a": "Entre 8 et 11",
+"wrong": [
+"Entre 1 et 2",
+"Environ 50",
+"Plus de 100"
+],
+"note": "Un planeur dépasse souvent 40 ; un parapente est plus lent et descend plus vite.",
+"id": "aerologie-01d01dd4"
+},
+{
+"type": "fact",
+"deck": "aerologie",
+"q": "Quel nuage signale souvent le sommet d'un thermique ?",
+"a": "Le cumulus",
+"wrong": [
+"Le cirrus",
+"Le stratus",
+"Le brouillard"
+],
+"note": "Les pilotes de cross sautent de cumulus en cumulus.",
+"id": "aerologie-25d75fb8"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Sellette",
+"def": "Siège harnais du pilote, avec le parachute de secours et souvent une protection dorsale.",
+"ex": "Il ferme ses cuissardes et sa ventrale avant de s'installer dans la sellette.",
+"id": "vocab-95c44ddf"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Suspentes",
+"def": "Fines lignes qui relient l'aile à la sellette, rangées en A, B, C (de l'avant vers l'arrière).",
+"ex": "Elle démêle ses suspentes avant le gonflage.",
+"id": "vocab-8c42f635"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Élévateurs",
+"def": "Sangles qui relient les suspentes aux mousquetons de la sellette.",
+"ex": "Les élévateurs doivent être à plat, sans vrille.",
+"id": "vocab-65f3ae3d"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bord d'attaque",
+"def": "Avant de l'aile, avec les ouvertures par lesquelles l'air gonfle les caissons.",
+"ex": "Le bord d'attaque s'ouvre bien : elle peut décoller.",
+"id": "vocab-78165641"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Gonflage",
+"def": "Faire monter l'aile au-dessus de sa tête avant de courir pour décoller.",
+"ex": "Il s'entraîne au gonflage face à l'aile sur la pente école.",
+"id": "vocab-68077ef1"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Fermeture",
+"def": "Une partie de l'aile se replie sous l'effet de la turbulence.",
+"ex": "Une petite fermeture dans le thermique : elle contre et l'aile se rouvre.",
+"id": "vocab-a2504819"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Vario",
+"def": "Instrument qui bipe pour indiquer si l'on monte ou si l'on descend.",
+"ex": "Le vario se met à chanter : un thermique.",
+"id": "vocab-63cdbb39"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Cross",
+"def": "Vol de distance d'un point à un autre, en enchaînant les thermiques.",
+"ex": "Ils ont fait un cross de 80 km le long des Alpes.",
+"id": "vocab-e76b449b"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Biplace",
+"def": "Parapente pour deux : un pilote et un passager.",
+"ex": "Pour son premier vol, elle fait un biplace avec un moniteur.",
+"id": "vocab-ba62d897"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Pente école",
+"def": "Petite pente douce où l'on apprend à gonfler et à faire ses premiers sauts de puce.",
+"ex": "Toute la matinée à la pente école avant le premier grand vol.",
+"id": "vocab-bec5b0fe"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Déco et atterro",
+"def": "Raccourcis des pilotes pour le décollage et le terrain d'atterrissage.",
+"ex": "On se retrouve à l'atterro après le vol.",
+"id": "vocab-a3a53ca0"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Stage SIV",
+"def": "Stage de simulation d'incidents de vol, au-dessus d'un lac, pour apprendre à réagir aux fermetures et autres situations.",
+"ex": "Après son SIV, il sait mieux réagir à une fermeture.",
+"id": "vocab-7d943466"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment s'appelle l'instrument qui bipe quand le pilote monte ?",
+"a": "Le vario",
+"wrong": [
+"L'altimètre à aiguille",
+"Le badin",
+"Le compas"
+],
+"note": "Abréviation de variomètre.",
+"id": "vocab-14da02ad"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment appelle-t-on un vol de distance en parapente ?",
+"a": "Un cross",
+"wrong": [
+"Un tour",
+"Une boucle",
+"Un plané"
+],
+"note": "On enchaîne les thermiques pour aller loin.",
+"id": "vocab-4e719a5c"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Où apprend-on à gonfler l'aile au tout début ?",
+"a": "Sur une pente école",
+"wrong": [
+"Au sommet d'une falaise",
+"Dans un gymnase",
+"Sur un toit"
+],
+"note": "Petite pente douce, petits sauts : c'est là que tout commence.",
+"id": "vocab-afe3b0a8"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Dans quel village de Haute-Savoie dit-on que le parapente est né, en 1978 ?",
+"a": "Mieussy",
+"wrong": [
+"Chamonix",
+"Annecy",
+"Megève"
+],
+"note": "Trois pilotes y décollent à pied d'une pente avec une voile de parachute.",
+"id": "histoire-a606804b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1978,
+"event": "Premiers vols « à pied » avec une voile de parachute à Mieussy, en Haute-Savoie",
+"note": "On considère souvent ces vols comme la naissance du parapente.",
+"id": "histoire-792cc742"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Comment s'appelle le festival du vol libre qui a lieu chaque année à Saint-Hilaire-du-Touvet ?",
+"a": "La Coupe Icare",
+"wrong": [
+"Le Mondial de l'air",
+"Les Ailes d'or",
+"Le Festival Dédale"
+],
+"note": "On y vient aussi pour les déguisements volants, très farfelus.",
+"id": "histoire-a7560af1"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle course mêle marche et parapente à travers les Alpes ?",
+"a": "La Red Bull X-Alps",
+"wrong": [
+"Le Tour de France",
+"La Patrouille des Glaciers",
+"Le Grand Raid"
+],
+"note": "Les concurrents n'ont le droit qu'à leurs pieds et à leur aile ; la première édition date de 2003.",
+"id": "histoire-e111627a"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel pilote suisse a remporté la Red Bull X-Alps huit fois de suite ?",
+"a": "Chrigel Maurer",
+"wrong": [
+"Simon Ammann",
+"Didier Cuche",
+"Ueli Steck"
+],
+"note": "De 2009 à 2023. Il vient d'Adelboden, dans l'Oberland bernois.",
+"id": "histoire-e475b120"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Un parapente est accroché à une ligne électrique : que doit faire un témoin ?",
+"a": "Rester à distance et appeler les secours",
+"wrong": [
+"Tirer sur l'aile pour la décrocher",
+"Grimper au pylône",
+"Lancer une corde au pilote"
+],
+"note": "Le pilote, lui, évite toute manœuvre qui pourrait provoquer un arc électrique ou faire tomber la voile.",
+"src": "FFVL, dépliant « Secours vol libre », 2016 (préfecture de Haute-Savoie)",
+"id": "secours-72aca8df"
+},
+{
+"type": "fact",
+"deck": "decollage",
+"q": "Pour le vent, que vérifie-t-on juste avant de décoller ?",
+"a": "Que sa force et sa direction correspondent à ce qu'on a observé sur place",
+"wrong": [
+"Seulement la météo de la veille",
+"Rien, l'aile s'adapte",
+"La température de l'air"
+],
+"note": "Par vent soutenu, un gonflage trop énergique peut soulever le pilote sans contrôle.",
+"src": "FSVL, commentaire de la fiche de contrôle de formation parapente, 2018 (shv-fsvl.ch)",
+"id": "decollage-93838939"
+},
+{
+"type": "fact",
+"deck": "evitement",
+"q": "Pourquoi un parapente est-il difficile à repérer pour un pilote d'avion ?",
+"a": "Vu de face à la même altitude, il est petit et se détache mal du fond",
+"wrong": [
+"Il vole trop vite",
+"Il est toujours au-dessus des nuages",
+"Il émet un brouillage radio"
+],
+"note": "La couleur compte : une voile claire se voit mal sur fond de neige, d'après la fiche de coactivité de la CNFAS (2025).",
+"id": "evitement-0e6e7573"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Ascendance",
+"def": "Masse d'air qui monte, thermique ou dynamique, que le pilote utilise pour gagner de la hauteur.",
+"ex": "Le vario bipe : ils sont dans l'ascendance.",
+"id": "vocab-3c61df42"
+}
+]
+}

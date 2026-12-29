@@ -1,0 +1,103 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "languages": [
+  {
+   "code": "sv",
+   "fr": "suédois",
+   "native": "Svenska",
+   "bcp": "sv-SE",
+   "flag": [
+    "#2E5E8C",
+    "#E2B53B"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/sv.json"
+  },
+  {
+   "code": "ru",
+   "fr": "russe",
+   "native": "Русский",
+   "bcp": "ru-RU",
+   "flag": [
+    "#FFFFFF",
+    "#2E5E8C",
+    "#B23A2E"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/ru.json"
+  },
+  {
+   "code": "fr",
+   "fr": "français",
+   "native": "Français",
+   "bcp": "fr-FR",
+   "flag": [
+    "#2E5E8C",
+    "#FFFFFF",
+    "#B23A2E"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/fr.json"
+  },
+  {
+   "code": "it",
+   "fr": "italien",
+   "native": "Italiano",
+   "bcp": "it-IT",
+   "flag": [
+    "#2F7A4A",
+    "#FFFFFF",
+    "#B23A2E"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/it.json"
+  },
+  {
+   "code": "es",
+   "fr": "espagnol",
+   "native": "Español",
+   "bcp": "es-ES",
+   "flag": [
+    "#B23A2E",
+    "#E8B53A",
+    "#B23A2E"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/es.json"
+  },
+  {
+   "code": "zh",
+   "fr": "chinois",
+   "native": "中文",
+   "bcp": "zh-CN",
+   "flag": [
+    "#C8362B",
+    "#F2C94C"
+   ],
+   "band": null,
+   "from": null,
+   "file": "languages/zh.json"
+  },
+  {
+   "code": "en",
+   "fr": "anglais",
+   "native": "English",
+   "bcp": "en-GB",
+   "flag": [
+    "#22407A",
+    "#FFFFFF",
+    "#B23A2E"
+   ],
+   "band": "B2 → C1",
+   "from": "French",
+   "file": "languages/en.json"
+  }
+ ]
+}

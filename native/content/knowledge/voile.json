@@ -1,0 +1,786 @@
+{
+"id": "voile",
+"title": "Voile",
+"blurb": "Sécurité en mer, règles de priorité, manœuvres, vent, matériel et vocabulaire du bord. Les règles de sécurité viennent du ministère de la Mer et du RIPAM. Ne remplace pas une formation avec un moniteur.",
+"decks": [
+{
+"id": "securite",
+"title": "Sécurité en mer"
+},
+{
+"id": "priorites",
+"title": "Règles de priorité (RIPAM)"
+},
+{
+"id": "vent",
+"title": "Le vent et les allures"
+},
+{
+"id": "manoeuvres",
+"title": "Les manœuvres"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire du bord"
+},
+{
+"id": "histoire",
+"title": "Grandes courses et histoires"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quel numéro appeler pour une urgence en mer depuis un téléphone ?",
+"a": "Le 196",
+"wrong": [
+"Le 15",
+"Le 17",
+"Le 3615"
+],
+"note": "Gratuit depuis un fixe ou un portable, il alerte le CROSS le plus proche. Il est réservé aux urgences en mer.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-ef8d83fe"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Sur quel canal VHF joint-on directement le CROSS depuis un bateau ?",
+"a": "Le canal 16",
+"wrong": [
+"Le canal 1",
+"Le canal 72",
+"Le canal 99"
+],
+"note": "On demande « le CROSS ». Le canal 16 annonce aussi les bulletins météo diffusés sur les canaux 79 et 80.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-1c938cbd"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En voile légère, que faire si on est en difficulté loin du bord ?",
+"a": "Ne jamais quitter le bateau ni tenter de rejoindre la côte à la nage",
+"wrong": [
+"Nager vers la plage",
+"Plonger chercher de l'aide",
+"Abandonner le bateau pour aller plus vite"
+],
+"note": "Un bateau se voit bien mieux qu'une tête dans l'eau. Même consigne en kitesurf et en planche à voile : on garde son flotteur.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-38d2e6b5"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En voile légère, combien d'aides à la flottabilité faut-il à bord ?",
+"a": "Une par personne",
+"wrong": [
+"Une pour deux",
+"Une pour le bateau",
+"Aucune obligation"
+],
+"note": "Le guide recommande aussi de la porter en permanence, surtout seul à bord.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-8de0af18"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Jusqu'à quelle distance d'un abri une aide à la flottabilité de 50 newtons suffit-elle ?",
+"a": "2 milles",
+"wrong": [
+"6 milles",
+"300 mètres",
+"Sans limite"
+],
+"note": "Au-delà : gilet de 100 newtons jusqu'à 6 milles, puis 150 newtons au-delà de 6 milles.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-99fd834c"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quelle flottabilité doit avoir un gilet au-delà de 6 milles d'un abri ?",
+"a": "150 newtons",
+"wrong": [
+"50 newtons",
+"100 newtons",
+"30 newtons"
+],
+"note": "On vérifie aussi l'état des gilets et la date de validité des cartouches de gaz.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-8eb2a691"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi le vent de terre est-il dangereux pour un débutant ?",
+"a": "Il pousse vers le large et rend le retour difficile",
+"wrong": [
+"Il est toujours trop faible",
+"Il fait chavirer à coup sûr",
+"Il apporte la pluie"
+],
+"note": "En planche à voile débutant et en kitesurf, le guide dit de ne pas sortir par vent de terre.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-d366261f"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quand consulter la météo marine ?",
+"a": "Avant chaque sortie, puis garder une veille pendant la navigation",
+"wrong": [
+"Une fois par saison",
+"Seulement s'il y a des nuages",
+"Jamais, on regarde le ciel"
+],
+"note": "Le vent et la mer changent vite. Météo-France publie les prévisions marines.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-b3984828"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quelle vitesse maximale dans la bande des 300 mètres du rivage et dans les chenaux ?",
+"a": "5 nœuds",
+"wrong": [
+"10 nœuds",
+"20 nœuds",
+"Pas de limite"
+],
+"note": "Environ 9 km/h, sans déjauger. Au-delà de 300 m, les bateaux à moteur n'ont plus de limite : prudence en nageant loin.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-de4f8e2c"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que signale un pavillon « Alpha » (blanc et bleu) sur un bateau ?",
+"a": "Des plongeurs dans l'eau : on garde ses distances",
+"wrong": [
+"Un bateau à vendre",
+"Une course en cours",
+"Un bateau en panne de moteur"
+],
+"note": "Il est obligatoire en mer pour les embarcations de plongée.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-394d1d0b"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire si on perd du matériel en mer (gilet, voile, pagaie) ?",
+"a": "Prévenir le CROSS pour éviter des recherches inutiles",
+"wrong": [
+"Rien, ça arrive",
+"Le signaler l'année suivante",
+"Appeler la mairie"
+],
+"note": "Un gilet qui flotte seul peut faire croire à une personne disparue.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-d39e9043"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire des fusées de détresse périmées ?",
+"a": "Les rapporter au point de vente, jamais les tirer pour s'amuser",
+"wrong": [
+"Les tirer le 14 juillet",
+"Les jeter à la mer",
+"Les garder pour toujours à bord"
+],
+"note": "Une fusée tirée déclenche les secours.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-be36bb76"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant de partir, que doit faire le chef de bord ?",
+"a": "Expliquer les risques et les bons réflexes, et montrer le matériel de sécurité",
+"wrong": [
+"Rien, il a l'habitude",
+"Seulement vérifier le pique-nique",
+"Donner le cap à chacun"
+],
+"note": "Voie d'eau, incendie, homme à la mer : chacun sait où est le matériel et comment passer un appel VHF.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-cb34bc26"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "De quoi doit être équipé chacun pour être retrouvé de nuit ?",
+"a": "D'un moyen de repérage lumineux étanche, d'au moins 6 heures d'autonomie",
+"wrong": [
+"D'un sifflet en plastique seulement",
+"D'un téléphone dans la poche",
+"De rien, les secours ont des projecteurs"
+],
+"note": "Lampe flash, lampe torche ou bâton lumineux.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-76c1b8d8"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "À partir de quelle distance d'un abri une VHF fixe est-elle obligatoire ?",
+"a": "6 milles",
+"wrong": [
+"2 milles",
+"300 mètres",
+"20 milles"
+],
+"note": "Elle demande une licence de l'Agence nationale des fréquences (ANFR).",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-802b4080"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi vérifier la température de l'eau avant de sortir ?",
+"a": "Dans une eau trop froide, les capacités physiques baissent vite",
+"wrong": [
+"Pour savoir s'il y aura du vent",
+"Pour choisir sa voile",
+"Ça n'a aucune importance"
+],
+"note": "On porte une combinaison adaptée : le froid est un danger des sports nautiques.",
+"src": "Ministère de la Mer, Guide des loisirs nautiques en mer, édition 2024 (mer.gouv.fr)",
+"id": "securite-9ee35a31"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Deux voiliers se croisent, l'un tribord amures, l'autre bâbord amures : qui s'écarte ?",
+"a": "Celui qui est bâbord amures",
+"wrong": [
+"Celui qui est tribord amures",
+"Le plus grand",
+"Le plus rapide"
+],
+"note": "Recevoir le vent de bâbord oblige à s'écarter (règle 12).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-ce714d60"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Deux voiliers reçoivent le vent du même bord : qui s'écarte ?",
+"a": "Celui qui est au vent",
+"wrong": [
+"Celui qui est sous le vent",
+"Le plus petit",
+"Celui qui est devant"
+],
+"note": "Le voilier sous le vent est privilégié (règle 12).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-d98ec370"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Un navire en rattrape un autre : qui doit s'écarter ?",
+"a": "Celui qui rattrape, toujours",
+"wrong": [
+"Celui qui est rattrapé",
+"Le voilier, toujours",
+"Le moteur, toujours"
+],
+"note": "Quelles que soient les autres règles, jusqu'à être « paré et clair ». En cas de doute, on se considère comme rattrapant (règle 13).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-86495e59"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Un bateau à moteur et un voilier faisant route se croisent : qui s'écarte en général ?",
+"a": "Le bateau à moteur",
+"wrong": [
+"Le voilier",
+"Le plus petit",
+"Celui qui vient de gauche"
+],
+"note": "Sauf exceptions : le voilier qui rattrape s'écarte, et dans un chenal étroit un voilier ne doit pas gêner un navire qui ne peut naviguer que là (règles 9, 13, 18).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-c1e85c51"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Un voilier doit-il s'écarter d'un navire en train de pêcher ?",
+"a": "Oui",
+"wrong": [
+"Non, jamais",
+"Seulement la nuit",
+"Seulement s'il est à moteur"
+],
+"note": "Il s'écarte aussi d'un navire non maître de sa manœuvre ou à capacité de manœuvre restreinte (règle 18).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-c0f939ea"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Que fait le navire privilégié quand un autre doit s'écarter de lui ?",
+"a": "Il garde son cap et sa vitesse",
+"wrong": [
+"Il accélère",
+"Il s'arrête",
+"Il fait demi-tour"
+],
+"note": "Il manœuvre lui-même si l'autre ne le fait pas et que la collision devient inévitable autrement (règle 17).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-5587b355"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Comment doit être une manœuvre d'évitement ?",
+"a": "Franche, large et faite à temps",
+"wrong": [
+"Discrète et au dernier moment",
+"Petite pour ne pas perdre de temps",
+"Annoncée seulement à la radio"
+],
+"note": "L'autre bateau doit bien voir qu'on s'écarte (règles 8 et 16).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-c131f1dc"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Un autre bateau s'approche et son relèvement (sa direction vue de chez toi) ne change pas : qu'est-ce que ça veut dire ?",
+"a": "Il y a un risque de collision",
+"wrong": [
+"Il va passer loin devant",
+"Il est à l'arrêt",
+"Rien de particulier"
+],
+"note": "En cas de doute, on considère que le risque existe (règle 7).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-7161cb58"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Dans un chenal étroit, de quel côté naviguer ?",
+"a": "Le plus près possible du bord droit (tribord)",
+"wrong": [
+"Au milieu",
+"Le plus près du bord gauche",
+"N'importe où"
+],
+"note": "Et on évite d'y mouiller (règle 9).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-d3c0a5e3"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Deux bateaux à moteur arrivent face à face : que font-ils ?",
+"a": "Chacun vient sur sa droite et ils se croisent bâbord contre bâbord",
+"wrong": [
+"Chacun vient sur sa gauche",
+"Le plus petit s'arrête",
+"Ils klaxonnent et continuent"
+],
+"note": "Comme sur une route à droite (règle 14).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-446d3e7a"
+},
+{
+"type": "fact",
+"deck": "priorites",
+"q": "Quand un bateau doit-il allumer ses feux de navigation ?",
+"a": "Du coucher au lever du soleil, et de jour par visibilité réduite",
+"wrong": [
+"Seulement par temps de brouillard",
+"Seulement au port",
+"Jamais en voilier"
+],
+"note": "Un voilier de moins de 7 m qui n'a pas de feux doit avoir une lampe ou un fanal blanc prêt à montrer (règles 20 et 25).",
+"src": "RIPAM, règlement international pour prévenir les abordages en mer (texte SHOM)",
+"id": "priorites-62d10d4f"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Tribord amures",
+"def": "Le voilier reçoit le vent par sa droite (tribord) ; la bôme est à gauche.",
+"ex": "« Tribord amures, je suis prioritaire ! » crie la barreuse.",
+"id": "vent-d7a7cdfe"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Bâbord amures",
+"def": "Le voilier reçoit le vent par sa gauche (bâbord) ; la bôme est à droite.",
+"ex": "Bâbord amures, il abat pour passer derrière l'autre voilier.",
+"id": "vent-3126f800"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Près",
+"def": "Allure où l'on remonte au plus près du vent, à environ 45 degrés de sa direction ; voiles bordées.",
+"ex": "Pour rentrer au port contre le vent, ils tirent des bords au près.",
+"id": "vent-76f343bf"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Vent arrière",
+"def": "Allure où le vent vient de derrière le bateau ; voiles très ouvertes.",
+"ex": "Au vent arrière, attention à la bôme si le bateau empanne.",
+"id": "vent-fd53e15c"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Largue",
+"def": "Allure où le vent vient de côté, un peu vers l'arrière ; souvent la plus rapide.",
+"ex": "Au largue, le dériveur file et part au planning.",
+"id": "vent-38825d87"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Vent de travers",
+"def": "Allure où le vent arrive perpendiculairement au bateau.",
+"ex": "Vent de travers, elle règle la voile à moitié ouverte.",
+"id": "vent-15b706a0"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Zone morte",
+"def": "Secteur face au vent (environ 45 degrés de chaque côté) où un voilier ne peut pas avancer.",
+"ex": "Dans la zone morte, les voiles faseyent et le bateau s'arrête.",
+"id": "vent-e25d227f"
+},
+{
+"type": "concept",
+"deck": "vent",
+"name": "Échelle de Beaufort",
+"def": "Échelle de 0 à 12 qui décrit la force du vent d'après ses effets sur la mer.",
+"ex": "Force 3 : petites vagues, quelques moutons, idéal pour apprendre.",
+"id": "vent-8269ba44"
+},
+{
+"type": "fact",
+"deck": "vent",
+"q": "Pourquoi un voilier ne peut-il pas aller droit contre le vent ?",
+"a": "Ses voiles ne portent plus : il doit tirer des bords en zigzag",
+"wrong": [
+"Il serait trop rapide",
+"C'est interdit",
+"Son moteur ne le permet pas"
+],
+"note": "On remonte au près, en virant de bord régulièrement.",
+"id": "vent-8bb3ebc9"
+},
+{
+"type": "fact",
+"deck": "vent",
+"q": "Combien de degrés compte l'échelle de Beaufort ?",
+"a": "13, de 0 à 12",
+"wrong": [
+"5, de 1 à 5",
+"10, de 1 à 10",
+"100"
+],
+"note": "Le niveau 12 correspond à l'ouragan.",
+"id": "vent-237ce6ad"
+},
+{
+"type": "fact",
+"deck": "vent",
+"q": "Quelle est en général l'allure la plus rapide d'un dériveur ?",
+"a": "Le largue",
+"wrong": [
+"Le près serré",
+"Le vent arrière",
+"Face au vent"
+],
+"note": "Vent de côté, un peu vers l'arrière : les voiles portent à fond.",
+"id": "vent-f7062f40"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Virement de bord",
+"def": "Changer d'amure en faisant passer l'avant du bateau par le vent.",
+"ex": "« Paré à virer ? — Paré ! — On vire ! »",
+"id": "manoeuvres-1abcd664"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Empannage",
+"def": "Changer d'amure en faisant passer l'arrière du bateau par le vent ; la bôme traverse d'un coup.",
+"ex": "Avant l'empannage, chacun baisse la tête.",
+"id": "manoeuvres-7928c926"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Border",
+"def": "Tirer sur l'écoute pour rapprocher la voile de l'axe du bateau.",
+"ex": "Au près, elle borde la grand-voile.",
+"id": "manoeuvres-07055464"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Choquer",
+"def": "Relâcher l'écoute pour ouvrir la voile.",
+"ex": "Une rafale : il choque pour garder le bateau à plat.",
+"id": "manoeuvres-0749527a"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Lofer",
+"def": "Faire remonter le bateau vers le vent.",
+"ex": "Elle lofe pour passer au vent de la bouée.",
+"id": "manoeuvres-b5b86566"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Abattre",
+"def": "Écarter l'avant du bateau du vent.",
+"ex": "Il abat pour prendre de la vitesse.",
+"id": "manoeuvres-a44be262"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Faire du rappel",
+"def": "Se pencher à l'extérieur du bateau, côté au vent, pour l'empêcher de gîter.",
+"ex": "Les pieds sous la sangle, ils font du rappel dans la risée.",
+"id": "manoeuvres-faae3ed3"
+},
+{
+"type": "concept",
+"deck": "manoeuvres",
+"name": "Dessaler",
+"def": "Chavirer, en dériveur ou en catamaran.",
+"ex": "Ils ont dessalé, mais restent accrochés au bateau pour le redresser.",
+"id": "manoeuvres-dab08b8a"
+},
+{
+"type": "fact",
+"deck": "manoeuvres",
+"q": "Pendant quelle manœuvre la bôme traverse-t-elle brutalement le bateau ?",
+"a": "L'empannage",
+"wrong": [
+"Le virement de bord",
+"L'accostage",
+"Le mouillage"
+],
+"note": "On prévient l'équipage et on accompagne la bôme.",
+"id": "manoeuvres-e8f0bc81"
+},
+{
+"type": "fact",
+"deck": "manoeuvres",
+"q": "Que fait-on quand on « borde » une voile ?",
+"a": "On la rapproche de l'axe du bateau",
+"wrong": [
+"On la relâche",
+"On l'affale",
+"On la plie"
+],
+"note": "Le contraire de border, c'est choquer.",
+"id": "manoeuvres-be2675c7"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bâbord",
+"def": "Le côté gauche du bateau quand on regarde vers l'avant. Feu rouge.",
+"ex": "Pour s'en souvenir : dans « batterie », « ba » (bâbord) est à gauche et « tri » (tribord) à droite.",
+"id": "vocab-2ba9df97"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Tribord",
+"def": "Le côté droit du bateau quand on regarde vers l'avant. Feu vert.",
+"ex": "Le phare est sur tribord.",
+"id": "vocab-1846706c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bôme",
+"def": "Barre horizontale fixée au mât qui tient le bas de la grand-voile.",
+"ex": "« Attention à la bôme ! »",
+"id": "vocab-7ba33c49"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Écoute",
+"def": "Cordage qui règle l'ouverture d'une voile.",
+"ex": "Elle tient l'écoute de foc.",
+"id": "vocab-3ba2ef8c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Drisse",
+"def": "Cordage qui sert à hisser une voile en haut du mât.",
+"ex": "Il étarque la drisse de grand-voile.",
+"id": "vocab-7625d68c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Dérive",
+"def": "Plan mobile sous la coque d'un dériveur qui l'empêche de glisser de côté.",
+"ex": "Au vent arrière, on remonte un peu la dérive.",
+"id": "vocab-d606cfe5"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Foc",
+"def": "Voile triangulaire à l'avant du mât.",
+"ex": "Le foc fasèye : il faut le border.",
+"id": "vocab-8a064cf7"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Nœud (vitesse)",
+"def": "Unité de vitesse en mer : un mille marin par heure, soit 1,852 km/h.",
+"ex": "Le bateau file 6 nœuds, un peu plus de 11 km/h.",
+"id": "vocab-9ef497fc"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Mille marin",
+"def": "Unité de distance en mer, égale à 1 852 mètres.",
+"ex": "L'île est à 3 milles, un peu plus de 5,5 km.",
+"id": "vocab-851129c7"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Gîte",
+"def": "Inclinaison du bateau sur le côté sous l'effet du vent.",
+"ex": "Trop de gîte : on choque et on fait du rappel.",
+"id": "vocab-e3a0d374"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Au vent / sous le vent",
+"def": "Au vent : du côté d'où vient le vent. Sous le vent : du côté opposé.",
+"ex": "Le bateau sous le vent a la priorité quand les deux sont sur la même amure.",
+"id": "vocab-262dd664"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Quelle couleur a le feu de navigation du côté bâbord ?",
+"a": "Rouge",
+"wrong": [
+"Vert",
+"Blanc",
+"Jaune"
+],
+"note": "Tribord est vert. De nuit, voir le rouge et le vert d'un bateau, c'est qu'il vient droit sur toi.",
+"id": "vocab-b1771efa"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Combien mesure un mille marin ?",
+"a": "1 852 mètres",
+"wrong": [
+"1 000 mètres",
+"1 609 mètres",
+"2 000 mètres"
+],
+"note": "Le mille terrestre anglais, lui, fait environ 1 609 mètres.",
+"id": "vocab-68e093f4"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Comment s'appelle la course en solitaire autour du monde, sans escale ni assistance, partant des Sables-d'Olonne ?",
+"a": "Le Vendée Globe",
+"wrong": [
+"La Route du Rhum",
+"La Transat Jacques Vabre",
+"La Solitaire du Figaro"
+],
+"note": "Elle a lieu tous les quatre ans depuis 1989.",
+"id": "histoire-474ae0f9"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Entre quelles villes se court la Route du Rhum ?",
+"a": "Saint-Malo et Pointe-à-Pitre",
+"wrong": [
+"Brest et New York",
+"Le Havre et Salvador de Bahia",
+"Lorient et Dakar"
+],
+"note": "Course transatlantique en solitaire créée en 1978, tous les quatre ans.",
+"id": "histoire-109d65e6"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel pays a remporté la Coupe de l'America en 2003 et 2007, une première pour un pays sans accès à la mer ?",
+"a": "La Suisse",
+"wrong": [
+"L'Autriche",
+"La Hongrie",
+"La Bolivie"
+],
+"note": "Avec Alinghi, le bateau d'Ernesto Bertarelli, qui représentait la Société nautique de Genève.",
+"id": "histoire-7e513b18"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1989,
+"event": "Premier Vendée Globe, tour du monde en solitaire sans escale",
+"note": "Titouan Lamazou l'emporte en un peu plus de 109 jours.",
+"id": "histoire-2f8bf9bf"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1978,
+"event": "Première Route du Rhum, de Saint-Malo à la Guadeloupe",
+"note": "Le Canadien Mike Birch gagne avec 98 secondes d'avance sur Michel Malinovsky.",
+"id": "histoire-aef2b108"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel navigateur français a disparu en mer en 1978, lors de la première Route du Rhum ?",
+"a": "Alain Colas",
+"wrong": [
+"Éric Tabarly",
+"Bernard Moitessier",
+"Florence Arthaud"
+],
+"note": "Son bateau, Manureva, n'a jamais été retrouvé.",
+"id": "histoire-db30f719"
+}
+]
+}

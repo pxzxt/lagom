@@ -1,0 +1,725 @@
+{
+"id": "plongee",
+"title": "Plongée sous-marine",
+"blurb": "Sécurité, palanquée, signes, matériel, vie sous l'eau et grandes histoires de la plongée. Les règles de sécurité viennent du ministère de la Mer, de la DIRM et de la FFESSM. Ne remplace pas une formation avec un moniteur.",
+"decks": [
+{
+"id": "securite",
+"title": "Sécurité (sources officielles)"
+},
+{
+"id": "palanquee",
+"title": "Palanquée et signes"
+},
+{
+"id": "materiel",
+"title": "Le matériel"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "vie",
+"title": "La vie sous l'eau"
+},
+{
+"id": "histoire",
+"title": "Grandes histoires"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "securite",
+"q": "Peut-on plonger seul ?",
+"a": "Non, jamais : on plonge au moins à deux",
+"wrong": [
+"Oui, si on est expérimenté",
+"Oui, à faible profondeur",
+"Oui, avec un ordinateur"
+],
+"note": "L'unité de base est la paire, avec un équipier de même niveau qui se surveillent l'un l'autre.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-58543ae2"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avec qui le ministère de la Mer conseille-t-il de plonger en bouteille ?",
+"a": "Avec un club ou un organisme reconnu, encadré par des moniteurs diplômés",
+"wrong": [
+"Seul avec un guide de voyage",
+"Avec des amis rencontrés sur place",
+"Avec le vendeur du matériel"
+],
+"note": "Un club qui organise la sortie est la situation la plus sûre.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-ad76dd36"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quel pavillon doit arborer un bateau quand ses plongeurs sont dans l'eau ?",
+"a": "Le pavillon Alpha, bleu et blanc",
+"wrong": [
+"Un drapeau rouge",
+"Un drapeau noir",
+"Le drapeau national seulement"
+],
+"note": "Même un kayak de plongée doit l'arborer. Les autres bateaux gardent leurs distances.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-24e4a3f2"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quelle taille minimale pour le pavillon Alpha selon la DIRM ?",
+"a": "1 mètre carré",
+"wrong": [
+"Une carte postale",
+"10 mètres carrés",
+"Aucune taille fixée"
+],
+"note": "Il doit être visible sur tout l'horizon et affiché avant chaque plongée sur la zone.",
+"src": "DIRM Nord Atlantique-Manche Ouest, fiche « Plongée sous-marine », 2024",
+"id": "securite-e3b1fed2"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Comment joindre le CROSS en cas d'accident de plongée ?",
+"a": "Par la VHF canal 16 ou au 196",
+"wrong": [
+"Au 3615",
+"Par courrier",
+"Par le canal 72 seulement"
+],
+"note": "Le numéro du CROSS et la position GPS du site sont affichés à bord avant de partir.",
+"src": "DIRM Nord Atlantique-Manche Ouest, fiche « Plongée sous-marine », 2024",
+"id": "securite-0700bf56"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant une sortie, qui prévenir ?",
+"a": "Un proche : lieu, itinéraire, heures de départ et de retour",
+"wrong": [
+"Personne",
+"Seulement le club voisin",
+"Le magasin de location"
+],
+"note": "On se renseigne aussi sur les courants, les marées, le vent, les fonds et les zones interdites.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-bf352a4d"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que conseille le ministère de la Mer avant de commencer la plongée ?",
+"a": "Vérifier auprès d'un médecin l'absence de contre-indication",
+"wrong": [
+"Rien, c'est un loisir",
+"Faire un régime",
+"Arrêter le sport"
+],
+"note": "La FFESSM demande un certificat d'absence de contre-indication pour entrer en formation.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-7200ca85"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Selon la DIRM, après quoi vaut-il mieux ne pas plonger ?",
+"a": "Un long voyage",
+"wrong": [
+"Un bon petit-déjeuner",
+"Une nuit complète de sommeil",
+"Une séance d'échauffement"
+],
+"note": "On plonge en excellent état de santé.",
+"src": "DIRM Nord Atlantique-Manche Ouest, fiche « Plongée sous-marine », 2024",
+"id": "securite-3285bc1e"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que recommande le ministère de la Mer pour se signaler en surface, quel que soit le loisir sous-marin ?",
+"a": "Une bouée avec pavillon",
+"wrong": [
+"Un sifflet seulement",
+"Une lampe allumée en plein jour",
+"Rien, les bateaux voient tout"
+],
+"note": "La bouée est obligatoire pour le chasseur sous-marin isolé.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-35aea60f"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En apnée, quel est le conseil de base ?",
+"a": "Ne pas forcer et ne pas rester trop longtemps sous l'eau",
+"wrong": [
+"Battre son record à chaque sortie",
+"Plonger seul pour se concentrer",
+"Hyperventiler avant chaque plongée"
+],
+"note": "Ne pas surestimer ses capacités, ni physiques ni techniques.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-2609a00a"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "À partir de quel âge peut-on pratiquer la pêche sous-marine en France ?",
+"a": "16 ans",
+"wrong": [
+"10 ans",
+"18 ans",
+"21 ans"
+],
+"note": "Il est interdit de pêcher avec une bouteille et de vendre sa pêche.",
+"src": "Ministère de la Mer, fiche « Loisirs sous-marins », mars 2025 (mer.gouv.fr)",
+"id": "securite-e14e97ec"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant de plonger, que vérifie-t-on sur son matériel ?",
+"a": "La pression de la bouteille, le gilet et le détendeur",
+"wrong": [
+"Seulement la couleur de la combinaison",
+"La marque du masque",
+"Rien, le club s'en occupe"
+],
+"note": "On prévient aussi les accidents liés à la chute d'une bouteille.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "securite-a3cfca37"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pendant la remontée, comment respirer ?",
+"a": "Normalement, sans bloquer, pour prévenir les barotraumatismes",
+"wrong": [
+"En bloquant sa respiration",
+"Le plus vite possible",
+"En retenant l'air jusqu'à la surface"
+],
+"note": "La FFESSM insiste sur le risque de surpression pulmonaire au retour en surface.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "securite-8538daf5"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Jusqu'à quelle profondeur plonge un plongeur niveau 1 de la FFESSM ?",
+"a": "20 mètres, dans une palanquée encadrée",
+"wrong": [
+"5 mètres seul",
+"40 mètres en autonomie",
+"60 mètres"
+],
+"note": "Il plonge avec un guide de palanquée, dans une organisation mise en place par un directeur de plongée.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "securite-11311ff9"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quel âge minimum la FFESSM fixe-t-elle pour le niveau 1 ?",
+"a": "12 ans",
+"wrong": [
+"6 ans",
+"16 ans",
+"18 ans"
+],
+"note": "Avec l'autorisation d'un responsable légal pour un mineur.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "securite-66191132"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Selon la FFESSM, au-delà de quelle vitesse parle-t-on de « remontée rapide » ?",
+"a": "Plus de 15 mètres par minute",
+"wrong": [
+"Plus de 1 mètre par minute",
+"Plus de 50 mètres par minute",
+"Il n'y a pas de limite"
+],
+"note": "La fédération a une procédure précise pour ce cas : elle s'apprend en formation.",
+"src": "FFESSM, préconisations en cas de remontées anormales, octobre 2024",
+"id": "securite-b173c957"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire en cas de panne d'air, au niveau 1 ?",
+"a": "Faire le signe et respirer sur l'octopus du guide",
+"wrong": [
+"Remonter seul le plus vite possible",
+"Retirer son masque",
+"Attendre au fond"
+],
+"note": "L'octopus est le détendeur de secours.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "securite-34aabf63"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que doit afficher à bord un bateau de plongée selon la DIRM ?",
+"a": "Le numéro du CROSS, la position GPS du site et la procédure en cas d'accident",
+"wrong": [
+"Le menu du déjeuner",
+"Les records du club",
+"Rien de particulier"
+],
+"note": "On prépare aussi le matériel de premiers secours, dont l'oxygène, avant chaque plongée.",
+"src": "DIRM Nord Atlantique-Manche Ouest, fiche « Plongée sous-marine », 2024",
+"id": "securite-a37aeeee"
+},
+{
+"type": "concept",
+"deck": "palanquee",
+"name": "Palanquée",
+"def": "Groupe de plongeurs qui plongent ensemble, conduit par un guide de palanquée, et qui restent proches.",
+"ex": "Elle reste près du guide et ne quitte jamais sa palanquée.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "palanquee-3261c748"
+},
+{
+"type": "concept",
+"deck": "palanquee",
+"name": "Directeur de plongée",
+"def": "La personne responsable de l'organisation et de la sécurité d'une sortie de plongée.",
+"ex": "Le directeur de plongée donne les consignes avant la mise à l'eau.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "palanquee-8309808d"
+},
+{
+"type": "fact",
+"deck": "palanquee",
+"q": "Quels signes un plongeur niveau 1 doit-il connaître ?",
+"a": "OK, monter, descendre, ça ne va pas, mi-pression, réserve, panne d'air, essoufflement, froid, fin de plongée",
+"wrong": [
+"Seulement OK",
+"Aucun, on parle sous l'eau",
+"Ceux qu'il invente"
+],
+"note": "On les fait vite et bien, et on communique sans attendre que le guide pose la question.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "palanquee-702bcafd"
+},
+{
+"type": "fact",
+"deck": "palanquee",
+"q": "Que faire si un équipier a des difficultés ?",
+"a": "Réagir vite et calmement, ne pas descendre plus, l'aider à flotter et rester avec lui",
+"wrong": [
+"Remonter seul chercher de l'aide",
+"Le laisser se débrouiller",
+"Lui retirer son détendeur"
+],
+"note": "On reste avec lui jusqu'à l'arrivée du guide de palanquée.",
+"src": "FFESSM, manuel de formation technique plongeur niveau 1, décembre 2025",
+"id": "palanquee-728b027e"
+},
+{
+"type": "fact",
+"deck": "palanquee",
+"q": "Le signe « OK » en plongée, c'est…",
+"a": "Le pouce et l'index en rond, les autres doigts tendus",
+"wrong": [
+"Le pouce levé",
+"Le poing fermé",
+"La main à plat qui tourne"
+],
+"note": "Le pouce levé veut dire « on remonte » : à ne pas confondre !",
+"id": "palanquee-efbd3217"
+},
+{
+"type": "fact",
+"deck": "palanquee",
+"q": "Que veut dire le pouce levé sous l'eau ?",
+"a": "On remonte",
+"wrong": [
+"Tout va bien",
+"Super !",
+"Encore 5 minutes"
+],
+"note": "Pour dire que tout va bien, on fait le rond du « OK ».",
+"id": "palanquee-b374e6ba"
+},
+{
+"type": "fact",
+"deck": "palanquee",
+"q": "Que signifie la main à plat qui oscille de gauche à droite ?",
+"a": "Ça ne va pas",
+"wrong": [
+"Bonjour",
+"Je veux descendre",
+"Regarde le poisson"
+],
+"note": "On montre ensuite d'où vient le problème.",
+"id": "palanquee-c589cbf8"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Détendeur",
+"def": "Appareil qui réduit la pression de l'air de la bouteille pour qu'on puisse le respirer.",
+"ex": "Il met le détendeur en bouche et vérifie qu'il respire bien.",
+"id": "materiel-49922a3c"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Octopus",
+"def": "Deuxième embout de secours sur le détendeur, pour donner de l'air à un équipier.",
+"ex": "L'octopus jaune est accroché bien en vue sur son gilet.",
+"id": "materiel-f4f71aeb"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Gilet stabilisateur",
+"def": "Gilet qu'on gonfle ou dégonfle pour monter, descendre ou rester à la même profondeur.",
+"ex": "Elle purge un peu son gilet pour descendre.",
+"id": "materiel-1f2e1c62"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Manomètre",
+"def": "Cadran qui indique la pression d'air restant dans la bouteille.",
+"ex": "À mi-pression, il fait le signe à son guide.",
+"id": "materiel-bf4b4f2f"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Ordinateur de plongée",
+"def": "Montre qui calcule la profondeur, la durée et les paliers à faire.",
+"ex": "Son ordinateur affiche un palier de trois minutes.",
+"id": "materiel-fa7334cf"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Lestage",
+"def": "Poids qu'on porte pour compenser la flottaison de la combinaison et du corps.",
+"ex": "En mer, il met un peu plus de lest qu'en lac, car l'eau salée porte davantage.",
+"id": "materiel-080ee569"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Parachute de palier",
+"def": "Ballon gonflable qu'on envoie en surface pour signaler sa position pendant les paliers.",
+"ex": "Elle lance son parachute pour que le bateau la repère.",
+"id": "materiel-4bae81f9"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Pourquoi faut-il un peu plus de lest en mer qu'en lac ?",
+"a": "L'eau salée porte davantage",
+"wrong": [
+"L'eau de mer est plus froide",
+"Les poissons tirent vers le haut",
+"Le lac est plus profond"
+],
+"note": "Le lestage s'adapte au milieu et au matériel.",
+"id": "materiel-3e02b459"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Quel instrument indique l'air restant dans la bouteille ?",
+"a": "Le manomètre",
+"wrong": [
+"Le compas",
+"Le profondimètre",
+"La boussole"
+],
+"note": "On surveille la mi-pression et la réserve.",
+"id": "materiel-c24f35d4"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "À quoi sert le gilet stabilisateur ?",
+"a": "À régler sa flottabilité",
+"wrong": [
+"À tenir chaud",
+"À respirer",
+"À nager plus vite"
+],
+"note": "Combiné au « poumon ballast », il permet de flotter entre deux eaux.",
+"id": "materiel-2da0e1c6"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Palier",
+"def": "Arrêt à faible profondeur pendant la remontée pour laisser le corps éliminer l'azote.",
+"ex": "Ils font un palier à 3 mètres avant de sortir.",
+"id": "vocab-dc96dcd4"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Équilibrer les oreilles",
+"def": "Faire passer de l'air dans les oreilles en descendant pour compenser la pression, par exemple en soufflant nez pincé (Valsalva).",
+"ex": "Elle équilibre régulièrement pendant la descente, sans attendre d'avoir mal.",
+"id": "vocab-d5021b3e"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Poumon ballast",
+"def": "Régler finement sa flottaison avec sa respiration : on monte un peu en inspirant, on descend en expirant.",
+"ex": "Il passe au-dessus du corail grâce au poumon ballast.",
+"id": "vocab-3c803b7e"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Narcose",
+"def": "« Ivresse des profondeurs » : effet de l'azote en profondeur qui trouble le jugement.",
+"ex": "À 40 mètres, il se sent euphorique : la narcose, il le signale.",
+"id": "vocab-4d8cc55c"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Mise à l'eau",
+"def": "Entrée dans l'eau depuis le bateau : bascule arrière, grand pas en avant…",
+"ex": "Mise à l'eau en bascule arrière depuis le pneumatique.",
+"id": "vocab-2c85a628"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Baptême",
+"def": "Première plongée en bouteille, très encadrée, à faible profondeur.",
+"ex": "Pour son baptême, le moniteur la tient par le gilet.",
+"id": "vocab-abbfcd1d"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Apnée",
+"def": "Plongée en retenant sa respiration, sans bouteille.",
+"ex": "Il fait de l'apnée au masque et au tuba le long du tombant.",
+"id": "vocab-9e4a3bd6"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Tombant",
+"def": "Paroi rocheuse sous-marine qui plonge à pic vers le fond.",
+"ex": "Ils longent le tombant couvert de gorgones.",
+"id": "vocab-40d822e8"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment s'appelle l'« ivresse des profondeurs » ?",
+"a": "La narcose",
+"wrong": [
+"Le palier",
+"Le Valsalva",
+"Le baptême"
+],
+"note": "On signale à son guide toute sensation inhabituelle.",
+"id": "vocab-1d78efae"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment appelle-t-on sa toute première plongée en bouteille ?",
+"a": "Un baptême",
+"wrong": [
+"Un palier",
+"Une palanquée",
+"Un tombant"
+],
+"note": "Elle se fait à faible profondeur, avec un moniteur à côté.",
+"id": "vocab-4ed21edf"
+},
+{
+"type": "concept",
+"deck": "vie",
+"name": "Posidonie",
+"def": "Plante à fleurs sous-marine de Méditerranée, qui forme des herbiers où vivent et se reproduisent de nombreuses espèces.",
+"ex": "L'ancre ne doit pas arracher l'herbier de posidonies.",
+"id": "vie-bef8ef99"
+},
+{
+"type": "concept",
+"deck": "vie",
+"name": "Corail",
+"def": "Animal minuscule qui vit en colonies et construit un squelette calcaire ; les récifs sont faits de milliards de coraux.",
+"ex": "Ils admirent le récif sans jamais le toucher.",
+"id": "vie-b015f4ef"
+},
+{
+"type": "concept",
+"deck": "vie",
+"name": "Gorgone",
+"def": "Animal en forme d'éventail qui pousse sur les parois, souvent rouge ou jaune en Méditerranée.",
+"ex": "Le tombant est couvert de gorgones rouges.",
+"id": "vie-defb18be"
+},
+{
+"type": "fact",
+"deck": "vie",
+"q": "La posidonie, en Méditerranée, est…",
+"a": "Une plante à fleurs",
+"wrong": [
+"Une algue rouge",
+"Un corail",
+"Une éponge"
+],
+"note": "Ses herbiers abritent une grande partie de la vie marine.",
+"id": "vie-644e06cd"
+},
+{
+"type": "fact",
+"deck": "vie",
+"q": "Le corail est…",
+"a": "Un animal",
+"wrong": [
+"Une plante",
+"Une pierre",
+"Un champignon"
+],
+"note": "Il vit souvent en association avec des algues minuscules qui lui donnent ses couleurs.",
+"id": "vie-25bca644"
+},
+{
+"type": "fact",
+"deck": "vie",
+"q": "Pourquoi ne faut-il pas toucher le corail ?",
+"a": "On peut l'abîmer et se blesser",
+"wrong": [
+"Il est électrique",
+"Il change de couleur pour toujours",
+"C'est sans importance"
+],
+"note": "Bien régler sa flottabilité évite de heurter le fond.",
+"id": "vie-2b20b3a0"
+},
+{
+"type": "fact",
+"deck": "vie",
+"q": "Quel poisson de Méditerranée, protégé, est célèbre pour sa curiosité envers les plongeurs ?",
+"a": "Le mérou brun",
+"wrong": [
+"Le requin blanc",
+"Le thon rouge",
+"Le poisson-lune"
+],
+"note": "Après des décennies de chasse, il est revenu dans les zones protégées.",
+"id": "vie-a75f9fd7"
+},
+{
+"type": "fact",
+"deck": "vie",
+"q": "Quel animal marin change de couleur en un instant pour se camoufler ?",
+"a": "La seiche",
+"wrong": [
+"La moule",
+"L'étoile de mer",
+"L'éponge"
+],
+"note": "Le poulpe et le calmar savent aussi le faire.",
+"id": "vie-d92755c1"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a mis au point le scaphandre autonome moderne en 1943 ?",
+"a": "Jacques-Yves Cousteau et Émile Gagnan",
+"wrong": [
+"Auguste Piccard",
+"Jules Verne",
+"Hans Hass"
+],
+"note": "Leur détendeur donnait l'air à la demande : l'« Aqua-Lung ».",
+"id": "histoire-f3749425"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel film de Cousteau et Louis Malle a reçu la Palme d'or à Cannes en 1956 ?",
+"a": "Le Monde du silence",
+"wrong": [
+"Le Grand Bleu",
+"Océans",
+"Abysses"
+],
+"note": "C'est l'un des rares documentaires à avoir reçu la Palme d'or.",
+"id": "histoire-beea9c65"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel apnéiste français a été le premier à descendre à 100 mètres en apnée, en 1976 ?",
+"a": "Jacques Mayol",
+"wrong": [
+"Guillaume Néry",
+"Umberto Pelizzari",
+"Enzo Maiorca"
+],
+"note": "Sa rivalité avec Enzo Maiorca a inspiré « Le Grand Bleu ».",
+"id": "histoire-6a95ae6e"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel film de Luc Besson (1988) raconte l'histoire de deux apnéistes ?",
+"a": "Le Grand Bleu",
+"wrong": [
+"Le Monde du silence",
+"Nikita",
+"Léon"
+],
+"note": "Il a donné envie de plonger à toute une génération.",
+"id": "histoire-d4c3568e"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1943,
+"event": "Cousteau et Gagnan mettent au point le scaphandre autonome à détendeur",
+"note": "Les premiers essais ont lieu sur la Marne puis en Méditerranée.",
+"id": "histoire-a718c456"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1960,
+"event": "Le bathyscaphe Trieste atteint le fond de la fosse des Mariannes",
+"note": "Jacques Piccard et Don Walsh y descendent à près de 11 000 mètres.",
+"id": "histoire-ba3a2954"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Dans quelle ville se trouve Deep Dive, une piscine de 60 mètres de profondeur ouverte en 2021 ?",
+"a": "Dubaï",
+"wrong": [
+"Bruxelles",
+"Montréal",
+"Tokyo"
+],
+"note": "Elle a pris le titre de piscine de plongée la plus profonde du monde.",
+"id": "histoire-4609df22"
+}
+]
+}

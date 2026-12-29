@@ -307,3 +307,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : les 3 mots par langue sont écrits à la main (salut, merci, s'il te plaît ; « fika » en suédois) pour ne pas charger tout le contenu de la langue ; les questions de savoir viennent des JSON existants (contenu déjà vérifié) ; aucun « do » écrit pour les 3 minutes (pas de nouvel envoi), donc Moi ne les compte pas.
 - Exécuté : build OK ; `firstrun.py` (nouveau) errors [] (2,1 s machine, 9 clics) ; shell, auto errors [].
 - Reste : faire passer les 3 cartes de savoir dans la mémoire du module (aujourd'hui elles ne sont pas enregistrées comme vues).
+
+## 29/12/2026 13:58 → 14:00 — tâche 10 (contenu en JSON neutre)
+- Fait : `tools/export-native.mjs` + `tools/native-content-README.md` → `native/content/` (37 fichiers, 7,5 Mo, commités).
+- Choix : les JSON déjà en JSON (savoirs, langues, carte des muscles) sont copiés tels quels ; le reste est regroupé par thème avec un en-tête `lagom-content-v1`. Le dossier `native/` n'entre pas dans le build web.
+- Exécuté : export OK ; `native.mjs` (nouveau) errors [] ; build OK ; country.mjs exit 0 ; shell errors [].
+- Reste : relancer l'export quand le contenu change (pas automatique dans la CI).

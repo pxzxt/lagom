@@ -1,0 +1,1517 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "programs": [
+  {
+   "id": "epaule",
+   "title": "Épaule droite : stabilité et mobilité",
+   "place": "Maison ou salle · 12 min",
+   "blurb": "Renforcer la coiffe des rotateurs et les muscles qui tiennent l’omoplate, garder de la mobilité. À faire 3 à 5 fois par semaine, ou en échauffement.",
+   "note": "Pour une épaule opérée d’une butée il y a plus d’un an, avec feu vert pour reprendre sans limite. Charges légères, aucune douleur vive : une gêne inhabituelle, un claquement douloureux ou une sensation d’instabilité, on arrête et on en parle à son kiné ou à son chirurgien.",
+   "days": [
+    {
+     "id": "e",
+     "title": "Routine épaule",
+     "items": [
+      {
+       "ex": "pendule",
+       "sets": 1,
+       "secs": 60
+      },
+      {
+       "ex": "re_elast",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "ri_elast",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "ytw",
+       "sets": 2,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "wallslide",
+       "sets": 2,
+       "reps": [
+        10,
+        12
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "pushplus",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "facepull",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "thoracique",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "crossbody",
+       "sets": 2,
+       "secs": 30,
+       "rest": 15
+      },
+      {
+       "ex": "pecdoux",
+       "sets": 2,
+       "secs": 30,
+       "rest": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matin",
+   "title": "Matin : réveiller les épaules",
+   "place": "Partout · 6 min · au réveil",
+   "blurb": "Six minutes pour décoincer nuque et épaules avant la journée : l’ange dos au mur, l’ouverture de la poitrine, le haut du dos qui reprend sa place.",
+   "note": "Le matin, les articulations sont raides : mouvements lents et amplitude qui grandit au fil des répétitions. Jamais de douleur dans l’épaule opérée.",
+   "days": [
+    {
+     "id": "m",
+     "title": "Réveil des épaules",
+     "items": [
+      {
+       "ex": "cercles_ep",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "chin_tuck",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "ange_mur",
+       "sets": 2,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "ecartes_elast",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "thoracique",
+       "sets": 1,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "mains_dos",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soir",
+   "title": "Soir : relâcher les épaules",
+   "place": "Maison · 8 min · avant de dormir",
+   "blurb": "Huit minutes pour lâcher ce que la journée a mis dans la nuque et entre les omoplates, puis une respiration lente qui prépare au sommeil.",
+   "note": "Le soir on relâche, on ne renforce pas : positions tenues, expirations longues, rien de forcé.",
+   "days": [
+    {
+     "id": "e",
+     "title": "Relâcher",
+     "items": [
+      {
+       "ex": "ext_thor",
+       "sets": 1,
+       "secs": 60,
+       "rest": 10
+      },
+      {
+       "ex": "etir_omoplates",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_trap",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_elev",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "crossbody",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "pecdoux",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "chat_vache",
+       "sets": 1,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "respi_ventre",
+       "sets": 1,
+       "secs": 90,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pause",
+   "title": "Pause bureau : 2 minutes",
+   "place": "Bureau · 2 min · toutes les 1 à 2 heures",
+   "blurb": "À faire assis ou debout près de ton écran : la tête recule, les omoplates se serrent, les trapèzes se relâchent.",
+   "note": "Ce qui fatigue la nuque, c’est surtout de rester immobile. Bouger souvent un peu vaut mieux qu’une longue séance une fois par semaine.",
+   "days": [
+    {
+     "id": "p",
+     "title": "Micro-pause",
+     "items": [
+      {
+       "ex": "chin_tuck",
+       "sets": 1,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 5
+      },
+      {
+       "ex": "serre_omo",
+       "sets": 1,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 5
+      },
+      {
+       "ex": "cercles_ep",
+       "sets": 1,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 5
+      },
+      {
+       "ex": "etir_trap",
+       "sets": 1,
+       "secs": 20,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nuque",
+   "title": "Nuque, trapèzes et entre les omoplates",
+   "place": "Maison ou bureau · 10 min",
+   "blurb": "Pour relâcher la nuque, les trapèzes et le haut du dos, puis les renforcer pour que ça ne revienne pas. À faire chaque jour quand ça tire, puis 3 fois par semaine.",
+   "note": "Les étirements soulagent sur le moment ; ce qui marche le mieux dans la durée contre les douleurs de nuque et de trapèzes, c’est de renforcer le haut du dos (haussements, rowing, face pull) et de bouger souvent. Étire doucement, jamais jusqu’à la douleur. Si la douleur descend dans le bras, s’accompagne de fourmillements, d’une perte de force, de maux de tête violents, de fièvre, ou fait suite à une chute ou un choc : consulte un médecin avant.",
+   "days": [
+    {
+     "id": "n",
+     "title": "Relâcher puis renforcer",
+     "items": [
+      {
+       "ex": "cercles_ep",
+       "sets": 1,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "chin_tuck",
+       "sets": 2,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "etir_trap",
+       "sets": 2,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_elev",
+       "sets": 2,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_omoplates",
+       "sets": 2,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "ext_thor",
+       "sets": 1,
+       "secs": 90,
+       "rest": 15
+      },
+      {
+       "ex": "thoracique",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "shrug",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "facepull",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "ytw",
+       "sets": 2,
+       "reps": [
+        6,
+        8
+       ],
+       "rest": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "souplesse",
+   "title": "Souplesse : tout le corps",
+   "place": "Maison · 15 min · le soir ou après la séance",
+   "blurb": "Un tour complet du corps en étirements doux : nuque, dos, hanches, jambes. Chaque position 30 secondes en respirant lentement.",
+   "note": "Les étirements se font sur des muscles chauds, doucement, sans à-coups. Une tension agréable, jamais une douleur.",
+   "days": [
+    {
+     "id": "s",
+     "title": "Tour du corps",
+     "items": [
+      {
+       "ex": "chat_vache",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "etir_trap",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_omoplates",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "thoracique",
+       "sets": 1,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 10
+      },
+      {
+       "ex": "crossbody",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "pecdoux",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_psoas",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_quad",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_ischio",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_fessier",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "etir_mollet",
+       "sets": 1,
+       "secs": 30,
+       "rest": 10
+      },
+      {
+       "ex": "genoux_poitrine",
+       "sets": 1,
+       "secs": 45,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm5",
+   "title": "Réveil express · 5 min",
+   "place": "Partout · 5 min · sans matériel",
+   "blurb": "Cinq minutes pour réveiller tout le corps : un peu de cardio, les jambes, le haut du corps et le gainage.",
+   "note": "Sans matériel, dans un petit espace. Va à ton rythme : la qualité du mouvement compte plus que la vitesse.",
+   "days": [
+    {
+     "id": "x",
+     "title": "Express",
+     "items": [
+      {
+       "ex": "jumping",
+       "sets": 1,
+       "secs": 40,
+       "rest": 15
+      },
+      {
+       "ex": "squat_pdc",
+       "sets": 1,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "pompes",
+       "sets": 1,
+       "reps": [
+        6,
+        12
+       ],
+       "rest": 20
+      },
+      {
+       "ex": "planche",
+       "sets": 1,
+       "secs": 30,
+       "rest": 15
+      },
+      {
+       "ex": "chaise",
+       "sets": 1,
+       "secs": 30,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm10",
+   "title": "Sans matériel · 10 min",
+   "place": "Partout · 10 min · sans matériel",
+   "blurb": "Un circuit complet en deux tours : jambes, poussée, dos et gainage. Idéal à la maison, à l’hôtel ou dehors.",
+   "note": "Deux tours du même enchaînement. Quand c’est trop facile, ralentis la descente sur les squats et les pompes.",
+   "days": [
+    {
+     "id": "x",
+     "title": "Circuit",
+     "items": [
+      {
+       "ex": "jumping",
+       "sets": 1,
+       "secs": 45,
+       "rest": 15
+      },
+      {
+       "ex": "squat_pdc",
+       "sets": 2,
+       "reps": [
+        12,
+        20
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "pompes",
+       "sets": 2,
+       "reps": [
+        6,
+        15
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "superman",
+       "sets": 2,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "gainage_lat",
+       "sets": 1,
+       "secs": 25,
+       "rest": 15
+      },
+      {
+       "ex": "mountain",
+       "sets": 1,
+       "secs": 30,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sm20",
+   "title": "Sans matériel · 20 min",
+   "place": "Partout · 20 min · sans matériel",
+   "blurb": "Une vraie séance au poids du corps, en trois tours : de quoi progresser sans salle ni matériel.",
+   "note": "Échauffe-toi avec le premier exercice. Garde 1 à 3 répétitions en réserve à chaque série.",
+   "days": [
+    {
+     "id": "x",
+     "title": "Séance complète",
+     "items": [
+      {
+       "ex": "jumping",
+       "sets": 1,
+       "secs": 60,
+       "rest": 20
+      },
+      {
+       "ex": "squat_pdc",
+       "sets": 3,
+       "reps": [
+        15,
+        25
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "pompes",
+       "sets": 3,
+       "reps": [
+        8,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "fentes_alt",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "superman",
+       "sets": 3,
+       "reps": [
+        10,
+        12
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "pont",
+       "sets": 2,
+       "reps": [
+        15,
+        20
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "planche",
+       "sets": 2,
+       "secs": 40,
+       "rest": 30
+      },
+      {
+       "ex": "gainage_lat",
+       "sets": 1,
+       "secs": 30,
+       "rest": 15
+      },
+      {
+       "ex": "chaise",
+       "sets": 1,
+       "secs": 45,
+       "rest": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salle3",
+   "title": "Salle : corps entier, 3 séances",
+   "place": "Salle · 60 min · lundi, mercredi, vendredi par exemple",
+   "blurb": "Deux séances A et B qui alternent. Idéal pour prendre du muscle avec un temps limité : chaque muscle est travaillé 2 à 3 fois par semaine.",
+   "note": "Échauffement épaule (5 min) avant chaque séance. Machines et haltères plutôt que barre derrière la nuque : plus confortable pour l’épaule.",
+   "days": [
+    {
+     "id": "A",
+     "title": "Séance A",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 300
+      },
+      {
+       "ex": "re_elast",
+       "sets": 1,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "presse",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "dcmachine",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "tirvert",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "legcurl",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "laterales",
+       "sets": 3,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "planche",
+       "sets": 3,
+       "secs": 40,
+       "rest": 45
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "title": "Séance B",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 300
+      },
+      {
+       "ex": "facepull",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "hack",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "incline",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "rowingm",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "rdl",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "curl",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "triceps",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "pallof",
+       "sets": 2,
+       "reps": [
+        10,
+        12
+       ],
+       "rest": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salle4",
+   "title": "Salle : haut / bas, 4 séances",
+   "place": "Salle · 60 min · 4 jours par semaine",
+   "blurb": "Pour s’entraîner plus souvent avec plus de volume par muscle. Haut A, Bas A, repos, Haut B, Bas B.",
+   "note": "Si une séance est ratée, on reprend simplement à la suivante : la régularité sur des mois compte plus qu’une semaine parfaite.",
+   "days": [
+    {
+     "id": "HA",
+     "title": "Haut A",
+     "items": [
+      {
+       "ex": "pendule",
+       "sets": 1,
+       "secs": 60
+      },
+      {
+       "ex": "re_elast",
+       "sets": 1,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "dcmachine",
+       "sets": 4,
+       "reps": [
+        6,
+        10
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "rowingm",
+       "sets": 4,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "devepaule",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "tirvert",
+       "sets": 3,
+       "reps": [
+        10,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "curl",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "triceps",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      }
+     ]
+    },
+    {
+     "id": "BA",
+     "title": "Bas A",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 300
+      },
+      {
+       "ex": "hack",
+       "sets": 4,
+       "reps": [
+        6,
+        10
+       ],
+       "rest": 150
+      },
+      {
+       "ex": "rdl",
+       "sets": 3,
+       "reps": [
+        8,
+        10
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "legext",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "legcurl",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "mollets",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "planche",
+       "sets": 3,
+       "secs": 45,
+       "rest": 45
+      }
+     ]
+    },
+    {
+     "id": "HB",
+     "title": "Haut B",
+     "items": [
+      {
+       "ex": "pendule",
+       "sets": 1,
+       "secs": 60
+      },
+      {
+       "ex": "facepull",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "incline",
+       "sets": 4,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "tractions",
+       "sets": 4,
+       "reps": [
+        6,
+        10
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "rowingh",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "laterales",
+       "sets": 3,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "pushplus",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 45
+      }
+     ]
+    },
+    {
+     "id": "BB",
+     "title": "Bas B",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 300
+      },
+      {
+       "ex": "presse",
+       "sets": 4,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 120
+      },
+      {
+       "ex": "fente",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "pont",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "legcurl",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "mollets",
+       "sets": 3,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "deadbug",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maison",
+   "title": "Maison : haltères et élastiques",
+   "place": "Maison · 45 min · 3 fois par semaine",
+   "blurb": "Deux séances A et B avec ce que tu as chez toi. Quand c’est trop facile, ralentis la descente (3 secondes) ou ajoute une série.",
+   "note": "Une chaise solide ou un canapé sert de banc. Échauffement épaule au début de chaque séance.",
+   "days": [
+    {
+     "id": "A",
+     "title": "Séance A",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 240
+      },
+      {
+       "ex": "re_elast",
+       "sets": 1,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 30
+      },
+      {
+       "ex": "goblet",
+       "sets": 4,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "dch",
+       "sets": 4,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "rowingh",
+       "sets": 4,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "pont",
+       "sets": 3,
+       "reps": [
+        12,
+        20
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "laterales",
+       "sets": 3,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "planche",
+       "sets": 3,
+       "secs": 40,
+       "rest": 45
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "title": "Séance B",
+     "items": [
+      {
+       "ex": "corde",
+       "sets": 1,
+       "secs": 240
+      },
+      {
+       "ex": "facepull",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 45
+      },
+      {
+       "ex": "fente",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "pompes",
+       "sets": 4,
+       "reps": [
+        8,
+        15
+       ],
+       "rest": 90
+      },
+      {
+       "ex": "rowelast",
+       "sets": 3,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "rdl",
+       "sets": 3,
+       "reps": [
+        10,
+        12
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "devepaule",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 75
+      },
+      {
+       "ex": "curl",
+       "sets": 2,
+       "reps": [
+        10,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "triceps",
+       "sets": 2,
+       "reps": [
+        12,
+        15
+       ],
+       "rest": 60
+      },
+      {
+       "ex": "deadbug",
+       "sets": 3,
+       "reps": [
+        8,
+        12
+       ],
+       "rest": 45
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "principles": [
+  [
+   "Surcharge progressive",
+   "Les muscles grossissent quand on leur demande un peu plus au fil des semaines. Ici on utilise la double progression : quand tu fais le haut de la fourchette de répétitions sur toutes les séries, l’app te propose d’augmenter la charge."
+  ],
+  [
+   "Près de l’échec, pas jusqu’à l’échec",
+   "La plupart des séries s’arrêtent quand il te reste 1 à 3 répétitions « dans le réservoir ». Tu progresses aussi bien, avec moins de fatigue et moins de risque."
+  ],
+  [
+   "Volume",
+   "Pour progresser, on vise souvent environ 10 à 20 séries par muscle et par semaine, en commençant par le bas de la fourchette."
+  ],
+  [
+   "Récupération",
+   "Le muscle se construit entre les séances : 48 heures avant de retravailler lourdement le même muscle, et un sommeil suffisant (7 à 9 heures)."
+  ],
+  [
+   "Protéines",
+   "Pour prendre du muscle, on recommande souvent environ 1,6 g de protéines par kilo de poids de corps et par jour, réparties sur les repas."
+  ],
+  [
+   "Technique d’abord",
+   "Une amplitude contrôlée et une descente lente valent mieux qu’une charge lourde mal maîtrisée. Ajoute du poids seulement quand le mouvement est propre."
+  ],
+  [
+   "Échauffement",
+   "Quelques minutes de mobilité, puis une ou deux séries légères du premier exercice. Pour l’épaule, la routine de rotation externe est un bon échauffement."
+  ]
+ ],
+ "zones": {
+  "trapezius": {
+   "name": "Nuque et trapèzes",
+   "groups": [
+    "upper_back"
+   ],
+   "relief": [
+    "chin_tuck",
+    "ange_mur",
+    "serre_omo",
+    "respi_ventre",
+    "etir_trap",
+    "etir_elev",
+    "cercles_ep",
+    "etir_omoplates",
+    "ext_thor",
+    "shrug",
+    "facepull"
+   ],
+   "prog": "nuque"
+  },
+  "upper_back": {
+   "name": "Trapèzes et entre les omoplates",
+   "groups": [
+    "upper_back"
+   ],
+   "relief": [
+    "ange_mur",
+    "ecartes_elast",
+    "serre_omo",
+    "etir_omoplates",
+    "ext_thor",
+    "thoracique",
+    "etir_elev",
+    "etir_trap",
+    "chin_tuck",
+    "ytw",
+    "facepull",
+    "shrug",
+    "rowingh"
+   ],
+   "prog": "nuque"
+  },
+  "lats": {
+   "name": "Grand dorsal (côtés du dos)",
+   "groups": [
+    "lats"
+   ],
+   "relief": [
+    "thoracique",
+    "chat_vache",
+    "etir_omoplates"
+   ]
+  },
+  "lower_back": {
+   "name": "Bas du dos",
+   "groups": [
+    "lower_back"
+   ],
+   "relief": [
+    "genoux_poitrine",
+    "chat_vache",
+    "etir_psoas",
+    "etir_fessier",
+    "etir_ischio",
+    "pont",
+    "deadbug"
+   ]
+  },
+  "deltoids": {
+   "name": "Épaule (avant)",
+   "groups": [
+    "shoulders"
+   ],
+   "relief": [
+    "pendule",
+    "pecdoux",
+    "wallslide",
+    "re_elast"
+   ],
+   "prog": "epaule"
+  },
+  "deltoids_back": {
+   "name": "Épaule (arrière)",
+   "groups": [
+    "shoulders"
+   ],
+   "relief": [
+    "pendule",
+    "crossbody",
+    "re_elast",
+    "facepull"
+   ],
+   "prog": "epaule"
+  },
+  "pectoralis": {
+   "name": "Pectoraux",
+   "groups": [
+    "chest"
+   ],
+   "relief": [
+    "pecdoux",
+    "ext_thor",
+    "thoracique"
+   ]
+  },
+  "biceps": {
+   "name": "Biceps",
+   "groups": [
+    "biceps"
+   ],
+   "relief": [
+    "pecdoux",
+    "etir_avbras"
+   ]
+  },
+  "triceps": {
+   "name": "Triceps",
+   "groups": [
+    "triceps"
+   ],
+   "relief": [
+    "etir_triceps",
+    "crossbody"
+   ]
+  },
+  "forearms": {
+   "name": "Avant-bras",
+   "groups": [
+    "forearms"
+   ],
+   "relief": [
+    "etir_avbras"
+   ]
+  },
+  "forearms_back": {
+   "name": "Avant-bras",
+   "groups": [
+    "forearms"
+   ],
+   "relief": [
+    "etir_avbras"
+   ]
+  },
+  "rectus_abdominis": {
+   "name": "Abdominaux",
+   "groups": [
+    "abs"
+   ],
+   "relief": [
+    "chat_vache",
+    "etir_psoas"
+   ]
+  },
+  "obliques": {
+   "name": "Obliques (flancs)",
+   "groups": [
+    "obliques"
+   ],
+   "relief": [
+    "thoracique",
+    "chat_vache"
+   ]
+  },
+  "quadriceps": {
+   "name": "Avant de la cuisse",
+   "groups": [
+    "quads"
+   ],
+   "relief": [
+    "etir_quad",
+    "etir_psoas"
+   ]
+  },
+  "hamstrings": {
+   "name": "Arrière de la cuisse",
+   "groups": [
+    "hamstrings"
+   ],
+   "relief": [
+    "etir_ischio",
+    "genoux_poitrine"
+   ]
+  },
+  "glutes": {
+   "name": "Fessiers",
+   "groups": [
+    "glutes"
+   ],
+   "relief": [
+    "etir_fessier",
+    "genoux_poitrine",
+    "pont"
+   ]
+  },
+  "calves": {
+   "name": "Mollets",
+   "groups": [
+    "calves"
+   ],
+   "relief": [
+    "etir_mollet"
+   ]
+  },
+  "calves_back": {
+   "name": "Mollets",
+   "groups": [
+    "calves"
+   ],
+   "relief": [
+    "etir_mollet"
+   ]
+  }
+ }
+}

@@ -56,3 +56,5 @@ export function langFact(code, salt = '') {
   let h = k; for (const c of salt) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return l[h % l.length];
 }
+// pour l'export vers l'app native (tâche 10, tools/export-native.mjs)
+export const LANG_FACTS = F;

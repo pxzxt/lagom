@@ -36,3 +36,5 @@ export function localizeModule(mod, cc) {
     .map((c) => deep(c, (s) => fill(s, t, cur)));
   return { ...mod, cards };
 }
+// pour l'export vers l'app native (tâche 10, tools/export-native.mjs)
+export const COUNTRY_DATA = { any: ANY, byCountry: T, currency: CUR, moneyModules: [...MONEY] };

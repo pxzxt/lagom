@@ -1,0 +1,800 @@
+{
+"id": "escalade",
+"title": "Escalade",
+"blurb": "Sécurité, nœuds, assurage, matériel, technique et vocabulaire, en salle et en falaise. Les règles de sécurité viennent de la FFME. Ne remplace pas une formation avec un moniteur.",
+"decks": [
+{
+"id": "securite",
+"title": "Sécurité (FFME)"
+},
+{
+"id": "materiel",
+"title": "Le matériel"
+},
+{
+"id": "technique",
+"title": "La technique"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "histoire",
+"title": "Cotations et grandes histoires"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quel nœud la FFME recommande-t-elle pour s'encorder au harnais ?",
+"a": "Le nœud de huit tressé",
+"wrong": [
+"Le nœud de chaise simple",
+"Le nœud plat",
+"Le demi-cabestan"
+],
+"note": "Il se noue directement sur les points d'encordement prévus par le fabricant du harnais, serré près du harnais.",
+"src": "FFME, fiche « Le nœud de huit » (ffme.fr)",
+"id": "securite-e84a3ca4"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avec quoi sécurise-t-on le nœud de huit, serré contre lui ?",
+"a": "Un demi-nœud de pêcheur",
+"wrong": [
+"Un nœud plat",
+"Un mousqueton à vis",
+"Du ruban adhésif"
+],
+"note": "Le nœud d'arrêt se serre contre le huit, avec un bout libre suffisant.",
+"src": "FFME, fiche « Le nœud de huit » (ffme.fr)",
+"id": "securite-1b08c8ce"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Qui doit contrôler le nœud d'encordement avant le départ ?",
+"a": "Le grimpeur et son partenaire",
+"wrong": [
+"Le grimpeur seul",
+"L'assureur seul s'il a l'habitude",
+"Personne si on grimpe en salle"
+],
+"note": "La FFME résume : « vérifier et faire vérifier ». Le nœud se fait sans interruption, loin de toute distraction.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-fcba11d9"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quelles annonces doivent précéder le départ du grimpeur ?",
+"a": "« Nœud OK ! » et « Assurage OK ! »",
+"wrong": [
+"« Prêt ! » seulement",
+"« Go ! » et « Top ! »",
+"Aucune, un signe de tête suffit"
+],
+"note": "Chacun annonce ce qu'il a vérifié : le grimpeur son nœud, l'assureur son système d'assurage.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-10b8bb26"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "À quoi sert le nœud au bout du brin libre de la corde ?",
+"a": "À empêcher la corde de sortir du système d'assurage",
+"wrong": [
+"À marquer le milieu de la corde",
+"À ranger la corde plus vite",
+"À rendre la corde plus solide"
+],
+"note": "Si la corde est trop courte, sans ce nœud, elle peut filer dans le frein pendant la descente. L'assureur vérifie sa présence avant le départ.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-c1e2dfca"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pendant que son grimpeur est dans la voie, que ne doit jamais faire l'assureur ?",
+"a": "Lâcher le brin sous le système de freinage",
+"wrong": [
+"Regarder le grimpeur",
+"Bouger les pieds",
+"Parler au grimpeur"
+],
+"note": "On garde la main sur le brin libre, sous l'appareil, jusqu'au retour au sol : c'est là que le freinage est efficace.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-1566b158"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Où l'assureur se place-t-il au pied de la voie ?",
+"a": "Proche de la paroi, légèrement décalé de l'axe de la voie",
+"wrong": [
+"À plusieurs mètres en arrière, bien dans l'axe",
+"Assis contre le mur pour être stable",
+"Loin, pour mieux voir tout le mur"
+],
+"note": "Il garde une position stable qui lui permet de se déplacer. Trop loin, l'assurage devient inopérant.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-eb039c66"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Selon la FFME, peut-on assurer assis par terre ?",
+"a": "Non, ni assis ni allongé",
+"wrong": [
+"Oui, si la voie est facile",
+"Oui, en salle seulement",
+"Oui, avec un appareil autobloquant"
+],
+"note": "La FFME déconseille aussi d'assurer pieds nus : de bonnes chaussures sont recommandées.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-97ba8056"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi ne faut-il pas laisser une grande boucle de mou à l'assurage ?",
+"a": "Elle peut provoquer une chute jusqu'au sol",
+"wrong": [
+"Elle use la corde plus vite",
+"Elle fatigue l'assureur",
+"Elle gêne les autres cordées"
+],
+"note": "Donner du mou au bon moment, oui ; laisser la corde pendre, non.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-0ef0fd8d"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En tête, que se passe-t-il si le grimpeur saute un point d'assurage sans y passer la corde ?",
+"a": "La hauteur de chute augmente",
+"wrong": [
+"Rien, s'il est à l'aise",
+"La corde frotte moins",
+"L'assureur a moins d'efforts à faire"
+],
+"note": "La FFME classe « sauter un point » parmi les pratiques à proscrire.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-80c80f2f"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Où ne doit pas passer la corde quand on grimpe en tête ?",
+"a": "Derrière une jambe",
+"wrong": [
+"Devant le ventre",
+"Dans les dégaines",
+"Entre les mains de l'assureur"
+],
+"note": "En cas de chute, une corde derrière la jambe peut retourner le grimpeur tête en bas.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-9dda8e98"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Quelle longueur de corde la FFME demande-t-elle en salle (SAE) ?",
+"a": "Au moins 2,5 à 3 fois la plus grande hauteur du mur",
+"wrong": [
+"Exactement la hauteur du mur",
+"Une fois et demie la hauteur du mur",
+"40 mètres partout"
+],
+"note": "En falaise : plus du double de la longueur de la voie jusqu'au relais. Un marquage visible indique le milieu de la corde.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-c945d973"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En falaise, lors d'une sortie organisée par la FFME, qui doit porter un casque ?",
+"a": "Tout le monde : grimpeurs, assureurs et encadrants",
+"wrong": [
+"Seulement le grimpeur en tête",
+"Seulement les enfants",
+"Personne, c'est facultatif"
+],
+"note": "En pratique individuelle en site naturel, la FFME le « conseille vivement », y compris au pied des voies.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-8c2fd025"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant de lâcher sa longe au relais pour redescendre, que doit attendre le grimpeur ?",
+"a": "Que l'assureur ait mis la corde en tension",
+"wrong": [
+"Que la voie voisine soit libre",
+"D'avoir repris son souffle",
+"Rien, il peut la lâcher tout de suite"
+],
+"note": "Sinon, c'est la chute jusqu'au sol. On annonce « Bloque ! » et on attend la tension.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-d80c8300"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que veut dire « Avale ! » entre grimpeur et assureur ?",
+"a": "Reprends de la corde",
+"wrong": [
+"Donne-moi du mou",
+"Je tombe",
+"Descends-moi"
+],
+"note": "« Du mou ! » demande de donner de la corde ; « Bloque ! » ou « Sec ! » de la tendre ; « Descends-moi ! » de faire descendre.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-e13881ff"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Avant de faire une chute volontaire, que doit faire le grimpeur ?",
+"a": "Prévenir son assureur",
+"wrong": [
+"Rien, l'assureur doit toujours être prêt",
+"Défaire son nœud",
+"Sauter le plus loin possible"
+],
+"note": "Grimpeur et assureur sont coresponsables : on annonce ses intentions (chute, changement de tracé).",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-f016b786"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "En bloc, que faut-il vérifier avant de passer sous un autre grimpeur ou d'y attendre ?",
+"a": "Qu'aucun grimpeur n'est au-dessus de soi",
+"wrong": [
+"Que le tapis est bien propre",
+"Que sa musique n'est pas trop forte",
+"Rien, les tapis protègent tout le monde"
+],
+"note": "La priorité est au grimpeur : sa zone de chute reste libre. On attend hors des tapis.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-a389c96b"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Comment se réceptionner après une chute en bloc ?",
+"a": "Sur les pieds, en amortissant avec les jambes, éventuellement en roulant",
+"wrong": [
+"Bras tendus vers le sol",
+"Sur le dos, bien à plat",
+"Jambes raides pour rester debout"
+],
+"note": "Savoir renoncer fait aussi partie de la sécurité : on redescend par un itinéraire facile plutôt que de sauter de haut.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-4d29d259"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Selon la FFME, qu'est-ce qui rend la parade inefficace ?",
+"a": "L'inexpérience",
+"wrong": [
+"Les chaussons neufs",
+"La magnésie",
+"Les tapis épais"
+],
+"note": "La parade s'apprend avant d'être utilisée, seul ou à plusieurs.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-61d5a42e"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi ne faut-il jamais mettre un doigt dans l'œil d'un ancrage ?",
+"a": "Il peut s'y coincer en cas de chute",
+"wrong": [
+"Ça abîme l'ancrage",
+"Ça salit la prise",
+"C'est interdit par le règlement des salles"
+],
+"note": "La FFME conseille aussi d'éviter les bagues, qui favorisent le coincement.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-eb66ba5f"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Pourquoi éviter de grimper sur des dégaines laissées en place en falaise ?",
+"a": "Soleil et intempéries les usent, surtout le mousqueton du bas",
+"wrong": [
+"Elles appartiennent à d'autres",
+"Elles sont trop lourdes",
+"Elles empêchent de mousquetonner"
+],
+"note": "On grimpe avec ses propres dégaines, au moins autant que de points dans la voie.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-471d8d36"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Que faire si un maillon rapide de relais paraît très usé ?",
+"a": "Le doubler par une dégaine ou un mousqueton de sécurité et prévenir le gestionnaire",
+"wrong": [
+"Continuer, il tiendra",
+"Le retirer soi-même",
+"Le revisser à la main, ça suffit"
+],
+"note": "Pour un équipement vétuste en falaise, la FFME invite à alerter le gestionnaire du site.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-821e4455"
+},
+{
+"type": "fact",
+"deck": "securite",
+"q": "Changer d'appareil d'assurage : quelles sont les deux « règles d'or » de la FFME ?",
+"a": "Se faire accompagner et progresser petit à petit",
+"wrong": [
+"Lire la boîte et essayer en tête",
+"Acheter le plus cher et le plus récent",
+"Demander au vendeur et partir"
+],
+"note": "Formation par quelqu'un qui maîtrise l'appareil, lecture de la notice, puis progressivité.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-239fedeb"
+},
+{
+"type": "concept",
+"deck": "securite",
+"name": "Contrôle croisé",
+"def": "Avant chaque départ, le grimpeur et l'assureur vérifient l'un chez l'autre : harnais, nœud d'encordement, corde dans le frein, nœud en bout de corde.",
+"ex": "« Nœud OK ! » « Assurage OK ! » : on a vérifié l'un chez l'autre, on peut partir.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-7eb44bb9"
+},
+{
+"type": "concept",
+"deck": "securite",
+"name": "Parade",
+"def": "En bloc ou avant le premier point, un partenaire guide la chute du grimpeur pour qu'il retombe sur les pieds, sans le rattraper.",
+"ex": "Avant de mousquetonner le premier point, elle demande une parade à son amie.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "securite-936b0d20"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Quel marquage doit porter le matériel d'escalade (équipement de protection) ?",
+"a": "Le marquage CE",
+"wrong": [
+"Le marquage NF Sport",
+"Un autocollant du magasin",
+"Aucun, ce n'est pas obligatoire"
+],
+"note": "Il relève du règlement européen sur les équipements de protection individuelle (2016/425). On l'utilise selon la notice du fabricant.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "materiel-d6284c4d"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Quand vérifier l'état de son matériel ?",
+"a": "À chaque utilisation",
+"wrong": [
+"Une fois par an",
+"Quand il fait un bruit bizarre",
+"Jamais, il est garanti"
+],
+"note": "Les partenaires le contrôlent aussi avant usage et au rangement, et suivent les conseils d'entretien du fabricant.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "materiel-0758cb35"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Quel type de corde utilise-t-on pour grimper en tête ?",
+"a": "Une corde dynamique",
+"wrong": [
+"Une corde statique",
+"Une corde de chanvre",
+"Un câble d'acier"
+],
+"note": "Elle s'allonge pour amortir la chute. Son diamètre doit être compatible avec l'appareil d'assurage.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "materiel-7c9b454f"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Comment porter le harnais ?",
+"a": "Au-dessus des vêtements, sangles serrées au-dessus des hanches et autour des cuisses, sans vrille",
+"wrong": [
+"Sous les vêtements pour qu'il ne bouge pas",
+"Lâche pour être à l'aise",
+"Sangles de cuisses desserrées"
+],
+"note": "Lire la notice : elle dit derrière quels passants passer la corde.",
+"src": "FFME, Règles de sécurité escalade 2025 (ffme.fr)",
+"id": "materiel-c3079c14"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Dégaine",
+"def": "Deux mousquetons reliés par une sangle courte : l'un se clippe au point fixé dans la paroi, l'autre reçoit la corde.",
+"ex": "Il compte les points de la voie et prend douze dégaines, une de plus pour être tranquille.",
+"id": "materiel-21911697"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Mousqueton à vis",
+"def": "Mousqueton dont le doigt se verrouille (par vis ou automatiquement) pour qu'il ne s'ouvre pas par accident ; on l'utilise pour relier l'appareil d'assurage au harnais.",
+"ex": "Elle vérifie que la vis de son mousqueton d'assurage est bien fermée.",
+"id": "materiel-cded3adb"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Système d'assurage",
+"def": "Appareil fixé au harnais de l'assureur qui freine la corde : manuel (tube, plaquette) ou à freinage ou blocage assisté.",
+"ex": "Son appareil à freinage assisté aide à bloquer, mais il garde quand même la main sous l'appareil.",
+"id": "materiel-35626dcf"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Crash pad",
+"def": "Gros tapis transportable qu'on pose au pied des blocs en extérieur pour amortir les chutes.",
+"ex": "À Fontainebleau, ils déplacent les crash pads à chaque nouveau bloc pour couvrir la zone de chute.",
+"id": "materiel-52bd1482"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Chaussons",
+"def": "Chaussures d'escalade très ajustées, à semelle de gomme adhérente, pour poser précisément le pied sur de petites prises.",
+"ex": "Avant chaque départ, il essuie ses chaussons pour garder l'adhérence.",
+"id": "materiel-95bb6570"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Magnésie",
+"def": "Poudre blanche qui sèche la transpiration des mains pour mieux tenir les prises.",
+"ex": "Elle plonge la main dans son sac à magnésie avant le pas difficile.",
+"id": "materiel-2b5ee423"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "À quoi sert la longe que le grimpeur garde au harnais ?",
+"a": "À s'attacher au relais en haut de la voie",
+"wrong": [
+"À porter son sac",
+"À mesurer la voie",
+"À s'attacher à l'assureur"
+],
+"note": "Au relais, on se vache avec la longe pendant qu'on installe la corde pour redescendre.",
+"id": "materiel-cc922dc0"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Grimper avec les pieds",
+"def": "Les jambes portent le poids du corps ; les bras surtout tiennent l'équilibre. On regarde où l'on pose le pied et on le pose précisément.",
+"ex": "Elle monte les pieds d'abord, puis se redresse sur ses jambes au lieu de tirer sur les bras.",
+"id": "technique-48482eba"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Bras tendus",
+"def": "Rester suspendu bras tendus plutôt que pliés, pour se reposer sur le squelette et économiser les muscles.",
+"ex": "Entre deux mouvements, il descend les hanches et laisse ses bras tendus pour récupérer.",
+"id": "technique-e604b01c"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Carre interne",
+"def": "Poser le pied sur la prise avec le bord intérieur du chausson, côté gros orteil : la position la plus stable.",
+"ex": "Sur la petite réglette, elle met la carre interne et pivote la hanche vers le mur.",
+"id": "technique-eb77752a"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Lolotte",
+"def": "Mouvement où l'on tourne le genou vers le bas et vers l'intérieur pour rapprocher la hanche de la paroi et allonger son bras.",
+"ex": "Dans le dévers, une lolotte lui fait gagner les dix centimètres qui manquaient.",
+"id": "technique-fb0e216a"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Crochet de talon",
+"def": "Poser le talon sur une prise au-dessus ou sur le côté et tirer avec la jambe comme avec un bras.",
+"ex": "Elle pose un crochet de talon sur le bac et se hisse sans forcer des bras.",
+"id": "technique-8022066c"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Jeté",
+"def": "Mouvement dynamique où l'on lâche toutes les prises (ou presque) pour attraper une prise hors de portée.",
+"ex": "Le bloc se termine par un jeté vers la dernière prise.",
+"id": "technique-b7de90fb"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Opposition",
+"def": "Pousser et tirer dans deux directions contraires pour tenir une position, par exemple les mains dans une fissure ou les pieds contre deux murs.",
+"ex": "Dans le dièdre, il tient en opposition, un pied sur chaque face.",
+"id": "technique-6681d4a4"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Lecture de voie",
+"def": "Repérer depuis le sol les prises, les mouvements, les repos et les passages difficiles avant de partir.",
+"ex": "Elle mime les mouvements au sol, puis montre à son assureur où est le passage délicat.",
+"id": "technique-313f4331"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "En escalade, quels membres doivent porter l'essentiel du poids du corps ?",
+"a": "Les jambes",
+"wrong": [
+"Les bras",
+"Les doigts",
+"Le dos"
+],
+"note": "Les jambes sont bien plus fortes que les bras : bien placer ses pieds économise beaucoup de force.",
+"id": "technique-1a0fcd31"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "Pour économiser ses bras entre deux mouvements, mieux vaut les garder…",
+"a": "Tendus",
+"wrong": [
+"Pliés à angle droit",
+"Collés au corps",
+"Au-dessus de la tête"
+],
+"note": "Bras tendus, on se repose sur le squelette et non sur les muscles.",
+"id": "technique-a4e941a1"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Moulinette",
+"def": "La corde passe déjà par le relais en haut de la voie : le grimpeur est assuré par le haut et chute très peu.",
+"ex": "Pour débuter, elle grimpe en moulinette avant d'essayer en tête.",
+"id": "vocab-6804039e"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Grimper en tête",
+"def": "Le grimpeur emmène la corde et la passe dans les points au fur et à mesure qu'il monte ; ses chutes sont plus longues.",
+"ex": "Il grimpe en tête pour la première fois et mousquetonne chaque point.",
+"id": "vocab-8542386f"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Relais",
+"def": "Ensemble de points solides en haut d'une voie (ou entre deux longueurs) où l'on s'attache et d'où l'on redescend.",
+"ex": "Arrivée au relais, elle se vache avec sa longe et crie « Bloque ! ».",
+"id": "vocab-8e55f7c8"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Mousquetonner",
+"def": "Passer la corde dans la dégaine accrochée au point d'assurage.",
+"ex": "Il mousquetonne avec une position stable, pas bras au bout de la tension.",
+"id": "vocab-4ea00ca1"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "À vue",
+"def": "Réussir une voie du premier coup, sans chute, sans l'avoir vue grimper ni avoir reçu de conseils.",
+"ex": "Elle a fait sa première 6b à vue.",
+"id": "vocab-7c286e7e"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Flash",
+"def": "Réussir une voie du premier coup, sans chute, mais après avoir eu des informations (conseils, vidéo, voir un autre grimpeur).",
+"ex": "Il a regardé son ami passer, puis l'a enchaînée en flash.",
+"id": "vocab-bf2c44e6"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Après travail",
+"def": "Réussir une voie après l'avoir essayée et répétée plusieurs fois, en apprenant les mouvements.",
+"ex": "Après trois séances de travail, elle enchaîne enfin son projet.",
+"id": "vocab-3f45f384"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Enchaîner",
+"def": "Réussir une voie d'un bout à l'autre sans chute ni repos sur la corde.",
+"ex": "Il a tout enchaîné, sans jamais s'asseoir dans le baudrier.",
+"id": "vocab-d959ccf8"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Dévers",
+"def": "Mur qui penche vers le grimpeur, plus raide que la verticale.",
+"ex": "Le dévers lui cuit les avant-bras en dix mouvements.",
+"id": "vocab-a8929859"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Dalle",
+"def": "Paroi moins raide que la verticale, où l'on grimpe surtout sur les pieds et l'adhérence.",
+"ex": "Sur la dalle, tout est dans l'équilibre et la confiance en ses pieds.",
+"id": "vocab-70f8b818"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Réglette",
+"def": "Prise fine et plate, où seules les premières phalanges tiennent.",
+"ex": "La voie n'offre que des réglettes : elle serre fort et monte vite.",
+"id": "vocab-7d66e944"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bac",
+"def": "Grosse prise franche, très facile à tenir.",
+"ex": "Après le passage dur, un bac permet de se reposer.",
+"id": "vocab-8c013abe"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bloc",
+"def": "Escalade sans corde sur des rochers ou des murs bas, au-dessus de tapis ou de crash pads.",
+"ex": "Ce soir, ils font du bloc : pas besoin de corde ni de partenaire d'assurage.",
+"id": "vocab-4525c3e8"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Dans la cotation française, quelle voie est la plus difficile ?",
+"a": "7a",
+"wrong": [
+"6c+",
+"6a",
+"5c"
+],
+"note": "La cotation française va du 3 au 9 ; chaque chiffre se découpe en a, b, c, avec parfois un « + ».",
+"id": "histoire-fcecdc8e"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle forêt près de Paris est célèbre dans le monde entier pour le bloc ?",
+"a": "Fontainebleau",
+"wrong": [
+"Rambouillet",
+"Compiègne",
+"Saint-Germain"
+],
+"note": "Les grimpeurs du monde entier disent souvent « Bleau ». Les circuits y sont repérés par des couleurs.",
+"id": "histoire-11420e1f"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "À quels Jeux olympiques l'escalade a-t-elle fait son entrée ?",
+"a": "Tokyo 2020",
+"wrong": [
+"Londres 2012",
+"Rio 2016",
+"Paris 2024"
+],
+"note": "Les Jeux de Tokyo se sont tenus en 2021. À Paris 2024, la vitesse a eu ses propres médailles, à côté du combiné bloc et difficulté.",
+"id": "histoire-5b56a948"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a gravi El Capitan, dans le parc de Yosemite, sans corde ni protection, en 2017 ?",
+"a": "Alex Honnold",
+"wrong": [
+"Adam Ondra",
+"Chris Sharma",
+"Tommy Caldwell"
+],
+"note": "Il a grimpé la voie Freerider, près de 900 mètres, en un peu moins de quatre heures. Le film « Free Solo » raconte cette ascension.",
+"id": "histoire-28dffb67"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle grimpeuse slovène a gagné l'or olympique en escalade à Tokyo puis à Paris ?",
+"a": "Janja Garnbret",
+"wrong": [
+"Brooke Raboutou",
+"Akiyo Noguchi",
+"Shauna Coxsey"
+],
+"note": "Elle a remporté les deux premiers titres olympiques féminins du combiné.",
+"id": "histoire-1b514829"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel grimpeur tchèque a réalisé en 2017 « Silence », en Norvège, première voie cotée 9c ?",
+"a": "Adam Ondra",
+"wrong": [
+"Alex Megos",
+"Jakob Schubert",
+"Stefano Ghisolfi"
+],
+"note": "La voie se trouve dans la grotte de Flatanger.",
+"id": "histoire-ca9ebb44"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle grimpeuse américaine a été la première à gravir « The Nose » d'El Capitan en libre, en 1993 ?",
+"a": "Lynn Hill",
+"wrong": [
+"Catherine Destivelle",
+"Beth Rodden",
+"Ashima Shiraishi"
+],
+"note": "Gravir « en libre » veut dire n'utiliser la corde que pour se protéger, pas pour progresser.",
+"id": "histoire-c8d59ed5"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel grimpeur français a rendu l'escalade célèbre avec le film « La vie au bout des doigts » (1982) ?",
+"a": "Patrick Edlinger",
+"wrong": [
+"Gaston Rébuffat",
+"Maurice Herzog",
+"Lionel Terray"
+],
+"note": "On l'y voit grimper sans corde sur les falaises de Provence : le film a donné envie de grimper à toute une génération.",
+"id": "histoire-e10e4d54"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1991,
+"event": "Wolfgang Güllich réussit « Action Directe », en Allemagne, première voie cotée 9a",
+"note": "Il s'entraînait sur une planche à barreaux qu'il avait inventée : le « campus board ».",
+"id": "histoire-29e12651"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 2017,
+"event": "Alex Honnold gravit El Capitan sans corde par la voie Freerider",
+"note": "Le film « Free Solo » a reçu l'Oscar du meilleur documentaire en 2019.",
+"id": "histoire-8f9cb1fe"
+}
+]
+}

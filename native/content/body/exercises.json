@@ -1,0 +1,1766 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "exercises": {
+  "presse": {
+   "name": "Presse à cuisses",
+   "place": "salle",
+   "muscles": "Cuisses, fessiers",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Dos et bassin bien collés au dossier, pieds à largeur de hanches au milieu de la plateforme.",
+    "Descends en pliant les genoux jusqu’à environ 90°, sans que le bas du dos décolle.",
+    "Pousse avec tout le pied, sans verrouiller complètement les genoux en haut."
+   ],
+   "cues": [
+    "Les genoux suivent la direction des pieds, sans rentrer vers l’intérieur.",
+    "Si le bassin s’enroule en bas, réduis l’amplitude."
+   ],
+   "alt": [
+    "hack",
+    "goblet"
+   ]
+  },
+  "hack": {
+   "name": "Hack squat (ou squat guidé)",
+   "place": "salle",
+   "muscles": "Cuisses, fessiers",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Dos contre le dossier, épaules sous les appuis, pieds légèrement devant toi.",
+    "Descends lentement jusqu’à ce que les cuisses soient à peu près parallèles.",
+    "Remonte en poussant dans les talons et le milieu du pied."
+   ],
+   "cues": [
+    "Garde le buste gainé.",
+    "Amplitude contrôlée plutôt que charge maximale."
+   ],
+   "alt": [
+    "presse",
+    "goblet"
+   ]
+  },
+  "goblet": {
+   "name": "Squat goblet",
+   "place": "both",
+   "muscles": "Cuisses, fessiers, gainage",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Tiens un haltère verticalement contre la poitrine, coudes vers le bas.",
+    "Pieds un peu plus larges que les hanches, pointes légèrement ouvertes.",
+    "Descends en poussant les genoux vers l’extérieur, buste droit, puis remonte."
+   ],
+   "cues": [
+    "Talons au sol tout le long.",
+    "Descends aussi bas que tu restes le dos droit."
+   ],
+   "alt": [
+    "presse",
+    "fente"
+   ]
+  },
+  "fente": {
+   "name": "Fente bulgare",
+   "place": "both",
+   "muscles": "Cuisses, fessiers, équilibre",
+   "kind": "reps",
+   "load": true,
+   "each": true,
+   "how": [
+    "Le pied arrière posé sur un banc ou une chaise, le pied avant à un grand pas devant.",
+    "Descends droit vers le sol jusqu’à ce que le genou arrière frôle le sol.",
+    "Remonte en poussant dans le talon avant. Fais toutes les répétitions d’un côté, puis de l’autre."
+   ],
+   "cues": [
+    "Le genou avant reste aligné avec le pied.",
+    "Commence sans charge, puis avec un haltère dans chaque main."
+   ],
+   "alt": [
+    "goblet"
+   ]
+  },
+  "rdl": {
+   "name": "Soulevé de terre jambes tendues (roumain) aux haltères",
+   "place": "both",
+   "muscles": "Ischio-jambiers, fessiers, bas du dos",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Debout, un haltère dans chaque main devant les cuisses, genoux légèrement fléchis.",
+    "Pousse les fesses vers l’arrière en gardant le dos plat ; les haltères glissent le long des jambes.",
+    "Descends jusqu’à sentir l’étirement derrière les cuisses, puis remonte en serrant les fessiers."
+   ],
+   "cues": [
+    "Le dos ne s’arrondit jamais.",
+    "C’est un mouvement de hanches, pas un squat."
+   ],
+   "alt": [
+    "legcurl",
+    "pont"
+   ]
+  },
+  "legcurl": {
+   "name": "Leg curl (machine)",
+   "place": "salle",
+   "muscles": "Ischio-jambiers",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Règle la machine pour que tes genoux soient alignés avec l’axe de rotation.",
+    "Plie les genoux en ramenant les talons vers les fesses.",
+    "Redescends lentement, en 2 à 3 secondes."
+   ],
+   "cues": [
+    "Le bassin reste plaqué.",
+    "Pas d’à-coups."
+   ],
+   "alt": [
+    "rdl"
+   ]
+  },
+  "legext": {
+   "name": "Leg extension (machine)",
+   "place": "salle",
+   "muscles": "Quadriceps",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Genoux alignés avec l’axe de la machine, le rouleau juste au-dessus des chevilles.",
+    "Tends les jambes en contrôlant.",
+    "Redescends lentement."
+   ],
+   "cues": [
+    "Garde les fesses sur le siège."
+   ],
+   "alt": [
+    "fente"
+   ]
+  },
+  "mollets": {
+   "name": "Mollets debout",
+   "place": "both",
+   "muscles": "Mollets",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Pointes de pieds sur une marche, talons dans le vide.",
+    "Monte le plus haut possible, tiens une seconde.",
+    "Descends lentement sous le niveau de la marche."
+   ],
+   "cues": [
+    "Amplitude complète, sans rebond."
+   ],
+   "alt": []
+  },
+  "pont": {
+   "name": "Pont fessier",
+   "place": "both",
+   "muscles": "Fessiers, ischio-jambiers",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Allongé sur le dos, genoux pliés, pieds à plat. Un haltère posé sur les hanches si tu veux de la charge.",
+    "Pousse dans les talons pour monter le bassin jusqu’à aligner épaules, hanches et genoux.",
+    "Serre les fessiers une seconde en haut, puis redescends."
+   ],
+   "cues": [
+    "Ne cambre pas le bas du dos : c’est le bassin qui monte."
+   ],
+   "alt": [
+    "rdl"
+   ]
+  },
+  "dcmachine": {
+   "name": "Développé poitrine (machine ou haltères)",
+   "place": "salle",
+   "muscles": "Pectoraux, triceps, épaules",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Règle le siège pour que les poignées soient à hauteur du milieu de la poitrine.",
+    "Omoplates serrées et basses, pousse vers l’avant en expirant.",
+    "Reviens lentement jusqu’à ce que les mains soient à hauteur de poitrine, pas plus loin."
+   ],
+   "cues": [
+    "Coudes à environ 45° du corps, pas à 90°.",
+    "Pour l’épaule : pas besoin de descendre très bas ; garde une amplitude confortable."
+   ],
+   "alt": [
+    "dch",
+    "pompes"
+   ]
+  },
+  "dch": {
+   "name": "Développé couché aux haltères",
+   "place": "both",
+   "muscles": "Pectoraux, triceps, épaules",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Allongé sur un banc (ou au sol à la maison), un haltère dans chaque main au-dessus de la poitrine.",
+    "Descends les haltères sur les côtés de la poitrine, coudes à environ 45°.",
+    "Pousse en rapprochant légèrement les haltères en haut."
+   ],
+   "cues": [
+    "Au sol, les coudes s’arrêtent au contact du sol : c’est une amplitude sûre pour l’épaule.",
+    "Omoplates serrées."
+   ],
+   "alt": [
+    "dcmachine",
+    "pompes"
+   ]
+  },
+  "incline": {
+   "name": "Développé incliné aux haltères",
+   "place": "salle",
+   "muscles": "Haut des pectoraux, épaules",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Banc incliné à environ 30°.",
+    "Haltères au-dessus du haut de la poitrine, prise neutre ou légèrement tournée.",
+    "Descends contrôlé, pousse en expirant."
+   ],
+   "cues": [
+    "Une prise neutre (paumes face à face) est souvent plus confortable pour l’épaule."
+   ],
+   "alt": [
+    "dch"
+   ]
+  },
+  "pompes": {
+   "name": "Pompes",
+   "place": "both",
+   "muscles": "Pectoraux, triceps, gainage",
+   "kind": "reps",
+   "load": false,
+   "how": [
+    "Mains un peu plus larges que les épaules, corps gainé en planche.",
+    "Descends la poitrine vers le sol, coudes à environ 45°.",
+    "Pousse en gardant le corps droit."
+   ],
+   "cues": [
+    "Trop dur : mains sur une chaise ou sur un banc.",
+    "Trop facile : pieds surélevés ou tempo lent."
+   ],
+   "alt": [
+    "dch"
+   ]
+  },
+  "devepaule": {
+   "name": "Développé épaules aux haltères (assis)",
+   "place": "both",
+   "muscles": "Épaules, triceps",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Assis, dos appuyé, haltères à hauteur d’épaules, paumes face à face ou légèrement vers l’avant.",
+    "Pousse au-dessus de la tête sans cambrer.",
+    "Redescends à hauteur du menton."
+   ],
+   "cues": [
+    "Toujours devant la tête, jamais derrière la nuque.",
+    "Commence léger : c’est un mouvement qui sollicite beaucoup l’épaule."
+   ],
+   "alt": [
+    "laterales"
+   ]
+  },
+  "laterales": {
+   "name": "Élévations latérales",
+   "place": "both",
+   "muscles": "Épaules (deltoïdes moyens)",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Debout, haltères légers le long du corps, coudes très légèrement pliés.",
+    "Monte les bras sur les côtés jusqu’à hauteur d’épaules, légèrement en avant du corps.",
+    "Redescends en 2 à 3 secondes."
+   ],
+   "cues": [
+    "Pas plus haut que les épaules.",
+    "Pas d’élan avec le dos."
+   ],
+   "alt": []
+  },
+  "triceps": {
+   "name": "Extension triceps (poulie ou élastique)",
+   "place": "both",
+   "muscles": "Triceps",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Coudes collés au corps, mains sur la corde ou l’élastique accroché en hauteur.",
+    "Tends les bras vers le bas.",
+    "Remonte lentement jusqu’à ce que les avant-bras soient horizontaux."
+   ],
+   "cues": [
+    "Les coudes ne bougent pas."
+   ],
+   "alt": []
+  },
+  "tirvert": {
+   "name": "Tirage vertical (poulie haute)",
+   "place": "salle",
+   "muscles": "Dos (grand dorsal), biceps",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Assis, cuisses bloquées, prise un peu plus large que les épaules.",
+    "Tire la barre vers le haut de la poitrine en abaissant les omoplates.",
+    "Remonte en contrôlant jusqu’à bras presque tendus."
+   ],
+   "cues": [
+    "Toujours devant, jamais derrière la nuque.",
+    "Une prise neutre (poignées parallèles) ménage l’épaule."
+   ],
+   "alt": [
+    "tractions",
+    "rowingh"
+   ]
+  },
+  "tractions": {
+   "name": "Tractions (ou tractions assistées)",
+   "place": "salle",
+   "muscles": "Dos, biceps",
+   "kind": "reps",
+   "load": false,
+   "how": [
+    "Suspendu à la barre, épaules engagées vers le bas.",
+    "Tire la poitrine vers la barre.",
+    "Redescends lentement jusqu’à bras presque tendus."
+   ],
+   "cues": [
+    "Machine d’assistance ou élastique si besoin."
+   ],
+   "alt": [
+    "tirvert"
+   ]
+  },
+  "rowingm": {
+   "name": "Rowing assis (machine ou poulie)",
+   "place": "salle",
+   "muscles": "Dos (milieu), arrière des épaules",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Assis, buste droit, bras tendus devant.",
+    "Tire les poignées vers le ventre en serrant les omoplates.",
+    "Reviens lentement en laissant les omoplates s’écarter."
+   ],
+   "cues": [
+    "Le buste ne bascule pas d’avant en arrière."
+   ],
+   "alt": [
+    "rowingh"
+   ]
+  },
+  "rowingh": {
+   "name": "Rowing haltère un bras",
+   "place": "both",
+   "muscles": "Dos, biceps",
+   "kind": "reps",
+   "load": true,
+   "each": true,
+   "how": [
+    "Une main et un genou sur un banc ou une chaise, dos plat.",
+    "Tire l’haltère vers la hanche, coude près du corps.",
+    "Redescends en étirant le dos. Toutes les répétitions d’un côté, puis l’autre."
+   ],
+   "cues": [
+    "Pense à amener le coude vers la poche arrière."
+   ],
+   "alt": [
+    "rowingm",
+    "rowelast"
+   ]
+  },
+  "rowelast": {
+   "name": "Rowing à l’élastique",
+   "place": "maison",
+   "muscles": "Dos, arrière des épaules",
+   "kind": "reps",
+   "load": false,
+   "how": [
+    "Élastique accroché à hauteur de poitrine (porte, poteau).",
+    "Tire vers le ventre en serrant les omoplates.",
+    "Reviens lentement."
+   ],
+   "cues": [
+    "Recule pour augmenter la tension."
+   ],
+   "alt": [
+    "rowingh"
+   ]
+  },
+  "facepull": {
+   "name": "Face pull (poulie ou élastique)",
+   "place": "both",
+   "muscles": "Arrière des épaules, coiffe des rotateurs, haut du dos",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Corde ou élastique accroché à hauteur du visage.",
+    "Tire vers le visage en écartant les mains, coudes hauts.",
+    "Termine mains de chaque côté de la tête, comme pour montrer tes biceps. Reviens lentement."
+   ],
+   "cues": [
+    "Charge légère, mouvement propre : c’est un exercice de santé de l’épaule."
+   ],
+   "alt": [
+    "ytw"
+   ]
+  },
+  "curl": {
+   "name": "Curl biceps aux haltères",
+   "place": "both",
+   "muscles": "Biceps",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Debout, haltères le long du corps, paumes vers l’avant.",
+    "Plie les coudes sans les avancer.",
+    "Redescends lentement."
+   ],
+   "cues": [
+    "Pas d’élan avec le dos."
+   ],
+   "alt": []
+  },
+  "planche": {
+   "name": "Gainage (planche)",
+   "place": "both",
+   "muscles": "Abdominaux, gainage",
+   "kind": "time",
+   "how": [
+    "Sur les avant-bras et les pointes de pieds, coudes sous les épaules.",
+    "Corps aligné de la tête aux talons, fessiers serrés.",
+    "Respire normalement."
+   ],
+   "cues": [
+    "Arrête dès que le bas du dos se creuse."
+   ],
+   "alt": [
+    "deadbug"
+   ]
+  },
+  "deadbug": {
+   "name": "Dead bug",
+   "place": "both",
+   "muscles": "Abdominaux profonds",
+   "kind": "reps",
+   "load": false,
+   "how": [
+    "Sur le dos, bras tendus vers le plafond, hanches et genoux à 90°.",
+    "Tends lentement un bras derrière la tête et la jambe opposée, sans que le bas du dos décolle.",
+    "Reviens et alterne."
+   ],
+   "cues": [
+    "Lent et contrôlé ; compte un côté et l’autre comme une répétition."
+   ],
+   "alt": [
+    "planche"
+   ]
+  },
+  "pallof": {
+   "name": "Pallof press (élastique ou poulie)",
+   "place": "both",
+   "muscles": "Gainage anti-rotation",
+   "kind": "reps",
+   "load": false,
+   "each": true,
+   "how": [
+    "De profil par rapport à l’ancrage, élastique tenu à deux mains contre la poitrine.",
+    "Tends les bras devant toi sans laisser le buste tourner.",
+    "Ramène. Toutes les répétitions d’un côté, puis l’autre."
+   ],
+   "cues": [
+    "Plus tu t’éloignes, plus c’est dur."
+   ],
+   "alt": [
+    "planche"
+   ]
+  },
+  "re_elast": {
+   "name": "Rotation externe à l’élastique",
+   "place": "both",
+   "muscles": "Coiffe des rotateurs (rotateurs externes)",
+   "kind": "reps",
+   "load": false,
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "Élastique accroché à hauteur du coude, coude plié à 90° et collé au corps (une serviette roulée entre le coude et le flanc aide).",
+    "Tourne l’avant-bras vers l’extérieur sans décoller le coude.",
+    "Reviens lentement en 2 à 3 secondes."
+   ],
+   "cues": [
+    "Petite amplitude, sans douleur.",
+    "Le coude reste collé : c’est tout l’intérêt."
+   ],
+   "alt": [
+    "re_cote"
+   ]
+  },
+  "ri_elast": {
+   "name": "Rotation interne à l’élastique",
+   "place": "both",
+   "muscles": "Coiffe des rotateurs (sous-scapulaire)",
+   "kind": "reps",
+   "load": false,
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "Élastique accroché à hauteur du coude, du côté de l’épaule travaillée, coude plié à 90° et collé au corps.",
+    "Ramène l’avant-bras vers le ventre.",
+    "Reviens lentement."
+   ],
+   "cues": [
+    "Le sous-scapulaire est le muscle que traverse la butée : le renforcer en douceur est utile."
+   ],
+   "alt": []
+  },
+  "re_cote": {
+   "name": "Rotation externe couché sur le côté",
+   "place": "both",
+   "muscles": "Coiffe des rotateurs",
+   "kind": "reps",
+   "load": true,
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "Allongé sur le côté gauche pour travailler l’épaule droite, coude droit plié à 90° posé sur le flanc.",
+    "Avec un haltère très léger (1 à 3 kg), tourne l’avant-bras vers le plafond.",
+    "Redescends lentement."
+   ],
+   "cues": [
+    "Léger : la coiffe se travaille avec des petites charges et beaucoup de contrôle."
+   ],
+   "alt": [
+    "re_elast"
+   ]
+  },
+  "ytw": {
+   "name": "Y-T-W allongé sur le ventre",
+   "place": "both",
+   "muscles": "Haut du dos, stabilisateurs de l’omoplate",
+   "kind": "reps",
+   "load": false,
+   "shoulder": true,
+   "how": [
+    "Allongé sur le ventre (sur un banc incliné ou au sol), front posé, pouces vers le plafond.",
+    "Monte les bras en Y, puis en T, puis en W (coudes pliés), en serrant les omoplates à chaque fois.",
+    "Tiens une seconde en haut de chaque position. Un Y + un T + un W = une répétition."
+   ],
+   "cues": [
+    "Sans poids au début, puis avec 0,5 à 1 kg.",
+    "Monte seulement aussi haut que c’est confortable."
+   ],
+   "alt": [
+    "facepull"
+   ]
+  },
+  "wallslide": {
+   "name": "Glissements au mur (wall slides)",
+   "place": "both",
+   "muscles": "Dentelé, trapèzes inférieurs",
+   "kind": "reps",
+   "load": false,
+   "shoulder": true,
+   "how": [
+    "Face au mur, avant-bras posés dessus, coudes à hauteur d’épaules.",
+    "Fais glisser les avant-bras vers le haut en poussant légèrement dans le mur, les omoplates s’écartent et montent.",
+    "Redescends lentement."
+   ],
+   "cues": [
+    "Ne hausse pas les épaules vers les oreilles."
+   ],
+   "alt": [
+    "pushplus"
+   ]
+  },
+  "pushplus": {
+   "name": "Pompes « plus » (push-up plus)",
+   "place": "both",
+   "muscles": "Dentelé antérieur (stabilité de l’omoplate)",
+   "kind": "reps",
+   "load": false,
+   "shoulder": true,
+   "how": [
+    "En position de pompe (ou sur les genoux, ou contre un mur), bras tendus.",
+    "Sans plier les coudes, laisse la poitrine descendre entre les omoplates, puis pousse le sol loin de toi en arrondissant légèrement le haut du dos.",
+    "C’est un tout petit mouvement, fait par les omoplates."
+   ],
+   "cues": [
+    "Les coudes restent tendus tout le temps."
+   ],
+   "alt": [
+    "wallslide"
+   ]
+  },
+  "crossbody": {
+   "name": "Étirement de l’arrière de l’épaule (bras croisé)",
+   "place": "both",
+   "muscles": "Arrière de l’épaule",
+   "kind": "time",
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "Amène le bras droit devant toi, à hauteur de poitrine, vers l’épaule gauche.",
+    "Avec la main gauche, appuie doucement au-dessus du coude.",
+    "Garde l’épaule droite basse, respire, puis change de côté."
+   ],
+   "cues": [
+    "Étirement doux, jamais douloureux."
+   ],
+   "alt": []
+  },
+  "pecdoux": {
+   "name": "Étirement doux des pectoraux",
+   "place": "both",
+   "muscles": "Pectoraux, avant de l’épaule",
+   "kind": "time",
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "Avant-bras posé dans l’encadrement d’une porte, coude un peu plus bas que l’épaule.",
+    "Avance légèrement le buste jusqu’à sentir un étirement léger dans la poitrine.",
+    "Respire et relâche, puis change de côté."
+   ],
+   "cues": [
+    "Coude plus bas que l’épaule et sans forcer : on évite d’étirer fort l’avant de l’épaule opérée, bras en arrière et tourné vers l’extérieur."
+   ],
+   "alt": []
+  },
+  "thoracique": {
+   "name": "Rotation thoracique à quatre pattes",
+   "place": "both",
+   "muscles": "Mobilité du haut du dos",
+   "kind": "reps",
+   "load": false,
+   "each": true,
+   "shoulder": true,
+   "how": [
+    "À quatre pattes, une main derrière la tête.",
+    "Tourne le buste pour amener le coude vers le plafond en suivant du regard.",
+    "Reviens en amenant le coude vers le bras d’appui. Toutes les répétitions d’un côté, puis l’autre."
+   ],
+   "cues": [
+    "Le bassin ne bouge pas : c’est le haut du dos qui tourne."
+   ],
+   "alt": []
+  },
+  "pendule": {
+   "name": "Cercles de bras et balancements",
+   "place": "both",
+   "muscles": "Échauffement de l’épaule",
+   "kind": "time",
+   "shoulder": true,
+   "how": [
+    "Debout, fais de petits cercles avec les bras tendus, vers l’avant puis vers l’arrière.",
+    "Agrandis progressivement les cercles.",
+    "Termine par quelques balancements croisés devant la poitrine."
+   ],
+   "cues": [
+    "Toujours dans une amplitude confortable."
+   ],
+   "alt": []
+  },
+  "corde": {
+   "name": "Mobilité générale (genoux, hanches, chevilles)",
+   "place": "both",
+   "muscles": "Échauffement général",
+   "kind": "time",
+   "how": [
+    "Cercles de chevilles, de genoux et de hanches.",
+    "Quelques squats sans charge et fentes lentes.",
+    "Termine par une minute de marche rapide sur place ou de vélo."
+   ],
+   "cues": [
+    "Il faut avoir un peu chaud avant de commencer les séries."
+   ],
+   "alt": []
+  },
+  "squat_pdc": {
+   "name": "Squat au poids du corps",
+   "place": "both",
+   "muscles": "Cuisses, fessiers",
+   "kind": "reps",
+   "load": false,
+   "nogear": true,
+   "how": [
+    "Pieds un peu plus larges que les hanches, pointes légèrement ouvertes, bras tendus devant.",
+    "Descends en poussant les fesses en arrière, comme pour t’asseoir sur une chaise basse.",
+    "Remonte en poussant dans les talons."
+   ],
+   "cues": [
+    "Talons au sol, genoux dans l’axe des pieds.",
+    "Descends aussi bas que ton dos reste droit."
+   ],
+   "alt": [
+    "chaise"
+   ]
+  },
+  "fentes_alt": {
+   "name": "Fentes alternées",
+   "place": "both",
+   "muscles": "Cuisses, fessiers, équilibre",
+   "kind": "reps",
+   "load": false,
+   "nogear": true,
+   "each": true,
+   "how": [
+    "Debout, fais un grand pas en avant.",
+    "Descends jusqu’à ce que le genou arrière frôle le sol.",
+    "Pousse sur le pied avant pour revenir, puis change de jambe."
+   ],
+   "cues": [
+    "Buste droit.",
+    "Le genou avant reste au-dessus de la cheville."
+   ],
+   "alt": [
+    "squat_pdc"
+   ]
+  },
+  "chaise": {
+   "name": "Chaise contre le mur",
+   "place": "both",
+   "muscles": "Cuisses",
+   "kind": "time",
+   "nogear": true,
+   "how": [
+    "Dos contre un mur, descends jusqu’à avoir les cuisses presque parallèles au sol.",
+    "Genoux au-dessus des chevilles, bras le long du corps.",
+    "Tiens la position en respirant."
+   ],
+   "cues": [
+    "Si les genoux tirent, remonte un peu."
+   ],
+   "alt": [
+    "squat_pdc"
+   ]
+  },
+  "gainage_lat": {
+   "name": "Gainage latéral",
+   "place": "both",
+   "muscles": "Obliques, épaules, gainage",
+   "kind": "time",
+   "nogear": true,
+   "each": true,
+   "how": [
+    "Allongé sur le côté, appui sur l’avant-bras, coude sous l’épaule.",
+    "Soulève le bassin pour former une ligne droite de la tête aux pieds.",
+    "Tiens, puis change de côté."
+   ],
+   "cues": [
+    "Version facile : genoux au sol.",
+    "Côté épaule sensible : arrête si l’appui gêne."
+   ],
+   "alt": [
+    "planche"
+   ]
+  },
+  "superman": {
+   "name": "Superman",
+   "place": "both",
+   "muscles": "Bas du dos, fessiers, haut du dos",
+   "kind": "reps",
+   "load": false,
+   "nogear": true,
+   "how": [
+    "Allongé sur le ventre, bras tendus devant.",
+    "Soulève en même temps bras, poitrine et jambes de quelques centimètres.",
+    "Tiens deux secondes, puis redescends doucement."
+   ],
+   "cues": [
+    "Regard vers le sol, nuque longue.",
+    "Petite amplitude, sans forcer sur le bas du dos."
+   ],
+   "alt": [
+    "pont"
+   ]
+  },
+  "mountain": {
+   "name": "Mountain climbers",
+   "place": "both",
+   "muscles": "Gainage, cardio",
+   "kind": "time",
+   "nogear": true,
+   "how": [
+    "En position de pompe, bras tendus, mains sous les épaules.",
+    "Ramène un genou vers la poitrine, puis l’autre, en alternant.",
+    "Garde le bassin bas et le dos plat."
+   ],
+   "cues": [
+    "Commence lentement, accélère quand le mouvement est propre."
+   ],
+   "alt": [
+    "jumping"
+   ]
+  },
+  "jumping": {
+   "name": "Jumping jacks",
+   "place": "both",
+   "muscles": "Cardio, échauffement",
+   "kind": "time",
+   "nogear": true,
+   "how": [
+    "Debout, pieds joints, bras le long du corps.",
+    "Saute en écartant les pieds et en montant les bras sur les côtés.",
+    "Saute pour revenir à la position de départ, en rythme."
+   ],
+   "cues": [
+    "Version sans saut : écarte un pied après l’autre."
+   ],
+   "alt": [
+    "mountain"
+   ]
+  },
+  "ange_mur": {
+   "name": "L’ange dos au mur (wall angel)",
+   "place": "both",
+   "muscles": "Trapèzes inférieurs, rhomboïdes, mobilité des épaules",
+   "kind": "reps",
+   "load": false,
+   "shoulder": true,
+   "stretch": true,
+   "how": [
+    "Dos au mur, pieds à une quinzaine de centimètres, genoux légèrement fléchis. Bas du dos, haut du dos et arrière de la tête touchent le mur.",
+    "Bras en « W » (cactus) contre le mur, coudes un peu sous les épaules, dos des mains vers le mur sans forcer.",
+    "Fais glisser les bras vers le haut en « Y » lentement en 3 secondes, puis redescends en 3 secondes en serrant doucement les omoplates vers le bas."
+   ],
+   "cues": [
+    "Garde le bas du dos collé : s’il se creuse, monte moins haut.",
+    "Épaule opérée : arrête la montée avant toute douleur ou sensation d’instabilité. Les mains n’ont pas besoin de toucher le mur.",
+    "Pas de mur ? Fais-le allongé sur le dos au sol, c’est plus doux."
+   ],
+   "alt": [
+    "wallslide"
+   ]
+  },
+  "ecartes_elast": {
+   "name": "Écartés à l’élastique (band pull-apart)",
+   "place": "both",
+   "muscles": "Arrière des épaules, rhomboïdes",
+   "kind": "reps",
+   "load": false,
+   "shoulder": true,
+   "how": [
+    "Debout, bras tendus devant toi à hauteur de poitrine, un élastique léger tenu à largeur d’épaules.",
+    "Écarte les mains en ouvrant la poitrine jusqu’à ce que l’élastique touche presque le sternum.",
+    "Reviens lentement en 2 secondes."
+   ],
+   "cues": [
+    "Les épaules restent basses, loin des oreilles.",
+    "Pas d’élastique ? Fais le même geste à vide en serrant fort les omoplates 2 secondes."
+   ],
+   "alt": [
+    "etir_omoplates"
+   ]
+  },
+  "serre_omo": {
+   "name": "Serrer les omoplates (assis)",
+   "place": "both",
+   "muscles": "Rhomboïdes, trapèze moyen",
+   "kind": "reps",
+   "load": false,
+   "how": [
+    "Assis au bord de la chaise, dos droit, bras le long du corps.",
+    "Rapproche les omoplates l’une de l’autre et vers le bas, comme pour pincer un crayon entre elles.",
+    "Tiens 5 secondes, relâche complètement."
+   ],
+   "cues": [
+    "Le menton reste rentré : ne pousse pas la tête en avant.",
+    "À faire chaque heure devant l’écran."
+   ],
+   "alt": [
+    "ecartes_elast"
+   ]
+  },
+  "mains_dos": {
+   "name": "Ouverture de poitrine, mains dans le dos",
+   "place": "both",
+   "muscles": "Pectoraux, avant des épaules",
+   "kind": "time",
+   "stretch": true,
+   "shoulder": true,
+   "how": [
+    "Debout, croise les doigts dans le bas du dos (ou tiens une serviette si les mains ne se rejoignent pas).",
+    "Tire doucement les épaules en arrière et vers le bas, poitrine vers l’avant.",
+    "Lève à peine les mains, sans plier le buste, et respire lentement."
+   ],
+   "cues": [
+    "Étirement doux devant l’épaule, jamais de douleur dans l’articulation.",
+    "Épaule opérée : préfère la version serviette et reste bas."
+   ],
+   "alt": [
+    "pecdoux"
+   ]
+  },
+  "respi_ventre": {
+   "name": "Respiration ventrale lente",
+   "place": "both",
+   "muscles": "Diaphragme (relâche les trapèzes)",
+   "kind": "time",
+   "stretch": true,
+   "how": [
+    "Allongé ou assis, une main sur le ventre, une sur la poitrine.",
+    "Inspire 4 secondes par le nez en gonflant le ventre : la main du haut ne bouge presque pas.",
+    "Expire 6 secondes par la bouche, épaules qui tombent."
+   ],
+   "cues": [
+    "Quand on stresse, on respire avec le haut de la poitrine et les trapèzes travaillent sans arrêt : cette respiration les met au repos."
+   ],
+   "alt": []
+  },
+  "chin_tuck": {
+   "name": "Rentrer le menton (double menton)",
+   "place": "both",
+   "muscles": "Muscles profonds du cou",
+   "kind": "reps",
+   "load": false,
+   "stretch": true,
+   "how": [
+    "Assis ou debout, dos droit, regard à l’horizontale.",
+    "Recule la tête vers l’arrière, comme pour faire un double menton, sans baisser le regard.",
+    "Tiens 5 secondes en sentant l’arrière de la nuque s’allonger, puis relâche."
+   ],
+   "cues": [
+    "La tête glisse en arrière, elle ne bascule pas vers le bas.",
+    "Idéal toutes les heures devant l’écran."
+   ],
+   "alt": []
+  },
+  "etir_trap": {
+   "name": "Étirement du trapèze (côté du cou)",
+   "place": "both",
+   "muscles": "Trapèze supérieur",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Assis, attrape le bord de la chaise avec la main droite pour bloquer l’épaule en bas.",
+    "Penche l’oreille gauche vers l’épaule gauche.",
+    "Pose la main gauche sur la tête, sans tirer : son poids suffit. Respire lentement, puis change de côté."
+   ],
+   "cues": [
+    "Tu dois sentir le côté du cou s’étirer, jamais une douleur ou un fourmillement dans le bras.",
+    "Expire longuement : le muscle se relâche à l’expiration."
+   ],
+   "alt": [
+    "etir_elev"
+   ]
+  },
+  "etir_elev": {
+   "name": "Étirement de l’élévateur de l’omoplate",
+   "place": "both",
+   "muscles": "Élévateur de la scapula (arrière du cou)",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Assis, main droite sous la cuisse ou au bord de la chaise.",
+    "Tourne la tête d’environ 45° vers la gauche, puis baisse le nez vers l’aisselle gauche.",
+    "Main gauche posée sur l’arrière de la tête, sans tirer. Respire, puis change de côté."
+   ],
+   "cues": [
+    "C’est souvent LE muscle du « nœud » au-dessus de l’omoplate.",
+    "Doux et lent."
+   ],
+   "alt": [
+    "etir_trap"
+   ]
+  },
+  "etir_omoplates": {
+   "name": "Étirement entre les omoplates",
+   "place": "both",
+   "muscles": "Rhomboïdes, trapèze moyen",
+   "kind": "time",
+   "stretch": true,
+   "how": [
+    "Debout ou assis, croise les bras devant toi comme pour te serrer dans tes bras, mains sur les omoplates.",
+    "Arrondis le haut du dos et baisse doucement la tête.",
+    "Respire en gonflant le dos : tu sens l’espace entre les omoplates s’ouvrir."
+   ],
+   "cues": [
+    "Variante : mains jointes devant, bras tendus, pousse loin devant en arrondissant le dos."
+   ],
+   "alt": [
+    "thoracique"
+   ]
+  },
+  "ext_thor": {
+   "name": "Extension du haut du dos sur serviette roulée",
+   "place": "both",
+   "muscles": "Mobilité du haut du dos",
+   "kind": "time",
+   "stretch": true,
+   "how": [
+    "Roule une serviette serrée (ou un rouleau de massage) et pose-la sous le haut du dos, à hauteur des omoplates.",
+    "Allongé, mains derrière la tête pour soutenir la nuque, fesses au sol.",
+    "Laisse le haut du dos s’ouvrir par-dessus le rouleau en respirant. Déplace-le de quelques centimètres et recommence."
+   ],
+   "cues": [
+    "Jamais sous le bas du dos ni sous la nuque.",
+    "Compense des heures penché sur un écran."
+   ],
+   "alt": [
+    "thoracique"
+   ]
+  },
+  "cercles_ep": {
+   "name": "Haussements et cercles d’épaules",
+   "place": "both",
+   "muscles": "Trapèzes, mobilité",
+   "kind": "reps",
+   "load": false,
+   "stretch": true,
+   "how": [
+    "Debout, bras relâchés.",
+    "Monte les épaules vers les oreilles, tire-les en arrière, puis laisse-les tomber en bas.",
+    "Fais de grands cercles lents, puis inverse le sens."
+   ],
+   "cues": [
+    "Laisse vraiment tomber les épaules à la fin : on apprend au trapèze à se relâcher."
+   ],
+   "alt": []
+  },
+  "shrug": {
+   "name": "Haussements d’épaules aux haltères (shrugs)",
+   "place": "both",
+   "muscles": "Trapèzes",
+   "kind": "reps",
+   "load": true,
+   "how": [
+    "Debout, un haltère dans chaque main, bras tendus le long du corps.",
+    "Monte les épaules vers les oreilles, tiens une seconde.",
+    "Redescends lentement, en 2 à 3 secondes, jusqu’en bas."
+   ],
+   "cues": [
+    "Pas de rotation des épaules : juste monter et descendre.",
+    "Renforcer le trapèze soulage souvent mieux les douleurs de nuque que l’étirer seul."
+   ],
+   "alt": [
+    "facepull"
+   ]
+  },
+  "chat_vache": {
+   "name": "Dos rond, dos creux (chat-vache)",
+   "place": "both",
+   "muscles": "Mobilité de toute la colonne",
+   "kind": "reps",
+   "load": false,
+   "stretch": true,
+   "how": [
+    "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+    "En expirant, arrondis tout le dos vers le plafond et rentre le menton.",
+    "En inspirant, creuse doucement le dos et regarde devant toi."
+   ],
+   "cues": [
+    "Lent et fluide, vertèbre par vertèbre."
+   ],
+   "alt": []
+  },
+  "genoux_poitrine": {
+   "name": "Genoux contre la poitrine",
+   "place": "both",
+   "muscles": "Bas du dos",
+   "kind": "time",
+   "stretch": true,
+   "how": [
+    "Allongé sur le dos.",
+    "Ramène les deux genoux vers la poitrine et entoure-les avec les bras.",
+    "Respire et laisse le bas du dos s’étaler au sol. Tu peux te balancer doucement."
+   ],
+   "cues": [
+    "Le bas du dos reste détendu, les épaules au sol."
+   ],
+   "alt": [
+    "chat_vache"
+   ]
+  },
+  "etir_psoas": {
+   "name": "Étirement de l’avant de la hanche (fente basse)",
+   "place": "both",
+   "muscles": "Fléchisseurs de hanche (psoas)",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Un genou au sol (sur un coussin), l’autre pied devant, genou à 90°.",
+    "Serre la fesse du côté du genou au sol et bascule légèrement le bassin vers l’arrière.",
+    "Avance un peu le bassin jusqu’à sentir l’avant de la hanche s’étirer. Change de côté."
+   ],
+   "cues": [
+    "Ne creuse pas le bas du dos.",
+    "Utile quand on est assis longtemps et que le bas du dos tire."
+   ],
+   "alt": []
+  },
+  "etir_fessier": {
+   "name": "Étirement du fessier (en 4)",
+   "place": "both",
+   "muscles": "Fessiers, piriforme",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Allongé sur le dos, pose la cheville droite sur le genou gauche.",
+    "Attrape l’arrière de la cuisse gauche et ramène-la vers toi.",
+    "Tu sens la fesse droite s’étirer. Respire, puis change de côté."
+   ],
+   "cues": [
+    "Garde la tête et les épaules posées au sol."
+   ],
+   "alt": []
+  },
+  "etir_ischio": {
+   "name": "Étirement de l’arrière de la cuisse",
+   "place": "both",
+   "muscles": "Ischio-jambiers",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Allongé sur le dos, une serviette ou un élastique sous le pied droit.",
+    "Monte la jambe tendue jusqu’à sentir l’arrière de la cuisse s’étirer.",
+    "L’autre jambe reste allongée au sol. Respire, puis change de côté."
+   ],
+   "cues": [
+    "Le dos reste à plat : mieux vaut un genou un peu plié qu’un dos rond."
+   ],
+   "alt": []
+  },
+  "etir_quad": {
+   "name": "Étirement de l’avant de la cuisse",
+   "place": "both",
+   "muscles": "Quadriceps",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Debout, une main contre un mur.",
+    "Attrape la cheville droite et ramène le talon vers la fesse.",
+    "Genoux côte à côte, bassin légèrement basculé vers l’arrière. Change de côté."
+   ],
+   "cues": [
+    "Ne cambre pas."
+   ],
+   "alt": []
+  },
+  "etir_mollet": {
+   "name": "Étirement du mollet contre un mur",
+   "place": "both",
+   "muscles": "Mollets",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Face au mur, mains dessus, un pied en arrière, jambe tendue.",
+    "Garde le talon arrière au sol et avance le bassin vers le mur.",
+    "Puis plie un peu le genou arrière pour étirer le bas du mollet. Change de côté."
+   ],
+   "cues": [
+    "Le pied arrière pointe droit vers le mur."
+   ],
+   "alt": []
+  },
+  "etir_avbras": {
+   "name": "Étirement des avant-bras",
+   "place": "both",
+   "muscles": "Avant-bras, poignets",
+   "kind": "time",
+   "stretch": true,
+   "how": [
+    "Bras tendu devant, paume vers le haut.",
+    "Avec l’autre main, tire doucement les doigts vers le bas, puis retourne la main et fais pareil paume vers le bas.",
+    "Change de bras."
+   ],
+   "cues": [
+    "Utile après les tractions, l’escalade ou beaucoup de clavier."
+   ],
+   "alt": []
+  },
+  "etir_triceps": {
+   "name": "Étirement du triceps",
+   "place": "both",
+   "muscles": "Triceps",
+   "kind": "time",
+   "each": true,
+   "stretch": true,
+   "how": [
+    "Monte le bras gauche, plie le coude et laisse la main descendre dans le dos.",
+    "Avec la main droite, pousse doucement le coude vers l’arrière.",
+    "Change de côté."
+   ],
+   "cues": [
+    "Côté épaule opérée : seulement si c’est confortable, sans forcer."
+   ],
+   "alt": []
+  }
+ },
+ "targets": {
+  "presse": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "hamstring",
+    "adductor",
+    "calves"
+   ]
+  },
+  "hack": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "adductor",
+    "hamstring"
+   ]
+  },
+  "goblet": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "adductor",
+    "abs",
+    "lower-back"
+   ]
+  },
+  "fente": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "hamstring",
+    "adductor",
+    "calves"
+   ]
+  },
+  "rdl": {
+   "p": [
+    "hamstring",
+    "gluteal"
+   ],
+   "s": [
+    "lower-back",
+    "forearm",
+    "trapezius"
+   ]
+  },
+  "legcurl": {
+   "p": [
+    "hamstring"
+   ],
+   "s": [
+    "calves"
+   ]
+  },
+  "legext": {
+   "p": [
+    "quadriceps"
+   ],
+   "s": []
+  },
+  "mollets": {
+   "p": [
+    "calves",
+    "left-soleus",
+    "right-soleus"
+   ],
+   "s": []
+  },
+  "pont": {
+   "p": [
+    "gluteal"
+   ],
+   "s": [
+    "hamstring",
+    "lower-back"
+   ]
+  },
+  "dcmachine": {
+   "p": [
+    "chest"
+   ],
+   "s": [
+    "front-deltoids",
+    "triceps"
+   ]
+  },
+  "dch": {
+   "p": [
+    "chest"
+   ],
+   "s": [
+    "front-deltoids",
+    "triceps"
+   ]
+  },
+  "incline": {
+   "p": [
+    "chest",
+    "front-deltoids"
+   ],
+   "s": [
+    "triceps"
+   ]
+  },
+  "pompes": {
+   "p": [
+    "chest"
+   ],
+   "s": [
+    "triceps",
+    "front-deltoids",
+    "abs"
+   ]
+  },
+  "devepaule": {
+   "p": [
+    "front-deltoids"
+   ],
+   "s": [
+    "triceps",
+    "trapezius"
+   ]
+  },
+  "laterales": {
+   "p": [
+    "front-deltoids",
+    "back-deltoids"
+   ],
+   "s": [
+    "trapezius"
+   ]
+  },
+  "triceps": {
+   "p": [
+    "triceps"
+   ],
+   "s": [
+    "forearm"
+   ]
+  },
+  "tirvert": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "biceps",
+    "back-deltoids",
+    "forearm"
+   ]
+  },
+  "tractions": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "biceps",
+    "forearm",
+    "back-deltoids",
+    "abs"
+   ]
+  },
+  "rowingm": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "back-deltoids",
+    "biceps",
+    "trapezius"
+   ]
+  },
+  "rowingh": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "biceps",
+    "back-deltoids",
+    "forearm"
+   ]
+  },
+  "rowelast": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "back-deltoids",
+    "biceps"
+   ]
+  },
+  "facepull": {
+   "p": [
+    "back-deltoids",
+    "trapezius"
+   ],
+   "s": [
+    "upper-back"
+   ]
+  },
+  "curl": {
+   "p": [
+    "biceps"
+   ],
+   "s": [
+    "forearm"
+   ]
+  },
+  "planche": {
+   "p": [
+    "abs"
+   ],
+   "s": [
+    "obliques",
+    "front-deltoids",
+    "quadriceps"
+   ]
+  },
+  "deadbug": {
+   "p": [
+    "abs"
+   ],
+   "s": [
+    "obliques"
+   ]
+  },
+  "pallof": {
+   "p": [
+    "obliques",
+    "abs"
+   ],
+   "s": []
+  },
+  "re_elast": {
+   "p": [
+    "back-deltoids"
+   ],
+   "s": [
+    "upper-back"
+   ]
+  },
+  "ri_elast": {
+   "p": [
+    "front-deltoids"
+   ],
+   "s": [
+    "chest"
+   ]
+  },
+  "re_cote": {
+   "p": [
+    "back-deltoids"
+   ],
+   "s": [
+    "upper-back"
+   ]
+  },
+  "ytw": {
+   "p": [
+    "trapezius",
+    "upper-back",
+    "back-deltoids"
+   ],
+   "s": []
+  },
+  "wallslide": {
+   "p": [
+    "trapezius"
+   ],
+   "s": [
+    "front-deltoids",
+    "upper-back"
+   ]
+  },
+  "pushplus": {
+   "p": [
+    "chest"
+   ],
+   "s": [
+    "front-deltoids",
+    "triceps"
+   ]
+  },
+  "crossbody": {
+   "p": [
+    "back-deltoids"
+   ],
+   "s": [
+    "upper-back"
+   ]
+  },
+  "pecdoux": {
+   "p": [
+    "chest",
+    "front-deltoids"
+   ],
+   "s": []
+  },
+  "thoracique": {
+   "p": [
+    "upper-back",
+    "lower-back"
+   ],
+   "s": [
+    "obliques"
+   ]
+  },
+  "pendule": {
+   "p": [
+    "front-deltoids",
+    "back-deltoids"
+   ],
+   "s": []
+  },
+  "corde": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "calves"
+   ]
+  },
+  "chin_tuck": {
+   "p": [
+    "trapezius"
+   ],
+   "s": []
+  },
+  "ange_mur": {
+   "p": [
+    "trapezius",
+    "upper-back"
+   ],
+   "s": [
+    "back-deltoids",
+    "front-deltoids"
+   ]
+  },
+  "ecartes_elast": {
+   "p": [
+    "back-deltoids",
+    "upper-back"
+   ],
+   "s": [
+    "trapezius"
+   ]
+  },
+  "serre_omo": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "trapezius"
+   ]
+  },
+  "mains_dos": {
+   "p": [
+    "chest",
+    "front-deltoids"
+   ],
+   "s": []
+  },
+  "respi_ventre": {
+   "p": [
+    "abs"
+   ],
+   "s": [
+    "trapezius"
+   ]
+  },
+  "etir_trap": {
+   "p": [
+    "trapezius"
+   ],
+   "s": []
+  },
+  "etir_elev": {
+   "p": [
+    "trapezius"
+   ],
+   "s": [
+    "upper-back"
+   ]
+  },
+  "etir_omoplates": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "trapezius",
+    "back-deltoids"
+   ]
+  },
+  "ext_thor": {
+   "p": [
+    "upper-back"
+   ],
+   "s": [
+    "chest"
+   ]
+  },
+  "cercles_ep": {
+   "p": [
+    "trapezius"
+   ],
+   "s": [
+    "front-deltoids",
+    "back-deltoids"
+   ]
+  },
+  "shrug": {
+   "p": [
+    "trapezius"
+   ],
+   "s": [
+    "forearm"
+   ]
+  },
+  "chat_vache": {
+   "p": [
+    "lower-back",
+    "upper-back"
+   ],
+   "s": [
+    "abs"
+   ]
+  },
+  "genoux_poitrine": {
+   "p": [
+    "lower-back"
+   ],
+   "s": [
+    "gluteal"
+   ]
+  },
+  "etir_psoas": {
+   "p": [
+    "quadriceps"
+   ],
+   "s": [
+    "abs"
+   ]
+  },
+  "etir_fessier": {
+   "p": [
+    "gluteal"
+   ],
+   "s": [
+    "lower-back"
+   ]
+  },
+  "etir_ischio": {
+   "p": [
+    "hamstring"
+   ],
+   "s": [
+    "calves"
+   ]
+  },
+  "etir_quad": {
+   "p": [
+    "quadriceps"
+   ],
+   "s": []
+  },
+  "etir_mollet": {
+   "p": [
+    "calves"
+   ],
+   "s": []
+  },
+  "etir_avbras": {
+   "p": [
+    "forearm"
+   ],
+   "s": []
+  },
+  "etir_triceps": {
+   "p": [
+    "triceps"
+   ],
+   "s": [
+    "back-deltoids"
+   ]
+  },
+  "squat_pdc": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "hamstring",
+    "calves"
+   ]
+  },
+  "fentes_alt": {
+   "p": [
+    "quadriceps",
+    "gluteal"
+   ],
+   "s": [
+    "hamstring",
+    "calves"
+   ]
+  },
+  "chaise": {
+   "p": [
+    "quadriceps"
+   ],
+   "s": [
+    "gluteal"
+   ]
+  },
+  "gainage_lat": {
+   "p": [
+    "obliques"
+   ],
+   "s": [
+    "abs",
+    "front-deltoids"
+   ]
+  },
+  "superman": {
+   "p": [
+    "lower-back",
+    "gluteal"
+   ],
+   "s": [
+    "upper-back",
+    "hamstring"
+   ]
+  },
+  "mountain": {
+   "p": [
+    "abs"
+   ],
+   "s": [
+    "front-deltoids",
+    "quadriceps"
+   ]
+  },
+  "jumping": {
+   "p": [
+    "calves"
+   ],
+   "s": [
+    "quadriceps",
+    "front-deltoids"
+   ]
+  }
+ }
+}

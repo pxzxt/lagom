@@ -1,0 +1,84 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "countries": [
+  [
+   "FR",
+   "France"
+  ],
+  [
+   "CH",
+   "Suisse"
+  ],
+  [
+   "BE",
+   "Belgique"
+  ],
+  [
+   "LU",
+   "Luxembourg"
+  ],
+  [
+   "CA",
+   "Canada"
+  ],
+  [
+   "autre",
+   "Ailleurs"
+  ]
+ ],
+ "any": {
+  "urgence": "le numéro d’urgence de ton pays (112 en Europe, 911 en Amérique du Nord)",
+  "pompiers": "le numéro d’urgence de ton pays (112 en Europe, 911 en Amérique du Nord)",
+  "samu": "le numéro d’urgence de ton pays (112 en Europe, 911 en Amérique du Nord)",
+  "antipoison": "un centre antipoison",
+  "site": "le site officiel de ton pays"
+ },
+ "byCountry": {
+  "FR": {
+   "urgence": "le 112",
+   "pompiers": "le 18 ou le 112",
+   "samu": "le 15 ou le 112",
+   "antipoison": "un centre antipoison",
+   "site": "service-public.fr"
+  },
+  "CH": {
+   "urgence": "le 112",
+   "pompiers": "le 118 ou le 112",
+   "samu": "le 144 ou le 112",
+   "antipoison": "Tox Info Suisse (145)",
+   "site": "ch.ch"
+  },
+  "BE": {
+   "urgence": "le 112",
+   "pompiers": "le 112",
+   "samu": "le 112",
+   "antipoison": "le Centre Antipoisons (070 245 245)",
+   "site": "belgium.be"
+  },
+  "LU": {
+   "urgence": "le 112",
+   "pompiers": "le 112",
+   "samu": "le 112",
+   "antipoison": "un centre antipoison",
+   "site": "guichet.lu"
+  },
+  "CA": {
+   "urgence": "le 911",
+   "pompiers": "le 911",
+   "samu": "le 911",
+   "antipoison": "le centre antipoison de ta province",
+   "site": "canada.ca"
+  }
+ },
+ "currency": {
+  "CH": "CHF",
+  "CA": "$"
+ },
+ "moneyModules": [
+  "finances",
+  "pensee",
+  "quotidien"
+ ]
+}

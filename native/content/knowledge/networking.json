@@ -1,0 +1,2233 @@
+{
+"id": "networking",
+"title": "Networking et relations",
+"blurb": "Converser, oser demander, négocier, entretenir son réseau et parler en public : ce que la recherche montre vraiment, avec des actions concrètes.",
+"decks": [
+{
+"id": "liens",
+"title": "La force des liens faibles"
+},
+{
+"id": "conversation",
+"title": "Mieux converser"
+},
+{
+"id": "contacter",
+"title": "Oser contacter"
+},
+{
+"id": "reseau",
+"title": "Entretenir son réseau"
+},
+{
+"id": "trac",
+"title": "Le trac et la prise de parole"
+},
+{
+"id": "demander",
+"title": "Oser demander"
+},
+{
+"id": "negocier",
+"title": "Négocier sans se brader"
+}
+],
+"cards": [
+{
+"type": "concept",
+"name": "Liens faibles",
+"def": "Les connaissances plus lointaines : anciens collègues, gens croisés à un événement, amis d'amis. Elles circulent dans d'autres milieux que toi, donc elles apportent des informations que tes proches n'ont pas.",
+"ex": "Une expérience sur 20 millions d'utilisateurs de LinkedIn pendant cinq ans a montré que les liens modérément faibles menaient le plus souvent à un nouvel emploi.",
+"tip": "Entretiens aussi les gens que tu vois peu : un message par mois à une ancienne connaissance vaut mieux que zéro.",
+"deck": "liens",
+"id": "liens-9daa0883",
+"do": "Envoie aujourd'hui un message à une ancienne connaissance que tu n'as pas contactée depuis plus d'un an."
+},
+{
+"type": "concept",
+"name": "Liens forts",
+"def": "Tes proches : amis, famille, collègues avec qui tu échanges souvent. Ils t'aident beaucoup, mais connaissent souvent les mêmes personnes et les mêmes infos que toi.",
+"ex": "Dans la même étude LinkedIn, les liens les plus forts transmettaient le moins d'offres d'emploi ; dans les métiers peu numériques, en revanche, ils comptaient davantage.",
+"tip": "Pour du soutien, les liens forts. Pour des idées et des opportunités nouvelles, les liens faibles.",
+"deck": "liens",
+"id": "liens-d3e5b234"
+},
+{
+"type": "fact",
+"q": "Selon la grande expérience LinkedIn publiée dans Science en 2022, quels liens menaient le plus à un nouvel emploi ?",
+"a": "Les liens modérément faibles",
+"wrong": [
+"Les amis les plus proches",
+"La famille",
+"Les inconnus totaux"
+],
+"note": "La relation forme un U inversé : trop proche ou trop lointain rapporte moins qu'une connaissance intermédiaire.",
+"deck": "liens",
+"id": "liens-5b8ebcc4"
+},
+{
+"type": "fact",
+"q": "Pourquoi une connaissance lointaine t'apporte-t-elle des opportunités que tes amis ne t'apportent pas ?",
+"a": "Elle évolue dans d'autres cercles et entend parler d'autres choses",
+"wrong": [
+"Elle est plus généreuse",
+"Elle a plus de temps",
+"Elle te juge moins"
+],
+"note": "Tes amis proches partagent souvent ton réseau et donc tes informations.",
+"deck": "liens",
+"id": "liens-3330516c"
+},
+{
+"type": "case",
+"text": "Hugo cherche un nouveau poste et ne demande qu'à ses trois meilleurs amis, qui travaillent tous dans la même entreprise que lui.",
+"answer": "Liens faibles",
+"note": "Ses amis connaissent les mêmes gens et les mêmes offres ; d'anciens collègues ou des connaissances d'autres milieux lui ouvriraient d'autres portes.",
+"deck": "liens",
+"id": "liens-4e0cb2f1"
+},
+{
+"type": "concept",
+"name": "Question de relance",
+"def": "Une question qui rebondit sur ce que l'autre vient de dire, au lieu de changer de sujet.",
+"ex": "« Tu dis que tu as changé de métier l'an dernier : qu'est-ce qui t'a décidé ? »",
+"tip": "Des chercheurs de Harvard ont montré que les gens qui posent plus de questions, surtout des relances, sont plus appréciés : on les perçoit comme à l'écoute.",
+"deck": "conversation",
+"id": "conversation-d5a199e2",
+"do": "Dans ta prochaine conversation, pose au moins deux questions de relance (« Et ensuite ? », « Comment tu as fait ? »)."
+},
+{
+"type": "fact",
+"q": "D'après Huang et ses collègues (Harvard, 2017), quel type de question rend le plus sympathique dans une conversation ?",
+"a": "Les questions de relance sur ce que l'autre vient de dire",
+"wrong": [
+"Les questions sur la météo",
+"Les questions fermées par oui ou non",
+"Les questions pièges"
+],
+"note": "Les relances montrent qu'on a écouté, compris et que l'on s'intéresse vraiment.",
+"deck": "conversation",
+"id": "conversation-1e8811ed"
+},
+{
+"type": "concept",
+"name": "Écart d'appréciation",
+"def": "Après une première conversation, on pense presque toujours que l'autre nous a moins apprécié qu'en réalité.",
+"ex": "Deux inconnus discutent cinq minutes ; chacun repart en sous-estimant combien l'autre a aimé l'échange.",
+"tip": "Le doute qui suit une rencontre est normal et souvent faux : ose recontacter la personne.",
+"deck": "conversation",
+"id": "conversation-9278b5bd",
+"do": "Écris aujourd'hui à quelqu'un que tu as rencontré récemment pour lui dire que tu as aimé l'échange."
+},
+{
+"type": "fact",
+"q": "Après une conversation avec un inconnu, que montre la recherche sur ce qu'on croit que l'autre a pensé de nous ?",
+"a": "On sous-estime combien il nous a appréciés",
+"wrong": [
+"On le surestime",
+"On le devine bien",
+"Ça dépend uniquement de la météo"
+],
+"note": "Les chercheurs appellent cela l'écart d'appréciation (liking gap).",
+"deck": "conversation",
+"id": "conversation-08210bc0"
+},
+{
+"type": "concept",
+"name": "Parler aux inconnus",
+"def": "Engager la conversation dans le train, une file d'attente ou une salle d'attente est en général plus agréable que ce qu'on imagine, pour les deux.",
+"ex": "Dans une étude, des voyageurs à qui on demandait de parler à leur voisin ont trouvé le trajet plus agréable que ceux qui restaient seuls, alors qu'ils prévoyaient l'inverse.",
+"tip": "Commence par une observation partagée : « Ça fait longtemps que vous attendez ? »",
+"deck": "conversation",
+"id": "conversation-fdbd1d72"
+},
+{
+"type": "steps",
+"name": "Engager la conversation avec un inconnu",
+"steps": [
+"Faire une observation sur ce que vous partagez (le lieu, l'attente, l'événement)",
+"Poser une question ouverte qui en découle",
+"Écouter et relancer sur un détail de la réponse",
+"Partager quelque chose de toi en retour",
+"Si le courant passe, échanger un contact avec une raison précise de se revoir"
+],
+"note": "La raison précise (« je t'envoie l'article dont je parlais ») rend le recontact naturel.",
+"deck": "conversation",
+"id": "conversation-4ea5e24c"
+},
+{
+"type": "concept",
+"name": "Retenir les prénoms",
+"def": "On oublie un prénom surtout parce qu'on ne l'a jamais vraiment encodé : on pensait à ce qu'on allait dire.",
+"ex": "« Enchanté, Malik. » Puis dans la conversation : « Et toi Malik, tu viens d'où ? »",
+"tip": "Répète le prénom à voix haute tout de suite, associe-le à un détail, et note-le juste après.",
+"deck": "conversation",
+"id": "conversation-3c1e6c51",
+"do": "Aujourd'hui, répète à voix haute le prénom de la prochaine personne qu'on te présente, puis note-le."
+},
+{
+"type": "case",
+"text": "À un apéro, Inès enchaîne les sujets : à chaque réponse de son interlocuteur, elle parle d'autre chose qui la concerne.",
+"answer": "Question de relance",
+"note": "En rebondissant sur ce que l'autre vient de dire, elle montrerait qu'elle écoute, ce qui rend plus sympathique.",
+"deck": "conversation",
+"id": "conversation-83900a7d"
+},
+{
+"type": "concept",
+"name": "Prendre des nouvelles",
+"def": "Envoyer un message simple à quelqu'un qu'on n'a pas vu depuis longtemps, sans rien demander.",
+"ex": "« J'ai repensé à notre voyage à Lisbonne, comment tu vas ? »",
+"tip": "Une étude sur plus de 5 900 participants montre qu'on sous-estime systématiquement à quel point ce geste fait plaisir, et plus il est surprenant, plus il est apprécié.",
+"deck": "contacter",
+"id": "contacter-59ca8011",
+"do": "Envoie aujourd'hui un « Je pensais à toi, comment tu vas ? » à quelqu'un, sans rien lui demander."
+},
+{
+"type": "fact",
+"q": "Que montre l'étude de Liu et ses collègues (2023) sur le fait de reprendre contact avec quelqu'un ?",
+"a": "On sous-estime à quel point l'autre l'apprécie",
+"wrong": [
+"Les gens trouvent cela gênant",
+"Cela n'a aucun effet",
+"Il vaut mieux attendre que l'autre écrive"
+],
+"note": "Plus le message est inattendu, plus l'appréciation est forte.",
+"deck": "contacter",
+"id": "contacter-49ea9844"
+},
+{
+"type": "concept",
+"name": "Lettre de remerciement",
+"def": "Remercier précisément quelqu'un pour ce qu'il a fait et ce que cela a changé pour toi.",
+"ex": "« Merci pour tes conseils avant mon entretien : j'ai eu le poste, et ta remarque sur mes exemples a tout changé. »",
+"tip": "Kumar et Epley ont montré que celui qui écrit sous-estime le plaisir de celui qui reçoit, et surestime sa gêne.",
+"deck": "contacter",
+"id": "contacter-9d32fa86",
+"do": "Écris aujourd'hui trois phrases de remerciement à une personne qui t'a aidé, et envoie-les."
+},
+{
+"type": "fact",
+"q": "Selon Kumar et Epley (2018), que se passe-t-il quand on écrit un mot de remerciement ?",
+"a": "Celui qui le reçoit est plus touché que ce que l'auteur imaginait",
+"wrong": [
+"Il est gêné",
+"Il trouve cela inutile",
+"Il pense qu'on attend quelque chose"
+],
+"note": "On s'inquiète des mots exacts, alors que l'autre retient surtout l'intention.",
+"deck": "contacter",
+"id": "contacter-c2c090a4"
+},
+{
+"type": "concept",
+"name": "Message de recontact",
+"def": "Un message court, précis et facile à accepter, qui donne une raison de reprendre contact.",
+"ex": "« Bonjour Claire, on s'est parlé au salon de Lyon sur l'énergie solaire. J'ai trouvé l'étude dont je t'ai parlé : la voici. Un café le mois prochain ? »",
+"tip": "Rappelle où vous vous êtes vus, apporte quelque chose, propose une petite étape concrète.",
+"deck": "contacter",
+"id": "contacter-a9d80fed"
+},
+{
+"type": "steps",
+"name": "Écrire un message de recontact",
+"steps": [
+"Rappeler où et quand vous vous êtes rencontrés",
+"Mentionner un détail de votre échange",
+"Apporter quelque chose d'utile (un lien, un contact, une idée)",
+"Proposer une petite étape précise (un café, un appel de 15 minutes)",
+"Faciliter le refus (« si tu es débordé, aucun souci »)"
+],
+"note": "Un message qui se lit en dix secondes reçoit plus de réponses qu'un long texte.",
+"deck": "contacter",
+"id": "contacter-d57b17d6"
+},
+{
+"type": "case",
+"text": "Théo pense souvent à un ancien collègue mais n'ose pas lui écrire : « Il va trouver ça bizarre après deux ans. »",
+"answer": "Prendre des nouvelles",
+"note": "La recherche montre qu'on sous-estime le plaisir que ce message fait, d'autant plus qu'il est inattendu.",
+"deck": "contacter",
+"id": "contacter-958e9045"
+},
+{
+"type": "concept",
+"name": "Donner d'abord",
+"def": "Rendre service sans attendre de retour immédiat : partager une offre, présenter deux personnes, recommander quelqu'un.",
+"ex": "Tu vois une offre d'emploi qui irait à une ancienne collègue : tu la lui envoies avec un mot.",
+"tip": "Un réseau se construit en apportant de la valeur, pas en demandant.",
+"deck": "reseau",
+"id": "reseau-5da060d1"
+},
+{
+"type": "concept",
+"name": "Présentation croisée",
+"def": "Mettre en contact deux personnes qui gagneraient à se connaître, en expliquant pourquoi.",
+"ex": "« Léa, je te présente Marc, qui a monté une boulangerie bio ; Marc, Léa conseille les jeunes commerces sur leur com. Je pense que vous avez des choses à vous dire. »",
+"tip": "Demande d'abord à chacun s'il est d'accord : une présentation acceptée des deux côtés est une présentation réussie.",
+"deck": "reseau",
+"id": "reseau-633f6ea3",
+"do": "Repère deux personnes qui gagneraient à se connaître et demande à l'une d'elles si elle est d'accord pour être présentée."
+},
+{
+"type": "concept",
+"name": "Liste de contacts à entretenir",
+"def": "Une courte liste de personnes que tu veux garder dans ta vie, avec la date du dernier échange.",
+"ex": "Vingt noms, et chaque semaine un ou deux messages aux plus anciens.",
+"tip": "Sans système, on ne voit que les gens qu'on croise par hasard.",
+"deck": "reseau",
+"id": "reseau-f170403c",
+"do": "Note aujourd'hui dix personnes que tu veux garder dans ta vie, avec la date de votre dernier échange."
+},
+{
+"type": "steps",
+"name": "Après un événement",
+"steps": [
+"Noter le soir même les noms et un détail sur chaque personne",
+"Envoyer un message dans les deux jours à ceux qui t'ont marqué",
+"Tenir ce que tu as promis (un lien, une présentation)",
+"Ajouter les personnes à ta liste de contacts à entretenir",
+"Les recontacter dans les mois qui suivent avec quelque chose d'utile"
+],
+"note": "La plupart des contacts d'un événement se perdent faute d'un premier message rapide.",
+"deck": "reseau",
+"id": "reseau-5ddb5ba6"
+},
+{
+"type": "fact",
+"q": "Quelle est la meilleure façon de commencer à construire un réseau ?",
+"a": "Apporter quelque chose aux autres avant de demander",
+"wrong": [
+"Envoyer son CV à tout le monde",
+"Ajouter un maximum de contacts en ligne",
+"Attendre qu'on vienne vers soi"
+],
+"note": "Les relations durables reposent sur l'échange, et le premier pas qui donne crée la confiance.",
+"deck": "reseau",
+"id": "reseau-23999a5f"
+},
+{
+"type": "concept",
+"name": "Requalifier le trac en excitation",
+"def": "Plutôt que d'essayer de se calmer, se dire à voix haute « je suis excité » avant de parler en public.",
+"ex": "Dans les expériences d'Alison Wood Brooks (Harvard, 2014), les participants qui disaient « je suis excité » avant un discours se sentaient plus enthousiastes et étaient jugés meilleurs.",
+"tip": "Le cœur qui bat vite est le même corps prêt à agir : change le nom que tu lui donnes. Une réplique de 2025 retrouve l'effet sur le ressenti mais pas sur la performance jugée.",
+"deck": "trac",
+"id": "trac-251314b3"
+},
+{
+"type": "fact",
+"q": "Avant une prise de parole, quelle stratégie a donné de meilleurs résultats que « se calmer » dans les études de Brooks ?",
+"a": "Se dire « je suis excité »",
+"wrong": [
+"Imaginer le public en sous-vêtements",
+"Boire un café",
+"Ne pas y penser"
+],
+"note": "Il est plus facile de transformer une émotion intense en une autre que de la faire disparaître.",
+"deck": "trac",
+"id": "trac-20769ca9"
+},
+{
+"type": "steps",
+"name": "Préparer une prise de parole de 3 minutes",
+"steps": [
+"Écrire en une phrase le message à retenir",
+"Choisir trois idées et un exemple concret par idée",
+"Préparer la première phrase par cœur",
+"Répéter à voix haute deux fois, debout, en se chronométrant",
+"Juste avant, respirer lentement et se dire « je suis excité »"
+],
+"note": "La première phrase apprise par cœur évite le blanc du début, le moment le plus stressant.",
+"deck": "trac",
+"id": "trac-889f9257"
+},
+{
+"type": "concept",
+"name": "Demander directement",
+"def": "On croit qu’une demande va déranger ou recevoir un non ; en réalité, les gens disent oui bien plus souvent qu’on ne l’imagine.",
+"ex": "Dans les expériences de Flynn et Lake (Columbia, 2008), les participants pensaient devoir aborder environ 50 % de personnes de plus qu’il n’en a fallu pour obtenir un oui.",
+"tip": "Dire non coûte socialement à l’autre : c’est pour ça qu’il dit souvent oui. Demande clairement, avec un mot, pas avec un regard.",
+"deck": "demander",
+"id": "demander-01"
+},
+{
+"type": "fact",
+"q": "Selon Flynn et Lake (2008), de combien sous-estime-t-on les chances qu’on accepte une demande d’aide directe ?",
+"a": "Jusqu’à environ 50 %",
+"wrong": [
+"De 5 % à peine",
+"On les surestime",
+"On les estime très bien"
+],
+"note": "Celui qui demande pense au coût de dire oui ; il oublie le malaise de dire non.",
+"deck": "demander",
+"id": "demander-02"
+},
+{
+"type": "concept",
+"name": "Demander conseil",
+"def": "Demander l’avis de quelqu’un sur un problème difficile ne fait pas passer pour incompétent : ça fait souvent passer pour plus compétent.",
+"ex": "Brooks, Gino et Schweitzer (Management Science, 2015) : les gens jugeaient plus compétent un partenaire qui leur demandait conseil sur une tâche difficile.",
+"tip": "Ça marche surtout si la question est vraiment difficile et si tu demandes à quelqu’un qui s’y connaît.",
+"deck": "demander",
+"id": "demander-03"
+},
+{
+"type": "fact",
+"q": "D’après Brooks, Gino et Schweitzer (2015), quand demander conseil améliore-t-il le plus l’image qu’on donne ?",
+"a": "Quand la tâche est difficile et qu’on demande à quelqu’un de compétent",
+"wrong": [
+"Quand la tâche est très facile",
+"Jamais : ça fait passer pour faible",
+"Seulement par écrit"
+],
+"note": "Demander de l’aide pour une chose triviale n’a pas le même effet.",
+"deck": "demander",
+"id": "demander-04"
+},
+{
+"type": "steps",
+"name": "Faire une demande qui obtient un oui",
+"steps": [
+"Dire en une phrase ce dont tu as besoin",
+"Expliquer pourquoi cette personne-là",
+"Rendre la demande petite et précise (15 minutes, un avis sur une page)",
+"Laisser une porte de sortie facile (« si tu n’as pas le temps, aucun souci »)",
+"Remercier, puis dire ce que ça a donné"
+],
+"deck": "demander",
+"id": "demander-05"
+},
+{
+"type": "case",
+"text": "Lina a besoin d’un avis sur son CV. Elle envoie à une ancienne manager : « Tu aurais 15 minutes cette semaine pour regarder la première page ? Ton regard sur les recrutements tech m’aiderait beaucoup. »",
+"answer": "Demander conseil",
+"note": "Demande petite, précise, adressée à quelqu’un de compétent : c’est la forme qui marche le mieux.",
+"deck": "demander",
+"id": "demander-06"
+},
+{
+"type": "concept",
+"name": "Faire la première offre",
+"def": "Le premier chiffre posé sur la table sert d’ancre : toute la suite de la discussion tourne autour de lui.",
+"ex": "Galinsky et Mussweiler (2001) ont montré que celui qui fait la première offre obtient en général un meilleur résultat.",
+"tip": "Fais la première offre quand tu connais bien la valeur de ce qui se négocie ; sinon, renseigne-toi d’abord.",
+"deck": "negocier",
+"id": "negocier-01"
+},
+{
+"type": "concept",
+"name": "Chiffre précis",
+"def": "Un montant précis donne l’impression que tu as fait tes recherches, et l’autre s’en éloigne moins.",
+"ex": "Mason et ses collègues (Columbia, 2013) : face à une offre de 5 015 au lieu de 5 000, les contre-offres étaient plus proches du prix demandé.",
+"tip": "Dis d’où vient ton chiffre (« d’après trois annonces comparables… »). Trop agressif, un chiffre précis peut quand même froisser.",
+"deck": "negocier",
+"id": "negocier-02"
+},
+{
+"type": "concept",
+"name": "Ta meilleure solution de repli",
+"def": "Ce que tu feras si la négociation échoue. Plus elle est bonne, plus tu peux tenir ta position calmement.",
+"ex": "Avant de discuter ton salaire, avoir une autre offre ou savoir que tu peux rester dans ton poste actuel.",
+"tip": "Penser à ta solution de repli, ou au prix limite de l’autre, réduit l’effet de son ancre : c’est aussi ce qu’ont observé Galinsky et Mussweiler.",
+"deck": "negocier",
+"id": "negocier-03"
+},
+{
+"type": "fact",
+"q": "Pourquoi une première offre de 4 950 marche-t-elle mieux qu’une de 5 000 ?",
+"a": "Le chiffre précis paraît fondé sur des recherches, donc on le conteste moins",
+"wrong": [
+"Parce qu’il est plus bas",
+"Parce que les chiffres ronds sont interdits",
+"Ça ne change rien"
+],
+"note": "Un chiffre rond semble déjà arrondi, donc négociable (Mason et al., 2013).",
+"deck": "negocier",
+"id": "negocier-04"
+},
+{
+"type": "fact",
+"q": "Qu’est-ce qui atténue l’effet d’une première offre adverse ?",
+"a": "Penser à sa solution de repli ou au prix limite de l’autre",
+"wrong": [
+"Répondre immédiatement",
+"Faire semblant de ne pas avoir entendu",
+"Accepter puis renégocier"
+],
+"note": "Galinsky et Mussweiler (2001) : se concentrer sur ces informations a annulé l’effet de la première offre.",
+"deck": "negocier",
+"id": "negocier-05"
+},
+{
+"type": "steps",
+"name": "Préparer une négociation en 10 minutes",
+"steps": [
+"Écrire ton objectif chiffré et ton seuil minimum",
+"Écrire ta solution de repli si ça échoue",
+"Chercher deux ou trois points de comparaison",
+"Préparer une première offre précise et sa justification",
+"Prévoir ce que tu peux céder qui coûte peu pour toi"
+],
+"deck": "negocier",
+"id": "negocier-06"
+},
+{
+"type": "case",
+"text": "Avant de vendre sa voiture, Karim regarde dix annonces similaires et affiche 7 450, en expliquant le kilométrage et l’entretien récent.",
+"answer": "Chiffre précis",
+"note": "Un prix précis et justifié sert d’ancre forte : les acheteurs négocient moins.",
+"deck": "negocier",
+"id": "negocier-07"
+},
+{
+"type": "concept",
+"name": "Oser parler en profondeur",
+"def": "On reste dans les banalités par peur du malaise, alors que les conversations plus profondes sont moins gênantes et plus agréables qu’on ne le prévoit.",
+"ex": "Kardas, Kumar et Epley (2021) : douze expériences, plus de 1 800 participants ; les discussions profondes entre inconnus étaient moins gênantes et créaient plus de lien que prévu.",
+"tip": "Essaie une question comme « Qu’est-ce qui t’a le plus appris cette année ? » au lieu de « Ça va le boulot ? ».",
+"deck": "conversation",
+"id": "conversation-x1",
+"do": "Pose aujourd'hui à quelqu'un une question qui va plus loin que « ça va ? », par exemple « Qu'est-ce qui t'a plu cette semaine ? »."
+},
+{
+"type": "fact",
+"q": "Selon Mastroianni et ses collègues (2021), à quelle fréquence une conversation se termine-t-elle quand les deux personnes le veulent ?",
+"a": "Presque jamais (environ 2 % des cas)",
+"wrong": [
+"La plupart du temps",
+"Environ une fois sur deux",
+"Toujours, si on est poli"
+],
+"note": "Chacun devine mal quand l’autre veut s’arrêter. Si tu as envie de partir, pars avec une phrase chaleureuse : l’autre le souhaitait peut-être aussi.",
+"deck": "conversation",
+"id": "conversation-x2"
+},
+{
+"type": "concept",
+"name": "Faire un compliment",
+"def": "Celui qui fait un compliment sous-estime le plaisir qu’il procure et surestime la gêne qu’il crée.",
+"ex": "Boothby et Bohns (2021) : sur cinq études, les gens qui recevaient un compliment se sentaient mieux et moins gênés que ne le prévoyait celui qui le faisait.",
+"tip": "Un compliment précis et sincère sur ce que la personne a fait. Les remarques sur le physique, surtout au travail ou dans la rue, ne sont pas concernées.",
+"deck": "conversation",
+"id": "conversation-x3",
+"do": "Fais aujourd'hui un compliment précis à quelqu'un sur une chose qu'il a faite."
+},
+{
+"type": "case",
+"text": "À la fin d’une présentation, Paul hésite à dire à l’oratrice que son exemple l’a marqué : « Elle a dû l’entendre cent fois. »",
+"answer": "Faire un compliment",
+"note": "On sous-estime presque toujours l’effet d’un compliment sincère : dis-le.",
+"deck": "conversation",
+"id": "conversation-x4"
+},
+{
+"type": "fact",
+"q": "La « posture de puissance » (bras en V deux minutes avant de parler) change-t-elle les hormones, comme on l’a beaucoup dit ?",
+"a": "Non : cet effet n’a pas été retrouvé dans les études suivantes",
+"wrong": [
+"Oui, la testostérone double",
+"Oui, mais seulement le matin",
+"Oui, chez tout le monde"
+],
+"note": "En 2016, Dana Carney, coautrice de l’étude d’origine, a écrit qu’elle ne croyait plus à ces effets. Préparer sa première phrase aide bien plus.",
+"deck": "trac",
+"id": "trac-x1"
+},
+{
+"type": "concept",
+"name": "Expirer longuement",
+"def": "Une expiration plus longue que l’inspiration aide à faire redescendre l’agitation avant de parler.",
+"ex": "Inspirer 4 secondes par le nez, expirer 6 à 8 secondes par la bouche, cinq fois.",
+"tip": "À faire juste avant de prendre la parole, puis dire ta première phrase préparée.",
+"deck": "trac",
+"id": "trac-x2"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Combien de relations stables une personne peut-elle entretenir, selon le « nombre de Dunbar » ?",
+"a": "Environ 150",
+"wrong": [
+"Environ 15",
+"Environ 1 500",
+"Environ 50 000"
+],
+"note": "L'anthropologue Robin Dunbar a relié la taille du cerveau à celle des groupes sociaux. Le chiffre est discuté, mais l'idée d'une limite reste solide.",
+"id": "liens-babb0e96"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Combien de « meilleurs amis » proches la plupart des gens ont-ils, selon les cercles de Dunbar ?",
+"a": "Environ 5",
+"wrong": [
+"Environ 50",
+"Un seul",
+"Environ 20"
+],
+"note": "Les cercles s'élargissent par 3 environ : 5 intimes, 15 bons amis, 50 amis, 150 relations.",
+"id": "liens-b98185e2"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Selon la recherche de Mark Granovetter (1973), par qui trouve-t-on le plus souvent un emploi ?",
+"a": "Par des connaissances qu'on voit rarement",
+"wrong": [
+"Par ses meilleurs amis",
+"Par sa famille proche",
+"Par des annonces seulement"
+],
+"note": "Les liens faibles circulent dans d'autres milieux et apportent des informations nouvelles.",
+"id": "liens-9b426aa9"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Combien d'heures faut-il passer ensemble pour qu'une connaissance devienne un ami, selon Jeffrey Hall (2018) ?",
+"a": "Environ 50 heures",
+"wrong": [
+"Environ 5 heures",
+"Environ 500 heures",
+"Environ 1 heure"
+],
+"note": "Environ 90 heures pour devenir un bon ami, plus de 200 pour un ami proche. Le temps partagé compte plus que l'intensité.",
+"id": "liens-c85879d4"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Qu'apprend la grande étude de Harvard sur le développement adulte, suivie depuis 1938 ?",
+"a": "La qualité des relations prédit le mieux une vie heureuse et en bonne santé",
+"wrong": [
+"L'argent prédit le bonheur",
+"Le QI prédit la longévité",
+"Le sport compte plus que tout"
+],
+"note": "Ses directeurs successifs, dont Robert Waldinger, le résument ainsi : les bonnes relations nous gardent plus heureux et en meilleure santé.",
+"id": "liens-64929f63"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Qu'est-ce que l'effet de simple exposition ?",
+"a": "On apprécie davantage ce qu'on voit souvent",
+"wrong": [
+"On se lasse vite des gens",
+"On oublie les visages",
+"On préfère les inconnus"
+],
+"note": "Robert Zajonc l'a montré en 1968. Revenir au même café, au même club ou au même cours crée naturellement des liens.",
+"id": "liens-66752c16"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Combien de temps, en moyenne, les gens parlent-ils d'eux-mêmes en conversation ?",
+"a": "Environ 30 à 40 % du temps",
+"wrong": [
+"Environ 5 %",
+"Environ 90 %",
+"Environ 70 %"
+],
+"note": "Parler de soi active les zones de récompense du cerveau (Tamir et Mitchell, Harvard, 2012). Laisser l'autre parler fait plaisir.",
+"id": "conversation-cd19bb45"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Selon le psychologue Arthur Aron, que permet l'échange progressif de 36 questions de plus en plus personnelles ?",
+"a": "De créer une proximité forte entre deux inconnus en 45 minutes",
+"wrong": [
+"De détecter les mensonges",
+"D'apprendre une langue",
+"De réussir un entretien"
+],
+"note": "L'étude de 1997 a même inspiré un article célèbre du New York Times en 2015 : « Pour tomber amoureux de n'importe qui, faites ceci ».",
+"id": "conversation-944596f3"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Quelle part de la communication passe par les mots, selon la règle « 7-38-55 » souvent citée ?",
+"a": "Cette règle est mal comprise : elle ne vaut que pour les émotions ambiguës",
+"wrong": [
+"7 % en toute situation",
+"55 % en toute situation",
+"100 %"
+],
+"note": "Albert Mehrabian lui-même rappelle que ses expériences portaient sur des mots isolés exprimant un sentiment. Dans une vraie conversation, les mots comptent énormément.",
+"id": "conversation-7ef04784"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Que faire quand on a oublié le prénom de quelqu'un qu'on connaît ?",
+"a": "Le dire simplement et redemander",
+"wrong": [
+"Faire semblant toute la soirée",
+"Éviter la personne",
+"Deviner"
+],
+"note": "« Excuse-moi, ton prénom m'échappe » est banal. Le cacher longtemps devient bien plus gênant.",
+"id": "conversation-cc45cffd"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Qu'est-ce que l'« effet projecteur » ?",
+"a": "On croit que les autres remarquent nos défauts bien plus qu'ils ne le font",
+"wrong": [
+"On voit mieux les défauts des autres",
+"On préfère être au centre",
+"On parle trop fort"
+],
+"note": "Thomas Gilovich (2000) : des étudiants forcés de porter un tee-shirt gênant pensaient que la moitié de la salle l'avait remarqué. En réalité, environ un quart.",
+"id": "conversation-8cebeeda"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Comment sortir poliment d'une conversation dans une soirée ?",
+"a": "Annoncer ce qu'on va faire et remercier",
+"wrong": [
+"Partir sans rien dire",
+"Regarder son téléphone",
+"Attendre que l'autre parte"
+],
+"note": "« Je vais me resservir, ravi d'avoir parlé de ton projet ! » : clair, chaleureux, et l'autre est libéré aussi.",
+"id": "conversation-cbbf0012"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Combien de temps attendre au plus pour remercier quelqu'un après un service ou un rendez-vous ?",
+"a": "24 heures",
+"wrong": [
+"Une semaine",
+"Un mois",
+"On ne remercie pas par écrit"
+],
+"note": "Un message court et précis le jour même marque bien plus qu'un long message une semaine plus tard.",
+"id": "contacter-2cbbaff3"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Que mettre dans l'objet d'un email à quelqu'un qu'on ne connaît pas ?",
+"a": "Le lien commun ou le sujet précis",
+"wrong": [
+"« Bonjour »",
+"Rien",
+"« Urgent »"
+],
+"note": "« Conseillé par Marie : question sur ton métier » est ouvert bien plus souvent qu'un objet vague.",
+"id": "contacter-3c3e9075"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Quelle longueur viser pour un premier message à un inconnu ?",
+"a": "Moins de 100 mots",
+"wrong": [
+"Une page",
+"Une seule phrase sans contexte",
+"Trois paragraphes"
+],
+"note": "Qui tu es, pourquoi lui, ce que tu demandes, et une porte de sortie facile. Court = facile à dire oui.",
+"id": "contacter-4f32b6ba"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Qu'est-ce qu'un « entretien d'information » ?",
+"a": "Un échange de 20 minutes pour apprendre sur un métier, sans demander de poste",
+"wrong": [
+"Un entretien d'embauche",
+"Un rendez-vous à la banque",
+"Un test d'aptitude"
+],
+"note": "On demande un conseil, pas un emploi. C'est l'une des façons les plus efficaces de se faire connaître dans un milieu.",
+"id": "reseau-17c453b7"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Que faire dans les 48 heures après une rencontre intéressante ?",
+"a": "Envoyer un message qui rappelle un détail de la conversation",
+"wrong": [
+"Attendre qu'elle écrive",
+"Ajouter sans message sur LinkedIn",
+"Envoyer son CV"
+],
+"note": "« Ravi d'avoir parlé de ton voyage en Islande » : le détail prouve qu'on écoutait et rend le message mémorable.",
+"id": "reseau-dcf288b1"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Qu'est-ce que l'« effet Benjamin Franklin » ?",
+"a": "Quelqu'un qui nous rend un service nous apprécie souvent davantage ensuite",
+"wrong": [
+"On aime ceux qui nous aident",
+"On rend toujours les services",
+"On préfère donner que recevoir"
+],
+"note": "Franklin racontait avoir gagné un adversaire en lui empruntant un livre rare. Demander un petit service peut rapprocher.",
+"id": "reseau-181b26f0"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Pourquoi présenter deux personnes de son réseau l'une à l'autre ?",
+"a": "On devient un lien précieux pour les deux",
+"wrong": [
+"Pour se débarrasser d'elles",
+"C'est mal vu",
+"Pour gagner une commission"
+],
+"note": "Demande d'abord à chacune si elle est d'accord, puis écris une présentation courte qui dit pourquoi elles gagneraient à se parler.",
+"id": "reseau-30ec06e0"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Quelle est la peur la plus souvent citée dans les sondages, devant la mort pour beaucoup ?",
+"a": "Parler en public",
+"wrong": [
+"Les araignées",
+"L'avion",
+"Le noir"
+],
+"note": "Jerry Seinfeld en plaisantait : à un enterrement, la plupart préféreraient être dans le cercueil que faire l'éloge.",
+"id": "trac-3e4a743b"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Combien de fois répéter un discours important à voix haute ?",
+"a": "Au moins 3 fois, debout, comme pour de vrai",
+"wrong": [
+"Jamais, il faut improviser",
+"Une fois dans sa tête",
+"Vingt fois par cœur mot à mot"
+],
+"note": "Répéter à voix haute révèle les phrases trop longues. Apprendre par cœur mot à mot fait paniquer au premier trou.",
+"id": "trac-24030579"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Que faire si on a un trou de mémoire pendant une présentation ?",
+"a": "Faire une pause, respirer, regarder ses notes",
+"wrong": [
+"S'excuser longuement",
+"Partir",
+"Parler plus vite"
+],
+"note": "Un silence de 3 secondes semble long à celui qui parle, mais le public le remarque à peine.",
+"id": "trac-8b3de859"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Que montre l'« illusion de transparence » (Gilovich, 1998) ?",
+"a": "On croit que notre stress se voit bien plus qu'il ne se voit",
+"wrong": [
+"Les autres lisent nos pensées",
+"On ment mal",
+"On rougit toujours"
+],
+"note": "Des orateurs informés de cette illusion ont donné de meilleurs discours et se sont sentis plus calmes (Savitsky et Gilovich, 2003).",
+"id": "trac-144149e1"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Quelle formulation augmente les chances d'obtenir un oui, d'après l'expérience de la photocopieuse d'Ellen Langer (1978) ?",
+"a": "Donner une raison, même simple, avec « parce que »",
+"wrong": [
+"Supplier",
+"Répéter la demande",
+"Promettre de l'argent"
+],
+"note": "« Puis-je passer avant vous, parce que je dois faire des photocopies ? » a presque autant marché qu'une vraie raison.",
+"id": "demander-af11978d"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Qu'est-ce que la technique du « pied dans la porte » ?",
+"a": "Obtenir d'abord un petit oui, puis demander plus",
+"wrong": [
+"Insister jusqu'à l'épuisement",
+"Demander l'impossible d'abord",
+"Ne jamais demander"
+],
+"note": "Freedman et Fraser (1966) : des gens qui avaient accepté un petit autocollant acceptaient bien plus souvent ensuite un grand panneau dans leur jardin.",
+"id": "demander-199b5cfa"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Qu'est-ce que la technique de la « porte au nez » ?",
+"a": "Demander beaucoup, puis se rabattre sur une demande raisonnable",
+"wrong": [
+"Fermer la conversation",
+"Refuser d'abord",
+"Ne pas répondre"
+],
+"note": "Après un refus, la deuxième demande paraît être une concession, et on a envie d'en faire une en retour.",
+"id": "demander-5f5b5239"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Que signifie l'acronyme anglais BATNA en négociation ?",
+"a": "Ta meilleure solution si l'accord échoue",
+"wrong": [
+"Le prix idéal",
+"La limite de temps",
+"Le nom de l'autre partie"
+],
+"note": "Fisher et Ury, « Getting to Yes » (1981). Plus ton plan B est solide, plus tu peux négocier calmement.",
+"id": "negocier-ab337a91"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Pourquoi annoncer une fourchette dont ton chiffre idéal est le bas ?",
+"a": "L'autre a tendance à viser le bas, qui est déjà ton objectif",
+"wrong": [
+"Pour paraître indécis",
+"Pour finir au milieu",
+"Pour gagner du temps"
+],
+"note": "Ames et Mason (2015) : une fourchette « remontée » obtient de meilleurs résultats qu'un chiffre seul, sans abîmer la relation.",
+"id": "negocier-817a9b3a"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Que faire après avoir fait une offre ?",
+"a": "Se taire et laisser l'autre répondre",
+"wrong": [
+"Justifier longuement",
+"Baisser tout de suite",
+"Changer de sujet"
+],
+"note": "Combler le silence pousse souvent à se faire des concessions à soi-même.",
+"id": "negocier-e8fcf229"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Pour négocier un salaire, quelle information est la plus utile avant l'entretien ?",
+"a": "Les salaires pratiqués pour ce poste et ce lieu",
+"wrong": [
+"Le salaire de ses amis",
+"Ses dépenses du mois",
+"Le chiffre d'affaires de l'entreprise"
+],
+"note": "Des données de marché transforment la demande en fait, pas en faveur personnelle.",
+"id": "negocier-7fc2bd84"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Cercles de Dunbar",
+"def": "Couches de relations : environ 5 intimes, 15 proches, 50 amis, 150 relations.",
+"ex": "On ne peut pas tout entretenir : choisir à qui on donne du temps.",
+"id": "liens-5655326b"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Écoute active",
+"def": "Montrer qu'on a compris en reformulant et en posant des questions sur ce que l'autre vient de dire.",
+"ex": "« Si je comprends bien, tu hésites parce que… ? »",
+"id": "conversation-e9600fa6"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Effet projecteur",
+"def": "Surestimer à quel point les autres remarquent nos erreurs ou notre apparence.",
+"ex": "Croire que toute la salle a vu la tache sur sa chemise.",
+"id": "conversation-c97976d9"
+},
+{
+"type": "concept",
+"deck": "trac",
+"name": "Illusion de transparence",
+"def": "Croire que son stress se voit beaucoup plus qu'en réalité.",
+"ex": "L'orateur se sent rouge et tremblant ; le public le trouve calme.",
+"id": "trac-005628f3"
+},
+{
+"type": "concept",
+"deck": "demander",
+"name": "Pied dans la porte",
+"def": "Obtenir un petit accord pour en faciliter un plus grand ensuite.",
+"ex": "Demander 5 minutes avant de proposer une heure.",
+"id": "demander-921aebcc"
+},
+{
+"type": "concept",
+"deck": "demander",
+"name": "Porte au nez",
+"def": "Faire une grosse demande refusée pour faire accepter une plus petite.",
+"ex": "« Tu peux m'aider tout le week-end ? Non ? Alors juste samedi matin ? »",
+"id": "demander-9240faad"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Effet Benjamin Franklin",
+"def": "On apprécie souvent davantage quelqu'un à qui on a rendu service.",
+"ex": "Demander un conseil à un futur mentor.",
+"id": "reseau-3018ce9e"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Entretien d'information",
+"def": "Court échange pour apprendre sur un métier ou une entreprise, sans demander de poste.",
+"ex": "« Tu aurais 20 minutes pour me parler de ton métier ? »",
+"id": "reseau-ee1306f9"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Avant de parler à la réunion, Malik est sûr que tout le monde voit ses mains trembler. Après coup, personne ne l'a remarqué.",
+"answer": "Illusion de transparence",
+"note": "Le stress se voit beaucoup moins qu'on le croit. Le savoir suffit souvent à mieux parler.",
+"id": "conversation-8112613a"
+},
+{
+"type": "case",
+"deck": "demander",
+"text": "Pour obtenir de l'aide de sa voisine, Camille lui demande d'abord d'arroser une plante, puis, la semaine suivante, de garder son chat pendant ses vacances.",
+"answer": "Pied dans la porte",
+"note": "Le premier petit oui rend le second plus facile. À utiliser avec honnêteté.",
+"id": "demander-cbe4300e"
+},
+{
+"type": "case",
+"deck": "demander",
+"text": "Jonas demande à son chef trois jours de télétravail par semaine. Refus. Il propose alors un jour, accepté.",
+"answer": "Porte au nez",
+"note": "La seconde demande ressemble à une concession, et le chef se sent poussé à en faire une aussi.",
+"id": "demander-00dbbb35"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "Lou admire une designer qu'elle ne connaît pas. Plutôt qu'un poste, elle lui demande 20 minutes pour parler de son parcours.",
+"answer": "Entretien d'information",
+"note": "Une demande de conseil est facile à accepter et crée souvent un vrai lien.",
+"id": "reseau-59b407bd"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Pitch d'ascenseur",
+"def": "Te présenter en une trentaine de secondes : qui tu es, ce que tu fais, ce que tu cherches.",
+"ex": "« Je suis graphiste, je fais surtout des affiches pour des festivals, et je cherche à travailler avec des musées. »",
+"tip": "Prépare deux versions : une pour le travail, une pour les loisirs. Dis-les à voix haute avant l'événement.",
+"id": "reseau-b4e35b7c",
+"do": "Écris ta présentation en deux phrases, puis dis-la une fois à voix haute."
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Double accord",
+"def": "Avant de présenter deux personnes, demander à chacune si elle est d'accord, puis seulement faire le lien.",
+"ex": "« Je connais une architecte qui pourrait t'aider. Je vous mets en contact ? »",
+"tip": "Personne ne se sent obligé, et la présentation a plus de chances d'aboutir.",
+"id": "reseau-565f3bee"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Boucler la boucle",
+"def": "Revenir vers quelqu'un qui t'a aidé pour lui dire ce que son aide a donné.",
+"ex": "« Grâce à ton conseil, j'ai appelé Claire : je commence chez eux en mars. Merci encore. »",
+"tip": "Les gens aident volontiers ceux qui leur montrent que leur aide a compté.",
+"id": "reseau-aca644cf",
+"do": "Dis à quelqu'un qui t'a donné un conseil ce que tu en as fait."
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Sponsor",
+"def": "Quelqu'un qui parle de toi en bien quand tu n'es pas là et te propose pour des projets.",
+"ex": "Une directrice cite ton nom en réunion pour piloter un nouveau projet.",
+"tip": "Un mentor te conseille ; un sponsor te recommande. Les deux comptent, et on gagne un sponsor en faisant du bon travail visible.",
+"id": "reseau-5915d4c5"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Mentor",
+"def": "Une personne plus expérimentée qui te conseille régulièrement sur ton parcours.",
+"ex": "Un café par trimestre avec une ancienne cheffe pour parler de tes choix.",
+"tip": "Arrive avec une ou deux questions précises plutôt qu'un « tu as des conseils ? ».",
+"id": "reseau-b3a6fbc5"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Bénévolat",
+"def": "Donner du temps à une association ou un événement : on rencontre des gens en faisant quelque chose ensemble.",
+"ex": "Aider à l'accueil d'un festival de ta ville.",
+"tip": "Faire ensemble crée des liens plus facilement que parler de soi dans un apéro.",
+"id": "reseau-92321cfb"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Règle du Pac-Man",
+"def": "Dans un groupe debout, laisser un espace ouvert pour qu'une nouvelle personne puisse entrer.",
+"ex": "Trois personnes en fer à cheval plutôt qu'en cercle fermé.",
+"tip": "Si tu cherches un groupe à rejoindre, choisis celui qui laisse une place.",
+"id": "conversation-94729600"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Question ouverte",
+"def": "Une question qui appelle une vraie réponse, pas juste oui ou non.",
+"ex": "« Qu'est-ce qui te plaît le plus dans ton travail ? » au lieu de « Tu aimes ton travail ? »",
+"tip": "Commence par « comment », « qu'est-ce qui » ou « raconte-moi ».",
+"id": "conversation-c2dbce18"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Reformulation",
+"def": "Redire avec tes mots ce que l'autre vient de dire, pour vérifier que tu as bien compris.",
+"ex": "« Si je comprends bien, ce qui te gêne, c'est le délai, pas le budget ? »",
+"tip": "L'autre se sent écouté, et les malentendus apparaissent tout de suite.",
+"id": "conversation-93d57e29"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Point commun",
+"def": "Partir d'une chose partagée pour lancer la conversation : le lieu, l'événement, une personne connue des deux.",
+"ex": "« Tu connais aussi Julie ? Comment vous vous êtes rencontrées ? »",
+"tip": "L'événement lui-même est le point commun le plus facile.",
+"id": "conversation-40a529a4"
+},
+{
+"type": "concept",
+"deck": "contacter",
+"name": "Relance polie",
+"def": "Un second message court, sans reproche, quand le premier est resté sans réponse.",
+"ex": "« Je me permets de remonter mon message, au cas où il se serait perdu. »",
+"tip": "Les gens sont souvent débordés : une absence de réponse n'est pas un refus.",
+"id": "contacter-638b1677"
+},
+{
+"type": "concept",
+"deck": "contacter",
+"name": "Message de félicitations",
+"def": "Profiter d'une bonne nouvelle d'une connaissance pour lui écrire et reprendre contact.",
+"ex": "« J'ai vu ta promotion, bravo ! Ça doit être un sacré défi. »",
+"tip": "Un message sans demande est le plus facile à écrire et le plus agréable à recevoir.",
+"id": "contacter-61bec896",
+"do": "Félicite aujourd'hui quelqu'un pour une nouvelle (projet, poste, réussite) que tu as vue passer."
+},
+{
+"type": "concept",
+"deck": "demander",
+"name": "Refus bienveillant",
+"def": "Dire non clairement, en remerciant, et proposer si possible une autre solution.",
+"ex": "« Merci de penser à moi. Je ne peux pas cette fois, mais Marc serait parfait. »",
+"tip": "Un non net vaut mieux qu'un « peut-être » qui traîne.",
+"id": "demander-42af2b36"
+},
+{
+"type": "concept",
+"deck": "negocier",
+"name": "Intérêts plutôt que positions",
+"def": "Chercher ce que l'autre veut vraiment (ses besoins) derrière ce qu'il demande (sa position).",
+"ex": "Deux collègues veulent la même semaine de congés : l'un tient aux dates, l'autre à la durée.",
+"tip": "Demande « Qu'est-ce qui est important pour toi là-dedans ? ». Idée tirée de « Comment réussir une négociation » (Fisher et Ury, 1981).",
+"id": "negocier-2c60c617"
+},
+{
+"type": "concept",
+"deck": "negocier",
+"name": "Agrandir le gâteau",
+"def": "Chercher des options qui apportent plus aux deux, au lieu de seulement se partager ce qu'il y a.",
+"ex": "Accepter un salaire un peu plus bas contre un jour de télétravail et une formation.",
+"tip": "Fais la liste de ce qui coûte peu pour toi mais compte beaucoup pour l'autre, et l'inverse.",
+"id": "negocier-7a3d20e5"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Quelqu'un te présente à une personne par email. Que fais-tu en premier ?",
+"a": "Remercier l'intermédiaire et écrire vite à la nouvelle personne",
+"wrong": [
+"Attendre que la nouvelle personne écrive",
+"Répondre seulement à l'intermédiaire",
+"Envoyer directement ton CV"
+],
+"note": "Répondre dans la journée montre que tu prends la présentation au sérieux. Tu peux passer l'intermédiaire en copie cachée pour lui épargner la suite des échanges.",
+"id": "reseau-4e42987f"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Avant de présenter deux personnes par email, que faut-il faire ?",
+"a": "Demander d'abord l'accord de chacune",
+"wrong": [
+"Les mettre en copie toutes les deux, sans prévenir",
+"Demander seulement à la plus importante",
+"Donner à chacune le numéro de l'autre"
+],
+"note": "C'est le « double accord » : personne ne se sent piégé et chacune arrive motivée.",
+"id": "reseau-f3889518"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Que mettre dans un pitch de 30 secondes ?",
+"a": "Qui tu es, ce que tu fais, ce que tu cherches",
+"wrong": [
+"Tout ton parcours depuis l'école",
+"Tes résultats chiffrés de l'année",
+"Une blague pour détendre l'atmosphère"
+],
+"note": "Court et concret : l'autre peut alors penser à quelqu'un ou quelque chose qui t'aiderait.",
+"id": "reseau-8c01426a"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Comment terminer un entretien d'information ?",
+"a": "Demander qui d'autre tu pourrais rencontrer",
+"wrong": [
+"Demander s'il y a un poste pour toi",
+"Parler du salaire",
+"Partir sans rien demander"
+],
+"note": "« Qui d'autre me conseillerais-tu d'appeler ? » ouvre une nouvelle porte à chaque rencontre.",
+"id": "reseau-73cb368f"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Quelle durée proposer pour un premier café avec quelqu'un que tu connais peu ?",
+"a": "20 à 30 minutes",
+"wrong": [
+"5 minutes",
+"2 heures",
+"Une demi-journée"
+],
+"note": "Une demande courte est plus facile à accepter. Si ça se passe bien, la conversation se prolongera d'elle-même.",
+"id": "reseau-99b47b6f"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Pourquoi noter quelques détails sur une personne après l'avoir rencontrée ?",
+"a": "Pour reprendre contact plus tard avec quelque chose de personnel",
+"wrong": [
+"Pour la classer par importance",
+"Pour l'ajouter à une liste de diffusion",
+"Pour pouvoir la citer en réunion"
+],
+"note": "« Comment s'est passé ton marathon ? » vaut mieux que « On s'est vus à un salon, tu te souviens ? ».",
+"id": "reseau-5e44e526"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Quand est-ce le meilleur moment pour entretenir ton réseau ?",
+"a": "Tout le temps, surtout quand tu n'as besoin de rien",
+"wrong": [
+"Seulement quand tu cherches un emploi",
+"Une fois par an, en janvier",
+"Jamais : ça doit se faire tout seul"
+],
+"note": "Écrire seulement quand on a besoin de quelque chose donne l'impression d'être utilisé.",
+"id": "reseau-309f97a3"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Que peux-tu offrir à quelqu'un de bien plus expérimenté que toi ?",
+"a": "Un article utile, une mise en relation, un retour sincère",
+"wrong": [
+"Rien : il vaut mieux ne pas le déranger",
+"De l'argent pour son temps",
+"Des compliments en boucle"
+],
+"note": "On a presque toujours quelque chose à apporter : un regard neuf, une info, un contact.",
+"id": "reseau-fcab2b70"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Quelqu'un t'a aidé à décrocher un rendez-vous important. Que faire quelques semaines plus tard ?",
+"a": "Lui raconter ce que ça a donné",
+"wrong": [
+"Rien, il a sûrement oublié",
+"Lui envoyer un cadeau coûteux",
+"Lui demander une autre faveur"
+],
+"note": "Boucler la boucle fait plaisir et donne envie de t'aider encore.",
+"id": "reseau-879d4b74"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Dans un événement où tu ne connais personne, qui est le plus facile à aborder ?",
+"a": "Une personne seule, ou un groupe qui laisse une place ouverte",
+"wrong": [
+"Deux personnes face à face en pleine discussion",
+"Le groupe autour de l'invité principal",
+"Le groupe le plus bruyant"
+],
+"note": "Une personne seule est souvent soulagée qu'on vienne lui parler.",
+"id": "conversation-20c88277"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Quelle question lance bien une conversation dans un événement ?",
+"a": "« Qu'est-ce qui t'amène ici ? »",
+"wrong": [
+"« Tu gagnes combien ? »",
+"« Tu as un poste à me proposer ? »",
+"« Tu es venu seul ? »"
+],
+"note": "Elle part du point commun le plus évident, l'événement, et laisse l'autre raconter ce qu'il veut.",
+"id": "conversation-d0739607"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "On te demande ce que tu fais, mais ton travail actuel ne te plaît pas. Que réponds-tu ?",
+"a": "Ce que tu fais, puis ce qui t'intéresse ou ce que tu cherches",
+"wrong": [
+"Tu changes de sujet tout de suite",
+"Tu te plains de ton chef",
+"Tu inventes un autre métier"
+],
+"note": "« Je suis comptable, mais ce qui me passionne, c'est la photo » donne à l'autre une vraie piste de conversation.",
+"id": "conversation-72d6b946"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Que faire de ton téléphone pendant un café avec quelqu'un ?",
+"a": "Le ranger hors de vue",
+"wrong": [
+"Le poser sur la table, écran visible",
+"Le garder en main pour noter",
+"Répondre vite aux messages urgents"
+],
+"note": "Un téléphone posé sur la table dit « quelque chose d'autre peut passer avant toi ».",
+"id": "conversation-053389d5"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Pourquoi reformuler ce que dit quelqu'un ?",
+"a": "Pour vérifier que tu as compris et lui montrer que tu écoutes",
+"wrong": [
+"Pour gagner du temps avant de répondre",
+"Pour corriger sa façon de parler",
+"Pour montrer que tu savais déjà"
+],
+"note": "Une reformulation juste vaut souvent plus qu'un bon conseil.",
+"id": "conversation-b24b6ed0"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Combien de temps attendre, en général, avant de relancer un message professionnel resté sans réponse ?",
+"a": "Environ une semaine",
+"wrong": [
+"Trois heures",
+"Le lendemain matin",
+"Six mois"
+],
+"note": "Assez pour laisser le temps de répondre, pas trop pour que l'autre se souvienne encore du sujet. C'est un usage, pas une règle.",
+"id": "contacter-3c510d06"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Combien de relances envoyer au plus avant de laisser tomber ?",
+"a": "Une ou deux",
+"wrong": [
+"Aucune",
+"Cinq ou six",
+"Une par jour jusqu'à la réponse"
+],
+"note": "Après deux relances sans réponse, on laisse la porte ouverte : « Si un jour c'est le bon moment, je serai ravi d'en parler. »",
+"id": "contacter-a69dc64b"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Que veut dire mettre quelqu'un en « Cci » dans un email ?",
+"a": "Les autres destinataires ne voient pas son adresse",
+"wrong": [
+"Il reçoit le message en priorité",
+"Il doit répondre à tout le monde",
+"Il reçoit seulement les pièces jointes"
+],
+"note": "Cci veut dire « copie carbone invisible ». Pratique pour remercier un intermédiaire sans l'inclure dans toute la suite.",
+"id": "contacter-3cfbfe4c"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Comment demander une recommandation à un ancien collègue ?",
+"a": "En rappelant le projet fait ensemble et ce que tu aimerais voir souligné",
+"wrong": [
+"En lui envoyant un texte déjà écrit à signer",
+"En lui demandant « tu peux me recommander ? » sans rien de plus",
+"En le relançant chaque jour"
+],
+"note": "Tu lui facilites le travail : il sait de quoi parler et la recommandation sonne vraie.",
+"id": "contacter-21cba069"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Tu arrives à un événement et tu as le trac. Quel petit objectif te fixer ?",
+"a": "Parler à deux personnes, puis t'autoriser à partir",
+"wrong": [
+"Rencontrer tout le monde",
+"Ne parler à personne et observer",
+"Trouver un emploi ce soir"
+],
+"note": "Un objectif petit et précis rend le premier pas plus facile. Souvent, on reste plus longtemps que prévu.",
+"id": "trac-f6b12039"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Comment refuser poliment une demande que tu ne peux pas accepter ?",
+"a": "Remercier, dire non clairement, proposer si possible autre chose",
+"wrong": [
+"Inventer une excuse compliquée",
+"Ne pas répondre",
+"Dire « peut-être » pour ne pas froisser"
+],
+"note": "Le flou fait attendre l'autre pour rien. Un non clair et gentil garde la relation intacte.",
+"id": "demander-c57dc676"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "En négociation, que veut dire « séparer les personnes du problème » ?",
+"a": "Rester respectueux avec la personne et ferme sur le sujet",
+"wrong": [
+"Négocier par écrit seulement",
+"Ne jamais parler de ce qu'on ressent",
+"Faire négocier quelqu'un d'autre à ta place"
+],
+"note": "On peut être dur sur le fond et doux avec la personne. Idée tirée de Fisher et Ury, « Comment réussir une négociation » (1981).",
+"id": "negocier-f681f44d"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Pourquoi demander à l'autre « Qu'est-ce qui compte le plus pour toi ? » en négociation ?",
+"a": "Pour découvrir ses vrais besoins et trouver des solutions",
+"wrong": [
+"Pour le déstabiliser",
+"Pour gagner du temps",
+"Pour éviter de faire une offre"
+],
+"note": "Derrière une position (« je veux 10 % de plus ») il y a souvent un besoin (« je veux être reconnu ») qui se satisfait autrement.",
+"id": "negocier-f994e04f"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "Sarah met en copie, sans prévenir, deux contacts dans un email : « Vous devriez vous parler ! ». L'un ne répond jamais, gêné.",
+"answer": "Double accord",
+"note": "En demandant d'abord à chacun, Sarah aurait évité la gêne, et la rencontre aurait eu lieu avec deux personnes motivées.",
+"id": "reseau-4493ef0b"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "À une soirée, on demande à Nora ce qu'elle fait. Elle répond en une demi-minute : son métier, ses projets, ce qu'elle cherche.",
+"answer": "Pitch d'ascenseur",
+"note": "Court et clair, il donne à l'autre de quoi rebondir ou penser à quelqu'un pour elle.",
+"id": "reseau-e25e46f3"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "Mehdi a aidé une amie à préparer un entretien. Deux mois plus tard, elle lui écrit : « J'ai eu le poste, tes conseils m'ont vraiment servi. »",
+"answer": "Boucler la boucle",
+"note": "Elle lui montre que son aide a compté : il sera encore plus content de l'aider la prochaine fois.",
+"id": "reseau-13e04acb"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "En réunion, une directrice propose le nom de Lucie pour piloter un nouveau projet. Lucie n'est pas dans la salle.",
+"answer": "Sponsor",
+"note": "Un sponsor met ton nom en avant quand tu n'es pas là ; c'est souvent ce qui fait avancer une carrière.",
+"id": "reseau-8da26848"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "Arrivée dans une nouvelle ville, Kenza ne connaît personne. Elle s'inscrit pour aider à l'accueil du festival de musique.",
+"answer": "Bénévolat",
+"note": "Faire quelque chose ensemble crée des liens plus naturellement qu'un apéro où il faut parler de soi.",
+"id": "reseau-1421c63f"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Au salon, Yanis et deux collègues discutent en laissant une place libre dans leur groupe. Une inconnue les rejoint sans gêne.",
+"answer": "Règle du Pac-Man",
+"note": "Un groupe ouvert invite à entrer ; un cercle fermé dit « conversation privée ».",
+"id": "conversation-dd5683e1"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Pendant que son collègue raconte un problème, Ana lui dit : « Si je comprends bien, ce qui te gêne, c'est le délai, pas le budget ? »",
+"answer": "Reformulation",
+"note": "Il se sent écouté, et s'il y a un malentendu, il apparaît tout de suite.",
+"id": "conversation-84b850ea"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Au lieu de « Tu aimes ton travail ? », Tom demande : « Qu'est-ce qui te plaît le plus dans ton travail ? »",
+"answer": "Question ouverte",
+"note": "Elle appelle une vraie réponse, avec des détails sur lesquels rebondir.",
+"id": "conversation-9f19cba0"
+},
+{
+"type": "case",
+"deck": "contacter",
+"text": "Ilan n'a pas de réponse depuis huit jours. Il renvoie un message court : « Je me permets de remonter mon message, au cas où il se serait perdu. »",
+"answer": "Relance polie",
+"note": "Court, aimable et sans reproche : l'autre peut répondre sans se sentir coupable.",
+"id": "contacter-23ca145c"
+},
+{
+"type": "case",
+"deck": "contacter",
+"text": "Elias voit qu'une ancienne camarade vient d'être promue. Il lui écrit deux lignes pour la féliciter, sans rien demander.",
+"answer": "Message de félicitations",
+"note": "Une bonne nouvelle est l'occasion la plus naturelle de reprendre contact.",
+"id": "contacter-efb62bee"
+},
+{
+"type": "case",
+"deck": "demander",
+"text": "Invitée à rejoindre un quatrième comité, Zoé répond : « Merci de penser à moi, je ne peux pas cette fois, mais Marc serait parfait. »",
+"answer": "Refus bienveillant",
+"note": "Elle dit non clairement, remercie, et propose une solution : la relation reste bonne.",
+"id": "demander-cd8b2da6"
+},
+{
+"type": "case",
+"deck": "negocier",
+"text": "Léa et un collègue veulent la même semaine de congés. En parlant, ils découvrent qu'elle tient à la durée et lui aux dates précises : ils trouvent un arrangement.",
+"answer": "Intérêts plutôt que positions",
+"note": "Derrière « je veux cette semaine », chacun avait un besoin différent, et les deux pouvaient être satisfaits.",
+"id": "negocier-0640863a"
+},
+{
+"type": "steps",
+"deck": "reseau",
+"name": "Présenter deux personnes par email",
+"steps": [
+"Demander d'abord à chacune si elle est d'accord",
+"Écrire un objet clair : « Présentation : Anna et Marc »",
+"Une phrase sur chacune et la raison de la rencontre",
+"Laisser les deux poursuivre, puis te retirer de la discussion"
+],
+"id": "reseau-87a2a99b"
+},
+{
+"type": "steps",
+"deck": "reseau",
+"name": "Préparer ton pitch de 30 secondes",
+"steps": [
+"Écrire en une phrase qui tu es et ce que tu fais",
+"Ajouter un exemple concret qui marque",
+"Dire ce que tu cherches en ce moment",
+"Le dire à voix haute trois fois, chronomètre en main"
+],
+"id": "reseau-eff5a8ad"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Règle du pic et de la fin",
+"def": "On se souvient d'une expérience surtout par son moment le plus fort et par sa fin, plus que par sa durée.",
+"ex": "Un dîner moyen qui finit sur un au revoir chaleureux laisse un bon souvenir.",
+"tip": "Soigne la fin d'une rencontre : un merci précis, une suite proposée. Idée décrite par Daniel Kahneman et ses collègues dans les années 1990.",
+"id": "conversation-35e1a591"
+},
+{
+"type": "concept",
+"deck": "conversation",
+"name": "Effet de halo",
+"def": "Une qualité qu'on voit tout de suite colore le jugement sur tout le reste de la personne.",
+"ex": "On prête plus de compétence à quelqu'un de souriant et d'assuré, sans preuve.",
+"tip": "Sers-t'en pour toi (soigne ta première impression) et méfie-t'en chez les autres. Décrit par Edward Thorndike en 1920.",
+"id": "conversation-a9a40fc3"
+},
+{
+"type": "concept",
+"deck": "reseau",
+"name": "Réciprocité",
+"def": "Quand quelqu'un nous rend service, on se sent porté à lui rendre la pareille.",
+"ex": "Une voisine apporte un gâteau ; une semaine plus tard, on accepte volontiers d'arroser ses plantes.",
+"tip": "C'est l'un des principes d'influence décrits par Robert Cialdini dans « Influence » (1984). Donner sincèrement, sans calcul, reste la meilleure façon de l'utiliser.",
+"id": "reseau-9b80eefc"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Connecteur",
+"def": "Une personne qui connaît des gens dans beaucoup de milieux différents et aime les présenter entre eux.",
+"ex": "Une amie qui connaît à la fois des gens du théâtre, de la banque et du sport.",
+"tip": "Repère les connecteurs autour de toi : une seule présentation de leur part ouvre un monde entier.",
+"id": "liens-4595ef48"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Homophilie",
+"def": "La tendance à se lier surtout avec des gens qui nous ressemblent : même âge, même métier, mêmes goûts.",
+"ex": "Une équipe où tout le monde a fait la même école et lit les mêmes choses.",
+"tip": "C'est confortable, mais tout le monde y connaît les mêmes informations. Va de temps en temps vers d'autres milieux.",
+"id": "liens-e9f0e6c9"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Trou structurel",
+"def": "Un vide entre deux groupes qui ne se parlent pas ; celui qui fait le pont reçoit des informations des deux côtés.",
+"ex": "La seule personne qui déjeune à la fois avec les ingénieurs et avec les commerciaux.",
+"tip": "Notion du sociologue Ronald Burt (1992). Être un pont, c'est souvent avoir les idées avant les autres.",
+"id": "liens-8f56e892"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Liens dormants",
+"def": "Des personnes que tu connaissais bien mais à qui tu n'as plus parlé depuis longtemps.",
+"ex": "Un ancien professeur ou un collègue d'il y a dix ans.",
+"tip": "Elles ont vécu d'autres choses depuis, donc elles ont des infos neuves, et la confiance d'autrefois est encore là.",
+"id": "liens-da5e9695"
+},
+{
+"type": "concept",
+"deck": "liens",
+"name": "Rituel de lien",
+"def": "Un rendez-vous régulier fixé à l'avance avec des proches, pour ne pas dépendre du « on se fait un truc ».",
+"ex": "Un dîner entre amis chaque premier jeudi du mois.",
+"tip": "Ce qui est dans l'agenda a lieu ; ce qui est « à voir » est souvent remis.",
+"id": "liens-71fc2782",
+"do": "Mets dans ton agenda un rendez-vous régulier avec une personne qui compte (appel, café, marche)."
+},
+{
+"type": "concept",
+"deck": "negocier",
+"name": "Zone d'accord possible",
+"def": "L'espace entre ce que tu acceptes au minimum et ce que l'autre accepte au maximum : un accord n'est possible que là.",
+"ex": "Tu vends ton vélo 300 au moins, l'acheteur est prêt à payer jusqu'à 350 : tout prix entre les deux convient aux deux.",
+"tip": "On l'appelle aussi ZOPA en anglais. Si les deux seuils ne se recouvrent pas, mieux vaut le voir vite que s'épuiser.",
+"id": "negocier-b535f01d"
+},
+{
+"type": "concept",
+"deck": "negocier",
+"name": "Prix de réserve",
+"def": "Le seuil au-delà duquel tu préfères ne pas conclure du tout.",
+"ex": "« En dessous de 280, je garde mon vélo. »",
+"tip": "Fixe-le avant de négocier, par écrit, pour ne pas le déplacer sous la pression.",
+"id": "negocier-cc429570"
+},
+{
+"type": "concept",
+"deck": "negocier",
+"name": "Concession réciproque",
+"def": "Ne rien céder sans demander quelque chose en échange.",
+"ex": "« Je peux baisser le prix si tu viens le chercher toi-même. »",
+"tip": "Une concession gratuite invite à en demander d'autres ; une concession échangée garde l'équilibre.",
+"id": "negocier-aa99686a"
+},
+{
+"type": "concept",
+"deck": "trac",
+"name": "Ancrer le début",
+"def": "Connaître par cœur sa première phrase (et sa dernière) pour démarrer sans hésiter.",
+"ex": "« Il y a trois ans, j'ai raté le train le plus important de ma vie. »",
+"tip": "Le trac est souvent le plus fort dans les premières secondes : une entrée solide le fait retomber.",
+"id": "trac-03e8e8dc"
+},
+{
+"type": "concept",
+"deck": "trac",
+"name": "Pause volontaire",
+"def": "S'arrêter exprès une ou deux secondes entre deux idées pendant qu'on parle.",
+"ex": "Une pause après la question posée au public, avant d'y répondre.",
+"tip": "Pour toi, ça paraît long ; pour le public, ça donne du poids à ce que tu dis.",
+"id": "trac-32bccf24"
+},
+{
+"type": "concept",
+"deck": "demander",
+"name": "« Mais tu es libre »",
+"def": "Rappeler à l'autre qu'il peut tout à fait refuser, au moment où on lui demande quelque chose.",
+"ex": "« Tu pourrais relire mon texte ? Tu es complètement libre de dire non. »",
+"tip": "Plusieurs études, dont celles de Nicolas Guéguen, montrent que cette phrase augmente plutôt les chances d'un oui : l'autre ne se sent pas piégé.",
+"id": "demander-021939b9"
+},
+{
+"type": "concept",
+"deck": "contacter",
+"name": "Une demande par message",
+"def": "Ne mettre qu'une seule demande claire dans un message, surtout un premier message.",
+"ex": "« Aurais-tu 20 minutes la semaine prochaine pour me parler de ton métier ? »",
+"tip": "Plusieurs demandes mélangées découragent : l'autre remet la réponse à plus tard.",
+"id": "contacter-48b13404"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Que dit la règle du pic et de la fin ?",
+"a": "On juge une expérience surtout sur son moment le plus fort et sur sa fin",
+"wrong": [
+"On juge une expérience surtout sur sa durée totale",
+"On retient surtout le début",
+"On fait la moyenne de tous les moments"
+],
+"note": "Une rencontre qui finit bien laisse un meilleur souvenir qu'une rencontre plus longue qui finit en queue de poisson.",
+"id": "conversation-72119b9a"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Qu'est-ce que l'effet de halo ?",
+"a": "Une qualité visible influence le jugement sur tout le reste",
+"wrong": [
+"La lumière d'une pièce change l'humeur",
+"On se souvient mieux des gens grands",
+"Les gens qui sourient mentent plus"
+],
+"note": "Une poignée de main assurée ou une tenue soignée font juger quelqu'un plus compétent, sans aucune preuve.",
+"id": "conversation-5eb97299"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Pourquoi un petit service rendu rend-il l'autre plus enclin à t'aider ?",
+"a": "Par réciprocité : on se sent porté à rendre",
+"wrong": [
+"Parce qu'il se sent obligé par la loi",
+"Parce qu'il veut se débarrasser de toi",
+"Ça n'a aucun effet"
+],
+"note": "Robert Cialdini en a fait l'un de ses six principes d'influence. L'aide sincère et sans calcul marche le mieux.",
+"id": "reseau-3e78be11"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Qu'est-ce qu'un « connecteur » dans un réseau ?",
+"a": "Quelqu'un qui connaît des gens de beaucoup de milieux différents",
+"wrong": [
+"Quelqu'un qui a beaucoup d'abonnés en ligne",
+"Un recruteur professionnel",
+"Quelqu'un qui organise des soirées payantes"
+],
+"note": "Ce n'est pas le nombre de contacts qui compte, mais la variété des milieux.",
+"id": "liens-d731e3c6"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Pourquoi un réseau fait seulement de gens qui te ressemblent est-il limité ?",
+"a": "Tout le monde y connaît les mêmes informations",
+"wrong": [
+"Les gens s'y disputent plus",
+"Il coûte plus cher à entretenir",
+"Il est interdit dans beaucoup d'entreprises"
+],
+"note": "C'est l'homophilie : agréable, mais pauvre en idées et en opportunités nouvelles.",
+"id": "liens-4e26ce69"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Qu'est-ce qu'un « trou structurel », selon le sociologue Ronald Burt ?",
+"a": "Un vide entre deux groupes qui ne se parlent pas",
+"wrong": [
+"Une faille dans un bâtiment",
+"Un poste vacant dans une entreprise",
+"Une période sans aucun contact"
+],
+"note": "Celui qui fait le pont entre les deux groupes reçoit des informations que personne d'autre n'a.",
+"id": "liens-4d6acd24"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Pourquoi reprendre contact avec un ancien collègue perdu de vue peut-il être précieux ?",
+"a": "Il a vécu autre chose depuis, et la confiance d'avant est encore là",
+"wrong": [
+"Il te doit forcément un service",
+"Il n'a sûrement plus de travail",
+"Il connaît exactement les mêmes gens que toi"
+],
+"note": "Ces liens dormants mêlent le meilleur des liens forts (la confiance) et des liens faibles (la nouveauté).",
+"id": "liens-483c8b82"
+},
+{
+"type": "fact",
+"deck": "liens",
+"q": "Comment garder une amitié quand on a peu de temps ?",
+"a": "Fixer à l'avance un rendez-vous régulier",
+"wrong": [
+"Attendre que l'autre propose",
+"Se voir seulement pour les grandes occasions",
+"Se contenter de liker ses publications"
+],
+"note": "Un rituel (un dîner par mois, une marche le dimanche) protège la relation de l'agenda chargé.",
+"id": "liens-57a6df7e"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Qu'est-ce que la « zone d'accord possible » en négociation ?",
+"a": "L'espace entre ton minimum et le maximum de l'autre",
+"wrong": [
+"La salle où l'on négocie",
+"Le prix affiché au départ",
+"La moyenne des deux premières offres"
+],
+"note": "Si ton minimum dépasse son maximum, il n'y a pas d'accord possible : mieux vaut le découvrir vite.",
+"id": "negocier-dd54698c"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Qu'est-ce que ton « prix de réserve » ?",
+"a": "Le seuil au-delà duquel tu préfères ne pas conclure",
+"wrong": [
+"Le prix que tu annonces en premier",
+"Le prix que tu espères en secret",
+"Un acompte versé d'avance"
+],
+"note": "Fixé avant de négocier, il t'évite de céder sous la pression du moment.",
+"id": "negocier-4139aefa"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Pourquoi se méfier de « couper la poire en deux » trop vite ?",
+"a": "Le milieu dépend des premières offres, qui peuvent être extrêmes",
+"wrong": [
+"C'est interdit dans les contrats",
+"Ça vexe toujours l'autre",
+"Ça prend trop de temps"
+],
+"note": "Si l'autre a commencé très haut, le milieu reste en sa faveur. Reviens d'abord à des points de comparaison.",
+"id": "negocier-4a9b671d"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Comment faire une concession en négociation ?",
+"a": "En demandant quelque chose en échange",
+"wrong": [
+"Gratuitement, pour montrer ta bonne foi",
+"Dès le début, avant toute offre",
+"Seulement si l'autre se fâche"
+],
+"note": "« D'accord pour ce prix si la livraison est comprise » : chaque pas en avant est échangé.",
+"id": "negocier-610d0032"
+},
+{
+"type": "fact",
+"deck": "negocier",
+"q": "Pourquoi négocier plusieurs points à la fois plutôt qu'un par un ?",
+"a": "Pour pouvoir céder sur l'un et gagner sur l'autre",
+"wrong": [
+"Pour fatiguer l'autre",
+"Pour finir plus vite",
+"Pour cacher ses vraies priorités"
+],
+"note": "Salaire, date de début, télétravail, formation : un paquet permet des échanges qu'un seul chiffre ne permet pas.",
+"id": "negocier-8483df2c"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Quelle phrase vaut-il la peine d'apprendre par cœur avant une présentation ?",
+"a": "La première, et si possible la dernière",
+"wrong": [
+"Toutes, mot pour mot",
+"Aucune : il faut tout improviser",
+"Seulement les chiffres"
+],
+"note": "Une entrée sûre calme le trac des premières secondes ; une fin sûre laisse une bonne dernière impression.",
+"id": "trac-8bfb8700"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Pendant une présentation, où poser le regard quand on a le trac ?",
+"a": "Sur quelques visages bienveillants, à tour de rôle",
+"wrong": [
+"Sur ses notes tout le temps",
+"Au plafond",
+"Sur la personne la plus sévère"
+],
+"note": "Les visages qui hochent la tête rassurent ; passer de l'un à l'autre donne l'impression de parler à toute la salle.",
+"id": "trac-15df8fdd"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "Le trac te fait parler trop vite. Que faire ?",
+"a": "Faire exprès une pause après chaque idée",
+"wrong": [
+"Lire ton texte encore plus vite",
+"Supprimer la moitié du contenu en direct",
+"T'excuser auprès du public"
+],
+"note": "La pause paraît longue pour toi, pas pour le public : elle donne du poids à ce que tu dis.",
+"id": "trac-234d8f4b"
+},
+{
+"type": "fact",
+"deck": "trac",
+"q": "On te pose une question à laquelle tu ne sais pas répondre. Que faire ?",
+"a": "Le dire, et proposer de revenir avec la réponse",
+"wrong": [
+"Inventer une réponse plausible",
+"Faire comme si tu n'avais pas entendu",
+"Répondre à une autre question"
+],
+"note": "« Bonne question, je ne sais pas, je te réponds demain » inspire plus confiance qu'une réponse bricolée.",
+"id": "trac-1d2b9b19"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Que produit la phrase « Tu es libre de refuser » ajoutée à une demande ?",
+"a": "Elle augmente plutôt les chances d'un oui",
+"wrong": [
+"Elle fait presque toujours refuser",
+"Elle n'a aucun effet",
+"Elle vexe la personne"
+],
+"note": "Se sentir libre rend plus généreux. Cet effet a été étudié notamment par le psychologue français Nicolas Guéguen.",
+"id": "demander-67e484f3"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "Comment proposer ton aide pour qu'elle soit vraiment acceptée ?",
+"a": "Avec une offre précise : « Je peux relire ton CV jeudi »",
+"wrong": [
+"« N'hésite pas si tu as besoin »",
+"En attendant qu'on te le demande",
+"En insistant plusieurs fois"
+],
+"note": "Une offre vague oblige l'autre à formuler une demande ; une offre précise se dit oui en un mot.",
+"id": "demander-f582214d"
+},
+{
+"type": "fact",
+"deck": "demander",
+"q": "On a refusé ta demande. Comment réagir ?",
+"a": "Remercier, et garder le lien",
+"wrong": [
+"Insister jusqu'à ce que ça marche",
+"Te vexer et ne plus écrire",
+"Demander une explication détaillée"
+],
+"note": "Un refus porte sur un moment, pas sur toi. Celui qui reste aimable sera bien reçu la prochaine fois.",
+"id": "demander-24db7818"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Combien de demandes mettre dans un premier message à quelqu'un que tu connais peu ?",
+"a": "Une seule, claire",
+"wrong": [
+"Trois, pour avoir plus de chances",
+"Aucune : seulement se présenter",
+"Autant que nécessaire, en liste"
+],
+"note": "Une demande unique et précise se traite en une minute ; une liste se remet à plus tard.",
+"id": "contacter-038402f3"
+},
+{
+"type": "fact",
+"deck": "contacter",
+"q": "Pourquoi rappeler comment vous vous êtes rencontrés dans un message de reprise de contact ?",
+"a": "Pour que l'autre te resitue sans effort",
+"wrong": [
+"Pour prouver que tu as bonne mémoire",
+"Parce que c'est obligatoire",
+"Pour rallonger le message"
+],
+"note": "« On s'est parlé au forum de l'emploi de Lausanne, à propos des drones » : l'autre te revoit tout de suite.",
+"id": "contacter-7f761353"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Comment entrer dans un groupe déjà en pleine conversation ?",
+"a": "Écouter un moment, puis intervenir sur le sujet en cours",
+"wrong": [
+"Couper pour te présenter",
+"Tendre ta carte de visite à chacun",
+"Lancer un nouveau sujet"
+],
+"note": "On s'intègre en rejoignant la conversation, pas en l'interrompant.",
+"id": "conversation-af4fba44"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Quelqu'un te fait un compliment. Que réponds-tu ?",
+"a": "Merci, simplement",
+"wrong": [
+"« Oh, ce n'est rien »",
+"Un compliment en retour, même forcé",
+"Une explication sur tes défauts"
+],
+"note": "Minimiser un compliment met l'autre mal à l'aise. Un merci sincère suffit.",
+"id": "conversation-6c6f470f"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Comment proposer de rester en contact à la fin d'une bonne conversation ?",
+"a": "Proposer une suite précise : « Je t'envoie l'article dont je parlais »",
+"wrong": [
+"« On reste en contact ! », sans rien de plus",
+"Lui demander son adresse postale",
+"Ne rien dire : si c'est fait pour durer, ça durera"
+],
+"note": "Une promesse précise, tenue dans les jours qui suivent, transforme une rencontre en lien.",
+"id": "conversation-e7632da1"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Tu vas arriver en retard à un café de réseau. Que faire ?",
+"a": "Prévenir dès que tu le sais, avec une nouvelle heure",
+"wrong": [
+"Arriver sans rien dire",
+"Annuler au dernier moment",
+"T'excuser longuement en arrivant"
+],
+"note": "Prévenir tôt montre que tu respectes le temps de l'autre ; c'est ce qu'il retiendra.",
+"id": "reseau-9427d346"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Quel est le meilleur moment pour noter ce que tu as appris dans une conversation de réseau ?",
+"a": "Le jour même",
+"wrong": [
+"Un mois plus tard",
+"Jamais : ça doit rester naturel",
+"Pendant la conversation, sur ton téléphone"
+],
+"note": "Quelques lignes le soir (prénom, sujets, promesse faite) valent mieux qu'un souvenir flou dans un mois.",
+"id": "reseau-a5292186"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Le dîner a été long et assez ordinaire, mais le dessert était délicieux et les hôtes ont raccompagné Paul jusqu'à la porte en riant. Il en garde un excellent souvenir.",
+"answer": "Règle du pic et de la fin",
+"note": "Le meilleur moment et la fin pèsent plus dans le souvenir que tout le reste de la soirée.",
+"id": "conversation-28fcb2fe"
+},
+{
+"type": "case",
+"deck": "conversation",
+"text": "Un recruteur trouve un candidat très souriant et sûr de lui, et le juge aussi plus compétent, sans rien avoir vérifié.",
+"answer": "Effet de halo",
+"note": "Une qualité visible a coloré tout le jugement. Des questions précises sur le travail corrigent ce biais.",
+"id": "conversation-ff040891"
+},
+{
+"type": "case",
+"deck": "reseau",
+"text": "Sa nouvelle voisine apporte des biscuits à Omar. Quinze jours plus tard, elle lui demande de récupérer un colis : il accepte tout de suite.",
+"answer": "Réciprocité",
+"note": "On se sent porté à rendre ce qu'on a reçu, même sans qu'on nous le demande.",
+"id": "reseau-d1e99b1c"
+},
+{
+"type": "case",
+"deck": "liens",
+"text": "Martine connaît des gens dans le théâtre, la banque, le sport et l'école de ses enfants. Tout le monde lui demande « Tu connaîtrais quelqu'un qui… ? ».",
+"answer": "Connecteur",
+"note": "Sa force n'est pas le nombre de contacts, mais la variété des milieux qu'elle relie.",
+"id": "liens-9c2271fb"
+},
+{
+"type": "case",
+"deck": "liens",
+"text": "Toute l'équipe de Ben a fait la même école et suit les mêmes comptes. Personne n'a vu venir le changement qui a bouleversé leur secteur.",
+"answer": "Homophilie",
+"note": "Un réseau fait de gens semblables partage les mêmes angles morts.",
+"id": "liens-e00eecc5"
+},
+{
+"type": "case",
+"deck": "liens",
+"text": "Yves est le seul à déjeuner à la fois avec les ingénieurs et avec les commerciaux. Il apprend toujours les nouvelles avant tout le monde.",
+"answer": "Trou structurel",
+"note": "En faisant le pont entre deux groupes qui ne se parlent pas, il reçoit l'information des deux côtés.",
+"id": "liens-0c944272"
+},
+{
+"type": "case",
+"deck": "liens",
+"text": "Clara écrit à un ancien professeur qu'elle n'a pas vu depuis dix ans. Il lui répond avec plaisir et la met en contact avec un ancien élève devenu éditeur.",
+"answer": "Liens dormants",
+"note": "La confiance d'autrefois est restée, et lui a rencontré entre-temps des gens qu'elle ne connaît pas.",
+"id": "liens-ac32f485"
+},
+{
+"type": "case",
+"deck": "liens",
+"text": "Quatre amis, tous très occupés, ont fixé un dîner chaque premier jeudi du mois. Ils se voient plus que quand ils se disaient « on s'appelle ».",
+"answer": "Rituel de lien",
+"note": "Un rendez-vous fixé à l'avance résiste mieux aux agendas chargés que les bonnes intentions.",
+"id": "liens-4a5f3c52"
+},
+{
+"type": "case",
+"deck": "negocier",
+"text": "Ana ne vendra pas son vélo moins de 300 ; l'acheteur, sans le dire, est prêt à mettre jusqu'à 350. Ils tombent d'accord à 320.",
+"answer": "Zone d'accord possible",
+"note": "Tout prix entre 300 et 350 convenait aux deux : l'accord était possible dans cet espace.",
+"id": "negocier-a9b91623"
+},
+{
+"type": "case",
+"deck": "negocier",
+"text": "Avant de négocier son loyer de garage, Romain écrit sur un papier le montant au-delà duquel il cherchera ailleurs. Il s'y tient.",
+"answer": "Prix de réserve",
+"note": "Fixé à froid, son seuil ne bouge pas sous la pression de la discussion.",
+"id": "negocier-335c605d"
+},
+{
+"type": "case",
+"deck": "negocier",
+"text": "Sam accepte de baisser le prix de son canapé, à condition que l'acheteur vienne le chercher lui-même samedi.",
+"answer": "Concession réciproque",
+"note": "Il ne cède rien sans obtenir quelque chose en échange : la négociation reste équilibrée.",
+"id": "negocier-c12c3ae7"
+},
+{
+"type": "case",
+"deck": "trac",
+"text": "Avant son discours au mariage de sa sœur, Jade apprend par cœur sa première phrase. Dès qu'elle l'a dite, elle se sent plus à l'aise.",
+"answer": "Ancrer le début",
+"note": "Une entrée sûre fait retomber le trac, qui est le plus fort dans les premières secondes.",
+"id": "trac-f867c3b8"
+},
+{
+"type": "case",
+"deck": "demander",
+"text": "Hugo demande à une collègue : « Tu pourrais relire mon texte ? Tu es complètement libre de dire non. » Elle accepte volontiers.",
+"answer": "« Mais tu es libre »",
+"note": "Rappeler la liberté de refuser fait que l'autre ne se sent pas piégé, et rend le oui plus facile.",
+"id": "demander-6f06f2cd"
+},
+{
+"type": "steps",
+"deck": "conversation",
+"name": "Finir une conversation en beauté",
+"steps": [
+"Annoncer la fin : « Je vais aller saluer quelqu'un »",
+"Remercier pour une chose précise dite pendant l'échange",
+"Proposer une suite concrète, et la noter",
+"Partir sur un sourire, sans traîner"
+],
+"id": "conversation-953d24df"
+},
+{
+"type": "steps",
+"deck": "trac",
+"name": "Les cinq minutes avant de prendre la parole",
+"steps": [
+"Relire ta première phrase",
+"Expirer longuement trois fois",
+"Te dire « je suis excité » plutôt que « je suis stressé »",
+"Repérer deux visages bienveillants dans la salle"
+],
+"id": "trac-b8338e0b"
+},
+{
+"type": "fact",
+"deck": "reseau",
+"q": "Pourquoi arriver plutôt tôt à un événement de réseau ?",
+"a": "Les groupes ne sont pas encore formés : c'est plus facile d'aborder les gens",
+"wrong": [
+"Pour avoir les meilleures places assises",
+"Pour partir avant tout le monde",
+"Pour être vu par les organisateurs"
+],
+"note": "En début de soirée, beaucoup de gens sont seuls et cherchent quelqu'un à qui parler.",
+"id": "reseau-306d93c9"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "Tu recroises quelqu'un mais tu as oublié ce qu'il fait. Que demander ?",
+"a": "« Qu'est-ce qui t'occupe en ce moment ? »",
+"wrong": [
+"« Rappelle-moi ton métier ? »",
+"« On se connaît d'où, déjà ? »",
+"Rien : faire semblant de savoir"
+],
+"note": "La question est ouverte, naturelle, et te rafraîchit la mémoire sans gêne.",
+"id": "conversation-435ad9d4"
+},
+{
+"type": "fact",
+"deck": "conversation",
+"q": "La conversation dérive vers un sujet qui fâche. Que faire ?",
+"a": "Revenir doucement vers un terrain commun",
+"wrong": [
+"Défendre ton avis jusqu'au bout",
+"Quitter le groupe sans un mot",
+"Faire une blague sur l'autre"
+],
+"note": "« On ne sera pas d'accord là-dessus, mais dis-moi, ton voyage au Japon ? » apaise sans renier ce que tu penses.",
+"id": "conversation-26f7e8bf"
+}
+],
+"tipLabel": "À faire"
+}

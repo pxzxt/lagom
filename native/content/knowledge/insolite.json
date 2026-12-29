@@ -1,0 +1,2649 @@
+{
+"id": "insolite",
+"title": "Insolite",
+"blurb": "Des faits étonnants et vrais, sur tout : le corps, les animaux, l'espace, les mots, l'histoire, le sport. Et les mythes qu'on croit vrais.",
+"decks": [
+{
+"id": "corps",
+"title": "Corps humain"
+},
+{
+"id": "animaux",
+"title": "Animaux"
+},
+{
+"id": "espace",
+"title": "Espace"
+},
+{
+"id": "langues",
+"title": "Langues et mots"
+},
+{
+"id": "histoire",
+"title": "Histoire étonnante"
+},
+{
+"id": "records",
+"title": "Records de la planète"
+},
+{
+"id": "sport",
+"title": "Sports et Jeux olympiques"
+},
+{
+"id": "nourriture",
+"title": "Nourriture"
+},
+{
+"id": "inventions",
+"title": "Inventions"
+},
+{
+"id": "mythes",
+"title": "Vrai ou faux : les mythes"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "corps",
+"q": "Combien d'os compte le squelette d'un adulte ?",
+"a": "206",
+"wrong": [
+"186",
+"256",
+"306"
+],
+"note": "Un bébé en a environ 300 : beaucoup se soudent en grandissant, comme ceux du crâne.",
+"id": "corps-ddf9802d"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Quel est le plus petit os du corps humain ?",
+"a": "L'étrier, dans l'oreille",
+"wrong": [
+"L'os hyoïde",
+"La phalange du petit orteil",
+"Le coccyx"
+],
+"note": "Il mesure environ 3 mm et transmet les vibrations du son vers l'oreille interne.",
+"id": "corps-d653b800"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Quel est le plus grand organe du corps humain ?",
+"a": "La peau",
+"wrong": [
+"Le foie",
+"L'intestin",
+"Le cerveau"
+],
+"note": "Elle couvre près de 2 m² chez un adulte.",
+"id": "corps-f19079b1"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Les vrais jumeaux ont-ils les mêmes empreintes digitales ?",
+"a": "Non",
+"wrong": [
+"Oui, exactement",
+"Oui, sauf au pouce",
+"Seulement s'ils sont droitiers"
+],
+"note": "Les empreintes se forment dans le ventre de la mère et dépendent aussi de la position et des mouvements du bébé.",
+"id": "corps-d3a94af3"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Pourquoi l'estomac ne se digère-t-il pas lui-même ?",
+"a": "Une couche de mucus le protège et ses cellules se renouvellent vite",
+"wrong": [
+"L'acide n'est pas assez fort",
+"Il est fait de cartilage",
+"Il s'arrête la nuit pour se réparer"
+],
+"note": "Quand cette protection faiblit, un ulcère peut apparaître.",
+"id": "corps-ab97e358"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Lesquels poussent le plus vite ?",
+"a": "Les ongles des mains",
+"wrong": [
+"Les ongles des pieds",
+"Les deux à la même vitesse",
+"Ça dépend de la saison seulement"
+],
+"note": "Les ongles des mains poussent environ deux à trois fois plus vite.",
+"id": "corps-39d7c495"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Quelle partie du corps n'a pas de vaisseaux sanguins et prend son oxygène directement dans l'air ?",
+"a": "La cornée",
+"wrong": [
+"Le cristallin seul",
+"Le lobe de l'oreille",
+"La langue"
+],
+"note": "Si elle avait des vaisseaux, on verrait moins bien : elle doit rester transparente.",
+"id": "corps-5d6c4d89"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "À quel moment de la journée es-tu le plus grand ?",
+"a": "Le matin",
+"wrong": [
+"Le soir",
+"Après le repas de midi",
+"Ça ne change jamais"
+],
+"note": "Pendant la journée, les disques entre les vertèbres se tassent : on perd environ un centimètre, qu'on retrouve en dormant.",
+"id": "corps-23cfed15"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Où se trouvent plus de la moitié de tes os ?",
+"a": "Dans les mains et les pieds",
+"wrong": [
+"Dans le crâne",
+"Dans la colonne vertébrale",
+"Dans la cage thoracique"
+],
+"note": "27 os par main et 26 par pied : 106 sur 206.",
+"id": "corps-1cb6b1d7"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Combien de fois ton cœur bat-il à peu près par jour ?",
+"a": "Environ 100 000 fois",
+"wrong": [
+"Environ 10 000 fois",
+"Environ 1 million de fois",
+"Environ 1 000 fois"
+],
+"note": "À 70 battements par minute, ça fait déjà plus de 100 000 en 24 heures.",
+"id": "corps-562df306"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "À quoi servait la chair de poule chez nos ancêtres très poilus ?",
+"a": "À hérisser les poils pour garder la chaleur ou paraître plus gros",
+"wrong": [
+"À sentir les odeurs",
+"À évacuer la sueur",
+"À se protéger du soleil"
+],
+"note": "C'est le même réflexe qui fait gonfler un chat qui a peur.",
+"id": "corps-a1172657"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Quel est l'os le plus long du corps ?",
+"a": "Le fémur",
+"wrong": [
+"Le tibia",
+"L'humérus",
+"La colonne vertébrale"
+],
+"note": "Il fait environ un quart de la taille d'une personne.",
+"id": "corps-0ff95358"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Les bébés naissent-ils avec des rotules ?",
+"a": "Oui, mais en cartilage : elles deviennent os vers 3 à 5 ans",
+"wrong": [
+"Non, elles poussent à l'adolescence",
+"Oui, déjà en os",
+"Non, on n'en a jamais"
+],
+"note": "C'est pour ça qu'on ne les voit pas sur une radio de bébé.",
+"id": "corps-e6c78d76"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Combien de cheveux perd-on normalement chaque jour ?",
+"a": "Entre 50 et 100 environ",
+"wrong": [
+"Aucun",
+"Environ 1 000",
+"Un ou deux par semaine"
+],
+"note": "Ils repoussent : chaque cheveu a son propre cycle.",
+"id": "corps-33c550cb"
+},
+{
+"type": "fact",
+"deck": "corps",
+"q": "Que fait ton corps pendant un bâillement, selon une hypothèse étudiée ?",
+"a": "Il refroidirait le cerveau",
+"wrong": [
+"Il manque d'oxygène",
+"Il digère",
+"Il réchauffe les poumons"
+],
+"note": "On bâille plus quand il fait frais que quand il fait très chaud. Et le bâillement est contagieux, même en lisant ce mot.",
+"id": "corps-9655989a"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien de cœurs a une pieuvre ?",
+"a": "Trois",
+"wrong": [
+"Un",
+"Deux",
+"Huit"
+],
+"note": "Deux pompent le sang vers les branchies, un vers le reste du corps. Et son sang est bleu.",
+"id": "animaux-7ec7a8fd"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel animal fait des crottes en forme de cube ?",
+"a": "Le wombat",
+"wrong": [
+"Le koala",
+"Le kangourou",
+"Le castor"
+],
+"note": "La forme vient des parois de son intestin. Les cubes roulent moins : pratique pour marquer son territoire.",
+"id": "animaux-60f3986f"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Pourquoi les flamants roses sont-ils roses ?",
+"a": "À cause des pigments des algues et crevettes qu'ils mangent",
+"wrong": [
+"Ils naissent roses",
+"À cause du soleil",
+"Pour séduire, ils se teignent dans la boue"
+],
+"note": "Les poussins sont gris. Sans ces pigments, les adultes pâlissent.",
+"id": "animaux-90ed36ea"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Pourquoi des loutres de mer se tiennent-elles par la patte en dormant ?",
+"a": "Pour ne pas dériver chacune de son côté",
+"wrong": [
+"Pour se tenir chaud seulement",
+"Pour chasser ensemble",
+"Par hasard"
+],
+"note": "Elles s'enroulent aussi dans les algues, comme dans une ancre.",
+"id": "animaux-737bf0f9"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel mammifère pond des œufs et possède un ergot venimeux ?",
+"a": "L'ornithorynque",
+"wrong": [
+"Le hérisson",
+"La taupe",
+"La loutre"
+],
+"note": "Seuls les mâles ont cet ergot, sur les pattes arrière.",
+"id": "animaux-94d4c906"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel oiseau peut voler sur place et même en arrière ?",
+"a": "Le colibri",
+"wrong": [
+"Le moineau",
+"L'aigle",
+"Le pigeon"
+],
+"note": "Ses ailes battent des dizaines de fois par seconde, en dessinant un huit.",
+"id": "animaux-ac1678fc"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel petit animal a survécu à un séjour dans le vide spatial en 2007 ?",
+"a": "Le tardigrade",
+"wrong": [
+"La fourmi",
+"Le cafard",
+"L'escargot"
+],
+"note": "Il mesure moins d'un millimètre et peut se dessécher complètement pour résister.",
+"id": "animaux-4b1d3f8e"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien de compartiments a l'estomac d'une vache ?",
+"a": "Quatre",
+"wrong": [
+"Un",
+"Deux",
+"Sept"
+],
+"note": "La panse, le bonnet, le feuillet et la caillette. Elle remâche l'herbe : c'est la rumination.",
+"id": "animaux-ffd02cbc"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien de vertèbres a le cou d'une girafe ?",
+"a": "Sept, comme nous",
+"wrong": [
+"Vingt-quatre",
+"Quatorze",
+"Trente"
+],
+"note": "Chacune peut mesurer plus de 25 cm.",
+"id": "animaux-d4cc1953"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Qui est apparu en premier sur Terre ?",
+"a": "Les requins",
+"wrong": [
+"Les arbres",
+"Les dinosaures",
+"Les fleurs"
+],
+"note": "Les premiers requins ont plus de 400 millions d'années, avant les premiers arbres.",
+"id": "animaux-128a9df0"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Comment une abeille indique-t-elle aux autres où trouver des fleurs ?",
+"a": "Par une danse",
+"wrong": [
+"Par un chant",
+"En laissant une piste de miel",
+"En changeant de couleur"
+],
+"note": "L'angle et la durée de la danse donnent la direction et la distance. Karl von Frisch a reçu le prix Nobel en 1973 pour l'avoir découvert.",
+"id": "animaux-87f42f33"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel animal a des empreintes digitales très proches des nôtres ?",
+"a": "Le koala",
+"wrong": [
+"Le chien",
+"Le dauphin",
+"Le chat"
+],
+"note": "Même au microscope, elles sont difficiles à distinguer des humaines.",
+"id": "animaux-ad6d5ecc"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel est le plus gros animal ayant jamais vécu, à notre connaissance ?",
+"a": "La baleine bleue",
+"wrong": [
+"Le diplodocus",
+"Le mammouth",
+"Le requin-baleine"
+],
+"note": "Elle peut dépasser 25 mètres et 100 tonnes.",
+"id": "animaux-d5139ea7"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quelle différence entre un pingouin et un manchot ?",
+"a": "Le pingouin vole, le manchot non",
+"wrong": [
+"Aucune, c'est le même",
+"Le manchot vit au pôle Nord",
+"Le pingouin ne nage pas"
+],
+"note": "Les manchots vivent dans l'hémisphère sud, les pingouins dans le nord. En anglais, penguin veut dire manchot : d'où la confusion.",
+"id": "animaux-af4a2eb2"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel goût les chats ne peuvent-ils pas sentir ?",
+"a": "Le sucré",
+"wrong": [
+"Le salé",
+"L'amer",
+"L'acide"
+],
+"note": "Il leur manque le gène d'un des récepteurs du sucré.",
+"id": "animaux-3eec6bba"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Les corbeaux peuvent-ils reconnaître un visage humain ?",
+"a": "Oui, et s'en souvenir des années",
+"wrong": [
+"Non, ils voient mal",
+"Seulement celui de leur maître",
+"Seulement en été"
+],
+"note": "Des chercheurs de Seattle masqués les ont vus houspiller le même masque des années plus tard.",
+"id": "animaux-9fe3f935"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quelle méduse peut redevenir jeune ?",
+"a": "Turritopsis dohrnii",
+"wrong": [
+"La méduse lune",
+"La physalie",
+"La méduse-boîte"
+],
+"note": "Quand elle est stressée ou blessée, elle peut redevenir polype et recommencer sa vie.",
+"id": "animaux-da4d4475"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "À quelle fréquence le paresseux descend-il de son arbre ?",
+"a": "Environ une fois par semaine, pour faire ses besoins",
+"wrong": [
+"Chaque heure",
+"Jamais de sa vie",
+"Une fois par an"
+],
+"note": "Il digère extrêmement lentement.",
+"id": "animaux-7adcfe47"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Sur quelle planète un jour dure-t-il plus longtemps qu'une année ?",
+"a": "Vénus",
+"wrong": [
+"Mars",
+"Jupiter",
+"Mercure"
+],
+"note": "Elle met environ 243 jours terrestres à tourner sur elle-même, et 225 à faire le tour du Soleil.",
+"id": "espace-a0af70a4"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Pourquoi Mars est-elle rouge ?",
+"a": "À cause de l'oxyde de fer, la rouille, dans son sol",
+"wrong": [
+"À cause de volcans en éruption",
+"Parce qu'elle est très chaude",
+"À cause de la lumière du Soleil"
+],
+"note": "La poussière rouillée se soulève même dans son ciel.",
+"id": "espace-776523f0"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quel est le plus haut volcan connu du système solaire ?",
+"a": "Olympus Mons, sur Mars",
+"wrong": [
+"L'Etna",
+"Le Mauna Kea",
+"Le Kilimandjaro"
+],
+"note": "Il s'élève à plus de 20 km : plus de deux fois l'Everest.",
+"id": "espace-d34a0b6e"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de temps met la lumière du Soleil pour arriver jusqu'à nous ?",
+"a": "Environ 8 minutes",
+"wrong": [
+"Une seconde",
+"Une heure",
+"Une journée"
+],
+"note": "Tu vois donc le Soleil tel qu'il était il y a 8 minutes.",
+"id": "espace-6f61d06e"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Pourquoi les traces de pas des astronautes sont-elles encore sur la Lune ?",
+"a": "Il n'y a ni vent ni pluie pour les effacer",
+"wrong": [
+"Elles ont été protégées sous verre",
+"La Lune est gelée",
+"Elles ont été repeintes"
+],
+"note": "Seules les micrométéorites les usent, très lentement.",
+"id": "espace-7cc1d1a8"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quelle planète serait moins dense que l'eau ?",
+"a": "Saturne",
+"wrong": [
+"Jupiter",
+"Neptune",
+"Mars"
+],
+"note": "Dans une baignoire géante, elle flotterait.",
+"id": "espace-021b495a"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Pourquoi n'y a-t-il pas de son dans l'espace ?",
+"a": "Il n'y a pas d'air pour le transporter",
+"wrong": [
+"Il fait trop froid",
+"Le Soleil le couvre",
+"Les étoiles l'absorbent"
+],
+"note": "Les explosions des films de science-fiction devraient être silencieuses.",
+"id": "espace-15651c04"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Que se passe-t-il pour la taille des astronautes en apesanteur ?",
+"a": "Ils grandissent de quelques centimètres",
+"wrong": [
+"Ils rapetissent",
+"Rien",
+"Ils grossissent de 10 kg"
+],
+"note": "Les disques entre les vertèbres ne sont plus tassés. Ils retrouvent leur taille en rentrant.",
+"id": "espace-15c1b02e"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Qu'est-ce que la Grande Tache rouge de Jupiter ?",
+"a": "Une tempête plus grande que la Terre",
+"wrong": [
+"Un volcan",
+"Un océan",
+"Un cratère"
+],
+"note": "On l'observe depuis plus de 150 ans, sans doute bien plus.",
+"id": "espace-b1ffbfb0"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quelle est la planète la plus chaude du système solaire ?",
+"a": "Vénus",
+"wrong": [
+"Mercure",
+"Mars",
+"Jupiter"
+],
+"note": "Mercure est plus proche du Soleil, mais l'épaisse atmosphère de Vénus piège la chaleur : plus de 450 °C.",
+"id": "espace-4eb81aa6"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quelle planète tourne comme si elle était couchée ?",
+"a": "Uranus",
+"wrong": [
+"Saturne",
+"Neptune",
+"Vénus"
+],
+"note": "Son axe est penché de près de 98 degrés, sans doute après un énorme choc.",
+"id": "espace-b9e943ae"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "En quelle année Pluton est-elle devenue une « planète naine » ?",
+"a": "2006",
+"wrong": [
+"1930",
+"1986",
+"2015"
+],
+"note": "L'Union astronomique internationale a défini ce qu'est une planète, et Pluton n'en remplissait pas tous les critères.",
+"id": "espace-de680578"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "La Lune s'éloigne-t-elle de la Terre ?",
+"a": "Oui, d'environ 3,8 cm par an",
+"wrong": [
+"Non, elle se rapproche",
+"Non, elle ne bouge pas",
+"Oui, d'un kilomètre par an"
+],
+"note": "On le mesure au laser, grâce aux miroirs posés par les missions Apollo.",
+"id": "espace-ff1f00be"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Qu'y a-t-il de plus : les arbres sur Terre ou les étoiles de la Voie lactée ?",
+"a": "Les arbres sur Terre",
+"wrong": [
+"Les étoiles de la Voie lactée",
+"Autant des deux",
+"Impossible à estimer"
+],
+"note": "Environ 3 000 milliards d'arbres (étude de 2015) contre quelques centaines de milliards d'étoiles.",
+"id": "espace-998b718b"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quand la comète de Halley reviendra-t-elle près du Soleil ?",
+"a": "En 2061",
+"wrong": [
+"En 2030",
+"En 2100",
+"Elle ne reviendra jamais"
+],
+"note": "Elle revient tous les 75 à 76 ans environ ; son dernier passage date de 1986.",
+"id": "espace-80551e59"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien pèserait une cuillère à café de matière d'étoile à neutrons ?",
+"a": "Des milliards de tonnes",
+"wrong": [
+"Un kilo",
+"Une tonne",
+"Autant qu'une voiture"
+],
+"note": "La matière y est si tassée qu'une étoile plus lourde que le Soleil tient dans une ville.",
+"id": "espace-311b3846"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le mot « OK » ?",
+"a": "D'une blague de journal à Boston en 1839, « oll korrect »",
+"wrong": [
+"Du français « au quai »",
+"D'un général appelé O. K.",
+"Du grec ancien"
+],
+"note": "La mode des abréviations mal orthographiées faisait rire. Le mot a été popularisé par une campagne présidentielle en 1840.",
+"id": "langues-bbba7207"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quelle langue a le plus de locuteurs de langue maternelle ?",
+"a": "Le chinois mandarin",
+"wrong": [
+"L'anglais",
+"L'espagnol",
+"L'hindi"
+],
+"note": "L'anglais a plus de locuteurs au total, en comptant ceux qui l'ont appris.",
+"id": "langues-a6c97b2f"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Qu'a de particulier la langue basque ?",
+"a": "Aucune parenté connue avec une autre langue",
+"wrong": [
+"C'est un dialecte de l'espagnol",
+"Elle s'écrit en idéogrammes",
+"Elle n'a que des voyelles"
+],
+"note": "Elle était parlée avant l'arrivée des langues indo-européennes en Europe.",
+"id": "langues-f1d93b3c"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le mot « robot » ?",
+"a": "Du tchèque robota, le travail forcé",
+"wrong": [
+"De l'anglais rob, voler",
+"Du japonais",
+"Du latin robur, la force"
+],
+"note": "Il apparaît dans la pièce R.U.R. de Karel Čapek, en 1920 ; c'est son frère Josef qui l'aurait trouvé.",
+"id": "langues-9df0035b"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Lequel de ces mots français vient de l'arabe ?",
+"a": "Algèbre",
+"wrong": [
+"Fenêtre",
+"Château",
+"Fromage"
+],
+"note": "Il vient d'al-jabr, dans le titre d'un livre du mathématicien al-Khwârizmî. Zéro, sirop ou chiffre viennent aussi de l'arabe.",
+"id": "langues-7025c11d"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Le mot « kangourou » voudrait dire « je ne comprends pas » : vrai ?",
+"a": "Non, c'est une légende",
+"wrong": [
+"Oui",
+"Oui, en anglais",
+"Oui, en latin"
+],
+"note": "Il vient de gangurru, le nom de l'animal en guugu yimithirr, une langue aborigène.",
+"id": "langues-b78e60df"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Qui a créé l'espéranto, en 1887 ?",
+"a": "Louis-Lazare Zamenhof",
+"wrong": [
+"Victor Hugo",
+"Jules Verne",
+"Ferdinand de Saussure"
+],
+"note": "Un médecin ophtalmologue qui rêvait d'une langue commune facile à apprendre.",
+"id": "langues-359a5fb4"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quelle phrase contient toutes les lettres de l'alphabet ?",
+"a": "Portez ce vieux whisky au juge blond qui fume",
+"wrong": [
+"Le petit chat dort sur le tapis",
+"Il fait beau ce matin à Paris",
+"Un chasseur sachant chasser"
+],
+"note": "Une phrase qui contient toutes les lettres s'appelle un pangramme ; on s'en sert pour essayer les polices.",
+"id": "langues-df45ffd1"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Où parle-t-on une langue sifflée, le silbo, inscrite à l'UNESCO ?",
+"a": "Sur l'île de La Gomera, aux Canaries",
+"wrong": [
+"En Suisse",
+"En Islande",
+"Au Japon"
+],
+"note": "Elle permet de se parler d'une vallée à l'autre, sur des kilomètres.",
+"id": "langues-c3ab3068"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quel pays compte le plus de langues vivantes ?",
+"a": "La Papouasie-Nouvelle-Guinée",
+"wrong": [
+"L'Inde",
+"La Chine",
+"Les États-Unis"
+],
+"note": "Plus de 800 langues, souvent parlées par quelques milliers de personnes chacune.",
+"id": "langues-76aedf58"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le signe « & » ?",
+"a": "D'une ligature des lettres e et t, « et » en latin",
+"wrong": [
+"D'un symbole grec",
+"D'une note de musique",
+"D'un chiffre romain"
+],
+"note": "Regarde-le dans certaines polices : on voit encore le e et le t.",
+"id": "langues-02ac4efe"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Combien d'écritures différentes utilise le japonais ?",
+"a": "Trois",
+"wrong": [
+"Une",
+"Deux",
+"Cinq"
+],
+"note": "Les hiragana, les katakana et les kanji, souvent mélangés dans la même phrase.",
+"id": "langues-bf26a549"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Combien de lettres compte l'alphabet hawaïen ?",
+"a": "13",
+"wrong": [
+"26",
+"8",
+"20"
+],
+"note": "Cinq voyelles, sept consonnes, et un coup de glotte appelé ʻokina.",
+"id": "langues-bdbc2e11"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quelle est l'origine du mot « jean » ?",
+"a": "La ville de Gênes, en Italie",
+"wrong": [
+"Un fabricant appelé Jean",
+"L'anglais gin",
+"Un mot amérindien"
+],
+"note": "Et « denim » vient de « de Nîmes », la toile de Nîmes.",
+"id": "langues-a6099c5e"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le nom du clavier AZERTY ?",
+"a": "Des six premières lettres de sa rangée du haut",
+"wrong": [
+"Du nom de son inventeur",
+"D'un mot grec",
+"D'une ville belge"
+],
+"note": "Il vient du clavier QWERTY, conçu pour les machines à écrire, adapté au français.",
+"id": "langues-524f9e7b"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Cléopâtre a-t-elle vécu plus près de la construction de la grande pyramide ou de nos premiers pas sur la Lune ?",
+"a": "Plus près des premiers pas sur la Lune",
+"wrong": [
+"Plus près de la grande pyramide",
+"Exactement au milieu",
+"Elle a vu la pyramide se construire"
+],
+"note": "La grande pyramide date d'environ 2560 av. J.-C. ; Cléopâtre est morte en 30 av. J.-C. ; l'alunissage date de 1969.",
+"id": "histoire-6104a8ef"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qu'est-ce qui est le plus ancien ?",
+"a": "L'université d'Oxford",
+"wrong": [
+"L'Empire aztèque",
+"La tour Eiffel",
+"L'imprimerie de Gutenberg"
+],
+"note": "On enseignait à Oxford dès la fin du XIe siècle ; Tenochtitlan, la capitale aztèque, a été fondée en 1325.",
+"id": "histoire-11be6306"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Combien de temps a duré la guerre la plus courte de l'histoire, entre le Royaume-Uni et Zanzibar en 1896 ?",
+"a": "Moins d'une heure",
+"wrong": [
+"Une journée",
+"Une semaine",
+"Un mois"
+],
+"note": "Elle a duré environ 40 minutes.",
+"id": "histoire-001c7a67"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Napoléon était-il vraiment petit ?",
+"a": "Non, il mesurait environ 1,69 m, dans la moyenne de son époque",
+"wrong": [
+"Oui, 1,50 m",
+"Oui, 1,40 m",
+"Non, il faisait près de 2 m"
+],
+"note": "La légende vient en partie de la confusion entre pouces français et anglais, et de la propagande britannique.",
+"id": "histoire-4fe0ea80"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Les Vikings portaient-ils des casques à cornes ?",
+"a": "Non",
+"wrong": [
+"Oui, toujours",
+"Oui, pour les fêtes seulement",
+"Seulement les chefs"
+],
+"note": "L'image vient surtout des costumes d'un opéra de Wagner, en 1876. Aucun casque à cornes viking n'a été retrouvé.",
+"id": "histoire-f38f4f04"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Y avait-il encore des mammouths quand les pyramides d'Égypte ont été construites ?",
+"a": "Oui, sur l'île Wrangel, en Arctique",
+"wrong": [
+"Non, ils avaient disparu depuis un million d'années",
+"Oui, en Égypte",
+"Non, ils n'ont jamais existé en même temps que l'homme"
+],
+"note": "Les derniers mammouths y ont vécu jusqu'à il y a environ 4 000 ans.",
+"id": "histoire-cfe9ad55"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Que devait-il arriver à la tour Eiffel après vingt ans ?",
+"a": "Elle devait être démontée",
+"wrong": [
+"Être repeinte en or",
+"Être agrandie",
+"Être déplacée à Lyon"
+],
+"note": "Elle a été sauvée notamment parce qu'elle servait d'antenne pour la radio.",
+"id": "histoire-1e82f08f"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "De quelle couleur était la statue de la Liberté à son arrivée ?",
+"a": "Couleur cuivre, brun orangé",
+"wrong": [
+"Verte",
+"Blanche",
+"Dorée"
+],
+"note": "Le cuivre s'est couvert de vert-de-gris en une trentaine d'années, ce qui le protège.",
+"id": "histoire-99aacf03"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Pourquoi les Romains collectaient-ils l'urine ?",
+"a": "Pour laver et blanchir le linge",
+"wrong": [
+"Pour boire",
+"Pour faire du ciment",
+"Pour éloigner les loups"
+],
+"note": "L'ammoniaque nettoyait la laine. L'empereur Vespasien l'a même taxée : « l'argent n'a pas d'odeur ».",
+"id": "histoire-e68e9356"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a découvert la grotte de Lascaux, en 1940 ?",
+"a": "Des adolescents, avec un chien",
+"wrong": [
+"Un archéologue célèbre",
+"Un berger seul",
+"Des soldats"
+],
+"note": "Ils cherchaient, selon le récit, le chien Robot tombé dans un trou.",
+"id": "histoire-19e0df93"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel jour a suivi le jeudi 4 octobre 1582, avec le nouveau calendrier du pape Grégoire XIII ?",
+"a": "Le vendredi 15 octobre 1582",
+"wrong": [
+"Le vendredi 5 octobre",
+"Le 1er janvier 1583",
+"Le lundi 8 octobre"
+],
+"note": "On a sauté dix jours pour remettre le calendrier d'accord avec les saisons.",
+"id": "histoire-5022a152"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a construit les pyramides de Gizeh, selon les fouilles ?",
+"a": "Des ouvriers organisés, nourris et logés",
+"wrong": [
+"Des esclaves enchaînés",
+"Des extraterrestres",
+"Des soldats romains"
+],
+"note": "On a retrouvé leurs villages et leurs tombes, près des pyramides.",
+"id": "histoire-ecbafc94"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "De combien la tour Eiffel peut-elle grandir en été ?",
+"a": "Jusqu'à une quinzaine de centimètres",
+"wrong": [
+"Un mètre",
+"Pas du tout",
+"Un millimètre"
+],
+"note": "Le fer se dilate avec la chaleur.",
+"id": "histoire-409fa3c4"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui a vraiment dit « Qu'ils mangent de la brioche » ?",
+"a": "On ne sait pas, et sans doute pas Marie-Antoinette",
+"wrong": [
+"Marie-Antoinette",
+"Louis XVI",
+"Napoléon"
+],
+"note": "La phrase apparaît dans les Confessions de Rousseau, écrites quand Marie-Antoinette était encore une enfant en Autriche.",
+"id": "histoire-674151b0"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qu'a-t-on envoyé dans le premier vol de montgolfière avec passagers, en 1783 ?",
+"a": "Un mouton, un canard et un coq",
+"wrong": [
+"Deux soldats",
+"Le roi Louis XVI",
+"Un chien seul"
+],
+"note": "Le vol a eu lieu à Versailles devant le roi ; les animaux ont survécu.",
+"id": "histoire-9bb77ef4"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel sommet est le plus éloigné du centre de la Terre ?",
+"a": "Le Chimborazo, en Équateur",
+"wrong": [
+"L'Everest",
+"Le Kilimandjaro",
+"Le mont Blanc"
+],
+"note": "La Terre est un peu renflée à l'équateur : son sommet est plus loin du centre que celui de l'Everest.",
+"id": "records-77789b42"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus grand désert du monde ?",
+"a": "L'Antarctique",
+"wrong": [
+"Le Sahara",
+"Le désert de Gobi",
+"Le désert d'Arabie"
+],
+"note": "Un désert, c'est un endroit où il tombe très peu de précipitations, chaud ou froid.",
+"id": "records-960d6995"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la profondeur du point le plus profond des océans ?",
+"a": "Près de 11 000 mètres",
+"wrong": [
+"Environ 2 000 mètres",
+"Environ 5 000 mètres",
+"Environ 30 000 mètres"
+],
+"note": "C'est le Challenger Deep, dans la fosse des Mariannes. L'Everest y disparaîtrait entièrement.",
+"id": "records-de0d8073"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel pays a le plus de fuseaux horaires ?",
+"a": "La France",
+"wrong": [
+"La Russie",
+"Les États-Unis",
+"La Chine"
+],
+"note": "Avec ses territoires d'outre-mer : 12 fuseaux (13 en comptant l'Antarctique).",
+"id": "records-cc79dbdd"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus petit pays du monde ?",
+"a": "Le Vatican",
+"wrong": [
+"Monaco",
+"Saint-Marin",
+"Le Liechtenstein"
+],
+"note": "Moins d'un demi-kilomètre carré, au cœur de Rome.",
+"id": "records-06e407e9"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la plus haute chute d'eau du monde ?",
+"a": "Le Salto Angel, au Venezuela",
+"wrong": [
+"Les chutes du Niagara",
+"Les chutes Victoria",
+"Les chutes d'Iguazú"
+],
+"note": "Près de 1 000 mètres de chute.",
+"id": "records-91ecb2f5"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le lac le plus profond du monde ?",
+"a": "Le lac Baïkal, en Russie",
+"wrong": [
+"Le lac Léman",
+"Le lac Victoria",
+"Le lac Supérieur"
+],
+"note": "Plus de 1 600 m de profondeur, et environ un cinquième de l'eau douce liquide de surface de la planète.",
+"id": "records-999a1d74"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Qu'est-ce qui est le plus large : l'Australie ou la Lune ?",
+"a": "L'Australie",
+"wrong": [
+"La Lune",
+"Ils font exactement la même taille",
+"Impossible à comparer"
+],
+"note": "L'Australie fait environ 4 000 km d'est en ouest ; la Lune, environ 3 500 km de diamètre.",
+"id": "records-5daf3007"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel pays compte le plus de lacs ?",
+"a": "Le Canada",
+"wrong": [
+"La Finlande",
+"La Russie",
+"La Suisse"
+],
+"note": "Il en a plus que tous les autres pays réunis, selon les estimations.",
+"id": "records-503a5f78"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la température la plus basse mesurée sur Terre par une station météo ?",
+"a": "−89,2 °C",
+"wrong": [
+"−40 °C",
+"−60 °C",
+"−120 °C"
+],
+"note": "À la station russe Vostok, en Antarctique, en 1983.",
+"id": "records-1fd7b7c6"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel fleuve a le plus grand débit du monde ?",
+"a": "L'Amazone",
+"wrong": [
+"Le Nil",
+"Le Mississippi",
+"Le Yangzi"
+],
+"note": "Il apporte à lui seul environ un cinquième de l'eau douce qui arrive dans les océans.",
+"id": "records-0719060c"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est l'un des plus vieux arbres vivants connus, avec plus de 4 800 ans ?",
+"a": "Un pin de Bristlecone, en Californie",
+"wrong": [
+"Un chêne en France",
+"Un baobab au Sénégal",
+"Un séquoia géant"
+],
+"note": "Son emplacement exact est gardé secret pour le protéger.",
+"id": "records-f585ec7a"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le désert chaud le plus sec du monde ?",
+"a": "Le désert d'Atacama, au Chili",
+"wrong": [
+"Le Sahara",
+"Le désert du Namib",
+"La Vallée de la Mort"
+],
+"note": "Certaines stations n'y ont presque jamais vu de pluie. La NASA y teste ses robots pour Mars.",
+"id": "records-1c8b2fef"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel être vivant est l'un des plus grands du monde ?",
+"a": "Un champignon souterrain de l'Oregon",
+"wrong": [
+"Un séquoia",
+"La baleine bleue",
+"Un récif de corail"
+],
+"note": "Un seul individu d'armillaire s'étend sous près de 10 km² de forêt.",
+"id": "records-52c63b84"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel pays a la plus longue frontière commune avec un seul autre pays ?",
+"a": "Le Canada, avec les États-Unis",
+"wrong": [
+"La Russie, avec la Chine",
+"Le Chili, avec l'Argentine",
+"La France, avec le Brésil"
+],
+"note": "Près de 9 000 km, en comptant l'Alaska.",
+"id": "records-aa0a9960"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Où ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?",
+"a": "À Athènes",
+"wrong": [
+"À Paris",
+"À Londres",
+"À Olympie"
+],
+"note": "Ils ont été voulus par Pierre de Coubertin.",
+"id": "sport-50b60255"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Pourquoi les anneaux olympiques ont-ils ces couleurs ?",
+"a": "Chaque drapeau du monde en contient au moins une, avec le fond blanc",
+"wrong": [
+"Ce sont les couleurs des cinq premiers champions",
+"Elles ont été tirées au sort",
+"Ce sont les couleurs de la Grèce"
+],
+"note": "Coubertin les a dessinés en 1913.",
+"id": "sport-523258e4"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Pourquoi le marathon fait-il 42,195 km ?",
+"a": "À cause du parcours des Jeux de Londres en 1908",
+"wrong": [
+"C'est la distance exacte entre Marathon et Athènes",
+"C'est une erreur de calcul",
+"C'est 26 tours de stade"
+],
+"note": "L'arrivée devait être devant la loge royale. La distance a été fixée officiellement en 1921.",
+"id": "sport-ecb27d3c"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quel sport a été pratiqué sur la Lune ?",
+"a": "Le golf",
+"wrong": [
+"Le football",
+"Le tennis",
+"Le saut en longueur"
+],
+"note": "Alan Shepard a frappé deux balles pendant la mission Apollo 14, en 1971.",
+"id": "sport-63e5adba"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quel sport a été olympique de 1900 à 1920 ?",
+"a": "Le tir à la corde",
+"wrong": [
+"Le skateboard",
+"Le badminton",
+"Le surf"
+],
+"note": "Des équipes de huit tiraient pendant de longues minutes.",
+"id": "sport-5031af2b"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "De quoi est surtout faite une médaille d'or olympique ?",
+"a": "D'argent, recouvert d'au moins 6 g d'or",
+"wrong": [
+"D'or massif",
+"De bronze doré",
+"De fer"
+],
+"note": "Les dernières médailles en or massif datent de 1912.",
+"id": "sport-e05a9ec6"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de médailles d'or olympiques a gagnées Michael Phelps ?",
+"a": "23",
+"wrong": [
+"8",
+"12",
+"30"
+],
+"note": "Et 28 médailles en tout : un record.",
+"id": "sport-e8102a8c"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Avec quoi le basket a-t-il été joué la première fois, en 1891 ?",
+"a": "Des paniers à pêches",
+"wrong": [
+"Des seaux d'eau",
+"Des cerceaux de tonneau",
+"Des filets de pêche"
+],
+"note": "James Naismith, professeur de sport, voulait un jeu d'intérieur pour l'hiver. Il fallait récupérer le ballon à la main.",
+"id": "sport-1f973a3d"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "En quelle année a eu lieu le premier Tour de France ?",
+"a": "1903",
+"wrong": [
+"1869",
+"1924",
+"1936"
+],
+"note": "Il a été créé par un journal, L'Auto, pour vendre plus d'exemplaires.",
+"id": "sport-2f7e314e"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quel est le record du monde du 100 m d'Usain Bolt ?",
+"a": "9,58 secondes",
+"wrong": [
+"9,85 secondes",
+"10,02 secondes",
+"9,12 secondes"
+],
+"note": "Réalisé à Berlin, aux championnats du monde de 2009.",
+"id": "sport-1c5d4f9d"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Où ont eu lieu les premiers Jeux olympiques d'hiver, en 1924 ?",
+"a": "À Chamonix",
+"wrong": [
+"À Saint-Moritz",
+"À Oslo",
+"À Innsbruck"
+],
+"note": "On les appelait d'abord « Semaine internationale des sports d'hiver ».",
+"id": "sport-461d1f74"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quelles épreuves ont existé aux Jeux olympiques de 1912 à 1948 ?",
+"a": "Des concours d'art : peinture, musique, littérature",
+"wrong": [
+"Des concours de cuisine",
+"Des échecs",
+"De la danse de salon"
+],
+"note": "Pierre de Coubertin lui-même a gagné l'or en littérature en 1912, sous un faux nom.",
+"id": "sport-f0bae543"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Aux Jeux de quelle ville des femmes ont-elles concouru pour la première fois, en 1900 ?",
+"a": "Paris",
+"wrong": [
+"Athènes",
+"Londres",
+"Stockholm"
+],
+"note": "La joueuse de tennis Charlotte Cooper est devenue la première championne olympique.",
+"id": "sport-9d2279dd"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de pièces avait le ballon de football classique noir et blanc ?",
+"a": "32",
+"wrong": [
+"12",
+"20",
+"64"
+],
+"note": "12 pentagones noirs et 20 hexagones blancs, popularisés par le ballon de la Coupe du monde 1970.",
+"id": "sport-467451f8"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quand le volley-ball a-t-il été inventé ?",
+"a": "En 1895, aux États-Unis",
+"wrong": [
+"En 1960, au Brésil",
+"Au Moyen Âge, en France",
+"En 1920, au Japon"
+],
+"note": "William Morgan voulait un sport moins rude que le basket.",
+"id": "sport-2a0e3137"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Combien de temps se garde un miel bien fermé ?",
+"a": "Presque indéfiniment",
+"wrong": [
+"Une semaine",
+"Un mois",
+"Un an au plus"
+],
+"note": "Il contient très peu d'eau et il est acide : les microbes n'y survivent pas. Il peut durcir, mais un bain-marie suffit.",
+"id": "nourriture-698c5189"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Pourquoi dit-on que la banane est légèrement radioactive ?",
+"a": "Elle contient du potassium, dont une petite part est radioactive",
+"wrong": [
+"On l'irradie pour la conserver",
+"Elle pousse près des volcans",
+"C'est faux"
+],
+"note": "La dose est minuscule : aucun danger.",
+"id": "nourriture-fee4e9b4"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Laquelle est une baie, pour les botanistes ?",
+"a": "La banane",
+"wrong": [
+"La fraise",
+"La framboise",
+"La mûre"
+],
+"note": "Pour un botaniste, une baie vient d'une seule fleur avec un seul ovaire. La fraise est un « faux fruit ».",
+"id": "nourriture-fbb286e4"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "La cacahuète est-elle une noix ?",
+"a": "Non, c'est une légumineuse, comme le pois",
+"wrong": [
+"Oui",
+"Oui, comme la noisette",
+"Non, c'est une graine de palmier"
+],
+"note": "Elle pousse sous la terre, d'où son nom d'arachide.",
+"id": "nourriture-02233660"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Quelle molécule rend le piment brûlant ?",
+"a": "La capsaïcine",
+"wrong": [
+"La caféine",
+"Le menthol",
+"La vanilline"
+],
+"note": "On mesure la force d'un piment sur l'échelle de Scoville.",
+"id": "nourriture-6f092234"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "De quelle couleur étaient souvent les carottes avant le XVIIe siècle ?",
+"a": "Violettes ou jaunes",
+"wrong": [
+"Bleues",
+"Rouges vif",
+"Noires seulement"
+],
+"note": "La carotte orange a été sélectionnée aux Pays-Bas. L'histoire d'un hommage à la maison d'Orange est sans doute une légende.",
+"id": "nourriture-ee5d6238"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Sous quelle forme a-t-on vendu le ketchup aux États-Unis dans les années 1830 ?",
+"a": "En pilules présentées comme un médicament",
+"wrong": [
+"En poudre pour la soupe",
+"En bonbons",
+"En boisson pétillante"
+],
+"note": "Un médecin assurait qu'il guérissait de nombreux maux.",
+"id": "nourriture-3f423b77"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Qui a trouvé comment polliniser la vanille à la main, en 1841 ?",
+"a": "Edmond Albius, un esclave de 12 ans à La Réunion",
+"wrong": [
+"Un botaniste parisien",
+"Un moine mexicain",
+"Christophe Colomb"
+],
+"note": "Sa technique, encore utilisée, a permis de cultiver la vanille hors du Mexique.",
+"id": "nourriture-ec6000fd"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Qu'est-ce que le « wasabi » servi dans beaucoup de restaurants hors du Japon ?",
+"a": "Le plus souvent du raifort coloré en vert",
+"wrong": [
+"De la vraie racine de wasabi",
+"De l'avocat",
+"Du piment vert"
+],
+"note": "La vraie plante de wasabi est rare et difficile à cultiver.",
+"id": "nourriture-a9172d78"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Pourquoi le chocolat est-il dangereux pour les chiens ?",
+"a": "À cause de la théobromine, qu'ils éliminent très mal",
+"wrong": [
+"À cause du sucre",
+"À cause du lait",
+"Il ne l'est pas"
+],
+"note": "Plus le chocolat est noir, plus il en contient.",
+"id": "nourriture-756865e6"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Que contenait la recette du Coca-Cola à ses débuts, en 1886 ?",
+"a": "Un extrait de feuille de coca",
+"wrong": [
+"De l'alcool de riz",
+"Du café",
+"Du jus de citron vert seulement"
+],
+"note": "La cocaïne a été retirée au début du XXe siècle.",
+"id": "nourriture-93f09153"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Pourquoi l'ananas frais pique-t-il la langue ?",
+"a": "Une enzyme, la bromélaïne, attaque les protéines",
+"wrong": [
+"Il est trop acide",
+"Il contient du piment",
+"Ses fibres sont coupantes"
+],
+"note": "La cuisson détruit l'enzyme : l'ananas en boîte ne pique pas.",
+"id": "nourriture-b82194d9"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Combien de fleurs de crocus faut-il à peu près pour un gramme de safran ?",
+"a": "Environ 150",
+"wrong": [
+"Une seule",
+"Environ 10",
+"Environ 10 000"
+],
+"note": "On ne récolte que les trois stigmates de chaque fleur, à la main.",
+"id": "nourriture-be8048f3"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "D'où vient le croissant ?",
+"a": "D'une viennoiserie autrichienne, le kipferl",
+"wrong": [
+"De Bretagne",
+"D'Italie",
+"De Turquie"
+],
+"note": "Il s'est popularisé à Paris au XIXe siècle, grâce à une boulangerie viennoise.",
+"id": "nourriture-a7e1a066"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Qui a fait aimer la pomme de terre aux Français, au XVIIIe siècle ?",
+"a": "Antoine Parmentier",
+"wrong": [
+"Louis Pasteur",
+"Napoléon",
+"Jean-Jacques Rousseau"
+],
+"note": "On s'en méfiait ; il en a fait servir à la cour et l'a défendue dans ses écrits.",
+"id": "nourriture-aa09c26e"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "D'où vient la colle des Post-it ?",
+"a": "D'une colle ratée, trop faible",
+"wrong": [
+"D'une colle pour avions",
+"De la sève d'érable",
+"D'une colle pour timbres"
+],
+"note": "Spencer Silver l'a mise au point chez 3M en 1968 ; un collègue a eu l'idée des marque-pages collants des années plus tard.",
+"id": "inventions-4cc7f874"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Comment l'idée du four à micro-ondes est-elle née ?",
+"a": "Une barre chocolatée a fondu dans la poche d'un ingénieur près d'un radar",
+"wrong": [
+"En cherchant à sécher le linge",
+"En étudiant la foudre",
+"Par un concours de cuisine"
+],
+"note": "Percy Spencer a déposé le brevet en 1945.",
+"id": "inventions-1389caff"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Comment Alexander Fleming a-t-il découvert la pénicilline, en 1928 ?",
+"a": "Par accident, grâce à une moisissure dans une boîte oubliée",
+"wrong": [
+"En étudiant le pain",
+"En cherchant un vaccin",
+"Dans un rêve"
+],
+"note": "La moisissure tuait les bactéries autour d'elle.",
+"id": "inventions-185b9a0b"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qu'est-ce qui a inspiré le Velcro ?",
+"a": "Des fleurs de bardane accrochées au poil d'un chien",
+"wrong": [
+"Les pattes des mouches",
+"Les écailles de poisson",
+"Les toiles d'araignée"
+],
+"note": "Son inventeur, l'ingénieur suisse George de Mestral, les a regardées au microscope.",
+"id": "inventions-55b13fdc"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Quel âge avait Louis Braille quand il a inventé son écriture pour les aveugles ?",
+"a": "Environ 15 ans",
+"wrong": [
+"40 ans",
+"8 ans",
+"60 ans"
+],
+"note": "Il s'est inspiré d'une écriture militaire en points, faite pour lire la nuit.",
+"id": "inventions-0117e7cc"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qu'a-t-on trouvé dans un ordinateur de Harvard en 1947, d'où le mot « bug » ?",
+"a": "Un vrai papillon de nuit",
+"wrong": [
+"Une souris",
+"Une araignée",
+"Une fuite d'eau"
+],
+"note": "L'équipe de Grace Hopper l'a collé dans son carnet, avec la mention « premier vrai cas de bug trouvé ».",
+"id": "inventions-41d6b3e4"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Pourquoi René Laennec a-t-il inventé le stéthoscope, en 1816 ?",
+"a": "Par gêne de poser l'oreille sur la poitrine d'une jeune patiente",
+"wrong": [
+"Pour écouter les murs",
+"Pour un concours",
+"Pour écouter les oiseaux"
+],
+"note": "Il a d'abord roulé une feuille de papier en tube.",
+"id": "inventions-4b1a4a37"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Combien de temps de pose a demandé la première photographie connue, de Nicéphore Niépce ?",
+"a": "Plusieurs heures, peut-être des jours",
+"wrong": [
+"Une seconde",
+"Une minute",
+"Une demi-heure"
+],
+"note": "Elle montre la vue depuis sa fenêtre, vers 1827.",
+"id": "inventions-7c204b56"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Où et quand a eu lieu la première projection publique payante des frères Lumière ?",
+"a": "À Paris, le 28 décembre 1895",
+"wrong": [
+"À Lyon, en 1900",
+"À New York, en 1910",
+"À Cannes, en 1946"
+],
+"note": "Au Grand Café, boulevard des Capucines.",
+"id": "inventions-c221acad"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "À quoi devait servir le papier bulle, inventé en 1957 ?",
+"a": "À faire du papier peint",
+"wrong": [
+"À emballer",
+"À isoler les maisons",
+"À faire des matelas"
+],
+"note": "Comme papier peint, ce fut un échec. Il a trouvé sa voie pour protéger les ordinateurs.",
+"id": "inventions-9eea929a"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Quel jeu vient d'un jeu inventé par Lizzie Magie pour dénoncer les propriétaires ?",
+"a": "Le Monopoly",
+"wrong": [
+"Le Scrabble",
+"Le Cluedo",
+"Les Bonnes Affaires"
+],
+"note": "Son « Landlord's Game » date de 1904.",
+"id": "inventions-4f6198a0"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qui a breveté le jean à rivets, en 1873 ?",
+"a": "Levi Strauss et le tailleur Jacob Davis",
+"wrong": [
+"Coco Chanel",
+"Henry Ford",
+"Thomas Edison"
+],
+"note": "Les rivets renforçaient les poches des pantalons de travail des mineurs.",
+"id": "inventions-2b1f82a3"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "En quel siècle les lunettes de vue sont-elles apparues ?",
+"a": "À la fin du XIIIe siècle, en Italie",
+"wrong": [
+"Dans l'Antiquité grecque",
+"Au XVIIIe siècle",
+"Au XXe siècle"
+],
+"note": "Les premières étaient deux loupes reliées, posées sur le nez.",
+"id": "inventions-c2b5f2b4"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Quel est le premier objet que Gutenberg a imprimé en grand nombre, vers 1455 ?",
+"a": "Une Bible",
+"wrong": [
+"Un journal",
+"Un dictionnaire",
+"Un calendrier"
+],
+"note": "Il en reste une cinquantaine d'exemplaires, complets ou non.",
+"id": "inventions-060840a3"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qui a breveté le téléphone en 1876 ?",
+"a": "Alexander Graham Bell",
+"wrong": [
+"Thomas Edison",
+"Nikola Tesla",
+"Samuel Morse"
+],
+"note": "Elisha Gray a déposé une demande le même jour : la course a fait débat.",
+"id": "inventions-3402453b"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Utilise-t-on seulement 10 % de notre cerveau ?",
+"a": "Non, on utilise tout le cerveau",
+"wrong": [
+"Oui",
+"Oui, sauf en dormant",
+"Non, seulement 50 %"
+],
+"note": "L'imagerie montre que toutes les zones servent, même si elles ne sont pas toutes actives en même temps.",
+"id": "mythes-e9f65793"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Voit-on la Grande Muraille de Chine depuis la Lune, à l'œil nu ?",
+"a": "Non",
+"wrong": [
+"Oui, facilement",
+"Oui, la nuit",
+"Oui, par temps clair"
+],
+"note": "Elle est très longue mais très étroite. Même depuis l'orbite basse, on la distingue mal sans aide.",
+"id": "mythes-11b8615b"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Chaque zone de la langue sent-elle un seul goût (sucré au bout, amer au fond) ?",
+"a": "Non, toute la langue perçoit tous les goûts",
+"wrong": [
+"Oui",
+"Oui, sauf le salé",
+"Seulement chez les enfants"
+],
+"note": "Cette « carte de la langue » vient d'une mauvaise lecture d'une étude allemande de 1901.",
+"id": "mythes-dd0bbf8e"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Un poisson rouge a-t-il une mémoire de 3 secondes ?",
+"a": "Non, il se souvient pendant des mois",
+"wrong": [
+"Oui",
+"Non, 30 secondes",
+"Oui, et même moins"
+],
+"note": "On peut l'entraîner à reconnaître des signaux, et il s'en souvient longtemps.",
+"id": "mythes-e5e53c35"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "La foudre ne frappe-t-elle jamais deux fois au même endroit ?",
+"a": "Faux, elle frappe souvent les mêmes endroits élevés",
+"wrong": [
+"Vrai",
+"Vrai, sauf en montagne",
+"Vrai, sauf sur l'eau"
+],
+"note": "L'Empire State Building est touché une vingtaine de fois par an.",
+"id": "mythes-63b9bcaa"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Les chauves-souris sont-elles aveugles ?",
+"a": "Non, elles voient",
+"wrong": [
+"Oui, toutes",
+"Oui, sauf la nuit",
+"Oui, depuis leur naissance"
+],
+"note": "Beaucoup utilisent aussi l'écho de leurs cris pour se repérer.",
+"id": "mythes-7ce19de4"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le sang est-il bleu dans les veines ?",
+"a": "Non, il est toujours rouge",
+"wrong": [
+"Oui, avant de toucher l'air",
+"Oui, la nuit",
+"Oui, chez les adultes"
+],
+"note": "Les veines paraissent bleues à travers la peau à cause de la façon dont la lumière y pénètre.",
+"id": "mythes-9f9f1153"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "L'autruche met-elle la tête dans le sable quand elle a peur ?",
+"a": "Non",
+"wrong": [
+"Oui",
+"Oui, mais seulement les mâles",
+"Oui, pour dormir"
+],
+"note": "Elle baisse la tête pour retourner ses œufs dans le nid, creusé dans le sol : de loin, on croirait qu'elle l'enfouit.",
+"id": "mythes-4f11c927"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Les cheveux et les ongles continuent-ils de pousser après la mort ?",
+"a": "Non",
+"wrong": [
+"Oui, pendant des semaines",
+"Oui, quelques jours",
+"Seulement les ongles"
+],
+"note": "C'est la peau qui se dessèche et se rétracte, ce qui les fait paraître plus longs.",
+"id": "mythes-a6fd2f20"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le rouge de la cape énerve-t-il le taureau ?",
+"a": "Non, c'est le mouvement",
+"wrong": [
+"Oui",
+"Oui, et le vert le calme",
+"Seulement au soleil"
+],
+"note": "Les taureaux voient mal le rouge ; ils chargent ce qui bouge.",
+"id": "mythes-a5adeb37"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le caméléon change-t-il surtout de couleur pour se camoufler ?",
+"a": "Non, surtout pour communiquer et régler sa température",
+"wrong": [
+"Oui, uniquement",
+"Non, il ne change jamais",
+"Oui, pour imiter son reflet"
+],
+"note": "Ses couleurs disent s'il est calme, agressif ou prêt à s'accoupler.",
+"id": "mythes-cdd30550"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Einstein était-il mauvais en maths à l'école ?",
+"a": "Non, il était excellent",
+"wrong": [
+"Oui, il a raté son examen",
+"Oui, il ne savait pas compter",
+"Il n'est jamais allé à l'école"
+],
+"note": "Il maîtrisait le calcul différentiel avant ses 15 ans.",
+"id": "mythes-966b05ef"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Une pomme est-elle tombée sur la tête de Newton ?",
+"a": "Non, il a raconté avoir vu une pomme tomber",
+"wrong": [
+"Oui, au sommet du crâne",
+"Oui, trois fois",
+"Oui, et il s'est évanoui"
+],
+"note": "Il en a parlé à son ami William Stukeley, des années plus tard. La pomme sur la tête est un embellissement.",
+"id": "mythes-6dc214b5"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Craquer les doigts donne-t-il de l'arthrose ?",
+"a": "Les études n'ont pas trouvé de lien",
+"wrong": [
+"Oui, à coup sûr",
+"Oui, après 10 ans",
+"Oui, seulement aux pouces"
+],
+"note": "Le bruit vient de bulles de gaz dans le liquide des articulations. Un médecin a même craqué une seule main pendant 60 ans pour comparer.",
+"id": "mythes-7217d9f9"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Les humains ont-ils seulement cinq sens ?",
+"a": "Non, on en compte bien plus",
+"wrong": [
+"Oui, exactement cinq",
+"Non, seulement quatre",
+"Oui, plus un sixième sens magique"
+],
+"note": "L'équilibre, la position du corps, la température, la douleur ou la faim en font partie.",
+"id": "mythes-e5a5dd64"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel est le seul mammifère capable de vraiment voler ?",
+"a": "La chauve-souris",
+"wrong": [
+"L'écureuil volant",
+"Le colugo",
+"Le phalanger volant"
+],
+"note": "Les autres « mammifères volants » ne font que planer grâce à une membrane entre leurs pattes.",
+"id": "animaux-1bbfd40c"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "De quelle couleur est la peau d'un ours blanc, sous sa fourrure ?",
+"a": "Noire",
+"wrong": [
+"Rose",
+"Blanche",
+"Grise"
+],
+"note": "Ses poils sont en fait translucides et creux : ils paraissent blancs parce qu'ils renvoient la lumière.",
+"id": "animaux-c8065144"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien de temps dure à peu près la gestation d'une éléphante ?",
+"a": "Près de 22 mois",
+"wrong": [
+"9 mois",
+"12 mois",
+"3 ans"
+],
+"note": "C'est la plus longue gestation des mammifères terrestres. Le petit pèse déjà autour d'une centaine de kilos à la naissance.",
+"id": "animaux-3f917943"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Comment les dauphins dorment-ils ?",
+"a": "Une moitié du cerveau à la fois",
+"wrong": [
+"Au fond de l'eau, sans respirer",
+"Accrochés à des algues",
+"Ils ne dorment jamais"
+],
+"note": "L'autre moitié reste éveillée pour remonter respirer et surveiller les dangers.",
+"id": "animaux-368fdc9a"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Pourquoi le sang de la pieuvre est-il bleu ?",
+"a": "Il transporte l'oxygène grâce à une molécule à base de cuivre",
+"wrong": [
+"Il contient de l'encre",
+"Elle mange des algues bleues",
+"À cause du froid des profondeurs"
+],
+"note": "Chez nous, c'est le fer de l'hémoglobine qui rend le sang rouge.",
+"id": "animaux-30677e55"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien d'yeux a une abeille ?",
+"a": "Cinq",
+"wrong": [
+"Deux",
+"Huit",
+"Douze"
+],
+"note": "Deux grands yeux composés sur les côtés et trois petits yeux simples sur le dessus de la tête.",
+"id": "animaux-41191847"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "L'hippopotame transpire-t-il du sang ?",
+"a": "Non, un liquide rougeâtre qui protège sa peau du soleil",
+"wrong": [
+"Oui, quand il a peur",
+"Oui, après un combat",
+"Non, il ne transpire pas du tout"
+],
+"note": "Ce liquide, d'abord incolore, devient rouge puis brun à l'air ; il agirait comme une crème solaire.",
+"id": "animaux-cc1c304e"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Que stocke un dromadaire dans sa bosse ?",
+"a": "De la graisse",
+"wrong": [
+"De l'eau",
+"Du lait",
+"De l'air"
+],
+"note": "Cette graisse est une réserve d'énergie. Le dromadaire résiste à la soif grâce à d'autres adaptations, pas à sa bosse.",
+"id": "animaux-8880cac0"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de temps dure une année sur Mercure ?",
+"a": "Environ 88 jours terrestres",
+"wrong": [
+"Environ 3 ans",
+"Environ 365 jours",
+"Environ 12 jours"
+],
+"note": "C'est la planète la plus proche du Soleil : elle fait le tour le plus court et le plus rapide.",
+"id": "espace-3c90dde6"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quelle planète du système solaire ne porte pas le nom d'un dieu ?",
+"a": "La Terre",
+"wrong": [
+"Mars",
+"Neptune",
+"Vénus"
+],
+"note": "Les autres planètes portent des noms de divinités romaines (ou grecque, pour Uranus).",
+"id": "espace-f154e0ff"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Qui a été le premier être vivant mis en orbite autour de la Terre, en 1957 ?",
+"a": "Laïka, une chienne",
+"wrong": [
+"Youri Gagarine",
+"Ham, un chimpanzé",
+"Félicette, une chatte"
+],
+"note": "Elle a voyagé à bord de Spoutnik 2 et n'est pas revenue : le retour n'était pas prévu.",
+"id": "espace-05b4824c"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de personnes ont marché sur la Lune ?",
+"a": "12",
+"wrong": [
+"2",
+"6",
+"24"
+],
+"note": "Tous américains, lors de six missions Apollo entre 1969 et 1972.",
+"id": "espace-c15210f1"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Où se trouve le plus grand canyon connu du système solaire ?",
+"a": "Sur Mars : Valles Marineris",
+"wrong": [
+"Sur Terre : le Grand Canyon",
+"Sur la Lune",
+"Sur Vénus"
+],
+"note": "Il s'étend sur environ 4 000 km, à peu près la largeur des États-Unis.",
+"id": "espace-e6a1afe3"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de lunes tournent autour de Mars ?",
+"a": "Deux, Phobos et Déimos",
+"wrong": [
+"Aucune",
+"Une seule",
+"Seize"
+],
+"note": "Leurs noms veulent dire « peur » et « terreur » en grec, les fils du dieu de la guerre.",
+"id": "espace-9db410ca"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quel mot est souvent cité comme le plus long du français courant ?",
+"a": "Anticonstitutionnellement",
+"wrong": [
+"Extraordinairement",
+"Incompréhensiblement",
+"Désinstitutionnalisation"
+],
+"note": "Il compte 25 lettres. Des mots plus longs existent, mais ils sont très rares.",
+"id": "langues-46b259de"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Que veut dire le mot japonais « karaoké » ?",
+"a": "« Orchestre vide »",
+"wrong": [
+"« Chanter fort »",
+"« Micro magique »",
+"« Soirée entre amis »"
+],
+"note": "« Kara » veut dire vide, et « oke » vient de l'anglais « orchestra » : la musique sans le chanteur.",
+"id": "langues-5ae0237c"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le nom du maillot de bain « bikini » ?",
+"a": "D'un atoll du Pacifique, où avaient lieu des essais nucléaires",
+"wrong": [
+"D'une actrice italienne",
+"D'une plage brésilienne",
+"D'un mot grec qui veut dire « deux pièces »"
+],
+"note": "Présenté à Paris en 1946, il devait faire un effet « explosif », quelques jours après les essais sur l'atoll de Bikini.",
+"id": "langues-c37d4acd"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Que veut dire « wiki », dans Wikipédia ?",
+"a": "« Vite », en hawaïen",
+"wrong": [
+"« Savoir », en grec",
+"« Libre », en latin",
+"« Ensemble », en finnois"
+],
+"note": "Le premier wiki, en 1995, a été nommé d'après les navettes « Wiki Wiki » de l'aéroport d'Honolulu.",
+"id": "langues-042bc55a"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quelle est la lettre la plus fréquente dans les textes en français ?",
+"a": "Le e",
+"wrong": [
+"Le a",
+"Le s",
+"Le t"
+],
+"note": "En 1969, Georges Perec a écrit tout un roman sans aucun e : « La Disparition ».",
+"id": "langues-e3b5f73b"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "En quoi étaient faites les fausses dents de George Washington ?",
+"a": "Dents humaines et animales, ivoire et métal",
+"wrong": [
+"Bois",
+"Porcelaine uniquement",
+"Os de baleine uniquement"
+],
+"note": "La légende des dentiers en bois est fausse. Washington a souffert des dents presque toute sa vie.",
+"id": "histoire-35e22d75"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Les combats de gladiateurs finissaient-ils presque toujours par une mort ?",
+"a": "Non : beaucoup de combats s'arrêtaient avant",
+"wrong": [
+"Oui, toujours",
+"Oui, sauf pour les femmes",
+"Non, les gladiateurs ne se battaient jamais vraiment"
+],
+"note": "Un gladiateur coûtait cher à nourrir et à entraîner : leurs propriétaires n'avaient pas intérêt à les perdre à chaque combat.",
+"id": "histoire-5be66233"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle université est considérée comme la plus ancienne encore en activité ?",
+"a": "Al Quaraouiyine, à Fès, au Maroc",
+"wrong": [
+"Oxford, en Angleterre",
+"La Sorbonne, à Paris",
+"Bologne, en Italie"
+],
+"note": "Fondée en 859 par Fatima al-Fihriya, une femme, elle est reconnue par le Livre Guinness des records.",
+"id": "histoire-6e9edb52"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel peuple comptait avec des cordelettes à nœuds appelées quipus ?",
+"a": "Les Incas",
+"wrong": [
+"Les Aztèques",
+"Les Vikings",
+"Les Égyptiens"
+],
+"note": "La position et la forme des nœuds notaient des nombres : recensements, impôts, récoltes.",
+"id": "histoire-06d11dfe"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "À quel âge environ est mort le pharaon Toutânkhamon ?",
+"a": "Vers 19 ans",
+"wrong": [
+"Vers 45 ans",
+"Vers 70 ans",
+"Vers 8 ans"
+],
+"note": "Pharaon peu important de son vivant, il est devenu célèbre parce que son tombeau a été retrouvé presque intact en 1922.",
+"id": "histoire-76ef96b0"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus long tunnel ferroviaire du monde ?",
+"a": "Le tunnel de base du Saint-Gothard",
+"wrong": [
+"Le tunnel sous la Manche",
+"Le tunnel du Seikan, au Japon",
+"Le tunnel du Simplon"
+],
+"note": "Ouvert en 2016, il mesure 57 km sous les Alpes suisses.",
+"id": "records-0cedb647"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus long cours d'eau entièrement suisse ?",
+"a": "L'Aar",
+"wrong": [
+"Le Rhin",
+"Le Rhône",
+"La Reuss"
+],
+"note": "Le Rhin et le Rhône sont plus longs, mais ils traversent d'autres pays. L'Aar se jette dans le Rhin.",
+"id": "records-d4815800"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la gare la plus haute d'Europe ?",
+"a": "Le Jungfraujoch, en Suisse",
+"wrong": [
+"Le Gornergrat, en Suisse",
+"Zermatt, en Suisse",
+"Chamonix, en France"
+],
+"note": "À 3 454 mètres, on l'atteint par un train à crémaillère qui passe dans un tunnel creusé dans l'Eiger et le Mönch.",
+"id": "records-ee55b6da"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le bâtiment le plus haut du monde ?",
+"a": "Burj Khalifa, à Dubaï",
+"wrong": [
+"L'Empire State Building, à New York",
+"La tour Eiffel, à Paris",
+"Taipei 101, à Taïwan"
+],
+"note": "Inauguré en 2010, il dépasse les 800 mètres.",
+"id": "records-4043b574"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quel pays a remporté la première Coupe du monde de football, en 1930 ?",
+"a": "L'Uruguay",
+"wrong": [
+"Le Brésil",
+"L'Italie",
+"L'Argentine"
+],
+"note": "Le pays organisait aussi le tournoi. Il a battu l'Argentine en finale.",
+"id": "sport-8ba3e25a"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de trous compte un parcours de golf classique ?",
+"a": "18",
+"wrong": [
+"9",
+"12",
+"21"
+],
+"note": "Le parcours de St Andrews, en Écosse, est passé à 18 trous en 1764 ; les autres ont suivi.",
+"id": "sport-f98aae40"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien dure un match de hockey sur glace, en temps de jeu ?",
+"a": "Trois périodes de 20 minutes",
+"wrong": [
+"Deux mi-temps de 45 minutes",
+"Quatre quarts de 12 minutes",
+"Trois périodes de 30 minutes"
+],
+"note": "Le chronomètre s'arrête à chaque interruption : un match dure en réalité bien plus longtemps.",
+"id": "sport-9c926e7e"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de titres du Grand Chelem en simple a gagnés Roger Federer ?",
+"a": "20",
+"wrong": [
+"8",
+"14",
+"24"
+],
+"note": "Dont 8 à Wimbledon, un record chez les hommes.",
+"id": "sport-0b8fdb3d"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "D'où vient le nom « badminton » ?",
+"a": "D'un château anglais, Badminton House",
+"wrong": [
+"D'un mot indien qui veut dire « volant »",
+"D'un inventeur nommé Badminton",
+"D'une ville d'Australie"
+],
+"note": "Le jeu y aurait été pratiqué au XIXe siècle par des officiers revenus d'Inde.",
+"id": "sport-cb0baa13"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Quel pays produit le plus de cacao au monde ?",
+"a": "La Côte d'Ivoire",
+"wrong": [
+"La Suisse",
+"La Belgique",
+"Le Brésil"
+],
+"note": "La Suisse et la Belgique sont célèbres pour leur chocolat, mais le cacao ne pousse que dans les régions tropicales.",
+"id": "nourriture-19566f3d"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Pour les botanistes, la tomate est-elle un fruit ?",
+"a": "Oui, elle contient les graines de la plante",
+"wrong": [
+"Non, c'est un légume",
+"Non, c'est une racine",
+"Oui, mais seulement la tomate cerise"
+],
+"note": "En cuisine, on la range avec les légumes ; en botanique, c'est un fruit, comme le poivron et la courgette.",
+"id": "nourriture-eebc00db"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "D'où vient le kiwi, à l'origine ?",
+"a": "De Chine",
+"wrong": [
+"De Nouvelle-Zélande",
+"D'Australie",
+"Du Chili"
+],
+"note": "La Nouvelle-Zélande l'a cultivé et lui a donné son nom commercial, d'après son oiseau national.",
+"id": "nourriture-8e1e12af"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "D'où viennent les trous de l'emmental ?",
+"a": "Des bulles de gaz produites pendant l'affinage, souvent autour de minuscules particules de foin",
+"wrong": [
+"Des souris",
+"De l'air soufflé exprès",
+"D'un moule à trous"
+],
+"note": "Des chercheurs suisses d'Agroscope ont montré en 2015 le rôle des fines particules de foin dans le lait.",
+"id": "nourriture-75fcf92a"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qui a inventé le World Wide Web, au CERN, près de Genève ?",
+"a": "Tim Berners-Lee",
+"wrong": [
+"Bill Gates",
+"Steve Jobs",
+"Vint Cerf"
+],
+"note": "Il a proposé le projet en 1989. Le premier site web, mis en ligne au CERN, expliquait… ce qu'était le web.",
+"id": "inventions-381246de"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Quel ingénieur suisse a inventé le Velcro ?",
+"a": "Georges de Mestral",
+"wrong": [
+"Karl Elsener",
+"Louis Chevrolet",
+"Auguste Piccard"
+],
+"note": "L'idée lui est venue en regardant au microscope les fleurs de bardane accrochées aux poils de son chien.",
+"id": "inventions-c79be3a7"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Pour qui le premier couteau suisse a-t-il été fabriqué, en 1891 ?",
+"a": "Pour l'armée suisse",
+"wrong": [
+"Pour les guides de montagne",
+"Pour les horlogers",
+"Pour la Garde suisse du Vatican"
+],
+"note": "Le coutelier Karl Elsener, à Ibach, s'est mis à les fabriquer en Suisse ; son entreprise est devenue Victorinox.",
+"id": "inventions-28607084"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le verre est-il un liquide qui coule lentement, d'où les vitraux plus épais en bas ?",
+"a": "Non, le verre ne coule pas de façon visible",
+"wrong": [
+"Oui, il coule de quelques millimètres par siècle",
+"Oui, mais seulement au soleil",
+"Oui, c'est pourquoi on change les vitres"
+],
+"note": "Les vitres anciennes étaient irrégulières dès leur fabrication ; on posait souvent le côté épais en bas, mais pas toujours.",
+"id": "mythes-cf631313"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Une pièce de monnaie lâchée du haut d'un gratte-ciel peut-elle tuer quelqu'un ?",
+"a": "Non : l'air la freine, elle fait juste mal",
+"wrong": [
+"Oui, toujours",
+"Oui, si c'est une pièce lourde",
+"Seulement par temps de pluie"
+],
+"note": "Légère et plate, une pièce atteint vite une vitesse maximale assez faible, à cause de la résistance de l'air.",
+"id": "mythes-381bd852"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le sandwich doit son nom à qui, selon la tradition ?",
+"a": "Au comte de Sandwich, qui mangeait sans quitter sa table",
+"wrong": [
+"À un boulanger nommé Sandwich",
+"À une ville d'Australie",
+"À un mot latin qui veut dire « entre deux »"
+],
+"note": "L'histoire de la table de jeu est peut-être embellie : d'autres disent qu'il travaillait tard à son bureau.",
+"id": "mythes-79eb0448"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de temps met la Station spatiale internationale pour faire le tour de la Terre ?",
+"a": "Environ une heure et demie",
+"wrong": [
+"Une journée",
+"Une semaine",
+"Dix minutes"
+],
+"note": "Les astronautes voient donc environ seize levers de soleil par jour.",
+"id": "espace-9c8d8dd3"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Comment s'appelle un groupe de lions ?",
+"a": "Une troupe",
+"wrong": [
+"Une meute",
+"Un banc",
+"Une harde"
+],
+"note": "Les lionnes chassent souvent ensemble ; ce sont elles qui font la plus grande partie de la chasse.",
+"id": "animaux-9ff3abda"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel est l'animal national de l'Écosse ?",
+"a": "La licorne",
+"wrong": [
+"Le cerf",
+"L'aigle royal",
+"Le lion"
+],
+"note": "On la voit sur les armoiries royales du Royaume-Uni, face au lion anglais, enchaînée pour montrer sa force.",
+"id": "animaux-3a86f06e"
+}
+]
+}

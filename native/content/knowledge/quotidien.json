@@ -1,0 +1,2379 @@
+{
+"id": "quotidien",
+"title": "Vie quotidienne",
+"blurb": "Démarches, réclamations, parler au quotidien, papiers, cuisine sans risque, organisation et urgences : les règles utiles que personne ne nous apprend.",
+"decks": [
+{
+"id": "papiers",
+"title": "Les papiers à garder"
+},
+{
+"id": "cuisine",
+"title": "Cuisiner et conserver sans risque"
+},
+{
+"id": "orga",
+"title": "S'organiser sans s'épuiser"
+},
+{
+"id": "urgences",
+"title": "Urgences et maison"
+},
+{
+"id": "admin",
+"title": "Démarches et réclamations"
+},
+{
+"id": "parole",
+"title": "Parler au quotidien"
+},
+{
+"id": "maison",
+"title": "Maison et ménage"
+},
+{
+"id": "energie",
+"title": "Énergie et économies"
+},
+{
+"id": "secours",
+"title": "Premiers gestes"
+}
+],
+"cards": [
+{
+"type": "fact",
+"q": "Combien de temps garder ses bulletins de salaire ?",
+"a": "Jusqu'à la liquidation de sa retraite",
+"wrong": [
+"1 an",
+"5 ans",
+"10 ans"
+],
+"note": "Ils servent à prouver ses droits au moment de calculer la retraite (source : service-public.gouv.fr).",
+"deck": "papiers",
+"id": "papiers-9e450b3a",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses factures d'électricité, de gaz et d'eau ?",
+"a": "5 ans",
+"wrong": [
+"6 mois",
+"1 an",
+"À vie"
+],
+"note": "C'est le délai pour contester une facture auprès du fournisseur.",
+"deck": "papiers",
+"id": "papiers-e0345834",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses factures de téléphone et d'internet ?",
+"a": "1 an",
+"wrong": [
+"1 mois",
+"5 ans",
+"10 ans"
+],
+"note": "Un an suffit pour ces abonnements.",
+"deck": "papiers",
+"id": "papiers-87830ec4",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses quittances de loyer, son bail et l'état des lieux ?",
+"a": "3 ans après la fin de la location",
+"wrong": [
+"Jusqu'au premier loyer suivant",
+"1 an après l'entrée",
+"10 ans"
+],
+"note": "Le délai est le même pour un logement vide ou meublé.",
+"deck": "papiers",
+"id": "papiers-7d9effff",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder les factures de gros travaux dans son logement ?",
+"a": "10 ans",
+"wrong": [
+"1 an",
+"2 ans",
+"5 ans"
+],
+"note": "Les gros travaux sont couverts par une garantie de dix ans.",
+"deck": "papiers",
+"id": "papiers-eb897abb",
+"cc": [
+"FR"
+]
+},
+{
+"type": "concept",
+"name": "Combien de temps garder ses papiers",
+"def": "Chaque pays fixe ses propres durées de conservation : factures, salaire, impôts, bail.",
+"ex": "Une facture de travaux peut servir de preuve des années plus tard, pour une garantie ou une vente.",
+"tip": "Vérifie les durées sur {site}, puis note-les sur la première page de chaque dossier.",
+"deck": "papiers",
+"id": "papiers-pays-01",
+"notcc": [
+"FR"
+]
+},
+{
+"type": "concept",
+"name": "Durées minimales",
+"def": "Les durées de conservation sont des minimums indicatifs : un document peut servir de preuve plus longtemps selon la situation.",
+"ex": "Un contrat de travail sert encore au moment de la retraite.",
+"tip": "En cas de doute, le simulateur de service-public.gouv.fr donne la durée pour chaque document.",
+"deck": "papiers",
+"id": "papiers-57ccfb68"
+},
+{
+"type": "steps",
+"name": "Classer ses papiers en 20 minutes",
+"steps": [
+"Créer un dossier par grand thème : travail, logement, impôts, santé, banque, véhicule",
+"Mettre dans chaque dossier une chemise par année",
+"Jeter ce qui a dépassé sa durée de conservation",
+"Scanner les documents importants dans un dossier sécurisé",
+"Noter dans l'agenda une séance de tri par an"
+],
+"note": "Un document électronique a la même valeur de durée de conservation qu'un papier.",
+"deck": "papiers",
+"id": "papiers-1134280e"
+},
+{
+"type": "fact",
+"q": "Quelle température viser dans la zone la plus froide du réfrigérateur ?",
+"a": "Entre 0 et 4 °C",
+"wrong": [
+"Entre 6 et 8 °C",
+"10 °C",
+"-2 °C"
+],
+"note": "En dessous de 4 °C, la plupart des bactéries dangereuses se multiplient très lentement (Anses).",
+"deck": "cuisine",
+"id": "cuisine-17cc4116"
+},
+{
+"type": "fact",
+"q": "Quelle est la température moyenne réelle des réfrigérateurs domestiques en Europe, d'après l'Anses ?",
+"a": "Environ 6,4 °C",
+"wrong": [
+"Environ 2 °C",
+"Environ 4 °C",
+"Environ 10 °C"
+],
+"note": "Beaucoup de frigos sont trop chauds : un thermomètre ou la pastille témoin permet de vérifier.",
+"deck": "cuisine",
+"id": "cuisine-d2263e96"
+},
+{
+"type": "fact",
+"q": "Combien de temps peut-on laisser un plat cuisiné à température ambiante avant de le mettre au frigo ?",
+"a": "2 heures au maximum",
+"wrong": [
+"Toute la nuit",
+"6 heures",
+"24 heures"
+],
+"note": "Au-delà, certaines bactéries se multiplient et produisent des toxines que la cuisson ne détruit pas toujours.",
+"deck": "cuisine",
+"id": "cuisine-0f5e9a70"
+},
+{
+"type": "fact",
+"q": "Dans quel délai manger un plat fait maison conservé au réfrigérateur ?",
+"a": "Dans les 3 jours",
+"wrong": [
+"Dans la semaine",
+"Dans le mois",
+"Quand il sent mauvais"
+],
+"note": "L'odeur ne suffit pas : certains microbes dangereux ne changent ni le goût ni l'odeur.",
+"deck": "cuisine",
+"id": "cuisine-bc085f73"
+},
+{
+"type": "fact",
+"q": "Un aliment décongelé peut-il être recongelé tel quel ?",
+"a": "Non, on le consomme dans les 3 jours",
+"wrong": [
+"Oui, sans limite",
+"Oui, deux fois",
+"Oui, s'il est encore froid"
+],
+"note": "Après cuisson, un plat préparé avec un aliment décongelé peut en revanche être congelé.",
+"deck": "cuisine",
+"id": "cuisine-8ca116bd"
+},
+{
+"type": "concept",
+"name": "Refroidir vite les grandes quantités",
+"def": "Un grand plat chaud refroidit lentement au cœur, ce qui laisse le temps aux microbes de se multiplier.",
+"ex": "Une marmite de 3 litres de soupe : on la répartit dans plusieurs petites boîtes avant de la mettre au froid.",
+"tip": "Petites portions, couvercle mis quand c'est tiède, au frigo avant 2 heures.",
+"deck": "cuisine",
+"id": "cuisine-badee4aa"
+},
+{
+"type": "fact",
+"q": "À quelle température à cœur une cuisson élimine-t-elle la majorité des microbes dangereux ?",
+"a": "70 °C",
+"wrong": [
+"40 °C",
+"50 °C",
+"100 °C pendant une heure"
+],
+"note": "C'est le repère de l'Anses pour la cuisson des aliments.",
+"deck": "cuisine",
+"id": "cuisine-e686eccb"
+},
+{
+"type": "concept",
+"name": "Zone la plus froide",
+"def": "L'endroit du réfrigérateur où la température est la plus basse : il dépend du modèle, la notice l'indique.",
+"ex": "On y range viandes, poissons, plats cuisinés et restes.",
+"tip": "Ne surcharge pas le frigo : l'air froid doit circuler.",
+"deck": "cuisine",
+"id": "cuisine-53814934"
+},
+{
+"type": "case",
+"text": "Après un dîner, Yanis laisse la casserole de riz sur la plaque toute la nuit et la met au frigo le matin.",
+"answer": "Refroidir vite les grandes quantités",
+"note": "Plus de 2 heures à température ambiante : des bactéries ont pu produire des toxines que le réchauffage ne détruit pas.",
+"deck": "cuisine",
+"id": "cuisine-964d82ca"
+},
+{
+"type": "concept",
+"name": "Règle des deux minutes",
+"def": "Si une tâche prend moins de deux minutes, on la fait tout de suite au lieu de la noter.",
+"ex": "Répondre à un message simple, ranger une facture, sortir la poubelle.",
+"tip": "Popularisée par David Allen : elle évite que les petites choses s'accumulent dans la tête.",
+"deck": "orga",
+"id": "orga-2aa11e39",
+"do": "Aujourd'hui, fais tout de suite trois petites choses qui prennent moins de deux minutes, au lieu de les noter."
+},
+{
+"type": "concept",
+"name": "Trois priorités par jour",
+"def": "Choisir chaque soir ou chaque matin les trois choses qui comptent vraiment pour la journée.",
+"ex": "Appeler le notaire, finir la présentation, aller courir.",
+"tip": "Le reste est du bonus : une journée réussie, c'est d'abord ces trois-là.",
+"deck": "orga",
+"id": "orga-bc8f6e95",
+"do": "Demain matin, écris tes trois priorités du jour avant d'ouvrir tes messages."
+},
+{
+"type": "concept",
+"name": "Bloquer du temps",
+"def": "Mettre dans l'agenda un créneau pour une tâche importante, comme un rendez-vous avec soi-même.",
+"ex": "Mardi 9 h – 10 h : rédiger le dossier, téléphone dans une autre pièce.",
+"tip": "Ce qui n'a pas de place dans l'agenda se fait rarement.",
+"deck": "orga",
+"id": "orga-ddea6b66",
+"do": "Bloque dans ton agenda un créneau pour une tâche que tu repousses, et respecte-le."
+},
+{
+"type": "concept",
+"name": "Tâches regroupées",
+"def": "Faire d'affilée les tâches de même nature pour ne pas changer de contexte toutes les dix minutes.",
+"ex": "Tous les appels entre 17 h et 17 h 30, tous les mails à 11 h et 16 h.",
+"tip": "Chaque changement de tâche coûte de l'attention.",
+"deck": "orga",
+"id": "orga-ab925e80"
+},
+{
+"type": "steps",
+"name": "Préparer sa journée de demain",
+"steps": [
+"Regarder l'agenda de demain",
+"Choisir trois priorités",
+"Les placer dans des créneaux précis",
+"Préparer ce qu'il faut (affaires, documents, tenue de sport)",
+"Fermer la journée en notant ce qui reste"
+],
+"note": "Cinq minutes le soir évitent de démarrer la journée en mode réactif.",
+"deck": "orga",
+"id": "orga-c3847ce4"
+},
+{
+"type": "case",
+"text": "Sarah note dans sa liste « répondre à Paul » alors que la réponse tient en une phrase.",
+"answer": "Règle des deux minutes",
+"note": "La noter prend presque autant de temps que la faire, et la tâche reste dans sa tête.",
+"deck": "orga",
+"id": "orga-0351436e"
+},
+{
+"type": "fact",
+"q": "Quel est le numéro d'urgence européen, valable partout dans l'Union européenne ?",
+"a": "112",
+"wrong": [
+"911",
+"15",
+"999"
+],
+"note": "Il est gratuit et fonctionne dans tous les pays de l'Union européenne. En Amérique du Nord, c’est le 911.",
+"deck": "urgences",
+"id": "urgences-08cb5c26"
+},
+{
+"type": "fact",
+"q": "En Suisse, quel numéro appeler pour une ambulance ?",
+"a": "144",
+"wrong": [
+"117",
+"118",
+"15"
+],
+"note": "Le 117 est la police, le 118 les pompiers, le 145 Tox Info Suisse ; le 112 marche aussi (source : ch.ch).",
+"deck": "urgences",
+"id": "urgences-ch-01",
+"cc": [
+"CH"
+]
+},
+{
+"type": "fact",
+"q": "En Suisse, quel numéro appeler en cas d’intoxication ?",
+"a": "145 (Tox Info Suisse)",
+"wrong": [
+"144",
+"117",
+"143"
+],
+"note": "Le 143 est La Main Tendue, une ligne d’écoute (source : ch.ch).",
+"deck": "urgences",
+"id": "urgences-ch-02",
+"cc": [
+"CH"
+]
+},
+{
+"type": "fact",
+"q": "En Belgique, quel numéro appeler pour une ambulance ou les pompiers ?",
+"a": "112",
+"wrong": [
+"101",
+"15",
+"144"
+],
+"note": "Pour la police, mieux vaut appeler directement le 101 : sinon le 112 transfère l’appel et on perd du temps (source : police.be).",
+"deck": "urgences",
+"id": "urgences-be-01",
+"cc": [
+"BE"
+]
+},
+{
+"type": "fact",
+"q": "Au Canada, quel numéro appeler pour la police, les pompiers ou une ambulance ?",
+"a": "911",
+"wrong": [
+"112",
+"999",
+"15"
+],
+"note": "Un seul numéro pour toutes les urgences, partout au Canada et aux États-Unis.",
+"deck": "urgences",
+"id": "urgences-ca-01",
+"cc": [
+"CA"
+]
+},
+{
+"type": "fact",
+"q": "Au Luxembourg, quel numéro appeler pour une ambulance ou les pompiers ?",
+"a": "112",
+"wrong": [
+"113",
+"15",
+"144"
+],
+"note": "Le 113 est la police.",
+"deck": "urgences",
+"id": "urgences-lu-01",
+"cc": [
+"LU"
+]
+},
+{
+"type": "concept",
+"name": "Ton numéro d’urgence",
+"def": "Pour une ambulance, les pompiers ou la police, appelle {urgence}.",
+"ex": "Il est gratuit et fonctionne même sans crédit sur le téléphone.",
+"tip": "Enregistre-le aujourd’hui dans tes favoris, avec le centre antipoison.",
+"deck": "urgences",
+"id": "urgences-any-01",
+"notcc": [
+"FR",
+"CH",
+"BE",
+"LU",
+"CA"
+],
+"do": "Enregistre aujourd'hui le numéro d'urgence de ton pays et le centre antipoison dans les favoris de ton téléphone."
+},
+{
+"type": "fact",
+"q": "En France, quel numéro appeler pour une urgence médicale (SAMU) ?",
+"a": "15",
+"wrong": [
+"17",
+"18",
+"3615"
+],
+"note": "Le 17 est la police ou la gendarmerie, le 18 les pompiers.",
+"deck": "urgences",
+"id": "urgences-9917a189",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "En France, quel numéro permet de joindre les urgences par SMS quand on ne peut pas parler ou entendre ?",
+"a": "114",
+"wrong": [
+"112",
+"15",
+"118 218"
+],
+"note": "Le 114 est destiné aux personnes sourdes ou malentendantes, et à celles qui ne peuvent pas parler sans danger.",
+"deck": "urgences",
+"id": "urgences-4507332f",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Depuis quand le détecteur de fumée est-il obligatoire dans tous les logements en France ?",
+"a": "Depuis 2015",
+"wrong": [
+"Depuis 1990",
+"Depuis 2024",
+"Il n'est pas obligatoire"
+],
+"note": "Au moins un détecteur par logement, à tester régulièrement avec son bouton.",
+"deck": "urgences",
+"id": "urgences-61934d30",
+"cc": [
+"FR"
+]
+},
+{
+"type": "steps",
+"name": "Que faire en cas d'incendie chez soi",
+"steps": [
+"Fermer la porte de la pièce en feu",
+"Sortir et faire sortir tout le monde, sans prendre l'ascenseur",
+"Appeler {pompiers} une fois dehors",
+"Si la fumée bloque l'escalier, rester dans un logement, fermer la porte et la calfeutrer avec des linges mouillés",
+"Se signaler à la fenêtre"
+],
+"note": "La fumée tue plus que les flammes : une porte fermée la retient.",
+"deck": "urgences",
+"id": "urgences-a436f542"
+},
+{
+"type": "concept",
+"name": "Coupures d'urgence",
+"def": "Savoir où se trouvent le disjoncteur, le robinet d'arrivée d'eau et le robinet de gaz de son logement.",
+"ex": "Une fuite sous l'évier : on coupe l'arrivée d'eau en dix secondes au lieu d'inonder le voisin.",
+"tip": "Repère-les aujourd'hui, avant d'en avoir besoin.",
+"deck": "urgences",
+"id": "urgences-56421404",
+"do": "Repère aujourd'hui chez toi le compteur électrique et le robinet d'arrivée d'eau."
+},
+{
+"type": "concept",
+"name": "Garder une trace écrite",
+"def": "Un appel ne laisse aucune preuve. Ce qui compte dans un litige, c’est ce qui est écrit et daté.",
+"ex": "Après un appel au service client, envoyer un court e-mail : « Suite à notre appel de ce jour, vous m’avez confirmé le remboursement sous 14 jours. »",
+"tip": "Pour un envoi important, choisis un envoi qui prouve la date et la réception (en France, la lettre recommandée avec accusé de réception).",
+"deck": "admin",
+"id": "admin-01"
+},
+{
+"type": "steps",
+"name": "Écrire une réclamation qui aboutit",
+"steps": [
+"Une ligne d’objet claire avec ton numéro de client ou de commande",
+"Les faits, datés, en trois phrases maximum",
+"Ce que tu demandes exactement (remboursement, réparation, montant)",
+"Un délai de réponse raisonnable (par exemple 15 jours)",
+"Les pièces jointes : facture, photos, échanges précédents"
+],
+"deck": "admin",
+"id": "admin-02"
+},
+{
+"type": "concept",
+"name": "Faux sites officiels",
+"def": "Des sites imitent les services publics pour faire payer des démarches qui sont gratuites ou bien moins chères sur le site officiel.",
+"ex": "Une demande d’extrait d’acte facturée 40 € sur un site au nom proche de l’administration.",
+"tip": "Passe par {site} et vérifie l’adresse avant de payer quoi que ce soit.",
+"deck": "admin",
+"id": "admin-03"
+},
+{
+"type": "case",
+"text": "Le fournisseur internet de Léa promet au téléphone un geste commercial, puis rien n’arrive. Elle n’a aucune preuve de l’appel.",
+"answer": "Garder une trace écrite",
+"note": "Un e-mail récapitulatif juste après l’appel aurait daté et prouvé la promesse.",
+"deck": "admin",
+"id": "admin-04"
+},
+{
+"type": "concept",
+"name": "Un dossier « à traiter »",
+"def": "Tout courrier ou e-mail qui demande une action va dans un seul endroit, vidé une fois par semaine.",
+"ex": "Une bannette sur le bureau et un dossier « À traiter » dans la boîte mail, vidés le dimanche en 20 minutes.",
+"tip": "Les papiers égarés coûtent plus cher que ceux traités en retard : un seul endroit suffit.",
+"deck": "admin",
+"id": "admin-05",
+"do": "Crée aujourd'hui un seul endroit « à traiter » (bac, dossier ou pochette) et mets-y les papiers qui traînent."
+},
+{
+"type": "fact",
+"q": "Après un appel où un service promet quelque chose, quel est le meilleur réflexe ?",
+"a": "Envoyer un e-mail qui résume la promesse et sa date",
+"wrong": [
+"Rappeler chaque jour",
+"Attendre sans rien faire",
+"Noter l’heure de l’appel sur un post-it"
+],
+"note": "L’écrit daté devient la preuve si la promesse n’est pas tenue.",
+"deck": "admin",
+"id": "admin-06"
+},
+{
+"type": "fact",
+"q": "Un site te fait payer une démarche administrative courante. Que vérifier en premier ?",
+"a": "Que c’est bien le site officiel, où elle est souvent gratuite",
+"wrong": [
+"Que le site a un beau logo",
+"Que le prix est en promotion",
+"Rien : tous les sites se valent"
+],
+"note": "Les copies de sites publics font payer des services gratuits ou facturent des « frais de dossier ».",
+"deck": "admin",
+"id": "admin-07"
+},
+{
+"type": "fact",
+"q": "Combien de temps peut-on laisser un plat cuisiné à température ambiante ?",
+"a": "2 heures au maximum, 1 heure s’il fait plus de 32 °C",
+"wrong": [
+"Toute la journée s’il est couvert",
+"6 heures",
+"Aucune limite s’il a bien cuit"
+],
+"note": "Entre 4 et 60 °C, les bactéries se multiplient vite, jusqu’à doubler en 20 minutes (source : USDA).",
+"deck": "cuisine",
+"id": "cuisine-x1"
+},
+{
+"type": "fact",
+"q": "Faut-il laver un poulet cru avant de le cuire ?",
+"a": "Non : l’eau projette les bactéries dans la cuisine",
+"wrong": [
+"Oui, à l’eau chaude",
+"Oui, avec du vinaigre",
+"Oui, sinon il reste des microbes"
+],
+"note": "La cuisson tue les bactéries ; le rinçage éclabousse mains, plan de travail et ustensiles (source : Food Standards Agency, Royaume-Uni).",
+"deck": "cuisine",
+"id": "cuisine-x2"
+},
+{
+"type": "concept",
+"name": "Le riz cuit",
+"def": "Le riz cru peut contenir des spores de Bacillus cereus qui survivent à la cuisson et se multiplient si le riz reste tiède.",
+"ex": "Un grand plat de riz laissé refroidir dans la casserole tout l’après-midi.",
+"tip": "Refroidir vite (idéalement en moins d’une heure, étalé), garder au frigo au plus un jour, réchauffer une seule fois jusqu’à ce qu’il fume.",
+"deck": "cuisine",
+"id": "cuisine-x3"
+},
+{
+"type": "concept",
+"name": "Le couvercle",
+"def": "Couvrir la casserole garde la chaleur : l’eau bout plus vite et la cuisson consomme moins.",
+"ex": "Selon l’ADEME, un couvercle fait économiser jusqu’à 25 % d’énergie sur la cuisson.",
+"tip": "Et une casserole du même diamètre que la plaque : trop petite, la chaleur part sur les côtés.",
+"deck": "cuisine",
+"id": "cuisine-x4"
+},
+{
+"type": "case",
+"text": "Après le dîner, Sam laisse le riz dans l’autocuiseur jusqu’au lendemain matin, puis le réchauffe pour son déjeuner.",
+"answer": "Le riz cuit",
+"note": "Le riz doit être refroidi vite et mis au frigo ; sinon les toxines produites ne disparaissent pas au réchauffage.",
+"deck": "cuisine",
+"id": "cuisine-x5"
+},
+{
+"type": "steps",
+"name": "Appeler un service client",
+"steps": [
+"Avant d’appeler : numéro de client, dates et montant sous les yeux",
+"Dire en une phrase le problème et ce que tu veux obtenir",
+"Noter le prénom de la personne et l’heure",
+"Reformuler à la fin ce qui a été promis, avec le délai",
+"Envoyer un e-mail récapitulatif juste après"
+],
+"deck": "parole",
+"id": "parole-01"
+},
+{
+"type": "concept",
+"name": "Le disque rayé",
+"def": "Répéter calmement la même demande, avec les mêmes mots, sans se justifier davantage, jusqu’à obtenir une vraie réponse.",
+"ex": "« Je comprends. Ma demande reste le remboursement de la commande 4812. »",
+"tip": "Plus tu argumentes, plus tu ouvres de portes pour te dire non : une phrase courte, répétée, suffit.",
+"deck": "parole",
+"id": "parole-02"
+},
+{
+"type": "concept",
+"name": "Dire non sans se justifier",
+"def": "Un refus court et chaleureux passe mieux qu’une longue excuse, qui invite à négocier.",
+"ex": "« Merci d’avoir pensé à moi, mais je ne pourrai pas cette fois. »",
+"tip": "Un « non » à une demande est un « oui » à ce qui compte pour toi : pas besoin d’inventer une raison.",
+"deck": "parole",
+"id": "parole-03",
+"do": "La prochaine fois qu'on te demande quelque chose qui ne te va pas, réponds « Non, merci » sans inventer d'excuse."
+},
+{
+"type": "steps",
+"name": "Faire un toast d’une minute",
+"steps": [
+"Dire qui tu es par rapport à la personne, en une phrase",
+"Raconter une seule anecdote précise et positive",
+"Dire ce que cette anecdote montre de la personne",
+"Souhaiter quelque chose pour la suite",
+"Lever ton verre et dire son prénom"
+],
+"deck": "parole",
+"id": "parole-04"
+},
+{
+"type": "steps",
+"name": "Recadrer quelqu’un sans conflit",
+"steps": [
+"Décrire le fait, sans jugement (« La réunion a commencé avec 20 minutes de retard »)",
+"Dire ce que ça te fait ou ce que ça change",
+"Proposer ce que tu souhaites à la place, concrètement",
+"Dire ce que ça apportera aux deux"
+],
+"deck": "parole",
+"id": "parole-05"
+},
+{
+"type": "concept",
+"name": "Le message vocal en 20 secondes",
+"def": "Un message vocal efficace se comprend en une écoute : qui, pourquoi, quoi faire.",
+"ex": "« Bonjour, c’est Inès Martin, au sujet du devis du 3 mars. Pouvez-vous me rappeler au 06… ? Je répète : 06… »",
+"tip": "Dis ton numéro lentement, deux fois, au début ou à la fin.",
+"deck": "parole",
+"id": "parole-06"
+},
+{
+"type": "case",
+"text": "Au téléphone, l’opérateur répète que « ce n’est pas possible ». Nora répond chaque fois, calmement : « Je comprends. Je demande la résiliation sans frais, comme le prévoit mon contrat. »",
+"answer": "Le disque rayé",
+"note": "Elle ne se justifie pas plus et ne change pas de sujet : la demande reste claire.",
+"deck": "parole",
+"id": "parole-07"
+},
+{
+"type": "case",
+"text": "Un collègue demande à Tom de reprendre son dossier ce week-end. Tom répond : « Merci de me faire confiance, mais je ne pourrai pas. »",
+"answer": "Dire non sans se justifier",
+"note": "Court, poli, sans excuse inventée : le refus est net et la relation reste bonne.",
+"deck": "parole",
+"id": "parole-08"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Pourquoi ne jamais mélanger eau de Javel et vinaigre ?",
+"a": "Le mélange dégage un gaz toxique, le chlore",
+"wrong": [
+"Il tache les vêtements",
+"Il ne lave plus rien",
+"Il prend feu"
+],
+"note": "Même danger avec l'ammoniaque ou certains détartrants. Un seul produit à la fois, et on aère.",
+"id": "maison-2c0675a0"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Quel produit simple détartre une bouilloire ?",
+"a": "Du vinaigre blanc ou de l'acide citrique",
+"wrong": [
+"Du sel",
+"Du lait",
+"De l'huile"
+],
+"note": "Laisser agir une heure dans un peu d'eau chaude, puis rincer plusieurs fois.",
+"id": "maison-2be6bfef"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Qu'est-ce qui enlève le mieux une tache de sang frais ?",
+"a": "L'eau froide",
+"wrong": [
+"L'eau bouillante",
+"Le fer à repasser",
+"Le sèche-cheveux"
+],
+"note": "La chaleur fixe les protéines du sang dans le tissu. Toujours à l'eau froide d'abord.",
+"id": "maison-1514c3a6"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Pourquoi mettre moins de lessive qu'indiqué donne souvent un linge aussi propre ?",
+"a": "Les doses sont souvent calculées pour une eau très dure et une grosse saleté",
+"wrong": [
+"La lessive est inutile",
+"La machine en ajoute",
+"L'eau suffit toujours"
+],
+"note": "Trop de lessive laisse des résidus qui irritent la peau et encrassent la machine.",
+"id": "maison-b3ab9088"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Combien de temps faut-il aérer son logement par jour, selon les recommandations courantes ?",
+"a": "Environ 10 minutes, fenêtres grandes ouvertes",
+"wrong": [
+"Jamais en hiver",
+"Deux heures",
+"Une minute"
+],
+"note": "L'air intérieur est souvent plus pollué que l'air extérieur. Ouvrir en grand peu de temps refroidit moins les murs que l'entrebâillement.",
+"id": "maison-e463eff4"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Où ranger les produits ménagers quand il y a de jeunes enfants ?",
+"a": "En hauteur ou dans un placard fermé",
+"wrong": [
+"Sous l'évier ouvert",
+"Dans des bouteilles d'eau",
+"Sur le sol de la buanderie"
+],
+"note": "Ne jamais transvaser un produit dans une bouteille de boisson : c'est une cause fréquente d'intoxication.",
+"id": "maison-0ce92ade"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment savoir si un œuf est encore frais, sans le casser ?",
+"a": "Il coule au fond d'un verre d'eau",
+"wrong": [
+"Il flotte à la surface",
+"Il est plus lourd",
+"Sa coquille est plus foncée"
+],
+"note": "Avec le temps, une poche d'air grandit dans l'œuf. Un œuf qui flotte est vieux : on le jette.",
+"id": "maison-f5f8c061"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "À quelle fréquence laver ses draps, selon la plupart des conseils d'hygiène ?",
+"a": "Chaque semaine ou toutes les deux semaines",
+"wrong": [
+"Tous les six mois",
+"Chaque jour",
+"Une fois par an"
+],
+"note": "Peaux mortes, sueur et acariens s'accumulent vite. Laver à 60 °C élimine les acariens.",
+"id": "maison-099bfd43"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Que faire d'un appareil électrique tombé dans l'eau et toujours branché ?",
+"a": "Couper le courant au tableau avant de le toucher",
+"wrong": [
+"Le retirer vite à la main",
+"Le débrancher en tirant le fil",
+"Le sécher au sèche-cheveux"
+],
+"note": "L'eau conduit le courant. On coupe d'abord le disjoncteur, puis on débranche.",
+"id": "maison-ac813711"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Combien d'énergie économise-t-on environ en baissant le chauffage de 1 °C ?",
+"a": "Environ 7 %",
+"wrong": [
+"Environ 1 %",
+"Environ 30 %",
+"Rien"
+],
+"note": "Chiffre de l'ADEME, l'agence française de la transition écologique. 19 °C dans les pièces à vivre, 17 °C dans les chambres sont recommandés.",
+"id": "energie-81f83ae9"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Pourquoi dégivrer son congélateur ?",
+"a": "Une épaisse couche de givre fait consommer beaucoup plus",
+"wrong": [
+"Pour que la nourriture gèle moins",
+"Pour éviter le bruit",
+"Pour garder l'eau fraîche"
+],
+"note": "Dès quelques millimètres de givre, la consommation grimpe nettement.",
+"id": "energie-9e233e27"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Quel appareil consomme souvent le plus en veille dans un salon ?",
+"a": "La box internet et le décodeur TV",
+"wrong": [
+"La lampe éteinte",
+"Le chargeur débranché",
+"Le réveil à pile"
+],
+"note": "Une multiprise à interrupteur permet de tout couper la nuit ou en vacances.",
+"id": "energie-d6518ede"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Couvrir la casserole quand on fait bouillir de l'eau, ça change quoi ?",
+"a": "L'eau bout plus vite et on dépense beaucoup moins d'énergie",
+"wrong": [
+"Rien du tout",
+"L'eau devient salée",
+"Ça abîme la casserole"
+],
+"note": "Sans couvercle, une grande partie de la chaleur s'échappe. C'est aussi plus rapide.",
+"id": "energie-e798b551"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "À quelle température laver la plupart du linge peu sale ?",
+"a": "30 °C ou à froid",
+"wrong": [
+"90 °C",
+"60 °C toujours",
+"100 °C"
+],
+"note": "Chauffer l'eau représente l'essentiel de la consommation d'une machine. Les lessives actuelles sont faites pour laver à basse température.",
+"id": "energie-15103b32"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Une douche de 5 minutes ou un bain : lequel utilise en général le moins d'eau ?",
+"a": "La douche de 5 minutes",
+"wrong": [
+"Le bain",
+"C'est pareil",
+"Ça dépend de la couleur de la baignoire"
+],
+"note": "Un bain demande souvent 150 à 200 litres, une douche courte 40 à 80 litres selon le pommeau.",
+"id": "energie-9ff1b860"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Que veut dire la lettre A sur l'étiquette énergie d'un appareil ?",
+"a": "Il fait partie des moins gourmands en énergie",
+"wrong": [
+"Il est fabriqué en Allemagne",
+"Il est de grande taille",
+"Il est le moins cher"
+],
+"note": "Depuis 2021, l'étiquette européenne va de A à G, avec des critères plus exigeants qu'avant.",
+"id": "energie-9cfee7c3"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Comment refroidir une brûlure légère ?",
+"a": "Sous l'eau tempérée pendant une quinzaine de minutes",
+"wrong": [
+"Avec un glaçon directement",
+"Avec du beurre",
+"Avec du dentifrice"
+],
+"note": "Ni glace, ni beurre, ni dentifrice. Si la brûlure est grande, sur le visage ou chez un enfant, on appelle les secours.",
+"id": "secours-eb110283"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "À quoi sert la position latérale de sécurité ?",
+"a": "Garder libres les voies respiratoires d'une personne inconsciente qui respire",
+"wrong": [
+"Réanimer quelqu'un qui ne respire pas",
+"Soigner une fracture",
+"Faire baisser la fièvre"
+],
+"note": "Si la personne ne respire pas, on appelle les secours et on commence le massage cardiaque.",
+"id": "secours-b1401a53"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Quel rythme viser pour un massage cardiaque chez l'adulte ?",
+"a": "Environ 100 à 120 compressions par minute",
+"wrong": [
+"10 par minute",
+"300 par minute",
+"Une toutes les 10 secondes"
+],
+"note": "Le rythme de la chanson « Stayin' Alive » des Bee Gees est souvent utilisé pour s'en souvenir.",
+"id": "secours-be5014a6"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Qu'est-ce qu'un défibrillateur automatisé externe ?",
+"a": "Un appareil qui guide à voix haute et délivre un choc si besoin",
+"wrong": [
+"Un appareil réservé aux médecins",
+"Un tensiomètre",
+"Un masque à oxygène"
+],
+"note": "N'importe qui peut l'utiliser : il analyse seul le rythme du cœur et ne donne un choc que si c'est nécessaire.",
+"id": "secours-f0c9c407"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que faire en premier face à un accident de la route ?",
+"a": "Protéger : se garer en sécurité, gilet, feux de détresse, triangle",
+"wrong": [
+"Déplacer tout de suite les blessés",
+"Partir chercher de l'aide à pied",
+"Prendre des photos"
+],
+"note": "Protéger, alerter, secourir : dans cet ordre, pour ne pas faire de nouvelles victimes.",
+"id": "secours-2713bd91"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que faire si quelqu'un s'étouffe et ne peut plus parler ni tousser ?",
+"a": "Des tapes dans le dos, puis des compressions sous les côtes",
+"wrong": [
+"Lui donner de l'eau",
+"Le faire allonger",
+"Attendre que ça passe"
+],
+"note": "Cinq tapes fermes entre les omoplates, puis la manœuvre de Heimlich si ça ne suffit pas, et appeler les secours.",
+"id": "secours-b48fac95"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la méthode Pomodoro ?",
+"a": "Travailler 25 minutes concentré, puis 5 minutes de pause",
+"wrong": [
+"Travailler en mangeant",
+"Faire trois choses à la fois",
+"Ne jamais faire de pause"
+],
+"note": "Inventée par Francesco Cirillo avec un minuteur en forme de tomate, d'où son nom.",
+"id": "orga-278d3fc1"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit la loi de Parkinson sur le travail ?",
+"a": "Le travail s'étale pour occuper tout le temps disponible",
+"wrong": [
+"On travaille mieux la nuit",
+"Plus on travaille, plus on gagne",
+"Le travail diminue avec l'âge"
+],
+"note": "Se fixer un délai plus court qu'il ne semble nécessaire aide souvent à finir plus vite.",
+"id": "orga-3a096466"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que l'« effet Zeigarnik » ?",
+"a": "On se souvient mieux des tâches inachevées",
+"wrong": [
+"On oublie ce qui est fini",
+"On préfère commencer que finir",
+"On travaille mieux à plusieurs"
+],
+"note": "Les tâches en suspens tournent dans la tête. Les écrire libère l'esprit.",
+"id": "orga-3c087891"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Combien de temps faut-il en moyenne pour se reconcentrer après une interruption, selon l'étude de Gloria Mark ?",
+"a": "Plus de 20 minutes",
+"wrong": [
+"10 secondes",
+"2 minutes",
+"2 heures"
+],
+"note": "Gloria Mark (Université de Californie) a mesuré environ 23 minutes. Couper les notifications pendant le travail profond change beaucoup.",
+"id": "orga-550e008e"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la matrice d'Eisenhower ?",
+"a": "Trier les tâches selon qu'elles sont urgentes et importantes",
+"wrong": [
+"Un plan de rangement",
+"Un tableau de dépenses",
+"Un calendrier militaire"
+],
+"note": "Important et non urgent : c'est là que se jouent les vrais progrès, et c'est ce qu'on repousse le plus.",
+"id": "orga-3feb6cf8"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi envoyer un courrier important en recommandé avec accusé de réception ?",
+"a": "On a une preuve de l'envoi et de la réception",
+"wrong": [
+"Il arrive plus vite",
+"Il coûte moins cher",
+"Il est obligatoire pour tout"
+],
+"note": "Pour résilier un contrat, contester une facture ou mettre en demeure, cette preuve peut tout changer.",
+"id": "admin-d6b0464d"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Que faire avant de jeter un vieux téléphone ou ordinateur ?",
+"a": "Sauvegarder, se déconnecter de ses comptes et le réinitialiser",
+"wrong": [
+"Rien",
+"Juste supprimer les photos",
+"Retirer la batterie"
+],
+"note": "Puis le déposer dans un point de collecte : il contient des métaux qui se recyclent.",
+"id": "admin-07b25379"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce que l'authentification à deux facteurs ?",
+"a": "Un code ou une validation en plus du mot de passe",
+"wrong": [
+"Deux mots de passe identiques",
+"Un mot de passe très long",
+"Un compte partagé à deux"
+],
+"note": "Même si ton mot de passe est volé, le pirate ne peut pas entrer sans ton téléphone. À activer sur l'email en priorité.",
+"id": "admin-d9466a87"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi utiliser un gestionnaire de mots de passe ?",
+"a": "Pour avoir un mot de passe différent et solide partout",
+"wrong": [
+"Pour partager ses mots de passe",
+"Pour ne plus jamais en avoir",
+"Pour aller plus vite sur internet"
+],
+"note": "Le même mot de passe partout est le premier risque : une fuite sur un site ouvre tous les autres.",
+"id": "admin-ae0ee850"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment commencer un appel à un service client pour gagner du temps ?",
+"a": "Donner son numéro de dossier et sa demande en une phrase",
+"wrong": [
+"Raconter toute l'histoire",
+"Exprimer sa colère d'abord",
+"Demander le responsable tout de suite"
+],
+"note": "Puis noter le prénom de la personne, la date et ce qui a été promis.",
+"id": "parole-29067fd1"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Qu'est-ce qu'un message « je » pour exprimer un reproche ?",
+"a": "Parler de ce qu'on ressent plutôt que d'accuser",
+"wrong": [
+"Parler seulement de soi",
+"Ne jamais rien reprocher",
+"Écrire à la première personne"
+],
+"note": "« Je me sens laissé de côté quand tu annules au dernier moment » passe mieux que « Tu ne penses qu'à toi ».",
+"id": "parole-79f2e91a"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Règle du « une entrée, une sortie »",
+"def": "Quand un objet entre chez soi, un autre sort.",
+"ex": "Un nouveau pull acheté, un ancien donné.",
+"id": "maison-bccc87ca"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Dégivrage",
+"def": "Retirer la glace accumulée dans un congélateur pour qu'il consomme moins.",
+"ex": "À faire quand le givre dépasse quelques millimètres.",
+"id": "maison-1a64778a"
+},
+{
+"type": "concept",
+"deck": "energie",
+"name": "Consommation de veille",
+"def": "Électricité utilisée par un appareil éteint mais encore branché.",
+"ex": "Box, décodeur, console, chargeurs.",
+"id": "energie-ae6521d5"
+},
+{
+"type": "concept",
+"deck": "secours",
+"name": "Protéger, alerter, secourir",
+"def": "Les trois étapes à suivre dans l'ordre devant un accident.",
+"ex": "Baliser la zone avant de s'occuper des blessés.",
+"id": "secours-9f2b6024"
+},
+{
+"type": "concept",
+"deck": "secours",
+"name": "Position latérale de sécurité",
+"def": "Mettre sur le côté une personne inconsciente qui respire, pour qu'elle ne s'étouffe pas.",
+"ex": "Tête basculée en arrière, bouche vers le sol.",
+"id": "secours-c5133274"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Effet Zeigarnik",
+"def": "Les tâches inachevées restent en tête plus que celles terminées.",
+"ex": "On pense encore au mail pas envoyé en se couchant.",
+"id": "orga-150f20b5"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Loi de Parkinson",
+"def": "Le travail s'allonge pour remplir tout le temps qu'on lui donne.",
+"ex": "Un rapport prévu pour vendredi est fini vendredi, même s'il pouvait l'être mardi.",
+"id": "orga-766fc255"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Matrice d'Eisenhower",
+"def": "Classer les tâches en urgentes ou non, importantes ou non.",
+"ex": "Faire, planifier, déléguer, supprimer.",
+"id": "orga-691d4871"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Chaque soir, Zoé repense aux trois mails qu'elle n'a pas envoyés et dort mal. Les noter sur un papier avant de se coucher la calme.",
+"answer": "Effet Zeigarnik",
+"note": "Écrire ce qui reste à faire « ferme » la tâche dans la tête.",
+"id": "orga-172f2d78"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "On donne deux semaines à Hugo pour un dossier de deux jours. Il le finit la veille de la date limite.",
+"answer": "Loi de Parkinson",
+"note": "Se fixer un délai court et précis évite que le travail s'étire.",
+"id": "orga-4061dcf4"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Revue hebdomadaire",
+"def": "Un moment fixe chaque semaine pour vider ses notes, revoir ses listes et choisir les priorités de la semaine suivante.",
+"ex": "Le vendredi à 16 h, 20 minutes avec son agenda et sa liste.",
+"tip": "Idée popularisée par David Allen dans « S'organiser pour réussir » (Getting Things Done, 2001).",
+"id": "orga-a52bad06"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Prochaine action",
+"def": "La toute première chose concrète et visible à faire pour avancer un projet.",
+"ex": "Pas « organiser les vacances », mais « envoyer un message à Lou pour fixer les dates ».",
+"tip": "Une tâche floue se repousse ; une action précise se fait.",
+"id": "orga-aea180bd",
+"do": "Prends une tâche floue de ta liste et réécris-la en une action précise qui commence par un verbe."
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Manger la grenouille",
+"def": "Faire en premier, le matin, la tâche la plus pénible de la journée.",
+"ex": "Appeler l'assurance à 8 h 30, avant d'ouvrir ses mails.",
+"tip": "Le reste de la journée paraît plus léger une fois la grenouille avalée. Image reprise par Brian Tracy dans un livre de 2001.",
+"id": "orga-ef54ced6",
+"do": "Demain, commence ta journée par la tâche que tu as le moins envie de faire."
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Erreur de planification",
+"def": "La tendance à sous-estimer le temps qu'une tâche va prendre, même quand on a déjà vécu des retards.",
+"ex": "On prévoit deux heures pour un dossier qui en prend cinq, comme la dernière fois.",
+"tip": "Décrite par Daniel Kahneman et Amos Tversky en 1979. Regarde combien de temps ça a vraiment pris les fois précédentes.",
+"id": "orga-6777c8f6"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Loi de Hofstadter",
+"def": "« Il faut toujours plus de temps que prévu, même en tenant compte de la loi de Hofstadter. »",
+"ex": "Un déménagement prévu sur une journée qui en prend deux, malgré la marge.",
+"tip": "Formulée en 1979 par Douglas Hofstadter, avec humour. Ajoute une vraie marge à tes plannings.",
+"id": "orga-0639ade6"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Principe de Pareto",
+"def": "Souvent, une petite partie des causes produit la plus grande partie des effets (on dit « 80/20 »).",
+"ex": "Quelques tâches apportent l'essentiel du résultat d'une journée.",
+"tip": "Le nom vient de l'économiste Vilfredo Pareto. Le « 80/20 » est une image, pas une loi exacte.",
+"id": "orga-ddb59e05"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Communication non violente",
+"def": "Exprimer un désaccord en quatre temps : ce que j'observe, ce que je ressens, ce dont j'ai besoin, ce que je demande.",
+"ex": "« Quand la vaisselle reste dans l'évier, je suis agacé, j'ai besoin d'une cuisine rangée : tu pourrais la faire ce soir ? »",
+"tip": "Méthode de Marshall Rosenberg. Décrire un fait plutôt que juger la personne change tout.",
+"id": "parole-b5b804d0"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Excuses complètes",
+"def": "Reconnaître ce qu'on a fait, en assumer la responsabilité, et proposer de réparer, sans « mais ».",
+"ex": "« J'ai oublié ton anniversaire, c'est ma faute. Je t'invite samedi pour me rattraper. »",
+"tip": "« Désolé si tu as été blessé » n'est pas une excuse : ça renvoie le problème à l'autre.",
+"id": "parole-88969d72"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Laisser retomber la colère",
+"def": "Face à quelqu'un d'énervé, le laisser finir, reconnaître son émotion, puis seulement chercher une solution.",
+"ex": "« Je comprends que ce soit énervant d'attendre depuis une heure. Voyons ce que je peux faire. »",
+"tip": "Une personne en colère n'entend pas les arguments tant qu'elle ne se sent pas entendue.",
+"id": "parole-e3eee459"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Hameçonnage",
+"def": "Un faux message (mail, SMS, appel) qui imite une banque, la poste ou un service pour voler des codes ou de l'argent.",
+"ex": "Un SMS « Votre colis est bloqué, payez 2 francs de frais » avec un lien.",
+"tip": "Le signe le plus fréquent : l'urgence. Ne clique pas, va toi-même sur le site officiel.",
+"id": "admin-1514743e"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Sauvegarde 3-2-1",
+"def": "Garder 3 copies de ses fichiers importants, sur 2 supports différents, dont 1 hors de chez soi.",
+"ex": "Les photos sur l'ordinateur, sur un disque externe, et dans un stockage en ligne.",
+"tip": "Une seule copie, c'est zéro copie le jour où l'ordinateur tombe.",
+"id": "admin-cf4c1bae",
+"do": "Fais aujourd'hui une copie de tes photos ou documents importants sur un deuxième support."
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Phrase de passe",
+"def": "Un mot de passe fait de plusieurs mots au hasard : long, donc solide, et facile à retenir.",
+"ex": "« girafe-tram-violon-soupe »",
+"tip": "La longueur compte plus que les symboles compliqués. Un mot de passe différent par site reste indispensable.",
+"id": "admin-c2ea1ea5",
+"do": "Remplace aujourd'hui le mot de passe d'un compte important par une phrase de passe longue et unique."
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Méthode KonMari",
+"def": "Ranger par catégorie (vêtements, livres, papiers…) et ne garder que ce qui sert ou fait vraiment plaisir.",
+"ex": "Mettre tous ses vêtements en tas sur le lit, puis les reprendre un par un.",
+"tip": "Méthode de Marie Kondo. Ranger par catégorie plutôt que pièce par pièce montre d'un coup tout ce qu'on possède.",
+"id": "maison-bf11c014"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Purger un radiateur",
+"def": "Faire sortir l'air coincé dans un radiateur à eau, avec une petite clé, pour qu'il chauffe partout.",
+"ex": "Un radiateur froid en haut et chaud en bas a souvent de l'air dedans.",
+"tip": "Fais-le chauffage coupé et radiateur froid, avec un chiffon sous la vis.",
+"id": "maison-7475a481"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la « revue hebdomadaire » de la méthode Getting Things Done ?",
+"a": "Un moment fixe pour revoir ses listes et choisir ses priorités",
+"wrong": [
+"Un bilan de santé chaque semaine",
+"Une réunion d'équipe obligatoire",
+"Le tri de ses photos du week-end"
+],
+"note": "David Allen en fait la pièce qui tient tout le système : sans elle, les listes vieillissent et on ne leur fait plus confiance.",
+"id": "orga-05d1034c"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'appelle-t-on la « prochaine action » d'un projet ?",
+"a": "La première chose concrète et visible à faire",
+"wrong": [
+"La dernière étape du projet",
+"La tâche la plus importante",
+"Ce qu'un collègue doit faire"
+],
+"note": "« Réserver le restaurant » se repousse moins que « organiser l'anniversaire ».",
+"id": "orga-49ec1be9"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que veut dire « manger la grenouille » ?",
+"a": "Faire en premier la tâche la plus pénible",
+"wrong": [
+"Commencer par les tâches faciles",
+"Déléguer ce qu'on n'aime pas",
+"Faire une pause gourmande"
+],
+"note": "Une fois la tâche redoutée faite, elle ne pèse plus sur le reste de la journée.",
+"id": "orga-ef28b51c"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que l'« erreur de planification » ?",
+"a": "Sous-estimer le temps qu'une tâche va prendre",
+"wrong": [
+"Oublier un rendez-vous",
+"Planifier trop de pauses",
+"Se tromper de jour dans son agenda"
+],
+"note": "Même les experts la font. Le meilleur correctif : regarder combien de temps ça a vraiment pris la dernière fois.",
+"id": "orga-284a161e"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit, avec humour, la loi de Hofstadter ?",
+"a": "Ça prend toujours plus de temps que prévu, même en en tenant compte",
+"wrong": [
+"Le travail remplit le temps disponible",
+"Ce qui peut mal tourner tournera mal",
+"Il faut 21 jours pour prendre une habitude"
+],
+"note": "La loi de Parkinson, elle, dit que le travail s'étale pour remplir le temps disponible.",
+"id": "orga-6a15dc10"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit le principe de Pareto, appelé aussi « 80/20 » ?",
+"a": "Une petite partie des causes produit souvent la plus grande partie des effets",
+"wrong": [
+"Il faut travailler 80 % du temps et se reposer 20 %",
+"80 % des projets échouent",
+"Il faut finir 80 % d'une tâche avant de la montrer"
+],
+"note": "Repère les quelques tâches qui comptent le plus et fais-les d'abord. Le « 80/20 » est une image, pas un chiffre exact.",
+"id": "orga-361672bb"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi noter une tâche dès qu'elle te vient en tête ?",
+"a": "Pour libérer ton esprit : il n'a plus à s'en souvenir",
+"wrong": [
+"Pour la faire plus vite",
+"Pour la montrer à ton chef",
+"Parce qu'on oublie tout en cinq minutes"
+],
+"note": "Une liste fiable évite de ruminer ce qu'il ne faut pas oublier.",
+"id": "orga-185cd2c8"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que faire quand ta liste de tâches devient trop longue pour la journée ?",
+"a": "Choisir trois priorités et reporter le reste sans culpabiliser",
+"wrong": [
+"Tout faire plus vite",
+"Dormir moins",
+"Tout recommencer sur une nouvelle liste"
+],
+"note": "Une journée réussie, c'est l'essentiel fait, pas une liste vide.",
+"id": "orga-585b2d58"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi couper les notifications pendant une tâche qui demande de la concentration ?",
+"a": "Chaque interruption oblige à se reconcentrer",
+"wrong": [
+"Pour économiser la batterie",
+"Parce que c'est obligatoire au travail",
+"Pour que les messages arrivent plus tard plus vite"
+],
+"note": "Regarde tes messages à des moments choisis plutôt qu'au fil de l'eau.",
+"id": "orga-d479e503"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelles sont les quatre étapes de la communication non violente ?",
+"a": "Observation, sentiment, besoin, demande",
+"wrong": [
+"Reproche, preuve, menace, sanction",
+"Écoute, silence, oubli, pardon",
+"Question, réponse, débat, vote"
+],
+"note": "Marshall Rosenberg proposait de décrire les faits sans les juger, puis de dire ce qu'on ressent et ce qu'on demande.",
+"id": "parole-52a62c13"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelle formule gâche des excuses ?",
+"a": "« Désolé si tu l'as mal pris »",
+"wrong": [
+"« C'est ma faute »",
+"« Comment je peux réparer ? »",
+"« Je n'aurais pas dû dire ça »"
+],
+"note": "Elle rejette le problème sur l'autre. De vraies excuses parlent de ce qu'on a fait, pas de la réaction de l'autre.",
+"id": "parole-fb91cb9a"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Quelqu'un est très en colère contre toi. Que faire en premier ?",
+"a": "Le laisser finir et reconnaître son émotion",
+"wrong": [
+"Lui expliquer tout de suite qu'il a tort",
+"Lui demander de se calmer",
+"Hausser le ton pour couvrir sa voix"
+],
+"note": "« Je vois que ça t'énerve vraiment » ouvre la discussion ; « calme-toi » la ferme presque toujours.",
+"id": "parole-1851cb23"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment refuser un démarchage téléphonique sans y passer dix minutes ?",
+"a": "« Non merci, ça ne m'intéresse pas. Au revoir. » puis raccrocher",
+"wrong": [
+"Écouter jusqu'au bout par politesse",
+"Donner une excuse détaillée",
+"Dire « rappelez plus tard »"
+],
+"note": "Tu n'as pas à te justifier. « Rappelez plus tard » garantit… qu'ils rappellent.",
+"id": "parole-d372aace"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Pourquoi commencer un reproche par un fait plutôt que par « tu es » ?",
+"a": "Un fait se discute, un jugement fait se défendre",
+"wrong": [
+"Parce que c'est plus court",
+"Pour avoir l'air plus sévère",
+"Pour éviter d'en parler vraiment"
+],
+"note": "« Tu es arrivé à 21 h » se discute ; « tu es toujours en retard » déclenche une dispute.",
+"id": "parole-b9da40e5"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Un SMS dit que ton colis est bloqué et demande de payer de petits frais via un lien. Que faire ?",
+"a": "Ne pas cliquer, et vérifier sur le site officiel du transporteur",
+"wrong": [
+"Payer, c'est une petite somme",
+"Répondre pour demander des détails",
+"Transférer le SMS à tes amis pour les prévenir"
+],
+"note": "C'est une forme d'hameçonnage très répandue. Le montant est petit pour que tu n'hésites pas : le but est de voler ta carte.",
+"id": "admin-df4b3984"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Ta banque peut-elle te demander ton mot de passe ou ton code par email ou SMS ?",
+"a": "Non : un tel message est une arnaque",
+"wrong": [
+"Oui, pour une vérification de routine",
+"Oui, si le message porte son logo",
+"Oui, en cas de mise à jour"
+],
+"note": "Les banques le répètent : elles ne demandent jamais tes codes. En cas de doute, appelle-la au numéro de ta carte.",
+"id": "admin-3f288711"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Que veut dire la règle de sauvegarde « 3-2-1 » ?",
+"a": "3 copies, sur 2 supports différents, dont 1 hors de chez soi",
+"wrong": [
+"3 mots de passe, 2 comptes, 1 téléphone",
+"Sauvegarder 3 fois par jour, 2 jours sur 1",
+"3 fichiers, 2 dossiers, 1 ordinateur"
+],
+"note": "Ainsi, un vol, un incendie ou une panne ne fait pas tout disparaître.",
+"id": "admin-9fda7d32"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi installer les mises à jour de son téléphone et de son ordinateur ?",
+"a": "Elles corrigent souvent des failles de sécurité",
+"wrong": [
+"Elles ralentissent l'appareil volontairement",
+"Elles servent surtout à changer les couleurs",
+"Elles sont obligatoires par la loi"
+],
+"note": "Les pirates exploitent surtout les failles déjà connues sur les appareils pas à jour.",
+"id": "admin-311459b7"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce qui rend un mot de passe le plus solide ?",
+"a": "Sa longueur, par exemple plusieurs mots au hasard",
+"wrong": [
+"Un seul mot avec un chiffre à la fin",
+"Ta date de naissance à l'envers",
+"Le même partout, mais compliqué"
+],
+"note": "Une phrase de passe longue est à la fois solide et facile à retenir. Et un mot de passe différent par site.",
+"id": "admin-99951874"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Un proche t'écrit depuis un nouveau numéro : il a perdu son téléphone et doit payer d'urgence. Que faire ?",
+"a": "L'appeler sur son ancien numéro ou passer par quelqu'un qui le connaît",
+"wrong": [
+"Payer vite, c'est urgent",
+"Lui demander son code postal pour vérifier",
+"Répondre avec tes coordonnées bancaires"
+],
+"note": "L'urgence et le nouveau numéro sont les deux signes classiques de cette arnaque.",
+"id": "admin-d6ca0c06"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Quelqu'un t'appelle de la part d'une grande marque d'informatique : ton ordinateur serait infecté. Que faire ?",
+"a": "Raccrocher : c'est une arnaque au faux support",
+"wrong": [
+"Le laisser prendre la main sur l'ordinateur",
+"Lui donner ton mot de passe",
+"Payer l'abonnement de protection proposé"
+],
+"note": "Ces entreprises n'appellent pas les gens d'elles-mêmes pour un virus. Le but est d'accéder à ton ordinateur ou à ton argent.",
+"id": "admin-afd3b60f"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "En Suisse, que signifie l'astérisque (*) à côté d'un nom dans l'annuaire ?",
+"a": "La personne ne veut pas recevoir de publicité ni de démarchage",
+"wrong": [
+"La personne est sur liste rouge",
+"Le numéro est professionnel",
+"Le numéro a changé récemment"
+],
+"note": "Appeler quand même pour vendre quelque chose est interdit par la loi sur la concurrence déloyale. Tu peux demander à ton opérateur d'ajouter l'astérisque.",
+"id": "admin-49d399fd"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Depuis quand la nouvelle loi suisse sur la protection des données (nLPD) est-elle en vigueur ?",
+"a": "Depuis le 1er septembre 2023",
+"wrong": [
+"Depuis le 1er janvier 2000",
+"Depuis le 25 mai 2018",
+"Depuis le 1er janvier 2026"
+],
+"note": "Le 25 mai 2018, c'est l'entrée en application du RGPD dans l'Union européenne. Les deux textes donnent le droit de savoir quelles données une entreprise garde sur toi.",
+"id": "admin-ac2235b0"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment déboucher un évier sans produit chimique ?",
+"a": "Avec une ventouse, ou en démontant et nettoyant le siphon",
+"wrong": [
+"En versant de l'huile",
+"En ajoutant de l'eau froide",
+"En attendant quelques jours"
+],
+"note": "Pose une bassine sous le siphon avant de le dévisser : il est plein d'eau.",
+"id": "maison-7a707d87"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Que faire avant de percer un mur ?",
+"a": "Vérifier qu'aucun câble ou tuyau ne passe à cet endroit",
+"wrong": [
+"Mouiller le mur",
+"Percer d'abord avec une petite mèche au hasard",
+"Rien, les murs sont vides"
+],
+"note": "Un détecteur de matériaux permet de le vérifier. En cas de doute, demande au propriétaire ou à un professionnel.",
+"id": "maison-a0184145"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment décoller proprement une étiquette autocollante ?",
+"a": "La chauffer au sèche-cheveux, puis frotter les restes avec un peu d'huile",
+"wrong": [
+"La gratter au couteau",
+"La mouiller à l'eau froide",
+"La recouvrir de scotch"
+],
+"note": "La chaleur ramollit la colle ; l'huile dissout ce qui reste. Un peu de savon enlève l'huile ensuite.",
+"id": "maison-2f02e52e"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment enlever de la cire de bougie tombée sur un tissu ?",
+"a": "Laisser durcir, gratter, puis repasser à fer tiède entre deux papiers absorbants",
+"wrong": [
+"Frotter tout de suite quand elle est chaude",
+"Mettre directement en machine à 90 °C",
+"La couvrir de sel"
+],
+"note": "Le papier absorbe la cire qui fond. Change de papier jusqu'à ce qu'il ne se tache plus.",
+"id": "maison-dc857f77"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Ton radiateur est froid en haut et chaud en bas. Pourquoi ?",
+"a": "De l'air est coincé dedans : il faut le purger",
+"wrong": [
+"Il est trop neuf",
+"La chaudière est trop puissante",
+"C'est normal pour tous les radiateurs"
+],
+"note": "Ouvre la vis de purge avec une petite clé, chauffage coupé, jusqu'à ce que l'eau sorte.",
+"id": "maison-07fad781"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Ta machine à laver sent mauvais. Que faire ?",
+"a": "Lancer un cycle chaud à vide et laisser le hublot ouvert entre les lavages",
+"wrong": [
+"Mettre plus de parfum",
+"Laver seulement à froid",
+"Fermer le hublot pour garder l'odeur dedans"
+],
+"note": "L'humidité enfermée fait se développer les odeurs. Nettoie aussi le joint et le bac à lessive.",
+"id": "maison-1fae5cec"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Selon la méthode de Marie Kondo, comment ranger ?",
+"a": "Par catégorie, en ne gardant que ce qui sert ou fait plaisir",
+"wrong": [
+"Pièce par pièce, un peu chaque jour",
+"En achetant d'abord des boîtes",
+"En jetant tout ce qui a plus d'un an"
+],
+"note": "Mettre tous les objets d'une catégorie au même endroit montre d'un coup ce qu'on possède en double.",
+"id": "maison-6994a97e"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Pour « préparer le déménagement », Inès ne sait pas par où commencer. Elle écrit à la place : « Appeler deux entreprises pour un devis ».",
+"answer": "Prochaine action",
+"note": "Une tâche floue paralyse ; une action précise et visible se fait tout de suite.",
+"id": "orga-ee2bd6ca"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Chaque vendredi à 16 h, Marc prend 20 minutes pour vider ses notes, regarder son agenda et choisir ses trois priorités de la semaine suivante.",
+"answer": "Revue hebdomadaire",
+"note": "Ce moment fixe garde ses listes à jour, et il commence le lundi sans se demander quoi faire.",
+"id": "orga-28905c29"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Léo redoute d'appeler son assurance. Il le fait à 8 h 30, avant d'ouvrir ses mails, et sa journée lui paraît bien plus légère.",
+"answer": "Manger la grenouille",
+"note": "La tâche pénible faite en premier ne pèse plus sur tout le reste.",
+"id": "orga-fbde7990"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Comme chaque fois, Nina prévoit une soirée pour sa déclaration d'impôts. Comme chaque fois, il lui en faut trois.",
+"answer": "Erreur de planification",
+"note": "On sous-estime le temps nécessaire, même en ayant vécu les mêmes retards. Regarder le temps réel des fois précédentes aide.",
+"id": "orga-4e2b148b"
+},
+{
+"type": "case",
+"deck": "parole",
+"text": "Plutôt que « Tu ne fais jamais rien », Karim dit : « Quand la vaisselle reste jusqu'au soir, je suis agacé. J'ai besoin d'une cuisine rangée : tu pourrais t'en occuper après le dîner ? »",
+"answer": "Communication non violente",
+"note": "Un fait, un ressenti, un besoin et une demande claire : l'autre peut répondre sans se défendre.",
+"id": "parole-64fafa9f"
+},
+{
+"type": "case",
+"deck": "parole",
+"text": "Lise a oublié le rendez-vous de son ami. Elle lui dit : « J'ai oublié, c'est ma faute. Je t'invite au restaurant vendredi pour me rattraper. »",
+"answer": "Excuses complètes",
+"note": "Elle reconnaît, assume et répare, sans « mais » ni excuse qui renverrait la faute ailleurs.",
+"id": "parole-27ba27c9"
+},
+{
+"type": "case",
+"deck": "admin",
+"text": "Paul reçoit un SMS : « Votre colis est en attente, réglez 1,99 de frais ici ». Il ne clique pas et vérifie son suivi sur le site du transporteur : aucun colis.",
+"answer": "Hameçonnage",
+"note": "Urgence, petit montant, lien inconnu : les signes classiques d'une arnaque pour voler une carte bancaire.",
+"id": "admin-106bb49b"
+},
+{
+"type": "case",
+"deck": "admin",
+"text": "Le disque de l'ordinateur de Mia lâche. Elle ne perd rien : ses photos étaient aussi sur un disque externe et dans un stockage en ligne.",
+"answer": "Sauvegarde 3-2-1",
+"note": "Trois copies sur deux supports, dont une ailleurs : une panne ne suffit plus à tout effacer.",
+"id": "admin-860e02ad"
+},
+{
+"type": "case",
+"deck": "maison",
+"text": "Pour ranger, Sophie met tous ses vêtements en tas sur son lit. Elle découvre qu'elle a sept pulls gris et n'en garde que trois.",
+"answer": "Méthode KonMari",
+"note": "Ranger par catégorie montre d'un coup tout ce qu'on possède, et les doublons sautent aux yeux.",
+"id": "maison-fe792342"
+},
+{
+"type": "steps",
+"deck": "admin",
+"name": "Vérifier un message qui te demande de payer ou de cliquer",
+"steps": [
+"Ne pas cliquer sur le lien",
+"Regarder l'adresse ou le numéro de l'expéditeur",
+"Te demander : y a-t-il une urgence inhabituelle ?",
+"Aller toi-même sur le site officiel, ou appeler le numéro que tu connais",
+"Supprimer le message s'il est faux"
+],
+"id": "admin-85ef6bd0"
+},
+{
+"type": "steps",
+"deck": "orga",
+"name": "Faire ta revue de la semaine en 20 minutes",
+"steps": [
+"Vider tes notes et ta boîte de réception dans ta liste",
+"Regarder l'agenda de la semaine passée et de la suivante",
+"Barrer ce qui est fait, supprimer ce qui ne compte plus",
+"Choisir trois priorités pour la semaine qui vient"
+],
+"id": "orga-7d595c3a"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Inbox zéro",
+"def": "Traiter ses mails jusqu'à vider régulièrement la boîte de réception : pour chacun, faire, déléguer, classer ou supprimer.",
+"ex": "Deux fois par jour, 20 minutes pour décider de chaque message.",
+"tip": "Le but n'est pas zéro mail, mais zéro décision en attente. Idée popularisée par Merlin Mann.",
+"id": "orga-26bc7bbc"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Liste « en attente »",
+"def": "Une liste de ce que tu attends des autres : réponses, livraisons, documents.",
+"ex": "« Devis du plombier, demandé lundi » ; « Remboursement de Paul ».",
+"tip": "Relis-la pendant ta revue de la semaine et relance ce qui traîne.",
+"id": "orga-1fcf5856"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Méthode 1-3-5",
+"def": "Prévoir chaque jour une grosse tâche, trois moyennes et cinq petites, pas plus.",
+"ex": "1 : finir le rapport ; 3 : deux appels et une facture ; 5 : petits mails et rangement.",
+"tip": "Elle force à choisir : une journée ne contient pas vingt priorités.",
+"id": "orga-ada7692e"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Rituel de fin de journée",
+"def": "Quelques minutes pour noter où on en est et ce qu'on fera demain, puis décrocher.",
+"ex": "Écrire la première action de demain, fermer l'ordinateur, ranger le bureau.",
+"tip": "L'esprit lâche plus facilement ce qui est noté quelque part.",
+"id": "orga-2a02fc43",
+"do": "Ce soir, note en une minute ce qui reste à faire demain, puis ferme ta liste."
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Monotâche",
+"def": "Faire une seule chose à la fois, sans jongler entre plusieurs.",
+"ex": "Écrire un texte sans ouvrir ses messages entre deux paragraphes.",
+"tip": "Passer d'une tâche à l'autre coûte du temps et de l'attention à chaque bascule.",
+"id": "orga-b6ed6ebe"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Écouter avant de conseiller",
+"def": "Quand quelqu'un raconte un souci, demander d'abord s'il veut un conseil ou juste être écouté.",
+"ex": "« Tu veux que je t'aide à trouver une solution, ou tu as surtout besoin d'en parler ? »",
+"tip": "Un conseil donné trop tôt peut donner l'impression de ne pas avoir été entendu.",
+"id": "parole-b229e4d6"
+},
+{
+"type": "concept",
+"deck": "parole",
+"name": "Remercier précisément",
+"def": "Dire exactement ce que la personne a fait et ce que ça t'a apporté.",
+"ex": "« Merci d'avoir relu mon dossier hier soir : grâce à toi, j'ai corrigé deux erreurs avant de l'envoyer. »",
+"tip": "Un merci précis touche bien plus qu'un « merci pour tout ».",
+"id": "parole-8defda9f",
+"do": "Remercie aujourd'hui quelqu'un en nommant précisément ce qu'il a fait pour toi."
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Résiliation écrite",
+"def": "Mettre fin à un contrat par une lettre ou un message qui laisse une trace datée.",
+"ex": "Une lettre recommandée ou un formulaire en ligne avec confirmation par mail.",
+"tip": "Garde la preuve d'envoi et la confirmation jusqu'à la fin effective du contrat.",
+"id": "admin-b65d8b0a"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Délai de résiliation",
+"def": "Le temps à respecter entre le moment où l'on annonce qu'on arrête un contrat et sa fin réelle.",
+"ex": "Un contrat qui se résilie « pour la fin d'un mois, avec un préavis » fixé dans les conditions.",
+"tip": "Il est écrit dans le contrat ou les conditions générales : note-le dans ton agenda dès la signature.",
+"id": "admin-b2418b8d"
+},
+{
+"type": "concept",
+"deck": "admin",
+"name": "Procuration",
+"def": "Un document par lequel tu autorises quelqu'un à agir en ton nom pour une démarche précise.",
+"ex": "Autoriser un proche à retirer un recommandé à la poste pour toi.",
+"tip": "Limite-la à ce qui est nécessaire, et garde une copie.",
+"id": "admin-cfa8520b"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Une place pour chaque chose",
+"def": "Chaque objet a un endroit fixe, où il revient après usage.",
+"ex": "Les clés toujours dans le même bol près de la porte.",
+"tip": "On perd moins de temps à chercher, et ranger devient automatique.",
+"id": "maison-a445c38a",
+"do": "Choisis une place fixe pour tes clés (ou ton portefeuille) et range-les là ce soir."
+},
+{
+"type": "concept",
+"deck": "energie",
+"name": "Multiprise à interrupteur",
+"def": "Une multiprise qu'on éteint d'un geste pour couper plusieurs appareils en veille.",
+"ex": "Télévision, box et console branchées sur la même multiprise, éteinte le soir.",
+"tip": "Garde à part les appareils qui doivent rester allumés, comme le routeur si tu en as besoin la nuit.",
+"id": "energie-6e00f5cd"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que vise l'« inbox zéro » ?",
+"a": "Ne plus avoir de mail en attente de décision",
+"wrong": [
+"Ne plus jamais recevoir de mails",
+"Répondre à chaque mail en moins d'une minute",
+"Supprimer tous ses mails chaque soir"
+],
+"note": "Faire, déléguer, classer ou supprimer : chaque message reçoit une décision, et la boîte se vide.",
+"id": "orga-dc474147"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "À quoi sert une liste « en attente » ?",
+"a": "À suivre ce que tu attends des autres",
+"wrong": [
+"À noter les films à voir",
+"À lister les tâches à faire aujourd'hui",
+"À garder les mails non lus"
+],
+"note": "Sans elle, une réponse qui n'arrive pas s'oublie facilement.",
+"id": "orga-86c33ae4"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que propose la méthode 1-3-5 ?",
+"a": "Chaque jour, une grosse tâche, trois moyennes et cinq petites",
+"wrong": [
+"Une heure de travail, trois de pause, cinq de sommeil",
+"Un projet par mois, trois par trimestre, cinq par an",
+"Une liste de 135 tâches par semaine"
+],
+"note": "Une liste courte et équilibrée a plus de chances d'être finie.",
+"id": "orga-4c34aaa1"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi faire un petit rituel en fin de journée ?",
+"a": "Pour noter où on en est et décrocher l'esprit libre",
+"wrong": [
+"Pour travailler plus tard",
+"Pour vérifier ses réseaux sociaux",
+"Pour tout finir avant de partir"
+],
+"note": "Écrire la première action du lendemain évite d'y penser toute la soirée.",
+"id": "orga-dcbc1663"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Faire plusieurs choses à la fois, est-ce efficace ?",
+"a": "Non : on alterne, et chaque bascule coûte du temps",
+"wrong": [
+"Oui, c'est toujours plus rapide",
+"Oui, si on est jeune",
+"Oui, pour les tâches importantes"
+],
+"note": "Le cerveau ne fait pas vraiment deux tâches qui demandent de l'attention en même temps : il passe de l'une à l'autre.",
+"id": "orga-26200102"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Un mail demande une réponse d'une phrase. Que faire ?",
+"a": "Répondre tout de suite",
+"wrong": [
+"Le marquer comme non lu",
+"Le mettre dans un dossier « plus tard »",
+"Attendre d'en avoir plusieurs du même genre"
+],
+"note": "C'est la règle des deux minutes : si c'est plus court à faire qu'à noter, fais-le.",
+"id": "orga-ad56ea50"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Un ami te raconte un problème. Que faire avant de donner un conseil ?",
+"a": "Lui demander s'il veut un conseil ou juste être écouté",
+"wrong": [
+"Lui raconter un problème pire qui t'est arrivé",
+"Lui donner tout de suite la solution",
+"Changer de sujet pour lui changer les idées"
+],
+"note": "Parfois, être écouté est déjà ce qui aide le plus.",
+"id": "parole-214672c5"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment demander de l'aide pour être bien compris ?",
+"a": "Dire précisément ce dont tu as besoin, et pour quand",
+"wrong": [
+"Attendre que l'autre devine",
+"Dire « si un jour tu as le temps… »",
+"Demander à plusieurs personnes en même temps sans préciser"
+],
+"note": "« Tu pourrais m'aider à porter le canapé samedi à 10 h ? » obtient plus de oui qu'un vague « tu pourrais m'aider un jour ? ».",
+"id": "parole-05bf4101"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment remercier pour que ça touche vraiment ?",
+"a": "Dire ce que la personne a fait et ce que ça t'a apporté",
+"wrong": [
+"« Merci pour tout »",
+"Offrir un cadeau sans rien dire",
+"Remercier seulement par un emoji"
+],
+"note": "Le détail montre que tu as remarqué l'effort.",
+"id": "parole-9c53bc7b"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "On te fait une critique sur ton travail. Comment réagir ?",
+"a": "Écouter jusqu'au bout, demander un exemple, remercier, puis réfléchir",
+"wrong": [
+"Te justifier tout de suite",
+"Critiquer l'autre en retour",
+"Faire comme si tu n'avais pas entendu"
+],
+"note": "Tu n'as pas à être d'accord sur le moment : prends le temps d'y repenser au calme.",
+"id": "parole-a5a1ccda"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Ton voisin fait du bruit tard le soir. Que faire d'abord ?",
+"a": "Aller lui parler calmement, décrire le problème et proposer une solution",
+"wrong": [
+"Taper au plafond",
+"Écrire directement à la gérance",
+"Laisser un mot anonyme agacé"
+],
+"note": "Souvent, le voisin ne se rend pas compte du bruit. Une discussion aimable règle beaucoup de cas.",
+"id": "parole-e92c5461"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi résilier un contrat par écrit ?",
+"a": "Pour avoir une preuve de la date et du contenu",
+"wrong": [
+"Parce qu'un appel n'est jamais pris en compte",
+"Pour que ce soit plus rapide",
+"Pour éviter de payer le dernier mois"
+],
+"note": "En cas de désaccord, une trace datée vaut bien plus qu'un souvenir d'appel.",
+"id": "admin-066b95f9"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce qu'un délai de résiliation ?",
+"a": "Le temps à respecter entre l'annonce de la fin d'un contrat et sa fin réelle",
+"wrong": [
+"Le temps pour payer sa dernière facture",
+"La durée minimale d'un contrat",
+"Le temps que met la poste à livrer une lettre"
+],
+"note": "Il est fixé dans le contrat ou ses conditions générales : rate-le, et le contrat peut continuer plus longtemps.",
+"id": "admin-b2780808"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Que lire en priorité avant de signer un contrat ?",
+"a": "La durée, les conditions de résiliation et les frais",
+"wrong": [
+"Seulement le prix du premier mois",
+"Le logo et l'adresse de l'entreprise",
+"Rien : tout est standard"
+],
+"note": "Ce sont les trois points qui coûtent le plus cher quand on les découvre trop tard.",
+"id": "admin-5309d963"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce qu'une procuration ?",
+"a": "Un document qui autorise quelqu'un à agir en ton nom",
+"wrong": [
+"Une preuve de domicile",
+"Une demande de remboursement",
+"Un contrat de travail temporaire"
+],
+"note": "Elle sert par exemple à faire retirer un recommandé ou à voter pour quelqu'un, selon les règles du lieu.",
+"id": "admin-6de0fe54"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi photographier ou scanner ses documents importants ?",
+"a": "Pour avoir une copie en cas de perte ou de vol",
+"wrong": [
+"Pour pouvoir jeter les originaux",
+"Parce que les copies remplacent toujours l'original",
+"Pour les publier en ligne"
+],
+"note": "Garde les copies dans un endroit sûr, protégé par un mot de passe. Certains originaux restent indispensables.",
+"id": "admin-da01c7c2"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Tu as perdu ta carte bancaire. Que faire en premier ?",
+"a": "La faire bloquer tout de suite auprès de ta banque",
+"wrong": [
+"Attendre quelques jours qu'elle réapparaisse",
+"Changer ton code dans l'appli",
+"Prévenir tes amis"
+],
+"note": "Note le numéro de blocage de ta banque dans tes contacts avant d'en avoir besoin.",
+"id": "admin-ba7837d7"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Tu reçois un rappel pour une facture que tu crois avoir payée. Que faire ?",
+"a": "Vérifier ton relevé, puis répondre avec la preuve du paiement",
+"wrong": [
+"Payer une deuxième fois pour être tranquille",
+"Ignorer le rappel",
+"Appeler ta banque pour annuler le paiement"
+],
+"note": "Les paiements se croisent parfois avec les rappels. Une capture du relevé règle souvent tout.",
+"id": "admin-1df635cf"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Que veut dire « une place pour chaque chose » ?",
+"a": "Chaque objet a un endroit fixe où il revient après usage",
+"wrong": [
+"Il faut une pièce par activité",
+"Il faut acheter un meuble pour chaque objet",
+"On range seulement le week-end"
+],
+"note": "Ranger devient un réflexe, et on ne cherche plus ses clés.",
+"id": "maison-13b54c1e"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Où trouver comment laver un vêtement ?",
+"a": "Sur son étiquette d'entretien",
+"wrong": [
+"Sur le ticket de caisse",
+"Sur le site de la lessive",
+"Au dos de l'emballage du cintre"
+],
+"note": "Les symboles indiquent la température, le séchage et le repassage possibles.",
+"id": "maison-181256ae"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Pourquoi ne pas trop remplir le lave-linge ?",
+"a": "Le linge doit pouvoir bouger pour être bien lavé",
+"wrong": [
+"La machine s'arrête si elle est trop pleine",
+"Le linge rétrécit toujours",
+"Ça consomme moins d'eau"
+],
+"note": "Une main doit pouvoir passer entre le linge et le haut du tambour.",
+"id": "maison-5032801a"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment enlever une mauvaise odeur dans le réfrigérateur ?",
+"a": "Le nettoyer, puis y poser un bol de bicarbonate",
+"wrong": [
+"Y vaporiser du parfum",
+"Monter la température",
+"Laisser la porte ouverte toute la nuit"
+],
+"note": "Le bicarbonate absorbe une partie des odeurs. Repère aussi l'aliment oublié qui en est la cause.",
+"id": "maison-e8a46de7"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "À quoi sert une multiprise à interrupteur ?",
+"a": "À couper d'un geste plusieurs appareils en veille",
+"wrong": [
+"À brancher plus d'appareils sans risque",
+"À recharger plus vite",
+"À protéger contre la foudre"
+],
+"note": "Les appareils en veille consomment même quand on ne les utilise pas.",
+"id": "energie-af08e97a"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Quel type d'ampoule consomme le moins pour la même lumière ?",
+"a": "L'ampoule LED",
+"wrong": [
+"L'ampoule à incandescence",
+"L'ampoule halogène",
+"Elles consomment toutes pareil"
+],
+"note": "Les LED durent aussi bien plus longtemps que les anciennes ampoules à incandescence.",
+"id": "energie-374a0455"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Pourquoi lancer le lave-vaisselle seulement quand il est plein ?",
+"a": "Un cycle utilise à peu près autant d'eau et d'énergie, plein ou à moitié vide",
+"wrong": [
+"Il lave mal quand il est plein",
+"C'est obligatoire pour la garantie",
+"Pour que la vaisselle sèche plus vite"
+],
+"note": "Un programme « éco » rallonge le cycle mais chauffe moins l'eau.",
+"id": "energie-59f1f504"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "En hiver, pourquoi fermer volets et rideaux la nuit ?",
+"a": "Ils limitent la perte de chaleur par les fenêtres",
+"wrong": [
+"Pour que le chauffage s'arrête",
+"Pour faire entrer l'air frais",
+"Pour protéger les vitres du gel"
+],
+"note": "Le jour, ouvre-les au contraire pour laisser entrer la chaleur du soleil.",
+"id": "energie-97a36878"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Pourquoi ne pas couvrir un radiateur avec du linge ou un meuble ?",
+"a": "La chaleur circule mal dans la pièce",
+"wrong": [
+"Le radiateur chauffe plus fort",
+"Le linge sèche moins vite",
+"Ça fait du bruit"
+],
+"note": "Laisse de l'espace devant et au-dessus du radiateur pour que l'air chaud circule.",
+"id": "energie-86cfe1d3"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Chaque jour, Hugo écrit vingt tâches et n'en finit aucune. Il passe à une grosse tâche, trois moyennes et cinq petites, et termine enfin ses journées satisfait.",
+"answer": "Méthode 1-3-5",
+"note": "Une liste courte et équilibrée oblige à choisir, et elle peut être finie.",
+"id": "orga-41d0f950"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Avant de quitter le bureau, Amina note la première action du lendemain et range son bureau. Le soir, elle n'y repense plus.",
+"answer": "Rituel de fin de journée",
+"note": "Ce qui est écrit n'a plus besoin d'être gardé en tête.",
+"id": "orga-69da4963"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Pour écrire son rapport, Théo coupe ses notifications et ferme sa messagerie pendant une heure. Il avance deux fois plus que d'habitude.",
+"answer": "Monotâche",
+"note": "Sans aller-retour entre les tâches, il ne perd plus de temps à se reconcentrer.",
+"id": "orga-f24c8571"
+},
+{
+"type": "case",
+"deck": "parole",
+"text": "Quand sa sœur lui raconte sa journée difficile, Malik lui demande : « Tu veux des idées, ou tu as surtout besoin de vider ton sac ? »",
+"answer": "Écouter avant de conseiller",
+"note": "Il évite de donner un conseil dont elle ne voulait pas, et elle se sent écoutée.",
+"id": "parole-fe4a1b0c"
+},
+{
+"type": "case",
+"deck": "admin",
+"text": "Julia veut quitter sa salle de sport. Elle envoie une lettre recommandée et garde la preuve d'envoi. Quand la salle prélève un mois de trop, elle obtient le remboursement.",
+"answer": "Résiliation écrite",
+"note": "La trace datée a réglé le désaccord en sa faveur.",
+"id": "admin-4481e80e"
+},
+{
+"type": "case",
+"deck": "maison",
+"text": "Depuis que Paul pose toujours ses clés dans le bol de l'entrée, il ne les cherche plus le matin.",
+"answer": "Une place pour chaque chose",
+"note": "Un endroit fixe transforme le rangement en réflexe.",
+"id": "maison-8507cfeb"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment ranger vite une pièce en désordre ?",
+"a": "Prendre un panier, y mettre tout ce qui n'est pas à sa place, puis le vider pièce par pièce",
+"wrong": [
+"Tout pousser dans un placard",
+"Commencer par trier les papiers un par un",
+"Attendre d'avoir une journée entière"
+],
+"note": "En dix minutes, la pièce paraît rangée ; le panier se vide ensuite tranquillement.",
+"id": "maison-8f320813"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Pourquoi mettre un rappel dans son agenda plutôt que se dire « j'y penserai » ?",
+"a": "La mémoire oublie, l'agenda non",
+"wrong": [
+"Parce que l'agenda fait la tâche à ta place",
+"Pour avoir l'air occupé",
+"Parce que c'est obligatoire au travail"
+],
+"note": "Un rappel daté libère l'esprit et évite les oublis de rendez-vous ou d'échéances.",
+"id": "orga-18a5cdda"
+}
+],
+"tipLabel": "À retenir"
+}

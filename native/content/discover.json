@@ -1,0 +1,374 @@
+{
+ "app": "lagom",
+ "format": "lagom-content-v1",
+ "exported": "2026-12-29",
+ "items": [
+  {
+   "id": "origami",
+   "tag": "mains",
+   "title": "L’origami",
+   "hook": "Avec une seule feuille, des formes étonnantes, et une vraie leçon de patience.",
+   "step": "Plie une grue en papier en suivant un tutoriel vidéo.",
+   "min": 15
+  },
+  {
+   "id": "jonglage",
+   "tag": "corps",
+   "title": "Le jonglage",
+   "hook": "Excellent pour la coordination et la concentration, et on progresse vite.",
+   "step": "Avec deux balles (ou deux chaussettes roulées), fais l’échange dix fois sans faire tomber.",
+   "min": 10
+  },
+  {
+   "id": "croquis",
+   "tag": "creatif",
+   "title": "Le dessin d’observation",
+   "hook": "Dessiner, c’est d’abord apprendre à regarder. Pas besoin de talent pour commencer.",
+   "step": "Dessine ta main gauche pendant 10 minutes sans gommer.",
+   "min": 10
+  },
+  {
+   "id": "astronomie",
+   "tag": "science",
+   "title": "Les étoiles à l’œil nu",
+   "hook": "Reconnaître trois constellations change toutes tes soirées dehors.",
+   "step": "Ce soir, repère la Grande Ourse, puis suis-la jusqu’à l’étoile Polaire.",
+   "min": 15
+  },
+  {
+   "id": "echecs",
+   "tag": "jeux",
+   "title": "Les échecs",
+   "hook": "Un jeu infini qui entraîne l’anticipation et le calme.",
+   "step": "Apprends le mat du berger, et surtout comment s’en défendre.",
+   "min": 15
+  },
+  {
+   "id": "calligraphie",
+   "tag": "creatif",
+   "title": "La calligraphie",
+   "hook": "Transformer l’écriture en dessin. Un stylo feutre suffit pour débuter.",
+   "step": "Écris ton prénom dix fois en appuyant sur les traits qui descendent et en allégeant ceux qui montent.",
+   "min": 15
+  },
+  {
+   "id": "photo",
+   "tag": "creatif",
+   "title": "La photo au téléphone",
+   "hook": "Quelques règles de composition et tes photos changent du tout au tout.",
+   "step": "Active la grille de l’appareil photo et prends cinq photos en plaçant le sujet sur un tiers du cadre.",
+   "min": 15
+  },
+  {
+   "id": "meditation",
+   "tag": "calme",
+   "title": "La méditation",
+   "hook": "Quelques minutes pour remarquer tes pensées au lieu de les suivre.",
+   "step": "Assis, compte tes respirations de 1 à 10, et recommence dès que tu te perds. Cinq minutes.",
+   "min": 5
+  },
+  {
+   "id": "cuisine_sauce",
+   "tag": "cuisine",
+   "title": "Les sauces de base",
+   "hook": "Savoir faire trois sauces, c’est savoir cuisiner cent plats.",
+   "step": "Fais une vinaigrette maison : 1 cuillère de vinaigre, 3 d’huile, moutarde, sel, poivre.",
+   "min": 10
+  },
+  {
+   "id": "pain",
+   "tag": "cuisine",
+   "title": "Faire son pain",
+   "hook": "Farine, eau, sel, levure : la magie la plus ancienne de la cuisine.",
+   "step": "Lance un pain sans pétrissage ce soir pour le cuire demain.",
+   "min": 15
+  },
+  {
+   "id": "plantes",
+   "tag": "nature",
+   "title": "Reconnaître les arbres",
+   "hook": "Une balade devient une chasse au trésor quand on sait nommer ce qu’on voit.",
+   "step": "Ramasse trois feuilles différentes en marchant et identifie leurs arbres.",
+   "min": 20
+  },
+  {
+   "id": "oiseaux",
+   "tag": "nature",
+   "title": "Les oiseaux autour de chez toi",
+   "hook": "Il y a sans doute une dizaine d’espèces à portée de fenêtre.",
+   "step": "Écoute cinq minutes à ta fenêtre ou dehors et compte combien de chants différents tu entends.",
+   "min": 10
+  },
+  {
+   "id": "escalade",
+   "tag": "corps",
+   "title": "L’escalade en salle",
+   "hook": "Un sport complet, social, où l’on résout des énigmes avec son corps.",
+   "step": "Cherche la salle de bloc la plus proche et ses horaires de découverte.",
+   "min": 10
+  },
+  {
+   "id": "course",
+   "tag": "corps",
+   "title": "La course à pied, en douceur",
+   "hook": "Alterner marche et course permet de commencer sans se blesser.",
+   "step": "Fais 1 minute de course lente, 2 minutes de marche, cinq fois.",
+   "min": 15
+  },
+  {
+   "id": "yoga",
+   "tag": "calme",
+   "title": "Le yoga",
+   "hook": "Souplesse, force et respiration en même temps.",
+   "step": "Enchaîne cinq salutations au soleil lentement, en suivant une vidéo.",
+   "min": 15
+  },
+  {
+   "id": "guitare",
+   "tag": "musique",
+   "title": "La guitare",
+   "hook": "Avec quatre accords, on peut jouer des centaines de chansons.",
+   "step": "Apprends l’accord de mi mineur, le plus simple : deux doigts.",
+   "min": 15
+  },
+  {
+   "id": "rythme",
+   "tag": "musique",
+   "title": "Le rythme",
+   "hook": "Le rythme s’apprend comme une langue, avec ses mains et une table.",
+   "step": "Tape sur une table un rythme à quatre temps et garde-le une minute avec un métronome gratuit.",
+   "min": 10
+  },
+  {
+   "id": "chant",
+   "tag": "musique",
+   "title": "Chanter juste",
+   "hook": "Chanter juste est une compétence qui se travaille, pas un don.",
+   "step": "Chante une note tenue avec une app d’accordeur et essaie de rester au centre.",
+   "min": 10
+  },
+  {
+   "id": "histoire_locale",
+   "tag": "culture",
+   "title": "L’histoire de ta ville",
+   "hook": "Chaque rue a un nom et une histoire qu’on croise sans la voir.",
+   "step": "Cherche d’où vient le nom de ta rue ou de ton quartier.",
+   "min": 10
+  },
+  {
+   "id": "art",
+   "tag": "culture",
+   "title": "Regarder un tableau",
+   "hook": "Un tableau regardé dix minutes en dit plus que cent regardés dix secondes.",
+   "step": "Choisis un tableau célèbre et décris ce que tu y vois pendant dix minutes, détail par détail.",
+   "min": 10
+  },
+  {
+   "id": "philo",
+   "tag": "culture",
+   "title": "La philosophie",
+   "hook": "Des questions simples qui n’ont pas fini de surprendre.",
+   "step": "Lis la célèbre allégorie de la caverne de Platon, résumée, puis demande-toi ce qu’elle dit de nos écrans.",
+   "min": 15
+  },
+  {
+   "id": "podcast",
+   "tag": "culture",
+   "title": "Un podcast documentaire",
+   "hook": "Apprendre en marchant ou en cuisinant.",
+   "step": "Écoute un épisode de podcast d’histoire ou de science pendant ton prochain trajet.",
+   "min": 20
+  },
+  {
+   "id": "economie",
+   "tag": "science",
+   "title": "Comment marche l’économie",
+   "hook": "Inflation, taux, chômage : comprendre l’actualité devient simple.",
+   "step": "Cherche ce qu’est l’inflation et explique-la en deux phrases à voix haute.",
+   "min": 10
+  },
+  {
+   "id": "code",
+   "tag": "science",
+   "title": "Programmer",
+   "hook": "Écrire quelques lignes qui font quelque chose de réel, c’est grisant.",
+   "step": "Fais la première leçon gratuite d’un cours de Python en ligne.",
+   "min": 20
+  },
+  {
+   "id": "meteo",
+   "tag": "science",
+   "title": "Lire le ciel",
+   "hook": "Les nuages annoncent le temps des heures à l’avance.",
+   "step": "Regarde le ciel et identifie le type de nuage : cumulus, stratus ou cirrus.",
+   "min": 5
+  },
+  {
+   "id": "nœuds",
+   "tag": "mains",
+   "title": "Les nœuds utiles",
+   "hook": "Cinq nœuds servent toute la vie : déménagement, bateau, montagne, camping.",
+   "step": "Apprends le nœud de chaise avec un lacet.",
+   "min": 10
+  },
+  {
+   "id": "reparer",
+   "tag": "mains",
+   "title": "Réparer au lieu de jeter",
+   "hook": "Un bouton, une chambre à air, une fermeture : la fierté de réparer soi-même.",
+   "step": "Recouds un bouton qui manque à un vêtement.",
+   "min": 15
+  },
+  {
+   "id": "jardin",
+   "tag": "nature",
+   "title": "Faire pousser quelque chose",
+   "hook": "Même un rebord de fenêtre suffit pour des herbes aromatiques.",
+   "step": "Plante quelques graines de basilic ou de persil dans un pot.",
+   "min": 15
+  },
+  {
+   "id": "benevolat",
+   "tag": "social",
+   "title": "Le bénévolat",
+   "hook": "Aider deux heures par mois, rencontrer des gens, donner du sens.",
+   "step": "Cherche une association près de chez toi et les missions ouvertes.",
+   "min": 15
+  },
+  {
+   "id": "club",
+   "tag": "social",
+   "title": "Rejoindre un club",
+   "hook": "Le meilleur moyen de se faire des amis adultes : se revoir régulièrement autour d’une passion.",
+   "step": "Trouve un club ou un meetup qui se réunit près de chez toi ce mois-ci.",
+   "min": 10
+  },
+  {
+   "id": "jeu_societe",
+   "tag": "jeux",
+   "title": "Les jeux de société modernes",
+   "hook": "Loin du Monopoly : des jeux de stratégie, de coopération, de bluff.",
+   "step": "Regarde les règles d’un jeu coopératif et propose une partie cette semaine.",
+   "min": 10
+  },
+  {
+   "id": "enigmes",
+   "tag": "jeux",
+   "title": "Les énigmes logiques",
+   "hook": "Un petit défi pour le cerveau, sans écran.",
+   "step": "Fais une grille de sudoku facile ou un problème de logique.",
+   "min": 15
+  },
+  {
+   "id": "ecriture",
+   "tag": "creatif",
+   "title": "Écrire une histoire courte",
+   "hook": "Cent mots suffisent pour raconter une histoire entière.",
+   "step": "Écris une histoire de cent mots exactement, sur ce que tu vois par la fenêtre.",
+   "min": 15
+  },
+  {
+   "id": "poesie",
+   "tag": "creatif",
+   "title": "Le haïku",
+   "hook": "Trois lignes, 5-7-5 syllabes, un instant de la journée.",
+   "step": "Écris un haïku sur ton dernier repas.",
+   "min": 5
+  },
+  {
+   "id": "langue_signes",
+   "tag": "langues",
+   "title": "La langue des signes",
+   "hook": "Une langue visuelle, belle et utile.",
+   "step": "Apprends l’alphabet dactylologique de la LSF et signe ton prénom.",
+   "min": 15
+  },
+  {
+   "id": "nouvelle_langue",
+   "tag": "langues",
+   "title": "Une langue inattendue",
+   "hook": "Quelques mots de suédois, de russe ou de chinois ouvrent un autre monde.",
+   "step": "Ouvre une langue que tu n’as jamais essayée dans Apprendre et fais un tour.",
+   "min": 8
+  },
+  {
+   "id": "apnee",
+   "tag": "calme",
+   "title": "La respiration en apnée statique",
+   "hook": "Apprendre à rester calme quand le corps réclame de l’air.",
+   "step": "Au sec, allongé, observe ta respiration lente pendant cinq minutes. Jamais d’apnée dans l’eau seul.",
+   "min": 5
+  },
+  {
+   "id": "randonnee",
+   "tag": "nature",
+   "title": "La randonnée près de chez toi",
+   "hook": "À une heure de chez soi, il y a presque toujours un sentier à découvrir.",
+   "step": "Trouve un sentier de moins de 2 heures près de chez toi pour ce week-end.",
+   "min": 10
+  },
+  {
+   "id": "danse",
+   "tag": "corps",
+   "title": "La danse",
+   "hook": "Le sport le plus joyeux qui soit, et il se pratique à deux ou seul.",
+   "step": "Apprends le pas de base de la salsa en suivant une vidéo, cinq minutes.",
+   "min": 10
+  },
+  {
+   "id": "cafe",
+   "tag": "cuisine",
+   "title": "Le café de spécialité",
+   "hook": "Le même grain peut avoir le goût de fruits rouges ou de chocolat selon la préparation.",
+   "step": "Goûte ton café en notant trois arômes que tu reconnais.",
+   "min": 5
+  },
+  {
+   "id": "mnemo",
+   "tag": "science",
+   "title": "Le palais de mémoire",
+   "hook": "La technique des champions de mémoire, qui marche aussi pour les listes de courses.",
+   "step": "Place mentalement dix objets à dix endroits de ton logement, puis récite-les.",
+   "min": 10
+  },
+  {
+   "id": "genealogie",
+   "tag": "culture",
+   "title": "Ton arbre généalogique",
+   "hook": "Les histoires de famille disparaissent si personne ne les note.",
+   "step": "Appelle un grand-parent ou un parent et note les prénoms et métiers de ses grands-parents.",
+   "min": 20
+  }
+ ],
+ "tagLabels": {
+  "mains": "les activités manuelles",
+  "corps": "le sport",
+  "creatif": "la création",
+  "science": "les sciences",
+  "jeux": "les jeux",
+  "calme": "le calme",
+  "cuisine": "la cuisine",
+  "nature": "la nature",
+  "musique": "la musique",
+  "culture": "la culture",
+  "social": "les rencontres",
+  "langues": "les langues"
+ },
+ "likeToTag": {
+  "lecture": "culture",
+  "dehors": "nature",
+  "musique": "musique",
+  "cuisine": "cuisine",
+  "montagne": "nature",
+  "ecrire": "creatif",
+  "gens": "social"
+ },
+ "goalToTag": {
+  "culture": "culture",
+  "forme": "corps",
+  "langues": "langues",
+  "social": "social",
+  "calme": "calme",
+  "skills": "mains"
+ }
+}

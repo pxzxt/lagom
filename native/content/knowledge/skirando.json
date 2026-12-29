@@ -1,0 +1,755 @@
+{
+"id": "skirando",
+"title": "Ski de randonnée",
+"blurb": "Matériel, avalanches, préparation, conduite en groupe, technique et vocabulaire du ski de randonnée. Les règles de sécurité viennent de la FFME, du BPA et de la Suva. Ne remplace pas une formation avec un moniteur ou un guide.",
+"decks": [
+{
+"id": "avalanche",
+"title": "Avalanches (sécurité)"
+},
+{
+"id": "prepa",
+"title": "Préparer sa sortie (sécurité)"
+},
+{
+"id": "materiel",
+"title": "Le matériel"
+},
+{
+"id": "technique",
+"title": "La technique"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "histoire",
+"title": "Courses et histoires"
+}
+],
+"cards": [
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Quel trio de matériel chaque randonneur doit-il porter ?",
+"a": "Pelle, sonde et DVA",
+"wrong": [
+"Casque, gourde et lampe",
+"Pelle, crampons et piolet",
+"Sonde, GPS et sifflet"
+],
+"note": "La FFME le demande à chaque pratiquant. La Suva et le BPA y ajoutent le téléphone portable.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-d41f25be"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Que veut dire DVA ?",
+"a": "Détecteur de victimes d'avalanche",
+"wrong": [
+"Dispositif de vitesse alpine",
+"Dossier de validation d'assurance",
+"Détecteur de vent en altitude"
+],
+"note": "Il émet pendant la sortie et passe en réception pour chercher une personne ensevelie. Seul un entraînement régulier permet une recherche efficace.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-22c7e8e8"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Quelles piles la FFME conseille-t-elle pour son DVA ?",
+"a": "Des piles neuves alcalines, non rechargeables",
+"wrong": [
+"Des piles rechargeables",
+"N'importe quelles piles",
+"Des piles déjà entamées, pour finir le paquet"
+],
+"note": "On vérifie l'état des piles à chaque sortie et on fait réviser l'appareil selon la notice du fabricant.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "avalanche-fc790437"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "À quelle distance minimale du DVA en émission faut-il garder son téléphone ?",
+"a": "Plus de 20 cm",
+"wrong": [
+"Plus de 2 cm",
+"Plus de 2 m",
+"Aucune, ça ne change rien"
+],
+"note": "Et à plus de 50 cm quand le DVA est en réception : le téléphone peut le perturber.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-43a0c9e6"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "En cas d'avalanche, que fait-on immédiatement ?",
+"a": "On démarre la recherche au DVA et on contacte les secours",
+"wrong": [
+"On attend les secours sans bouger",
+"On redescend chercher de l'aide en bas",
+"On attend que la neige se tasse"
+],
+"note": "Les chances de survie chutent fortement après 10 minutes sous la neige : la recherche par les compagnons compte plus que tout.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "avalanche-62d92cfb"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "D'après la FFME, que deviennent les chances de survie d'une personne ensevelie au-delà de 10 minutes ?",
+"a": "Elles chutent fortement",
+"wrong": [
+"Elles restent les mêmes pendant une heure",
+"Elles augmentent quand la neige se tasse",
+"Elles ne dépendent que de la profondeur"
+],
+"note": "Environ 90 % des personnes sont vivantes à la fin de l'avalanche. D'où l'importance du DVA, de la pelle, de la sonde et de l'entraînement.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-e033de98"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Quel numéro d'urgence fonctionne avec n'importe quel opérateur, s'il y a du réseau ?",
+"a": "112",
+"wrong": [
+"17",
+"911",
+"3615"
+],
+"note": "Le 112 passe par son opérateur ou un concurrent, mais il faut du réseau : vérifier la couverture ou prévoir une radio, une balise ou un téléphone satellite.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "avalanche-bd2b7b69"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Sur l'échelle de risque d'avalanche de 1 à 5, comment la FFME décrit-elle le niveau 3 ?",
+"a": "Un risque marqué, pas un risque moyen",
+"wrong": [
+"Un risque moyen, sans souci particulier",
+"Un risque faible",
+"Le risque maximal"
+],
+"note": "La Suva rappelle que le niveau 3 est déjà critique et représente environ 30 % des décès.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-c818567e"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Selon la Suva, quelle part des victimes d'avalanche ont elles-mêmes déclenché la coulée ?",
+"a": "Environ 90 %",
+"wrong": [
+"Environ 10 %",
+"Environ 50 %",
+"Presque aucune"
+],
+"note": "Les décisions de chacun sur le terrain comptent donc énormément.",
+"src": "Suva, « Mieux évaluer le risque d’avalanche » (suva.ch)",
+"id": "avalanche-28d7b733"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Au-delà de quelle inclinaison la FFME demande-t-elle de prendre des précautions ?",
+"a": "30 degrés",
+"wrong": [
+"10 degrés",
+"20 degrés",
+"45 degrés"
+],
+"note": "On évite à la montée les combes et les pentes de plus de 30°, on n'y stationne pas, et on préfère les zones convexes et les pentes faibles.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-68cfea84"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Où faire ses pauses en ski de randonnée ?",
+"a": "En lieu sûr : plateau loin des pentes, arête, sommet",
+"wrong": [
+"Au milieu d'une combe, à l'abri du vent",
+"Au pied d'une pente raide chargée",
+"Sous une corniche, à l'ombre"
+],
+"note": "Ne pas stationner dans les pentes de plus de 30° ni dans les combes.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-ec6f737a"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "En cas de doute dans une pente, comment passe le groupe ?",
+"a": "Un par un",
+"wrong": [
+"Tous ensemble, serrés",
+"Les plus lourds d'abord, ensemble",
+"Peu importe, si on va vite"
+],
+"note": "Si une avalanche n'emporte qu'une personne, les autres peuvent la secourir. On espace aussi les membres du groupe à la montée et à la descente.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-8e48eecb"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Que peut faire le vent même sans nouvelle chute de neige ?",
+"a": "Charger une pente en déplaçant la neige d'un versant à l'autre",
+"wrong": [
+"Rien, sans chute de neige pas de danger",
+"Durcir toute la neige et supprimer le risque",
+"Faire fondre la neige instantanément"
+],
+"note": "Le redoux et la pluie en altitude fragilisent aussi le manteau neigeux.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "avalanche-41d331f9"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Que dit la FFME du RECCO et de l'Avalung ?",
+"a": "Ils ne permettent pas l'auto-sauvetage, qui reste la meilleure solution",
+"wrong": [
+"Ils remplacent le DVA",
+"Ils rendent la pelle inutile",
+"Ils sont obligatoires"
+],
+"note": "Seuls le DVA, la pelle et la sonde permettent de retrouver vite une victime, avec des automatismes appris contre la panique.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-b7b670f8"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Que dit la FFME du sac airbag ?",
+"a": "Il augmente fortement les chances de survie en cas d'avalanche",
+"wrong": [
+"Il est inutile",
+"Il remplace le DVA",
+"Il empêche les avalanches"
+],
+"note": "Il n'est pas obligatoire ; on vérifie l'état de la cartouche ou de la batterie avant de partir.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "avalanche-144fb7d7"
+},
+{
+"type": "concept",
+"deck": "avalanche",
+"name": "BERA",
+"def": "Bulletin d'estimation du risque d'avalanche, publié en France par Météo-France, avec une échelle de 1 à 5. On le consulte la veille et on le vérifie sur le terrain.",
+"ex": "Même en risque 2, elle reste attentive aux conditions réelles.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "avalanche-a3bfe593"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Quand préparer sa sortie selon la FFME ?",
+"a": "La veille, avec le bulletin d'avalanche et d'autres données",
+"wrong": [
+"Le matin au parking",
+"Pendant la montée",
+"Jamais, on improvise selon l'envie"
+],
+"note": "Itinéraire, niveau technique et physique, orientations, horaires de passage, demi-tours possibles, inclinaison des pentes.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-958da53b"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Qui prévenir avant de partir ?",
+"a": "Une personne qui ne vient pas, avec l'itinéraire et l'heure de retour prévue",
+"wrong": [
+"Personne, c'est sa liberté",
+"Seulement les secours, par principe",
+"Le gardien du parking"
+],
+"note": "Au moins un membre du groupe doit aussi avoir un moyen de prévenir les secours.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-4d721443"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Peut-on partir seul en ski de randonnée ?",
+"a": "Non, la FFME et la Suva déconseillent de sortir seul",
+"wrong": [
+"Oui, c'est plus sûr",
+"Oui, si on a un DVA",
+"Oui, par beau temps"
+],
+"note": "Seul, personne ne peut vous chercher au DVA en cas d'avalanche.",
+"src": "Suva, « Mieux évaluer le risque d’avalanche » (suva.ch)",
+"id": "prepa-a57d30d1"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Quelle carte la FFME recommande-t-elle pour préparer l'itinéraire ?",
+"a": "Une carte des pentes montrant les zones de plus de 30°",
+"wrong": [
+"Une carte routière",
+"Un plan de la station",
+"Aucune, le GPS suffit"
+],
+"note": "À utiliser avec une méthode de réduction des risques, comme la méthode 3x3.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-61471e7c"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Que conseillent la Suva et le BPA à qui n'est jamais sorti hors des pistes ?",
+"a": "Faire d'abord des sorties guidées et un cours avalanche",
+"wrong": [
+"Suivre une trace déjà faite",
+"Partir tôt le matin",
+"Choisir une pente raide pour apprendre vite"
+],
+"note": "Le BPA renvoie aussi vers whiterisk.ch pour se former.",
+"src": "Suva, « Mieux évaluer le risque d’avalanche » (suva.ch)",
+"id": "prepa-3a46e776"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Que dit la FFME du renoncement ?",
+"a": "Renoncer ou changer d'itinéraire, c'est faire preuve d'humilité",
+"wrong": [
+"C'est un échec",
+"C'est inutile si on a le matériel",
+"C'est réservé aux débutants"
+],
+"note": "On consulte aussi les professionnels, les secours ou les pisteurs sur place.",
+"src": "FFME, Lettre sécurité hivernale, novembre 2025 (ffme.fr)",
+"id": "prepa-fa8dfba2"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Pourquoi le casque est-il recommandé en ski de randonnée ?",
+"a": "Pour protéger la tête en cas de chute",
+"wrong": [
+"Pour avoir chaud",
+"Parce qu'il remplace le DVA",
+"Pour porter une lampe"
+],
+"note": "La FFME le rend obligatoire pour les mineurs en sortie de club et le recommande vivement à tous.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-5a10e779"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Pour la descente, comment la FFME conseille-t-elle de régler la fixation, hors pente très raide ?",
+"a": "Butée non verrouillée, pour que le ski puisse se déchausser en chute",
+"wrong": [
+"Tout verrouillé pour ne jamais perdre un ski",
+"Chaussures déverrouillées",
+"Peu importe"
+],
+"note": "Exception : dans une pente raide où la chute est interdite, on verrouille les butées, car perdre un ski serait dramatique. Les freins sont préférables aux lanières.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-38815738"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Que mettre au fond du sac, selon la FFME ?",
+"a": "Veste coupe-vent, vêtements chauds, vivres, boissons, couverture de survie, trousse de secours",
+"wrong": [
+"Seulement une bouteille d'eau",
+"Rien, pour être léger",
+"Un deuxième DVA"
+],
+"note": "On garde aussi des marges de matériel, de nourriture et d'eau pour les imprévus.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-de39eadb"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Sur un glacier, que demande la FFME ?",
+"a": "S'encorder, avec une corde dynamique",
+"wrong": [
+"Skier vite pour passer les crevasses",
+"Se suivre de près sans corde",
+"Retirer son DVA"
+],
+"note": "La FFME demande aussi des gants et des manches longues sur glacier.",
+"src": "FFME, Recommandations de sécurité en ski-alpinisme et ski de randonnée, 2024 (ffme.fr)",
+"id": "prepa-e4ba7cc0"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Peaux de phoque",
+"def": "Bandes de tissu à poils orientés qu'on colle sous les skis : elles glissent vers l'avant et accrochent vers l'arrière pour monter.",
+"ex": "Au sommet, il retire les peaux et les replie colle contre colle.",
+"id": "materiel-62241dc2"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Couteaux",
+"def": "Lames fixées sous la fixation pour mordre dans la neige dure ou gelée à la montée.",
+"ex": "Le matin, la neige est regelée : elle met ses couteaux pour la traversée.",
+"id": "materiel-e8daf2c4"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Fixation de randonnée",
+"def": "Fixation qui libère le talon à la montée pour marcher et le bloque à la descente.",
+"ex": "Au sommet, il passe sa fixation en mode descente.",
+"id": "materiel-a5173e66"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Cales de montée",
+"def": "Petits talons relevables sur la fixation qui soulagent les mollets dans les pentes raides.",
+"ex": "Dans la partie raide, elle relève les cales de montée.",
+"id": "materiel-811f10e2"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Sonde",
+"def": "Longue tige pliable qu'on enfonce dans la neige pour localiser précisément une personne ensevelie.",
+"ex": "Le DVA indique la zone, la sonde touche la victime, puis la pelle la dégage.",
+"id": "materiel-136ea0a6"
+},
+{
+"type": "concept",
+"deck": "materiel",
+"name": "Chaussures de randonnée à ski",
+"def": "Chaussures de ski avec un mode marche qui libère la tige pour plier la cheville à la montée.",
+"ex": "Au départ, il met ses chaussures en mode marche.",
+"id": "materiel-1b3a17ba"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "Pourquoi les peaux de phoque permettent-elles de monter ?",
+"a": "Leurs poils glissent vers l'avant et accrochent vers l'arrière",
+"wrong": [
+"Elles sont collantes sur la neige",
+"Elles chauffent la neige",
+"Elles alourdissent le ski"
+],
+"note": "Autrefois, elles étaient vraiment en peau de phoque ; aujourd'hui elles sont en mohair ou en nylon.",
+"id": "materiel-307ad090"
+},
+{
+"type": "fact",
+"deck": "materiel",
+"q": "À quoi servent les couteaux de ski de randonnée ?",
+"a": "À accrocher dans la neige dure à la montée",
+"wrong": [
+"À couper la corde",
+"À tailler des marches à la descente",
+"À gratter la glace des skis"
+],
+"note": "Quand la pente devient trop raide ou trop dure, on passe aux crampons, skis sur le sac.",
+"id": "materiel-a9b38030"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Conversion",
+"def": "Demi-tour sur place dans une pente, en pivotant un ski puis l'autre, pour changer de direction dans une montée en zigzag.",
+"ex": "Dans la pente, elle enchaîne les conversions sans se presser.",
+"id": "technique-3bb15033"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Montée en lacets",
+"def": "Monter une pente raide en zigzags réguliers plutôt que droit, pour économiser ses forces et garder l'accroche des peaux.",
+"ex": "La trace fait des lacets réguliers jusqu'au col.",
+"id": "technique-eaedc1ed"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Faire la trace",
+"def": "Ouvrir le chemin dans la neige fraîche ; c'est épuisant, on se relaie.",
+"ex": "Ils se relaient toutes les dix minutes pour faire la trace.",
+"id": "technique-3178d929"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Glisser le ski",
+"def": "À la montée, faire glisser le ski sans le soulever : c'est moins fatigant.",
+"ex": "Il garde un pas régulier, sans lever les skis.",
+"id": "technique-71743432"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Rythme régulier",
+"def": "Monter à une allure qu'on peut tenir longtemps, en respirant sans être essoufflé.",
+"ex": "Elle peut parler en montant : c'est le bon rythme.",
+"id": "technique-777b9424"
+},
+{
+"type": "concept",
+"deck": "technique",
+"name": "Portage",
+"def": "Mettre les skis sur le sac et monter à pied, parfois avec des crampons, quand la pente est trop raide ou sans neige.",
+"ex": "Les cent derniers mètres se font en portage.",
+"id": "technique-d1f8d71b"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "Comment change-t-on de direction dans une montée raide en zigzag ?",
+"a": "Par une conversion",
+"wrong": [
+"Par un saut",
+"Par un dérapage",
+"En retirant les skis à chaque fois"
+],
+"note": "On pivote un ski, puis l'autre : ça s'apprend sur une pente douce.",
+"id": "technique-61cc726c"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "Pourquoi monter en lacets plutôt que tout droit ?",
+"a": "Pour économiser ses forces et garder l'accroche",
+"wrong": [
+"Pour aller plus vite",
+"Parce que c'est obligatoire",
+"Pour faire plus de photos"
+],
+"note": "Une pente moins raide, c'est aussi des peaux qui accrochent mieux.",
+"id": "technique-6f7cd61a"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Combe",
+"def": "Vallon creux dans la montagne où la neige s'accumule.",
+"ex": "Ils évitent la combe à la montée et passent par la croupe.",
+"id": "vocab-9b72d8f3"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Corniche",
+"def": "Avancée de neige formée par le vent au bord d'une crête, au-dessus du vide.",
+"ex": "Au sommet, il reste à distance de la corniche.",
+"id": "vocab-705fb658"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Plaque à vent",
+"def": "Couche de neige compactée par le vent, posée sur une neige plus fragile ; elle peut partir d'un seul bloc.",
+"ex": "La neige sonne creux et craque : une plaque à vent, ils font demi-tour.",
+"id": "vocab-10dea172"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Regel",
+"def": "Durcissement de la neige pendant la nuit froide après le dégel de la journée.",
+"ex": "Sans regel nocturne, la neige est molle dès le matin.",
+"id": "vocab-9e5c87d7"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Neige transformée",
+"def": "Neige de printemps qui a fondu et regelé plusieurs fois, dure le matin puis agréable quand elle ramollit.",
+"ex": "Ils descendent à 11 h pour profiter de la neige transformée.",
+"id": "vocab-b3ab6ec3"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Croupe",
+"def": "Relief arrondi et convexe, souvent plus sûr qu'une combe pour monter.",
+"ex": "La trace suit la croupe jusqu'au sommet.",
+"id": "vocab-596b72a8"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Ski-alpinisme",
+"def": "Ski de randonnée en terrain de haute montagne, ou sa version de compétition.",
+"ex": "Le ski-alpinisme fait ses débuts aux Jeux d'hiver de 2026.",
+"id": "vocab-6e772045"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Dénivelé",
+"def": "Différence d'altitude entre le départ et le sommet, ce qu'on monte.",
+"ex": "Mille mètres de dénivelé : une belle journée.",
+"id": "vocab-2228cc0b"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Méthode 3x3",
+"def": "Méthode de réduction des risques d'avalanche : on vérifie conditions, terrain et facteur humain, chez soi, sur place, puis devant chaque pente.",
+"ex": "Devant la pente, ils refont le troisième filtre de la méthode 3x3.",
+"id": "vocab-fd634451"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Aux Jeux olympiques d'hiver de quelle année le ski-alpinisme a-t-il fait son entrée ?",
+"a": "2026",
+"wrong": [
+"2014",
+"2018",
+"2022"
+],
+"note": "Aux Jeux de Milan-Cortina, les épreuves ont eu lieu à Bormio.",
+"id": "histoire-cf433035"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Entre quelles stations se court la Patrouille des Glaciers ?",
+"a": "Zermatt et Verbier",
+"wrong": [
+"Chamonix et Courmayeur",
+"Davos et Saint-Moritz",
+"Grindelwald et Interlaken"
+],
+"note": "Course de ski-alpinisme par équipes de trois, organisée par l'armée suisse.",
+"id": "histoire-bc9fc009"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Qui organise la Patrouille des Glaciers ?",
+"a": "L'armée suisse",
+"wrong": [
+"La FIS",
+"Un club de Chamonix",
+"Le CIO"
+],
+"note": "Elle est née pendant la Seconde Guerre mondiale pour tester les patrouilles de montagne.",
+"id": "histoire-5de1368f"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Dans quel massif se court la Pierra Menta, célèbre course de ski-alpinisme ?",
+"a": "Le Beaufortain",
+"wrong": [
+"Le Vercors",
+"Les Pyrénées",
+"Le Jura"
+],
+"note": "Elle part d'Arêches-Beaufort, en Savoie, et se court par équipes de deux.",
+"id": "histoire-a47ac36d"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1943,
+"event": "Première Patrouille des Glaciers, entre Zermatt et Verbier",
+"note": "L'armée suisse voulait tester ses soldats en haute montagne.",
+"id": "histoire-f16790b9"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Comment s'appelle le célèbre itinéraire de ski de randonnée entre Chamonix et Zermatt ?",
+"a": "La Haute Route",
+"wrong": [
+"La Route des Grandes Alpes",
+"Le Tour du Mont-Blanc",
+"La Grande Traversée du Jura"
+],
+"note": "Elle se fait en général en une semaine, de cabane en cabane.",
+"id": "histoire-e7319417"
+},
+{
+"type": "fact",
+"deck": "prepa",
+"q": "Comment s'habiller pour une sortie à ski de randonnée ?",
+"a": "En couches superposées, imperméables et respirantes",
+"wrong": [
+"Une seule grosse doudoune",
+"En coton, plus confortable",
+"Le plus léger possible, même au sommet"
+],
+"note": "C'est le principe de la pelure d'oignon. La Suva conseille aussi un t-shirt de rechange pour se changer après la montée, et une boisson chaude.",
+"src": "Suva, « Mieux évaluer le risque d’avalanche » (suva.ch)",
+"id": "prepa-568c97f9"
+},
+{
+"type": "fact",
+"deck": "avalanche",
+"q": "Selon la Suva, combien de personnes meurent en moyenne chaque hiver dans des avalanches en Suisse ?",
+"a": "Une vingtaine",
+"wrong": [
+"Deux ou trois",
+"Environ deux cents",
+"Plus de mille"
+],
+"note": "Environ 300 000 personnes sortent hors des pistes chaque hiver en Suisse.",
+"src": "Suva, « Mieux évaluer le risque d’avalanche » (suva.ch)",
+"id": "avalanche-197a0fe5"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Bulletin d'avalanches du SLF",
+"def": "En Suisse, l'Institut pour l'étude de la neige et des avalanches (SLF), à Davos, publie le bulletin d'avalanches, sur la même échelle de 1 à 5.",
+"ex": "Avant de partir de Verbier, elle lit le bulletin du SLF.",
+"id": "vocab-622800c7"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Cabane",
+"def": "Refuge de montagne gardé ou non, où l'on dort pendant une traversée à ski.",
+"ex": "Ils dorment à la cabane avant de monter au sommet à l'aube.",
+"id": "vocab-83201166"
+},
+{
+"type": "fact",
+"deck": "technique",
+"q": "À la montée, vaut-il mieux soulever le ski ou le faire glisser ?",
+"a": "Le faire glisser",
+"wrong": [
+"Le soulever à chaque pas",
+"Sauter d'un ski à l'autre",
+"Ça ne change rien"
+],
+"note": "Soulever le poids du ski à chaque pas, sur mille mètres de dénivelé, épuise vite.",
+"id": "technique-c258fd1f"
+},
+{
+"type": "fact",
+"deck": "vocab",
+"q": "Comment appelle-t-on la couche de neige compactée par le vent qui peut partir d'un bloc ?",
+"a": "Une plaque à vent",
+"wrong": [
+"Une corniche",
+"Une croupe",
+"Un névé"
+],
+"note": "Elle se forme souvent du côté abrité du vent, sous les crêtes.",
+"id": "vocab-fa3f2760"
+}
+]
+}
