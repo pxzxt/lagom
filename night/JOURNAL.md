@@ -375,10 +375,15 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Note : l'outil add_repo n'existait pas dans cette session ; le dépôt était déjà cloné et accessible.
 - Pas commencé la tâche 19 (parcours avec destination) : trop gros pour les 20 minutes restantes. Prochaine tâche libre : 19.
 
-## 29/12/2026 15:36 → 16:0x — tâche 19 (parcours avec destination)
+## 29/12/2026 15:36 → 15:43 — tâche 19 (parcours avec destination)
 - Dépôt déjà cloné dans le dossier de travail (l'outil add_repo n'existait pas dans cette session) ; `origin/main` avait été réécrit (forced update) : la branche locale a été remise exactement sur `origin/main` (0 commit d'écart vérifié) avant de commencer.
 - Fait : `src/parcours.js` + `src/parcours.jsx`, branchés dans Apprendre (`src/shell.jsx`) et Corps (`src/training.jsx`, onglet Carte du corps), moteur dans `src/life.js`, styles `.pc-*`, `parcours` ajouté à la liste « Tes progrès » de la page Confidentialité (la sauvegarde exporte déjà toutes les clés `lagom*`).
 - Parcours : « Tenir une conversation simple en suédois » (500 mots + 3 histoires), « Lire une histoire en russe », « 10 pompes propres » (meilleure série notée dans une séance), « Épaule stable » (12 séances épaule ou réveil des épaules), « Prêt pour la haute montagne » (toutes les cartes Alpinisme + 10 séances, avec « Ne remplace pas une formation avec un guide »). Aucun chiffre de santé : seulement des répétitions et des séances notées par la personne.
 - Choix : aucun événement « parcours » dans lagom-events (pour ne rien ajouter à ce qui peut partir dans les statistiques) ; sans parcours suivi, le moteur est strictement inchangé (cas de référence identiques).
 - Exécuté : build OK ; parcours.py (nouveau, iPad + téléphone) errors [] ; parcours.mjs (nouveau, `npx vite-node`) errors [] ; engine-golden.mjs --check 0 différence ; shell, learn_picks, learn_uni, privacy, body, backup errors []. Captures regardées : cartes étirées à la hauteur de la voisine sur iPad → corrigé (align-items: start).
 - Reste : pas d'animation de fin quand une ligne d'arrivée est franchie (le texte « Ligne d'arrivée franchie » s'affiche) ; les parcours ne sont pas encore montrés sur Maintenant.
+
+## 29/12/2026 15:54 — fin de session de jour (19) : backlog entièrement fait
+- Suite complète lancée une fois en fin de session (15:44 → 15:54) : 53 scripts .py de tools/tests (tous sauf know.py, full.py, frsess.py, dont parcours.py) errors [] — wonder.py a d'abord échoué faute de la photo de test `/tmp/shots/sky.jpg` (fichier hors dépôt, absent de cette machine) : photo générée, relancé, errors [] ; know.py quotidien, culture, insolite, networking errors [] ; .mjs errors [] (curiosity, streak et parcours via `npx vite-node`, comme indiqué dans leur en-tête) ; country.mjs exit 0 ; engine-golden.mjs --check 0 différence.
+- Plus aucune tâche `[ ]` dans night/BACKLOG.md : rien de nouveau créé, conformément à la consigne. Les sessions suivantes n'ont rien à prendre tant que Tyvan n'a pas ajouté de tâches.
+- Constaté pendant les tests (déjà connu) : quelques tentatives de connexion vers eu.i.posthog.com, refusées par le bac à sable ; pas touché à telemetry.js.
