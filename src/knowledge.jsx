@@ -49,7 +49,7 @@ const strengthOf = (c) => (!c ? 'new' : c.stability >= 21 ? 'solid' : c.state ==
 // ---------- thèmes cochés (A1) : rien de coché = tout ; clé locale à part, rien d'ancien n'est modifié ----------
 const DECKS_KEY = (id) => 'lagom-know-decks-' + id;
 export function loadDecks(id) { try { const l = JSON.parse(localStorage.getItem(DECKS_KEY(id))); return Array.isArray(l) ? l : []; } catch (e) { return []; } }
-function saveDecks(id, l) { try { localStorage.setItem(DECKS_KEY(id), JSON.stringify(l)); } catch (e) {} }
+export function saveDecks(id, l) { try { localStorage.setItem(DECKS_KEY(id), JSON.stringify(l)); } catch (e) {} }
 const inDecks = (decks) => (decks && decks.length ? ((c) => decks.includes(c.deck)) : () => true);
 
 // ---------- building a session ----------

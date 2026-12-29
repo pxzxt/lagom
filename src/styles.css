@@ -741,3 +741,13 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .know-decks li.know-deck:focus-visible { outline: 2px solid var(--ink, #1d2321); outline-offset: 2px; }
 .know-check { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 6px; border: 1.5px solid var(--line); font-size: 13px; vertical-align: -3px; color: #fff; }
 .know-decks li.know-deck[aria-pressed="true"] .know-check { background: var(--sage); border-color: var(--sage); }
+/* A1 : « Lagom te propose » en haut d'Apprendre */
+.sh-lpicks { margin-top: 22px; }
+.sh-lpicks-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.sh-lpick { border: 0; text-align: left; padding: 14px 16px; display: flex; align-items: center; gap: 12px; min-height: 72px; }
+.sh-lpick-i { font-size: 26px; line-height: 1; flex: none; }
+.sh-lpick-b { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.sh-lpick-b strong { font-size: 16px; line-height: 1.25; }
+.sh-lpick-b span { font-size: 13px; color: var(--muted); }
+.sh-lpick-go { color: var(--accent, #8b2e24); font-weight: 700; font-size: 18px; flex: none; }
+@media (max-width: 600px) { .sh-lpicks-row { grid-template-columns: 1fr; } }

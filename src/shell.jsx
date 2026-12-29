@@ -11,7 +11,7 @@ import {
 } from './life.js';
 import { saveLang } from './lang.js';
 import { Flag } from './screens.jsx';
-import { KnowledgeApp, MODULES } from './knowledge.jsx';
+import { KnowledgeApp, MODULES, saveDecks } from './knowledge.jsx';
 import { TrainingApp } from './training.jsx';
 import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
@@ -453,7 +453,46 @@ function universesOf(mods) {
   if (rest.length) list.push({ id: 'autres', t: 'Autres', s: rest.map((m) => m.title).join(', '), list: rest });
   return list;
 }
-function Learn({ know, setKnow, go }) {
+// A1 : la Culture générale se range en parties (thèmes du module culture) ; toucher une partie coche ses thèmes puis ouvre le module
+const CULTURE_PARTS = [
+  { id: 'histoire', e: '📜', t: 'Histoire', s: 'Les dates clés, de l’Antiquité à nos jours', decks: ['histoire'] },
+  { id: 'geo', e: '🌍', t: 'Géographie', s: 'Pays, capitales, fleuves et montagnes', decks: ['geo'] },
+  { id: 'sciences', e: '🔬', t: 'Sciences', s: 'Les découvertes et les lois qui expliquent le monde', decks: ['sciences'] },
+  { id: 'lettres', e: '📚', t: 'Lettres et idées', s: 'Œuvres, littérature, musique, philosophie, peinture', decks: ['oeuvres', 'litterature', 'musique', 'philo', 'peinture'] },
+];
+const nParts = (u) => u.list.length + (u.id === 'culture' && u.list.some((m) => m.id === 'culture') ? CULTURE_PARTS.length - 1 : 0);
+const seenIn = (modId, decks) => { try { const l = JSON.parse(localStorage.getItem(`lagom-know-${modId}-mirror`))?.introduced || []; return l.filter((id) => decks.some((d) => id.startsWith(d + '-'))).length; } catch (e) { return 0; } };
+// A1 : « Lagom te propose » : 2 ou 3 choix du moteur (suggest), seulement langues et savoirs, un par langue ou module
+function learnPicks(profile) {
+  if (!profile) return [];
+  let list = [];
+  try { const ck = loadCheckin() || {}; list = suggest({ profile, place: ck.place || 'maison', energy: ck.energy || 2, avail: 30, count: 14, mood: currentMood() }); } catch (e) { return []; }
+  const seen = new Set(), out = [];
+  for (const a of list) {
+    if (!['langue', 'savoir'].includes(a.dom) || !a.action) continue;
+    const k = a.action.kind + ':' + (a.action.code || a.action.id);
+    if (seen.has(k)) continue; seen.add(k); out.push(a);
+    if (out.length === 3) break;
+  }
+  return out;
+}
+function LearnPicks({ profile, go }) {
+  const picks = useMemo(() => learnPicks(profile), []);
+  if (picks.length < 2) return null;
+  return (
+    <section class="sh-lpicks">
+      <h2 class="sh-h2">Lagom te propose</h2>
+      <div class="sh-lpicks-row">{picks.map((a, i) => (
+        <button class="paper sh-lpick" onClick={() => { track('start', { id: a.id, dom: a.dom, min: a.min, rank: i + 1, reason: a.why || null, where: 'learn' }); go(a.action); }}>
+          <span class="sh-lpick-i" aria-hidden="true">{cardIcon(a)}</span>
+          <span class="sh-lpick-b"><strong>{a.title}</strong><span>{a.why}{a.min ? ` · ${fmtDur(a.min)}` : ''}</span></span>
+          <span class="sh-lpick-go" aria-hidden="true">→</span>
+        </button>
+      ))}</div>
+    </section>
+  );
+}
+function Learn({ know, setKnow, go, profile }) {
   const [sub, setSub] = useState(null);
   if (know) return <div class="sh-full"><KnowledgeApp id={know} onSwitch={() => setKnow(null)} switchLabel="← Apprendre" /></div>;
   const langs = langStatus(), mods = knowStatus();
@@ -489,13 +528,21 @@ function Learn({ know, setKnow, go }) {
       <button class="link-btn" onClick={() => setSub(null)}>← Apprendre</button>
       <h1 class="sh-h1">{uni.t}</h1>
       <p class="sh-lead">{uni.s}.</p>
-      <div class="sh-grid" style="margin-top:22px">{uni.list.map(modTile)}</div>
+      <div class="sh-grid" style="margin-top:22px">{uni.id === 'culture' ? uni.list.flatMap((m) => (m.id === 'culture' ? CULTURE_PARTS.map((p) => { const n = seenIn('culture', p.decks); return (
+        <button class="paper sh-tile sh-tile-part" data-p={p.id} onClick={() => { saveDecks('culture', p.decks); track('open', { id: 'know:culture:' + p.id, dom: 'savoir' }); setKnow('culture'); }}>
+          <span class="sh-tile-e" aria-hidden="true">{p.e}</span>
+          <span class="sh-tile-t">{p.t}</span>
+          <span class="sh-tile-s">{p.s}</span>
+          <span class="sh-tile-m num">{n ? `${n} cartes vues` : 'Découvrir'}</span>
+        </button>
+      ); }) : [modTile(m)])) : uni.list.map(modTile)}</div>
     </main>
   );
   const started = langs.filter((l) => l.known), dueL = started.reduce((a, l) => a + l.due, 0);
   return (
     <main class="page sh-page rise">
       <h1 class="sh-h1">Apprendre</h1>
+      <LearnPicks profile={profile} go={go} />
       <Recent items={recentItems(4).filter((r) => r.kind !== 'prog')} onOpen={openRecent(go)} />
       <h2 class="sh-h2" style="margin-top:26px">Univers</h2>
       <div class="sh-grid">
@@ -510,7 +557,7 @@ function Learn({ know, setKnow, go }) {
             <span class="sh-tile-e" aria-hidden="true">{u.e || '💡'}</span>
             <span class="sh-tile-t">{u.t}</span>
             <span class="sh-tile-s">{u.s}</span>
-            <span class="sh-tile-m num">{seen ? `${seen} cartes vues${due ? ` · ${due} à revoir` : ''}` : `${u.list.length} partie${u.list.length > 1 ? 's' : ''}`}</span>
+            <span class="sh-tile-m num">{seen ? `${seen} cartes vues${due ? ` · ${due} à revoir` : ''}` : `${nParts(u)} partie${nParts(u) > 1 ? 's' : ''}`}</span>
           </button>
         ); })}
       </div>
@@ -667,7 +714,7 @@ export function Shell() {
       </nav>
       {tab === 'now' && <Now profile={profile} setProfile={setProfile} go={go} setTab={setTab} />}
       {tab === 'day' && <Day profile={profile} go={go} startDay={dayStart} key={dayStart || 'd'} />}
-      {tab === 'learn' && <Learn know={know} setKnow={setKnow} go={go} />}
+      {tab === 'learn' && <Learn know={know} setKnow={setKnow} go={go} profile={profile} />}
       {tab === 'body' && <div class="sh-full"><TrainingApp key={bodyKey} /></div>}
       {tab === 'me' && <Me profile={profile} setProfile={setProfile} />}
     </div>
