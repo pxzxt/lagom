@@ -43,7 +43,7 @@ Il y a **énormément de choses disponibles et à faire** dans Lagom, et tout re
 
 ## Préparer l'app iPhone native
 
-- [~] (début 10:58) **9. Export / import complet des progrès** — Dans Moi : « Exporter toutes mes données » (toutes les langues, savoirs, profil, agenda, événements) en un fichier JSON versionné, et l'import correspondant. Servira à migrer vers l'app native. Tester l'aller-retour.
+- [x] **9. Export / import complet des progrès** — Dans Moi : « Exporter toutes mes données » (toutes les langues, savoirs, profil, agenda, événements) en un fichier JSON versionné, et l'import correspondant. Servira à migrer vers l'app native. Tester l'aller-retour.
 - [ ] **10. Contenu en JSON neutre** — Script `tools/export-native.mjs` qui écrit `native/content/` : grammaires (`src/grammar*.js`), corps (`src/training-data.js`, `src/musclemap.json`), défis, découvertes, faits (`anecdotes.js`, `langfacts.js`), pays, savoirs et langues. Un fichier `native/content/README.md` décrit chaque schéma.
 - [ ] **11. Cas de référence du moteur** — Script qui exécute `suggest()`, `dailyChallenge()` et `dailyDiscovery()` de `src/life.js` sur 50 situations variées (heure, lieu, énergie, temps libre, profil, historique) et écrit `native/engine-golden.json` (entrées + sorties). Sert à vérifier le futur moteur Swift.
 - [ ] **12. Paquet Swift `LagomEngine`** — Si un compilateur Swift s'installe sur la machine (essayer, sinon écrire `native/ENGINE-SPEC.md` à la place) : paquet Swift qui porte `suggest()` et FSRS, avec des tests qui comparent ses sorties à `native/engine-golden.json`.

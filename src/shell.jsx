@@ -1,6 +1,7 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
 import { statsConsent, setStatsConsent } from './telemetry.js';
 import { account, openSignup, signOut, backup, accountReady } from './account.js';
+import { exportFile, parseBackup, restore } from './backup.js';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -626,6 +627,7 @@ function Me({ profile, setProfile }) {
         <p class="sh-note" style="margin:6px 0 0">Change seulement les numéros d’urgence, les règles de papiers et la monnaie. Le reste est le même pour tout le monde.</p>
       </section>
       <AccountBox />
+      <BackupBox />
       <StatsBox />
       <section class="paper sh-box"><h2 class="sh-h2">Pour des défis à ta mesure</h2>
         <span class="sh-label">Âge</span><Chips label="Âge" options={AGES} value={profile.age} onChange={set('age')} />
@@ -692,6 +694,26 @@ function AccountBox() {
     <div class="sh-chips"><button class="chip" onClick={async () => { setMsg('Sauvegarde…'); setMsg((await backup().catch(() => false)) ? 'Sauvegardé.' : 'Sauvegarde impossible, réessaie plus tard.'); }}>Sauvegarder maintenant</button>
     <button class="chip" onClick={() => { signOut(); setA(null); }}>Me déconnecter</button></div>
     {msg && <p class="sh-note" aria-live="polite" style="margin:8px 0 0">{msg}</p>}</section>;
+}
+
+function BackupBox() {
+  const [msg, setMsg] = useState('');
+  const [pending, setPending] = useState(null);
+  const pick = (e) => {
+    const f = e.target.files?.[0]; e.target.value = ''; if (!f) return;
+    f.text().then((t) => { try { const b = parseBackup(t); setPending(b); setMsg(''); } catch (x) { setMsg(x.message); } });
+  };
+  return <section class="paper sh-box"><h2 class="sh-h2">Tes données</h2>
+    <p class="sh-note" style="margin:0 0 10px">Un fichier avec tous tes progrès : langues, savoirs, profil, agenda. Garde-le pour changer d'appareil ou en cas de souci. Il reste chez toi.</p>
+    <div class="sh-chips">
+      <button class="chip" onClick={() => exportFile().then((n) => setMsg(`Fichier créé (${n} éléments).`)).catch(() => setMsg('Export impossible.'))}>Exporter mes progrès</button>
+      <label class="chip" style="cursor:pointer">Importer une sauvegarde<input type="file" accept="application/json,.json" onChange={pick} style="display:none" /></label>
+    </div>
+    {pending && <div style="margin-top:10px"><p class="sh-note" style="margin:0 0 8px">Sauvegarde du {new Date(pending.created).toLocaleDateString('fr-FR')} ({pending.keys} éléments). Elle remplacera les progrès de cet appareil.</p>
+      <div class="sh-chips"><button class="chip" onClick={() => { const n = restore(pending); setPending(null); setMsg(`${n} éléments restaurés. Lagom redémarre…`); setTimeout(() => location.reload(), 900); }}>Remplacer par cette sauvegarde</button>
+      <button class="chip" onClick={() => setPending(null)}>Annuler</button></div></div>}
+    {msg && <p class="sh-note" aria-live="polite" style="margin:8px 0 0">{msg}</p>}
+  </section>;
 }
 
 function StatsBox() {
