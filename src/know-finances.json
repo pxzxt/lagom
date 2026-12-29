@@ -1094,6 +1094,505 @@
 "def": "Essayer de deviner le bon moment pour acheter ou vendre.",
 "ex": "Vendre pendant une baisse en espérant racheter plus bas.",
 "id": "placements-8f2e6ee5"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Salaire brut et net",
+"def": "Le brut est le salaire avant les cotisations sociales retenues ; le net est ce qui arrive vraiment sur ton compte.",
+"ex": "Un contrat annonce un salaire brut ; la fiche de paie montre les retenues et le net.",
+"tip": "Fais ton budget avec le net, jamais avec le brut.",
+"id": "bases-e3e9cf73"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Taux d'épargne",
+"def": "La part de ton revenu que tu mets de côté chaque mois.",
+"ex": "Sur un revenu de 4 000, mettre 400 de côté, c'est un taux d'épargne de 10 %.",
+"tip": "Suivre ce pourcentage dit plus que le montant : il montre si tu progresses quand ton revenu change.",
+"id": "bases-909d3c56"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Méthode des enveloppes",
+"def": "Répartir son argent du mois en « enveloppes » par usage (courses, sorties, transport) et s'arrêter quand une enveloppe est vide.",
+"ex": "Des sous-comptes ou des catégories dans une appli, un par enveloppe.",
+"tip": "Une enveloppe vide avant la fin du mois montre où le budget est trop serré ou trop généreux.",
+"id": "bases-cca44fce"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Abonnements dormants",
+"def": "Des abonnements qu'on paie chaque mois sans plus vraiment les utiliser.",
+"ex": "Une salle de sport, une appli ou un service de vidéo oubliés.",
+"tip": "Une fois par an, liste tous les prélèvements de ton relevé et résilie ce qui ne sert plus.",
+"id": "bases-2c47b108"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Franchise d'assurance",
+"def": "La part des frais que tu paies toi-même avant que l'assurance commence à rembourser.",
+"ex": "Avec une franchise plus haute, la prime est plus basse, mais tu paies plus de ta poche en cas de pépin.",
+"tip": "Choisis-la selon l'argent que tu as de côté pour absorber ce montant.",
+"id": "bases-8cd48616"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Prime d'assurance",
+"def": "Le prix que tu paies régulièrement pour être assuré, qu'il t'arrive quelque chose ou non.",
+"ex": "La prime mensuelle de l'assurance ménage ou de l'assurance maladie.",
+"tip": "Compare les primes à garanties égales : la moins chère n'est pas toujours la mieux adaptée.",
+"id": "bases-812b93af"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Système des trois piliers",
+"def": "En Suisse, la prévoyance repose sur trois piliers : l'AVS/AI (1er), la prévoyance professionnelle (2e) et la prévoyance individuelle (3e).",
+"ex": "Un salarié cotise à l'AVS et à une caisse de pension, et peut ouvrir un 3e pilier.",
+"tip": "Source : la Confédération décrit ce système sur ch.ch et le site de l'OFAS.",
+"id": "placements-ffbadb5b"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Pilier 3a",
+"def": "Épargne de prévoyance individuelle liée : les versements sont déductibles des impôts, mais l'argent est en principe bloqué jusqu'à la retraite.",
+"ex": "On peut le retirer plus tôt dans des cas prévus par la loi, par exemple pour acheter son logement principal.",
+"tip": "Le montant maximal déductible est fixé chaque année par la Confédération : vérifie-le sur le site officiel avant de verser.",
+"id": "placements-b04733ef"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Amortissement",
+"def": "Le remboursement progressif du capital emprunté, en plus des intérêts.",
+"ex": "Dans une mensualité, une part paie les intérêts, l'autre part amortit la dette.",
+"tip": "Tant que tu n'amortis pas, tu paies des intérêts sur toute la somme empruntée.",
+"id": "credit-65712e0d"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Leasing",
+"def": "Une location de longue durée, souvent d'une voiture, avec parfois une option d'achat à la fin.",
+"ex": "Tu paies chaque mois, mais la voiture appartient à la société de leasing.",
+"tip": "Additionne toutes les mensualités, l'acompte et la valeur de rachat avant de comparer avec un achat.",
+"id": "credit-9e668941"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Ordre à cours limité",
+"def": "Un ordre de Bourse qui fixe le prix maximal auquel tu veux acheter, ou le prix minimal auquel tu veux vendre.",
+"ex": "« Acheter cette action seulement si elle coûte au plus tel prix. »",
+"tip": "Il te protège d'un prix inattendu au moment où l'ordre s'exécute.",
+"id": "placements-4075f310"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Plus-value",
+"def": "Le gain réalisé quand on revend un bien ou un titre plus cher qu'on ne l'a acheté.",
+"ex": "Acheter une part de fonds, la revendre plus cher des années plus tard.",
+"tip": "Tant que tu n'as pas vendu, c'est une plus-value « latente » : elle peut encore disparaître.",
+"id": "placements-5ab5e93c"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Capitalisation boursière",
+"def": "La valeur totale d'une entreprise en Bourse : le prix d'une action multiplié par le nombre d'actions.",
+"ex": "Une entreprise avec beaucoup d'actions bon marché peut valoir plus qu'une autre aux actions chères.",
+"tip": "Le prix d'une seule action ne dit pas si l'entreprise est grande ou petite.",
+"id": "placements-22577cca"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Aversion à la perte",
+"def": "Perdre une somme fait plus mal que gagner la même somme ne fait plaisir.",
+"ex": "Garder un placement en baisse pour ne pas « encaisser » la perte.",
+"tip": "Décrite par Daniel Kahneman et Amos Tversky (1979). Demande-toi : « Est-ce que je l'achèterais aujourd'hui ? »",
+"id": "pieges-32b7b2c2"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Effet de dotation",
+"def": "On accorde plus de valeur à un objet simplement parce qu'il nous appartient.",
+"ex": "Demander pour son vieux canapé bien plus que ce qu'on paierait pour le même.",
+"tip": "Étudié notamment par Richard Thaler. Au moment de vendre, regarde le prix d'objets semblables.",
+"id": "pieges-574dc9ed"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Biais du statu quo",
+"def": "La tendance à garder la situation actuelle, même quand changer serait avantageux.",
+"ex": "Rester des années chez la même assurance sans jamais comparer.",
+"tip": "Mets un rappel annuel pour comparer tes contrats : changer est souvent plus simple qu'on ne le croit.",
+"id": "pieges-fbd251b0"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Interface piège",
+"def": "Un site ou une appli conçus pour pousser à acheter, ou pour rendre la résiliation difficile.",
+"ex": "Une case cochée d'avance pour une option payante ; un bouton « résilier » introuvable.",
+"tip": "On dit aussi « dark pattern ». Avant de valider, relis le panier et les cases cochées.",
+"id": "pieges-003c1931"
+},
+{
+"type": "concept",
+"deck": "pieges",
+"name": "Paiement fractionné",
+"def": "Payer un achat en plusieurs fois, souvent présenté comme simple et sans frais.",
+"ex": "« Payez en 4 fois » au moment de régler un panier en ligne.",
+"tip": "Plusieurs petits paiements en même temps font vite une grosse somme ; et un retard coûte souvent des frais.",
+"id": "pieges-1e9b4f59"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Quelle est la différence entre salaire brut et salaire net ?",
+"a": "Le net est ce qui reste après les cotisations sociales retenues",
+"wrong": [
+"Le brut est ce qui reste après les impôts",
+"Le net comprend les primes, pas le brut",
+"Il n'y a aucune différence en Suisse"
+],
+"note": "Le budget se fait toujours sur le net, ce qui arrive vraiment sur le compte.",
+"id": "bases-0d69aaa1"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que le taux d'épargne ?",
+"a": "La part de ton revenu que tu mets de côté",
+"wrong": [
+"Le taux d'intérêt de ton compte épargne",
+"Le montant total de ton épargne",
+"Ce que ta banque garde chaque mois"
+],
+"note": "Suivre ce pourcentage montre si tu épargnes plus quand ton revenu augmente.",
+"id": "bases-1a3aea6d"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Comment fonctionne la méthode des enveloppes ?",
+"a": "On répartit l'argent du mois par usage et on s'arrête quand une enveloppe est vide",
+"wrong": [
+"On met ses factures dans des enveloppes",
+"On épargne tout ce qui reste à la fin du mois",
+"On paie tout en espèces dans une seule enveloppe"
+],
+"note": "Elle rend visibles les limites : tu sais à tout moment ce qu'il reste pour chaque usage.",
+"id": "bases-d5d53d8b"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Comment repérer ses abonnements dormants ?",
+"a": "Lister tous les prélèvements de ses relevés",
+"wrong": [
+"Attendre la fin de l'année",
+"Demander à sa banque de les annuler tous",
+"Changer de carte bancaire"
+],
+"note": "Les petits montants mensuels passent inaperçus ; une liste les fait apparaître d'un coup.",
+"id": "bases-7ce8e282"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la franchise d'une assurance ?",
+"a": "La part des frais que tu paies toi-même avant que l'assurance rembourse",
+"wrong": [
+"Le prix mensuel de l'assurance",
+"Une réduction pour les nouveaux clients",
+"La durée minimale du contrat"
+],
+"note": "Une franchise plus haute fait baisser la prime, mais demande d'avoir de quoi la payer en cas de besoin.",
+"id": "bases-c991f3f8"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la prime d'une assurance ?",
+"a": "Le prix que tu paies régulièrement pour être assuré",
+"wrong": [
+"L'argent que l'assurance te verse en cas de sinistre",
+"Un bonus de fin d'année",
+"La part des frais que tu paies toi-même"
+],
+"note": "Tu la paies qu'il t'arrive quelque chose ou non : c'est le prix de la protection.",
+"id": "bases-4898426a"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, qu'est-ce que le 1er pilier de la prévoyance ?",
+"a": "L'AVS et l'AI, l'assurance publique obligatoire",
+"wrong": [
+"La caisse de pension de l'employeur",
+"L'épargne bancaire volontaire",
+"L'assurance maladie"
+],
+"note": "Il doit couvrir les besoins vitaux à la retraite ou en cas d'invalidité. Source : OFAS et ch.ch.",
+"id": "placements-589ac375"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, qu'est-ce que le 2e pilier ?",
+"a": "La prévoyance professionnelle, versée à une caisse de pension par l'employé et l'employeur",
+"wrong": [
+"L'AVS",
+"Une épargne volontaire déductible des impôts",
+"Un compte épargne jeunesse"
+],
+"note": "Avec le 1er pilier, il doit permettre de garder à peu près son niveau de vie à la retraite. Source : OFAS et ch.ch.",
+"id": "placements-fc3dd88f"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "En Suisse, quel est le principal avantage du pilier 3a ?",
+"a": "Les versements sont déductibles du revenu imposable",
+"wrong": [
+"L'argent est disponible à tout moment",
+"Le rendement est garanti par l'État",
+"Il remplace l'AVS"
+],
+"note": "En contrepartie, l'argent est en principe bloqué jusqu'à la retraite, sauf cas prévus par la loi (logement principal, activité indépendante, départ définitif de Suisse).",
+"id": "placements-2db035ff"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce que l'amortissement d'une dette ?",
+"a": "Le remboursement progressif du capital emprunté",
+"wrong": [
+"Le paiement des seuls intérêts",
+"L'annulation de la dette par la banque",
+"Une pénalité de retard"
+],
+"note": "Plus tu amortis, moins tu paies d'intérêts ensuite, puisqu'ils se calculent sur ce qui reste dû.",
+"id": "credit-72dcd374"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "À la fin d'un leasing, à qui appartient la voiture ?",
+"a": "À la société de leasing, sauf si tu la rachètes",
+"wrong": [
+"À toi, automatiquement",
+"Au garage qui l'a vendue",
+"À l'État"
+],
+"note": "Pendant tout le contrat, tu la loues : tu dois souvent aussi respecter un kilométrage et une assurance précise.",
+"id": "credit-a5e810c3"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pour comparer un leasing et un achat, que faut-il additionner ?",
+"a": "L'acompte, toutes les mensualités et le prix de rachat éventuel",
+"wrong": [
+"Seulement la mensualité",
+"Seulement l'acompte",
+"Le prix de la voiture neuve, rien d'autre"
+],
+"note": "Une petite mensualité peut cacher un coût total élevé.",
+"id": "credit-418d6ce3"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'un « ordre à cours limité » en Bourse ?",
+"a": "Un ordre avec un prix maximal d'achat ou minimal de vente",
+"wrong": [
+"Un ordre limité à une seule action",
+"Un ordre valable une minute",
+"Un ordre réservé aux banques"
+],
+"note": "Avec un ordre « au marché », tu achètes au prix du moment, quel qu'il soit.",
+"id": "placements-fa02e8e2"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce qu'une plus-value ?",
+"a": "Le gain réalisé en revendant plus cher qu'on a acheté",
+"wrong": [
+"Les frais payés à la banque",
+"L'intérêt d'un compte épargne",
+"La valeur ajoutée d'une entreprise"
+],
+"note": "Tant qu'on n'a pas vendu, la plus-value est « latente » : elle peut encore disparaître.",
+"id": "placements-5b51fef4"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que la capitalisation boursière d'une entreprise ?",
+"a": "Le prix d'une action multiplié par le nombre d'actions",
+"wrong": [
+"Son bénéfice annuel",
+"L'argent qu'elle a en banque",
+"Le prix d'une seule action"
+],
+"note": "C'est la valeur que la Bourse donne à l'entreprise entière, à un moment donné.",
+"id": "placements-f56914b3"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'appelle-t-on un krach boursier ?",
+"a": "Une chute brutale et forte des cours de la Bourse",
+"wrong": [
+"La fermeture définitive d'une Bourse",
+"La faillite d'une seule entreprise",
+"Une hausse rapide des prix"
+],
+"note": "Les grands indices se sont relevés des krachs passés, mais parfois après de longues années : c'est pourquoi l'horizon de placement compte.",
+"id": "placements-262d792d"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Que dit l'aversion à la perte ?",
+"a": "Perdre fait plus mal que gagner la même somme ne fait plaisir",
+"wrong": [
+"On perd toujours plus qu'on ne gagne",
+"Il faut éviter tout placement risqué",
+"Les pertes sont déductibles des impôts"
+],
+"note": "Elle pousse à garder trop longtemps ce qui baisse, pour ne pas « rendre la perte réelle ».",
+"id": "pieges-62bd6a2f"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce que l'effet de dotation ?",
+"a": "On surestime la valeur de ce qui nous appartient",
+"wrong": [
+"On hérite toujours d'objets de valeur",
+"On donne trop à ses proches",
+"Les objets prennent de la valeur avec le temps"
+],
+"note": "Au moment de vendre, comparer avec des annonces semblables remet les pieds sur terre.",
+"id": "pieges-109a5caf"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Pourquoi garde-t-on souvent la même assurance pendant des années sans comparer ?",
+"a": "Par biais du statu quo : changer paraît compliqué",
+"wrong": [
+"Parce que c'est interdit de changer",
+"Parce que les prix sont les mêmes partout",
+"Parce que l'ancienneté baisse toujours la prime"
+],
+"note": "Un rappel annuel pour comparer suffit souvent à éviter de payer trop.",
+"id": "pieges-d224e4d3"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Qu'est-ce qu'une « interface piège » (dark pattern) ?",
+"a": "Un site conçu pour pousser à acheter ou rendre la résiliation difficile",
+"wrong": [
+"Un site en mode sombre",
+"Un site piraté",
+"Une appli sans publicité"
+],
+"note": "Cases cochées d'avance, compte à rebours, bouton « annuler » caché : relis toujours avant de valider.",
+"id": "pieges-93795d63"
+},
+{
+"type": "fact",
+"deck": "pieges",
+"q": "Quel est le risque principal du « paiement en plusieurs fois » proposé en ligne ?",
+"a": "Accumuler plusieurs petits paiements qui font une grosse somme",
+"wrong": [
+"Ne jamais recevoir l'objet",
+"Payer plus d'impôts",
+"Perdre sa carte bancaire"
+],
+"note": "Et un retard de paiement entraîne souvent des frais. Note chaque échéance dans ton budget.",
+"id": "pieges-ea8e3b7e"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le contrat d'Alex annonce un salaire ; il fait son budget avec ce chiffre. Le premier mois, il manque de l'argent : le montant versé est plus bas.",
+"answer": "Salaire brut et net",
+"note": "Il a compté avec le brut. Le budget se fait avec le net, après les cotisations retenues.",
+"id": "cas-0769aa6e"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En relisant ses relevés, Maëlle trouve une salle de sport, deux applis et un service de musique qu'elle n'utilise plus. Elle résilie tout en une soirée.",
+"answer": "Abonnements dormants",
+"note": "Les petits prélèvements oubliés s'additionnent sans qu'on les voie.",
+"id": "cas-5ab5c2c8"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Pour baisser sa prime, Ben choisit la franchise la plus haute. Il garde de côté de quoi la payer s'il en a besoin.",
+"answer": "Franchise d'assurance",
+"note": "Prime plus basse contre plus de frais à sa charge : un bon choix seulement si l'argent de la franchise est disponible.",
+"id": "cas-21f2f8ef"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Chaque année, Sarah verse sur son pilier 3a et déduit ce montant de son revenu imposable. Elle sait que l'argent restera bloqué jusqu'à sa retraite, sauf exceptions.",
+"answer": "Pilier 3a",
+"note": "Avantage fiscal contre argent bloqué : c'est l'échange au cœur du 3e pilier lié.",
+"id": "cas-e3aebedd"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Luc garde depuis trois ans une action qui a perdu la moitié de sa valeur : « Je vendrai quand je serai revenu à zéro. »",
+"answer": "Aversion à la perte",
+"note": "Il refuse de rendre la perte réelle. La vraie question : l'achèterait-il aujourd'hui ?",
+"id": "cas-4bc0dc53"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Paola demande pour son vieux vélo bien plus que les annonces de vélos semblables. Personne n'appelle.",
+"answer": "Effet de dotation",
+"note": "On surestime ce qui nous appartient. Les annonces comparables donnent le vrai prix.",
+"id": "cas-520f244c"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En validant un billet d'avion, Noé remarque une assurance annulation déjà cochée et payante, qu'il n'a pas demandée.",
+"answer": "Interface piège",
+"note": "La case cochée d'avance compte sur l'inattention. Toujours relire le récapitulatif.",
+"id": "cas-a786400c"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Sur trois sites, Lina a choisi « payer en 4 fois ». Le mois suivant, les échéances tombent toutes en même temps.",
+"answer": "Paiement fractionné",
+"note": "Chaque petit paiement paraissait léger ; ensemble, ils pèsent lourd sur le budget.",
+"id": "cas-4febb91e"
 }
 ]
 }
