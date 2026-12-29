@@ -15,6 +15,7 @@ import { KnowledgeApp, MODULES, saveDecks } from './knowledge.jsx';
 import { TrainingApp } from './training.jsx';
 import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
+import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
 
 const sv = (p) => <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{p}</svg>;
 const IC = {
@@ -303,6 +304,8 @@ function Now({ profile, setProfile, go, setTab }) {
       {active && <Active a={active} onEnd={(ok) => { if (ok) track('do', { id: active.id, dom: active.dom, min: active.min, ...ctx }); else track('stop', { id: active.id, dom: active.dom, out: { min: Math.round((Date.now() - active.t) / 60e3) } }); setActive(null); if (ok && feelingDue()) setFeel(true); }} />}
       {feel && !active && <Feeling onDone={() => setFeel(false)} />}
       {why && <SkipWhy a={why} onDone={() => setWhy(null)} />}
+      <RiddleAnswer profile={profile} />
+      <BedtimeEntry profile={profile} />
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
@@ -543,6 +546,7 @@ function Learn({ know, setKnow, go, profile }) {
   return (
     <main class="page sh-page rise">
       <h1 class="sh-h1">Apprendre</h1>
+      <BedtimeEntry profile={profile} />
       <LearnPicks profile={profile} go={go} />
       <Recent items={recentItems(4).filter((r) => r.kind !== 'prog')} onOpen={openRecent(go)} />
       <h2 class="sh-h2" style="margin-top:26px">Univers</h2>
