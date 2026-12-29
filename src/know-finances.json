@@ -1593,6 +1593,550 @@
 "answer": "Paiement fractionné",
 "note": "Chaque petit paiement paraissait léger ; ensemble, ils pèsent lourd sur le budget.",
 "id": "cas-4febb91e"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Budget base zéro",
+"def": "Donner un rôle à chaque franc du revenu avant le début du mois : dépenses, épargne, projets, jusqu'à ce qu'il ne reste rien « sans mission ».",
+"ex": "Revenu moins loyer, courses, transport, épargne, loisirs : le total doit faire zéro.",
+"tip": "Rien ne reste à dépenser « par défaut » : chaque choix est décidé à l'avance.",
+"id": "bases-3aa34427"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Épargne projet",
+"def": "Mettre de côté un peu chaque mois pour une dépense connue à l'avance.",
+"ex": "Les vacances d'été, les impôts, le changement de pneus.",
+"tip": "Une grosse dépense prévue ne devient plus une mauvaise surprise.",
+"id": "bases-68e0d400"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Prix unitaire",
+"def": "Le prix ramené au kilo, au litre ou à la pièce, pour comparer des emballages différents.",
+"ex": "Un grand paquet n'est pas toujours moins cher au kilo qu'un petit.",
+"tip": "Il est souvent écrit en petit sur l'étiquette du rayon.",
+"id": "bases-e02d1a95"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Réduflation",
+"def": "Un produit dont la quantité baisse alors que le prix et l'emballage restent presque les mêmes.",
+"ex": "Une tablette de chocolat qui passe à moins de grammes, au même prix.",
+"tip": "Le prix unitaire la révèle tout de suite.",
+"id": "bases-f1380a57"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Coût total",
+"def": "Tout ce qu'un achat coûtera sur sa durée de vie : le prix, mais aussi l'entretien, l'énergie et les consommables.",
+"ex": "Une imprimante bon marché dont les cartouches coûtent cher.",
+"tip": "Compare les coûts totaux, pas seulement les prix d'achat.",
+"id": "bases-0b8dc9f2"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Ordre permanent",
+"def": "Un virement automatique que ta banque fait à date fixe, du même montant.",
+"ex": "Le loyer, ou un versement vers le compte épargne le jour de la paie.",
+"tip": "Idéal pour « se payer en premier » sans y penser.",
+"id": "bases-e81b17b2"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Assurance responsabilité civile",
+"def": "Elle paie les dommages que tu causes involontairement à d'autres personnes ou à leurs biens.",
+"ex": "Tu renverses ton verre sur l'ordinateur d'un ami.",
+"tip": "Elle ne couvre pas tes propres affaires : ça, c'est l'assurance ménage.",
+"id": "bases-0910adf1"
+},
+{
+"type": "concept",
+"deck": "bases",
+"name": "Assurance ménage",
+"def": "Elle couvre tes propres biens à la maison contre le vol, l'incendie ou les dégâts d'eau, selon le contrat.",
+"ex": "Un dégât d'eau abîme ton canapé et tes livres.",
+"tip": "Vérifie la somme assurée : elle doit correspondre à ce que coûterait tout racheter.",
+"id": "bases-96cf4e0f"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Rendement réel",
+"def": "Le rendement d'un placement une fois l'inflation déduite : ce que ton argent gagne vraiment en pouvoir d'achat.",
+"ex": "Un compte qui rapporte moins que l'inflation fait perdre du pouvoir d'achat.",
+"tip": "Compare toujours un rendement à l'inflation de la même période.",
+"id": "placements-a12797cb"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Effet de troupeau",
+"def": "Acheter ou vendre parce que tout le monde le fait, sans raison propre.",
+"ex": "Acheter une cryptomonnaie parce que tous les collègues en parlent.",
+"tip": "Quand tout le monde en parle, une bonne partie de la hausse a souvent déjà eu lieu.",
+"id": "placements-4a05b5f9"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Excès de confiance",
+"def": "Croire qu'on prévoit mieux que les autres l'évolution des marchés.",
+"ex": "Changer souvent de placements en pensant battre la Bourse.",
+"tip": "Les études sur les fonds gérés activement montrent que la plupart ne battent pas leur indice sur la durée.",
+"id": "placements-ca77fea3"
+},
+{
+"type": "concept",
+"deck": "placements",
+"name": "Droits de garde",
+"def": "Des frais que la banque prend pour conserver tes titres (actions, fonds) sur un dépôt.",
+"ex": "Un pourcentage par an ou un forfait, selon la banque.",
+"tip": "Ils s'ajoutent aux frais du fonds : additionne tout avant de choisir.",
+"id": "placements-89569a25"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Commandement de payer",
+"def": "En Suisse, l'acte envoyé par l'office des poursuites pour exiger le paiement d'une dette.",
+"ex": "Une facture impayée depuis longtemps peut aboutir à un commandement de payer.",
+"tip": "On peut y faire opposition si on conteste la dette, dans le délai indiqué sur l'acte. Source : loi fédérale sur la poursuite pour dettes et la faillite (LP).",
+"id": "credit-8a45ea63"
+},
+{
+"type": "concept",
+"deck": "credit",
+"name": "Garantie de loyer",
+"def": "Une somme déposée au début d'un bail pour garantir au bailleur le paiement du loyer et des éventuels dégâts.",
+"ex": "Rendue à la fin du bail si tout est en ordre.",
+"tip": "En Suisse, elle doit être déposée sur un compte bloqué au nom du locataire (Code des obligations, art. 257e).",
+"id": "credit-1bf53c70"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un budget « base zéro » ?",
+"a": "Un budget où chaque franc du revenu reçoit un rôle avant le début du mois",
+"wrong": [
+"Un budget sans aucune dépense",
+"Un budget qu'on recommence de zéro chaque jour",
+"Un budget pour les gens sans revenu"
+],
+"note": "Épargne comprise, tout est attribué : rien ne reste à dépenser sans y avoir pensé.",
+"id": "bases-e0712bb4"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'une « épargne projet » ?",
+"a": "Mettre de côté chaque mois pour une dépense connue à l'avance",
+"wrong": [
+"Un placement à risque",
+"Un crédit pour un projet",
+"L'argent réservé aux urgences"
+],
+"note": "L'épargne de précaution sert aux imprévus ; l'épargne projet sert aux dépenses prévues.",
+"id": "bases-df2e2019"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "En Suisse, si tes impôts ne sont pas prélevés sur ton salaire, pourquoi mettre de côté chaque mois ?",
+"a": "Pour ne pas avoir une grosse facture à payer d'un coup",
+"wrong": [
+"Parce que c'est obligatoire",
+"Pour obtenir un meilleur taux d'impôt",
+"Pour que l'administration te rembourse plus vite"
+],
+"note": "Beaucoup de communes et de cantons proposent aussi de payer des acomptes pendant l'année.",
+"id": "bases-985b7eb2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "À quoi sert le prix unitaire affiché en rayon ?",
+"a": "À comparer des produits vendus en quantités différentes",
+"wrong": [
+"À connaître le prix de gros",
+"À savoir le prix sans la TVA",
+"À voir le prix d'une seule unité du paquet"
+],
+"note": "Au kilo ou au litre, les promotions et les grands formats révèlent leur vrai prix.",
+"id": "bases-5b152b1e"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la réduflation ?",
+"a": "Moins de produit pour le même prix",
+"wrong": [
+"Une baisse générale des prix",
+"Une réduction en caisse",
+"Un produit vendu en plus grand format"
+],
+"note": "Le paquet a souvent la même taille : seul le poids, écrit en petit, change.",
+"id": "bases-8883158f"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi regarder le coût total d'un achat plutôt que son seul prix ?",
+"a": "L'entretien, l'énergie et les consommables peuvent coûter plus que l'achat",
+"wrong": [
+"Parce que le prix affiché est souvent faux",
+"Pour payer moins de TVA",
+"Parce que le prix d'achat ne compte pas"
+],
+"note": "Une imprimante très bon marché avec des cartouches chères peut coûter plus cher qu'une autre.",
+"id": "bases-7fc738e2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un ordre permanent ?",
+"a": "Un virement automatique du même montant à date fixe",
+"wrong": [
+"Un ordre d'achat en Bourse",
+"Une facture qui revient chaque mois",
+"Un découvert autorisé"
+],
+"note": "Programmé le jour de la paie vers l'épargne, il rend l'épargne automatique.",
+"id": "bases-6ed2d8fd"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Que couvre l'assurance responsabilité civile privée ?",
+"a": "Les dommages que tu causes involontairement aux autres",
+"wrong": [
+"Tes propres affaires en cas de vol",
+"Tes frais médicaux",
+"Les dégâts que tu fais exprès"
+],
+"note": "Le verre renversé sur l'ordinateur d'un ami : c'est elle. Ton propre ordinateur volé : c'est l'assurance ménage.",
+"id": "bases-2be642c4"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Que couvre en général l'assurance ménage ?",
+"a": "Tes propres biens à la maison, contre le vol, l'incendie ou les dégâts d'eau",
+"wrong": [
+"Les dommages que tu causes aux voisins",
+"Ta voiture",
+"Ton logement lui-même, murs compris"
+],
+"note": "Les murs relèvent en principe de l'assurance du bâtiment, souscrite par le propriétaire.",
+"id": "bases-9ddbc86a"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi relire ses contrats d'assurance de temps en temps ?",
+"a": "Pour éviter de payer deux fois pour la même couverture",
+"wrong": [
+"Parce qu'ils changent de langue",
+"Parce qu'on doit les renouveler à la main",
+"Pour obtenir un cadeau de fidélité"
+],
+"note": "Une carte bancaire, un abonnement ou une autre assurance couvrent parfois déjà le même risque.",
+"id": "bases-cde05180"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un IBAN ?",
+"a": "L'identifiant international d'un compte bancaire, pour les virements",
+"wrong": [
+"Le code secret de ta carte",
+"Le numéro de ta carte de crédit",
+"Un code pour retirer de l'argent"
+],
+"note": "En Suisse, il commence par CH. Le donner permet de recevoir de l'argent, pas d'en prendre.",
+"id": "bases-b6531a9e"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "En Suisse, qu'est-ce qui a remplacé les bulletins de versement orange et rouges ?",
+"a": "La QR-facture",
+"wrong": [
+"Le chèque",
+"Le paiement par SMS",
+"La carte prépayée"
+],
+"note": "Les anciens bulletins ne sont plus acceptés depuis l'automne 2022. Le code QR se scanne avec l'appli de ta banque.",
+"id": "bases-37253ba4"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que le rendement réel d'un placement ?",
+"a": "Son rendement moins l'inflation",
+"wrong": [
+"Son rendement avant les frais",
+"Son meilleur rendement d'une année",
+"Le rendement promis par la banque"
+],
+"note": "C'est lui qui dit si ton pouvoir d'achat augmente vraiment.",
+"id": "placements-e0234c15"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que l'effet de troupeau en placement ?",
+"a": "Acheter ou vendre parce que tout le monde le fait",
+"wrong": [
+"Investir avec des amis",
+"Acheter des actions d'élevage",
+"Répartir son argent sur beaucoup d'actions"
+],
+"note": "Les bulles et les krachs se nourrissent de ce comportement.",
+"id": "placements-481ab609"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Qu'est-ce que l'excès de confiance chez un investisseur ?",
+"a": "Croire qu'on prévoit mieux que les autres les marchés",
+"wrong": [
+"Garder ses placements longtemps",
+"Avoir confiance en sa banque",
+"Épargner beaucoup"
+],
+"note": "Il pousse à acheter et vendre trop souvent, ce qui multiplie les frais.",
+"id": "placements-b3ac845b"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Que sont les droits de garde ?",
+"a": "Des frais pour conserver tes titres sur un dépôt bancaire",
+"wrong": [
+"Une assurance contre les pertes",
+"Le prix d'un coffre-fort",
+"Une taxe de l'État sur les actions"
+],
+"note": "Ils s'additionnent aux autres frais : compare le total, pas seulement les frais du fonds.",
+"id": "placements-1eaa988f"
+},
+{
+"type": "fact",
+"deck": "placements",
+"q": "Pourquoi se méfier d'un placement dont « tout le monde parle » ?",
+"a": "Une bonne partie de la hausse a souvent déjà eu lieu",
+"wrong": [
+"Parce qu'il est forcément illégal",
+"Parce qu'il ne peut que baisser",
+"Parce que les banques l'interdisent"
+],
+"note": "Quand l'enthousiasme est général, le risque d'acheter au plus haut augmente.",
+"id": "placements-cf91ed60"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "En Suisse, qu'est-ce qu'un commandement de payer ?",
+"a": "Un acte de l'office des poursuites qui exige le paiement d'une dette",
+"wrong": [
+"Une simple facture de rappel",
+"Une amende de police",
+"Une décision de justice définitive"
+],
+"note": "On peut faire opposition si on conteste la dette, dans le délai écrit sur l'acte. Le créancier doit alors aller plus loin pour continuer.",
+"id": "credit-42ae42c5"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Pourquoi une régie demande-t-elle souvent un extrait du registre des poursuites ?",
+"a": "Pour vérifier que le candidat n'a pas de dettes impayées en poursuite",
+"wrong": [
+"Pour connaître son salaire",
+"Pour vérifier son casier judiciaire",
+"Pour calculer le loyer"
+],
+"note": "On le commande auprès de l'office des poursuites de son lieu de domicile, souvent en ligne.",
+"id": "credit-e45c6ff3"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "En Suisse, où doit être déposée la garantie de loyer ?",
+"a": "Sur un compte bloqué au nom du locataire",
+"wrong": [
+"Sur le compte personnel du bailleur",
+"En espèces chez la régie",
+"Sur le compte de la commune"
+],
+"note": "C'est prévu par le Code des obligations (art. 257e). Elle est rendue à la fin du bail si tout est réglé.",
+"id": "credit-fbdc1595"
+},
+{
+"type": "fact",
+"deck": "credit",
+"q": "Qu'est-ce qu'un acompte ?",
+"a": "Une partie du prix payée d'avance",
+"wrong": [
+"Une réduction accordée en fin d'année",
+"Les intérêts d'un crédit",
+"Une amende pour retard"
+],
+"note": "Garde toujours une preuve écrite de l'acompte versé et de ce qu'il couvre.",
+"id": "credit-4e7e7644"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En début de mois, Ana attribue chaque franc de son salaire : loyer, courses, transport, épargne, sorties. Il ne reste rien « au hasard ».",
+"answer": "Budget base zéro",
+"note": "Chaque dépense est décidée à l'avance, épargne comprise.",
+"id": "cas-b3307d5f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Chaque mois, Lucas met un peu d'argent de côté pour ses impôts et ses vacances. Quand la facture arrive, l'argent est déjà là.",
+"answer": "Épargne projet",
+"note": "Les grosses dépenses prévues ne déséquilibrent plus son budget.",
+"id": "cas-dd1eabec"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Au supermarché, Inès compare le prix au kilo : le « format familial » en promotion est plus cher que deux petits paquets.",
+"answer": "Prix unitaire",
+"note": "Ramené au kilo, le vrai prix apparaît, quelle que soit la taille de l'emballage.",
+"id": "cas-1610b53f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le paquet de céréales de Marco a la même taille et le même prix qu'avant, mais il contient moins de grammes.",
+"answer": "Réduflation",
+"note": "La quantité a baissé sans que le prix bouge : le prix au kilo a donc augmenté.",
+"id": "cas-6863da78"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Tom achète l'imprimante la moins chère du magasin. En un an, il dépense plusieurs fois son prix en cartouches.",
+"answer": "Coût total",
+"note": "Le prix d'achat n'était qu'une petite partie de ce qu'elle coûte vraiment.",
+"id": "cas-af95711f"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "En jouant au ballon, Elsa casse la fenêtre de son voisin. Son assurance paie la réparation.",
+"answer": "Assurance responsabilité civile",
+"note": "Elle couvre les dommages causés involontairement aux autres.",
+"id": "cas-47970b2d"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Son compte épargne rapporte un peu, mais les prix ont augmenté plus vite. Kim réalise qu'elle peut acheter moins qu'avant avec la même somme.",
+"answer": "Rendement réel",
+"note": "Une fois l'inflation déduite, son épargne a perdu du pouvoir d'achat.",
+"id": "cas-44e580bf"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Tous ses collègues parlent d'une action qui a doublé. David en achète au plus haut ; elle baisse le mois suivant.",
+"answer": "Effet de troupeau",
+"note": "Il a suivi la foule, sans raison propre, au moment où la hausse était déjà faite.",
+"id": "cas-1fafe4c2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Pour signer son nouveau bail, Nadia dépose sa garantie sur un compte bloqué à son nom, comme le prévoit la loi.",
+"answer": "Garantie de loyer",
+"note": "L'argent reste à elle, bloqué ; il lui sera rendu à la fin du bail si tout est en ordre.",
+"id": "cas-a0b1f2e9"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Paul reçoit un commandement de payer pour une facture qu'il a déjà payée. Il fait opposition dans le délai et garde sa preuve de paiement.",
+"answer": "Commandement de payer",
+"note": "L'opposition arrête la poursuite tant que le créancier n'obtient pas qu'elle soit levée par un juge.",
+"id": "cas-1174a35d"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce que la TVA ?",
+"a": "Un impôt sur la consommation, compris dans le prix payé",
+"wrong": [
+"Une taxe payée seulement par les entreprises",
+"Un impôt sur le salaire",
+"Des frais bancaires"
+],
+"note": "Le commerçant l'encaisse avec le prix et la reverse à l'État. Le ticket de caisse indique souvent sa part.",
+"id": "bases-b6103674"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un découvert bancaire ?",
+"a": "Un solde négatif sur le compte, souvent coûteux",
+"wrong": [
+"Un compte sans frais",
+"Un compte que la banque a fermé",
+"Un bonus de bienvenue"
+],
+"note": "Les intérêts d'un découvert sont en général élevés : mieux vaut l'éviter grâce à une petite réserve.",
+"id": "bases-ec9962c2"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Quelle est la différence entre une carte de débit et une carte de crédit ?",
+"a": "La carte de débit prélève directement sur le compte ; la carte de crédit facture plus tard",
+"wrong": [
+"Aucune différence",
+"La carte de crédit est gratuite, la carte de débit payante",
+"La carte de débit ne marche qu'à l'étranger"
+],
+"note": "Avec une carte de crédit, payer la facture en entier et à temps évite les intérêts.",
+"id": "bases-fe8d7718"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Pourquoi comparer les frais de compte entre banques ?",
+"a": "Ils varient d'une banque à l'autre et s'additionnent chaque année",
+"wrong": [
+"Ils sont fixés par la loi, donc identiques",
+"Parce que les banques en ligne sont interdites",
+"Pour avoir le plus de cartes possible"
+],
+"note": "Tenue de compte, cartes, retraits, paiements à l'étranger : additionne ce que tu utilises vraiment.",
+"id": "bases-6ceaa2f3"
+},
+{
+"type": "fact",
+"deck": "bases",
+"q": "Qu'est-ce qu'un taux de change ?",
+"a": "Le prix d'une monnaie exprimé dans une autre",
+"wrong": [
+"Les frais pour changer de banque",
+"Le taux d'intérêt d'un compte en devises",
+"Le prix d'un billet de banque neuf"
+],
+"note": "À l'étranger, ta banque ajoute souvent des frais de change en plus du taux : vérifie-les avant de partir.",
+"id": "bases-9a40f1b6"
 }
 ]
 }
