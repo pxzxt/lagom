@@ -117,3 +117,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - 03:56–03:58 : insolite 154 → 200 (46 faits ; retirés avant publication : deux cartes en double avec Culture, une note inexacte sur le premier couteau suisse). `insolite.py`, `know.py insolite`, `shell.py`, `play.py` errors [].
 - Reste : C1 repassée en `[ ]` : seul le module vin (135) est encore sous 200.
 - 04:01 fin de session C1 : déploiement vérifié avec `gh run list` et l'API GitHub : run 52437315850 « Publish Lagom » « success » sur c18d073 (dernier commit de code, contient tout) ; les runs de chaque lot (52434528036, 52435699175, 52436218863, 52436645464) sont aussi « success ». Page en ligne non ouverte : pxzxt.github.io n'est pas joignable depuis la machine de la session. Prochaine tâche : C1 (module vin 135 → 200), puis A4 « Dormir moins bête ».
+
+## 29/12/2026 04:15 → 04:21 — tâche C1 (dernier lot : vin)
+- Dépôt déjà cloné (l'outil add_repo n'existe pas dans cette session) ; HEAD détaché remis sur `main` à jour. C1 verrouillée à 04:15 (f287ed7).
+- Fait avec `tools/add_cards.py` : vin 135 → 219 (+84 faits, notions et dates : régions de France, vins du monde, cépages, dégustation, service, bulles, fabrication, histoire, spiritueux, Suisse). Pas de cas (le module n'en a pas). Rien sur la santé, aucun prix, aucune règle de sécurité. Note sur l'amigne adoucie avant publication (« la plus grande partie » au lieu de « presque toute »).
+- Exécuté : build OK ; script de contrôle (ids uniques, 3 mauvaises réponses distinctes) ; `know.py vin`, `vin.py`, `play.py`, `shell.py`, `learnq.py` : errors []. Capture téléphone de l'accueil du module vin regardée.
+- C1 passée à `[x]` : tous les modules ≥ 200, culture ≥ 600, art ≥ 250. Prochaine tâche : A4 « Dormir moins bête ».

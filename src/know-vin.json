@@ -1615,6 +1615,998 @@
 ],
 "note": "Bergeron est le nom local de la roussanne.",
 "id": "suisse-ed704d3c"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quelle appellation de Touraine fait des blancs de chenin, du sec au moelleux, et des bulles ?",
+"a": "Vouvray",
+"wrong": [
+"Muscadet",
+"Sancerre",
+"Pouilly-Fumé"
+],
+"note": "Vouvray, près de Tours, travaille le seul chenin blanc : sec, demi-sec, moelleux ou effervescent selon l'année.",
+"id": "regions-befb0cfa"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel cépage rouge fait les vins de Chinon et de Bourgueil ?",
+"a": "Cabernet franc",
+"wrong": [
+"Gamay",
+"Pinot noir",
+"Malbec"
+],
+"note": "En Loire, le cabernet franc donne des rouges frais, aux notes de framboise et parfois de poivron.",
+"id": "regions-aa2a8ecd"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Dans quelle partie de la Bourgogne se trouvent Meursault et Puligny-Montrachet ?",
+"a": "Côte de Beaune",
+"wrong": [
+"Côte de Nuits",
+"Chablis",
+"Mâconnais"
+],
+"note": "La Côte de Beaune, au sud, est célèbre pour ses grands blancs de chardonnay ; la Côte de Nuits, au nord, pour ses rouges.",
+"id": "regions-873b7d72"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Dans quelle partie de la Bourgogne se trouvent Gevrey-Chambertin et Vosne-Romanée ?",
+"a": "Côte de Nuits",
+"wrong": [
+"Côte de Beaune",
+"Côte chalonnaise",
+"Beaujolais"
+],
+"note": "La Côte de Nuits est presque entièrement consacrée au pinot noir.",
+"id": "regions-b6b181ae"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Combien le Beaujolais compte-t-il de crus ?",
+"a": "Dix",
+"wrong": [
+"Cinq",
+"Sept",
+"Quinze"
+],
+"note": "Brouilly, Chénas, Chiroubles, Côte de Brouilly, Fleurie, Juliénas, Morgon, Moulin-à-Vent, Régnié et Saint-Amour.",
+"id": "regions-a9a3a1d8"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel jour sort chaque année le beaujolais nouveau ?",
+"a": "Le troisième jeudi de novembre",
+"wrong": [
+"Le 11 novembre",
+"Le premier lundi de décembre",
+"Le 1er octobre"
+],
+"note": "C'est un vin primeur, mis en vente quelques semaines après les vendanges.",
+"id": "regions-3c195329"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quelle appellation de la vallée du Rhône ne produit que du rosé ?",
+"a": "Tavel",
+"wrong": [
+"Gigondas",
+"Condrieu",
+"Cornas"
+],
+"note": "Tavel, près d'Avignon, fait des rosés plus colorés et plus puissants que ceux de Provence.",
+"id": "regions-e47321ed"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Avec quel cépage blanc fait-on le condrieu ?",
+"a": "Viognier",
+"wrong": [
+"Chardonnay",
+"Marsanne",
+"Muscat"
+],
+"note": "Condrieu, au nord du Rhône, est le berceau du viognier, aux arômes d'abricot et de fleurs.",
+"id": "regions-3819a2eb"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel cépage rouge domine les vins de Bandol ?",
+"a": "Mourvèdre",
+"wrong": [
+"Grenache",
+"Carignan",
+"Cinsault"
+],
+"note": "À Bandol, en Provence, le mourvèdre doit faire au moins la moitié des rouges.",
+"id": "regions-1fd03b1a"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Avec quel cépage fait-on le muscadet ?",
+"a": "Melon de Bourgogne",
+"wrong": [
+"Chenin blanc",
+"Sauvignon blanc",
+"Muscat"
+],
+"note": "Malgré son nom, le muscadet n'a rien à voir avec le muscat : c'est le melon de Bourgogne, planté près de Nantes.",
+"id": "regions-c0f700a8"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quels cépages donnent le jurançon, sec ou moelleux ?",
+"a": "Petit et gros manseng",
+"wrong": [
+"Tannat et malbec",
+"Sémillon et sauvignon",
+"Chenin et chardonnay"
+],
+"note": "Le jurançon vient du Béarn, au pied des Pyrénées.",
+"id": "regions-bf7855b5"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel vin liquoreux est produit tout près de Bergerac ?",
+"a": "Le monbazillac",
+"wrong": [
+"Le sauternes",
+"Le jurançon",
+"Le vouvray"
+],
+"note": "Comme à Sauternes, la pourriture noble y concentre le sucre des raisins.",
+"id": "regions-0bd91245"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel cépage rouge corse est très proche du sangiovese toscan ?",
+"a": "Le nielluccio",
+"wrong": [
+"Le sciaccarellu",
+"Le mourvèdre",
+"Le tannat"
+],
+"note": "Le nielluccio domine à Patrimonio ; l'autre grand rouge corse, le sciaccarellu, règne autour d'Ajaccio.",
+"id": "regions-a0ba243f"
+},
+{
+"type": "fact",
+"deck": "regions",
+"q": "Quel château est le seul « premier cru supérieur » du classement de 1855 ?",
+"a": "Château d'Yquem",
+"wrong": [
+"Château Margaux",
+"Château Latour",
+"Château Pétrus"
+],
+"note": "Yquem, à Sauternes, a été placé au-dessus de tous les autres liquoreux.",
+"id": "regions-21483225"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel cépage blanc est l'emblème de l'Autriche ?",
+"a": "Grüner veltliner",
+"wrong": [
+"Riesling",
+"Chasselas",
+"Furmint"
+],
+"note": "Il donne des blancs vifs, souvent avec une note de poivre blanc.",
+"id": "monde-ab4c1e47"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "De quel pays vient le vinho verde ?",
+"a": "Portugal",
+"wrong": [
+"Espagne",
+"Italie",
+"Brésil"
+],
+"note": "« Vin vert » veut dire vin jeune : il vient du Minho, au nord du Portugal, et se boit frais et léger.",
+"id": "monde-96efa54b"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel vin portugais est volontairement chauffé pendant son élevage ?",
+"a": "Le madère",
+"wrong": [
+"Le porto",
+"Le vinho verde",
+"Le xérès"
+],
+"note": "Sur l'île de Madère, le vin est chauffé, ce qui lui donne des notes de noix et de caramel et une très longue vie.",
+"id": "monde-b1cbbc2c"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel cépage blanc fait la réputation des Rías Baixas, en Galice ?",
+"a": "Albariño",
+"wrong": [
+"Verdejo",
+"Palomino",
+"Airén"
+],
+"note": "L'albariño donne des blancs frais et parfumés, au bord de l'Atlantique.",
+"id": "monde-0d95ce01"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel est le principal cépage du tokaji ?",
+"a": "Furmint",
+"wrong": [
+"Riesling",
+"Grüner veltliner",
+"Muscat"
+],
+"note": "Le furmint, très acide, sensible à la pourriture noble, est l'âme du tokaji hongrois.",
+"id": "monde-67137bf0"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Dans quel État américain se trouve la Napa Valley ?",
+"a": "Californie",
+"wrong": [
+"Oregon",
+"Washington",
+"New York"
+],
+"note": "La Napa Valley, au nord de San Francisco, est célèbre pour ses cabernets sauvignons.",
+"id": "monde-a4def374"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Pour quel cépage l'Oregon est-il surtout connu ?",
+"a": "Pinot noir",
+"wrong": [
+"Zinfandel",
+"Malbec",
+"Cabernet sauvignon"
+],
+"note": "La Willamette Valley, plus fraîche que la Californie, a attiré des vignerons bourguignons.",
+"id": "monde-bfb5c7b7"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Dans quelle région d'Émilie-Romagne fait-on le lambrusco, un rouge pétillant ?",
+"a": "Autour de Modène",
+"wrong": [
+"En Sicile",
+"Dans le Piémont",
+"En Toscane"
+],
+"note": "Le lambrusco est un rouge léger et pétillant, parfois légèrement sucré, servi frais.",
+"id": "monde-237b2f1d"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel vin grec est parfumé avec de la résine de pin ?",
+"a": "Le retsina",
+"wrong": [
+"L'ouzo",
+"L'assyrtiko",
+"Le mavrodaphne"
+],
+"note": "Dans l'Antiquité, la résine servait à fermer les amphores ; le goût est resté une tradition.",
+"id": "monde-c0cdc596"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Sur quelle île grecque l'assyrtiko est-il roi ?",
+"a": "Santorin",
+"wrong": [
+"Crète",
+"Corfou",
+"Rhodes"
+],
+"note": "Les vignes y sont taillées en couronne, au ras du sol volcanique, pour se protéger du vent.",
+"id": "monde-57fdcc71"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "En Allemagne, que signifie « Spätlese » sur une étiquette ?",
+"a": "Vendange tardive",
+"wrong": [
+"Vin de glace",
+"Vin sec",
+"Grand cru"
+],
+"note": "Kabinett, Spätlese, Auslese… indiquent la maturité des raisins à la récolte, pas forcément le sucre du vin.",
+"id": "monde-230fd792"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Quel cépage rouge est le plus réputé de la vallée du Douro, pour le porto ?",
+"a": "Touriga nacional",
+"wrong": [
+"Tempranillo",
+"Baga",
+"Castelão"
+],
+"note": "Le porto est presque toujours un assemblage, mais la touriga nacional en est le cépage phare.",
+"id": "monde-517f7367"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Avec quel cépage fait-on le brunello di Montalcino ?",
+"a": "Sangiovese",
+"wrong": [
+"Nebbiolo",
+"Montepulciano",
+"Barbera"
+],
+"note": "« Brunello » est le nom local du sangiovese à Montalcino, en Toscane.",
+"id": "monde-863b24aa"
+},
+{
+"type": "fact",
+"deck": "monde",
+"q": "Comment s'appelle le vin blanc vif et légèrement perlant du Pays basque espagnol ?",
+"a": "Le txakoli",
+"wrong": [
+"Le cava",
+"Le fino",
+"Le rueda"
+],
+"note": "Il est servi en le versant de haut pour le faire mousser un peu.",
+"id": "monde-ec96192c"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Riesling",
+"def": "Cépage blanc très acide et très parfumé, roi de l'Alsace et de l'Allemagne, qui peut vivre des décennies.",
+"ex": "Un riesling de la Moselle, léger, à peine sucré, qui sent le citron vert.",
+"id": "cepages-a906b7c0"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Grenache",
+"def": "Cépage rouge du soleil, riche et fruité, la base de Châteauneuf-du-Pape et de nombreux rosés.",
+"ex": "Un côtes-du-rhône chaleureux qui sent la fraise mûre et les épices.",
+"id": "cepages-34d46e3b"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Gamay",
+"def": "Cépage rouge léger et fruité, celui du Beaujolais.",
+"ex": "Un fleurie servi un peu frais, qui sent la cerise et la pivoine.",
+"id": "cepages-69ba0673"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Cabernet franc",
+"def": "Cépage rouge frais, parent du cabernet sauvignon, star de la Loire et de Saint-Émilion.",
+"ex": "Un chinon qui sent la framboise et la mine de crayon.",
+"id": "cepages-f7a1ead6"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Nebbiolo",
+"def": "Cépage rouge du Piémont, de couleur pâle mais très tannique, qui sent la rose et le goudron.",
+"ex": "Un barolo qu'on attend dix ans avant de l'ouvrir.",
+"id": "cepages-0b1f4cc4"
+},
+{
+"type": "concept",
+"deck": "cepages",
+"name": "Tempranillo",
+"def": "Cépage rouge emblème de l'Espagne, de la Rioja à la Ribera del Duero.",
+"ex": "Un rioja élevé en fût, aux notes de vanille et de fruits rouges.",
+"id": "cepages-90ab0914"
+},
+{
+"type": "fact",
+"deck": "cepages",
+"q": "Sous quel nom l'Espagne appelle-t-elle le grenache ?",
+"a": "Garnacha",
+"wrong": [
+"Monastrell",
+"Tempranillo",
+"Mencía"
+],
+"note": "Le grenache vient probablement d'Espagne ; il a voyagé dans tout le bassin méditerranéen.",
+"id": "cepages-4436864b"
+},
+{
+"type": "fact",
+"deck": "cepages",
+"q": "Le pinot gris est…",
+"a": "une forme de pinot noir à la peau plus claire",
+"wrong": [
+"un croisement de pinot noir et de chardonnay",
+"un cépage sans aucun lien avec le pinot",
+"un autre nom du sauvignon"
+],
+"note": "Pinot noir, gris et blanc ont le même ADN, avec une couleur de peau différente.",
+"id": "cepages-bbc3fcb1"
+},
+{
+"type": "fact",
+"deck": "cepages",
+"q": "De quels parents le chardonnay est-il né ?",
+"a": "Le pinot et le gouais blanc",
+"wrong": [
+"Le sauvignon et le chenin",
+"Le riesling et le muscat",
+"Le gamay et la syrah"
+],
+"note": "Une étude ADN de 1999 l'a montré ; le gamay a les mêmes parents.",
+"id": "cepages-bed4a0ed"
+},
+{
+"type": "fact",
+"deck": "cepages",
+"q": "Quel goût reconnaît-on d'abord dans un vin de muscat ?",
+"a": "Le raisin frais",
+"wrong": [
+"Le pétrole",
+"Le poivron vert",
+"Le cuir"
+],
+"note": "Le muscat est l'un des rares cépages dont le vin sent vraiment le raisin.",
+"id": "cepages-f3200c35"
+},
+{
+"type": "concept",
+"deck": "deguster",
+"name": "Robe",
+"def": "L'aspect du vin dans le verre : couleur, intensité, reflets, limpidité.",
+"ex": "Une robe pourpre annonce souvent un rouge jeune ; une robe tuilée, un vin plus âgé.",
+"id": "deguster-74f5c79a"
+},
+{
+"type": "concept",
+"deck": "deguster",
+"name": "Acidité",
+"def": "La fraîcheur du vin, qui fait saliver ; elle donne du peps et aide le vin à vieillir.",
+"ex": "Un muscadet très vif, qui fait saliver comme un zeste de citron.",
+"id": "deguster-414ba139"
+},
+{
+"type": "concept",
+"deck": "deguster",
+"name": "Millésime",
+"def": "L'année de la récolte des raisins, écrite sur l'étiquette.",
+"ex": "Le même vin peut changer beaucoup entre une année chaude et une année fraîche.",
+"id": "deguster-696f4bcb"
+},
+{
+"type": "concept",
+"deck": "deguster",
+"name": "Équilibre",
+"def": "L'accord entre acidité, alcool, sucre et tanins : aucun ne domine.",
+"ex": "Un vin équilibré se boit sans qu'on se dise « trop acide » ou « trop lourd ».",
+"id": "deguster-b0d9514f"
+},
+{
+"type": "fact",
+"deck": "deguster",
+"q": "Que veut dire « déguster à l'aveugle » ?",
+"a": "Goûter sans voir l'étiquette",
+"wrong": [
+"Goûter les yeux bandés",
+"Goûter dans le noir complet",
+"Goûter sans sentir"
+],
+"note": "On cache la bouteille pour juger le vin sans être influencé par son nom ou son prix.",
+"id": "deguster-da845fe2"
+},
+{
+"type": "fact",
+"deck": "deguster",
+"q": "Que signifie « 13 % vol. » sur une étiquette ?",
+"a": "Le vin contient 13 % d'alcool en volume",
+"wrong": [
+"13 % de sucre",
+"13 % de raisins étrangers",
+"13 ans de garde"
+],
+"note": "C'est le titre alcoométrique, obligatoire sur l'étiquette.",
+"id": "deguster-2a4cb29e"
+},
+{
+"type": "fact",
+"deck": "deguster",
+"q": "Un vin « sec », c'est un vin…",
+"a": "presque sans sucre",
+"wrong": [
+"très tannique",
+"qui assèche la bouche",
+"sans arôme"
+],
+"note": "« Sec » parle du sucre ; la sensation qui assèche la bouche vient des tanins.",
+"id": "deguster-1ce3a945"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "À quelle température sert-on en général un vin blanc sec ?",
+"a": "Autour de 10 à 12 °C",
+"wrong": [
+"Autour de 4 °C",
+"Autour de 18 °C",
+"Autour de 22 °C"
+],
+"note": "Trop froid, il perd ses arômes ; trop chaud, il paraît lourd.",
+"id": "servir-36316fe1"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Combien contient un jéroboam de champagne ?",
+"a": "3 litres",
+"wrong": [
+"1,5 litre",
+"6 litres",
+"12 litres"
+],
+"note": "C'est quatre bouteilles ; le magnum en fait deux.",
+"id": "servir-abaa0297"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Combien contient un mathusalem ?",
+"a": "6 litres",
+"wrong": [
+"3 litres",
+"9 litres",
+"15 litres"
+],
+"note": "Huit bouteilles de 75 cl.",
+"id": "servir-3c38afde"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Combien contient une demi-bouteille ?",
+"a": "37,5 cl",
+"wrong": [
+"35 cl",
+"50 cl",
+"25 cl"
+],
+"note": "La moitié d'une bouteille standard de 75 cl.",
+"id": "servir-bc0494c3"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Quel fromage de chèvre s'accorde classiquement avec le sancerre ?",
+"a": "Le crottin de Chavignol",
+"wrong": [
+"Le roquefort",
+"Le comté",
+"Le munster"
+],
+"note": "Chavignol est un village de Sancerre : un bel exemple d'accord régional.",
+"id": "servir-6c86846e"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Comment s'appelle le tire-bouchon pliant, à levier, des serveurs ?",
+"a": "Le limonadier",
+"wrong": [
+"Le tire-bouchon à ailettes",
+"Le bilame",
+"Le sommelier électrique"
+],
+"note": "Il tient dans la poche, avec une petite lame pour couper la capsule.",
+"id": "servir-40fbc026"
+},
+{
+"type": "fact",
+"deck": "servir",
+"q": "Qui conseille et sert le vin dans un restaurant ?",
+"a": "Le sommelier",
+"wrong": [
+"Le maître d'hôtel",
+"L'œnologue",
+"Le caviste"
+],
+"note": "L'œnologue est le spécialiste de la fabrication ; le caviste vend le vin en boutique.",
+"id": "servir-08cdcb66"
+},
+{
+"type": "fact",
+"deck": "bulles",
+"q": "Dom Pérignon a-t-il inventé le champagne ?",
+"a": "Non : il a surtout perfectionné l'assemblage et la vinification",
+"wrong": [
+"Oui, en 1668",
+"Oui, avec la Veuve Clicquot",
+"Non, c'est Pasteur"
+],
+"note": "Moine de l'abbaye d'Hautvillers, il a amélioré les vins de Champagne ; l'invention unique est une légende.",
+"id": "bulles-e6251404"
+},
+{
+"type": "fact",
+"deck": "bulles",
+"q": "Avec quelle méthode fait-on la plupart des proseccos ?",
+"a": "En cuve close",
+"wrong": [
+"En méthode traditionnelle",
+"En ajoutant du gaz",
+"En méthode ancestrale"
+],
+"note": "La seconde fermentation se fait dans une grande cuve fermée, ce qui garde le fruit frais.",
+"id": "bulles-d6014a0a"
+},
+{
+"type": "fact",
+"deck": "bulles",
+"q": "D'où vient le franciacorta, un effervescent en méthode traditionnelle ?",
+"a": "Lombardie, en Italie",
+"wrong": [
+"Vénétie",
+"Catalogne",
+"Champagne"
+],
+"note": "Il se fait comme le champagne, au sud du lac d'Iseo.",
+"id": "bulles-2922b7b5"
+},
+{
+"type": "fact",
+"deck": "bulles",
+"q": "Que signifie un champagne « sans année » ?",
+"a": "Il assemble des vins de plusieurs années",
+"wrong": [
+"Il a moins d'un an",
+"Il n'a pas d'étiquette",
+"Il est sans alcool"
+],
+"note": "C'est le style de chaque maison, toujours le même ; un champagne millésimé vient d'une seule année.",
+"id": "bulles-1749a037"
+},
+{
+"type": "concept",
+"deck": "bulles",
+"name": "Dégorgement",
+"def": "Étape où l'on retire le dépôt de levures du col de la bouteille avant de la fermer pour de bon.",
+"ex": "On gèle le col, on ouvre : le glaçon de dépôt est expulsé par la pression.",
+"id": "bulles-2ee7dfa5"
+},
+{
+"type": "concept",
+"deck": "bulles",
+"name": "Dosage",
+"def": "Petite quantité de liqueur sucrée ajoutée après le dégorgement ; elle fixe le style, de brut nature à doux.",
+"ex": "Un extra-brut a reçu très peu de dosage.",
+"id": "bulles-59b497b4"
+},
+{
+"type": "concept",
+"deck": "bulles",
+"name": "Méthode ancestrale",
+"def": "Effervescent fait en une seule fermentation, finie en bouteille ; les « pét-nat » en sont une version.",
+"ex": "Un cerdon du Bugey, rosé, léger et un peu sucré.",
+"id": "bulles-3504c406"
+},
+{
+"type": "concept",
+"deck": "fabrication",
+"name": "Assemblage",
+"def": "Mélange de plusieurs cépages, parcelles ou cuves pour faire un vin plus complet.",
+"ex": "Un bordeaux assemble souvent merlot et cabernets.",
+"id": "fabrication-e139893e"
+},
+{
+"type": "concept",
+"deck": "fabrication",
+"name": "Élevage",
+"def": "Période entre la fermentation et la mise en bouteille, en cuve, en fût ou en amphore.",
+"ex": "Douze mois en barrique donnent au vin des notes de vanille et de toast.",
+"id": "fabrication-e6ffe60b"
+},
+{
+"type": "concept",
+"deck": "fabrication",
+"name": "Égrappage",
+"def": "Séparer les grains de raisin de la rafle, la partie verte de la grappe.",
+"ex": "Sans égrappage, le vin peut être plus tannique et plus végétal.",
+"id": "fabrication-b70cb646"
+},
+{
+"type": "concept",
+"deck": "fabrication",
+"name": "Soutirage",
+"def": "Transvaser le vin d'un contenant à un autre pour le séparer de son dépôt.",
+"ex": "On soutire le vin en barrique plusieurs fois pendant l'élevage.",
+"id": "fabrication-6bdc0d31"
+},
+{
+"type": "fact",
+"deck": "fabrication",
+"q": "Comment fait-on du vin blanc avec des raisins noirs ?",
+"a": "On presse vite, sans laisser le jus avec la peau",
+"wrong": [
+"On ajoute du blanc",
+"On le filtre au charbon",
+"C'est impossible"
+],
+"note": "La pulpe de la plupart des raisins noirs est claire : la couleur est dans la peau.",
+"id": "fabrication-107589a5"
+},
+{
+"type": "fact",
+"deck": "fabrication",
+"q": "Que fait la levure pendant la fermentation ?",
+"a": "Elle change le sucre en alcool et en gaz carbonique",
+"wrong": [
+"Elle ajoute de la couleur",
+"Elle retire l'acidité",
+"Elle change l'alcool en sucre"
+],
+"note": "C'est la fermentation alcoolique ; le gaz s'échappe, sauf dans les effervescents.",
+"id": "fabrication-9880cdc2"
+},
+{
+"type": "fact",
+"deck": "fabrication",
+"q": "Qu'est-ce que le marc ?",
+"a": "Ce qui reste du raisin après le pressurage",
+"wrong": [
+"Le dépôt au fond de la bouteille",
+"Le bouchon du fût",
+"La première goutte de jus"
+],
+"note": "On peut le distiller : c'est l'eau-de-vie de marc, ou la grappa en Italie.",
+"id": "fabrication-2cf9de83"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Comment s'appelle le dieu romain du vin ?",
+"a": "Bacchus",
+"wrong": [
+"Dionysos",
+"Mercure",
+"Vulcain"
+],
+"note": "Chez les Grecs, c'est Dionysos ; les Romains l'ont appelé Bacchus.",
+"id": "histoire-3976a6f8"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quels moines ont créé le Clos de Vougeot, en Bourgogne ?",
+"a": "Les cisterciens",
+"wrong": [
+"Les chartreux",
+"Les jésuites",
+"Les templiers"
+],
+"note": "Les moines de l'abbaye de Cîteaux ont planté et entouré de murs ce clos au Moyen Âge.",
+"id": "histoire-3c81942c"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "D'où vient le nom de Châteauneuf-du-Pape ?",
+"a": "Du château construit pour les papes d'Avignon",
+"wrong": [
+"D'un pape né dans le village",
+"D'un vin offert au pape de Rome",
+"D'une église nommée ainsi"
+],
+"note": "Au XIVe siècle, les papes vivaient à Avignon ; Jean XXII y fit bâtir un château.",
+"id": "histoire-a8aa9d9b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1668,
+"event": "Dom Pérignon devient cellérier de l'abbaye d'Hautvillers, en Champagne",
+"note": "Il y restera près de cinquante ans, à améliorer les vins du domaine.",
+"id": "histoire-e64e1aeb"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1907,
+"event": "Grande révolte des vignerons du Languedoc, ruinés par la chute des prix",
+"note": "Des centaines de milliers de manifestants ; elle mène à une loi contre la fraude au vin.",
+"id": "histoire-9ce3921b"
+},
+{
+"type": "date",
+"deck": "histoire",
+"year": 1920,
+"event": "Début de la Prohibition aux États-Unis",
+"note": "Elle dure jusqu'en 1933 et ruine une grande partie du vignoble américain.",
+"id": "histoire-3d0c0e6c"
+},
+{
+"type": "fact",
+"deck": "spiritueux",
+"q": "De quel fruit fait-on le kirsch ?",
+"a": "Des cerises",
+"wrong": [
+"Des prunes",
+"Des poires",
+"Des framboises"
+],
+"note": "Kirsch veut dire « cerise » en allemand ; Zoug et Bâle en ont une longue tradition.",
+"id": "spiritueux-f8db9729"
+},
+{
+"type": "fact",
+"deck": "spiritueux",
+"q": "Dans quelle région suisse est née l'absinthe ?",
+"a": "Le Val-de-Travers, dans le canton de Neuchâtel",
+"wrong": [
+"Le Valais",
+"Le Tessin",
+"L'Appenzell"
+],
+"note": "Interdite en Suisse en 1910, elle y est de nouveau autorisée depuis 2005.",
+"id": "spiritueux-e463f299"
+},
+{
+"type": "fact",
+"deck": "spiritueux",
+"q": "Quelle île des Antilles a une appellation d'origine pour son rhum agricole ?",
+"a": "La Martinique",
+"wrong": [
+"Cuba",
+"La Jamaïque",
+"La Barbade"
+],
+"note": "Le rhum agricole y est fait de jus de canne frais, sous des règles strictes.",
+"id": "spiritueux-8c6758b6"
+},
+{
+"type": "fact",
+"deck": "spiritueux",
+"q": "Quelle eau-de-vie italienne est faite avec le marc de raisin ?",
+"a": "La grappa",
+"wrong": [
+"Le limoncello",
+"L'amaretto",
+"La sambuca"
+],
+"note": "Elle vient de ce qui reste du raisin après le pressurage.",
+"id": "spiritueux-f35fc7d5"
+},
+{
+"type": "fact",
+"deck": "spiritueux",
+"q": "Quelle plante donne son goût au pastis et à l'ouzo ?",
+"a": "L'anis",
+"wrong": [
+"Le genièvre",
+"La gentiane",
+"La menthe"
+],
+"note": "L'anis devient trouble quand on ajoute de l'eau : c'est l'effet « louche ».",
+"id": "spiritueux-f50fa2a7"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel canton suisse a le plus grand vignoble ?",
+"a": "Le Valais",
+"wrong": [
+"Vaud",
+"Genève",
+"Le Tessin"
+],
+"note": "Le Valais a environ un tiers du vignoble suisse, sur les coteaux du Rhône.",
+"id": "suisse-792a8209"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel cépage domine les vins du Tessin ?",
+"a": "Le merlot",
+"wrong": [
+"Le pinot noir",
+"Le gamay",
+"Le chasselas"
+],
+"note": "Arrivé au début du XXe siècle, le merlot y donne des rouges et même des blancs de merlot.",
+"id": "suisse-c7f8bacc"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Qu'est-ce qu'un œil-de-perdrix ?",
+"a": "Un rosé de pinot noir, né à Neuchâtel",
+"wrong": [
+"Un blanc de chasselas",
+"Un vin liquoreux du Valais",
+"Une eau-de-vie de poire"
+],
+"note": "Son nom vient de sa couleur pâle, comme l'œil de l'oiseau.",
+"id": "suisse-52d1311f"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quelle appellation de Lavaux, grand cru avec Calamin, est la plus célèbre ?",
+"a": "Le Dézaley",
+"wrong": [
+"Le Fendant",
+"La Côte",
+"Le Chablais"
+],
+"note": "Ses vignes en terrasses plongent vers le Léman, entre Lutry et Vevey.",
+"id": "suisse-937a187f"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Sous quel nom le sylvaner est-il vendu en Valais ?",
+"a": "Johannisberg",
+"wrong": [
+"Fendant",
+"Heida",
+"Païen"
+],
+"note": "Le Valais donne souvent des noms locaux à ses cépages.",
+"id": "suisse-3820b9e7"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel cépage blanc valaisan est surtout cultivé à Vétroz ?",
+"a": "L'amigne",
+"wrong": [
+"L'arvine",
+"Le chasselas",
+"Le riesling"
+],
+"note": "La plus grande partie de l'amigne pousse à Vétroz ; le sucre est indiqué par des abeilles sur l'étiquette.",
+"id": "suisse-00a7314d"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel vieux cépage rouge valaisan donne des vins sauvages, aux notes de violette ?",
+"a": "L'humagne rouge",
+"wrong": [
+"Le gamaret",
+"Le merlot",
+"Le diolinoir"
+],
+"note": "Malgré son nom, il n'a aucun lien avec l'humagne blanche.",
+"id": "suisse-103a0226"
 }
 ]
 }
