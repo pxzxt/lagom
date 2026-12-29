@@ -350,3 +350,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Correction : la tâche 14 a duré de 14:36 à 14:40 (heures corrigées dans BACKLOG et JOURNAL ; le message du verrou disait 14:38 par erreur).
 - Exécuté : build OK ; guide.mjs, guide.py, surprise.py, shell.py errors [].
 - Reste : Tova pourrait aussi parler dans le « Mode coucher » et la « Première minute » (tâche 16).
+
+## 29/12/2026 14:46 → 14:53 — tâche 16 (mode coucher et première minute)
+- Fait : `src/sleepmode.jsx` (SleepEntry, SleepMode, MorningEntry, Morning), styles `.sm-*`, test `tools/tests/sleepmode.py`.
+- Choix : « déverrouillage progressif » = au moins 3 jours d'usage différents dans le journal local (pas de module reveal.js existant). La lecture à voix haute utilise la langue en cours (`savedLang()`), comme le reste de l'app. Pas de chiffre de santé : la respiration est décrite comme un rythme lent, sans promesse.
+- Exécuté : build OK ; sleepmode.py, shell.py, bedtime.py, feed.py errors [].
+- Reste : la synthèse vocale n'est pas testable sans voix dans Chrome sans écran (le bouton est vérifié, pas le son) ; Tova pourrait dire une phrase dans ces deux écrans.

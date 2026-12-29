@@ -30,6 +30,7 @@ import { PlanButton, PlanCheck } from './plan.jsx';
 import { Labo } from './labo.jsx';
 import { PrivacyScreen, TestersScreen } from './privacy.jsx';
 import { GuideSays } from './guide.jsx';
+import { SleepEntry, MorningEntry } from './sleepmode.jsx';
 import { proposeSit } from './guide.js';
 import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
@@ -286,6 +287,8 @@ function Now({ profile, setProfile, go, setTab }) {
       {why && <SkipWhy a={why} onDone={() => setWhy(null)} />}
       <PlanCheck />
       <RiddleAnswer profile={profile} />
+      <MorningEntry profile={profile} />
+      <SleepEntry profile={profile} />
       <BedtimeEntry profile={profile} />
       {list.length > 0 && !active && <GuideSays key={proposeSit()} sit={proposeSit()} />}
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} profile={profile} />)}</div>
