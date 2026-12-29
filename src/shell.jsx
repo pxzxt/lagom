@@ -6,6 +6,7 @@ import { Rhythm } from './rhythm.jsx';
 import { BundleNow, BundleBox } from './bundle.jsx';
 import { WonderNow } from './wonder.jsx';
 import { WeekCardBox, WeekCardNow } from './weekcard.jsx';
+import { CircleBox, CircleNow, ShareChallenge } from './circle.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -202,7 +203,8 @@ function Challenge({ profile, setProfile }) {
         <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom, lv: c.lv }); redraw((x) => x + 1); }}>C’est fait</button>
           <button class="btn btn-ghost btn-small" onClick={() => { track('challenge-no', { id: c.id, dom: c.dom, lv: c.lv }); other(); }}>Pas pour moi</button>
           <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); other(); }}>Un autre</button>
-          <PlanButton item={{ id: c.id, title: c.text, min: 15, dom: c.dom }} profile={profile} /></div>
+          <PlanButton item={{ id: c.id, title: c.text, min: 15, dom: c.dom }} profile={profile} />
+          <ShareChallenge ch={c} /></div>
       )}
     </div>
   );
@@ -308,6 +310,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <Rhythm profile={profile} />
       <BundleNow />
       <WonderNow />
+      <CircleNow />
       <WeekCardNow />
       <FeedEntry profile={profile} />
       {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
@@ -672,6 +675,7 @@ function Me({ profile, setProfile }) {
         {top.length > 0 && <p class="sh-note">Ce que tu fais le plus : {top.map(([d, n]) => `${DOM_FR[d] || d} (${n})`).join(', ')}.</p>}
       </section>
       <WeekCardBox />
+      <CircleBox />
       <BundleBox />
       {learnt(profile).length > 0 && <section class="paper sh-box">
         <h2 class="sh-h2">Ce que Lagom a compris de toi</h2>

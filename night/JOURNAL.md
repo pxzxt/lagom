@@ -289,3 +289,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : pas d'événement `share` (tout ce qui entre dans `lagom-events` peut partir au niveau « minimum ») ; « jours actifs » à la place d'une série à 0 ; minutes = activités finies (même calcul que « au lieu de scroller » dans Moi).
 - Exécuté : build OK ; `tools/tests/weekcard.py` (nouveau) errors [] ; shell, auto, lindex errors []. Captures regardées : /tmp/shots/weekcard-full.png, weekcard-now-phone, weekcard-moi-ipad.
 - Reste : le moteur pourrait proposer le bilan comme activité ; sur iPhone le partage dépend de Safari (repli téléchargement testé).
+
+## 29/12/2026 13:44 → 13:50 — tâche 7 (points Lagom + cercle d'amis sans serveur)
+- Fait : `src/circle.jsx` (points plafonnés à 60 par jour, lien #ami, cercle et classement, défi partagé avec jauge entamée), branché dans `main.jsx` (lecture du lien), Maintenant (`CircleNow`), Moi (`CircleBox`) et le défi du jour (`ShareChallenge`).
+- Choix : le plafond s'applique au total du jour (pas seulement aux minutes) pour qu'aucun bonus ne récompense l'excès ; pas d'événement de partage ni d'ajout d'ami (aucun nouvel envoi) ; l'ami n'est ajouté qu'après un clic ; la ligue de niveau (7b) reste à faire.
+- Exécuté : build OK ; `tools/tests/circle.py` (nouveau) errors [] ; shell, auto, weekcard, duel, surprise errors []. Captures : circle-moi-phone/ipad, circle-inv-*, circle-now-*, circle-defi-phone.
+- Reste : mettre les points sur la carte du bilan (6) si Tyvan le veut ; le lien ne prouve rien (un ami peut modifier ses points à la main), acceptable entre amis.

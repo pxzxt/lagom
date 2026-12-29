@@ -901,3 +901,18 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .wk-acts { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
 .wk-now { position: relative; }
 .wk-now .wk-close { display: block; margin: -6px auto 14px; }
+/* Tâche 7 : points Lagom et cercle */
+.cc-pts { font-size: 18px; margin: 2px 0 6px; } .cc-pts strong { font-size: 34px; color: var(--falu); margin-right: 6px; }
+.cc-toggle { display: flex; align-items: center; gap: 10px; margin: 12px 0 6px; font-weight: 600; }
+.cc-toggle input { width: 20px; height: 20px; accent-color: var(--sage); }
+.cc-rank ol, .cc-mini { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+.cc-rank li, .cc-mini li { display: grid; grid-template-columns: 28px 1fr auto auto auto; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--paper-2); }
+.cc-mini li { grid-template-columns: 28px 1fr auto; padding: 8px 12px; }
+.cc-rank li.me, .cc-mini li.me { background: var(--sage-soft); }
+.cc-rank li span, .cc-mini li span { color: var(--muted); font-weight: 600; }
+.cc-rank li em, .cc-mini li em { font-style: normal; font-weight: 700; }
+.cc-rank li small { color: var(--pale); }
+.cc-gauge { height: 10px; border-radius: 6px; background: var(--paper-2); overflow: hidden; margin: 12px 0 4px; }
+.cc-gauge i { display: block; height: 100%; background: var(--sage); border-radius: 6px; transition: width .4s var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .cc-gauge i { transition: none; } }
+.cc .sh-field + .btn { margin-top: 12px; }

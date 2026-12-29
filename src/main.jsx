@@ -23,6 +23,7 @@ import { prefetchStrokes } from './zh-extra.jsx';
 import { Dialogue } from './dialogue.jsx';
 import { KnowledgeApp } from './knowledge.jsx';
 import { parseDuel } from './play.jsx';
+import { parseAmi } from './circle.jsx';
 import KNOW_INDEX from './know-index.json';
 const KNOW_IDS = KNOW_INDEX.map((m) => m.id);
 import { TrainingApp } from './training.jsx';
@@ -132,6 +133,13 @@ async function boot() {
   const duel = parseDuel(location.hash);
   if (duel && KNOW_IDS.includes(duel.mod)) {
     try { sessionStorage.setItem('lagom-duel', JSON.stringify(duel)); sessionStorage.setItem('lagom-tab', 'learn'); sessionStorage.setItem('lagom-open-know', duel.mod); localStorage.setItem('lagom-view', 'shell'); } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.search);
+    view = 'shell';
+  }
+  // lien d'ami (tâche 7) : #ami=<code> (pseudo + points + défi éventuel), rien ne passe par un serveur ; l'ajout au cercle se fait sur Maintenant
+  const ami = parseAmi(location.hash);
+  if (ami) {
+    try { sessionStorage.setItem('lagom-ami', JSON.stringify(ami)); sessionStorage.setItem('lagom-tab', 'now'); localStorage.setItem('lagom-view', 'shell'); } catch (e) {}
     history.replaceState(null, '', location.pathname + location.search);
     view = 'shell';
   }
