@@ -332,3 +332,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : dessins originaux très simples ; une icône « étincelle » par défaut pour les activités sans motif reconnu.
 - Exécuté : build OK ; `icons.py` (nouveau) errors [] ; shell, auto, train (≈ 3 min, à lancer avec un délai long), body, learn_picks, feed, bedtime errors [].
 - Reste : quelques activités tombent sur l'icône par défaut (ex. « Le nœud de cabestan ») : on peut enrichir `lifeIc()` par tag.
+
+## 29/12/2026 14:26 — fin de session (6, 7, 7b, 8, 10, 11, 12, 13)
+- Suite complète lancée une fois en fin de session (14:18 → 14:26) : 47 scripts .py de tools/tests (tous sauf know.py, full.py et frsess.py) avec errors [] ; know.py sur quotidien, culture, insolite et networking errors [] ; .mjs atlas, catalog, curiosity, engine2/3/4, labo, lang85, level2b, league, native, streak (avec vite-node) errors [] ; country.mjs exit 0 ; `engine-golden.mjs --check` 0 différence.
+- Note pour les prochaines sessions : `wonder.py` a besoin de `/tmp/shots/sky.jpg` (image d'essai hors dépôt) ; elle se crée avec `python3 -c "from PIL import Image; Image.new('RGB',(1600,1200),(120,170,220)).save('/tmp/shots/sky.jpg')"`. `train.py` prend environ 3 minutes.
+- Prochaine tâche libre : 14 « Confidentialité et testeurs ».
