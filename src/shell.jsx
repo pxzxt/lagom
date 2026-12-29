@@ -16,6 +16,7 @@ import { TrainingApp } from './training.jsx';
 import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
 import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
+import { FeedEntry } from './feed.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
 
@@ -295,6 +296,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <p class="sh-kicker">{longDate(today())}</p>
       <h1 class="sh-h1">{hello()}{profile.name ? `, ${profile.name}` : ''}.</h1>
       <p class="sh-lead">{slot?.now ? <>Tu es libre jusqu’à <strong class="num">{fromMin(slot.to)}</strong>. Voilà ce qui vaut le coup.</> : slot ? <>Prochain temps libre à <strong class="num">{fromMin(slot.from)}</strong>. Si tu as un moment quand même :</> : 'Ta journée est pleine. Si tu as un moment quand même :'}</p>
+      <FeedEntry profile={profile} />
       {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
       {editCk && <div class="sh-checkin">
         <div><span class="sh-label">Où es-tu ?</span><Chips label="Où es-tu" options={PLACES} value={place} onChange={(v) => { setPlace(v); saveCheckin({ place: v, energy }); }} /></div>

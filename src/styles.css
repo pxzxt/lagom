@@ -804,3 +804,19 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 
 /* S1 : source officielle d'une carte de sécurité */
 .know-src { display: block; margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+
+/* ---------- 5 cartes : le contre-feed (1c) ---------- */
+.fd-entry { background: var(--falu); color: var(--on-falu); margin: 4px 0 14px; }
+.fd-entry em { color: var(--on-falu-2); }
+.fd { background: var(--sage-deep); }
+.fd .bt-note { color: #D5E0DA; }
+.fd .bt-hint { color: var(--sage-mid); }
+.fd-how { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 17px; line-height: 1.45; }
+.fd-go, .fd-reveal { align-self: flex-start; min-height: 48px; }
+.fd-reveal { color: var(--paper); border-color: rgba(248,247,242,0.35); }
+.fd-timer { color: var(--saffron-soft); }
+.fd-fact { font-size: clamp(22px, 3.6vw, 32px); }
+.fd-exit { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(248,247,242,0.18); }
+.fd-exit-t { margin: 0; font-size: 18px; font-weight: 600; }
+.fd-bye { min-height: 52px; }
+.fd-later { color: var(--sage-mid); }
