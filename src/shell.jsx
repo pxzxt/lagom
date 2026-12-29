@@ -436,6 +436,21 @@ function Day({ profile, go, startDay }) {
 
 // ---------- Apprendre ----------
 const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', finances: '€', networking: '◎', quotidien: '⌂' };
+// A1 : peu de menus, bien rangés. Apprendre = univers → partie (module, avec ses cartes « Apprendre » et « Jouer »).
+// Un module absent du dépôt n'apparaît pas ; un module nouveau sans univers va dans « Autres ».
+const UNIVERSES = [
+  { id: 'culture', e: '🏛️', t: 'Culture', s: (h) => 'Histoire, géographie, sciences' + (h.has('art') ? ', art' : '') + (h.has('vin') ? ', vin et spiritueux' : ''), mods: ['culture', 'art', 'vin'] },
+  { id: 'sport', e: '⛰️', t: 'Sports à apprendre', s: (h, n) => (n > 1 ? 'Alpinisme, haute montagne et d’autres sports' : 'Alpinisme et haute montagne'), mods: ['montagne', 'escalade', 'skirando', 'plongee', 'voile', 'parapente'] },
+  { id: 'vie', e: '🌱', t: 'Vie', s: 'Argent, vie quotidienne, relations et esprit critique', mods: ['finances', 'quotidien', 'networking', 'pensee'] },
+  { id: 'insolite', e: '🦉', t: 'Insolite', s: 'Des faits étonnants et vrais, sur tout', mods: ['insolite'] },
+];
+function universesOf(mods) {
+  const has = new Set(mods.map((m) => m.id)), used = new Set(UNIVERSES.flatMap((u) => u.mods));
+  const list = UNIVERSES.map((u) => { const l = u.mods.filter((id) => has.has(id)).map((id) => mods.find((m) => m.id === id)); return { ...u, s: typeof u.s === 'function' ? u.s(has, l.length) : u.s, list: l }; }).filter((u) => u.list.length);
+  const rest = mods.filter((m) => !used.has(m.id));
+  if (rest.length) list.push({ id: 'autres', t: 'Autres', s: rest.map((m) => m.title).join(', '), list: rest });
+  return list;
+}
 function Learn({ know, setKnow, go }) {
   const [sub, setSub] = useState(null);
   if (know) return <div class="sh-full"><KnowledgeApp id={know} onSwitch={() => setKnow(null)} switchLabel="← Apprendre" /></div>;
@@ -458,12 +473,29 @@ function Learn({ know, setKnow, go }) {
       </div>
     </main>
   );
+  const unis = universesOf(mods), uni = unis.find((u) => u.id === sub);
+  const modTile = (m) => (
+    <button class="paper sh-tile" onClick={() => { track('open', { id: 'know:' + m.id, dom: 'savoir' }); setKnow(m.id); }}>
+      <span class="sh-tile-e" aria-hidden="true">{KNOW_ICON[m.id] || '💡'}</span>
+      <span class="sh-tile-t">{m.title}</span>
+      <span class="sh-tile-s">{metaOf(m.id).blurb}</span>
+      <span class="sh-tile-m num">{m.seen ? `${m.seen} cartes vues${m.due ? ` · ${m.due} à revoir` : ''}` : 'Découvrir'}</span>
+    </button>
+  );
+  if (uni) return (
+    <main class="page sh-page rise">
+      <button class="link-btn" onClick={() => setSub(null)}>← Apprendre</button>
+      <h1 class="sh-h1">{uni.t}</h1>
+      <p class="sh-lead">{uni.s}.</p>
+      <div class="sh-grid" style="margin-top:22px">{uni.list.map(modTile)}</div>
+    </main>
+  );
   const started = langs.filter((l) => l.known), dueL = started.reduce((a, l) => a + l.due, 0);
   return (
     <main class="page sh-page rise">
       <h1 class="sh-h1">Apprendre</h1>
       <Recent items={recentItems(4).filter((r) => r.kind !== 'prog')} onOpen={openRecent(go)} />
-      <h2 class="sh-h2" style="margin-top:26px">Domaines</h2>
+      <h2 class="sh-h2" style="margin-top:26px">Univers</h2>
       <div class="sh-grid">
         <button class="paper sh-tile sh-tile-langs" onClick={() => setSub('langs')}>
           <span class="sh-flags">{langs.map((l) => <Flag code={l.code} size={20} />)}</span>
@@ -471,14 +503,14 @@ function Learn({ know, setKnow, go }) {
           <span class="sh-tile-s">Suédois, russe, français, italien, espagnol, chinois, anglais</span>
           <span class="sh-tile-m num">{started.length ? `${started.length} commencée${started.length > 1 ? 's' : ''}${dueL ? ` · ${dueL} mot${dueL > 1 ? 's' : ''} à revoir` : ''}` : '7 langues'}</span>
         </button>
-        {mods.map((m) => (
-          <button class="paper sh-tile" onClick={() => { track('open', { id: 'know:' + m.id, dom: 'savoir' }); setKnow(m.id); }}>
-            <span class="sh-tile-e" aria-hidden="true">{KNOW_ICON[m.id] || '💡'}</span>
-            <span class="sh-tile-t">{m.title}</span>
-            <span class="sh-tile-s">{metaOf(m.id).blurb}</span>
-            <span class="sh-tile-m num">{m.seen ? `${m.seen} cartes vues${m.due ? ` · ${m.due} à revoir` : ''}` : 'Découvrir'}</span>
+        {unis.map((u) => { const seen = u.list.reduce((a, m) => a + (m.seen || 0), 0), due = u.list.reduce((a, m) => a + (m.due || 0), 0); return (
+          <button class="paper sh-tile sh-tile-uni" data-u={u.id} onClick={() => setSub(u.id)}>
+            <span class="sh-tile-e" aria-hidden="true">{u.e || '💡'}</span>
+            <span class="sh-tile-t">{u.t}</span>
+            <span class="sh-tile-s">{u.s}</span>
+            <span class="sh-tile-m num">{seen ? `${seen} cartes vues${due ? ` · ${due} à revoir` : ''}` : `${u.list.length} partie${u.list.length > 1 ? 's' : ''}`}</span>
           </button>
-        ))}
+        ); })}
       </div>
     </main>
   );
@@ -490,7 +522,7 @@ function EngineBox({ profile, set }) {
   const v2 = engineOf(profile) !== 'v1';
   const u = v2 ? understood(profile) : null;
   const pk = v2 ? cravingPeaks().peaks : [];
-  const mrt = engineOf(profile) === 'v3' ? mrtSummary() : null;
+  const mrt = ['v3', 'v4'].includes(engineOf(profile)) ? mrtSummary() : null;
   const rem = v2 ? peakReminder(profile) : null;
   return (
     <section class="paper sh-box sh-engine"><h2 class="sh-h2">Les propositions</h2>
