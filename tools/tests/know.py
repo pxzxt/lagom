@@ -15,6 +15,7 @@ with sync_playwright() as p:
             key=kick.split('·')[0].strip(); 
             if key not in seen: pg.screenshot(path=f'/tmp/shots/know-{mod}-{len(seen)}.png')
             seen[key]=seen.get(key,0)+1
+            if pg.locator('.know-guess-k').count(): pg.get_by_role('button', name='Je ne sais pas, montre-moi').click(); pg.wait_for_timeout(150)  # tâche 5b : deviner d'abord
             if pg.get_by_role('button', name="J'ai retenu").count(): pg.get_by_role('button', name="J'ai retenu").click()
             elif pg.get_by_role('button', name='Voir la réponse').count(): pg.get_by_role('button', name='Voir la réponse').click(); pg.wait_for_timeout(150); pg.get_by_role('button', name='Je savais').click()
             else:

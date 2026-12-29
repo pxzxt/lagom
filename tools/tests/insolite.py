@@ -33,6 +33,7 @@ with sync_playwright() as p:
     for k in range(14):
         if pg.locator('.stage button.choice:not([disabled])').count():
             pg.screenshot(path='/tmp/shots/insolite-phone-q.png'); break
+        if pg.locator('.know-guess-k').count(): pg.get_by_role('button', name='Je ne sais pas, montre-moi').click(); pg.wait_for_timeout(150)  # tâche 5b : deviner d'abord
         if pg.get_by_role('button', name="J'ai retenu").count(): pg.get_by_role('button', name="J'ai retenu").click()
         elif pg.get_by_role('button', name=re.compile('Continuer')).count(): pg.get_by_role('button', name=re.compile('Continuer')).click()
         pg.wait_for_timeout(200)

@@ -13,6 +13,7 @@ import { Surprise } from './surprise.jsx';
 import { trackAnswer, track, onceEvery, knowLevel } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
 import { pickDo, acceptDo } from './transfer.js';
+import { curioCond, logCurio } from './curiosity.js';
 
 export const MODULES = INDEX;
 const files = import.meta.glob('./know-*.json');
@@ -143,14 +144,34 @@ function Pic({ c }) {
 const Note = ({ children, ok, src }) => <div class="rise know-note" style={ok === false ? 'border-color:var(--wrong-soft)' : ''}>{children}{src && <span class="know-src">Source : {src}. Ne remplace pas une formation avec un moniteur.</span>}</div>;
 const yearText = (y) => (y < 0 ? `${-y} av. J.-C.` : String(y));
 
+// Tâche 5b : deviner avant de voir la réponse (une carte sur deux, tirage stable, voir src/curiosity.js)
+function Guess({ c, deck, onReveal }) {
+  const opts = useMemo(() => [c.a, ...(c.wrong || [])].map((o) => [Math.random(), o]).sort((x, y) => x[0] - y[0]).map((x) => x[1]), [c.id]);
+  return (
+    <div class="stage know-stage">
+      <p class="know-kicker">Nouveau · {deck ? deck.title : ''}</p>
+      <Pic c={c} />
+      <h1 class="know-q">{c.q}</h1>
+      <p class="know-sub know-guess-k">À ton avis ? Devine avant de voir la réponse : même une erreur aide à mieux retenir.</p>
+      <Choices options={opts} right={c.a} picked={null} onPick={(o) => onReveal(o)} />
+      <button class="btn btn-ghost" style="margin-top:12px" onClick={() => onReveal('')}>Je ne sais pas, montre-moi</button>
+    </div>
+  );
+}
+
 function Learn({ c, mod, onNext }) {
   const deck = mod.decks.find((d) => d.id === c.deck);
   const [more] = useState(() => onceEvery('more-card', 4));
+  const key = 'know:' + mod.id + ':' + c.id;
+  const [cond] = useState(() => (c.type === 'fact' && c.q && c.a && (c.wrong || []).length ? curioCond(key) : null));
+  const [guess, setGuess] = useState(null); // null : pas encore deviné ; '' : « je ne sais pas »
+  useEffect(() => { if (cond === 'plain') logCurio(key, 'plain'); }, []);
+  if (cond === 'guess' && guess === null) return <Guess c={c} deck={deck} onReveal={(o) => { logCurio(key, 'guess', { guessed: !!o, ok: o === c.a }); setGuess(o); }} />;
   return (
     <div class="stage know-stage">
       <p class="know-kicker">Nouveau · {deck ? deck.title : ''}</p>
       {c.type === 'date' && <><p class="know-year">{Math.abs(c.year)}{c.year < 0 && <span class="know-era">av. J.-C.</span>}</p><h1 class="know-big">{c.event}</h1>{c.note && <p class="know-sub">{c.note}</p>}</>}
-      {c.type === 'fact' && <><Pic c={c} /><h1 class="know-q">{c.q}</h1><p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
+      {c.type === 'fact' && <><Pic c={c} /><h1 class="know-q">{c.q}</h1>{guess != null && <p class="know-guess-r" data-ok={String(guess === c.a)}>{guess === c.a ? 'Bien vu !' : guess ? `Tu pensais : ${guess}. Voici la réponse :` : 'Voici la réponse :'}</p>}<p class="know-answer">{c.a}</p>{c.note && <p class="know-sub">{c.note}</p>}</>}
       {c.type === 'concept' && <>
         <Pic c={c} />
         <h1 class="know-big">{c.name}</h1>

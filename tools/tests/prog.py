@@ -12,6 +12,7 @@ with sync_playwright() as p:
     n=0
     for k in range(40):
         if n>=3: break
+        if pg.locator('.know-guess-k').count(): pg.get_by_role('button', name='Je ne sais pas, montre-moi').click(); pg.wait_for_timeout(150)  # tâche 5b : deviner d'abord
         if pg.get_by_role('button', name="J'ai retenu").count(): pg.get_by_role('button', name="J'ai retenu").click(); n+=1
         elif pg.get_by_role('button', name='Voir la réponse').count(): pg.get_by_role('button', name='Voir la réponse').click(); pg.wait_for_timeout(100); pg.get_by_role('button', name='Je savais').click(); n+=1
         else:

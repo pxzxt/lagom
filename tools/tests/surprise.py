@@ -10,6 +10,7 @@ def know_round(pg):
     for k in range(80):
         if pg.get_by_text('Bien joué.').count(): return True
         if pg.locator('.sp-gift').count(): errors.append('surprise visible pendant la session')
+        if pg.locator('.know-guess-k').count(): pg.get_by_role('button', name='Je ne sais pas, montre-moi').click(); pg.wait_for_timeout(150)  # tâche 5b : deviner d'abord
         if pg.get_by_role('button', name="J'ai retenu").count(): pg.get_by_role('button', name="J'ai retenu").click()
         elif pg.get_by_role('button', name='Voir la réponse').count(): pg.get_by_role('button', name='Voir la réponse').click(); pg.wait_for_timeout(150); pg.get_by_role('button', name='Je savais').click()
         else:

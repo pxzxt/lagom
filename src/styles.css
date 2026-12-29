@@ -877,3 +877,8 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .know-do-t { margin: 0; font-size: 18px; line-height: 1.4; font-family: var(--serif); }
 .know-do-s { margin: 8px 0 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
 .know-do-b { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Tâche 5b : deviner avant de voir */
+.know-guess-k { font-size: 17px; }
+.know-guess-r { margin: 14px 0 0; font-size: 15px; font-weight: 600; color: var(--muted); }
+.know-guess-r[data-ok="true"] { color: var(--sage, #5f7f67); }
