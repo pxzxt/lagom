@@ -31,6 +31,7 @@ import { Labo } from './labo.jsx';
 import { PrivacyScreen, TestersScreen } from './privacy.jsx';
 import { GuideSays } from './guide.jsx';
 import { SleepEntry, MorningEntry } from './sleepmode.jsx';
+import { MissionSteps, MissionReward } from './mission.jsx';
 import { proposeSit } from './guide.js';
 import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
@@ -149,6 +150,7 @@ function AskProfile({ profile, setProfile }) {
 function Challenge({ profile, setProfile }) {
   const [shift, setShift] = useState(0);
   const [why, setWhy] = useState(false);
+  const [won, setWon] = useState(null); // la mission tout juste accomplie (tâche 17)
   const [, redraw] = useState(0);
   if (PROFILE_QS.some((x) => !profile[x.k])) return <AskProfile profile={profile} setProfile={setProfile} />;
   const c = dailyChallenge(profile, shift);
@@ -157,11 +159,13 @@ function Challenge({ profile, setProfile }) {
   const other = () => { setShift(shift + 1); setWhy(false); };
   return (
     <div class="sh-ch rise" key={c.id}>
+      {won && won.id !== c.id && <><MissionReward c={won} /><p class="ms-next">Ta prochaine mission, quand tu veux :</p></>}
       <div class="sh-ch-head"><span class="sh-emoji sh-ic-ch"><Icon name={CH_IC[c.dom] || 'sparkle'} size={34} /></span><span class="sh-lv" aria-label={`Niveau ${c.lv} sur 3`}>{[1, 2, 3].map((i) => <i class={i <= c.lv ? 'on' : ''} />)}</span></div>
       <p class="sh-challenge-t">{c.text}</p>
       {why ? <p class="sh-why-open">{c.why}</p> : <button class="link-btn sh-why-btn" onClick={() => setWhy(true)}>Pourquoi ?</button>}
-      {done ? <p class="sh-note">{IC.check} Relevé. Le prochain sera un cran au-dessus si tu enchaînes.</p> : (
-        <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom, lv: c.lv }); redraw((x) => x + 1); }}>C’est fait</button>
+      {!done && <MissionSteps c={c} profile={profile} />}
+      {done ? <>{won ? <MissionReward c={c} /> : null}<p class="sh-note">{IC.check} Relevé. Le prochain sera un cran au-dessus si tu enchaînes.</p></> : (
+        <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom, lv: c.lv }); setWon(c); redraw((x) => x + 1); }}>Mission accomplie</button>
           <button class="btn btn-ghost btn-small" onClick={() => { track('challenge-no', { id: c.id, dom: c.dom, lv: c.lv }); other(); }}>Pas pour moi</button>
           <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); other(); }}>Un autre</button>
           <PlanButton item={{ id: c.id, title: c.text, min: 15, dom: c.dom }} profile={profile} />

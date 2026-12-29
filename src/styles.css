@@ -986,3 +986,18 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sm-n { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent, #8b2e24); color: #fff; font-weight: 700; font-size: 14px; }
 .sm-word { font-weight: 700; font-size: 18px; }
 @media (prefers-reduced-motion: reduce) { .sm-circle, .sm-circle.in, .sm-circle.out { transition: none; transform: scale(.8); } .sm-text p { transition: none; } }
+
+/* Tâche 17 : missions */
+.ms { margin: 12px 0 4px; padding: 12px 14px; border-radius: 14px; background: var(--stone, #efeee8); }
+.ms-k { margin: 0 0 8px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.ms-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ms-steps label { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4; cursor: pointer; min-height: 32px; }
+.ms-steps input { width: 20px; height: 20px; margin: 1px 0 0; flex: none; accent-color: var(--accent, #8b2e24); }
+.ms-steps label.on span { color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(0,0,0,.25); }
+.ms-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+.ms-timer-run, .ms-timer-done { margin: 0; font-size: 15px; font-weight: 600; }
+.ms-photo { display: block; margin-top: 10px; max-width: 100%; max-height: 220px; border-radius: 12px; object-fit: cover; }
+.ms-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+.ms-reward { margin: 10px 0; }
+.ms-win { margin: 0 0 8px; font-size: 15px; }
+.ms-next { margin: 4px 0 8px; font-size: 14px; color: var(--muted); }

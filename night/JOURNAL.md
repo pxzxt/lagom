@@ -356,3 +356,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : « déverrouillage progressif » = au moins 3 jours d'usage différents dans le journal local (pas de module reveal.js existant). La lecture à voix haute utilise la langue en cours (`savedLang()`), comme le reste de l'app. Pas de chiffre de santé : la respiration est décrite comme un rythme lent, sans promesse.
 - Exécuté : build OK ; sleepmode.py, shell.py, bedtime.py, feed.py errors [].
 - Reste : la synthèse vocale n'est pas testable sans voix dans Chrome sans écran (le bouton est vérifié, pas le son) ; Tova pourrait dire une phrase dans ces deux écrans.
+
+## 29/12/2026 14:53 → 14:58 — tâche 17 (missions)
+- Fait : `src/missions.js` (étapes des 43 défis), `src/mission.jsx` (étapes, minuteur, photo, récompense), branchement dans le défi du jour (shell.jsx), styles `.ms-*`, test `tools/tests/mission.py`.
+- Constat : après un défi relevé, `dailyChallenge()` l'exclut aussitôt (30 jours) et en montre un autre ; l'ancien message « Relevé… » ne s'affichait donc presque jamais. La récompense est gardée en mémoire et s'affiche au-dessus de la mission suivante. Pas touché à la logique de choix des défis.
+- Exécuté : build OK ; mission.py, foryou.py, plan.py, goal.py, shell.py errors [].
+- Reste : les défis envoyés par un ami (circle.jsx) n'ont pas encore les étapes ; les photos-souvenirs ne sont pas encore dans l'export (comme les photos de la marche d'émerveillement, IndexedDB).
