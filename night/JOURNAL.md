@@ -368,3 +368,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : sons coupés par défaut (la consigne dit « coupés si le téléphone est en silencieux quand c'est détectable » ; sur le web ça ne l'est pas, donc on ne sonne pas sans accord). Pas de fichier audio : notes synthétisées, rien à télécharger.
 - Exécuté : build OK ; celebrate.py, goal.py, surprise.py, shell.py errors [].
 - Reste : les fins d'activités du catalogue (minuteur « J'ai fini » sur Maintenant) n'ont pas l'écran de fin commun, donc pas d'animation ; à brancher si on veut.
+
+## 29/12/2026 15:25 — fin de session de jour (14, 15, 16, 17, 18)
+- Suite complète lancée une fois en fin de session (15:03 → 15:24) : 52 scripts .py de tools/tests (tous sauf know.py, full.py et frsess.py, dont les nouveaux privacy, guide, sleepmode, mission, celebrate) avec errors [] ; know.py sur quotidien, culture, insolite et networking errors [] ; 13 .mjs (dont guide.mjs, nouveau) errors [] ; country.mjs exit 0 ; `engine-golden.mjs --check` exit 0.
+- Déploiement : run GitHub Actions 52536705766 (commit a52afcb, tâche 18) : build success, deploy success. Le site n'est pas joignable depuis la machine de la session (proxy), donc pas de capture du site en ligne.
+- Note : l'outil add_repo n'existait pas dans cette session ; le dépôt était déjà cloné et accessible.
+- Pas commencé la tâche 19 (parcours avec destination) : trop gros pour les 20 minutes restantes. Prochaine tâche libre : 19.
