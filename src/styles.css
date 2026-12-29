@@ -916,3 +916,9 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .cc-gauge i { display: block; height: 100%; background: var(--sage); border-radius: 6px; transition: width .4s var(--ease-out); }
 @media (prefers-reduced-motion: reduce) { .cc-gauge i { transition: none; } }
 .cc .sh-field + .btn { margin-top: 12px; }
+/* Tâche 7b : ligues */
+.lg-levels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.lg-lv { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; background: var(--paper-2); font-size: 14px; color: var(--ink-2); }
+.lg-lv i { font-style: normal; font-weight: 700; color: var(--sage); font-size: 12px; }
+.lg-leave { display: block; margin-top: 12px; }
+.lg-rows li.lg-up em { color: var(--sage); }

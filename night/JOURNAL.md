@@ -295,3 +295,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : le plafond s'applique au total du jour (pas seulement aux minutes) pour qu'aucun bonus ne récompense l'excès ; pas d'événement de partage ni d'ajout d'ami (aucun nouvel envoi) ; l'ami n'est ajouté qu'après un clic ; la ligue de niveau (7b) reste à faire.
 - Exécuté : build OK ; `tools/tests/circle.py` (nouveau) errors [] ; shell, auto, weekcard, duel, surprise errors []. Captures : circle-moi-phone/ipad, circle-inv-*, circle-now-*, circle-defi-phone.
 - Reste : mettre les points sur la carte du bilan (6) si Tyvan le veut ; le lien ne prouve rien (un ami peut modifier ses points à la main), acceptable entre amis.
+
+## 29/12/2026 13:51 → 13:53 — tâche 7b (ligues prêtes pour le serveur)
+- Fait : `src/league.js` (logique), `src/league.jsx` (« Ma ligue » dans Moi, sans concurrent), `night/LIGUES-SERVEUR.md` (API, UE, consentement, bien-être).
+- Choix : aucun appel réseau ; les données de test ne vivent que dans `tools/tests/league.mjs` ; la vue avec classement (`LeagueView`) n'apparaît que si `LEAGUE_SERVER` est défini.
+- Exécuté : build OK ; `league.mjs` errors [] ; `league_ui.py` errors [] ; shell errors [].
+- Reste : décision de Tyvan sur l'envoi vers un serveur (voir LIGUES-SERVEUR.md).

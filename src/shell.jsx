@@ -7,6 +7,7 @@ import { BundleNow, BundleBox } from './bundle.jsx';
 import { WonderNow } from './wonder.jsx';
 import { WeekCardBox, WeekCardNow } from './weekcard.jsx';
 import { CircleBox, CircleNow, ShareChallenge } from './circle.jsx';
+import { LeagueBox } from './league.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -676,6 +677,7 @@ function Me({ profile, setProfile }) {
       </section>
       <WeekCardBox />
       <CircleBox />
+      <LeagueBox />
       <BundleBox />
       {learnt(profile).length > 0 && <section class="paper sh-box">
         <h2 class="sh-h2">Ce que Lagom a compris de toi</h2>
