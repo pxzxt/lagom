@@ -1,1 +1,1219 @@
-{"id":"quotidien","title":"Vie quotidienne","blurb":"Démarches, réclamations, parler au quotidien, papiers, cuisine sans risque, organisation et urgences : les règles utiles que personne ne nous apprend.","decks":[{"id":"papiers","title":"Les papiers à garder"},{"id":"cuisine","title":"Cuisiner et conserver sans risque"},{"id":"orga","title":"S'organiser sans s'épuiser"},{"id":"urgences","title":"Urgences et maison"},{"id":"admin","title":"Démarches et réclamations"},{"id":"parole","title":"Parler au quotidien"}],"cards":[{"type":"fact","q":"Combien de temps garder ses bulletins de salaire ?","a":"Jusqu'à la liquidation de sa retraite","wrong":["1 an","5 ans","10 ans"],"note":"Ils servent à prouver ses droits au moment de calculer la retraite (source : service-public.gouv.fr).","deck":"papiers","id":"papiers-9e450b3a","cc":["FR"]},{"type":"fact","q":"Combien de temps garder ses factures d'électricité, de gaz et d'eau ?","a":"5 ans","wrong":["6 mois","1 an","À vie"],"note":"C'est le délai pour contester une facture auprès du fournisseur.","deck":"papiers","id":"papiers-e0345834","cc":["FR"]},{"type":"fact","q":"Combien de temps garder ses factures de téléphone et d'internet ?","a":"1 an","wrong":["1 mois","5 ans","10 ans"],"note":"Un an suffit pour ces abonnements.","deck":"papiers","id":"papiers-87830ec4","cc":["FR"]},{"type":"fact","q":"Combien de temps garder ses quittances de loyer, son bail et l'état des lieux ?","a":"3 ans après la fin de la location","wrong":["Jusqu'au premier loyer suivant","1 an après l'entrée","10 ans"],"note":"Le délai est le même pour un logement vide ou meublé.","deck":"papiers","id":"papiers-7d9effff","cc":["FR"]},{"type":"fact","q":"Combien de temps garder les factures de gros travaux dans son logement ?","a":"10 ans","wrong":["1 an","2 ans","5 ans"],"note":"Les gros travaux sont couverts par une garantie de dix ans.","deck":"papiers","id":"papiers-eb897abb","cc":["FR"]},{"type":"concept","name":"Combien de temps garder ses papiers","def":"Chaque pays fixe ses propres durées de conservation : factures, salaire, impôts, bail.","ex":"Une facture de travaux peut servir de preuve des années plus tard, pour une garantie ou une vente.","tip":"Vérifie les durées sur {site}, puis note-les sur la première page de chaque dossier.","deck":"papiers","id":"papiers-pays-01","notcc":["FR"]},{"type":"concept","name":"Durées minimales","def":"Les durées de conservation sont des minimums indicatifs : un document peut servir de preuve plus longtemps selon la situation.","ex":"Un contrat de travail sert encore au moment de la retraite.","tip":"En cas de doute, le simulateur de service-public.gouv.fr donne la durée pour chaque document.","deck":"papiers","id":"papiers-57ccfb68"},{"type":"steps","name":"Classer ses papiers en 20 minutes","steps":["Créer un dossier par grand thème : travail, logement, impôts, santé, banque, véhicule","Mettre dans chaque dossier une chemise par année","Jeter ce qui a dépassé sa durée de conservation","Scanner les documents importants dans un dossier sécurisé","Noter dans l'agenda une séance de tri par an"],"note":"Un document électronique a la même valeur de durée de conservation qu'un papier.","deck":"papiers","id":"papiers-1134280e"},{"type":"fact","q":"Quelle température viser dans la zone la plus froide du réfrigérateur ?","a":"Entre 0 et 4 °C","wrong":["Entre 6 et 8 °C","10 °C","-2 °C"],"note":"En dessous de 4 °C, la plupart des bactéries dangereuses se multiplient très lentement (Anses).","deck":"cuisine","id":"cuisine-17cc4116"},{"type":"fact","q":"Quelle est la température moyenne réelle des réfrigérateurs domestiques en Europe, d'après l'Anses ?","a":"Environ 6,4 °C","wrong":["Environ 2 °C","Environ 4 °C","Environ 10 °C"],"note":"Beaucoup de frigos sont trop chauds : un thermomètre ou la pastille témoin permet de vérifier.","deck":"cuisine","id":"cuisine-d2263e96"},{"type":"fact","q":"Combien de temps peut-on laisser un plat cuisiné à température ambiante avant de le mettre au frigo ?","a":"2 heures au maximum","wrong":["Toute la nuit","6 heures","24 heures"],"note":"Au-delà, certaines bactéries se multiplient et produisent des toxines que la cuisson ne détruit pas toujours.","deck":"cuisine","id":"cuisine-0f5e9a70"},{"type":"fact","q":"Dans quel délai manger un plat fait maison conservé au réfrigérateur ?","a":"Dans les 3 jours","wrong":["Dans la semaine","Dans le mois","Quand il sent mauvais"],"note":"L'odeur ne suffit pas : certains microbes dangereux ne changent ni le goût ni l'odeur.","deck":"cuisine","id":"cuisine-bc085f73"},{"type":"fact","q":"Un aliment décongelé peut-il être recongelé tel quel ?","a":"Non, on le consomme dans les 3 jours","wrong":["Oui, sans limite","Oui, deux fois","Oui, s'il est encore froid"],"note":"Après cuisson, un plat préparé avec un aliment décongelé peut en revanche être congelé.","deck":"cuisine","id":"cuisine-8ca116bd"},{"type":"concept","name":"Refroidir vite les grandes quantités","def":"Un grand plat chaud refroidit lentement au cœur, ce qui laisse le temps aux microbes de se multiplier.","ex":"Une marmite de 3 litres de soupe : on la répartit dans plusieurs petites boîtes avant de la mettre au froid.","tip":"Petites portions, couvercle mis quand c'est tiède, au frigo avant 2 heures.","deck":"cuisine","id":"cuisine-badee4aa"},{"type":"fact","q":"À quelle température à cœur une cuisson élimine-t-elle la majorité des microbes dangereux ?","a":"70 °C","wrong":["40 °C","50 °C","100 °C pendant une heure"],"note":"C'est le repère de l'Anses pour la cuisson des aliments.","deck":"cuisine","id":"cuisine-e686eccb"},{"type":"concept","name":"Zone la plus froide","def":"L'endroit du réfrigérateur où la température est la plus basse : il dépend du modèle, la notice l'indique.","ex":"On y range viandes, poissons, plats cuisinés et restes.","tip":"Ne surcharge pas le frigo : l'air froid doit circuler.","deck":"cuisine","id":"cuisine-53814934"},{"type":"case","text":"Après un dîner, Yanis laisse la casserole de riz sur la plaque toute la nuit et la met au frigo le matin.","answer":"Refroidir vite les grandes quantités","note":"Plus de 2 heures à température ambiante : des bactéries ont pu produire des toxines que le réchauffage ne détruit pas.","deck":"cuisine","id":"cuisine-964d82ca"},{"type":"concept","name":"Règle des deux minutes","def":"Si une tâche prend moins de deux minutes, on la fait tout de suite au lieu de la noter.","ex":"Répondre à un message simple, ranger une facture, sortir la poubelle.","tip":"Popularisée par David Allen : elle évite que les petites choses s'accumulent dans la tête.","deck":"orga","id":"orga-2aa11e39"},{"type":"concept","name":"Trois priorités par jour","def":"Choisir chaque soir ou chaque matin les trois choses qui comptent vraiment pour la journée.","ex":"Appeler le notaire, finir la présentation, aller courir.","tip":"Le reste est du bonus : une journée réussie, c'est d'abord ces trois-là.","deck":"orga","id":"orga-bc8f6e95"},{"type":"concept","name":"Bloquer du temps","def":"Mettre dans l'agenda un créneau pour une tâche importante, comme un rendez-vous avec soi-même.","ex":"Mardi 9 h – 10 h : rédiger le dossier, téléphone dans une autre pièce.","tip":"Ce qui n'a pas de place dans l'agenda se fait rarement.","deck":"orga","id":"orga-ddea6b66"},{"type":"concept","name":"Tâches regroupées","def":"Faire d'affilée les tâches de même nature pour ne pas changer de contexte toutes les dix minutes.","ex":"Tous les appels entre 17 h et 17 h 30, tous les mails à 11 h et 16 h.","tip":"Chaque changement de tâche coûte de l'attention.","deck":"orga","id":"orga-ab925e80"},{"type":"steps","name":"Préparer sa journée de demain","steps":["Regarder l'agenda de demain","Choisir trois priorités","Les placer dans des créneaux précis","Préparer ce qu'il faut (affaires, documents, tenue de sport)","Fermer la journée en notant ce qui reste"],"note":"Cinq minutes le soir évitent de démarrer la journée en mode réactif.","deck":"orga","id":"orga-c3847ce4"},{"type":"case","text":"Sarah note dans sa liste « répondre à Paul » alors que la réponse tient en une phrase.","answer":"Règle des deux minutes","note":"La noter prend presque autant de temps que la faire, et la tâche reste dans sa tête.","deck":"orga","id":"orga-0351436e"},{"type":"fact","q":"Quel est le numéro d'urgence européen, valable partout dans l'Union européenne ?","a":"112","wrong":["911","15","999"],"note":"Il est gratuit et fonctionne dans tous les pays de l'Union européenne. En Amérique du Nord, c’est le 911.","deck":"urgences","id":"urgences-08cb5c26"},{"type":"fact","q":"En Suisse, quel numéro appeler pour une ambulance ?","a":"144","wrong":["117","118","15"],"note":"Le 117 est la police, le 118 les pompiers, le 145 Tox Info Suisse ; le 112 marche aussi (source : ch.ch).","deck":"urgences","id":"urgences-ch-01","cc":["CH"]},{"type":"fact","q":"En Suisse, quel numéro appeler en cas d’intoxication ?","a":"145 (Tox Info Suisse)","wrong":["144","117","143"],"note":"Le 143 est La Main Tendue, une ligne d’écoute (source : ch.ch).","deck":"urgences","id":"urgences-ch-02","cc":["CH"]},{"type":"fact","q":"En Belgique, quel numéro appeler pour une ambulance ou les pompiers ?","a":"112","wrong":["101","15","144"],"note":"Pour la police, mieux vaut appeler directement le 101 : sinon le 112 transfère l’appel et on perd du temps (source : police.be).","deck":"urgences","id":"urgences-be-01","cc":["BE"]},{"type":"fact","q":"Au Canada, quel numéro appeler pour la police, les pompiers ou une ambulance ?","a":"911","wrong":["112","999","15"],"note":"Un seul numéro pour toutes les urgences, partout au Canada et aux États-Unis.","deck":"urgences","id":"urgences-ca-01","cc":["CA"]},{"type":"fact","q":"Au Luxembourg, quel numéro appeler pour une ambulance ou les pompiers ?","a":"112","wrong":["113","15","144"],"note":"Le 113 est la police.","deck":"urgences","id":"urgences-lu-01","cc":["LU"]},{"type":"concept","name":"Ton numéro d’urgence","def":"Pour une ambulance, les pompiers ou la police, appelle {urgence}.","ex":"Il est gratuit et fonctionne même sans crédit sur le téléphone.","tip":"Enregistre-le aujourd’hui dans tes favoris, avec le centre antipoison.","deck":"urgences","id":"urgences-any-01","notcc":["FR","CH","BE","LU","CA"]},{"type":"fact","q":"En France, quel numéro appeler pour une urgence médicale (SAMU) ?","a":"15","wrong":["17","18","3615"],"note":"Le 17 est la police ou la gendarmerie, le 18 les pompiers.","deck":"urgences","id":"urgences-9917a189","cc":["FR"]},{"type":"fact","q":"En France, quel numéro permet de joindre les urgences par SMS quand on ne peut pas parler ou entendre ?","a":"114","wrong":["112","15","118 218"],"note":"Le 114 est destiné aux personnes sourdes ou malentendantes, et à celles qui ne peuvent pas parler sans danger.","deck":"urgences","id":"urgences-4507332f","cc":["FR"]},{"type":"fact","q":"Depuis quand le détecteur de fumée est-il obligatoire dans tous les logements en France ?","a":"Depuis 2015","wrong":["Depuis 1990","Depuis 2024","Il n'est pas obligatoire"],"note":"Au moins un détecteur par logement, à tester régulièrement avec son bouton.","deck":"urgences","id":"urgences-61934d30","cc":["FR"]},{"type":"steps","name":"Que faire en cas d'incendie chez soi","steps":["Fermer la porte de la pièce en feu","Sortir et faire sortir tout le monde, sans prendre l'ascenseur","Appeler {pompiers} une fois dehors","Si la fumée bloque l'escalier, rester dans un logement, fermer la porte et la calfeutrer avec des linges mouillés","Se signaler à la fenêtre"],"note":"La fumée tue plus que les flammes : une porte fermée la retient.","deck":"urgences","id":"urgences-a436f542"},{"type":"concept","name":"Coupures d'urgence","def":"Savoir où se trouvent le disjoncteur, le robinet d'arrivée d'eau et le robinet de gaz de son logement.","ex":"Une fuite sous l'évier : on coupe l'arrivée d'eau en dix secondes au lieu d'inonder le voisin.","tip":"Repère-les aujourd'hui, avant d'en avoir besoin.","deck":"urgences","id":"urgences-56421404"},{"type":"concept","name":"Garder une trace écrite","def":"Un appel ne laisse aucune preuve. Ce qui compte dans un litige, c’est ce qui est écrit et daté.","ex":"Après un appel au service client, envoyer un court e-mail : « Suite à notre appel de ce jour, vous m’avez confirmé le remboursement sous 14 jours. »","tip":"Pour un envoi important, choisis un envoi qui prouve la date et la réception (en France, la lettre recommandée avec accusé de réception).","deck":"admin","id":"admin-01"},{"type":"steps","name":"Écrire une réclamation qui aboutit","steps":["Une ligne d’objet claire avec ton numéro de client ou de commande","Les faits, datés, en trois phrases maximum","Ce que tu demandes exactement (remboursement, réparation, montant)","Un délai de réponse raisonnable (par exemple 15 jours)","Les pièces jointes : facture, photos, échanges précédents"],"deck":"admin","id":"admin-02"},{"type":"concept","name":"Faux sites officiels","def":"Des sites imitent les services publics pour faire payer des démarches qui sont gratuites ou bien moins chères sur le site officiel.","ex":"Une demande d’extrait d’acte facturée 40 € sur un site au nom proche de l’administration.","tip":"Passe par {site} et vérifie l’adresse avant de payer quoi que ce soit.","deck":"admin","id":"admin-03"},{"type":"case","text":"Le fournisseur internet de Léa promet au téléphone un geste commercial, puis rien n’arrive. Elle n’a aucune preuve de l’appel.","answer":"Garder une trace écrite","note":"Un e-mail récapitulatif juste après l’appel aurait daté et prouvé la promesse.","deck":"admin","id":"admin-04"},{"type":"concept","name":"Un dossier « à traiter »","def":"Tout courrier ou e-mail qui demande une action va dans un seul endroit, vidé une fois par semaine.","ex":"Une bannette sur le bureau et un dossier « À traiter » dans la boîte mail, vidés le dimanche en 20 minutes.","tip":"Les papiers égarés coûtent plus cher que ceux traités en retard : un seul endroit suffit.","deck":"admin","id":"admin-05"},{"type":"fact","q":"Après un appel où un service promet quelque chose, quel est le meilleur réflexe ?","a":"Envoyer un e-mail qui résume la promesse et sa date","wrong":["Rappeler chaque jour","Attendre sans rien faire","Noter l’heure de l’appel sur un post-it"],"note":"L’écrit daté devient la preuve si la promesse n’est pas tenue.","deck":"admin","id":"admin-06"},{"type":"fact","q":"Un site te fait payer une démarche administrative courante. Que vérifier en premier ?","a":"Que c’est bien le site officiel, où elle est souvent gratuite","wrong":["Que le site a un beau logo","Que le prix est en promotion","Rien : tous les sites se valent"],"note":"Les copies de sites publics font payer des services gratuits ou facturent des « frais de dossier ».","deck":"admin","id":"admin-07"},{"type":"fact","q":"Combien de temps peut-on laisser un plat cuisiné à température ambiante ?","a":"2 heures au maximum, 1 heure s’il fait plus de 32 °C","wrong":["Toute la journée s’il est couvert","6 heures","Aucune limite s’il a bien cuit"],"note":"Entre 4 et 60 °C, les bactéries se multiplient vite, jusqu’à doubler en 20 minutes (source : USDA).","deck":"cuisine","id":"cuisine-x1"},{"type":"fact","q":"Faut-il laver un poulet cru avant de le cuire ?","a":"Non : l’eau projette les bactéries dans la cuisine","wrong":["Oui, à l’eau chaude","Oui, avec du vinaigre","Oui, sinon il reste des microbes"],"note":"La cuisson tue les bactéries ; le rinçage éclabousse mains, plan de travail et ustensiles (source : Food Standards Agency, Royaume-Uni).","deck":"cuisine","id":"cuisine-x2"},{"type":"concept","name":"Le riz cuit","def":"Le riz cru peut contenir des spores de Bacillus cereus qui survivent à la cuisson et se multiplient si le riz reste tiède.","ex":"Un grand plat de riz laissé refroidir dans la casserole tout l’après-midi.","tip":"Refroidir vite (idéalement en moins d’une heure, étalé), garder au frigo au plus un jour, réchauffer une seule fois jusqu’à ce qu’il fume.","deck":"cuisine","id":"cuisine-x3"},{"type":"concept","name":"Le couvercle","def":"Couvrir la casserole garde la chaleur : l’eau bout plus vite et la cuisson consomme moins.","ex":"Selon l’ADEME, un couvercle fait économiser jusqu’à 25 % d’énergie sur la cuisson.","tip":"Et une casserole du même diamètre que la plaque : trop petite, la chaleur part sur les côtés.","deck":"cuisine","id":"cuisine-x4"},{"type":"case","text":"Après le dîner, Sam laisse le riz dans l’autocuiseur jusqu’au lendemain matin, puis le réchauffe pour son déjeuner.","answer":"Le riz cuit","note":"Le riz doit être refroidi vite et mis au frigo ; sinon les toxines produites ne disparaissent pas au réchauffage.","deck":"cuisine","id":"cuisine-x5"},{"type":"steps","name":"Appeler un service client","steps":["Avant d’appeler : numéro de client, dates et montant sous les yeux","Dire en une phrase le problème et ce que tu veux obtenir","Noter le prénom de la personne et l’heure","Reformuler à la fin ce qui a été promis, avec le délai","Envoyer un e-mail récapitulatif juste après"],"deck":"parole","id":"parole-01"},{"type":"concept","name":"Le disque rayé","def":"Répéter calmement la même demande, avec les mêmes mots, sans se justifier davantage, jusqu’à obtenir une vraie réponse.","ex":"« Je comprends. Ma demande reste le remboursement de la commande 4812. »","tip":"Plus tu argumentes, plus tu ouvres de portes pour te dire non : une phrase courte, répétée, suffit.","deck":"parole","id":"parole-02"},{"type":"concept","name":"Dire non sans se justifier","def":"Un refus court et chaleureux passe mieux qu’une longue excuse, qui invite à négocier.","ex":"« Merci d’avoir pensé à moi, mais je ne pourrai pas cette fois. »","tip":"Un « non » à une demande est un « oui » à ce qui compte pour toi : pas besoin d’inventer une raison.","deck":"parole","id":"parole-03"},{"type":"steps","name":"Faire un toast d’une minute","steps":["Dire qui tu es par rapport à la personne, en une phrase","Raconter une seule anecdote précise et positive","Dire ce que cette anecdote montre de la personne","Souhaiter quelque chose pour la suite","Lever ton verre et dire son prénom"],"deck":"parole","id":"parole-04"},{"type":"steps","name":"Recadrer quelqu’un sans conflit","steps":["Décrire le fait, sans jugement (« La réunion a commencé avec 20 minutes de retard »)","Dire ce que ça te fait ou ce que ça change","Proposer ce que tu souhaites à la place, concrètement","Dire ce que ça apportera aux deux"],"deck":"parole","id":"parole-05"},{"type":"concept","name":"Le message vocal en 20 secondes","def":"Un message vocal efficace se comprend en une écoute : qui, pourquoi, quoi faire.","ex":"« Bonjour, c’est Inès Martin, au sujet du devis du 3 mars. Pouvez-vous me rappeler au 06… ? Je répète : 06… »","tip":"Dis ton numéro lentement, deux fois, au début ou à la fin.","deck":"parole","id":"parole-06"},{"type":"case","text":"Au téléphone, l’opérateur répète que « ce n’est pas possible ». Nora répond chaque fois, calmement : « Je comprends. Je demande la résiliation sans frais, comme le prévoit mon contrat. »","answer":"Le disque rayé","note":"Elle ne se justifie pas plus et ne change pas de sujet : la demande reste claire.","deck":"parole","id":"parole-07"},{"type":"case","text":"Un collègue demande à Tom de reprendre son dossier ce week-end. Tom répond : « Merci de me faire confiance, mais je ne pourrai pas. »","answer":"Dire non sans se justifier","note":"Court, poli, sans excuse inventée : le refus est net et la relation reste bonne.","deck":"parole","id":"parole-08"}],"tipLabel":"À retenir"}
+{
+"id": "quotidien",
+"title": "Vie quotidienne",
+"blurb": "Démarches, réclamations, parler au quotidien, papiers, cuisine sans risque, organisation et urgences : les règles utiles que personne ne nous apprend.",
+"decks": [
+{
+"id": "papiers",
+"title": "Les papiers à garder"
+},
+{
+"id": "cuisine",
+"title": "Cuisiner et conserver sans risque"
+},
+{
+"id": "orga",
+"title": "S'organiser sans s'épuiser"
+},
+{
+"id": "urgences",
+"title": "Urgences et maison"
+},
+{
+"id": "admin",
+"title": "Démarches et réclamations"
+},
+{
+"id": "parole",
+"title": "Parler au quotidien"
+},
+{
+"id": "maison",
+"title": "Maison et ménage"
+},
+{
+"id": "energie",
+"title": "Énergie et économies"
+},
+{
+"id": "secours",
+"title": "Premiers gestes"
+}
+],
+"cards": [
+{
+"type": "fact",
+"q": "Combien de temps garder ses bulletins de salaire ?",
+"a": "Jusqu'à la liquidation de sa retraite",
+"wrong": [
+"1 an",
+"5 ans",
+"10 ans"
+],
+"note": "Ils servent à prouver ses droits au moment de calculer la retraite (source : service-public.gouv.fr).",
+"deck": "papiers",
+"id": "papiers-9e450b3a",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses factures d'électricité, de gaz et d'eau ?",
+"a": "5 ans",
+"wrong": [
+"6 mois",
+"1 an",
+"À vie"
+],
+"note": "C'est le délai pour contester une facture auprès du fournisseur.",
+"deck": "papiers",
+"id": "papiers-e0345834",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses factures de téléphone et d'internet ?",
+"a": "1 an",
+"wrong": [
+"1 mois",
+"5 ans",
+"10 ans"
+],
+"note": "Un an suffit pour ces abonnements.",
+"deck": "papiers",
+"id": "papiers-87830ec4",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder ses quittances de loyer, son bail et l'état des lieux ?",
+"a": "3 ans après la fin de la location",
+"wrong": [
+"Jusqu'au premier loyer suivant",
+"1 an après l'entrée",
+"10 ans"
+],
+"note": "Le délai est le même pour un logement vide ou meublé.",
+"deck": "papiers",
+"id": "papiers-7d9effff",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Combien de temps garder les factures de gros travaux dans son logement ?",
+"a": "10 ans",
+"wrong": [
+"1 an",
+"2 ans",
+"5 ans"
+],
+"note": "Les gros travaux sont couverts par une garantie de dix ans.",
+"deck": "papiers",
+"id": "papiers-eb897abb",
+"cc": [
+"FR"
+]
+},
+{
+"type": "concept",
+"name": "Combien de temps garder ses papiers",
+"def": "Chaque pays fixe ses propres durées de conservation : factures, salaire, impôts, bail.",
+"ex": "Une facture de travaux peut servir de preuve des années plus tard, pour une garantie ou une vente.",
+"tip": "Vérifie les durées sur {site}, puis note-les sur la première page de chaque dossier.",
+"deck": "papiers",
+"id": "papiers-pays-01",
+"notcc": [
+"FR"
+]
+},
+{
+"type": "concept",
+"name": "Durées minimales",
+"def": "Les durées de conservation sont des minimums indicatifs : un document peut servir de preuve plus longtemps selon la situation.",
+"ex": "Un contrat de travail sert encore au moment de la retraite.",
+"tip": "En cas de doute, le simulateur de service-public.gouv.fr donne la durée pour chaque document.",
+"deck": "papiers",
+"id": "papiers-57ccfb68"
+},
+{
+"type": "steps",
+"name": "Classer ses papiers en 20 minutes",
+"steps": [
+"Créer un dossier par grand thème : travail, logement, impôts, santé, banque, véhicule",
+"Mettre dans chaque dossier une chemise par année",
+"Jeter ce qui a dépassé sa durée de conservation",
+"Scanner les documents importants dans un dossier sécurisé",
+"Noter dans l'agenda une séance de tri par an"
+],
+"note": "Un document électronique a la même valeur de durée de conservation qu'un papier.",
+"deck": "papiers",
+"id": "papiers-1134280e"
+},
+{
+"type": "fact",
+"q": "Quelle température viser dans la zone la plus froide du réfrigérateur ?",
+"a": "Entre 0 et 4 °C",
+"wrong": [
+"Entre 6 et 8 °C",
+"10 °C",
+"-2 °C"
+],
+"note": "En dessous de 4 °C, la plupart des bactéries dangereuses se multiplient très lentement (Anses).",
+"deck": "cuisine",
+"id": "cuisine-17cc4116"
+},
+{
+"type": "fact",
+"q": "Quelle est la température moyenne réelle des réfrigérateurs domestiques en Europe, d'après l'Anses ?",
+"a": "Environ 6,4 °C",
+"wrong": [
+"Environ 2 °C",
+"Environ 4 °C",
+"Environ 10 °C"
+],
+"note": "Beaucoup de frigos sont trop chauds : un thermomètre ou la pastille témoin permet de vérifier.",
+"deck": "cuisine",
+"id": "cuisine-d2263e96"
+},
+{
+"type": "fact",
+"q": "Combien de temps peut-on laisser un plat cuisiné à température ambiante avant de le mettre au frigo ?",
+"a": "2 heures au maximum",
+"wrong": [
+"Toute la nuit",
+"6 heures",
+"24 heures"
+],
+"note": "Au-delà, certaines bactéries se multiplient et produisent des toxines que la cuisson ne détruit pas toujours.",
+"deck": "cuisine",
+"id": "cuisine-0f5e9a70"
+},
+{
+"type": "fact",
+"q": "Dans quel délai manger un plat fait maison conservé au réfrigérateur ?",
+"a": "Dans les 3 jours",
+"wrong": [
+"Dans la semaine",
+"Dans le mois",
+"Quand il sent mauvais"
+],
+"note": "L'odeur ne suffit pas : certains microbes dangereux ne changent ni le goût ni l'odeur.",
+"deck": "cuisine",
+"id": "cuisine-bc085f73"
+},
+{
+"type": "fact",
+"q": "Un aliment décongelé peut-il être recongelé tel quel ?",
+"a": "Non, on le consomme dans les 3 jours",
+"wrong": [
+"Oui, sans limite",
+"Oui, deux fois",
+"Oui, s'il est encore froid"
+],
+"note": "Après cuisson, un plat préparé avec un aliment décongelé peut en revanche être congelé.",
+"deck": "cuisine",
+"id": "cuisine-8ca116bd"
+},
+{
+"type": "concept",
+"name": "Refroidir vite les grandes quantités",
+"def": "Un grand plat chaud refroidit lentement au cœur, ce qui laisse le temps aux microbes de se multiplier.",
+"ex": "Une marmite de 3 litres de soupe : on la répartit dans plusieurs petites boîtes avant de la mettre au froid.",
+"tip": "Petites portions, couvercle mis quand c'est tiède, au frigo avant 2 heures.",
+"deck": "cuisine",
+"id": "cuisine-badee4aa"
+},
+{
+"type": "fact",
+"q": "À quelle température à cœur une cuisson élimine-t-elle la majorité des microbes dangereux ?",
+"a": "70 °C",
+"wrong": [
+"40 °C",
+"50 °C",
+"100 °C pendant une heure"
+],
+"note": "C'est le repère de l'Anses pour la cuisson des aliments.",
+"deck": "cuisine",
+"id": "cuisine-e686eccb"
+},
+{
+"type": "concept",
+"name": "Zone la plus froide",
+"def": "L'endroit du réfrigérateur où la température est la plus basse : il dépend du modèle, la notice l'indique.",
+"ex": "On y range viandes, poissons, plats cuisinés et restes.",
+"tip": "Ne surcharge pas le frigo : l'air froid doit circuler.",
+"deck": "cuisine",
+"id": "cuisine-53814934"
+},
+{
+"type": "case",
+"text": "Après un dîner, Yanis laisse la casserole de riz sur la plaque toute la nuit et la met au frigo le matin.",
+"answer": "Refroidir vite les grandes quantités",
+"note": "Plus de 2 heures à température ambiante : des bactéries ont pu produire des toxines que le réchauffage ne détruit pas.",
+"deck": "cuisine",
+"id": "cuisine-964d82ca"
+},
+{
+"type": "concept",
+"name": "Règle des deux minutes",
+"def": "Si une tâche prend moins de deux minutes, on la fait tout de suite au lieu de la noter.",
+"ex": "Répondre à un message simple, ranger une facture, sortir la poubelle.",
+"tip": "Popularisée par David Allen : elle évite que les petites choses s'accumulent dans la tête.",
+"deck": "orga",
+"id": "orga-2aa11e39"
+},
+{
+"type": "concept",
+"name": "Trois priorités par jour",
+"def": "Choisir chaque soir ou chaque matin les trois choses qui comptent vraiment pour la journée.",
+"ex": "Appeler le notaire, finir la présentation, aller courir.",
+"tip": "Le reste est du bonus : une journée réussie, c'est d'abord ces trois-là.",
+"deck": "orga",
+"id": "orga-bc8f6e95"
+},
+{
+"type": "concept",
+"name": "Bloquer du temps",
+"def": "Mettre dans l'agenda un créneau pour une tâche importante, comme un rendez-vous avec soi-même.",
+"ex": "Mardi 9 h – 10 h : rédiger le dossier, téléphone dans une autre pièce.",
+"tip": "Ce qui n'a pas de place dans l'agenda se fait rarement.",
+"deck": "orga",
+"id": "orga-ddea6b66"
+},
+{
+"type": "concept",
+"name": "Tâches regroupées",
+"def": "Faire d'affilée les tâches de même nature pour ne pas changer de contexte toutes les dix minutes.",
+"ex": "Tous les appels entre 17 h et 17 h 30, tous les mails à 11 h et 16 h.",
+"tip": "Chaque changement de tâche coûte de l'attention.",
+"deck": "orga",
+"id": "orga-ab925e80"
+},
+{
+"type": "steps",
+"name": "Préparer sa journée de demain",
+"steps": [
+"Regarder l'agenda de demain",
+"Choisir trois priorités",
+"Les placer dans des créneaux précis",
+"Préparer ce qu'il faut (affaires, documents, tenue de sport)",
+"Fermer la journée en notant ce qui reste"
+],
+"note": "Cinq minutes le soir évitent de démarrer la journée en mode réactif.",
+"deck": "orga",
+"id": "orga-c3847ce4"
+},
+{
+"type": "case",
+"text": "Sarah note dans sa liste « répondre à Paul » alors que la réponse tient en une phrase.",
+"answer": "Règle des deux minutes",
+"note": "La noter prend presque autant de temps que la faire, et la tâche reste dans sa tête.",
+"deck": "orga",
+"id": "orga-0351436e"
+},
+{
+"type": "fact",
+"q": "Quel est le numéro d'urgence européen, valable partout dans l'Union européenne ?",
+"a": "112",
+"wrong": [
+"911",
+"15",
+"999"
+],
+"note": "Il est gratuit et fonctionne dans tous les pays de l'Union européenne. En Amérique du Nord, c’est le 911.",
+"deck": "urgences",
+"id": "urgences-08cb5c26"
+},
+{
+"type": "fact",
+"q": "En Suisse, quel numéro appeler pour une ambulance ?",
+"a": "144",
+"wrong": [
+"117",
+"118",
+"15"
+],
+"note": "Le 117 est la police, le 118 les pompiers, le 145 Tox Info Suisse ; le 112 marche aussi (source : ch.ch).",
+"deck": "urgences",
+"id": "urgences-ch-01",
+"cc": [
+"CH"
+]
+},
+{
+"type": "fact",
+"q": "En Suisse, quel numéro appeler en cas d’intoxication ?",
+"a": "145 (Tox Info Suisse)",
+"wrong": [
+"144",
+"117",
+"143"
+],
+"note": "Le 143 est La Main Tendue, une ligne d’écoute (source : ch.ch).",
+"deck": "urgences",
+"id": "urgences-ch-02",
+"cc": [
+"CH"
+]
+},
+{
+"type": "fact",
+"q": "En Belgique, quel numéro appeler pour une ambulance ou les pompiers ?",
+"a": "112",
+"wrong": [
+"101",
+"15",
+"144"
+],
+"note": "Pour la police, mieux vaut appeler directement le 101 : sinon le 112 transfère l’appel et on perd du temps (source : police.be).",
+"deck": "urgences",
+"id": "urgences-be-01",
+"cc": [
+"BE"
+]
+},
+{
+"type": "fact",
+"q": "Au Canada, quel numéro appeler pour la police, les pompiers ou une ambulance ?",
+"a": "911",
+"wrong": [
+"112",
+"999",
+"15"
+],
+"note": "Un seul numéro pour toutes les urgences, partout au Canada et aux États-Unis.",
+"deck": "urgences",
+"id": "urgences-ca-01",
+"cc": [
+"CA"
+]
+},
+{
+"type": "fact",
+"q": "Au Luxembourg, quel numéro appeler pour une ambulance ou les pompiers ?",
+"a": "112",
+"wrong": [
+"113",
+"15",
+"144"
+],
+"note": "Le 113 est la police.",
+"deck": "urgences",
+"id": "urgences-lu-01",
+"cc": [
+"LU"
+]
+},
+{
+"type": "concept",
+"name": "Ton numéro d’urgence",
+"def": "Pour une ambulance, les pompiers ou la police, appelle {urgence}.",
+"ex": "Il est gratuit et fonctionne même sans crédit sur le téléphone.",
+"tip": "Enregistre-le aujourd’hui dans tes favoris, avec le centre antipoison.",
+"deck": "urgences",
+"id": "urgences-any-01",
+"notcc": [
+"FR",
+"CH",
+"BE",
+"LU",
+"CA"
+]
+},
+{
+"type": "fact",
+"q": "En France, quel numéro appeler pour une urgence médicale (SAMU) ?",
+"a": "15",
+"wrong": [
+"17",
+"18",
+"3615"
+],
+"note": "Le 17 est la police ou la gendarmerie, le 18 les pompiers.",
+"deck": "urgences",
+"id": "urgences-9917a189",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "En France, quel numéro permet de joindre les urgences par SMS quand on ne peut pas parler ou entendre ?",
+"a": "114",
+"wrong": [
+"112",
+"15",
+"118 218"
+],
+"note": "Le 114 est destiné aux personnes sourdes ou malentendantes, et à celles qui ne peuvent pas parler sans danger.",
+"deck": "urgences",
+"id": "urgences-4507332f",
+"cc": [
+"FR"
+]
+},
+{
+"type": "fact",
+"q": "Depuis quand le détecteur de fumée est-il obligatoire dans tous les logements en France ?",
+"a": "Depuis 2015",
+"wrong": [
+"Depuis 1990",
+"Depuis 2024",
+"Il n'est pas obligatoire"
+],
+"note": "Au moins un détecteur par logement, à tester régulièrement avec son bouton.",
+"deck": "urgences",
+"id": "urgences-61934d30",
+"cc": [
+"FR"
+]
+},
+{
+"type": "steps",
+"name": "Que faire en cas d'incendie chez soi",
+"steps": [
+"Fermer la porte de la pièce en feu",
+"Sortir et faire sortir tout le monde, sans prendre l'ascenseur",
+"Appeler {pompiers} une fois dehors",
+"Si la fumée bloque l'escalier, rester dans un logement, fermer la porte et la calfeutrer avec des linges mouillés",
+"Se signaler à la fenêtre"
+],
+"note": "La fumée tue plus que les flammes : une porte fermée la retient.",
+"deck": "urgences",
+"id": "urgences-a436f542"
+},
+{
+"type": "concept",
+"name": "Coupures d'urgence",
+"def": "Savoir où se trouvent le disjoncteur, le robinet d'arrivée d'eau et le robinet de gaz de son logement.",
+"ex": "Une fuite sous l'évier : on coupe l'arrivée d'eau en dix secondes au lieu d'inonder le voisin.",
+"tip": "Repère-les aujourd'hui, avant d'en avoir besoin.",
+"deck": "urgences",
+"id": "urgences-56421404"
+},
+{
+"type": "concept",
+"name": "Garder une trace écrite",
+"def": "Un appel ne laisse aucune preuve. Ce qui compte dans un litige, c’est ce qui est écrit et daté.",
+"ex": "Après un appel au service client, envoyer un court e-mail : « Suite à notre appel de ce jour, vous m’avez confirmé le remboursement sous 14 jours. »",
+"tip": "Pour un envoi important, choisis un envoi qui prouve la date et la réception (en France, la lettre recommandée avec accusé de réception).",
+"deck": "admin",
+"id": "admin-01"
+},
+{
+"type": "steps",
+"name": "Écrire une réclamation qui aboutit",
+"steps": [
+"Une ligne d’objet claire avec ton numéro de client ou de commande",
+"Les faits, datés, en trois phrases maximum",
+"Ce que tu demandes exactement (remboursement, réparation, montant)",
+"Un délai de réponse raisonnable (par exemple 15 jours)",
+"Les pièces jointes : facture, photos, échanges précédents"
+],
+"deck": "admin",
+"id": "admin-02"
+},
+{
+"type": "concept",
+"name": "Faux sites officiels",
+"def": "Des sites imitent les services publics pour faire payer des démarches qui sont gratuites ou bien moins chères sur le site officiel.",
+"ex": "Une demande d’extrait d’acte facturée 40 € sur un site au nom proche de l’administration.",
+"tip": "Passe par {site} et vérifie l’adresse avant de payer quoi que ce soit.",
+"deck": "admin",
+"id": "admin-03"
+},
+{
+"type": "case",
+"text": "Le fournisseur internet de Léa promet au téléphone un geste commercial, puis rien n’arrive. Elle n’a aucune preuve de l’appel.",
+"answer": "Garder une trace écrite",
+"note": "Un e-mail récapitulatif juste après l’appel aurait daté et prouvé la promesse.",
+"deck": "admin",
+"id": "admin-04"
+},
+{
+"type": "concept",
+"name": "Un dossier « à traiter »",
+"def": "Tout courrier ou e-mail qui demande une action va dans un seul endroit, vidé une fois par semaine.",
+"ex": "Une bannette sur le bureau et un dossier « À traiter » dans la boîte mail, vidés le dimanche en 20 minutes.",
+"tip": "Les papiers égarés coûtent plus cher que ceux traités en retard : un seul endroit suffit.",
+"deck": "admin",
+"id": "admin-05"
+},
+{
+"type": "fact",
+"q": "Après un appel où un service promet quelque chose, quel est le meilleur réflexe ?",
+"a": "Envoyer un e-mail qui résume la promesse et sa date",
+"wrong": [
+"Rappeler chaque jour",
+"Attendre sans rien faire",
+"Noter l’heure de l’appel sur un post-it"
+],
+"note": "L’écrit daté devient la preuve si la promesse n’est pas tenue.",
+"deck": "admin",
+"id": "admin-06"
+},
+{
+"type": "fact",
+"q": "Un site te fait payer une démarche administrative courante. Que vérifier en premier ?",
+"a": "Que c’est bien le site officiel, où elle est souvent gratuite",
+"wrong": [
+"Que le site a un beau logo",
+"Que le prix est en promotion",
+"Rien : tous les sites se valent"
+],
+"note": "Les copies de sites publics font payer des services gratuits ou facturent des « frais de dossier ».",
+"deck": "admin",
+"id": "admin-07"
+},
+{
+"type": "fact",
+"q": "Combien de temps peut-on laisser un plat cuisiné à température ambiante ?",
+"a": "2 heures au maximum, 1 heure s’il fait plus de 32 °C",
+"wrong": [
+"Toute la journée s’il est couvert",
+"6 heures",
+"Aucune limite s’il a bien cuit"
+],
+"note": "Entre 4 et 60 °C, les bactéries se multiplient vite, jusqu’à doubler en 20 minutes (source : USDA).",
+"deck": "cuisine",
+"id": "cuisine-x1"
+},
+{
+"type": "fact",
+"q": "Faut-il laver un poulet cru avant de le cuire ?",
+"a": "Non : l’eau projette les bactéries dans la cuisine",
+"wrong": [
+"Oui, à l’eau chaude",
+"Oui, avec du vinaigre",
+"Oui, sinon il reste des microbes"
+],
+"note": "La cuisson tue les bactéries ; le rinçage éclabousse mains, plan de travail et ustensiles (source : Food Standards Agency, Royaume-Uni).",
+"deck": "cuisine",
+"id": "cuisine-x2"
+},
+{
+"type": "concept",
+"name": "Le riz cuit",
+"def": "Le riz cru peut contenir des spores de Bacillus cereus qui survivent à la cuisson et se multiplient si le riz reste tiède.",
+"ex": "Un grand plat de riz laissé refroidir dans la casserole tout l’après-midi.",
+"tip": "Refroidir vite (idéalement en moins d’une heure, étalé), garder au frigo au plus un jour, réchauffer une seule fois jusqu’à ce qu’il fume.",
+"deck": "cuisine",
+"id": "cuisine-x3"
+},
+{
+"type": "concept",
+"name": "Le couvercle",
+"def": "Couvrir la casserole garde la chaleur : l’eau bout plus vite et la cuisson consomme moins.",
+"ex": "Selon l’ADEME, un couvercle fait économiser jusqu’à 25 % d’énergie sur la cuisson.",
+"tip": "Et une casserole du même diamètre que la plaque : trop petite, la chaleur part sur les côtés.",
+"deck": "cuisine",
+"id": "cuisine-x4"
+},
+{
+"type": "case",
+"text": "Après le dîner, Sam laisse le riz dans l’autocuiseur jusqu’au lendemain matin, puis le réchauffe pour son déjeuner.",
+"answer": "Le riz cuit",
+"note": "Le riz doit être refroidi vite et mis au frigo ; sinon les toxines produites ne disparaissent pas au réchauffage.",
+"deck": "cuisine",
+"id": "cuisine-x5"
+},
+{
+"type": "steps",
+"name": "Appeler un service client",
+"steps": [
+"Avant d’appeler : numéro de client, dates et montant sous les yeux",
+"Dire en une phrase le problème et ce que tu veux obtenir",
+"Noter le prénom de la personne et l’heure",
+"Reformuler à la fin ce qui a été promis, avec le délai",
+"Envoyer un e-mail récapitulatif juste après"
+],
+"deck": "parole",
+"id": "parole-01"
+},
+{
+"type": "concept",
+"name": "Le disque rayé",
+"def": "Répéter calmement la même demande, avec les mêmes mots, sans se justifier davantage, jusqu’à obtenir une vraie réponse.",
+"ex": "« Je comprends. Ma demande reste le remboursement de la commande 4812. »",
+"tip": "Plus tu argumentes, plus tu ouvres de portes pour te dire non : une phrase courte, répétée, suffit.",
+"deck": "parole",
+"id": "parole-02"
+},
+{
+"type": "concept",
+"name": "Dire non sans se justifier",
+"def": "Un refus court et chaleureux passe mieux qu’une longue excuse, qui invite à négocier.",
+"ex": "« Merci d’avoir pensé à moi, mais je ne pourrai pas cette fois. »",
+"tip": "Un « non » à une demande est un « oui » à ce qui compte pour toi : pas besoin d’inventer une raison.",
+"deck": "parole",
+"id": "parole-03"
+},
+{
+"type": "steps",
+"name": "Faire un toast d’une minute",
+"steps": [
+"Dire qui tu es par rapport à la personne, en une phrase",
+"Raconter une seule anecdote précise et positive",
+"Dire ce que cette anecdote montre de la personne",
+"Souhaiter quelque chose pour la suite",
+"Lever ton verre et dire son prénom"
+],
+"deck": "parole",
+"id": "parole-04"
+},
+{
+"type": "steps",
+"name": "Recadrer quelqu’un sans conflit",
+"steps": [
+"Décrire le fait, sans jugement (« La réunion a commencé avec 20 minutes de retard »)",
+"Dire ce que ça te fait ou ce que ça change",
+"Proposer ce que tu souhaites à la place, concrètement",
+"Dire ce que ça apportera aux deux"
+],
+"deck": "parole",
+"id": "parole-05"
+},
+{
+"type": "concept",
+"name": "Le message vocal en 20 secondes",
+"def": "Un message vocal efficace se comprend en une écoute : qui, pourquoi, quoi faire.",
+"ex": "« Bonjour, c’est Inès Martin, au sujet du devis du 3 mars. Pouvez-vous me rappeler au 06… ? Je répète : 06… »",
+"tip": "Dis ton numéro lentement, deux fois, au début ou à la fin.",
+"deck": "parole",
+"id": "parole-06"
+},
+{
+"type": "case",
+"text": "Au téléphone, l’opérateur répète que « ce n’est pas possible ». Nora répond chaque fois, calmement : « Je comprends. Je demande la résiliation sans frais, comme le prévoit mon contrat. »",
+"answer": "Le disque rayé",
+"note": "Elle ne se justifie pas plus et ne change pas de sujet : la demande reste claire.",
+"deck": "parole",
+"id": "parole-07"
+},
+{
+"type": "case",
+"text": "Un collègue demande à Tom de reprendre son dossier ce week-end. Tom répond : « Merci de me faire confiance, mais je ne pourrai pas. »",
+"answer": "Dire non sans se justifier",
+"note": "Court, poli, sans excuse inventée : le refus est net et la relation reste bonne.",
+"deck": "parole",
+"id": "parole-08"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Pourquoi ne jamais mélanger eau de Javel et vinaigre ?",
+"a": "Le mélange dégage un gaz toxique, le chlore",
+"wrong": [
+"Il tache les vêtements",
+"Il ne lave plus rien",
+"Il prend feu"
+],
+"note": "Même danger avec l'ammoniaque ou certains détartrants. Un seul produit à la fois, et on aère.",
+"id": "maison-2c0675a0"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Quel produit simple détartre une bouilloire ?",
+"a": "Du vinaigre blanc ou de l'acide citrique",
+"wrong": [
+"Du sel",
+"Du lait",
+"De l'huile"
+],
+"note": "Laisser agir une heure dans un peu d'eau chaude, puis rincer plusieurs fois.",
+"id": "maison-2be6bfef"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Qu'est-ce qui enlève le mieux une tache de sang frais ?",
+"a": "L'eau froide",
+"wrong": [
+"L'eau bouillante",
+"Le fer à repasser",
+"Le sèche-cheveux"
+],
+"note": "La chaleur fixe les protéines du sang dans le tissu. Toujours à l'eau froide d'abord.",
+"id": "maison-1514c3a6"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Pourquoi mettre moins de lessive qu'indiqué donne souvent un linge aussi propre ?",
+"a": "Les doses sont souvent calculées pour une eau très dure et une grosse saleté",
+"wrong": [
+"La lessive est inutile",
+"La machine en ajoute",
+"L'eau suffit toujours"
+],
+"note": "Trop de lessive laisse des résidus qui irritent la peau et encrassent la machine.",
+"id": "maison-b3ab9088"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Combien de temps faut-il aérer son logement par jour, selon les recommandations courantes ?",
+"a": "Environ 10 minutes, fenêtres grandes ouvertes",
+"wrong": [
+"Jamais en hiver",
+"Deux heures",
+"Une minute"
+],
+"note": "L'air intérieur est souvent plus pollué que l'air extérieur. Ouvrir en grand peu de temps refroidit moins les murs que l'entrebâillement.",
+"id": "maison-e463eff4"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Où ranger les produits ménagers quand il y a de jeunes enfants ?",
+"a": "En hauteur ou dans un placard fermé",
+"wrong": [
+"Sous l'évier ouvert",
+"Dans des bouteilles d'eau",
+"Sur le sol de la buanderie"
+],
+"note": "Ne jamais transvaser un produit dans une bouteille de boisson : c'est une cause fréquente d'intoxication.",
+"id": "maison-0ce92ade"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Comment savoir si un œuf est encore frais, sans le casser ?",
+"a": "Il coule au fond d'un verre d'eau",
+"wrong": [
+"Il flotte à la surface",
+"Il est plus lourd",
+"Sa coquille est plus foncée"
+],
+"note": "Avec le temps, une poche d'air grandit dans l'œuf. Un œuf qui flotte est vieux : on le jette.",
+"id": "maison-f5f8c061"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "À quelle fréquence laver ses draps, selon la plupart des conseils d'hygiène ?",
+"a": "Chaque semaine ou toutes les deux semaines",
+"wrong": [
+"Tous les six mois",
+"Chaque jour",
+"Une fois par an"
+],
+"note": "Peaux mortes, sueur et acariens s'accumulent vite. Laver à 60 °C élimine les acariens.",
+"id": "maison-099bfd43"
+},
+{
+"type": "fact",
+"deck": "maison",
+"q": "Que faire d'un appareil électrique tombé dans l'eau et toujours branché ?",
+"a": "Couper le courant au tableau avant de le toucher",
+"wrong": [
+"Le retirer vite à la main",
+"Le débrancher en tirant le fil",
+"Le sécher au sèche-cheveux"
+],
+"note": "L'eau conduit le courant. On coupe d'abord le disjoncteur, puis on débranche.",
+"id": "maison-ac813711"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Combien d'énergie économise-t-on environ en baissant le chauffage de 1 °C ?",
+"a": "Environ 7 %",
+"wrong": [
+"Environ 1 %",
+"Environ 30 %",
+"Rien"
+],
+"note": "Chiffre de l'ADEME, l'agence française de la transition écologique. 19 °C dans les pièces à vivre, 17 °C dans les chambres sont recommandés.",
+"id": "energie-81f83ae9"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Pourquoi dégivrer son congélateur ?",
+"a": "Une épaisse couche de givre fait consommer beaucoup plus",
+"wrong": [
+"Pour que la nourriture gèle moins",
+"Pour éviter le bruit",
+"Pour garder l'eau fraîche"
+],
+"note": "Dès quelques millimètres de givre, la consommation grimpe nettement.",
+"id": "energie-9e233e27"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Quel appareil consomme souvent le plus en veille dans un salon ?",
+"a": "La box internet et le décodeur TV",
+"wrong": [
+"La lampe éteinte",
+"Le chargeur débranché",
+"Le réveil à pile"
+],
+"note": "Une multiprise à interrupteur permet de tout couper la nuit ou en vacances.",
+"id": "energie-d6518ede"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Couvrir la casserole quand on fait bouillir de l'eau, ça change quoi ?",
+"a": "L'eau bout plus vite et on dépense beaucoup moins d'énergie",
+"wrong": [
+"Rien du tout",
+"L'eau devient salée",
+"Ça abîme la casserole"
+],
+"note": "Sans couvercle, une grande partie de la chaleur s'échappe. C'est aussi plus rapide.",
+"id": "energie-e798b551"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "À quelle température laver la plupart du linge peu sale ?",
+"a": "30 °C ou à froid",
+"wrong": [
+"90 °C",
+"60 °C toujours",
+"100 °C"
+],
+"note": "Chauffer l'eau représente l'essentiel de la consommation d'une machine. Les lessives actuelles sont faites pour laver à basse température.",
+"id": "energie-15103b32"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Une douche de 5 minutes ou un bain : lequel utilise en général le moins d'eau ?",
+"a": "La douche de 5 minutes",
+"wrong": [
+"Le bain",
+"C'est pareil",
+"Ça dépend de la couleur de la baignoire"
+],
+"note": "Un bain demande souvent 150 à 200 litres, une douche courte 40 à 80 litres selon le pommeau.",
+"id": "energie-9ff1b860"
+},
+{
+"type": "fact",
+"deck": "energie",
+"q": "Que veut dire la lettre A sur l'étiquette énergie d'un appareil ?",
+"a": "Il fait partie des moins gourmands en énergie",
+"wrong": [
+"Il est fabriqué en Allemagne",
+"Il est de grande taille",
+"Il est le moins cher"
+],
+"note": "Depuis 2021, l'étiquette européenne va de A à G, avec des critères plus exigeants qu'avant.",
+"id": "energie-9cfee7c3"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Comment refroidir une brûlure légère ?",
+"a": "Sous l'eau tempérée pendant une quinzaine de minutes",
+"wrong": [
+"Avec un glaçon directement",
+"Avec du beurre",
+"Avec du dentifrice"
+],
+"note": "Ni glace, ni beurre, ni dentifrice. Si la brûlure est grande, sur le visage ou chez un enfant, on appelle les secours.",
+"id": "secours-eb110283"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "À quoi sert la position latérale de sécurité ?",
+"a": "Garder libres les voies respiratoires d'une personne inconsciente qui respire",
+"wrong": [
+"Réanimer quelqu'un qui ne respire pas",
+"Soigner une fracture",
+"Faire baisser la fièvre"
+],
+"note": "Si la personne ne respire pas, on appelle les secours et on commence le massage cardiaque.",
+"id": "secours-b1401a53"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Quel rythme viser pour un massage cardiaque chez l'adulte ?",
+"a": "Environ 100 à 120 compressions par minute",
+"wrong": [
+"10 par minute",
+"300 par minute",
+"Une toutes les 10 secondes"
+],
+"note": "Le rythme de la chanson « Stayin' Alive » des Bee Gees est souvent utilisé pour s'en souvenir.",
+"id": "secours-be5014a6"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Qu'est-ce qu'un défibrillateur automatisé externe ?",
+"a": "Un appareil qui guide à voix haute et délivre un choc si besoin",
+"wrong": [
+"Un appareil réservé aux médecins",
+"Un tensiomètre",
+"Un masque à oxygène"
+],
+"note": "N'importe qui peut l'utiliser : il analyse seul le rythme du cœur et ne donne un choc que si c'est nécessaire.",
+"id": "secours-f0c9c407"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que faire en premier face à un accident de la route ?",
+"a": "Protéger : se garer en sécurité, gilet, feux de détresse, triangle",
+"wrong": [
+"Déplacer tout de suite les blessés",
+"Partir chercher de l'aide à pied",
+"Prendre des photos"
+],
+"note": "Protéger, alerter, secourir : dans cet ordre, pour ne pas faire de nouvelles victimes.",
+"id": "secours-2713bd91"
+},
+{
+"type": "fact",
+"deck": "secours",
+"q": "Que faire si quelqu'un s'étouffe et ne peut plus parler ni tousser ?",
+"a": "Des tapes dans le dos, puis des compressions sous les côtes",
+"wrong": [
+"Lui donner de l'eau",
+"Le faire allonger",
+"Attendre que ça passe"
+],
+"note": "Cinq tapes fermes entre les omoplates, puis la manœuvre de Heimlich si ça ne suffit pas, et appeler les secours.",
+"id": "secours-b48fac95"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la méthode Pomodoro ?",
+"a": "Travailler 25 minutes concentré, puis 5 minutes de pause",
+"wrong": [
+"Travailler en mangeant",
+"Faire trois choses à la fois",
+"Ne jamais faire de pause"
+],
+"note": "Inventée par Francesco Cirillo avec un minuteur en forme de tomate, d'où son nom.",
+"id": "orga-278d3fc1"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Que dit la loi de Parkinson sur le travail ?",
+"a": "Le travail s'étale pour occuper tout le temps disponible",
+"wrong": [
+"On travaille mieux la nuit",
+"Plus on travaille, plus on gagne",
+"Le travail diminue avec l'âge"
+],
+"note": "Se fixer un délai plus court qu'il ne semble nécessaire aide souvent à finir plus vite.",
+"id": "orga-3a096466"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que l'« effet Zeigarnik » ?",
+"a": "On se souvient mieux des tâches inachevées",
+"wrong": [
+"On oublie ce qui est fini",
+"On préfère commencer que finir",
+"On travaille mieux à plusieurs"
+],
+"note": "Les tâches en suspens tournent dans la tête. Les écrire libère l'esprit.",
+"id": "orga-3c087891"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Combien de temps faut-il en moyenne pour se reconcentrer après une interruption, selon l'étude de Gloria Mark ?",
+"a": "Plus de 20 minutes",
+"wrong": [
+"10 secondes",
+"2 minutes",
+"2 heures"
+],
+"note": "Gloria Mark (Université de Californie) a mesuré environ 23 minutes. Couper les notifications pendant le travail profond change beaucoup.",
+"id": "orga-550e008e"
+},
+{
+"type": "fact",
+"deck": "orga",
+"q": "Qu'est-ce que la matrice d'Eisenhower ?",
+"a": "Trier les tâches selon qu'elles sont urgentes et importantes",
+"wrong": [
+"Un plan de rangement",
+"Un tableau de dépenses",
+"Un calendrier militaire"
+],
+"note": "Important et non urgent : c'est là que se jouent les vrais progrès, et c'est ce qu'on repousse le plus.",
+"id": "orga-3feb6cf8"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi envoyer un courrier important en recommandé avec accusé de réception ?",
+"a": "On a une preuve de l'envoi et de la réception",
+"wrong": [
+"Il arrive plus vite",
+"Il coûte moins cher",
+"Il est obligatoire pour tout"
+],
+"note": "Pour résilier un contrat, contester une facture ou mettre en demeure, cette preuve peut tout changer.",
+"id": "admin-d6b0464d"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Que faire avant de jeter un vieux téléphone ou ordinateur ?",
+"a": "Sauvegarder, se déconnecter de ses comptes et le réinitialiser",
+"wrong": [
+"Rien",
+"Juste supprimer les photos",
+"Retirer la batterie"
+],
+"note": "Puis le déposer dans un point de collecte : il contient des métaux qui se recyclent.",
+"id": "admin-07b25379"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Qu'est-ce que l'authentification à deux facteurs ?",
+"a": "Un code ou une validation en plus du mot de passe",
+"wrong": [
+"Deux mots de passe identiques",
+"Un mot de passe très long",
+"Un compte partagé à deux"
+],
+"note": "Même si ton mot de passe est volé, le pirate ne peut pas entrer sans ton téléphone. À activer sur l'email en priorité.",
+"id": "admin-d9466a87"
+},
+{
+"type": "fact",
+"deck": "admin",
+"q": "Pourquoi utiliser un gestionnaire de mots de passe ?",
+"a": "Pour avoir un mot de passe différent et solide partout",
+"wrong": [
+"Pour partager ses mots de passe",
+"Pour ne plus jamais en avoir",
+"Pour aller plus vite sur internet"
+],
+"note": "Le même mot de passe partout est le premier risque : une fuite sur un site ouvre tous les autres.",
+"id": "admin-ae0ee850"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Comment commencer un appel à un service client pour gagner du temps ?",
+"a": "Donner son numéro de dossier et sa demande en une phrase",
+"wrong": [
+"Raconter toute l'histoire",
+"Exprimer sa colère d'abord",
+"Demander le responsable tout de suite"
+],
+"note": "Puis noter le prénom de la personne, la date et ce qui a été promis.",
+"id": "parole-29067fd1"
+},
+{
+"type": "fact",
+"deck": "parole",
+"q": "Qu'est-ce qu'un message « je » pour exprimer un reproche ?",
+"a": "Parler de ce qu'on ressent plutôt que d'accuser",
+"wrong": [
+"Parler seulement de soi",
+"Ne jamais rien reprocher",
+"Écrire à la première personne"
+],
+"note": "« Je me sens laissé de côté quand tu annules au dernier moment » passe mieux que « Tu ne penses qu'à toi ».",
+"id": "parole-79f2e91a"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Règle du « une entrée, une sortie »",
+"def": "Quand un objet entre chez soi, un autre sort.",
+"ex": "Un nouveau pull acheté, un ancien donné.",
+"id": "maison-bccc87ca"
+},
+{
+"type": "concept",
+"deck": "maison",
+"name": "Dégivrage",
+"def": "Retirer la glace accumulée dans un congélateur pour qu'il consomme moins.",
+"ex": "À faire quand le givre dépasse quelques millimètres.",
+"id": "maison-1a64778a"
+},
+{
+"type": "concept",
+"deck": "energie",
+"name": "Consommation de veille",
+"def": "Électricité utilisée par un appareil éteint mais encore branché.",
+"ex": "Box, décodeur, console, chargeurs.",
+"id": "energie-ae6521d5"
+},
+{
+"type": "concept",
+"deck": "secours",
+"name": "Protéger, alerter, secourir",
+"def": "Les trois étapes à suivre dans l'ordre devant un accident.",
+"ex": "Baliser la zone avant de s'occuper des blessés.",
+"id": "secours-9f2b6024"
+},
+{
+"type": "concept",
+"deck": "secours",
+"name": "Position latérale de sécurité",
+"def": "Mettre sur le côté une personne inconsciente qui respire, pour qu'elle ne s'étouffe pas.",
+"ex": "Tête basculée en arrière, bouche vers le sol.",
+"id": "secours-c5133274"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Effet Zeigarnik",
+"def": "Les tâches inachevées restent en tête plus que celles terminées.",
+"ex": "On pense encore au mail pas envoyé en se couchant.",
+"id": "orga-150f20b5"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Loi de Parkinson",
+"def": "Le travail s'allonge pour remplir tout le temps qu'on lui donne.",
+"ex": "Un rapport prévu pour vendredi est fini vendredi, même s'il pouvait l'être mardi.",
+"id": "orga-766fc255"
+},
+{
+"type": "concept",
+"deck": "orga",
+"name": "Matrice d'Eisenhower",
+"def": "Classer les tâches en urgentes ou non, importantes ou non.",
+"ex": "Faire, planifier, déléguer, supprimer.",
+"id": "orga-691d4871"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "Chaque soir, Zoé repense aux trois mails qu'elle n'a pas envoyés et dort mal. Les noter sur un papier avant de se coucher la calme.",
+"answer": "Effet Zeigarnik",
+"note": "Écrire ce qui reste à faire « ferme » la tâche dans la tête.",
+"id": "orga-172f2d78"
+},
+{
+"type": "case",
+"deck": "orga",
+"text": "On donne deux semaines à Hugo pour un dossier de deux jours. Il le finit la veille de la date limite.",
+"answer": "Loi de Parkinson",
+"note": "Se fixer un délai court et précis évite que le travail s'étire.",
+"id": "orga-4061dcf4"
+}
+],
+"tipLabel": "À retenir"
+}

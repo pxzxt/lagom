@@ -138,7 +138,7 @@
 "Elle a pris feu",
 "L'acheteur s'est rétracté"
 ],
-"note": "Une déchiqueteuse cachée dans le cadre l'a coupée à moitié. Rebaptisée « Love is in the Bin », elle a été revendue près de 25 fois plus cher en 2021.",
+"note": "Une déchiqueteuse cachée dans le cadre l'a coupée à moitié. Rebaptisée « Love is in the Bin », elle a été revendue environ 18 fois plus cher en 2021.",
 "id": "contemporain-173410c0"
 },
 {
@@ -255,7 +255,7 @@
 "Un cœur suspendu",
 "Un homard"
 ],
-"note": "« Rabbit » (1986) ressemble à un lapin gonflable mais pèse plusieurs dizaines de kilos d'acier inoxydable.",
+"note": "« Rabbit » (1986) ressemble à un lapin gonflable, mais il est en acier inoxydable poli comme un miroir.",
 "id": "contemporain-a5c8c55e"
 },
 {
@@ -872,7 +872,7 @@
 {
 "type": "fact",
 "deck": "formes",
-"q": "Quel artiste a lancé en 1890 l'affiche moderne avec ses images du Moulin-Rouge ?",
+"q": "Quel artiste a lancé en 1891 l'affiche moderne avec ses images du Moulin-Rouge ?",
 "a": "Henri de Toulouse-Lautrec",
 "wrong": [
 "Alfons Mucha",

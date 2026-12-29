@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 errors=[]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
-    for mod, vp in [('culture',(390,844)),('pensee',(1180,820)),('art',(390,844))]:
+    for mod, vp in [('culture',(390,844)),('pensee',(1180,820)),('art',(390,844)),('finances',(390,844)),('networking',(1180,820)),('quotidien',(390,844))]:
         pg=b.new_context(viewport={'width':vp[0],'height':vp[1]}, service_workers='block').new_page(); pg.add_init_script("try{localStorage.setItem('lagom-stats','no');localStorage.setItem('lagom-account-later','twice')}catch(e){}"); pg.route(re.compile(r'posthog|supabase'), lambda r: r.abort()); pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.goto('http://localhost:4173/'); pg.wait_for_timeout(500)
         pg.evaluate("m => { localStorage.setItem('lagom-profile', JSON.stringify({name:'T',done:true})); localStorage.setItem('lagom-lang','k:'+m); }", mod); pg.reload(); pg.wait_for_timeout(1200)
