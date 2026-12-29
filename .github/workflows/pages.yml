@@ -25,8 +25,9 @@ jobs:
       - run: npm ci
       - name: Build content (every sentence checked)
         run: for l in sv ru fr it es zh en; do node content/build-content.mjs $l; done
-      - name: Build knowledge modules
-        run: node tools/build-knowledge.mjs
+      # Knowledge modules: src/know-*.json are committed and are the source of truth
+      # (they hold far more cards than content/knowledge/*.txt). Rebuilding them here
+      # overwrote 200-card modules with 28-card ones and dropped 10 modules from the index.
       - name: List texts to voice
         run: for l in sv ru fr it es zh en; do node tools/audio-texts.mjs $l; done
       - name: Restore voice clips from earlier runs

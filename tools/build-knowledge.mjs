@@ -1,6 +1,6 @@
 // Builds the knowledge modules (general knowledge, critical thinking…) from content/knowledge/*.txt
 // into src/know-<id>.json. Card ids come from their text, so reordering cards keeps progress.
-// usage: node tools/build-knowledge.mjs
+// usage: node tools/build-knowledge.mjs [--force]   (without --force, existing JSON files are kept)
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -44,9 +44,23 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort())
   mod.cards.filter((c) => c.type === 'case').forEach((c) => { if (!names.has(c.answer)) errors.push(`${file}: case answer "${c.answer}" is not a concept name`); });
   const ids = new Set(); mod.cards.forEach((c) => { if (ids.has(c.id)) errors.push(`${file}: duplicate card ${c.id}`); ids.add(c.id); });
   if (errors.length) { console.error(errors.join('\n')); failed = true; continue; }
-  fs.writeFileSync(path.join(here, '..', 'src', `know-${mod.id}.json`), JSON.stringify(mod));
+  // The committed JSON is the source of truth: sessions add cards and fix fields (country
+  // placeholders, `do` challenges) straight in it. Never overwrite it unless asked (--force).
+  const out = path.join(here, '..', 'src', `know-${mod.id}.json`);
+  if (fs.existsSync(out) && !process.argv.includes('--force')) {
+    const prev = JSON.parse(fs.readFileSync(out, 'utf8'));
+    console.log(`KEEP [${mod.id}]: src/know-${mod.id}.json exists (${prev.cards.length} cards), not overwritten (use --force)`);
+    index.push({ id: prev.id, title: prev.title, blurb: prev.blurb, count: prev.cards.length });
+    continue;
+  }
+  fs.writeFileSync(out, JSON.stringify(mod));
   index.push({ id: mod.id, title: mod.title, blurb: mod.blurb, count: mod.cards.length });
   console.log(`OK [${mod.id}]: ${mod.cards.length} cards in ${mod.decks.length} decks`);
 }
-fs.writeFileSync(path.join(here, '..', 'src', 'know-index.json'), JSON.stringify(index));
+// keep, in their order, the modules that exist only as JSON (art, vin, insolite…)
+const idxFile = path.join(here, '..', 'src', 'know-index.json');
+const prevIndex = fs.existsSync(idxFile) ? JSON.parse(fs.readFileSync(idxFile, 'utf8')) : [];
+const merged = prevIndex.map((e) => index.find((x) => x.id === e.id) || e);
+index.forEach((e) => { if (!merged.find((x) => x.id === e.id)) merged.push(e); });
+fs.writeFileSync(idxFile, JSON.stringify(merged));
 if (failed) process.exit(1);
