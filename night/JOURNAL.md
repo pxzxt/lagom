@@ -141,3 +141,11 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : hasard à graine dans `src/play.jsx` (série de 10 reproductible, `buildSerie`, `parseDuel`, `takeDuel`, partage), lecture du lien `#duel=…` dans `src/main.jsx`, ouverture directe du duel dans `src/knowledge.jsx`. Choix pris seul : la série porte sur tout le module (le lien ne contient pas les thèmes cochés, comme demandé par le format du lien). Événements ajoutés : `duel_share` (module) et `duel_end` (module, score, score de l'ami) ; aucune donnée de corps ni d'argent.
 - Exécuté : build OK ; `duel.py` (nouveau) errors [] ; suite complète avant push : shell, auto, know quotidien, learnq, play, play_formats, bedtime, duel errors [] ; country.mjs exit 0. Captures du partage, du duel chez l'ami et du résultat regardées.
 - Reste : A7 « Indice Lagom » est la prochaine tâche libre.
+
+## 29/12/2026 04:38 → 04:49 — tâche A7 (Indice Lagom)
+- Verrou à 04:38.
+- Fait : `src/lindex.js` (calcul et historique local), `src/lindexui.jsx` (encadré dans Moi, ligne de fin de série), branchés dans `src/shell.jsx`, `src/knowledge.jsx` (écran de fin d'une série de savoir) et `src/play.jsx` (fin du jeu). Un point d'historique par jour est pris à l'ouverture de l'app et d'un module, pour le « +N aujourd'hui ». Rien n'est envoyé (aucun nouvel événement).
+- Choix pris seul (réversibles) : barème des cartes, 2000 mots = 1000 pour une langue, global = moyenne des 3 meilleurs univers. Le nom « QI » n'apparaît que dans la phrase « Ce n'est pas un QI ».
+- Corrigé avant publication grâce au test : la progression prenait le point d'aujourd'hui au lieu de celui d'il y a 30 jours ; « 0 % » affiché alors qu'une carte était sue (maintenant « moins de 1 % »).
+- Exécuté : build OK ; `lindex.py` (nouveau) errors [] ; suite complète avant push : shell, auto, know quotidien, know vin, learnq, play, play_formats, duel, bedtime, lindex, journal, footprint errors [] ; country.mjs exit 0.
+- Reste : « mieux que X % des joueurs » (Atlas) et le partage dans le bilan (tâche 6, note ajoutée). Prochaine tâche libre : S1 « Sports à apprendre ».

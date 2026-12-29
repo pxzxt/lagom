@@ -16,6 +16,8 @@ import { TrainingApp } from './training.jsx';
 import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
 import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
+import { IndexBox } from './lindexui.jsx';
+import { snapIndex } from './lindex.js';
 
 const sv = (p) => <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{p}</svg>;
 const IC = {
@@ -654,6 +656,7 @@ function Me({ profile, setProfile }) {
       <button class="paper sh-row" onClick={() => setEditing(true)}>
         <span><strong>Mon profil</strong><em>{[profile.name, `${profile.wake}–${profile.sleep}`, `${profile.goals.length} objectif${profile.goals.length > 1 ? 's' : ''}`, profile.material.length ? profile.material.map((m) => MATERIAL.find((x) => x[0] === m)?.[1]).join(', ') : 'sans matériel'].join(' · ')}</em></span>{IC.right}
       </button>
+      <IndexBox />
       <Footprint />
       <MyData />
       <section class="paper sh-box">
@@ -697,7 +700,7 @@ export function Shell() {
   const [dayStart, setDayStart] = useState(null);
   const [bodyKey, setBodyKey] = useState(0);
   const setTab = (t) => { setTab0(t); if (t !== 'learn') setKnow(null); window.scrollTo(0, 0); };
-  useEffect(() => { document.documentElement.lang = 'fr'; }, []);
+  useEffect(() => { document.documentElement.lang = 'fr'; try { snapIndex(); } catch (e) {} }, []);
   if (!profile.done) return <Onboarding onDone={setProfile} />;
   const go = (a) => {
     if (a.kind === 'lang') return openLanguage(a.code, a.start);

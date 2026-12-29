@@ -4,6 +4,7 @@
 import { useState, useMemo } from 'preact/hooks';
 import { Icon } from './ui.jsx';
 import { track } from './life.js';
+import { IndexLine } from './lindexui.jsx';
 
 // hasard remplaçable : une graine rend une série rejouable à l'identique (duel entre amis, A6)
 let RAND = Math.random;
@@ -178,6 +179,7 @@ export function Play({ mod, onExit, decks: chosen = [], duel = null }) {
       </> : <h1 class="know-big">{score.ok} sur {score.n}.</h1>}
       {score.pts > 0 && <p class="num" style="margin:8px 0 0;font-size:19px">{score.pts} point{score.pts > 1 ? 's' : ''} en « Qui suis-je ? »</p>}
       <p style="margin:12px 0 0;font-size:19px;color:var(--muted)">Juste pour le plaisir : rien n’est noté, rien ne revient en révision.</p>
+      <IndexLine modId={mod.id} />
       <div style="margin-top:auto;display:flex;gap:12px;flex-wrap:wrap">
         <button class="btn btn-ghost" style="min-width:200px" onClick={onExit}>Retour</button>
         {fmt === 'serie' && serie && score.n >= 10 && <button class="btn btn-dark duel-btn" style="min-width:220px" onClick={() => shareDuel(mod, serie.seed, score.ok, setMsg)}>{dl ? 'Renvoyer le défi' : 'Défier un ami'}</button>}

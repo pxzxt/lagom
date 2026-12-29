@@ -789,3 +789,15 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 /* ---------- Duel entre amis (A6) ---------- */
 .duel-msg { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
 .duel-url { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); }
+
+/* ---------- Indice Lagom (A7) ---------- */
+.lx-big { margin: 6px 0 4px; font-size: 44px; font-weight: 700; line-height: 1.1; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.lx-big > span { font-size: 18px; font-weight: 500; color: var(--muted); }
+.lx-delta { font-style: normal; font-size: 15px; font-weight: 600; color: var(--sage-deep); background: var(--sage-soft); border-radius: 10px; padding: 3px 10px; }
+.lx-list { display: flex; flex-direction: column; gap: 14px; margin-top: 16px; }
+.lx-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 16px; }
+.lx-head span { font-weight: 700; }
+.lx-bar { height: 6px; border-radius: 3px; background: var(--paper-2); margin-top: 6px; overflow: hidden; }
+.lx-bar > div { height: 100%; background: var(--sage); border-radius: 3px; min-width: 2px; }
+.lx-sub { margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.lx-line { margin: 14px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); text-align: left; }
