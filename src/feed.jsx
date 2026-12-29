@@ -6,6 +6,7 @@
 // Le tirage est fixe pour la journée (graine = date) : rouvrir donne les mêmes cartes.
 // Événements : type `feed`, kind `shown` quand une carte est vue, `result` quand on y répond.
 // dom = 'feed' pour toutes les cartes ; jamais de zone du corps, jamais de texte libre.
+import { Icon } from './icons.jsx';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { LANGS } from './lang.js';
 import { track, today, langStatus, dailyChallenge } from './life.js';
@@ -180,7 +181,7 @@ export function FeedEntry({ profile }) {
   const [, bump] = useState(0);
   if (feedDone() && !open) return null;
   return <>
-    <button class="paper sh-next fd-entry" onClick={() => { track('open', { id: 'feed', dom: 'feed' }); setOpen(true); }}><span class="sh-emoji-s" aria-hidden="true">▤</span><span><strong>5 cartes</strong><em>Un mot, une anecdote, 30 s de mouvement, une question, un défi. Et c’est fini.</em></span><span aria-hidden="true">›</span></button>
+    <button class="paper sh-next fd-entry" onClick={() => { track('open', { id: 'feed', dom: 'feed' }); setOpen(true); }}><span class="sh-emoji-s" aria-hidden="true"><Icon name="feed" /></span><span><strong>5 cartes</strong><em>Un mot, une anecdote, 30 s de mouvement, une question, un défi. Et c’est fini.</em></span><span aria-hidden="true">›</span></button>
     {open && <Feed profile={profile} onClose={() => { setOpen(false); bump((x) => x + 1); }} />}
   </>;
 }

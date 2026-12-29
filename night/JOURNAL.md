@@ -326,3 +326,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Essayé : `curl -sI https://download.swift.org/...` → 403 du proxy (hôte non autorisé) ; `apt-cache search ^swift` → seulement OpenStack Swift. Pas de compilateur, donc pas de paquet.
 - Fait : `native/ENGINE-SPEC.md` (ce que `LagomEngine` doit reproduire, et comment le tester sur `native/engine-golden.json`).
 - Reste : le portage lui-même (Xcode sur le Mac de Tyvan) ; pour isoler les écarts, ajouter aux références la liste des candidats après filtres.
+
+## 29/12/2026 14:03 → 14:18 — tâche 13 (illustrations cohérentes)
+- Fait : `src/icons.jsx` et remplacement des émojis dans shell.jsx, training.jsx, bedtime.jsx, feed.jsx (le `CH_ICON` de challenges.js reste dans les données, l'écran ne l'affiche plus).
+- Choix : dessins originaux très simples ; une icône « étincelle » par défaut pour les activités sans motif reconnu.
+- Exécuté : build OK ; `icons.py` (nouveau) errors [] ; shell, auto, train (≈ 3 min, à lancer avec un délai long), body, learn_picks, feed, bedtime errors [].
+- Reste : quelques activités tombent sur l'icône par défaut (ex. « Le nœud de cabestan ») : on peut enrichir `lifeIc()` par tag.

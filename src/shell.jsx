@@ -9,6 +9,7 @@ import { WeekCardBox, WeekCardNow } from './weekcard.jsx';
 import { CircleBox, CircleNow, ShareChallenge } from './circle.jsx';
 import { LeagueBox } from './league.jsx';
 import { Onboarding, ProfileNudge } from './firstrun.jsx';
+import { Icon, LangBadge, KNOW_IC, DISC_IC, CH_IC, PROG_IC, UNI_IC, lifeIc } from './icons.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -97,8 +98,8 @@ function Active({ a, onEnd }) {
   );
 }
 
-const LIFE_ICON = [[/livre|lire|lecture/i, '📖'], [/march|promen|dehors/i, '🚶'], [/cuisin|recette|repas/i, '🍳'], [/appel|écri(s|re) à|message/i, '📞'], [/dessin|croquis/i, '✏️'], [/musique|album|écoute/i, '🎧'], [/rang|tri|ménage/i, '🧹'], [/médit|respir|calme/i, '🧘'], [/podcast/i, '🎙️'], [/journal|note/i, '📝']];
-const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return LANG_FLAG[k.code]; if (k.kind === 'know') return KNOW_ICON[k.id] || '💡'; if (k.kind === 'prog') return { matin: '🌅', soir: '🌙', pause: '💻' }[k.id] || (/nuque|soupl|etir|mobil/i.test(k.id) ? '🧘' : '💪'); const m = LIFE_ICON.find(([r]) => r.test(a.title)); return m ? m[1] : '✨'; };
+// icônes au trait (tâche 13, src/icons.jsx) à la place des émojis
+const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return <LangBadge code={k.code} />; if (k.kind === 'know') return <Icon name={KNOW_IC[k.id] || 'bulb'} />; if (k.kind === 'prog') return <Icon name={PROG_IC(k.id)} />; return <Icon name={lifeIc(a.title)} />; };
 function Card({ a, onDo, onSkip, profile }) {
   return (
     <article class="paper sh-card">
@@ -112,9 +113,7 @@ function Card({ a, onDo, onSkip, profile }) {
   );
 }
 
-const LANG_FLAG = { sv: '🇸🇪', ru: '🇷🇺', fr: '🇫🇷', it: '🇮🇹', es: '🇪🇸', zh: '🇨🇳', en: '🇬🇧' };
-const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', culturesport: '🏅', escalade: '🧗', skirando: '🎿', voile: '⛵', parapente: '🪂', surf: '🏄', plongee: '🤿', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
-export const itemIcon = (r) => (r.kind === 'lang' ? LANG_FLAG[r.id] : r.kind === 'know' ? KNOW_ICON[r.id] : '💪') || '✦';
+export const itemIcon = (r) => (r.kind === 'lang' ? <LangBadge code={r.id} size={28} /> : <Icon name={r.kind === 'know' ? KNOW_IC[r.id] || 'bulb' : PROG_IC(r.id || '')} size={28} />);
 const DUE = (sub) => { const m = /^(\d+) \S+ à revoir/.exec(sub || ''); return m ? +m[1] : 0; };
 function Recent({ items, onOpen, title = 'Reprendre' }) {
   if (!items.length) return null;
@@ -127,7 +126,6 @@ function Recent({ items, onOpen, title = 'Reprendre' }) {
 }
 const openRecent = (go) => (r) => { track('open', { id: (r.kind === 'prog' ? 'prog:' : r.kind + ':') + r.id, dom: r.dom }); go(r.kind === 'lang' ? { kind: 'lang', code: r.id } : r.kind === 'know' ? { kind: 'know', id: r.id } : { kind: 'prog', id: r.id }); };
 
-const DISC_ICON = { mains: '✂️', corps: '🤸', creatif: '🎨', science: '🔭', jeux: '♟️', calme: '🧘', cuisine: '🍳', nature: '🌿', musique: '🎸', culture: '🏛️', social: '🤝', langues: '🗣️' };
 
 // one question at a time, asked inside the challenge card, until the profile is complete
 function AskProfile({ profile, setProfile }) {
@@ -154,7 +152,7 @@ function Challenge({ profile, setProfile }) {
   const other = () => { setShift(shift + 1); setWhy(false); };
   return (
     <div class="sh-ch rise" key={c.id}>
-      <div class="sh-ch-head"><span class="sh-emoji">{c.icon}</span><span class="sh-lv" aria-label={`Niveau ${c.lv} sur 3`}>{[1, 2, 3].map((i) => <i class={i <= c.lv ? 'on' : ''} />)}</span></div>
+      <div class="sh-ch-head"><span class="sh-emoji sh-ic-ch"><Icon name={CH_IC[c.dom] || 'sparkle'} size={34} /></span><span class="sh-lv" aria-label={`Niveau ${c.lv} sur 3`}>{[1, 2, 3].map((i) => <i class={i <= c.lv ? 'on' : ''} />)}</span></div>
       <p class="sh-challenge-t">{c.text}</p>
       {why ? <p class="sh-why-open">{c.why}</p> : <button class="link-btn sh-why-btn" onClick={() => setWhy(true)}>Pourquoi ?</button>}
       {done ? <p class="sh-note">{IC.check} Relevé. Le prochain sera un cran au-dessus si tu enchaînes.</p> : (
@@ -177,7 +175,7 @@ function Discovery({ profile, setTab }) {
   const react = (how) => { reactDiscovery(d, how); setSaid(how); };
   return (
     <div class="sh-ch rise" key={d.id}>
-      <div class="sh-ch-head"><span class="sh-emoji">{DISC_ICON[d.tag] || '✦'}</span>{d.explore && <span class="sh-new">Nouveau pour toi</span>}</div>
+      <div class="sh-ch-head"><span class="sh-emoji"><Icon name={DISC_IC[d.tag] || 'sparkle'} size={34} /></span>{d.explore && <span class="sh-new">Nouveau pour toi</span>}</div>
       <h2 class="sh-disc-t">{d.title}</h2>
       <p class="sh-disc-h">{d.hook}</p>
       {step ? <p class="sh-disc-s"><strong>{fmtDur(d.min)}</strong> {d.step}</p> : <button class="link-btn sh-why-btn" onClick={() => setStep(true)}>Le premier pas · {fmtDur(d.min)}</button>}
@@ -221,7 +219,7 @@ function Evening({ profile, setTab, goTomorrow }) {
   const open = tasksOn(tasks, today()).filter((t) => !t.done?.[today()] && (!t.time || toMin(t.time) + (t.dur || 30) <= n));
   const st = dayStats(), sk = streak();
   const later = (t) => { const tasks = loadTasks(); const tm = addDays(today(), 1); const nt = t.repeat === 'none' ? tasks.map((x) => (x.id === t.id ? { ...x, date: tm } : x)) : tasks.map((x) => (x.id === t.id ? { ...x, skip: { ...(x.skip || {}), [today()]: true } } : x)).concat([{ ...t, id: uid(), date: tm, repeat: 'none', skip: {}, done: {} }]); saveTasks(nt); setT(nt); track('task-later'); };
-  if (!st.done && !open.length) return <button class="paper sh-next" onClick={goTomorrow}><span class="sh-emoji-s">🌙</span><span><strong>Préparer demain</strong><em>2 minutes pour bien démarrer</em></span>{IC.right}</button>;
+  if (!st.done && !open.length) return <button class="paper sh-next" onClick={goTomorrow}><span class="sh-emoji-s"><Icon name="moon" /></span><span><strong>Préparer demain</strong><em>2 minutes pour bien démarrer</em></span>{IC.right}</button>;
   return (
     <section class="paper sh-box sh-evening">
       <h2 class="sh-h2">Bilan du soir</h2>
@@ -293,7 +291,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <LearnQ profile={profile} setProfile={setProfile} />
       <ForYou profile={profile} setProfile={setProfile} setTab={setTab} />
       <Recent items={recentItems(6)} onOpen={openRecent(go)} title="Reprendre" />
-      {next.length > 0 && <button class="paper sh-next" onClick={() => setTab('day')}><span class="sh-emoji-s">📅</span><span><strong>{next[0].title}</strong><em>{next[0].time ? `à ${next[0].time}` : 'aujourd’hui'}{next.length > 1 ? ` · +${next.length - 1}` : ''}</em></span>{IC.right}</button>}
+      {next.length > 0 && <button class="paper sh-next" onClick={() => setTab('day')}><span class="sh-emoji-s"><Icon name="calendar" /></span><span><strong>{next[0].title}</strong><em>{next[0].time ? `à ${next[0].time}` : 'aujourd’hui'}{next.length > 1 ? ` · +${next.length - 1}` : ''}</em></span>{IC.right}</button>}
     </main>
   );
 }
@@ -504,7 +502,7 @@ function Learn({ know, setKnow, go, profile }) {
   const unis = universesOf(mods), uni = unis.find((u) => u.id === sub);
   const modTile = (m) => (
     <button class="paper sh-tile" onClick={() => { track('open', { id: 'know:' + m.id, dom: 'savoir' }); setKnow(m.id); }}>
-      <span class="sh-tile-e" aria-hidden="true">{KNOW_ICON[m.id] || '💡'}</span>
+      <span class="sh-tile-e" aria-hidden="true"><Icon name={KNOW_IC[m.id] || 'bulb'} size={32} /></span>
       <span class="sh-tile-t">{m.title}</span>
       <span class="sh-tile-s">{metaOf(m.id).blurb}</span>
       <span class="sh-tile-m num">{m.seen ? `${m.seen} cartes vues${m.due ? ` · ${m.due} à revoir` : ''}` : 'Découvrir'}</span>
@@ -517,7 +515,7 @@ function Learn({ know, setKnow, go, profile }) {
       <p class="sh-lead">{uni.s}.</p>
       <div class="sh-grid" style="margin-top:22px">{uni.id === 'culture' ? uni.list.flatMap((m) => (m.id === 'culture' ? CULTURE_PARTS.map((p) => { const n = seenIn('culture', p.decks); return (
         <button class="paper sh-tile sh-tile-part" data-p={p.id} onClick={() => { saveDecks('culture', p.decks); track('open', { id: 'know:culture:' + p.id, dom: 'savoir' }); setKnow('culture'); }}>
-          <span class="sh-tile-e" aria-hidden="true">{p.e}</span>
+          <span class="sh-tile-e" aria-hidden="true"><Icon name={UNI_IC[p.id] || 'book'} size={32} /></span>
           <span class="sh-tile-t">{p.t}</span>
           <span class="sh-tile-s">{p.s}</span>
           <span class="sh-tile-m num">{n ? `${n} cartes vues` : 'Découvrir'}</span>
@@ -542,7 +540,7 @@ function Learn({ know, setKnow, go, profile }) {
         </button>
         {unis.map((u) => { const seen = u.list.reduce((a, m) => a + (m.seen || 0), 0), due = u.list.reduce((a, m) => a + (m.due || 0), 0); return (
           <button class="paper sh-tile sh-tile-uni" data-u={u.id} onClick={() => { if (nParts(u) === 1) { track('open', { id: 'know:' + u.list[0].id, dom: 'savoir' }); setKnow(u.list[0].id); } else setSub(u.id); }}>
-            <span class="sh-tile-e" aria-hidden="true">{u.e || '💡'}</span>
+            <span class="sh-tile-e" aria-hidden="true"><Icon name={UNI_IC[u.id] || 'bulb'} size={32} /></span>
             <span class="sh-tile-t">{u.t}</span>
             <span class="sh-tile-s">{u.s}</span>
             <span class="sh-tile-m num">{seen ? `${seen} cartes vues${due ? ` · ${due} à revoir` : ''}` : `${nParts(u)} partie${nParts(u) > 1 ? 's' : ''}`}</span>
@@ -625,10 +623,10 @@ function Me({ profile, setProfile }) {
       <h1 class="sh-h1">Moi</h1>
       <section class="paper sh-box">
         <div class="sh-kpis num">
-          <div><span>🔥</span><strong>{sk}</strong><em>jour{sk > 1 ? 's' : ''} de suite</em></div>
-          <div><span>✅</span><strong>{dos}</strong><em>activités · 7 j</em></div>
-          <div><span>⏱️</span><strong>{fmtDur(per.reduce((a, b) => a + b, 0))}</strong><em>au lieu de scroller</em></div>
-          <div><span>🏆</span><strong>{ev.filter((e) => e.type === 'challenge-done').length}</strong><em>défis · 7 j</em></div>
+          <div><span><Icon name="calendar" /></span><strong>{sk}</strong><em>jour{sk > 1 ? 's' : ''} de suite</em></div>
+          <div><span><Icon name="run" /></span><strong>{dos}</strong><em>activités · 7 j</em></div>
+          <div><span><Icon name="clock" /></span><strong>{fmtDur(per.reduce((a, b) => a + b, 0))}</strong><em>au lieu de scroller</em></div>
+          <div><span><Icon name="medal" /></span><strong>{ev.filter((e) => e.type === 'challenge-done').length}</strong><em>défis · 7 j</em></div>
         </div>
         {per.some((x) => x > 0) && <div class="sh-bars" aria-label="Minutes par jour sur 7 jours">{days.map((d, i) => <div class="sh-bar"><i style={`height:${Math.round((per[i] / max) * 100)}%`} /><span>{DAYS[parseDay(d).getDay()]}</span></div>)}</div>}
         {top.length > 0 && <p class="sh-note">Ce que tu fais le plus : {top.map(([d, n]) => `${DOM_FR[d] || d} (${n})`).join(', ')}.</p>}

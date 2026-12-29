@@ -932,3 +932,10 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .fr-opts { display: grid; gap: 8px; }
 .fr-opts .chip { text-align: left; font-size: 16px; padding: 12px 14px; }
 .chip.fr-wrong { background: var(--wrong-soft); border-color: var(--wrong); color: var(--wrong); }
+/* Tâche 13 : icônes au trait */
+.ic { display: block; flex: none; }
+.sh-card-i, .sh-pill-i, .sh-tile-e, .sh-lpick-i, .sh-emoji, .sh-emoji-s { color: var(--sage-deep); }
+.sh-emoji.sh-ic-ch { color: var(--falu); }
+.sh-emoji-s { display: inline-flex; align-items: center; }
+.sh-kpis span { display: flex; justify-content: center; color: var(--sage-deep); }
+.tr-prog-e { color: var(--sage-deep); }

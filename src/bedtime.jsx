@@ -3,6 +3,7 @@
 // 1 art ou vin, 1 révision due (sinon une carte de montagne, notre module « sport » en attendant S1),
 // puis une énigme dont la réponse s'affiche le lendemain dans Maintenant.
 // Événement unique : `react` avec la carte et la réaction, rien d'autre (contexte mis à null).
+import { Icon } from './icons.jsx';
 import { useEffect, useState } from 'preact/hooks';
 import { LANGS } from './lang.js';
 import { track, toMin, nowMin, langStatus } from './life.js';
@@ -149,7 +150,7 @@ export function BedtimeEntry({ profile }) {
   const [, bump] = useState(0);
   if (!bedtimeOpen(profile) || (bedtimeDone() && !open)) return null;
   return <>
-    <button class="paper sh-next bt-entry" onClick={() => { track('open', { id: 'bedtime', dom: 'savoir' }); setOpen(true); }}><span class="sh-emoji-s" aria-hidden="true">☾</span><span><strong>Dormir moins bête</strong><em>5 cartes avant de dormir, sans test</em></span><span aria-hidden="true">›</span></button>
+    <button class="paper sh-next bt-entry" onClick={() => { track('open', { id: 'bedtime', dom: 'savoir' }); setOpen(true); }}><span class="sh-emoji-s" aria-hidden="true"><Icon name="moon" /></span><span><strong>Dormir moins bête</strong><em>5 cartes avant de dormir, sans test</em></span><span aria-hidden="true">›</span></button>
     {open && <Bedtime profile={profile} onClose={() => { setOpen(false); bump((x) => x + 1); }} />}
   </>;
 }
