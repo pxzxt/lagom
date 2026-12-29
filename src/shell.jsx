@@ -1,5 +1,6 @@
 // La nouvelle maison de Lagom : 5 onglets (Maintenant, Journée, Apprendre, Corps, Moi) et le premier lancement.
 import { statsConsent, setStatsConsent } from './telemetry.js';
+import { ParcoursBox } from './parcours.jsx';
 import { account, openSignup, signOut, backup, accountReady } from './account.js';
 import { exportFile, parseBackup, restore } from './backup.js';
 import { Rhythm } from './rhythm.jsx';
@@ -543,6 +544,7 @@ function Learn({ know, setKnow, go, profile }) {
       <BedtimeEntry profile={profile} />
       <LearnPicks profile={profile} go={go} />
       <Recent items={recentItems(4).filter((r) => r.kind !== 'prog')} onOpen={openRecent(go)} />
+      <ParcoursBox space="learn" profile={profile} />
       <h2 class="sh-h2" style="margin-top:26px">Univers</h2>
       <div class="sh-grid">
         <button class="paper sh-tile sh-tile-langs" onClick={() => setSub('langs')}>

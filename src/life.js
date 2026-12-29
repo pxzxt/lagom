@@ -7,6 +7,7 @@ import { PROGRAMS } from './training-data.js';
 import { CHALLENGES, CH_ICON } from './challenges.js';
 import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
 import { ACTIVITIES } from './activities.js';
+import { activeParcours, parcoursFor } from './parcours.js';
 import { learn2, adjust as adjustL2, hourModel, peaks, reminderAt, mrtDraw, MRT_KEY, levelFor } from './engine2/level2.js';
 import { rank as rankV2, rng as rngV2, partOf as partOfV2, understood as understoodV2, MOODS } from './engine2/index.js';
 export { MOODS };
@@ -316,7 +317,7 @@ export function catalog(profile) {
   out.push({ id: 'c:pause', title: 'Pause bureau : 2 minutes', why: 'La nuque déteste l’immobilité', min: 2, dom: 'corps', energy: 1, places: ['bureau', 'maison', 'transports'], screen: true, action: { kind: 'prog', id: 'pause' }, daytime: true });
   out.push({ id: 'c:nuque', title: 'Routine nuque et haut du dos', why: zones.has('nuque') ? 'Ta zone sensible' : 'Relâcher puis renforcer', min: progMin('nuque'), dom: 'corps', energy: 1, places: ['maison', 'bureau', 'salle'], screen: true, action: { kind: 'prog', id: 'nuque' }, zone: 'nuque' });
   out.push({ id: 'c:souplesse', title: 'Souplesse : tout le corps', why: 'Douze étirements doux', min: progMin('souplesse'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'souplesse' }, evening: true });
-  if (zones.has('epaule')) out.push({ id: 'c:epaule', title: 'Routine épaule', why: 'Stabilité et mobilité', min: progMin('epaule'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'epaule' }, zone: 'epaule' });
+  if (zones.has('epaule') || activeParcours().includes('epaule')) out.push({ id: 'c:epaule', title: 'Routine épaule', why: 'Stabilité et mobilité', min: progMin('epaule'), dom: 'corps', energy: 1, places: ['maison', 'salle'], screen: true, action: { kind: 'prog', id: 'epaule' }, zone: 'epaule' });
   out.push({ id: 'c:sm5', title: 'Réveil express, sans matériel', why: 'Cinq minutes pour tout le corps', min: 5, dom: 'corps', energy: 1, places: ['maison', 'dehors', 'salle'], screen: true, action: { kind: 'prog', id: 'sm5' } });
   if (!trainedToday) {
     out.push({ id: 'c:sm10', title: 'Circuit sans matériel', why: 'Jambes, poussée, dos, gainage', min: 10, dom: 'corps', energy: 2, places: ['maison', 'dehors', 'salle'], screen: true, action: { kind: 'prog', id: 'sm10' } });
@@ -385,6 +386,8 @@ function suggestV2({ profile, place, energy, avail, exclude, count, hour, mood }
   }
   const now = Date.now();
   const ctx = { t: now, part: partOfV2(hour), place, energy, mood: mood || null, free_min: avail, minutes_today: minutesToday, goals: profile.goals || [] };
+  // parcours suivis (tâche 19) : le moteur privilégie les activités qui les font avancer (part « but » du score v2)
+  const pcs = activeParcours(); if (pcs.length) { ctx.parcours = pcs; for (const a of cands) { const pc = parcoursFor(a, pcs); if (pc) a.parcours = pc; } }
   const seed = Math.floor(hash(today() + hour + place + energy + (mood || '') + exclude.join()) * 4294967296);
   const evs = withMood(all.filter((e) => now - e.t < 120 * 864e5));
   // v3 = v2 + niveau supérieur (enchaînements, satiété, valeur à long terme, démarrage à froid) : night/MOTEUR-V2.md §10
@@ -429,6 +432,7 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
   const doneToday = new Set(ev.filter((e) => e.type === 'do' && new Date(e.t).toDateString() === new Date().toDateString()).map((e) => e.id));
   const part = hour < 11 ? 'matin' : hour < 14 ? 'midi' : hour < 18 ? 'aprem' : hour < 21 ? 'soir' : 'nuit';
   const learned = habits(), tags = tagScores(profile);
+  const pcs = activeParcours();
   const scored = [];
   for (const a of catalog(profile)) {
     if (exclude.includes(a.id) || doneToday.has(a.id)) continue;
@@ -440,6 +444,7 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     if (a.goal && goals.has(a.goal)) s += 0.8;
     if (a.like && likes.has(a.like)) s += 0.8;
     if (a.mine) s += 1;
+    if (pcs.length && parcoursFor(a, pcs)) s += 1.2; // parcours suivi (tâche 19)
     if (mood && a.moods?.includes(mood)) s += 0.5; // humeurs adaptées (métadonnée du catalogue)
     if (started.has(a.id)) { a.progress = progressOf(a); s += 2.5; }
     if (a.due) s += a.due;

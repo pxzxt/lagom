@@ -374,3 +374,11 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Déploiement : run GitHub Actions 52536705766 (commit a52afcb, tâche 18) : build success, deploy success. Le site n'est pas joignable depuis la machine de la session (proxy), donc pas de capture du site en ligne.
 - Note : l'outil add_repo n'existait pas dans cette session ; le dépôt était déjà cloné et accessible.
 - Pas commencé la tâche 19 (parcours avec destination) : trop gros pour les 20 minutes restantes. Prochaine tâche libre : 19.
+
+## 29/12/2026 15:36 → 16:0x — tâche 19 (parcours avec destination)
+- Dépôt déjà cloné dans le dossier de travail (l'outil add_repo n'existait pas dans cette session) ; `origin/main` avait été réécrit (forced update) : la branche locale a été remise exactement sur `origin/main` (0 commit d'écart vérifié) avant de commencer.
+- Fait : `src/parcours.js` + `src/parcours.jsx`, branchés dans Apprendre (`src/shell.jsx`) et Corps (`src/training.jsx`, onglet Carte du corps), moteur dans `src/life.js`, styles `.pc-*`, `parcours` ajouté à la liste « Tes progrès » de la page Confidentialité (la sauvegarde exporte déjà toutes les clés `lagom*`).
+- Parcours : « Tenir une conversation simple en suédois » (500 mots + 3 histoires), « Lire une histoire en russe », « 10 pompes propres » (meilleure série notée dans une séance), « Épaule stable » (12 séances épaule ou réveil des épaules), « Prêt pour la haute montagne » (toutes les cartes Alpinisme + 10 séances, avec « Ne remplace pas une formation avec un guide »). Aucun chiffre de santé : seulement des répétitions et des séances notées par la personne.
+- Choix : aucun événement « parcours » dans lagom-events (pour ne rien ajouter à ce qui peut partir dans les statistiques) ; sans parcours suivi, le moteur est strictement inchangé (cas de référence identiques).
+- Exécuté : build OK ; parcours.py (nouveau, iPad + téléphone) errors [] ; parcours.mjs (nouveau, `npx vite-node`) errors [] ; engine-golden.mjs --check 0 différence ; shell, learn_picks, learn_uni, privacy, body, backup errors []. Captures regardées : cartes étirées à la hauteur de la voisine sur iPad → corrigé (align-items: start).
+- Reste : pas d'animation de fin quand une ligne d'arrivée est franchie (le texte « Ligne d'arrivée franchie » s'affiche) ; les parcours ne sont pas encore montrés sur Maintenant.

@@ -11,7 +11,7 @@ export const TESTERS_EMAIL = ''; // TODO_EMAIL
 // Ce qu'il y a sur l'appareil, rangé par thème (préfixes des clés locales).
 const GROUPS = [
   ['Ton profil', 'prénom, heures de lever et coucher, objectifs, goûts, matériel, pays', /^lagom-(profile|name|perso|taste|lang$|ami)/],
-  ['Tes progrès', 'mots, cartes de savoir, séances, parcours, Indice Lagom', /^lagom-(progress|know|training|index|do|league|circle|feed|bedtime|wonder$|weekcard|labo|bundles|duel|lindex)/],
+  ['Tes progrès', 'mots, cartes de savoir, séances, parcours, Indice Lagom', /^lagom-(progress|know|training|index|do|league|circle|feed|bedtime|wonder$|weekcard|labo|bundles|duel|lindex|parcours)/],
   ['Ton agenda', 'tâches, plans « Quand… alors je… », rappels', /^lagom-(tasks|agenda|plan|reminder|rappel|every)/],
   ['Le journal de ce que tu fais', 'propositions vues, choix, réponses, ressentis : sert à mieux te proposer', /^lagom-(events|mood|peak|mrt|checkin|return|first-open|fresh|stop-seen|active)/],
 ];

@@ -1,6 +1,8 @@
 // Entraînement : a small training app inside Lagom — programmes, a workout player with rest timer,
 // a log with double progression, an exercise library and the principles. French UI. Offline, stored on the device.
 import { Icon as LineIcon, TRAIN_IC } from './icons.jsx';
+import { ParcoursBox } from './parcours.jsx';
+import { loadProfile } from './life.js';
 import { Surprise } from './surprise.jsx';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { get, set } from 'idb-keyval';
@@ -313,6 +315,7 @@ export function TrainingApp({ onSwitch }) {
         </div>
         <div class="tr-tabs" role="tablist">{[['body', 'Carte du corps'], ['prog', 'Programmes'], ['lib', 'Exercices'], ['hist', 'Historique'], ['why', 'Principes']].map(([k, t]) => <button role="tab" aria-selected={tab === k} class={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{t}</button>)}</div>
         {tab === 'prog' && <div class="tr-grid" style="margin-top:14px">{PROGRAMS.map((p) => <button class={'paper tr-prog' + (p.id === 'epaule' ? ' sh' : '')} onClick={() => setProg(p)}><span class="tr-prog-e" aria-hidden="true"><LineIcon name={TRAIN_IC[p.id] || 'dumbbell'} size={30} /></span><span class="tr-prog-b"><strong>{p.title}</strong><span class="tr-meta">{p.place.split(' · ').slice(0, 2).join(' · ')}</span></span></button>)}</div>}
+        {tab === 'body' && <ParcoursBox space="body" profile={loadProfile()} />}
         {tab === 'body' && <BodyExplorer onOpen={setExq} onProg={(id) => setProg(PROGRAMS.find((p) => p.id === id))} />}
         {tab === 'lib' && <Library />}
         {tab === 'hist' && <History s={s} />}
