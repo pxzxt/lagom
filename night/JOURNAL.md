@@ -268,3 +268,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : tout dans `lagom-events-fine` (pas envoyé). Les anecdotes du fil ne sont pas des questions : non converties (à réécrire en question/réponse si Tyvan le veut). Le résultat de la mesure n'est pas encore affiché (pourrait aller dans le Labo quand il y aura assez de réponses à J7).
 - Tests mis à jour : know, insolite, vin, journal, surprise, prog, level2b_ui, transfer et shell cliquent « Je ne sais pas, montre-moi » quand l'écran apparaît (le tirage dépend de l'identifiant d'appareil, différent à chaque contexte de test).
 - Exécuté : build OK ; `curiosity.mjs` (nouveau, `npx vite-node`) errors [] ; `curiosity_ui.py` (nouveau) errors [] ; know quotidien, culture, insolite, networking ; shell, auto, transfer, insolite, vin, journal, surprise, prog, level2b_ui, learnq, play errors [] ; country.mjs exit 0. Captures iPad (révélation) et téléphone (question) regardées.
+
+## 29/12/2026 12:58 → 13:00 — tâche 5c (plaisir couplé)
+- Fait : `src/bundle.jsx` (création dans Moi, départ et minuteur sur Maintenant, état dans `lagom-bundles`, inclus automatiquement dans l'export des progrès). Le moteur ne propose pas encore ces couples d'office (à brancher dans `src/reveal.js` / `life.js` si utile).
+- Choix : aucun envoi ; le plaisir est un texte libre, il reste dans `lagom-bundles` et n'entre dans aucun événement ; l'événement `bundle` (activité, minutes, fini) va dans `lagom-events-fine`.
+- Exécuté : build OK ; `tools/tests/bundle.py` (nouveau) errors [] ; shell, auto, backup, rhythm, transfer, goal, surprise errors []. Captures téléphone (Moi, minuteur) regardées.

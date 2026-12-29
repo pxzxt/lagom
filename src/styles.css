@@ -882,3 +882,11 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .know-guess-k { font-size: 17px; }
 .know-guess-r { margin: 14px 0 0; font-size: 15px; font-weight: 600; color: var(--muted); }
 .know-guess-r[data-ok="true"] { color: var(--sage, #5f7f67); }
+
+/* Tâche 5c : plaisir couplé */
+.bd-starts { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.bd-now.bd-on { border: 1.5px solid var(--sage, #7C9A82); }
+.bd-clock { margin: 8px 0 0; font-size: 40px; font-weight: 600; color: var(--sage-deep, #3d5a45); letter-spacing: .02em; }
+.bd-item { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 10px; font-size: 15px; }
+.bd-ideas { margin-bottom: 4px; }
+.bd-box .sh-field input { width: 100%; }
