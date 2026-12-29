@@ -337,3 +337,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Suite complète lancée une fois en fin de session (14:18 → 14:26) : 47 scripts .py de tools/tests (tous sauf know.py, full.py et frsess.py) avec errors [] ; know.py sur quotidien, culture, insolite et networking errors [] ; .mjs atlas, catalog, curiosity, engine2/3/4, labo, lang85, level2b, league, native, streak (avec vite-node) errors [] ; country.mjs exit 0 ; `engine-golden.mjs --check` 0 différence.
 - Note pour les prochaines sessions : `wonder.py` a besoin de `/tmp/shots/sky.jpg` (image d'essai hors dépôt) ; elle se crée avec `python3 -c "from PIL import Image; Image.new('RGB',(1600,1200),(120,170,220)).save('/tmp/shots/sky.jpg')"`. `train.py` prend environ 3 minutes.
 - Prochaine tâche libre : 14 « Confidentialité et testeurs ».
+
+## 29/12/2026 14:38 → 14:52 — tâche 14 (confidentialité et testeurs)
+- Fait : `src/privacy.jsx` (écrans Confidentialité et Rejoindre les testeurs, branchés dans Moi sous « Mes données »), styles `.pv-*`, test `tools/tests/privacy.py`, brouillon `night/politique-confidentialite.md`.
+- Choix : l'écran dit exactement ce que fait le code (le niveau « minimum » envoie qu'une activité « corps » a eu lieu et sa durée, jamais la zone : écrit tel quel). L'effacement complet est un geste de la personne, avec export proposé d'abord et confirmation ; il garde le choix « Rien » des statistiques pour ne pas réactiver l'envoi par défaut. Adresse de contact vide (`TODO_EMAIL`) : bouton grisé plutôt qu'un lien cassé. Aucun envoi ajouté, telemetry.js et account.js non touchés.
+- Exécuté : build OK ; privacy.py errors [] (téléphone et iPad) ; shell.py errors [].
+- Reste : Tyvan doit renseigner `TESTERS_EMAIL` dans `src/privacy.jsx` ; faire relire la politique ; si les images de l'Art sont copiées dans l'app, retirer la ligne Wikimedia de l'écran.

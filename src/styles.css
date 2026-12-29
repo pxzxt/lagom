@@ -939,3 +939,12 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sh-emoji-s { display: inline-flex; align-items: center; }
 .sh-kpis span { display: flex; justify-content: center; color: var(--sage-deep); }
 .tr-prog-e { color: var(--sage-deep); }
+
+/* Tâche 14 : Confidentialité et testeurs */
+.pv-list { margin: 12px 0 0; display: flex; flex-direction: column; gap: 10px; }
+.pv-list div { display: grid; grid-template-columns: 170px 1fr; gap: 10px; font-size: 15px; line-height: 1.45; }
+.pv-list dt { font-weight: 600; }
+.pv-list dd { margin: 0; }
+.pv-ul { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; }
+.pv .chip.pv-danger { color: var(--accent, #8b2e24); border-color: currentColor; }
+@media (max-width: 600px) { .pv-list div { grid-template-columns: 1fr; gap: 2px; } }

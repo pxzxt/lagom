@@ -28,6 +28,7 @@ import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
 import { FeedEntry } from './feed.jsx';
 import { PlanButton, PlanCheck } from './plan.jsx';
 import { Labo } from './labo.jsx';
+import { PrivacyScreen, TestersScreen } from './privacy.jsx';
 import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
@@ -579,7 +580,10 @@ function EngineBox({ profile, set }) {
 
 function Me({ profile, setProfile }) {
   const [editing, setEditing] = useState(false);
+  const [page, setPage] = useState(null); // 'privacy' | 'testers' (tâche 14)
   const set = (k) => (v) => { const p = { ...profile, [k]: v }; saveProfile(p); setProfile(p); };
+  if (page === 'privacy') return <PrivacyScreen back={() => setPage(null)} />;
+  if (page === 'testers') return <TestersScreen back={() => setPage(null)} />;
   if (editing) return (
     <main class="page sh-page rise">
       <button class="link-btn" onClick={() => setEditing(false)}>← Moi</button>
@@ -646,6 +650,12 @@ function Me({ profile, setProfile }) {
       <Footprint />
       <Labo />
       <MyData />
+      <button class="paper sh-row" id="moi-confidentialite" onClick={() => setPage('privacy')}>
+        <span><strong>Confidentialité</strong><em>Ce qui est gardé ici, ce qui part, tout effacer</em></span>{IC.right}
+      </button>
+      <button class="paper sh-row" id="moi-testeurs" onClick={() => setPage('testers')}>
+        <span><strong>Rejoindre les testeurs</strong><em>Essayer l’app iPhone avant tout le monde</em></span>{IC.right}
+      </button>
       <section class="paper sh-box">
         <h2 class="sh-h2">Calendrier et données</h2>
         <button class="btn btn-ghost btn-small" disabled={!loadTasks().length} onClick={() => exportIcs(loadTasks(), 'lagom-agenda')}>{IC.cal} Envoyer mes tâches au calendrier de l’iPad</button>
