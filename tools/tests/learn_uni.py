@@ -56,7 +56,7 @@ with sync_playwright() as p:
         pg.locator('.sh-tile', has_text='Pensée critique').click(); pg.wait_for_timeout(800)
         if pg.locator('.know-deck[aria-pressed=true]').count()!=1: errors.append(f'{tag}: choix perdu après rechargement')
         pg.locator('.km-play').click(); pg.wait_for_timeout(500)
-        chips=[pg.locator('.play-chip').nth(i).inner_text() for i in range(pg.locator('.play-chip').count())]
+        chips=[pg.locator('.sh-chips .play-chip').nth(i).inner_text() for i in range(pg.locator('.sh-chips .play-chip').count())]
         print(tag,'jeu',chips)
         if chips and any(c not in ('Tout', title) for c in chips): errors.append(f'{tag}: jeu hors thème {chips}')
         if not pg.locator('body').inner_text().strip(): errors.append(f'{tag}: jeu vide')

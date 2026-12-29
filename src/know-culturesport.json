@@ -1,0 +1,884 @@
+{
+"id": "culturesport",
+"title": "Culture du sport",
+"blurb": "Jeux olympiques, règles des grands sports, records et grandes histoires : de quoi suivre n'importe quel match.",
+"decks": [
+{
+"id": "jo",
+"title": "Jeux olympiques"
+},
+{
+"id": "regles",
+"title": "Règles des grands sports"
+},
+{
+"id": "records",
+"title": "Records et champions"
+},
+{
+"id": "histoires",
+"title": "Grandes histoires"
+},
+{
+"id": "vocab",
+"title": "Le vocabulaire"
+},
+{
+"id": "suisse",
+"title": "Sport suisse"
+}
+],
+"cards": [
+{
+"type": "date",
+"deck": "jo",
+"year": 1894,
+"event": "Pierre de Coubertin fonde le Comité international olympique, à Paris",
+"note": "Le CIO s'installera ensuite à Lausanne, en 1915, où il est toujours.",
+"id": "jo-ca0e23a8"
+},
+{
+"type": "date",
+"deck": "jo",
+"year": 1896,
+"event": "Premiers Jeux olympiques modernes, à Athènes",
+"note": "Environ 240 athlètes, tous des hommes, venus de quatorze pays.",
+"id": "jo-30934bbb"
+},
+{
+"type": "date",
+"deck": "jo",
+"year": 1924,
+"event": "Premiers Jeux olympiques d'hiver, à Chamonix",
+"note": "On les a d'abord appelés « Semaine internationale des sports d'hiver ».",
+"id": "jo-6f1ee3ef"
+},
+{
+"type": "date",
+"deck": "jo",
+"year": 1960,
+"event": "Premiers Jeux paralympiques, à Rome",
+"note": "Ils sont nés des jeux de Stoke Mandeville, lancés en 1948 par le médecin Ludwig Guttmann.",
+"id": "jo-26f7fa3d"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Dans quelle ville se trouve le siège du Comité international olympique ?",
+"a": "Lausanne",
+"wrong": [
+"Genève",
+"Paris",
+"Athènes"
+],
+"note": "Lausanne s'appelle d'ailleurs « capitale olympique » ; on y trouve aussi le Musée olympique.",
+"id": "jo-af5414b6"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Que veut dire la devise « Citius, Altius, Fortius » ?",
+"a": "Plus vite, plus haut, plus fort",
+"wrong": [
+"Ensemble, toujours, partout",
+"Gagner, partager, recommencer",
+"Courir, sauter, lancer"
+],
+"note": "Depuis 2021, le CIO y a ajouté « Communiter » : ensemble.",
+"id": "jo-b6695735"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Que représentent les cinq anneaux olympiques, selon Coubertin ?",
+"a": "L'union des cinq continents",
+"wrong": [
+"Les cinq premiers sports olympiques",
+"Les cinq pays fondateurs",
+"Les cinq valeurs de l'olympisme"
+],
+"note": "Leurs couleurs et le fond blanc permettaient de dessiner tous les drapeaux de l'époque.",
+"id": "jo-92611389"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Où allume-t-on la flamme olympique ?",
+"a": "À Olympie, en Grèce",
+"wrong": [
+"À Athènes, au Parthénon",
+"À Lausanne",
+"Dans la ville hôte"
+],
+"note": "On l'allume avec un miroir qui concentre les rayons du soleil, puis elle voyage jusqu'au stade.",
+"id": "jo-9a4c5dfa"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "De quoi est surtout faite une médaille d'or olympique ?",
+"a": "D'argent, recouvert d'or",
+"wrong": [
+"D'or massif",
+"De bronze doré",
+"De cuivre"
+],
+"note": "La dernière médaille en or massif date de 1912 ; aujourd'hui, au moins 6 grammes d'or recouvrent l'argent.",
+"id": "jo-e23f00ca"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Combien de fois Paris a-t-elle accueilli les Jeux d'été, en comptant 2024 ?",
+"a": "Trois fois",
+"wrong": [
+"Deux fois",
+"Quatre fois",
+"Une fois"
+],
+"note": "En 1900, 1924 et 2024 ; Londres est la seule autre ville à les avoir accueillis trois fois.",
+"id": "jo-a31df872"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Aux Jeux de quelle année des femmes participent-elles pour la première fois ?",
+"a": "1900, à Paris",
+"wrong": [
+"1896, à Athènes",
+"1924, à Paris",
+"1948, à Londres"
+],
+"note": "La joueuse de tennis britannique Charlotte Cooper est la première championne olympique.",
+"id": "jo-2ad84879"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Quelle discipline a fait ses débuts olympiques à Paris en 2024 ?",
+"a": "Le breaking",
+"wrong": [
+"Le skateboard",
+"L'escalade",
+"Le surf"
+],
+"note": "Skateboard, escalade et surf avaient fait leur entrée à Tokyo.",
+"id": "jo-f56a5d9c"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Quelle ville accueillera les Jeux d'été en 2028 ?",
+"a": "Los Angeles",
+"wrong": [
+"Brisbane",
+"Madrid",
+"Doha"
+],
+"note": "Ce sera la troisième fois pour Los Angeles, après 1932 et 1984 ; Brisbane suivra en 2032.",
+"id": "jo-c6b5b8f7"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Où se sont déroulés les Jeux d'hiver de 2026 ?",
+"a": "À Milan et Cortina d'Ampezzo",
+"wrong": [
+"À Saint-Moritz",
+"À Chamonix",
+"À Pékin"
+],
+"note": "Des épreuves avaient lieu dans plusieurs sites du nord de l'Italie.",
+"id": "jo-e9437cae"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Pourquoi les Jeux de Tokyo « 2020 » ont-ils eu lieu en 2021 ?",
+"a": "À cause de la pandémie de Covid-19",
+"wrong": [
+"À cause d'un séisme",
+"Pour une grève",
+"Pour finir les stades"
+],
+"note": "C'est le seul report de l'histoire ; les Jeux de 1916, 1940 et 1944 avaient été annulés à cause des guerres.",
+"id": "jo-b68c3e0b"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Combien d'épreuves compte le décathlon ?",
+"a": "Dix",
+"wrong": [
+"Sept",
+"Cinq",
+"Douze"
+],
+"note": "Sur deux jours : courses, sauts et lancers. Chez les femmes, l'heptathlon en compte sept.",
+"id": "jo-502484e9"
+},
+{
+"type": "fact",
+"deck": "jo",
+"q": "Qui a inventé le pentathlon moderne ?",
+"a": "Pierre de Coubertin",
+"wrong": [
+"Les Grecs de l'Antiquité",
+"Napoléon",
+"Le baron de Rothschild"
+],
+"note": "Il voulait l'épreuve d'un officier en mission : escrime, natation, équitation, course et tir.",
+"id": "jo-92bcc105"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien de joueurs une équipe de football a-t-elle sur le terrain ?",
+"a": "Onze",
+"wrong": [
+"Dix",
+"Douze",
+"Neuf"
+],
+"note": "Dont le gardien, le seul à pouvoir toucher le ballon avec les mains, dans sa surface.",
+"id": "regles-d033ccd5"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "À quelle distance du but tire-t-on un penalty ?",
+"a": "11 mètres",
+"wrong": [
+"9 mètres",
+"16,5 mètres",
+"7 mètres"
+],
+"note": "16,5 mètres, c'est la profondeur de la surface de réparation.",
+"id": "regles-d6179518"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien de points vaut un essai au rugby à XV ?",
+"a": "Cinq",
+"wrong": [
+"Trois",
+"Quatre",
+"Six"
+],
+"note": "La transformation qui suit en vaut deux, une pénalité ou un drop trois.",
+"id": "regles-236273cd"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien de joueurs une équipe de volley-ball a-t-elle sur le terrain ?",
+"a": "Six",
+"wrong": [
+"Cinq",
+"Sept",
+"Quatre"
+],
+"note": "Un set se gagne à 25 points avec deux points d'écart ; le cinquième set, à 15.",
+"id": "regles-074840a4"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien de joueurs une équipe de handball a-t-elle sur le terrain ?",
+"a": "Sept, gardien compris",
+"wrong": [
+"Six, gardien compris",
+"Cinq",
+"Onze"
+],
+"note": "Personne d'autre que le gardien n'a le droit d'entrer dans la zone des six mètres.",
+"id": "regles-c8243850"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien dure un quart-temps de basket selon les règles internationales (FIBA) ?",
+"a": "10 minutes",
+"wrong": [
+"12 minutes",
+"15 minutes",
+"20 minutes"
+],
+"note": "En NBA, un quart-temps dure 12 minutes.",
+"id": "regles-e6a7ec8b"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Combien de tiers-temps compte un match de hockey sur glace ?",
+"a": "Trois, de 20 minutes",
+"wrong": [
+"Deux, de 30 minutes",
+"Quatre, de 15 minutes",
+"Trois, de 15 minutes"
+],
+"note": "Le chronomètre s'arrête à chaque interruption de jeu.",
+"id": "regles-1542389a"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Au tennis, comment appelle-t-on le score de 40 partout ?",
+"a": "Égalité",
+"wrong": [
+"Avantage",
+"Balle de jeu",
+"Tie-break"
+],
+"note": "Il faut alors gagner deux points d'affilée : avantage, puis jeu.",
+"id": "regles-9410bf49"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Dans quel ordre nage-t-on un 4 nages individuel ?",
+"a": "Papillon, dos, brasse, crawl",
+"wrong": [
+"Crawl, brasse, dos, papillon",
+"Dos, papillon, crawl, brasse",
+"Brasse, dos, papillon, crawl"
+],
+"note": "En relais 4 nages, l'ordre change : dos, brasse, papillon, crawl, car le dos part dans l'eau.",
+"id": "regles-241110fa"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "En combien de points se gagne un set de tennis de table ?",
+"a": "11",
+"wrong": [
+"21",
+"15",
+"25"
+],
+"note": "Avec deux points d'écart ; il en fallait 21 jusqu'en 2001.",
+"id": "regles-6dcee5ae"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "En combien de points se gagne un set de badminton ?",
+"a": "21",
+"wrong": [
+"11",
+"15",
+"25"
+],
+"note": "Avec deux points d'écart, et au plus tard à 30.",
+"id": "regles-e7865133"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Au Tour de France, que récompense le maillot à pois ?",
+"a": "Le meilleur grimpeur",
+"wrong": [
+"Le meilleur jeune",
+"Le meilleur sprinteur",
+"Le plus combatif"
+],
+"note": "Le jaune est pour le premier au classement général, le vert pour le classement par points, le blanc pour le meilleur jeune.",
+"id": "regles-fb91f285"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Que signifie un carton rouge au football ?",
+"a": "Le joueur est exclu",
+"wrong": [
+"Un simple avertissement",
+"Un penalty",
+"Une sortie de 10 minutes"
+],
+"note": "Deux cartons jaunes dans le même match valent un rouge.",
+"id": "regles-855a35e0"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Que doivent franchir les coureurs du 3000 m steeple, en plus des haies ?",
+"a": "Une rivière",
+"wrong": [
+"Des marches",
+"Un muret de sable",
+"Une corde"
+],
+"note": "Une fosse d'eau, une fois par tour, au pied d'une barrière.",
+"id": "regles-a8a9a85e"
+},
+{
+"type": "fact",
+"deck": "regles",
+"q": "Au golf, que veut dire réussir un « birdie » ?",
+"a": "Finir le trou un coup sous le par",
+"wrong": [
+"Finir le trou en un coup",
+"Finir le trou un coup au-dessus du par",
+"Toucher un oiseau"
+],
+"note": "Deux coups sous le par, c'est un eagle ; un coup au-dessus, un bogey.",
+"id": "regles-62dd4ad3"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le record du monde du 100 m, établi par Usain Bolt en 2009 ?",
+"a": "9,58 secondes",
+"wrong": [
+"9,69 secondes",
+"9,72 secondes",
+"9,49 secondes"
+],
+"note": "À Berlin, aux championnats du monde ; il a battu le record du 200 m (19,19 s) dans la même compétition.",
+"id": "records-1b0e168a"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Combien de médailles d'or olympiques Michael Phelps a-t-il gagnées ?",
+"a": "23",
+"wrong": [
+"18",
+"28",
+"12"
+],
+"note": "Sur 28 médailles au total, de 2004 à 2016 : personne n'a fait mieux.",
+"id": "records-c3e855a4"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel saut en longueur de Mike Powell, en 1991, est toujours le record du monde ?",
+"a": "8,95 m",
+"wrong": [
+"8,90 m",
+"9,05 m",
+"8,72 m"
+],
+"note": "Il a battu le légendaire 8,90 m de Bob Beamon, qui tenait depuis 1968.",
+"id": "records-e4688314"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel sauteur cubain détient depuis 1993 le record du monde du saut en hauteur (2,45 m) ?",
+"a": "Javier Sotomayor",
+"wrong": [
+"Dick Fosbury",
+"Mutaz Barshim",
+"Bohdan Bondarenko"
+],
+"note": "Personne n'a sauté plus haut depuis plus de trente ans.",
+"id": "records-c20bf21a"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel perchiste suédois a battu le record du monde de nombreuses fois depuis 2020 ?",
+"a": "Armand Duplantis",
+"wrong": [
+"Renaud Lavillenie",
+"Sergueï Bubka",
+"Sam Kendricks"
+],
+"note": "Il gagne souvent le record un centimètre à la fois, comme Bubka avant lui.",
+"id": "records-cd826462"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel joueur de tennis détient le record de 24 titres du Grand Chelem chez les hommes ?",
+"a": "Novak Djokovic",
+"wrong": [
+"Rafael Nadal",
+"Roger Federer",
+"Pete Sampras"
+],
+"note": "Federer en a gagné 20, Nadal 22.",
+"id": "records-e00d20c7"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Sur quelle surface se joue Roland-Garros ?",
+"a": "La terre battue",
+"wrong": [
+"Le gazon",
+"Le dur",
+"La moquette"
+],
+"note": "Wimbledon se joue sur gazon, l'Open d'Australie et l'US Open sur dur.",
+"id": "records-88a40b52"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel pays a gagné le plus de Coupes du monde de football masculines ?",
+"a": "Le Brésil",
+"wrong": [
+"L'Allemagne",
+"L'Italie",
+"L'Argentine"
+],
+"note": "Cinq titres : 1958, 1962, 1970, 1994 et 2002.",
+"id": "records-dc441bdb"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Combien de Coupes du monde Pelé a-t-il gagnées ?",
+"a": "Trois",
+"wrong": [
+"Deux",
+"Quatre",
+"Une"
+],
+"note": "En 1958, 1962 et 1970 : il est le seul joueur à l'avoir fait.",
+"id": "records-fa2f3d29"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Combien de victoires au Tour de France est le record, partagé par quatre coureurs ?",
+"a": "Cinq",
+"wrong": [
+"Sept",
+"Quatre",
+"Six"
+],
+"note": "Jacques Anquetil, Eddy Merckx, Bernard Hinault et Miguel Induráin.",
+"id": "records-3d655619"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle skieuse américaine a dépassé les 100 victoires en Coupe du monde ?",
+"a": "Mikaela Shiffrin",
+"wrong": [
+"Lindsey Vonn",
+"Lara Gut-Behrami",
+"Petra Vlhová"
+],
+"note": "Un record absolu, hommes et femmes confondus.",
+"id": "records-10a0cb74"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel Kényan a couru un marathon en moins de 2 heures en 2019, sans que le record soit homologué ?",
+"a": "Eliud Kipchoge",
+"wrong": [
+"Kelvin Kiptum",
+"Haile Gebreselassie",
+"Paul Tergat"
+],
+"note": "1 h 59 min 40 s à Vienne, avec des lièvres qui se relayaient : une course organisée pour l'exploit.",
+"id": "records-15c58614"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la distance d'un marathon ?",
+"a": "42,195 km",
+"wrong": [
+"40 km",
+"42 km tout rond",
+"45,5 km"
+],
+"note": "Cette distance vient des Jeux de Londres de 1908 et a été fixée en 1921.",
+"id": "records-a0790387"
+},
+{
+"type": "date",
+"deck": "histoires",
+"year": 1954,
+"event": "Roger Bannister court le mile en moins de 4 minutes",
+"note": "À Oxford, en 3 min 59 s 4 : on croyait la barrière impossible.",
+"id": "histoires-7ecdfb43"
+},
+{
+"type": "date",
+"deck": "histoires",
+"year": 1968,
+"event": "Dick Fosbury gagne l'or en sautant en hauteur sur le dos",
+"note": "Son « Fosbury flop », à Mexico, est devenu la technique de tous les sauteurs.",
+"id": "histoires-1a72cb1e"
+},
+{
+"type": "date",
+"deck": "histoires",
+"year": 1980,
+"event": "Le « miracle sur glace » : des étudiants américains battent l'URSS au hockey",
+"note": "Aux Jeux de Lake Placid, contre l'équipe la plus forte du monde.",
+"id": "histoires-a9aa4fdd"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Combien de médailles d'or Jesse Owens a-t-il gagnées aux Jeux de Berlin en 1936 ?",
+"a": "Quatre",
+"wrong": [
+"Trois",
+"Deux",
+"Cinq"
+],
+"note": "100 m, 200 m, longueur et relais, sous les yeux du régime nazi.",
+"id": "histoires-10819690"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Quelle gymnaste a obtenu le premier 10 parfait de l'histoire olympique, en 1976 ?",
+"a": "Nadia Comăneci",
+"wrong": [
+"Olga Korbut",
+"Simone Biles",
+"Larissa Latynina"
+],
+"note": "Elle avait 14 ans ; le tableau d'affichage, prévu pour trois chiffres, a affiché 1,00.",
+"id": "histoires-0c657639"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Comment l'Éthiopien Abebe Bikila a-t-il gagné le marathon de Rome en 1960 ?",
+"a": "Pieds nus",
+"wrong": [
+"En marchant",
+"Avec une jambe blessée",
+"Sans boire"
+],
+"note": "Il devient le premier champion olympique d'Afrique noire, et regagne en 1964, en chaussures.",
+"id": "histoires-07ce8824"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Quel geste Tommie Smith et John Carlos ont-ils fait sur le podium à Mexico, en 1968 ?",
+"a": "Un poing levé ganté de noir",
+"wrong": [
+"Un genou à terre",
+"Ils ont tourné le dos au drapeau",
+"Ils ont refusé leurs médailles"
+],
+"note": "Un geste contre le racisme aux États-Unis, qui leur a coûté cher.",
+"id": "histoires-6ee49039"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Quel saut de Bob Beamon, aux Jeux de Mexico de 1968, a stupéfié le monde ?",
+"a": "8,90 m en longueur",
+"wrong": [
+"2,30 m en hauteur",
+"18 m au triple saut",
+"6 m à la perche"
+],
+"note": "Il a battu le record de 55 cm ; l'appareil de mesure optique n'allait pas assez loin.",
+"id": "histoires-7478d1e6"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Quelle équipe a fait sensation aux Jeux d'hiver de Calgary, en 1988 ?",
+"a": "L'équipe jamaïcaine de bobsleigh",
+"wrong": [
+"L'équipe brésilienne de hockey",
+"L'équipe kényane de saut à ski",
+"L'équipe égyptienne de biathlon"
+],
+"note": "Venue d'une île sans neige, elle a inspiré un film. Le sauteur anglais Eddie « the Eagle » a aussi marqué ces Jeux.",
+"id": "histoires-b5a7766a"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Qui a créé le Ballon d'Or, en 1956 ?",
+"a": "Le magazine France Football",
+"wrong": [
+"La FIFA",
+"L'UEFA",
+"Le journal L'Équipe"
+],
+"note": "Le premier lauréat est l'Anglais Stanley Matthews.",
+"id": "histoires-b71d4f56"
+},
+{
+"type": "fact",
+"deck": "histoires",
+"q": "Quel pays a gagné la Coupe du monde de football masculine en 2022, au Qatar ?",
+"a": "L'Argentine",
+"wrong": [
+"La France",
+"Le Brésil",
+"Le Maroc"
+],
+"note": "Au terme d'une finale folle contre la France, 3-3, puis aux tirs au but.",
+"id": "histoires-8a9f5cfd"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Hors-jeu",
+"def": "Au football, un attaquant est hors-jeu s'il est plus près du but adverse que le ballon et l'avant-dernier défenseur au moment de la passe.",
+"ex": "L'attaquant marque, mais le drapeau de l'arbitre assistant se lève : but refusé.",
+"id": "vocab-6067a2d5"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Tie-break",
+"def": "Jeu décisif qui départage deux joueurs à 6 jeux partout, au tennis : on compte 1, 2, 3… jusqu'à 7, avec deux points d'écart.",
+"ex": "7-6 au premier set, après un tie-break gagné 7-5.",
+"id": "vocab-1a216ccd"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Ace",
+"def": "Service gagnant que l'adversaire ne touche même pas.",
+"ex": "Un serveur puissant peut enchaîner les aces sur gazon.",
+"id": "vocab-37b1202f"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Coup du chapeau",
+"def": "Trois buts marqués par le même joueur dans un match (« hat-trick »).",
+"ex": "Il marque à la 10e, à la 55e et à la 89e minute : coup du chapeau.",
+"id": "vocab-70a429f1"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Par",
+"def": "Au golf, le nombre de coups prévu pour finir un trou ou un parcours.",
+"ex": "Un par 3 est un trou court ; un parcours fait souvent un par 72.",
+"id": "vocab-cb6c0944"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Échappée",
+"def": "Au cyclisme, un ou plusieurs coureurs qui partent devant le peloton.",
+"ex": "Trois coureurs prennent 5 minutes d'avance, mais le peloton les rattrape à 2 km de l'arrivée.",
+"id": "vocab-e08cdbce"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Contre-la-montre",
+"def": "Course où chacun part seul, à intervalles, contre le chronomètre.",
+"ex": "Au Tour de France, le contre-la-montre peut tout changer au classement.",
+"id": "vocab-40b6a272"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Photo-finish",
+"def": "Image prise sur la ligne d'arrivée pour départager des coureurs trop serrés pour l'œil.",
+"ex": "Deux sprinters à un centième : c'est la photo-finish qui tranche.",
+"id": "vocab-8b0d8572"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Prolongation",
+"def": "Temps de jeu ajouté quand un match à élimination finit à égalité.",
+"ex": "Deux fois 15 minutes au football, puis les tirs au but si rien ne change.",
+"id": "vocab-0ab85e94"
+},
+{
+"type": "concept",
+"deck": "vocab",
+"name": "Grand Chelem",
+"def": "Au tennis, les quatre plus grands tournois : Open d'Australie, Roland-Garros, Wimbledon et US Open.",
+"ex": "Gagner les quatre la même année, c'est réaliser le Grand Chelem.",
+"id": "vocab-084945f7"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Comment s'appelle la lutte traditionnelle suisse, pratiquée dans un rond de sciure ?",
+"a": "La lutte suisse (Schwingen)",
+"wrong": [
+"Le hornuss",
+"La lutte gréco-romaine",
+"Le sumo alpin"
+],
+"note": "Les lutteurs portent une culotte de toile ; le roi de la lutte est sacré à la Fête fédérale, tous les trois ans.",
+"id": "suisse-27f41999"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel bateau suisse a gagné la Coupe de l'America en 2003, une première pour l'Europe ?",
+"a": "Alinghi",
+"wrong": [
+"Ladycat",
+"Team New Zealand",
+"Luna Rossa"
+],
+"note": "Un pays sans mer a ainsi gagné le plus ancien trophée du sport international encore disputé ; Alinghi l'a gardé en 2007.",
+"id": "suisse-7a72a1dd"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Dans quelle station suisse ont eu lieu deux Jeux d'hiver, en 1928 et 1948 ?",
+"a": "Saint-Moritz",
+"wrong": [
+"Davos",
+"Zermatt",
+"Crans-Montana"
+],
+"note": "Elle fait partie des rares stations à les avoir accueillis deux fois, comme Lake Placid et Innsbruck.",
+"id": "suisse-21462d6b"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Avec quel pays la Suisse a-t-elle organisé l'Euro de football masculin en 2008 ?",
+"a": "L'Autriche",
+"wrong": [
+"L'Allemagne",
+"La France",
+"L'Italie"
+],
+"note": "L'Espagne l'a gagné, en finale à Vienne.",
+"id": "suisse-b29e15d9"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Quel skieur suisse a gagné plusieurs grands globes de cristal d'affilée depuis 2022 ?",
+"a": "Marco Odermatt",
+"wrong": [
+"Didier Cuche",
+"Pirmin Zurbriggen",
+"Carlo Janka"
+],
+"note": "Le grand globe récompense le meilleur skieur de la saison de Coupe du monde, toutes disciplines.",
+"id": "suisse-4fa88ebe"
+},
+{
+"type": "fact",
+"deck": "suisse",
+"q": "Combien de titres du Grand Chelem Roger Federer a-t-il gagnés ?",
+"a": "20",
+"wrong": [
+"17",
+"24",
+"22"
+],
+"note": "Dont 8 à Wimbledon, un record chez les hommes.",
+"id": "suisse-73cdd13d"
+}
+]
+}

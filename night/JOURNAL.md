@@ -149,3 +149,10 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Corrigé avant publication grâce au test : la progression prenait le point d'aujourd'hui au lieu de celui d'il y a 30 jours ; « 0 % » affiché alors qu'une carte était sue (maintenant « moins de 1 % »).
 - Exécuté : build OK ; `lindex.py` (nouveau) errors [] ; suite complète avant push : shell, auto, know quotidien, know vin, learnq, play, play_formats, duel, bedtime, lindex, journal, footprint errors [] ; country.mjs exit 0.
 - Reste : « mieux que X % des joueurs » (Atlas) et le partage dans le bilan (tâche 6, note ajoutée). Prochaine tâche libre : S1 « Sports à apprendre ».
+
+## 29/12/2026 04:47 → 04:59 — tâche S1 (sports à apprendre), en partie
+- Verrou à 04:47.
+- Fait : module `src/know-culturesport.json` (72 cartes : 16 JO dont 4 dates, 14 règles, 12 records, 10 histoires dont 3 dates, 10 notions de vocabulaire, 6 sport suisse) ; entrée dans `know-index.json` ; icône et objectif dans `src/shell.jsx` et `src/life.js` ; univers Sports complété (`culturesport`, `surf`). Deux notes corrigées avant publication : Saint-Moritz n'est plus « l'une des trois seules » villes à deux Jeux d'hiver (Cortina 2026), Coupe de l'America « plus ancien trophée du sport international encore disputé ».
+- Test réparé : `learn_uni.py` lisait toutes les puces du mode jeu ; depuis A5 il y a aussi des puces de format, il ne lit plus que celles des thèmes (même vérification). Cette régression de test venait de ma tâche A5 : je ne l'avais pas lancé à ce moment-là.
+- Exécuté : build OK ; `culturesport.py` (nouveau), `know.py culturesport` errors [] ; suite complète avant push : shell, auto, know quotidien, learnq, play, learn_uni, learn_picks, play_formats, lindex, bedtime, duel, vin, insolite, engine2ui, engine4ui, journal_lang errors [] ; engine2/3/4.mjs, atlas.mjs, catalog.mjs errors [] ; country.mjs exit 0.
+- Reste : S1 repassée en `[ ]` : modules techniques à faire avec sources officielles.

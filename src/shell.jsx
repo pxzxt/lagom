@@ -145,7 +145,7 @@ function Card({ a, onDo, onSkip }) {
 }
 
 const LANG_FLAG = { sv: '🇸🇪', ru: '🇷🇺', fr: '🇫🇷', it: '🇮🇹', es: '🇪🇸', zh: '🇨🇳', en: '🇬🇧' };
-const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
+const KNOW_ICON = { art: '🎨', vin: '🍷', culture: '🏛️', finances: '💶', montagne: '⛰️', culturesport: '🏅', networking: '🤝', pensee: '🧠', quotidien: '🏠' };
 export const itemIcon = (r) => (r.kind === 'lang' ? LANG_FLAG[r.id] : r.kind === 'know' ? KNOW_ICON[r.id] : '💪') || '✦';
 const DUE = (sub) => { const m = /^(\d+) \S+ à revoir/.exec(sub || ''); return m ? +m[1] : 0; };
 function Recent({ items, onOpen, title = 'Reprendre' }) {
@@ -442,12 +442,12 @@ function Day({ profile, go, startDay }) {
 }
 
 // ---------- Apprendre ----------
-const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', finances: '€', networking: '◎', quotidien: '⌂' };
+const BADGE = { art: '◐', vin: '◇', culture: '✦', pensee: '?', montagne: '▲', culturesport: '◉', finances: '€', networking: '◎', quotidien: '⌂' };
 // A1 : peu de menus, bien rangés. Apprendre = univers → partie (module, avec ses cartes « Apprendre » et « Jouer »).
 // Un module absent du dépôt n'apparaît pas ; un module nouveau sans univers va dans « Autres ».
 const UNIVERSES = [
   { id: 'culture', e: '🏛️', t: 'Culture', s: (h) => 'Histoire, géographie, sciences' + (h.has('art') ? ', art' : '') + (h.has('vin') ? ', vin et spiritueux' : ''), mods: ['culture', 'art', 'vin'] },
-  { id: 'sport', e: '⛰️', t: 'Sports à apprendre', s: (h, n) => (n > 1 ? 'Alpinisme, haute montagne et d’autres sports' : 'Alpinisme et haute montagne'), mods: ['montagne', 'escalade', 'skirando', 'plongee', 'voile', 'parapente'] },
+  { id: 'sport', e: '⛰️', t: 'Sports à apprendre', s: (h, n) => (n > 1 ? 'Alpinisme, haute montagne et d’autres sports' : 'Alpinisme et haute montagne'), mods: ['montagne', 'culturesport', 'escalade', 'skirando', 'plongee', 'voile', 'parapente', 'surf'] },
   { id: 'vie', e: '🌱', t: 'Vie', s: 'Argent, vie quotidienne, relations et esprit critique', mods: ['finances', 'quotidien', 'networking', 'pensee'] },
   { id: 'insolite', e: '🦉', t: 'Insolite', s: 'Des faits étonnants et vrais, sur tout', mods: ['insolite'] },
 ];
