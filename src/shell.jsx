@@ -17,6 +17,7 @@ import { Feeling, SkipWhy, askSkipWhy, MyData, Footprint } from './journal.jsx';
 import { feelingDue } from './life.js';
 import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
 import { FeedEntry } from './feed.jsx';
+import { PlanButton, PlanCheck } from './plan.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
 
@@ -132,7 +133,7 @@ function Active({ a, onEnd }) {
 
 const LIFE_ICON = [[/livre|lire|lecture/i, '📖'], [/march|promen|dehors/i, '🚶'], [/cuisin|recette|repas/i, '🍳'], [/appel|écri(s|re) à|message/i, '📞'], [/dessin|croquis/i, '✏️'], [/musique|album|écoute/i, '🎧'], [/rang|tri|ménage/i, '🧹'], [/médit|respir|calme/i, '🧘'], [/podcast/i, '🎙️'], [/journal|note/i, '📝']];
 const cardIcon = (a) => { const k = a.action || {}; if (k.kind === 'lang') return LANG_FLAG[k.code]; if (k.kind === 'know') return KNOW_ICON[k.id] || '💡'; if (k.kind === 'prog') return { matin: '🌅', soir: '🌙', pause: '💻' }[k.id] || (/nuque|soupl|etir|mobil/i.test(k.id) ? '🧘' : '💪'); const m = LIFE_ICON.find(([r]) => r.test(a.title)); return m ? m[1] : '✨'; };
-function Card({ a, onDo, onSkip }) {
+function Card({ a, onDo, onSkip, profile }) {
   return (
     <article class="paper sh-card">
       <div class="sh-card-row"><span class="sh-card-i" aria-hidden="true">{cardIcon(a)}</span><div class="sh-card-main"><h3 class="sh-card-title">{a.title}</h3><span class="sh-card-meta num">{fmtDur(a.min)}{a.screen ? '' : ' · sans écran'}</span></div></div>
@@ -140,7 +141,7 @@ function Card({ a, onDo, onSkip }) {
       <p class="sh-why">{a.why}</p>
       {a.reason && <p class="sh-reason">{a.reason}</p>}
       {a.progress && <div class="sh-prog" role="progressbar" aria-valuemin="0" aria-valuemax={a.progress.total} aria-valuenow={a.progress.n} aria-label="Avancement"><i style={`width:${Math.round((a.progress.n / a.progress.total) * 100)}%`} /><span class="num">{a.progress.total > 1 ? `${a.progress.n} / ${a.progress.total}` : 'Commencée'}</span></div>}
-      <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button></div>
+      <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button>{profile && <PlanButton item={a} profile={profile} />}</div>
     </article>
   );
 }
@@ -193,7 +194,8 @@ function Challenge({ profile, setProfile }) {
       {done ? <p class="sh-note">{IC.check} Relevé. Le prochain sera un cran au-dessus si tu enchaînes.</p> : (
         <div class="sh-actions"><button class="btn btn-dark btn-small" onClick={() => { track('challenge-done', { id: c.id, dom: c.dom, lv: c.lv }); redraw((x) => x + 1); }}>C’est fait</button>
           <button class="btn btn-ghost btn-small" onClick={() => { track('challenge-no', { id: c.id, dom: c.dom, lv: c.lv }); other(); }}>Pas pour moi</button>
-          <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); other(); }}>Un autre</button></div>
+          <button class="link-btn" onClick={() => { track('challenge-swap', { id: c.id }); other(); }}>Un autre</button>
+          <PlanButton item={{ id: c.id, title: c.text, min: 15, dom: c.dom }} profile={profile} /></div>
       )}
     </div>
   );
@@ -251,7 +253,7 @@ function Evening({ profile, setTab, goTomorrow }) {
   const n = nowMin();
   const open = tasksOn(tasks, today()).filter((t) => !t.done?.[today()] && (!t.time || toMin(t.time) + (t.dur || 30) <= n));
   const st = dayStats(), sk = streak();
-  const later = (t) => { const tm = addDays(today(), 1); const nt = t.repeat === 'none' ? tasks.map((x) => (x.id === t.id ? { ...x, date: tm } : x)) : tasks.map((x) => (x.id === t.id ? { ...x, skip: { ...(x.skip || {}), [today()]: true } } : x)).concat([{ ...t, id: uid(), date: tm, repeat: 'none', skip: {}, done: {} }]); saveTasks(nt); setT(nt); track('task-later'); };
+  const later = (t) => { const tasks = loadTasks(); const tm = addDays(today(), 1); const nt = t.repeat === 'none' ? tasks.map((x) => (x.id === t.id ? { ...x, date: tm } : x)) : tasks.map((x) => (x.id === t.id ? { ...x, skip: { ...(x.skip || {}), [today()]: true } } : x)).concat([{ ...t, id: uid(), date: tm, repeat: 'none', skip: {}, done: {} }]); saveTasks(nt); setT(nt); track('task-later'); };
   if (!st.done && !open.length) return <button class="paper sh-next" onClick={goTomorrow}><span class="sh-emoji-s">🌙</span><span><strong>Préparer demain</strong><em>2 minutes pour bien démarrer</em></span>{IC.right}</button>;
   return (
     <section class="paper sh-box sh-evening">
@@ -308,9 +310,10 @@ function Now({ profile, setProfile, go, setTab }) {
       {active && <Active a={active} onEnd={(ok) => { if (ok) track('do', { id: active.id, dom: active.dom, min: active.min, ...ctx }); else track('stop', { id: active.id, dom: active.dom, out: { min: Math.round((Date.now() - active.t) / 60e3) } }); setActive(null); if (ok && feelingDue()) setFeel(true); }} />}
       {feel && !active && <Feeling onDone={() => setFeel(false)} />}
       {why && <SkipWhy a={why} onDone={() => setWhy(null)} />}
+      <PlanCheck />
       <RiddleAnswer profile={profile} />
       <BedtimeEntry profile={profile} />
-      <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} />)}</div>
+      <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} profile={profile} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       {evening && <Evening profile={profile} setTab={setTab} goTomorrow={() => go({ kind: 'tab', tab: 'day', tomorrow: true })} />}
       <LearnQ profile={profile} setProfile={setProfile} />

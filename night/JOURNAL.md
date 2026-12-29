@@ -205,3 +205,12 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix pris seuls (réversibles) : pas d'ouverture automatique en plein écran à l'arrivée (une entrée en tête de Maintenant) ; « Je savais / À revoir » du mot n'écrit pas dans la répétition espacée de la langue (pour ne rien abîmer) ; événements `feed` avec dom `feed` (au niveau statistique « base », seul ce domaine pourrait partir ; aucune zone, aucun texte).
 - Exécuté : build OK ; `feed.py` (nouveau) errors [] ; `shell.py`, `auto.py`, `bedtime.py` errors []. Captures téléphone (entrée, mouvement) et iPad (5e carte) regardées.
 - Reste : ouverture depuis l'interception (app native).
+
+## 29/12/2026 06:22 → 06:30 — tâche 1d (plans « Quand… alors je… »)
+- Verrou à 06:22 (95bde46).
+- Référence vérifiée avant de l'écrire (recherche web) : Gollwitzer et Sheeran (2006), « Implementation intentions and goal achievement: A meta-analysis of effects and processes », Advances in Experimental Social Psychology 38, 69–119 (page des publications de l'université de Constance). Aucun chiffre d'effet affiché dans l'app.
+- Fait : `src/plan.jsx` (feuille, tâche dans Journée avec `plan`, export .ics, question du lendemain avec `transfer` ; un « Oui » coche aussi la tâche). Bouton « Je le planifie » sur chaque proposition de Maintenant et sur le défi du jour. Le texte libre reste dans la tâche, jamais dans un événement (vérifié par le test).
+- Protection ajoutée : « Reporter à demain » du bilan du soir relit les tâches avant d'écrire (avant, il gardait une copie ancienne et aurait pu effacer un plan ajouté entre-temps).
+- Test réparé : `foryou.py` était cassé avant cette tâche (aussi sur `main` sans mes changements, vérifié) : il ne répondait pas à la 4e question de profil (le pays, ajoutée après lui). Il y répond maintenant ; code inchangé.
+- Exécuté : build OK ; `plan.py` (nouveau), `shell.py`, `auto.py`, `feed.py`, `foryou.py` errors []. Captures téléphone (feuille) et iPad (question du lendemain) regardées.
+- Remarque : pendant `foryou.py` (qui ne coupe pas les statistiques), la machine a tenté d'appeler eu.i.posthog.com : c'est le comportement « envoi par défaut » déjà signalé dans QUESTIONS.md.

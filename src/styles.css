@@ -820,3 +820,11 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .fd-exit-t { margin: 0; font-size: 18px; font-weight: 600; }
 .fd-bye { min-height: 52px; }
 .fd-later { color: var(--sage-mid); }
+
+/* ---------- Plans « Quand… alors je… » (1d) ---------- */
+.pl-sheet .sh-label { display: block; margin: 18px 0 8px; }
+.pl-intro { margin: 2px 0 0; }
+.pl-field { margin-top: 10px; }
+.pl-sentence { margin: 20px 0 6px; font-family: var(--serif); font-size: 22px; line-height: 1.35; color: var(--ink); }
+.pl-btn { font-size: 15px; }
+.pl-check { margin-top: 16px; border-left: 4px solid var(--sage); }

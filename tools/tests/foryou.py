@@ -12,6 +12,8 @@ with sync_playwright() as p:
     pg.get_by_role('tab', name='Défi du jour').click(); pg.wait_for_timeout(200)
     for a in ['25–34 ans','Indépendant','Sors-moi de ma zone']:
         print('Q', pg.locator('.sh-ask-q').inner_text()); pg.get_by_role('button', name=a, exact=True).click(); pg.wait_for_timeout(200)
+    # 4e question (pays, ajoutée après ce test) : la première réponse proposée
+    if pg.locator('.sh-ask-q').count(): print('Q', pg.locator('.sh-ask-q').inner_text()); pg.locator('.sh-ask-opts .chip').first.click(); pg.wait_for_timeout(200)
     print('CH', pg.locator('.sh-challenge-t').inner_text())
     pg.get_by_role('button', name='Pourquoi ?').click()
     pg.locator('.sh-foryou').scroll_into_view_if_needed(); pg.screenshot(path='/tmp/shots/fy1.png')
