@@ -48,7 +48,7 @@ with sync_playwright() as p:
         check(sh and all(e['act'].get('rank') for e in sh) and sh[0]['ctx'].get('free_min'), f'{tag} rang, raison et temps libre des propositions')
         # savoirs : temps de réponse, erreurs, confiance, abandon
         pg.evaluate("() => localStorage.setItem('lagom-lang','k:pensee')"); pg.reload(); pg.wait_for_timeout(1200)
-        pg.locator('button', has_text=re.compile('Commencer')).first.click(); pg.wait_for_timeout(400)
+        pg.locator('button', has_text=re.compile('Commencer|nouvelles')).first.click(); pg.wait_for_timeout(400)
         sawconf=False
         for k in range(14):
             if pg.locator('.jr-conf').count() and not sawconf:

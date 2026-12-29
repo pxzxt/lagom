@@ -62,7 +62,7 @@ with sync_playwright() as p:
         # Apprendre: module inline then back
         pg.get_by_role('button', name='Apprendre', exact=True).click(); pg.wait_for_timeout(300); S(pg,f'{tag}-learn')
         pg.locator('.sh-tile', has_text='Networking').click(); pg.wait_for_timeout(800); S(pg,f'{tag}-know')
-        pg.get_by_role('button', name=re.compile('Commencer')).first.click(); pg.wait_for_timeout(600)
+        pg.get_by_role('button', name=re.compile('Commencer|nouvelles')).first.click(); pg.wait_for_timeout(600)
         btn=pg.get_by_role('button', name=re.compile("J'ai retenu|Voir la réponse")).first
         bb=btn.bounding_box(); print(tag,'session rail visible', pg.locator('.rail').is_visible(), 'button bottom', round(bb['y']+bb['height']), 'viewport', h)
         pg.screenshot(path=f'/tmp/shots/sh-{tag}-session.png')
