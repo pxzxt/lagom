@@ -59,3 +59,25 @@ Grille (60 utilisateurs) sur satiété ∈ {1, 2} × long terme ∈ {0,5 ; 1,2} 
 Fait dans `level2.js` (testé par `tools/tests/engine3.mjs`) : modèle horaire des ouvertures (noyau gaussien d'une heure, oubli), 2 pics et heure du rappel 10 minutes avant ; tirage de micro-randomisation à 10 % et effet estimé avec un intervalle à 95 % ; règle des 85 % (`difficulty()`) ; enchaînements appris ; valeur à long terme (« revenir le lendemain avec plaisir ») ; démarrage à froid par 8 profils types, remplacé après 10 événements ; satiété apprise sur le ressenti.
 
 Pas encore branché : le rappel unique (export au calendrier à l'heure de `cravingPeaks().reminder`) ; la micro-randomisation dans Maintenant (tirer la variante, la noter dans l'événement, ajuster les poids) ; la règle des 85 % dans les séances de langue et de savoir.
+
+# Bandit contextuel bayésien (tâche 1b3, 29.12.2026) : v4 = v3 + `src/engine2/bandit.js`
+
+Méthode (night/MOTEUR-V2.md §11, comme HeartSteps V2 : Liao et al. 2020, Tomkins et al. 2021) : pour chaque domaine, régression linéaire bayésienne gaussienne de la récompense `0,5 × fait + 0,3 × fini + 0,2 × (ressenti − 3)/2 + 0,3 × retour le lendemain`, sur 16 caractéristiques du contexte (heure en sin/cos, week-end, lieu, énergie, humeur, temps libre en log, minutes du jour, heures depuis ce domaine, jours d'usage) ; a priori donné par le profil type (§10.6) ; oubli 0,98 par jour ; à chaque décision, un tirage de Thompson θ̃ par domaine, et le score interne (v3) de chaque activité est multiplié par `exp(κ · (θ̃ᵀf − moyenne))`. Tout est calculé sur l'appareil. Pas encore : la série en cours dans les caractéristiques, la mise en commun entre utilisateurs (« IntelligentPooling », demande un serveur et un accord).
+
+Testé contre un cas calculé à la main (`node tools/tests/engine4.mjs` : moyenne a posteriori [0,8 ; 0,6], covariance des tirages [[0,4 ; −0,2], [−0,2 ; 0,6]], résolution 16 × 16, récompense 1,3 sur un cas complet, apprentissage « sport le matin au bureau / langue le soir »). Contrôle de branchement : avec κ = 0, la v4 donne exactement les chiffres de la v3 (40 utilisateurs : 63,80 % et 3,3 domaines).
+
+Simulation : `node tools/sim/simulate.mjs 400 30 --v4 --write` (brut : `tools/sim/last-result-v4.json`). Dans ce mode, les propositions montrées portent leur contexte (lieu, énergie, temps libre, humeur), comme dans l'app ; les trois moteurs tournent sur les mêmes utilisateurs, donc les chiffres v2/v3 diffèrent un peu des tableaux plus haut.
+
+| 400 utilisateurs × 30 jours | v2 | v3 | v4 |
+| --- | --- | --- | --- |
+| Acceptation | 63,75 % | 63,92 % | **64,05 %** |
+| Acceptation, 7 derniers jours | 66,42 % | 66,47 % | **66,64 %** |
+| Ressenti moyen | **4,199** | 4,195 | 4,189 |
+| Ressenti, 7 derniers jours | **4,221** | 4,208 | 4,209 |
+| Acceptation aux pics | 67,35 % | **67,94 %** | 67,80 % |
+| Domaines différents | 3,29 | 3,31 | **3,32** |
+| Regret | 0,0632 | 0,0627 | **0,0622** |
+
+Grille (40 puis 200 utilisateurs) : κ ∈ {0 ; 0,5 ; 1 ; 1,5 ; 2 ; 3}, exploration ∈ {0,3 ; 0,5 ; 0,7 ; 1}, σ² ∈ {0,25 ; 0,5}, oubli ∈ {0,98 ; 0,99}. κ 3 et exploration 1 (premier essai, 40 utilisateurs) : acceptation 62,8 % contre 63,8 % pour la v3, trop d'exploration. Retenu κ 0,5 et exploration 0,3 (200 utilisateurs : 64,13 %), puis revalidé sur 400 utilisateurs (dont 200 jamais vus pendant la grille) : tableau ci-dessus.
+
+**Lecture honnête :** aucun des trois moteurs ne gagne partout, et les écarts (0,1 à 0,6 point) sont de l'ordre du bruit de la simulation. Le bandit fait accepter un peu plus, essayer un peu plus de domaines et a le plus petit regret, mais le ressenti est légèrement plus bas. Raison probable : la v2 apprend déjà par domaine le moment, le lieu, l'énergie et l'humeur (lissage hiérarchique) ; le bandit apprend en grande partie la même chose, sous une autre forme. Son intérêt réel viendra avec la micro-randomisation (mesurer l'effet causal d'une proposition) et la mise en commun des lois a priori entre utilisateurs, qui demande un serveur. **Décision :** rien n'est imposé ; la v1 reste par défaut (question ouverte à Tyvan) ; la v4 est disponible en essai dans Moi → Mon profil → « Qui teste ce qui marche pour toi (en essai) ».

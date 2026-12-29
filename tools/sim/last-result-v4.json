@@ -1,0 +1,45 @@
+{
+  "utilisateurs": 400,
+  "jours": 30,
+  "reglages_v4": {
+    "kappa": 0.5,
+    "sigma2": 0.25,
+    "tau0": 0.5,
+    "tau": 0.3,
+    "forget": 0.98,
+    "explore": 0.3,
+    "prior": 0.3
+  },
+  "v2": {
+    "acceptation": 0.6375115724931324,
+    "acceptation_7_derniers_jours": 0.6641630200509437,
+    "ressenti": 4.198916582463231,
+    "ressenti_7_derniers_jours": 4.221147201105736,
+    "acceptation_aux_pics": 0.6734702740261432,
+    "activites_differentes": 13.08,
+    "domaines_differents": 3.29,
+    "regret": 0.06321188933015956
+  },
+  "v3": {
+    "acceptation": 0.6391962239524048,
+    "acceptation_7_derniers_jours": 0.6646855202142251,
+    "ressenti": 4.19520192819708,
+    "ressenti_7_derniers_jours": 4.208007363092499,
+    "acceptation_aux_pics": 0.6793763842445825,
+    "activites_differentes": 12.8375,
+    "domaines_differents": 3.305,
+    "regret": 0.0627384330165157
+  },
+  "v4": {
+    "acceptation": 0.6405318034876838,
+    "acceptation_7_derniers_jours": 0.6663836457448893,
+    "ressenti": 4.188597593321607,
+    "ressenti_7_derniers_jours": 4.2087823893602385,
+    "acceptation_aux_pics": 0.6780301385330264,
+    "activites_differentes": 13.0525,
+    "domaines_differents": 3.3175,
+    "regret": 0.062208869208189424
+  },
+  "v4_bat_v2_et_v3": false,
+  "secondes": 388.617
+}

@@ -10,6 +10,8 @@ import { rank as rankV2, rng as rngV2, partOf as partOfV2, understood as underst
 export { MOODS };
 export { TUNE as ENGINE2_TUNE } from './engine2/index.js';
 export { TUNE2 as ENGINE3_TUNE } from './engine2/level2.js';
+export { TUNE4 as ENGINE4_TUNE } from './engine2/bandit.js';
+import { learnBandit, domainMultipliers, whyText as banditWhy } from './engine2/bandit.js';
 // pics d'envie et heure du seul rappel du jour (minutes depuis minuit), appris sur l'appareil
 // le seul rappel du jour (option) : un événement de calendrier quotidien à l'heure du pic, avec l'alarme 10 min avant
 // (exportIcs met toujours l'alarme à -10 min) et la proposition déjà prête dans le titre
@@ -384,11 +386,19 @@ function suggestV2({ profile, place, energy, avail, exclude, count, hour, mood }
   // v3 = v2 + niveau supérieur (enchaînements, satiété, valeur à long terme, démarrage à froid) : night/MOTEUR-V2.md §10
   const opts = { count, random: rngV2(seed) };
   let arm = null;
-  if (engineOf(profile) === 'v3') {
+  const eng = engineOf(profile);
+  if (eng === 'v3' || eng === 'v4') {
     const L2 = learn2(evs, now);
     // micro-randomisation : à 10 % des moments de décision, une variante tirée au hasard (night/MOTEUR-V2.md §10.2)
     arm = mrtDraw(rngV2(seed ^ 0x5bd1e995), Number(read('lagom-mrt-p', 0.1)));
     opts.adjust = (a, c) => adjustL2(a, L2, { ...c, mrtArm: arm }, profile);
+  }
+  // v4 = v3 + bandit contextuel bayésien (night/MOTEUR-V2.md §11) : un tirage de Thompson par domaine
+  if (eng === 'v4' && cands.length) {
+    const B = learnBandit(evs, now, profile);
+    const D = domainMultipliers(B, [...new Set(cands.map((a) => a.dom))], ctx, rngV2(seed ^ 0x2545f491));
+    const base = opts.adjust;
+    opts.adjust = (a, c) => { const j = base(a, c); return { mul: j.mul * (D.mul[a.dom] ?? 1), add: j.add, why: j.why || (D.why === a.dom ? banditWhy(a.dom) : null) }; };
   }
   const out = rankV2(cands, evs, ctx, opts);
   return arm ? out.map((a) => ({ ...a, mrt: MRT_KEY + ':' + arm })) : out;
@@ -407,7 +417,7 @@ function withMood(ev) {
 
 export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exclude = [], count = 3, hour = new Date().getHours(), mood = null }) {
   syncCompletions(profile);
-  if (engineOf(profile) === 'v2' || engineOf(profile) === 'v3') return suggestV2({ profile, place, energy, avail, exclude, count, hour, mood });
+  if (['v2', 'v3', 'v4'].includes(engineOf(profile))) return suggestV2({ profile, place, energy, avail, exclude, count, hour, mood });
   const started = startedToday();
   const goals = new Set(profile.goals || []), likes = new Set(profile.likes || []);
   const wantDom = new Set([...goals].map((g) => GOAL_DOM[g]));

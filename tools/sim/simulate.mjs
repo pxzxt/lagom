@@ -7,6 +7,8 @@ import { writeFileSync } from 'node:fs';
 const N_USERS = +process.argv[2] || 200, DAYS = +process.argv[3] || 30, WRITE = process.argv.includes('--write');
 // seuil d'envie : calibré pour qu'environ un tiers des ouvertures mènent à une activité (une app qu'on ouvre souvent sans rien faire)
 const BAR = +(process.env.SIM_BAR || 2.5);
+// --v4 : les propositions montrées portent leur contexte, comme dans l'app (shell.jsx : place, energy, free_min ; humeur jointe sur l'appareil)
+const SHOWCTX = process.argv.includes('--v4');
 
 // ---------- horloge et stockage simulés ----------
 const RealDate = Date; let NOW = new RealDate(2027, 0, 4, 8, 0).getTime();
@@ -80,7 +82,7 @@ function run(engine) {
         const best = Math.max(0, ...all.map(p));
         const ps = list.map((a, i) => p(a) * [1, 0.85, 0.7][i]);
         tot.regret += best - Math.max(0, ...list.map(p));
-        for (const a of list) push({ t: NOW, type: 'show', id: a.id, dom: a.dom });
+        for (const a of list) push(SHOWCTX ? { t: NOW, type: 'show', id: a.id, dom: a.dom, place: o.place, energy: o.energy, free_min: o.avail, mood: o.mood } : { t: NOW, type: 'show', id: a.id, dom: a.dom });
         const pNone = ps.reduce((x, q) => x * (1 - q), 1);
         if (o.u[0] < 1 - pNone) {
           let x = o.u[1] * ps.reduce((s, q) => s + q, 0), i = 0; while (i < ps.length - 1 && (x -= ps[i]) > 0) i++;
@@ -125,6 +127,18 @@ if (process.argv.includes('--v3')) {
   const res3 = { utilisateurs: N_USERS, jours: DAYS, v2, v3, v3_bat_v2: ok3, secondes: (RealDate.now() - t0) / 1000 };
   console.log(JSON.stringify(res3, null, 2));
   if (WRITE) writeFileSync(new URL('./last-result-v3.json', import.meta.url), JSON.stringify(res3, null, 2) + '\n');
+  process.exit(0);
+}
+if (process.argv.includes('--v4')) {
+  // tâche 1b3 : le bandit contextuel bayésien contre la v2 et le niveau supérieur (v3), mêmes utilisateurs
+  if (process.env.SIM_TUNE4) Object.assign(L.ENGINE4_TUNE, JSON.parse(process.env.SIM_TUNE4));
+  const only = process.env.SIM_ONLY4; // réglage rapide : ne lancer que la v4
+  const v2 = only ? null : run('v2'), v3 = only ? null : run('v3'), v4 = run('v4');
+  const keys = ['acceptation', 'acceptation_7_derniers_jours', 'ressenti_7_derniers_jours', 'acceptation_aux_pics'];
+  const ok4 = !only && keys.every((k) => v4[k] >= Math.max(v2[k], v3[k])) && v4.domaines_differents >= Math.min(v2.domaines_differents, v3.domaines_differents);
+  const res4 = { utilisateurs: N_USERS, jours: DAYS, reglages_v4: L.ENGINE4_TUNE, v2, v3, v4, v4_bat_v2_et_v3: ok4, secondes: (RealDate.now() - t0) / 1000 };
+  console.log(JSON.stringify(res4, null, 2));
+  if (WRITE) writeFileSync(new URL('./last-result-v4.json', import.meta.url), JSON.stringify(res4, null, 2) + '\n');
   process.exit(0);
 }
 const v1 = run(undefined), v2 = run('v2');
