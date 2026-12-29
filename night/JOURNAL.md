@@ -172,3 +172,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Exécuté : build OK ; `skirando.py` (nouveau) errors [] (12 cartes de sécurité vues sur 20) ; `escalade.py` deux fois, `know.py skirando`, `shell.py`, `learn_uni.py` errors []. Capture téléphone d'une question avec source regardée.
 - Plongée mise de côté : les documents FFESSM et du Code du sport lus ne donnent ni vitesse de remontée, ni délai avant l'avion, ni procédure d'alerte, et le flyer de la préfecture de l'Hérault est illisible depuis la session. Je ne l'invente pas.
 - Reste dans S1 : plongée, voile, parapente, surf.
+
+## 29/12/2026 05:35 → 05:40 — tâche S1 (suite) : voile
+- Sources : ministère de la Mer, « Guide des loisirs nautiques en mer » (éd. 2024, lu en entier) ; RIPAM (texte SHOM, règles 1 à 25 d lues mot à mot) ; recommandations FFVoile aux écoles (1998, peu utilisable) ; fiche « équipement de sécurité » de la préfecture de Gironde illisible (erreur serveur), donc pas de liste du matériel obligatoire par distance.
+- Fait : `src/know-voile.json` (67 cartes : sécurité 16, priorités 11, vent et allures 11, manœuvres 10, vocabulaire 13, courses et histoires 6), index, icône, badge, objectif.
+- Exécuté : build OK ; `voile.py` (nouveau) errors [] (10 cartes sourcées vues sur 20) ; `know.py voile`, `shell.py` errors []. Capture téléphone de l'univers Sports (5 modules) regardée.
+- Reste dans S1 : plongée (sources insuffisantes), parapente, surf.
