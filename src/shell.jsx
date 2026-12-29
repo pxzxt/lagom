@@ -4,6 +4,7 @@ import { account, openSignup, signOut, backup, accountReady } from './account.js
 import { exportFile, parseBackup, restore } from './backup.js';
 import { Rhythm } from './rhythm.jsx';
 import { BundleNow, BundleBox } from './bundle.jsx';
+import { WonderNow } from './wonder.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -305,6 +306,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <p class="sh-lead">{slot?.now ? <>Tu es libre jusqu’à <strong class="num">{fromMin(slot.to)}</strong>. Voilà ce qui vaut le coup.</> : slot ? <>Prochain temps libre à <strong class="num">{fromMin(slot.from)}</strong>. Si tu as un moment quand même :</> : 'Ta journée est pleine. Si tu as un moment quand même :'}</p>
       <Rhythm profile={profile} />
       <BundleNow />
+      <WonderNow />
       <FeedEntry profile={profile} />
       {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
       {editCk && <div class="sh-checkin">

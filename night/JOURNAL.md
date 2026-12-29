@@ -273,3 +273,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/bundle.jsx` (création dans Moi, départ et minuteur sur Maintenant, état dans `lagom-bundles`, inclus automatiquement dans l'export des progrès). Le moteur ne propose pas encore ces couples d'office (à brancher dans `src/reveal.js` / `life.js` si utile).
 - Choix : aucun envoi ; le plaisir est un texte libre, il reste dans `lagom-bundles` et n'entre dans aucun événement ; l'événement `bundle` (activité, minutes, fini) va dans `lagom-events-fine`.
 - Exécuté : build OK ; `tools/tests/bundle.py` (nouveau) errors [] ; shell, auto, backup, rhythm, transfer, goal, surprise errors []. Captures téléphone (Moi, minuteur) regardées.
+
+## 29/12/2026 13:01 → 13:05 — tâche 5d (marche d'émerveillement)
+- Fait : `src/wonder.jsx` branché sous le plaisir couplé sur Maintenant. Photo réduite et gardée dans IndexedDB, jamais envoyée ; événement local `wonder` (fini, minutes, photo oui/non).
+- Exécuté : build OK ; `tools/tests/wonder.py` (nouveau, horloge Playwright simulée) errors [] ; shell, auto, rhythm, bundle, transfer, backup errors []. Captures regardées.
+- Reste : galerie « Tes émerveillements » dans Moi (`wonderPhotos()` est prêt) ; ajouter les photos à l'export des progrès (aujourd'hui seulement les clés localStorage) ; laisser le moteur la proposer (activité du catalogue) plutôt qu'une règle de jours fixe.
