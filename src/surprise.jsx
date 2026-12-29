@@ -8,6 +8,7 @@ import { LANGS } from './lang.js';
 import { langFact } from './langfacts.js';
 import { trainingFact } from './anecdotes.js';
 import { track, loadProfile, dailyDiscovery } from './life.js';
+import { GuideSays } from './guide.jsx';
 
 const langFiles = { sv: () => import('./content.json'), ru: () => import('./content-ru.json'), fr: () => import('./content-fr.json'), it: () => import('./content-it.json'), es: () => import('./content-es.json'), zh: () => import('./content-zh.json'), en: () => import('./content-en.json') };
 
@@ -42,6 +43,7 @@ export function Surprise({ dom, mins, lang, noFact }) {
   const reveal = () => { setOpen(true); track('surprise', { dom, out: { kind: s.kind, opened: true } }); };
   return (
     <section class="sp" aria-live="polite">
+      <GuideSays sit="fin" />
       {mins > 0 && <p class="sp-min"><strong class="num">{mins} min</strong> reprises au scroll. C’est à toi.</p>}
       {s && !open && <button class="sp-gift" onClick={reveal}><span class="sp-gift-i" aria-hidden="true">✦</span><span><strong>Une surprise pour toi</strong><em>Touche pour l’ouvrir</em></span></button>}
       {s && open && <div class="sp-open rise" data-kind={s.kind}>

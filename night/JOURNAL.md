@@ -338,8 +338,15 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Note pour les prochaines sessions : `wonder.py` a besoin de `/tmp/shots/sky.jpg` (image d'essai hors dépôt) ; elle se crée avec `python3 -c "from PIL import Image; Image.new('RGB',(1600,1200),(120,170,220)).save('/tmp/shots/sky.jpg')"`. `train.py` prend environ 3 minutes.
 - Prochaine tâche libre : 14 « Confidentialité et testeurs ».
 
-## 29/12/2026 14:38 → 14:52 — tâche 14 (confidentialité et testeurs)
+## 29/12/2026 14:36 → 14:40 — tâche 14 (confidentialité et testeurs)
 - Fait : `src/privacy.jsx` (écrans Confidentialité et Rejoindre les testeurs, branchés dans Moi sous « Mes données »), styles `.pv-*`, test `tools/tests/privacy.py`, brouillon `night/politique-confidentialite.md`.
 - Choix : l'écran dit exactement ce que fait le code (le niveau « minimum » envoie qu'une activité « corps » a eu lieu et sa durée, jamais la zone : écrit tel quel). L'effacement complet est un geste de la personne, avec export proposé d'abord et confirmation ; il garde le choix « Rien » des statistiques pour ne pas réactiver l'envoi par défaut. Adresse de contact vide (`TODO_EMAIL`) : bouton grisé plutôt qu'un lien cassé. Aucun envoi ajouté, telemetry.js et account.js non touchés.
 - Exécuté : build OK ; privacy.py errors [] (téléphone et iPad) ; shell.py errors [].
 - Reste : Tyvan doit renseigner `TESTERS_EMAIL` dans `src/privacy.jsx` ; faire relire la politique ; si les images de l'Art sont copiées dans l'app, retirer la ligne Wikimedia de l'écran.
+
+## 29/12/2026 14:40 → 14:46 — tâche 15 (le guide, Tova)
+- Fait : `src/guide.js` (80 répliques), `src/guide.jsx` (dessin et bulle), branchement dans shell.jsx (Maintenant, nouveautés) et surprise.jsx (fins de séance), styles `.gd-*`, tests `guide.mjs` et `guide.py`, contrôle ajouté à `surprise.py`.
+- Choix : nom court et scandinave (Tova) ; personnage original (galet + pousse, rien d'une mascotte connue). Les répliques ne citent pas de nombre de cartes (la liste varie). Pas de son, pas d'animation (tâche 18).
+- Correction : la tâche 14 a duré de 14:36 à 14:40 (heures corrigées dans BACKLOG et JOURNAL ; le message du verrou disait 14:38 par erreur).
+- Exécuté : build OK ; guide.mjs, guide.py, surprise.py, shell.py errors [].
+- Reste : Tova pourrait aussi parler dans le « Mode coucher » et la « Première minute » (tâche 16).

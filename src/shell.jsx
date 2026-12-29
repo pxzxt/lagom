@@ -29,6 +29,8 @@ import { FeedEntry } from './feed.jsx';
 import { PlanButton, PlanCheck } from './plan.jsx';
 import { Labo } from './labo.jsx';
 import { PrivacyScreen, TestersScreen } from './privacy.jsx';
+import { GuideSays } from './guide.jsx';
+import { proposeSit } from './guide.js';
 import { WeekGoal } from './goal.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
@@ -107,6 +109,7 @@ function Card({ a, onDo, onSkip, profile }) {
       <div class="sh-card-row"><span class="sh-card-i" aria-hidden="true">{cardIcon(a)}</span><div class="sh-card-main"><h3 class="sh-card-title">{a.title}</h3><span class="sh-card-meta num">{fmtDur(a.min)}{a.screen ? '' : ' · sans écran'}</span></div></div>
       {a.isNew && <span class="sh-new">Nouveau pour toi</span>}
       <p class="sh-why">{a.why}</p>
+      {a.isNew && <GuideSays sit="nouveau" mini />}
       {a.reason && <p class="sh-reason">{a.reason}</p>}
       {a.progress && <div class="sh-prog" role="progressbar" aria-valuemin="0" aria-valuemax={a.progress.total} aria-valuenow={a.progress.n} aria-label="Avancement"><i style={`width:${Math.round((a.progress.n / a.progress.total) * 100)}%`} /><span class="num">{a.progress.total > 1 ? `${a.progress.n} / ${a.progress.total}` : 'Commencée'}</span></div>}
       <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onDo(a)}>{a.progress ? 'Continuer' : 'Faire'}</button><button class="btn btn-ghost btn-small sh-skip" onClick={() => onSkip(a)}>Passer</button>{profile && <PlanButton item={a} profile={profile} />}</div>
@@ -284,6 +287,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <PlanCheck />
       <RiddleAnswer profile={profile} />
       <BedtimeEntry profile={profile} />
+      {list.length > 0 && !active && <GuideSays key={proposeSit()} sit={proposeSit()} />}
       <div class="sh-cards">{list.map((a) => <Card key={a.id} a={a} onDo={doIt} onSkip={skip} profile={profile} />)}</div>
       {!list.length && <p class="sh-note">Rien ne tient dans ce temps-là ici. Change le lieu ou le temps disponible.</p>}
       <WeekGoal profile={profile} />

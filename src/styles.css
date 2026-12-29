@@ -948,3 +948,13 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .pv-ul { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; }
 .pv .chip.pv-danger { color: var(--accent, #8b2e24); border-color: currentColor; }
 @media (max-width: 600px) { .pv-list div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Tâche 15 : Tova, le guide */
+.gd { display: flex; align-items: flex-end; gap: 10px; margin: 4px 0 14px; max-width: 680px; }
+.gd-av { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--paper); border: 1px solid var(--line); display: grid; place-items: center; color: var(--ink); }
+.gd-bubble { margin: 0; position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; padding: 10px 14px; font-size: 15px; line-height: 1.45; text-align: left; display: flex; flex-direction: column; gap: 2px; }
+.gd-bubble strong { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--accent, #8b2e24); }
+.gd-mini { display: flex; align-items: flex-start; gap: 6px; margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
+.gd-mini .gd-face { flex: none; color: var(--ink); margin-top: 1px; }
+.gd-mini strong { color: var(--ink); font-weight: 600; margin-right: 2px; }
+.sp .gd { margin: 0 0 12px; }

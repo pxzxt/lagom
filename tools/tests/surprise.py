@@ -49,6 +49,7 @@ with sync_playwright() as p:
         if sp.count()!=1: errors.append(f'{tag}: pas de bloc de fin'); ctx.close(); continue
         txt=sp.inner_text(); print(tag, txt.replace('\n',' | '))
         if 'reprises au scroll' not in txt: errors.append(f'{tag}: minutes reprises absentes')
+        if pg.locator('.sp .gd[data-sit="fin"]').count()!=1 or 'tova' not in txt.lower(): errors.append(f'{tag}: le guide ne parle pas en fin de séance')  # tâche 15
         if pg.locator('.sp-gift').count()!=1: errors.append(f'{tag}: surprise fermée absente')
         sp.scroll_into_view_if_needed(); pg.screenshot(path=f'/tmp/shots/sp-{tag}-closed.png')
         pg.locator('.sp-gift').click(); pg.wait_for_timeout(300)
