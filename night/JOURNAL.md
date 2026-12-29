@@ -283,3 +283,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Suite complète lancée une fois en fin de session : 52 scripts avec errors [] (tous les .py de tools/tests sauf know.py, lancé à part sur quotidien, culture, insolite et networking, et full.py / frsess.py, obsolètes, voir l'entrée du 29/12 matin), plus atlas, catalog, curiosity, engine2/3/4, labo, lang85, level2b, streak .mjs errors [] et country.mjs exit 0.
 - Déploiement : run 52516852176 « Publish Lagom » success sur e431e84 (5d, contient tout le reste) ; le log ne lance plus build-knowledge et le module networking déployé pèse 78 ko (200 cartes). Les runs « cancelled » ont été remplacés par le push suivant.
 - Prochaine tâche libre : 6 « Bilan hebdomadaire partageable ».
+
+## 29/12/2026 13:36 → 13:43 — tâche 6 (bilan hebdomadaire partageable)
+- Fait : `src/weekcard.jsx` (calcul de la semaine, carte canvas 1080×1920, partage Web Share ou téléchargement PNG), branché dans Moi et le dimanche soir sur Maintenant ; `progress()` de `lindex.js` accepte une durée (7 jours pour la carte, 30 par défaut, inchangé ailleurs).
+- Choix : pas d'événement `share` (tout ce qui entre dans `lagom-events` peut partir au niveau « minimum ») ; « jours actifs » à la place d'une série à 0 ; minutes = activités finies (même calcul que « au lieu de scroller » dans Moi).
+- Exécuté : build OK ; `tools/tests/weekcard.py` (nouveau) errors [] ; shell, auto, lindex errors []. Captures regardées : /tmp/shots/weekcard-full.png, weekcard-now-phone, weekcard-moi-ipad.
+- Reste : le moteur pourrait proposer le bilan comme activité ; sur iPhone le partage dépend de Safari (repli téléchargement testé).

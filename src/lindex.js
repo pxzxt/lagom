@@ -84,16 +84,17 @@ export function snapIndex(ix = computeIndex()) {
   return ix;
 }
 // progression : par rapport au point le plus proche d'il y a 30 jours (ou le plus ancien)
-export function progress(get) {
+// span (jours, 30 par défaut) : le bilan de la semaine (tâche 6) demande 7
+export function progress(get, span = 30) {
   const h = read(HKEY, {}), keys = Object.keys(h).sort(), now = Date.now();
   if (!keys.length) return null;
-  const target = dayKey(now - 30 * 864e5);
+  const target = dayKey(now - span * 864e5);
   const older = keys.filter((x) => x <= target);
   const k = older.length ? older[older.length - 1] : keys[0];
   if (k === dayKey()) return null;
   const v = get(h[k]); if (v == null) return null;
   const days = Math.round((now - new Date(k + 'T12:00').getTime()) / 864e5);
-  return { from: v, days, label: days >= 28 ? 'en 30 jours' : `depuis ${days} jour${days > 1 ? 's' : ''}` };
+  return { from: v, days, label: days >= span - 2 ? `en ${span} jours` : `depuis ${days} jour${days > 1 ? 's' : ''}` };
 }
 // valeur au début d'aujourd'hui (pour « +4 aujourd'hui » à la fin d'une série)
 export const todayStart = (get) => { const h = read(HKEY, {})[dayKey()]; return h ? get(h) : null; };

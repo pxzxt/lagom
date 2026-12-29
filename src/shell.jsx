@@ -5,6 +5,7 @@ import { exportFile, parseBackup, restore } from './backup.js';
 import { Rhythm } from './rhythm.jsx';
 import { BundleNow, BundleBox } from './bundle.jsx';
 import { WonderNow } from './wonder.jsx';
+import { WeekCardBox, WeekCardNow } from './weekcard.jsx';
 import { PROFILE_QS, AGES, LIVES, VIBES, LEARN_QS } from './challenges.js';
 import { COUNTRIES } from './country.js';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
@@ -307,6 +308,7 @@ function Now({ profile, setProfile, go, setTab }) {
       <Rhythm profile={profile} />
       <BundleNow />
       <WonderNow />
+      <WeekCardNow />
       <FeedEntry profile={profile} />
       {!editCk && <button class="sh-ck-sum" onClick={() => setEditCk(true)}><span>{PLACES.find((p) => p[0] === place)[1]} · {ENERGY.find((e) => e[0] === energy)[1]} · {AVAIL.find((a) => a[0] === avail)?.[1] || fmtDur(avail)}{mood ? ` · ${MOODS.find((m) => m[0] === mood)[1]}` : ''}</span><em>Modifier</em></button>}
       {editCk && <div class="sh-checkin">
@@ -669,6 +671,7 @@ function Me({ profile, setProfile }) {
         {per.some((x) => x > 0) && <div class="sh-bars" aria-label="Minutes par jour sur 7 jours">{days.map((d, i) => <div class="sh-bar"><i style={`height:${Math.round((per[i] / max) * 100)}%`} /><span>{DAYS[parseDay(d).getDay()]}</span></div>)}</div>}
         {top.length > 0 && <p class="sh-note">Ce que tu fais le plus : {top.map(([d, n]) => `${DOM_FR[d] || d} (${n})`).join(', ')}.</p>}
       </section>
+      <WeekCardBox />
       <BundleBox />
       {learnt(profile).length > 0 && <section class="paper sh-box">
         <h2 class="sh-h2">Ce que Lagom a compris de toi</h2>
