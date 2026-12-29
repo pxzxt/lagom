@@ -118,7 +118,9 @@ function Active({ a, onEnd }) {
     <section class="paper sh-active rise">
       <p class="sh-kicker">En cours · {DOM_FR[a.dom]}</p>
       <h2 class="sh-title">{a.title}</h2>
+      {a.tip && <p class="sh-active-step">{a.why}</p>}
       <p class="sh-timer num">{left ? `${mm}:${String(ss).padStart(2, '0')}` : 'C’est fait ?'}</p>
+      {a.tip && <p class="sh-active-tip"><strong>L’astuce :</strong> {a.tip}</p>}
       <div class="sh-actions"><button class="btn btn-primary btn-small" onClick={() => onEnd(true)}>J’ai fini</button><button class="btn btn-ghost btn-small" onClick={() => onEnd(false)}>Arrêter</button></div>
     </section>
   );
@@ -280,7 +282,7 @@ function Now({ profile, setProfile, go, setTab }) {
   useEffect(() => { for (const a of list) if (!shown.current.has(a.id)) { shown.current.add(a.id); track('show', { id: a.id, dom: a.dom, ...ctx, ...rankOf(a) }); } }, [list]);
   const [why, setWhy] = useState(null);
   const [feel, setFeel] = useState(() => feelingDue());
-  const doIt = (a) => { saveCheckin({ place, energy }); track('start', { id: a.id, dom: a.dom, min: a.min, ...ctx, ...rankOf(a), base: lastStartBase(a) }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now() }); else go(a.action); };
+  const doIt = (a) => { saveCheckin({ place, energy }); track('start', { id: a.id, dom: a.dom, min: a.min, ...ctx, ...rankOf(a), base: lastStartBase(a) }); if (a.action.kind === 'timer') setActive({ id: a.id, title: a.title, min: a.min, dom: a.dom, t: Date.now(), why: a.why || null, tip: a.tip || null }); else go(a.action); };
   const skip = (a) => { track('skip', { id: a.id, dom: a.dom, ...ctx, ...rankOf(a) }); setSkipped((s) => [...s, a.id]); setWhy(askSkipWhy() ? a : null); };
   const next = tasksOn(tasks, today()).filter((t) => !t.time || toMin(t.time) + (t.dur || 30) > nowMin()).slice(0, 4);
   const st = dayStats(), sk = streak();

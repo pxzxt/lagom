@@ -8,7 +8,7 @@ with sync_playwright() as p:
     c=pg.locator('.sh-card', has_text=re.compile('Découvrir|nouvelles cartes')).first
     title=c.locator('.sh-card-title').inner_text(); print('start', title)
     c.get_by_role('button', name='Faire').click(); pg.wait_for_timeout(800)
-    pg.get_by_role('button', name=re.compile('Commencer')).first.click(); pg.wait_for_timeout(500)
+    pg.locator('.km-learn').first.click(); pg.wait_for_timeout(500)  # carte « Apprendre » du module (7770c01)
     n=0
     for k in range(40):
         if n>=3: break

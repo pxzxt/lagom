@@ -481,6 +481,8 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sh-active { margin-top: 22px; padding: 20px; border: 2px solid var(--falu); }
 .sh-title { margin: 6px 0 0; font-size: 22px; }
 .sh-timer { margin: 8px 0 14px; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; }
+.sh-active-step { margin: 6px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.45; }
+.sh-active-tip { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 .sh-two { margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .sh-box { padding: 18px 20px; margin-top: 14px; }
 .sh-two .sh-box { margin-top: 0; }

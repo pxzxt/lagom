@@ -49,7 +49,7 @@ with sync_playwright() as p:
         pg.evaluate(fine(ok), 'quotidien'); pg.reload(); pg.wait_for_timeout(1200)
         counts=[]
         for rnd in range(2):
-            pg.locator('button', has_text=re.compile('Commencer|Une autre série|6 de plus')).first.click(); pg.wait_for_timeout(400)
+            (pg.locator('.km-learn').first if rnd==0 else pg.locator('button', has_text='Une autre série').first).click(); pg.wait_for_timeout(400)
             for k in range(80):
                 if pg.get_by_text('Bien joué.').count(): break
                 pg.evaluate(fine(ok), 'quotidien')  # le niveau reste celui voulu pour la carte suivante

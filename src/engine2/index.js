@@ -122,6 +122,7 @@ const MOOD_PRIOR = {
 };
 export function priorHumeur(a, mood) {
   if (!mood || !MOOD_PRIOR[mood]) return 0.5;
+  if (Array.isArray(a.moods) && a.moods.length) return a.moods.includes(mood) ? 0.75 : 0.4; // humeurs déclarées par le catalogue
   const k = KIND(a), t = MOOD_PRIOR[mood]; let best = null, worst = null;
   for (const [kind, v] of Object.entries(t)) if (k.has(kind)) { if (v >= 0.5) best = Math.max(best ?? 0, v); else worst = Math.min(worst ?? 1, v); }
   return best != null ? best : worst != null ? worst : 0.45;

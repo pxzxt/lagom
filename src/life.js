@@ -5,6 +5,7 @@ import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
 import { CHALLENGES, CH_ICON } from './challenges.js';
 import { DISCOVER, TAG_FR, LIKE_TAG, GOAL_TAG } from './discover.js';
+import { ACTIVITIES } from './activities.js';
 import { learn2, adjust as adjustL2, hourModel, peaks, reminderAt, mrtDraw, MRT_KEY, levelFor } from './engine2/level2.js';
 import { rank as rankV2, rng as rngV2, partOf as partOfV2, understood as understoodV2, MOODS } from './engine2/index.js';
 export { MOODS };
@@ -324,6 +325,8 @@ export function catalog(profile) {
   }
   // hors écran
   for (const a of LIFE) out.push({ ...a, action: a.action || { kind: 'timer' } });
+  // le grand catalogue hors écran (src/activities.js) ; le matériel de sport est filtré selon le profil
+  for (const a of ACTIVITIES) if (!a.gear.some((g) => (g === 'elastiques' || g === 'halteres' || g === 'salle') && !mat.has(g)) && !a.avoid.some((z) => zones.has(z))) out.push({ ...a, action: { kind: 'timer' } });
   // liste perso
   for (const p of loadPerso()) out.push({ id: `p:${p.id}`, title: p.title, why: 'De ta liste', min: p.min || 15, dom: 'perso', energy: p.energy || 1, places: p.places?.length ? p.places : ALL, screen: false, action: { kind: 'timer' }, mine: true, tag: p.tag });
   return out;
@@ -436,6 +439,7 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     if (a.goal && goals.has(a.goal)) s += 0.8;
     if (a.like && likes.has(a.like)) s += 0.8;
     if (a.mine) s += 1;
+    if (mood && a.moods?.includes(mood)) s += 0.5; // humeurs adaptées (métadonnée du catalogue)
     if (started.has(a.id)) { a.progress = progressOf(a); s += 2.5; }
     if (a.due) s += a.due;
     if (a.zone && (profile.zones || []).includes(a.zone)) s += 0.8;
