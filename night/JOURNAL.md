@@ -6,6 +6,12 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Backlog de 14 tâches créé, mode d'emploi `night/RUN.md`, tests copiés dans `tools/tests/`.
 - Sessions de nuit programmées toutes les heures de 00:15 à 06:15 (heure de Paris).
 
+## 29/12/2026 01:55 — fin de session (1b2 finie, 1c0 faite)
+- Déploiement : `gh api repos/pxzxt/lagom/actions/runs` → run 52420203093 (a4803d1, contient 1b2 et 1c0) **success**. Le site lui-même n'est pas joignable depuis la machine de nuit : seule preuve = le run vert.
+- Retesté après le commit A1 16593ef (autre session) : shell, know quotidien, level2b_ui, catalog_ui, journal, prog, engine2ui errors [] ; catalog.mjs errors [].
+- Pas de nouvelle tâche prise à 01:53 : A1 est verrouillée ailleurs, A2/A3 (modules Vin, Insolite) sont trop longues pour les 10 minutes restantes, et je n'ai pas voulu laisser un verrou sur une tâche à moitié faite.
+- Prochaine tâche libre : A2 (module Vin et spiritueux), sauf si une autre session l'a prise.
+
 ## 29/12/2026 01:25 → 01:34 — tâche 1c0 : un catalogue énorme
 - 1b3 verrouillée par une autre session (01:16) : pris la 1c0, verrou poussé à 01:25 (1b400b5).
 - Fait : `src/activities.js` (189 activités en 4 lots, métadonnées complètes, premier pas + astuce), branché dans `catalog()` de `src/life.js` ; humeur lue par v1 et v2/v3 (`priorHumeur` dans `src/engine2/index.js`) ; écran du minuteur (`Active` dans `src/shell.jsx`) avec premier pas et astuce ; filtres matériel et zone épaule.
