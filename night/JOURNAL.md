@@ -313,3 +313,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Choix : les JSON déjà en JSON (savoirs, langues, carte des muscles) sont copiés tels quels ; le reste est regroupé par thème avec un en-tête `lagom-content-v1`. Le dossier `native/` n'entre pas dans le build web.
 - Exécuté : export OK ; `native.mjs` (nouveau) errors [] ; build OK ; country.mjs exit 0 ; shell errors [].
 - Reste : relancer l'export quand le contenu change (pas automatique dans la CI).
+
+## 29/12/2026 14:01 → 14:04 — tâche 11 (cas de référence du moteur)
+- Fait : `tools/engine-golden.mjs` → `native/engine-golden.json` (50 cas, 265 ko).
+- Choix : les entrées contiennent le localStorage complet (profil, événements, humeur) pour que le moteur Swift puisse rejouer exactement ; fuseau Europe/Zurich (les heures locales comptent dans le moteur).
+- Exécuté : génération OK ; `--check` 0 différence, exit 0.
+- Reste : régénérer le fichier à chaque changement voulu du moteur (sinon `--check` signale la différence, c'est son rôle).
