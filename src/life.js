@@ -1,5 +1,6 @@
 // Lagom « vie » : profil, agenda, liste perso, mesure, et le moteur qui propose quoi faire maintenant.
 // Tout reste sur l'appareil (localStorage, petites données).
+import { laboBias } from './labo.js';
 import { LANGS } from './lang.js';
 import INDEX from './know-index.json';
 import { PROGRAMS } from './training-data.js';
@@ -446,6 +447,7 @@ export function suggest({ profile, place = 'maison', energy = 2, avail = 30, exc
     // le moment de la journée
     const fresh = profile.moment ? (profile.moment === 'midi' ? part === 'midi' || part === 'aprem' : part === profile.moment) : part === 'matin';
     if (fresh && (a.dom === 'langue' || a.dom === 'savoir')) s += profile.moment ? 0.9 : 0.7;
+    s += laboBias(a, part); // Labo (1e) : condition de la semaine en cours, ou moment gagnant d'une expérience finie
     // ce qui pousse à scroller, et la forme du temps libre
     if (profile.frein === 'fatigue' && a.energy === 1) s += 0.4;
     if (profile.frein === 'stress' && (a.evening || /respire|c:soir|c:nuque|c:souplesse/.test(a.id))) s += 0.6;

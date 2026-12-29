@@ -18,6 +18,7 @@ import { feelingDue } from './life.js';
 import { BedtimeEntry, RiddleAnswer } from './bedtime.jsx';
 import { FeedEntry } from './feed.jsx';
 import { PlanButton, PlanCheck } from './plan.jsx';
+import { Labo } from './labo.jsx';
 import { IndexBox } from './lindexui.jsx';
 import { snapIndex } from './lindex.js';
 
@@ -665,6 +666,7 @@ function Me({ profile, setProfile }) {
       </button>
       <IndexBox />
       <Footprint />
+      <Labo />
       <MyData />
       <section class="paper sh-box">
         <h2 class="sh-h2">Calendrier et données</h2>

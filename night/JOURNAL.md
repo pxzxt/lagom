@@ -214,3 +214,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Test réparé : `foryou.py` était cassé avant cette tâche (aussi sur `main` sans mes changements, vérifié) : il ne répondait pas à la 4e question de profil (le pays, ajoutée après lui). Il y répond maintenant ; code inchangé.
 - Exécuté : build OK ; `plan.py` (nouveau), `shell.py`, `auto.py`, `feed.py`, `foryou.py` errors []. Captures téléphone (feuille) et iPad (question du lendemain) regardées.
 - Remarque : pendant `foryou.py` (qui ne coupe pas les statistiques), la machine a tenté d'appeler eu.i.posthog.com : c'est le comportement « envoi par défaut » déjà signalé dans QUESTIONS.md.
+
+## 29/12/2026 06:30 → 06:33 — tâche 1e (le Labo Lagom)
+- Verrou à 06:30 (f40b503).
+- Fait : `src/labo.js` (pur, sans import de life.js, testable sous Node), `src/labo.jsx` (encadré dans Moi), bonus dans le moteur classique (`src/life.js`, une ligne + import). Tout dans `lagom-labo`, sur l'appareil ; événements `labo` (start, stop, result avec l'état), sans texte ni zone.
+- Choix pris seuls (réversibles) : mesure de la révision = taux de bonnes réponses aux heures de la condition (le « retenu à J7 » demanderait de suivre chaque carte, à faire plus tard) ; seuils : 30 réponses, 5 jours ou 3 ressentis par semaine ; écarts minimaux 5 points, 0,5 activité par jour, 0,5 de ressenti ; texte « une piste, pas une certitude ». Les moteurs v2 à v4 (en essai) ne lisent pas encore le Labo.
+- Exécuté : build OK ; `labo.mjs` (nouveau) et `labo_ui.py` (nouveau) errors [] ; shell, auto, engine2ui, engine4ui errors [] ; engine2/3/4.mjs, catalog.mjs errors []. Captures téléphone (expérience en cours, verdict) regardées.

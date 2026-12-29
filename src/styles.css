@@ -828,3 +828,14 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .pl-sentence { margin: 20px 0 6px; font-family: var(--serif); font-size: 22px; line-height: 1.35; color: var(--ink); }
 .pl-btn { font-size: 15px; }
 .pl-check { margin-top: 16px; border-left: 4px solid var(--sage); }
+
+/* ---------- Labo (1e) ---------- */
+.lb-exp { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-2); }
+.lb-t { margin: 0 0 6px; font-size: 18px; }
+.lb-now { margin: 4px 0 10px; color: var(--sage-deep); }
+.lb-tab { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 6px; }
+.lb-tab th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; padding: 4px 6px 6px 0; }
+.lb-tab td { padding: 8px 6px 8px 0; border-top: 1px solid var(--line-2); }
+.lb-unit { margin: 6px 0 0; font-size: 13px; }
+.lb-verdict { margin: 10px 0 6px; font-size: 16px; line-height: 1.45; }
+.lb-start { margin-top: 10px; }
