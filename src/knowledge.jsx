@@ -46,11 +46,17 @@ function grade(s, id, rating) {
 const addDay = (s, f) => { const k = today(); const d = s.days[k] || { right: 0, total: 0, fresh: 0, ms: 0 }; return { ...s, days: { ...s.days, [k]: { ...d, ...f(d) } } }; };
 const strengthOf = (c) => (!c ? 'new' : c.stability >= 21 ? 'solid' : c.state === State.Relearning || (c.lapses > 0 && c.stability < 3) ? 'fragile' : 'settling');
 
+// ---------- thèmes cochés (A1) : rien de coché = tout ; clé locale à part, rien d'ancien n'est modifié ----------
+const DECKS_KEY = (id) => 'lagom-know-decks-' + id;
+export function loadDecks(id) { try { const l = JSON.parse(localStorage.getItem(DECKS_KEY(id))); return Array.isArray(l) ? l : []; } catch (e) { return []; } }
+function saveDecks(id, l) { try { localStorage.setItem(DECKS_KEY(id), JSON.stringify(l)); } catch (e) {} }
+const inDecks = (decks) => (decks && decks.length ? ((c) => decks.includes(c.deck)) : () => true);
+
 // ---------- building a session ----------
-function nextFresh(mod, s, n) {
+function nextFresh(mod, s, n, decks) {
   const intro = new Set(s.introduced);
   const known = new Set(mod.cards.filter((c) => intro.has(c.id) && c.type === 'concept').map((c) => c.name));
-  const byDeck = mod.decks.map((d) => mod.cards.filter((c) => c.deck === d.id && !intro.has(c.id) && (c.type !== 'case' || known.has(c.answer))));
+  const byDeck = mod.decks.filter((d) => !decks || !decks.length || decks.includes(d.id)).map((d) => mod.cards.filter((c) => c.deck === d.id && !intro.has(c.id) && (c.type !== 'case' || known.has(c.answer))));
   const out = [];
   // take cards from each deck in turn, so a session mixes subjects (interleaving)
   for (let k = 0; out.length < n && byDeck.some((l) => l.length); k = (k + 1) % byDeck.length) {
@@ -70,10 +76,10 @@ function byId(mod) { if (!idx.has(mod)) idx.set(mod, Object.fromEntries(mod.card
 function freshLeft(s) { const d = s.days[today()]; return Math.max(0, s.settings.newPerDay - ((d && d.fresh) || 0)); }
 function dueIds(s) { const now = Date.now(); return s.introduced.filter((id) => s.cards[id] && s.cards[id].due <= now).sort((a, b) => s.cards[a].due - s.cards[b].due); }
 
-export function buildKnowSession(mod, s, { extra = 0 } = {}) {
-  const B = byId(mod);
-  const due = dueIds(s).filter((id) => B[id]).slice(0, 15);
-  const fresh = nextFresh(mod, s, extra || Math.min(6, freshLeft(s)));
+export function buildKnowSession(mod, s, { extra = 0, decks = [] } = {}) {
+  const B = byId(mod), keep = inDecks(decks);
+  const due = dueIds(s).filter((id) => B[id] && keep(B[id])).slice(0, 15);
+  const fresh = nextFresh(mod, s, extra || Math.min(6, freshLeft(s)), decks);
   const reviews = shuffle(due).map((id) => testFor(mod, s, B[id], true));
   const items = [];
   let r = 0;
@@ -373,10 +379,12 @@ function streak(s) {
   return n;
 }
 
-function Home({ mod, s, start, extra, play, onSwitch, switchLabel }) {
-  const due = dueIds(s).length;
-  const left = Math.min(freshLeft(s), mod.cards.length - s.introduced.length);
+function Home({ mod, s, start, extra, play, onSwitch, switchLabel, decks = [], setDecks }) {
+  const keep = inDecks(decks), B = byId(mod);
   const intro = new Set(s.introduced);
+  const pool = mod.cards.filter(keep);
+  const due = dueIds(s).filter((id) => B[id] && keep(B[id])).length;
+  const left = Math.min(freshLeft(s), pool.filter((c) => !intro.has(c.id)).length);
   const st = streak(s);
   const d = s.days[today()] || {};
   return (
@@ -388,7 +396,7 @@ function Home({ mod, s, start, extra, play, onSwitch, switchLabel }) {
       <p class="know-blurb">{mod.blurb}</p>
       <p class="know-line num">{left ? <span><strong>{left}</strong> nouvelles</span> : null}{due ? <span><strong>{due}</strong> à revoir</span> : null}{d.ms ? <span><strong>{Math.round(d.ms / 60000)}</strong> min aujourd’hui</span> : null}{st > 1 ? <span>🔥 <strong>{st}</strong> jours</span> : null}</p>
       <div class="know-modes">
-        <button class="know-mode km-learn" onClick={due || left ? start : extra} disabled={!due && !left && intro.size >= mod.cards.length}>
+        <button class="know-mode km-learn" onClick={due || left ? start : extra} disabled={!due && !left && pool.every((c) => intro.has(c.id))}>
           <span class="km-t">Apprendre {Icon.arrow}</span>
           <span class="km-s">{due || left ? `${left ? `${left} nouvelles` : ''}${left && due ? ' · ' : ''}${due ? `${due} à revoir` : ''}` : intro.size < mod.cards.length ? "C'est fait pour aujourd'hui · 6 de plus" : 'Tout est appris, les révisions reviendront'}</span>
         </button>
@@ -398,14 +406,15 @@ function Home({ mod, s, start, extra, play, onSwitch, switchLabel }) {
         </button>
       </div>
       <h2 style="margin:36px 0 0;font-size:20px">Les thèmes</h2>
+      <p class="know-decks-hint">{decks.length ? `${decks.length} thème${decks.length > 1 ? 's' : ''} choisi${decks.length > 1 ? 's' : ''} : la série et le jeu n’utilisent qu’eux.` : 'Touche les thèmes qui te tentent : la série et le jeu n’utiliseront qu’eux. Rien de choisi : tout.'}{decks.length ? <button class="link-btn" onClick={() => setDecks([])}> Tout reprendre</button> : null}</p>
       <ul class="know-decks">
         {mod.decks.map((dk) => {
           const cs = mod.cards.filter((c) => c.deck === dk.id);
           const k = cs.filter((c) => intro.has(c.id)).length;
           const solid = cs.filter((c) => strengthOf(s.cards[c.id]) === 'solid').length;
           return (
-            <li class="paper">
-              <span style="font-size:18px;font-weight:600">{dk.title}</span>
+            <li class="paper know-deck" role="button" tabIndex={0} aria-pressed={decks.includes(dk.id)} onClick={() => setDecks(decks.includes(dk.id) ? decks.filter((x) => x !== dk.id) : [...decks, dk.id])} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.currentTarget.click(); } }}>
+              <span style="font-size:18px;font-weight:600"><span class="know-check" aria-hidden="true">{decks.includes(dk.id) ? '✓' : ''}</span>{dk.title}</span>
               <span style="font-size:14px;color:var(--muted)">{k} / {cs.length} vues{solid ? ` · ${solid} solides` : ''}</span>
               <div aria-hidden="true" style="margin-top:8px;height:4px;border-radius:2px;background:var(--line)"><div style={{ width: `${(k / cs.length) * 100}%`, height: '100%', borderRadius: 2, background: 'var(--sage)' }} /></div>
             </li>
@@ -436,13 +445,15 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   const [end, setEnd] = useState(null);
   const [n, setN] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [decks, setDecks0] = useState(() => loadDecks(id));
+  const setDecks = (l) => { setDecks0(l); saveDecks(id, l); };
   const ref = useRef(null);
   useEffect(() => { Promise.all([loadModule(id), loadState(id)]).then(([m, st]) => { setMod(m); prefetchImages(m); ref.current = st; setRaw(st); }); }, [id]);
   const setS = (f) => setRaw((x) => { const v = f(x); ref.current = v; saveState(id, v); return v; });
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
-  const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, opts)); setN((k) => k + 1); };
-  if (playing) return <Play mod={mod} onExit={() => setPlaying(false)} />;
+  const open = (opts) => { setEnd(null); setSession(buildKnowSession(mod, ref.current, { ...opts, decks: decks.filter((d) => mod.decks.some((x) => x.id === d)) })); setN((k) => k + 1); };
+  if (playing) return <Play mod={mod} decks={decks} onExit={() => setPlaying(false)} />;
   if (end) return <End stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
   if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd(st); }} />;
-  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} />;
+  return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} decks={decks} setDecks={setDecks} />;
 }

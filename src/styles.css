@@ -734,3 +734,10 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .know-mode.km-learn .km-s { color: color-mix(in srgb, var(--paper) 75%, transparent); }
 .know-mode.km-play { border-color: var(--sage, #7C9A82); background: color-mix(in srgb, var(--sage, #7C9A82) 12%, var(--paper)); }
 .know-mode:disabled { opacity: .55; cursor: default; }
+/* A1 : thèmes à cocher */
+.know-decks-hint { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
+.know-decks li.know-deck { cursor: pointer; border: 1.5px solid transparent; transition: border-color .15s, background .15s; }
+.know-decks li.know-deck[aria-pressed="true"] { border-color: var(--sage); background: color-mix(in srgb, var(--sage) 10%, var(--paper, #f7f5ef)); }
+.know-decks li.know-deck:focus-visible { outline: 2px solid var(--ink, #1d2321); outline-offset: 2px; }
+.know-check { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 6px; border: 1.5px solid var(--line); font-size: 13px; vertical-align: -3px; color: #fff; }
+.know-decks li.know-deck[aria-pressed="true"] .know-check { background: var(--sage); border-color: var(--sage); }

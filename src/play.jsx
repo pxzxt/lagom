@@ -42,15 +42,20 @@ function toQuestion(mod, c) {
   return null;
 }
 
-export function Play({ mod, onExit }) {
+export function Play({ mod, onExit, decks: chosen = [] }) {
   const [deck, setDeck] = useState('all');
-  const pool = useMemo(() => shuffle(mod.cards.filter((c) => deck === 'all' || c.deck === deck)).map((c) => toQuestion(mod, c)).filter(Boolean), [mod, deck]);
+  // « Tout » = les thèmes cochés dans le module (A1), ou tous s'il n'y en a aucun
+  const pool = useMemo(() => {
+    const make = (ch) => shuffle(mod.cards.filter((c) => (deck === 'all' ? !ch.length || ch.includes(c.deck) : c.deck === deck))).map((c) => toQuestion(mod, c)).filter(Boolean);
+    const l = make(chosen); return l.length || !chosen.length ? l : make([]); // thèmes cochés sans question jouable : tout
+  }, [mod, deck]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState(null);
   const [score, setScore] = useState({ n: 0, ok: 0 });
   const [over, setOver] = useState(false);
   const q = pool[i % Math.max(pool.length, 1)];
-  const decks = mod.decks.filter((d) => mod.cards.some((c) => c.deck === d.id && toQuestion(mod, c)));
+  const playable = mod.decks.filter((d) => mod.cards.some((c) => c.deck === d.id && toQuestion(mod, c)));
+  const decks = chosen.length && playable.some((d) => chosen.includes(d.id)) ? playable.filter((d) => chosen.includes(d.id)) : playable;
 
   const pick = (o) => {
     if (picked !== null) return;
