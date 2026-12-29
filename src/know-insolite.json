@@ -2046,6 +2046,604 @@
 ],
 "note": "L'équilibre, la position du corps, la température, la douleur ou la faim en font partie.",
 "id": "mythes-e5a5dd64"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel est le seul mammifère capable de vraiment voler ?",
+"a": "La chauve-souris",
+"wrong": [
+"L'écureuil volant",
+"Le colugo",
+"Le phalanger volant"
+],
+"note": "Les autres « mammifères volants » ne font que planer grâce à une membrane entre leurs pattes.",
+"id": "animaux-1bbfd40c"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "De quelle couleur est la peau d'un ours blanc, sous sa fourrure ?",
+"a": "Noire",
+"wrong": [
+"Rose",
+"Blanche",
+"Grise"
+],
+"note": "Ses poils sont en fait translucides et creux : ils paraissent blancs parce qu'ils renvoient la lumière.",
+"id": "animaux-c8065144"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien de temps dure à peu près la gestation d'une éléphante ?",
+"a": "Près de 22 mois",
+"wrong": [
+"9 mois",
+"12 mois",
+"3 ans"
+],
+"note": "C'est la plus longue gestation des mammifères terrestres. Le petit pèse déjà autour d'une centaine de kilos à la naissance.",
+"id": "animaux-3f917943"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Comment les dauphins dorment-ils ?",
+"a": "Une moitié du cerveau à la fois",
+"wrong": [
+"Au fond de l'eau, sans respirer",
+"Accrochés à des algues",
+"Ils ne dorment jamais"
+],
+"note": "L'autre moitié reste éveillée pour remonter respirer et surveiller les dangers.",
+"id": "animaux-368fdc9a"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Pourquoi le sang de la pieuvre est-il bleu ?",
+"a": "Il transporte l'oxygène grâce à une molécule à base de cuivre",
+"wrong": [
+"Il contient de l'encre",
+"Elle mange des algues bleues",
+"À cause du froid des profondeurs"
+],
+"note": "Chez nous, c'est le fer de l'hémoglobine qui rend le sang rouge.",
+"id": "animaux-30677e55"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Combien d'yeux a une abeille ?",
+"a": "Cinq",
+"wrong": [
+"Deux",
+"Huit",
+"Douze"
+],
+"note": "Deux grands yeux composés sur les côtés et trois petits yeux simples sur le dessus de la tête.",
+"id": "animaux-41191847"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "L'hippopotame transpire-t-il du sang ?",
+"a": "Non, un liquide rougeâtre qui protège sa peau du soleil",
+"wrong": [
+"Oui, quand il a peur",
+"Oui, après un combat",
+"Non, il ne transpire pas du tout"
+],
+"note": "Ce liquide, d'abord incolore, devient rouge puis brun à l'air ; il agirait comme une crème solaire.",
+"id": "animaux-cc1c304e"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Que stocke un dromadaire dans sa bosse ?",
+"a": "De la graisse",
+"wrong": [
+"De l'eau",
+"Du lait",
+"De l'air"
+],
+"note": "Cette graisse est une réserve d'énergie. Le dromadaire résiste à la soif grâce à d'autres adaptations, pas à sa bosse.",
+"id": "animaux-8880cac0"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de temps dure une année sur Mercure ?",
+"a": "Environ 88 jours terrestres",
+"wrong": [
+"Environ 3 ans",
+"Environ 365 jours",
+"Environ 12 jours"
+],
+"note": "C'est la planète la plus proche du Soleil : elle fait le tour le plus court et le plus rapide.",
+"id": "espace-3c90dde6"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Quelle planète du système solaire ne porte pas le nom d'un dieu ?",
+"a": "La Terre",
+"wrong": [
+"Mars",
+"Neptune",
+"Vénus"
+],
+"note": "Les autres planètes portent des noms de divinités romaines (ou grecque, pour Uranus).",
+"id": "espace-f154e0ff"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Qui a été le premier être vivant mis en orbite autour de la Terre, en 1957 ?",
+"a": "Laïka, une chienne",
+"wrong": [
+"Youri Gagarine",
+"Ham, un chimpanzé",
+"Félicette, une chatte"
+],
+"note": "Elle a voyagé à bord de Spoutnik 2 et n'est pas revenue : le retour n'était pas prévu.",
+"id": "espace-05b4824c"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de personnes ont marché sur la Lune ?",
+"a": "12",
+"wrong": [
+"2",
+"6",
+"24"
+],
+"note": "Tous américains, lors de six missions Apollo entre 1969 et 1972.",
+"id": "espace-c15210f1"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Où se trouve le plus grand canyon connu du système solaire ?",
+"a": "Sur Mars : Valles Marineris",
+"wrong": [
+"Sur Terre : le Grand Canyon",
+"Sur la Lune",
+"Sur Vénus"
+],
+"note": "Il s'étend sur environ 4 000 km, à peu près la largeur des États-Unis.",
+"id": "espace-e6a1afe3"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de lunes tournent autour de Mars ?",
+"a": "Deux, Phobos et Déimos",
+"wrong": [
+"Aucune",
+"Une seule",
+"Seize"
+],
+"note": "Leurs noms veulent dire « peur » et « terreur » en grec, les fils du dieu de la guerre.",
+"id": "espace-9db410ca"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quel mot est souvent cité comme le plus long du français courant ?",
+"a": "Anticonstitutionnellement",
+"wrong": [
+"Extraordinairement",
+"Incompréhensiblement",
+"Désinstitutionnalisation"
+],
+"note": "Il compte 25 lettres. Des mots plus longs existent, mais ils sont très rares.",
+"id": "langues-46b259de"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Que veut dire le mot japonais « karaoké » ?",
+"a": "« Orchestre vide »",
+"wrong": [
+"« Chanter fort »",
+"« Micro magique »",
+"« Soirée entre amis »"
+],
+"note": "« Kara » veut dire vide, et « oke » vient de l'anglais « orchestra » : la musique sans le chanteur.",
+"id": "langues-5ae0237c"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "D'où vient le nom du maillot de bain « bikini » ?",
+"a": "D'un atoll du Pacifique, où avaient lieu des essais nucléaires",
+"wrong": [
+"D'une actrice italienne",
+"D'une plage brésilienne",
+"D'un mot grec qui veut dire « deux pièces »"
+],
+"note": "Présenté à Paris en 1946, il devait faire un effet « explosif », quelques jours après les essais sur l'atoll de Bikini.",
+"id": "langues-c37d4acd"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Que veut dire « wiki », dans Wikipédia ?",
+"a": "« Vite », en hawaïen",
+"wrong": [
+"« Savoir », en grec",
+"« Libre », en latin",
+"« Ensemble », en finnois"
+],
+"note": "Le premier wiki, en 1995, a été nommé d'après les navettes « Wiki Wiki » de l'aéroport d'Honolulu.",
+"id": "langues-042bc55a"
+},
+{
+"type": "fact",
+"deck": "langues",
+"q": "Quelle est la lettre la plus fréquente dans les textes en français ?",
+"a": "Le e",
+"wrong": [
+"Le a",
+"Le s",
+"Le t"
+],
+"note": "En 1969, Georges Perec a écrit tout un roman sans aucun e : « La Disparition ».",
+"id": "langues-e3b5f73b"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "En quoi étaient faites les fausses dents de George Washington ?",
+"a": "Dents humaines et animales, ivoire et métal",
+"wrong": [
+"Bois",
+"Porcelaine uniquement",
+"Os de baleine uniquement"
+],
+"note": "La légende des dentiers en bois est fausse. Washington a souffert des dents presque toute sa vie.",
+"id": "histoire-35e22d75"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Les combats de gladiateurs finissaient-ils presque toujours par une mort ?",
+"a": "Non : beaucoup de combats s'arrêtaient avant",
+"wrong": [
+"Oui, toujours",
+"Oui, sauf pour les femmes",
+"Non, les gladiateurs ne se battaient jamais vraiment"
+],
+"note": "Un gladiateur coûtait cher à nourrir et à entraîner : leurs propriétaires n'avaient pas intérêt à les perdre à chaque combat.",
+"id": "histoire-5be66233"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quelle université est considérée comme la plus ancienne encore en activité ?",
+"a": "Al Quaraouiyine, à Fès, au Maroc",
+"wrong": [
+"Oxford, en Angleterre",
+"La Sorbonne, à Paris",
+"Bologne, en Italie"
+],
+"note": "Fondée en 859 par Fatima al-Fihriya, une femme, elle est reconnue par le Livre Guinness des records.",
+"id": "histoire-6e9edb52"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "Quel peuple comptait avec des cordelettes à nœuds appelées quipus ?",
+"a": "Les Incas",
+"wrong": [
+"Les Aztèques",
+"Les Vikings",
+"Les Égyptiens"
+],
+"note": "La position et la forme des nœuds notaient des nombres : recensements, impôts, récoltes.",
+"id": "histoire-06d11dfe"
+},
+{
+"type": "fact",
+"deck": "histoire",
+"q": "À quel âge environ est mort le pharaon Toutânkhamon ?",
+"a": "Vers 19 ans",
+"wrong": [
+"Vers 45 ans",
+"Vers 70 ans",
+"Vers 8 ans"
+],
+"note": "Pharaon peu important de son vivant, il est devenu célèbre parce que son tombeau a été retrouvé presque intact en 1922.",
+"id": "histoire-76ef96b0"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus long tunnel ferroviaire du monde ?",
+"a": "Le tunnel de base du Saint-Gothard",
+"wrong": [
+"Le tunnel sous la Manche",
+"Le tunnel du Seikan, au Japon",
+"Le tunnel du Simplon"
+],
+"note": "Ouvert en 2016, il mesure 57 km sous les Alpes suisses.",
+"id": "records-0cedb647"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le plus long cours d'eau entièrement suisse ?",
+"a": "L'Aar",
+"wrong": [
+"Le Rhin",
+"Le Rhône",
+"La Reuss"
+],
+"note": "Le Rhin et le Rhône sont plus longs, mais ils traversent d'autres pays. L'Aar se jette dans le Rhin.",
+"id": "records-d4815800"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quelle est la gare la plus haute d'Europe ?",
+"a": "Le Jungfraujoch, en Suisse",
+"wrong": [
+"Le Gornergrat, en Suisse",
+"Zermatt, en Suisse",
+"Chamonix, en France"
+],
+"note": "À 3 454 mètres, on l'atteint par un train à crémaillère qui passe dans un tunnel creusé dans l'Eiger et le Mönch.",
+"id": "records-ee55b6da"
+},
+{
+"type": "fact",
+"deck": "records",
+"q": "Quel est le bâtiment le plus haut du monde ?",
+"a": "Burj Khalifa, à Dubaï",
+"wrong": [
+"L'Empire State Building, à New York",
+"La tour Eiffel, à Paris",
+"Taipei 101, à Taïwan"
+],
+"note": "Inauguré en 2010, il dépasse les 800 mètres.",
+"id": "records-4043b574"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Quel pays a remporté la première Coupe du monde de football, en 1930 ?",
+"a": "L'Uruguay",
+"wrong": [
+"Le Brésil",
+"L'Italie",
+"L'Argentine"
+],
+"note": "Le pays organisait aussi le tournoi. Il a battu l'Argentine en finale.",
+"id": "sport-8ba3e25a"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de trous compte un parcours de golf classique ?",
+"a": "18",
+"wrong": [
+"9",
+"12",
+"21"
+],
+"note": "Le parcours de St Andrews, en Écosse, est passé à 18 trous en 1764 ; les autres ont suivi.",
+"id": "sport-f98aae40"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien dure un match de hockey sur glace, en temps de jeu ?",
+"a": "Trois périodes de 20 minutes",
+"wrong": [
+"Deux mi-temps de 45 minutes",
+"Quatre quarts de 12 minutes",
+"Trois périodes de 30 minutes"
+],
+"note": "Le chronomètre s'arrête à chaque interruption : un match dure en réalité bien plus longtemps.",
+"id": "sport-9c926e7e"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "Combien de titres du Grand Chelem en simple a gagnés Roger Federer ?",
+"a": "20",
+"wrong": [
+"8",
+"14",
+"24"
+],
+"note": "Dont 8 à Wimbledon, un record chez les hommes.",
+"id": "sport-0b8fdb3d"
+},
+{
+"type": "fact",
+"deck": "sport",
+"q": "D'où vient le nom « badminton » ?",
+"a": "D'un château anglais, Badminton House",
+"wrong": [
+"D'un mot indien qui veut dire « volant »",
+"D'un inventeur nommé Badminton",
+"D'une ville d'Australie"
+],
+"note": "Le jeu y aurait été pratiqué au XIXe siècle par des officiers revenus d'Inde.",
+"id": "sport-cb0baa13"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Quel pays produit le plus de cacao au monde ?",
+"a": "La Côte d'Ivoire",
+"wrong": [
+"La Suisse",
+"La Belgique",
+"Le Brésil"
+],
+"note": "La Suisse et la Belgique sont célèbres pour leur chocolat, mais le cacao ne pousse que dans les régions tropicales.",
+"id": "nourriture-19566f3d"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "Pour les botanistes, la tomate est-elle un fruit ?",
+"a": "Oui, elle contient les graines de la plante",
+"wrong": [
+"Non, c'est un légume",
+"Non, c'est une racine",
+"Oui, mais seulement la tomate cerise"
+],
+"note": "En cuisine, on la range avec les légumes ; en botanique, c'est un fruit, comme le poivron et la courgette.",
+"id": "nourriture-eebc00db"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "D'où vient le kiwi, à l'origine ?",
+"a": "De Chine",
+"wrong": [
+"De Nouvelle-Zélande",
+"D'Australie",
+"Du Chili"
+],
+"note": "La Nouvelle-Zélande l'a cultivé et lui a donné son nom commercial, d'après son oiseau national.",
+"id": "nourriture-8e1e12af"
+},
+{
+"type": "fact",
+"deck": "nourriture",
+"q": "D'où viennent les trous de l'emmental ?",
+"a": "Des bulles de gaz produites pendant l'affinage, souvent autour de minuscules particules de foin",
+"wrong": [
+"Des souris",
+"De l'air soufflé exprès",
+"D'un moule à trous"
+],
+"note": "Des chercheurs suisses d'Agroscope ont montré en 2015 le rôle des fines particules de foin dans le lait.",
+"id": "nourriture-75fcf92a"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Qui a inventé le World Wide Web, au CERN, près de Genève ?",
+"a": "Tim Berners-Lee",
+"wrong": [
+"Bill Gates",
+"Steve Jobs",
+"Vint Cerf"
+],
+"note": "Il a proposé le projet en 1989. Le premier site web, mis en ligne au CERN, expliquait… ce qu'était le web.",
+"id": "inventions-381246de"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Quel ingénieur suisse a inventé le Velcro ?",
+"a": "Georges de Mestral",
+"wrong": [
+"Karl Elsener",
+"Louis Chevrolet",
+"Auguste Piccard"
+],
+"note": "L'idée lui est venue en regardant au microscope les fleurs de bardane accrochées aux poils de son chien.",
+"id": "inventions-c79be3a7"
+},
+{
+"type": "fact",
+"deck": "inventions",
+"q": "Pour qui le premier couteau suisse a-t-il été fabriqué, en 1891 ?",
+"a": "Pour l'armée suisse",
+"wrong": [
+"Pour les guides de montagne",
+"Pour les horlogers",
+"Pour la Garde suisse du Vatican"
+],
+"note": "Le coutelier Karl Elsener, à Ibach, s'est mis à les fabriquer en Suisse ; son entreprise est devenue Victorinox.",
+"id": "inventions-28607084"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le verre est-il un liquide qui coule lentement, d'où les vitraux plus épais en bas ?",
+"a": "Non, le verre ne coule pas de façon visible",
+"wrong": [
+"Oui, il coule de quelques millimètres par siècle",
+"Oui, mais seulement au soleil",
+"Oui, c'est pourquoi on change les vitres"
+],
+"note": "Les vitres anciennes étaient irrégulières dès leur fabrication ; on posait souvent le côté épais en bas, mais pas toujours.",
+"id": "mythes-cf631313"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Une pièce de monnaie lâchée du haut d'un gratte-ciel peut-elle tuer quelqu'un ?",
+"a": "Non : l'air la freine, elle fait juste mal",
+"wrong": [
+"Oui, toujours",
+"Oui, si c'est une pièce lourde",
+"Seulement par temps de pluie"
+],
+"note": "Légère et plate, une pièce atteint vite une vitesse maximale assez faible, à cause de la résistance de l'air.",
+"id": "mythes-381bd852"
+},
+{
+"type": "fact",
+"deck": "mythes",
+"q": "Le sandwich doit son nom à qui, selon la tradition ?",
+"a": "Au comte de Sandwich, qui mangeait sans quitter sa table",
+"wrong": [
+"À un boulanger nommé Sandwich",
+"À une ville d'Australie",
+"À un mot latin qui veut dire « entre deux »"
+],
+"note": "L'histoire de la table de jeu est peut-être embellie : d'autres disent qu'il travaillait tard à son bureau.",
+"id": "mythes-79eb0448"
+},
+{
+"type": "fact",
+"deck": "espace",
+"q": "Combien de temps met la Station spatiale internationale pour faire le tour de la Terre ?",
+"a": "Environ une heure et demie",
+"wrong": [
+"Une journée",
+"Une semaine",
+"Dix minutes"
+],
+"note": "Les astronautes voient donc environ seize levers de soleil par jour.",
+"id": "espace-9c8d8dd3"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Comment s'appelle un groupe de lions ?",
+"a": "Une troupe",
+"wrong": [
+"Une meute",
+"Un banc",
+"Une harde"
+],
+"note": "Les lionnes chassent souvent ensemble ; ce sont elles qui font la plus grande partie de la chasse.",
+"id": "animaux-9ff3abda"
+},
+{
+"type": "fact",
+"deck": "animaux",
+"q": "Quel est l'animal national de l'Écosse ?",
+"a": "La licorne",
+"wrong": [
+"Le cerf",
+"L'aigle royal",
+"Le lion"
+],
+"note": "On la voit sur les armoiries royales du Royaume-Uni, face au lion anglais, enchaînée pour montrer sa force.",
+"id": "animaux-3a86f06e"
 }
 ]
 }
