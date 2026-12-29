@@ -5357,6 +5357,864 @@
 ],
 "note": "Une canette en aluminium ne colle pas à un aimant.",
 "id": "sciences-1615fb3b"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Notre-Dame de Paris, avec Quasimodo et Esmeralda ?",
+"a": "Victor Hugo",
+"wrong": [
+"Alexandre Dumas",
+"Émile Zola",
+"Gustave Flaubert"
+],
+"note": "Le roman de 1831 a relancé l'intérêt pour la cathédrale, alors en mauvais état.",
+"id": "litterature-412595be"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Le Rouge et le Noir ?",
+"a": "Stendhal",
+"wrong": [
+"Balzac",
+"Flaubert",
+"Maupassant"
+],
+"note": "Stendhal est un pseudonyme : il s'appelait Henri Beyle.",
+"id": "litterature-05bfa1d0"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Quel écrivain a réuni plus de 90 romans sous le titre La Comédie humaine ?",
+"a": "Honoré de Balzac",
+"wrong": [
+"Émile Zola",
+"Victor Hugo",
+"Marcel Proust"
+],
+"note": "Des personnages reviennent d'un roman à l'autre, comme Rastignac du Père Goriot.",
+"id": "litterature-8fcfb21b"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Les Liaisons dangereuses, roman par lettres ?",
+"a": "Choderlos de Laclos",
+"wrong": [
+"Voltaire",
+"Marivaux",
+"Rousseau"
+],
+"note": "Le livre, paru en 1782, raconte les manipulations de Valmont et de la marquise de Merteuil.",
+"id": "litterature-25086d44"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit la pièce Cyrano de Bergerac ?",
+"a": "Edmond Rostand",
+"wrong": [
+"Molière",
+"Victor Hugo",
+"Alfred de Musset"
+],
+"note": "Créée en 1897, elle a été un triomphe immédiat.",
+"id": "litterature-95d5be4f"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit la tragédie Phèdre ?",
+"a": "Jean Racine",
+"wrong": [
+"Pierre Corneille",
+"Molière",
+"Voltaire"
+],
+"note": "Écrite en alexandrins, en 1677.",
+"id": "litterature-70d9e582"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Le Cid ?",
+"a": "Pierre Corneille",
+"wrong": [
+"Jean Racine",
+"Molière",
+"Beaumarchais"
+],
+"note": "On parle de « dilemme cornélien » : choisir entre l'amour et l'honneur.",
+"id": "litterature-e059c57c"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Bel-Ami et Le Horla ?",
+"a": "Guy de Maupassant",
+"wrong": [
+"Émile Zola",
+"Gustave Flaubert",
+"Alphonse Daudet"
+],
+"note": "Flaubert était son mentor.",
+"id": "litterature-19fb11a8"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Le Grand Meaulnes ?",
+"a": "Alain-Fournier",
+"wrong": [
+"Marcel Pagnol",
+"Romain Rolland",
+"André Gide"
+],
+"note": "C'est son seul roman : il est mort au début de la Première Guerre mondiale.",
+"id": "litterature-b9417230"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Gargantua et Pantagruel ?",
+"a": "François Rabelais",
+"wrong": [
+"Michel de Montaigne",
+"Pierre de Ronsard",
+"Clément Marot"
+],
+"note": "Le mot « gargantuesque » vient de son géant.",
+"id": "litterature-3e7d73fb"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit les Mémoires d'outre-tombe ?",
+"a": "François-René de Chateaubriand",
+"wrong": [
+"Jean-Jacques Rousseau",
+"Victor Hugo",
+"Alphonse de Lamartine"
+],
+"note": "Il voulait qu'elles soient publiées après sa mort, d'où le titre.",
+"id": "litterature-19e99b89"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Voyage au bout de la nuit, en 1932 ?",
+"a": "Louis-Ferdinand Céline",
+"wrong": [
+"André Malraux",
+"Albert Camus",
+"Jean Giono"
+],
+"note": "Son style oral a bouleversé la langue du roman.",
+"id": "litterature-da7ea572"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "À quel âge Françoise Sagan a-t-elle publié Bonjour tristesse ?",
+"a": "18 ans",
+"wrong": [
+"25 ans",
+"30 ans",
+"40 ans"
+],
+"note": "Le livre, paru en 1954, a été un succès mondial.",
+"id": "litterature-dba60900"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Ulysse, roman d'une seule journée à Dublin ?",
+"a": "James Joyce",
+"wrong": [
+"Oscar Wilde",
+"Samuel Beckett",
+"Virginia Woolf"
+],
+"note": "Tout se passe le 16 juin 1904, que les lecteurs fêtent sous le nom de Bloomsday.",
+"id": "litterature-51a1510b"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Gatsby le Magnifique ?",
+"a": "F. Scott Fitzgerald",
+"wrong": [
+"Ernest Hemingway",
+"John Steinbeck",
+"William Faulkner"
+],
+"note": "Il se passe dans le New York des années 1920.",
+"id": "litterature-9883a833"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Les Hauts de Hurlevent ?",
+"a": "Emily Brontë",
+"wrong": [
+"Charlotte Brontë",
+"Jane Austen",
+"Mary Shelley"
+],
+"note": "Sa sœur Charlotte a écrit Jane Eyre la même année, en 1847.",
+"id": "litterature-51456d19"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Le Nom de la rose ?",
+"a": "Umberto Eco",
+"wrong": [
+"Italo Calvino",
+"Alberto Moravia",
+"Primo Levi"
+],
+"note": "Une enquête policière dans une abbaye du Moyen Âge.",
+"id": "litterature-206fe7d4"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Alice au pays des merveilles ?",
+"a": "Lewis Carroll",
+"wrong": [
+"J. M. Barrie",
+"Roald Dahl",
+"Rudyard Kipling"
+],
+"note": "Lewis Carroll est le pseudonyme d'un professeur de mathématiques d'Oxford.",
+"id": "litterature-0eec4eab"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Dracula, en 1897 ?",
+"a": "Bram Stoker",
+"wrong": [
+"Mary Shelley",
+"Edgar Allan Poe",
+"Oscar Wilde"
+],
+"note": "Un roman fait de lettres et de journaux intimes.",
+"id": "litterature-7659ac61"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit L'Île au trésor ?",
+"a": "Robert Louis Stevenson",
+"wrong": [
+"Daniel Defoe",
+"Jules Verne",
+"Herman Melville"
+],
+"note": "Il a aussi écrit L'Étrange Cas du docteur Jekyll et de M. Hyde.",
+"id": "litterature-d8cc4326"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Les Aventures de Tom Sawyer ?",
+"a": "Mark Twain",
+"wrong": [
+"Jack London",
+"Charles Dickens",
+"Washington Irving"
+],
+"note": "Mark Twain est un terme de navigation sur le Mississippi.",
+"id": "litterature-cac79634"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a écrit Ne tirez pas sur l'oiseau moqueur ?",
+"a": "Harper Lee",
+"wrong": [
+"Toni Morrison",
+"Maya Angelou",
+"Truman Capote"
+],
+"note": "Le roman a reçu le prix Pulitzer en 1961.",
+"id": "litterature-876cb50b"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a raconté son enfance en Iran dans la bande dessinée Persepolis ?",
+"a": "Marjane Satrapi",
+"wrong": [
+"Riad Sattouf",
+"Zep",
+"Pénélope Bagieu"
+],
+"note": "Elle l'a aussi adaptée en film d'animation.",
+"id": "litterature-36350f60"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Quel dessinateur belge a créé Tintin ?",
+"a": "Hergé",
+"wrong": [
+"Franquin",
+"Peyo",
+"Morris"
+],
+"note": "Hergé vient des initiales de son vrai nom, Georges Remi, à l'envers : R. G.",
+"id": "litterature-05c921f3"
+},
+{
+"type": "fact",
+"deck": "litterature",
+"q": "Qui a créé Astérix, en 1959 ?",
+"a": "René Goscinny et Albert Uderzo",
+"wrong": [
+"Hergé et Jacobs",
+"Morris et Goscinny",
+"Franquin et Jidéhem"
+],
+"note": "Goscinny écrivait, Uderzo dessinait.",
+"id": "litterature-1e123c52"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé l'opéra Carmen ?",
+"a": "Georges Bizet",
+"wrong": [
+"Giuseppe Verdi",
+"Giacomo Puccini",
+"Jules Massenet"
+],
+"note": "Mal reçu en 1875, il est devenu l'un des opéras les plus joués au monde.",
+"id": "musique-a7eabee7"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé La Traviata ?",
+"a": "Giuseppe Verdi",
+"wrong": [
+"Giacomo Puccini",
+"Gioachino Rossini",
+"Vincenzo Bellini"
+],
+"note": "Elle s'inspire de La Dame aux camélias, d'Alexandre Dumas fils.",
+"id": "musique-6a45c6ea"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé l'oratorio Le Messie, avec son célèbre « Alléluia » ?",
+"a": "Georg Friedrich Haendel",
+"wrong": [
+"Jean-Sébastien Bach",
+"Joseph Haydn",
+"Antonio Vivaldi"
+],
+"note": "Il l'a écrit en environ trois semaines, en 1741.",
+"id": "musique-58fa50b7"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé Clair de lune ?",
+"a": "Claude Debussy",
+"wrong": [
+"Maurice Ravel",
+"Erik Satie",
+"Frédéric Chopin"
+],
+"note": "C'est un mouvement de sa Suite bergamasque, pour piano.",
+"id": "musique-85638d6f"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé les Gymnopédies ?",
+"a": "Erik Satie",
+"wrong": [
+"Claude Debussy",
+"Gabriel Fauré",
+"Camille Saint-Saëns"
+],
+"note": "Trois pièces lentes pour piano, de 1888.",
+"id": "musique-c93da487"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a écrit La Marseillaise, en 1792 ?",
+"a": "Claude Joseph Rouget de Lisle",
+"wrong": [
+"Hector Berlioz",
+"Napoléon Bonaparte",
+"Jean-Philippe Rameau"
+],
+"note": "Écrite à Strasbourg pour l'armée du Rhin, elle doit son nom aux volontaires marseillais.",
+"id": "musique-fe4d3076"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Dans quelle famille d'instruments range-t-on la flûte traversière, même en métal ?",
+"a": "Les bois",
+"wrong": [
+"Les cuivres",
+"Les cordes",
+"Les percussions"
+],
+"note": "On la classe selon la façon de produire le son, pas selon sa matière. Le saxophone aussi est un bois.",
+"id": "musique-de877ddc"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a inventé le saxophone ?",
+"a": "Adolphe Sax",
+"wrong": [
+"Antoine Saxophone",
+"Johann Denner",
+"Theobald Böhm"
+],
+"note": "Un facteur d'instruments belge, qui l'a breveté en 1846.",
+"id": "musique-50a36b94"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Combien de lignes compte une portée de musique ?",
+"a": "5",
+"wrong": [
+"4",
+"6",
+"7"
+],
+"note": "Les notes se placent sur les lignes et dans les interlignes.",
+"id": "musique-e3967f81"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Que veut dire « allegro » sur une partition ?",
+"a": "Rapide et gai",
+"wrong": [
+"Très lent",
+"Doucement",
+"De plus en plus fort"
+],
+"note": "« Adagio » veut dire lent, « andante » allant, comme en marchant.",
+"id": "musique-7e416ae1"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Quelle chanteuse a enregistré « La Vie en rose » en 1947 ?",
+"a": "Édith Piaf",
+"wrong": [
+"Juliette Gréco",
+"Barbara",
+"Dalida"
+],
+"note": "Elle en a aussi écrit les paroles.",
+"id": "musique-7285efb2"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Quel groupe a sorti « Bohemian Rhapsody » en 1975 ?",
+"a": "Queen",
+"wrong": [
+"The Beatles",
+"Pink Floyd",
+"Led Zeppelin"
+],
+"note": "Près de six minutes, sans refrain : la maison de disques n'y croyait pas.",
+"id": "musique-13a06863"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "En quelle année a eu lieu le festival de Woodstock ?",
+"a": "1969",
+"wrong": [
+"1959",
+"1975",
+"1983"
+],
+"note": "Environ 400 000 personnes, dans une ferme de l'État de New York.",
+"id": "musique-a7b013b8"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé Pierre et le Loup, pour faire découvrir l'orchestre aux enfants ?",
+"a": "Sergueï Prokofiev",
+"wrong": [
+"Piotr Ilitch Tchaïkovski",
+"Igor Stravinsky",
+"Dmitri Chostakovitch"
+],
+"note": "Chaque personnage est un instrument : le canard, c'est le hautbois.",
+"id": "musique-8b02dba5"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé Rhapsody in Blue, en 1924 ?",
+"a": "George Gershwin",
+"wrong": [
+"Leonard Bernstein",
+"Duke Ellington",
+"Aaron Copland"
+],
+"note": "Elle mélange jazz et musique classique, et commence par un célèbre glissando de clarinette.",
+"id": "musique-b80bff8b"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "D'où viennent les noms des notes ré, mi, fa, sol, la ?",
+"a": "Des premières syllabes d'un hymne latin à saint Jean",
+"wrong": [
+"Des noms de dieux grecs",
+"Des planètes",
+"D'un poème de Ronsard"
+],
+"note": "Guido d'Arezzo les a utilisées au XIe siècle. Le « ut » du début est devenu « do ».",
+"id": "musique-9401a44b"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Dans quelle ville italienne Antonio Stradivari fabriquait-il ses violons ?",
+"a": "Crémone",
+"wrong": [
+"Venise",
+"Florence",
+"Naples"
+],
+"note": "Il en reste environ 600 instruments, parmi les plus recherchés du monde.",
+"id": "musique-58d1f79a"
+},
+{
+"type": "fact",
+"deck": "musique",
+"q": "Qui a composé l'hymne national suisse, le Cantique suisse ?",
+"a": "Alberich Zwyssig, un moine cistercien",
+"wrong": [
+"Jean-Jacques Rousseau",
+"Arthur Honegger",
+"Richard Wagner"
+],
+"note": "Écrit en 1841, il est devenu officiellement l'hymne national en 1981.",
+"id": "musique-3ebc5dd8"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Qui a écrit la Critique de la raison pure ?",
+"a": "Emmanuel Kant",
+"wrong": [
+"Friedrich Hegel",
+"Arthur Schopenhauer",
+"René Descartes"
+],
+"note": "Il y cherche ce que la raison peut connaître, et ce qu'elle ne peut pas.",
+"id": "philo-1fe40ffd"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Qui a écrit « Le cœur a ses raisons que la raison ne connaît point » ?",
+"a": "Blaise Pascal",
+"wrong": [
+"Jean de La Fontaine",
+"Voltaire",
+"Montaigne"
+],
+"note": "Dans ses Pensées, publiées après sa mort.",
+"id": "philo-290272ee"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Que recherchait Épicure ?",
+"a": "L'absence de trouble, par des plaisirs simples",
+"wrong": [
+"Tous les plaisirs, sans limite",
+"La gloire",
+"La richesse"
+],
+"note": "On le croit souvent amateur d'excès : il prônait au contraire la sobriété.",
+"id": "philo-36bae5eb"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe grec vivait, dit-on, dans une jarre et méprisait les conventions ?",
+"a": "Diogène",
+"wrong": [
+"Platon",
+"Aristote",
+"Pythagore"
+],
+"note": "À Alexandre le Grand qui lui proposait ce qu'il voulait, il aurait répondu : « Ôte-toi de mon soleil ».",
+"id": "philo-4bf6c289"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Qui a dit qu'on ne se baigne jamais deux fois dans le même fleuve ?",
+"a": "Héraclite",
+"wrong": [
+"Parménide",
+"Socrate",
+"Épicure"
+],
+"note": "Pour lui, tout change sans cesse.",
+"id": "philo-274acdb7"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe néerlandais polissait des lentilles et a écrit l'Éthique ?",
+"a": "Baruch Spinoza",
+"wrong": [
+"Érasme",
+"Hugo Grotius",
+"René Descartes"
+],
+"note": "Il pensait que Dieu et la nature sont une seule et même chose.",
+"id": "philo-7df99219"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe anglais voyait l'esprit du nouveau-né comme une « table rase » ?",
+"a": "John Locke",
+"wrong": [
+"Thomas Hobbes",
+"David Hume",
+"Francis Bacon"
+],
+"note": "Pour lui, nos idées viennent de l'expérience.",
+"id": "philo-e5db1157"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe danois est vu comme le père de l'existentialisme ?",
+"a": "Søren Kierkegaard",
+"wrong": [
+"Friedrich Nietzsche",
+"Martin Heidegger",
+"Jean-Paul Sartre"
+],
+"note": "Il insistait sur l'angoisse et sur le choix personnel.",
+"id": "philo-540b72e1"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel penseur chinois a inspiré les Entretiens, sur la morale et le respect ?",
+"a": "Confucius",
+"wrong": [
+"Lao-tseu",
+"Sun Tzu",
+"Mencius"
+],
+"note": "Ce sont ses disciples qui ont noté ses paroles.",
+"id": "philo-03076099"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quelle doctrine veut « le plus grand bonheur du plus grand nombre » ?",
+"a": "L'utilitarisme",
+"wrong": [
+"Le stoïcisme",
+"Le cynisme",
+"Le scepticisme"
+],
+"note": "Défendue par Jeremy Bentham puis John Stuart Mill.",
+"id": "philo-aa0f2d4e"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Qu'est-ce que le pari de Pascal ?",
+"a": "Parier que Dieu existe, car on a tout à gagner et peu à perdre",
+"wrong": [
+"Un jeu de dés inventé par Pascal",
+"Une preuve mathématique de Dieu",
+"Un pari sur la fin du monde"
+],
+"note": "C'est un raisonnement sur le choix face à l'incertitude, pas une preuve.",
+"id": "philo-999462f3"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Par quelle phrase se termine Candide, de Voltaire ?",
+"a": "« Il faut cultiver notre jardin »",
+"wrong": [
+"« Tout est pour le mieux »",
+"« Je pense, donc je suis »",
+"« Connais-toi toi-même »"
+],
+"note": "Après toutes les catastrophes, Candide choisit le travail concret plutôt que les grandes théories.",
+"id": "philo-192ab08f"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quelle devise Kant donne-t-il aux Lumières, en 1784 ?",
+"a": "« Ose savoir », aie le courage de te servir de ton propre entendement",
+"wrong": [
+"« Liberté, égalité, fraternité »",
+"« Connais-toi toi-même »",
+"« Carpe diem »"
+],
+"note": "En latin : Sapere aude.",
+"id": "philo-0950a9f7"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Quel philosophe grec pensait que l'eau était le principe de toute chose ?",
+"a": "Thalès",
+"wrong": [
+"Héraclite",
+"Démocrite",
+"Anaximandre"
+],
+"note": "On lui attribue aussi un théorème de géométrie et la prédiction d'une éclipse.",
+"id": "philo-c90e0195"
+},
+{
+"type": "fact",
+"deck": "philo",
+"q": "Qui a imaginé que la matière est faite d'atomes, dès l'Antiquité ?",
+"a": "Démocrite",
+"wrong": [
+"Aristote",
+"Platon",
+"Socrate"
+],
+"note": "Atome vient du grec atomos, « qu'on ne peut couper ».",
+"id": "philo-84037630"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Quel a été le premier long métrage parlant, en 1927 ?",
+"a": "Le Chanteur de jazz",
+"wrong": [
+"Metropolis",
+"Les Temps modernes",
+"Autant en emporte le vent"
+],
+"note": "Avant, les films étaient muets, accompagnés par un pianiste dans la salle.",
+"id": "oeuvres-c701aa0e"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Comment s'appelle en français le vagabond joué par Charlie Chaplin ?",
+"a": "Charlot",
+"wrong": [
+"Tintin",
+"Monsieur Hulot",
+"Fantômas"
+],
+"note": "Avec son chapeau melon, sa canne et ses grandes chaussures.",
+"id": "oeuvres-c738582b"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Qui a réalisé Psychose, en 1960 ?",
+"a": "Alfred Hitchcock",
+"wrong": [
+"Stanley Kubrick",
+"Orson Welles",
+"Billy Wilder"
+],
+"note": "La scène de la douche dure moins d'une minute mais a demandé plusieurs jours de tournage.",
+"id": "oeuvres-7339933e"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Qui a sculpté Le Penseur ?",
+"a": "Auguste Rodin",
+"wrong": [
+"Camille Claudel",
+"Michel-Ange",
+"Aristide Maillol"
+],
+"note": "Il devait d'abord représenter Dante devant La Porte de l'Enfer.",
+"id": "oeuvres-98ca3ce4"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Où a été découverte la Vénus de Milo, en 1820 ?",
+"a": "Sur l'île grecque de Milos",
+"wrong": [
+"À Rome",
+"En Égypte",
+"À Pompéi"
+],
+"note": "Elle est exposée au Louvre, sans ses bras.",
+"id": "oeuvres-09eff32a"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "À quelle déesse le Parthénon d'Athènes était-il dédié ?",
+"a": "Athéna",
+"wrong": [
+"Aphrodite",
+"Héra",
+"Artémis"
+],
+"note": "Il domine l'Acropole depuis le Ve siècle av. J.-C.",
+"id": "oeuvres-f84ccf19"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Quel architecte a imaginé la Sagrada Família de Barcelone ?",
+"a": "Antoni Gaudí",
+"wrong": [
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Gustave Eiffel"
+],
+"note": "Commencée en 1882, elle est toujours en construction.",
+"id": "oeuvres-8a013d6c"
+},
+{
+"type": "fact",
+"deck": "oeuvres",
+"q": "Pour qui l'empereur Shah Jahan a-t-il fait construire le Taj Mahal ?",
+"a": "Son épouse Mumtaz Mahal, morte en couches",
+"wrong": [
+"Sa mère",
+"Son père",
+"Lui-même, de son vivant seulement"
+],
+"note": "C'est un mausolée de marbre blanc, à Agra, en Inde.",
+"id": "oeuvres-306e0967"
 }
 ]
 }
