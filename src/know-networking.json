@@ -40,7 +40,8 @@
 "ex": "Une expérience sur 20 millions d'utilisateurs de LinkedIn pendant cinq ans a montré que les liens modérément faibles menaient le plus souvent à un nouvel emploi.",
 "tip": "Entretiens aussi les gens que tu vois peu : un message par mois à une ancienne connaissance vaut mieux que zéro.",
 "deck": "liens",
-"id": "liens-9daa0883"
+"id": "liens-9daa0883",
+"do": "Envoie aujourd'hui un message à une ancienne connaissance que tu n'as pas contactée depuis plus d'un an."
 },
 {
 "type": "concept",
@@ -92,7 +93,8 @@
 "ex": "« Tu dis que tu as changé de métier l'an dernier : qu'est-ce qui t'a décidé ? »",
 "tip": "Des chercheurs de Harvard ont montré que les gens qui posent plus de questions, surtout des relances, sont plus appréciés : on les perçoit comme à l'écoute.",
 "deck": "conversation",
-"id": "conversation-d5a199e2"
+"id": "conversation-d5a199e2",
+"do": "Dans ta prochaine conversation, pose au moins deux questions de relance (« Et ensuite ? », « Comment tu as fait ? »)."
 },
 {
 "type": "fact",
@@ -114,7 +116,8 @@
 "ex": "Deux inconnus discutent cinq minutes ; chacun repart en sous-estimant combien l'autre a aimé l'échange.",
 "tip": "Le doute qui suit une rencontre est normal et souvent faux : ose recontacter la personne.",
 "deck": "conversation",
-"id": "conversation-9278b5bd"
+"id": "conversation-9278b5bd",
+"do": "Écris aujourd'hui à quelqu'un que tu as rencontré récemment pour lui dire que tu as aimé l'échange."
 },
 {
 "type": "fact",
@@ -159,7 +162,8 @@
 "ex": "« Enchanté, Malik. » Puis dans la conversation : « Et toi Malik, tu viens d'où ? »",
 "tip": "Répète le prénom à voix haute tout de suite, associe-le à un détail, et note-le juste après.",
 "deck": "conversation",
-"id": "conversation-3c1e6c51"
+"id": "conversation-3c1e6c51",
+"do": "Aujourd'hui, répète à voix haute le prénom de la prochaine personne qu'on te présente, puis note-le."
 },
 {
 "type": "case",
@@ -176,7 +180,8 @@
 "ex": "« J'ai repensé à notre voyage à Lisbonne, comment tu vas ? »",
 "tip": "Une étude sur plus de 5 900 participants montre qu'on sous-estime systématiquement à quel point ce geste fait plaisir, et plus il est surprenant, plus il est apprécié.",
 "deck": "contacter",
-"id": "contacter-59ca8011"
+"id": "contacter-59ca8011",
+"do": "Envoie aujourd'hui un « Je pensais à toi, comment tu vas ? » à quelqu'un, sans rien lui demander."
 },
 {
 "type": "fact",
@@ -198,7 +203,8 @@
 "ex": "« Merci pour tes conseils avant mon entretien : j'ai eu le poste, et ta remarque sur mes exemples a tout changé. »",
 "tip": "Kumar et Epley ont montré que celui qui écrit sous-estime le plaisir de celui qui reçoit, et surestime sa gêne.",
 "deck": "contacter",
-"id": "contacter-9d32fa86"
+"id": "contacter-9d32fa86",
+"do": "Écris aujourd'hui trois phrases de remerciement à une personne qui t'a aidé, et envoie-les."
 },
 {
 "type": "fact",
@@ -260,7 +266,8 @@
 "ex": "« Léa, je te présente Marc, qui a monté une boulangerie bio ; Marc, Léa conseille les jeunes commerces sur leur com. Je pense que vous avez des choses à vous dire. »",
 "tip": "Demande d'abord à chacun s'il est d'accord : une présentation acceptée des deux côtés est une présentation réussie.",
 "deck": "reseau",
-"id": "reseau-633f6ea3"
+"id": "reseau-633f6ea3",
+"do": "Repère deux personnes qui gagneraient à se connaître et demande à l'une d'elles si elle est d'accord pour être présentée."
 },
 {
 "type": "concept",
@@ -269,7 +276,8 @@
 "ex": "Vingt noms, et chaque semaine un ou deux messages aux plus anciens.",
 "tip": "Sans système, on ne voit que les gens qu'on croise par hasard.",
 "deck": "reseau",
-"id": "reseau-f170403c"
+"id": "reseau-f170403c",
+"do": "Note aujourd'hui dix personnes que tu veux garder dans ta vie, avec la date de votre dernier échange."
 },
 {
 "type": "steps",
@@ -480,7 +488,8 @@
 "ex": "Kardas, Kumar et Epley (2021) : douze expériences, plus de 1 800 participants ; les discussions profondes entre inconnus étaient moins gênantes et créaient plus de lien que prévu.",
 "tip": "Essaie une question comme « Qu’est-ce qui t’a le plus appris cette année ? » au lieu de « Ça va le boulot ? ».",
 "deck": "conversation",
-"id": "conversation-x1"
+"id": "conversation-x1",
+"do": "Pose aujourd'hui à quelqu'un une question qui va plus loin que « ça va ? », par exemple « Qu'est-ce qui t'a plu cette semaine ? »."
 },
 {
 "type": "fact",
@@ -502,7 +511,8 @@
 "ex": "Boothby et Bohns (2021) : sur cinq études, les gens qui recevaient un compliment se sentaient mieux et moins gênés que ne le prévoyait celui qui le faisait.",
 "tip": "Un compliment précis et sincère sur ce que la personne a fait. Les remarques sur le physique, surtout au travail ou dans la rue, ne sont pas concernées.",
 "deck": "conversation",
-"id": "conversation-x3"
+"id": "conversation-x3",
+"do": "Fais aujourd'hui un compliment précis à quelqu'un sur une chose qu'il a faite."
 },
 {
 "type": "case",
@@ -1027,7 +1037,8 @@
 "def": "Te présenter en une trentaine de secondes : qui tu es, ce que tu fais, ce que tu cherches.",
 "ex": "« Je suis graphiste, je fais surtout des affiches pour des festivals, et je cherche à travailler avec des musées. »",
 "tip": "Prépare deux versions : une pour le travail, une pour les loisirs. Dis-les à voix haute avant l'événement.",
-"id": "reseau-b4e35b7c"
+"id": "reseau-b4e35b7c",
+"do": "Écris ta présentation en deux phrases, puis dis-la une fois à voix haute."
 },
 {
 "type": "concept",
@@ -1045,7 +1056,8 @@
 "def": "Revenir vers quelqu'un qui t'a aidé pour lui dire ce que son aide a donné.",
 "ex": "« Grâce à ton conseil, j'ai appelé Claire : je commence chez eux en mars. Merci encore. »",
 "tip": "Les gens aident volontiers ceux qui leur montrent que leur aide a compté.",
-"id": "reseau-aca644cf"
+"id": "reseau-aca644cf",
+"do": "Dis à quelqu'un qui t'a donné un conseil ce que tu en as fait."
 },
 {
 "type": "concept",
@@ -1126,7 +1138,8 @@
 "def": "Profiter d'une bonne nouvelle d'une connaissance pour lui écrire et reprendre contact.",
 "ex": "« J'ai vu ta promotion, bravo ! Ça doit être un sacré défi. »",
 "tip": "Un message sans demande est le plus facile à écrire et le plus agréable à recevoir.",
-"id": "contacter-61bec896"
+"id": "contacter-61bec896",
+"do": "Félicite aujourd'hui quelqu'un pour une nouvelle (projet, poste, réussite) que tu as vue passer."
 },
 {
 "type": "concept",
@@ -1631,7 +1644,8 @@
 "def": "Un rendez-vous régulier fixé à l'avance avec des proches, pour ne pas dépendre du « on se fait un truc ».",
 "ex": "Un dîner entre amis chaque premier jeudi du mois.",
 "tip": "Ce qui est dans l'agenda a lieu ; ce qui est « à voir » est souvent remis.",
-"id": "liens-71fc2782"
+"id": "liens-71fc2782",
+"do": "Mets dans ton agenda un rendez-vous régulier avec une personne qui compte (appel, café, marche)."
 },
 {
 "type": "concept",

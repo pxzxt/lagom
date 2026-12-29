@@ -256,3 +256,9 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Vérifié avant de retirer : toutes les cartes produites par les .txt existent déjà (mêmes identifiants) dans les JSON commités : aucune carte, donc aucun progrès, ne disparaît.
 - Fait : étape retirée de la CI (commentaire laissé) ; `build-knowledge.mjs` n'écrase plus un JSON existant sans `--force`.
 - Exécuté : build OK, `know.py quotidien` errors [], `shell.py` errors [].
+
+## 29/12/2026 12:36 → 12:45 — tâche 5 (apprendre puis faire)
+- Fait : champ `do` sur 56 cartes concept (14 par module : networking, quotidien, pensée, finances), défis concrets faisables dans la journée, sans chiffre de santé, d'argent ou de sécurité (`tools/add-do.py`, relançable, ne touche qu'à `do`). `src/transfer.js` : choix du défi parmi les cartes de la session (pas un défi déjà pris), acceptation (`lagom-do`), question du lendemain (pas le jour même, effacée sans bruit après 3 jours), réponse Oui / Pas encore sans relance. Fin de session de savoir : encadré « À essayer d'ici demain ». Maintenant (`rhythm.jsx`) : « Ton défi · … Tu l'as fait ? ».
+- Choix : l'événement `transfer` (et `transfer_offer`) va dans `lagom-events-fine`, pas dans `lagom-events`, parce que tout ce qui entre dans `lagom-events` part vers PostHog au niveau « minimum » par défaut ; règle de la session : aucun nouvel envoi. Il reste visible dans l'export des données et pour le moteur. Si Tyvan veut l'avoir dans les statistiques, il suffit de l'écrire avec `track()`.
+- Exécuté : build OK ; `tools/tests/transfer.py` (nouveau) errors [] ; shell, auto, rhythm, backup, know networking, learnq errors [] ; country.mjs exit 0. Captures iPad (fin de session) et téléphone (question du lendemain) regardées.
+- Reste : mesurer le taux de « Oui » par module quand il y aura des données (l'Atlas peut lire `type: 'transfer'` dans `lagom-events-fine`).

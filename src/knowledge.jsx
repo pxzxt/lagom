@@ -12,6 +12,7 @@ import { IndexLine } from './lindexui.jsx';
 import { Surprise } from './surprise.jsx';
 import { trackAnswer, track, onceEvery, knowLevel } from './life.js';
 import { Confidence, askConfidence, MoreQ } from './journal.jsx';
+import { pickDo, acceptDo } from './transfer.js';
 
 export const MODULES = INDEX;
 const files = import.meta.glob('./know-*.json');
@@ -429,12 +430,32 @@ function Home({ mod, s, start, extra, play, onSwitch, switchLabel, decks = [], s
   );
 }
 
-function End({ stats, onAgain, onHome, modId }) {
+// Tâche 5 : apprendre puis faire. Un micro-défi réel tiré d'une notion vue pendant la session.
+function DoOffer({ mod, ids }) {
+  const c = useMemo(() => (mod && ids ? pickDo(mod, ids) : null), [mod, ids]);
+  const [st, setSt] = useState(null);
+  if (!c || st === 'no') return null;
+  return (
+    <div class="paper know-do" data-do={c.id}>
+      <p class="know-do-k">{st === 'yes' ? 'Défi noté' : 'À essayer d’ici demain'} · {c.name}</p>
+      <p class="know-do-t">{c.do}</p>
+      {st === 'yes'
+        ? <p class="know-do-s">Demain, je te demanderai si tu l’as fait. Sans pression : c’est en essayant qu’une notion devient un réflexe.</p>
+        : <div class="know-do-b">
+            <button class="btn btn-primary btn-small" onClick={() => { acceptDo(mod, c); setSt('yes'); }}>Je relève le défi</button>
+            <button class="btn btn-ghost btn-small" onClick={() => setSt('no')}>Pas cette fois</button>
+          </div>}
+    </div>
+  );
+}
+
+function End({ stats, onAgain, onHome, modId, mod }) {
   return (
     <div class="session"><div class="stage know-stage" style="text-align:left">
       <h1 class="know-big">Bien joué.</h1>
       <p style="margin:12px 0 0;font-size:19px;color:var(--muted)">{stats.right} sur {stats.total} justes. Ce que tu as raté reviendra bientôt, sous une autre forme.</p>
       <IndexLine modId={modId} />
+      <DoOffer mod={mod} ids={stats.ids} />
       <Surprise dom="savoir" mins={stats.mins || 0} />
       <div style="margin-top:auto;display:flex;gap:12px;flex-wrap:wrap">
         <button class="btn btn-ghost" style="min-width:200px" onClick={onHome}>Arrêter pour aujourd'hui</button>
@@ -460,7 +481,7 @@ export function KnowledgeApp({ id, onSwitch, switchLabel }) {
   if (!mod || !s) return <div style="min-height:100vh;background:var(--wall)" />;
   const open = (opts) => { setEnd(null); setSession({ ...buildKnowSession(mod, ref.current, { ...opts, decks: decks.filter((d) => mod.decks.some((x) => x.id === d)) }), started: Date.now() }); setN((k) => k + 1); };
   if (playing) return <Play mod={mod} decks={decks} duel={duel} onExit={() => { setPlaying(false); setDuel(null); }} />;
-  if (end) return <End modId={id} stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
-  if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd({ ...st, mins: session.started ? Math.max(1, Math.round((Date.now() - session.started) / 60000)) : 0 }); }} />;
+  if (end) return <End modId={id} mod={mod} stats={end} onHome={() => setEnd(null)} onAgain={() => open({ extra: freshLeft(ref.current) ? 0 : 6 })} />;
+  if (session && session.items.length) return <Session key={n} mod={mod} s={s} setS={setS} session={session} onEnd={(st, quit) => { setSession(null); if (!quit && st.total) setEnd({ ...st, ids: session.items.map((x) => x.id), mins: session.started ? Math.max(1, Math.round((Date.now() - session.started) / 60000)) : 0 }); }} />;
   return <Home mod={mod} s={s} start={() => open({})} extra={() => open({ extra: 6 })} play={() => setPlaying(true)} onSwitch={onSwitch} switchLabel={switchLabel} decks={decks} setDecks={setDecks} />;
 }

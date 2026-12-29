@@ -870,3 +870,10 @@ p.sv:lang(zh), article:lang(zh) p.sv { line-height: 2.1 !important; }
 .sh-rh-s { margin: 6px 0 0; font-size: 15px; color: var(--muted); line-height: 1.45; }
 .sh-rh-b { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
 .sh-rh-pause { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+
+/* Tâche 5 : défi réel après une session de savoir */
+.know-do { margin-top: 20px; padding: 16px 18px; border-radius: 18px; border: 1.5px solid var(--sage, #7C9A82); max-width: 620px; }
+.know-do-k { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.know-do-t { margin: 0; font-size: 18px; line-height: 1.4; font-family: var(--serif); }
+.know-do-s { margin: 8px 0 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
+.know-do-b { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }

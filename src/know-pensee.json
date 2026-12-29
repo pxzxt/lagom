@@ -36,7 +36,8 @@
 "ex": "On lit seulement les articles qui vont dans notre sens.",
 "tip": "Chercher activement des arguments contraires.",
 "deck": "biais",
-"id": "biais-3b935f22"
+"id": "biais-3b935f22",
+"do": "Sur un sujet qui te tient à cœur, lis aujourd'hui un article sérieux qui défend l'avis contraire."
 },
 {
 "type": "concept",
@@ -108,7 +109,8 @@
 "ex": "« C'était évident que ce couple allait divorcer ! »",
 "tip": "Noter ses prévisions avant de connaître le résultat.",
 "deck": "biais",
-"id": "biais-5cfe0c5e"
+"id": "biais-5cfe0c5e",
+"do": "Note aujourd'hui une prévision (un match, la météo de demain, une réunion) avant de connaître le résultat, puis vérifie."
 },
 {
 "type": "concept",
@@ -144,7 +146,8 @@
 "ex": "« Il est en retard parce qu'il est désorganisé ; moi, c'était les bouchons. »",
 "tip": "Se demander quelles circonstances pourraient l'expliquer.",
 "deck": "biais",
-"id": "biais-16a65984"
+"id": "biais-16a65984",
+"do": "La prochaine fois que quelqu'un t'agace, trouve deux circonstances qui pourraient expliquer son comportement."
 },
 {
 "type": "concept",
@@ -171,7 +174,8 @@
 "ex": "Garder un abonnement cher simplement parce qu'on l'a déjà.",
 "tip": "Imaginer qu'on part de zéro : choisirait-on la même chose ?",
 "deck": "biais",
-"id": "biais-8e42941c"
+"id": "biais-8e42941c",
+"do": "Choisis un abonnement ou une habitude et demande-toi : si je partais de zéro, je le choisirais encore ?"
 },
 {
 "type": "concept",
@@ -180,7 +184,8 @@
 "ex": "« Tu veux moins de voitures en ville ? Donc tu veux qu'on retourne à l'âge de pierre ! »",
 "tip": "Reformuler l'argument de l'autre avant d'y répondre.",
 "deck": "sophismes",
-"id": "sophismes-979678ff"
+"id": "sophismes-979678ff",
+"do": "Dans ta prochaine discussion, reformule l'argument de l'autre et demande-lui si c'est bien ça, avant de répondre."
 },
 {
 "type": "concept",
@@ -198,7 +203,8 @@
 "ex": "« Soit tu es avec nous, soit tu es contre nous. »",
 "tip": "Chercher une troisième option.",
 "deck": "sophismes",
-"id": "sophismes-fa227e84"
+"id": "sophismes-fa227e84",
+"do": "Devant un choix « soit A, soit B » aujourd'hui, cherche et note une troisième option."
 },
 {
 "type": "concept",
@@ -297,7 +303,8 @@
 "ex": "« Ce produit double le risque de maladie » : le risque reste minuscule.",
 "tip": "Toujours demander : « Combien de personnes sur combien ? »",
 "deck": "chiffres",
-"id": "chiffres-34fd5074"
+"id": "chiffres-34fd5074",
+"do": "Trouve aujourd'hui un titre d'article avec un pourcentage et cherche le « combien sur combien » derrière."
 },
 {
 "type": "concept",
@@ -342,7 +349,8 @@
 "ex": "Une barre deux fois plus haute pour une différence de 2 %.",
 "tip": "Regarder les chiffres sur les axes.",
 "deck": "chiffres",
-"id": "chiffres-b8afe0d5"
+"id": "chiffres-b8afe0d5",
+"do": "Regarde les axes du prochain graphique que tu vois passer : commencent-ils à zéro ?"
 },
 {
 "type": "case",
@@ -561,7 +569,8 @@
 "ex": "Lire vingt avis de plus pour choisir entre deux grille-pain presque identiques.",
 "tip": "Se demander : « Quelle information me ferait changer d'avis ? » Si aucune, décider.",
 "deck": "biais",
-"id": "biais-ba16ad12"
+"id": "biais-ba16ad12",
+"do": "Pour une décision que tu repousses, écris quelle information te ferait changer d'avis ; si aucune, décide aujourd'hui."
 },
 {
 "type": "concept",
@@ -867,7 +876,8 @@
 "ex": "« Nous sommes dans un an et c'est un fiasco : que s'est-il passé ? » On repère des risques qu'on n'osait pas dire.",
 "tip": "À faire avant toute décision importante.",
 "deck": "outils",
-"id": "outils-0f91116f"
+"id": "outils-0f91116f",
+"do": "Pour une décision en cours, imagine qu'elle a échoué dans un an et écris trois raisons possibles."
 },
 {
 "type": "concept",
@@ -921,7 +931,8 @@
 "ex": "Une soirée devant une série coûte aussi la soirée de sport ou de lecture qu'on n'a pas faite.",
 "tip": "Comparer chaque choix à la meilleure alternative, pas à « rien ».",
 "deck": "outils",
-"id": "outils-3ebcb36f"
+"id": "outils-3ebcb36f",
+"do": "Avant ton prochain achat ou ta prochaine sortie, nomme la meilleure autre façon d'utiliser ce temps ou cet argent."
 },
 {
 "type": "concept",
@@ -957,7 +968,8 @@
 "ex": "La machine s'arrête → un fusible a sauté → surcharge → pièce mal graissée → pas de planning d'entretien.",
 "tip": "Ne pas s'arrêter à la première cause trouvée.",
 "deck": "outils",
-"id": "outils-181a879b"
+"id": "outils-181a879b",
+"do": "Prends un petit problème de ta journée et demande-toi « pourquoi ? » cinq fois de suite, par écrit."
 },
 {
 "type": "case",
@@ -1487,7 +1499,8 @@
 "def": "Quand on sait quelque chose, on a du mal à imaginer ce que c'est de ne pas le savoir.",
 "ex": "Un expert explique avec des mots qu'il croit simples, mais que personne ne comprend.",
 "tip": "Teste ton explication sur quelqu'un qui ne connaît pas le sujet.",
-"id": "biais-329ff47c"
+"id": "biais-329ff47c",
+"do": "Explique aujourd'hui une chose que tu connais bien à quelqu'un qui n'y connaît rien, et demande-lui ce qu'il a compris."
 },
 {
 "type": "concept",
@@ -1577,7 +1590,8 @@
 "def": "Il faut beaucoup plus d'énergie pour réfuter une ânerie que pour la produire.",
 "ex": "Une fausse statistique se lance en une phrase ; la démonter demande des sources et du temps.",
 "tip": "Énoncée par Alberto Brandolini en 2013. Avant de partager, vérifie : c'est moins cher que corriger.",
-"id": "sophismes-aa99816e"
+"id": "sophismes-aa99816e",
+"do": "Avant de partager un article aujourd'hui, ouvre-le en entier et cherche sa source."
 },
 {
 "type": "concept",

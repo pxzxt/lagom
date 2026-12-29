@@ -1,6 +1,7 @@
 // Tâche 4 : nouveau départ (lundi, 1er du mois, anniversaire), série bienveillante, arrêt proposé après 30 minutes.
 import { useState } from 'preact/hooks';
 import { today, dayStats, streakInfo, track } from './life.js';
+import { doToAsk, answerDo } from './transfer.js';
 
 const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
@@ -25,7 +26,19 @@ export function Rhythm({ profile }) {
   const showStop = st.minutes >= STOP_AFTER && get('lagom-stop-seen') !== d;
   const close = (k, ev) => { set(k, d); track(ev); redraw((n) => n + 1); };
 
+  const ask = doToAsk(d);
+  const answer = (done) => { answerDo(done); redraw((n) => n + 1); };
+
   return <>
+    {ask && (
+      <div class="paper sh-rhythm sh-do" role="status" data-do={ask.card}>
+        <p class="sh-rh-k">Ton défi · {ask.name}</p>
+        <h2 class="sh-rh-t">Tu l’as fait ?</h2>
+        <p class="sh-rh-s">{ask.do}</p>
+        <div class="sh-rh-b"><button class="btn btn-primary btn-small" onClick={() => answer(true)}>Oui, c’est fait</button>
+          <button class="btn btn-ghost btn-small" onClick={() => answer(false)}>Pas encore</button></div>
+      </div>
+    )}
     {showStop && (
       <div class="paper sh-rhythm sh-stop" role="status">
         <p class="sh-rh-k">Belle journée</p>

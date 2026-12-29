@@ -267,7 +267,8 @@
 "ex": "Répondre à un message simple, ranger une facture, sortir la poubelle.",
 "tip": "Popularisée par David Allen : elle évite que les petites choses s'accumulent dans la tête.",
 "deck": "orga",
-"id": "orga-2aa11e39"
+"id": "orga-2aa11e39",
+"do": "Aujourd'hui, fais tout de suite trois petites choses qui prennent moins de deux minutes, au lieu de les noter."
 },
 {
 "type": "concept",
@@ -276,7 +277,8 @@
 "ex": "Appeler le notaire, finir la présentation, aller courir.",
 "tip": "Le reste est du bonus : une journée réussie, c'est d'abord ces trois-là.",
 "deck": "orga",
-"id": "orga-bc8f6e95"
+"id": "orga-bc8f6e95",
+"do": "Demain matin, écris tes trois priorités du jour avant d'ouvrir tes messages."
 },
 {
 "type": "concept",
@@ -285,7 +287,8 @@
 "ex": "Mardi 9 h – 10 h : rédiger le dossier, téléphone dans une autre pièce.",
 "tip": "Ce qui n'a pas de place dans l'agenda se fait rarement.",
 "deck": "orga",
-"id": "orga-ddea6b66"
+"id": "orga-ddea6b66",
+"do": "Bloque dans ton agenda un créneau pour une tâche que tu repousses, et respecte-le."
 },
 {
 "type": "concept",
@@ -425,7 +428,8 @@
 "BE",
 "LU",
 "CA"
-]
+],
+"do": "Enregistre aujourd'hui le numéro d'urgence de ton pays et le centre antipoison dans les favoris de ton téléphone."
 },
 {
 "type": "fact",
@@ -496,7 +500,8 @@
 "ex": "Une fuite sous l'évier : on coupe l'arrivée d'eau en dix secondes au lieu d'inonder le voisin.",
 "tip": "Repère-les aujourd'hui, avant d'en avoir besoin.",
 "deck": "urgences",
-"id": "urgences-56421404"
+"id": "urgences-56421404",
+"do": "Repère aujourd'hui chez toi le compteur électrique et le robinet d'arrivée d'eau."
 },
 {
 "type": "concept",
@@ -544,7 +549,8 @@
 "ex": "Une bannette sur le bureau et un dossier « À traiter » dans la boîte mail, vidés le dimanche en 20 minutes.",
 "tip": "Les papiers égarés coûtent plus cher que ceux traités en retard : un seul endroit suffit.",
 "deck": "admin",
-"id": "admin-05"
+"id": "admin-05",
+"do": "Crée aujourd'hui un seul endroit « à traiter » (bac, dossier ou pochette) et mets-y les papiers qui traînent."
 },
 {
 "type": "fact",
@@ -653,7 +659,8 @@
 "ex": "« Merci d’avoir pensé à moi, mais je ne pourrai pas cette fois. »",
 "tip": "Un « non » à une demande est un « oui » à ce qui compte pour toi : pas besoin d’inventer une raison.",
 "deck": "parole",
-"id": "parole-03"
+"id": "parole-03",
+"do": "La prochaine fois qu'on te demande quelque chose qui ne te va pas, réponds « Non, merci » sans inventer d'excuse."
 },
 {
 "type": "steps",
@@ -1230,7 +1237,8 @@
 "def": "La toute première chose concrète et visible à faire pour avancer un projet.",
 "ex": "Pas « organiser les vacances », mais « envoyer un message à Lou pour fixer les dates ».",
 "tip": "Une tâche floue se repousse ; une action précise se fait.",
-"id": "orga-aea180bd"
+"id": "orga-aea180bd",
+"do": "Prends une tâche floue de ta liste et réécris-la en une action précise qui commence par un verbe."
 },
 {
 "type": "concept",
@@ -1239,7 +1247,8 @@
 "def": "Faire en premier, le matin, la tâche la plus pénible de la journée.",
 "ex": "Appeler l'assurance à 8 h 30, avant d'ouvrir ses mails.",
 "tip": "Le reste de la journée paraît plus léger une fois la grenouille avalée. Image reprise par Brian Tracy dans un livre de 2001.",
-"id": "orga-ef54ced6"
+"id": "orga-ef54ced6",
+"do": "Demain, commence ta journée par la tâche que tu as le moins envie de faire."
 },
 {
 "type": "concept",
@@ -1311,7 +1320,8 @@
 "def": "Garder 3 copies de ses fichiers importants, sur 2 supports différents, dont 1 hors de chez soi.",
 "ex": "Les photos sur l'ordinateur, sur un disque externe, et dans un stockage en ligne.",
 "tip": "Une seule copie, c'est zéro copie le jour où l'ordinateur tombe.",
-"id": "admin-cf4c1bae"
+"id": "admin-cf4c1bae",
+"do": "Fais aujourd'hui une copie de tes photos ou documents importants sur un deuxième support."
 },
 {
 "type": "concept",
@@ -1320,7 +1330,8 @@
 "def": "Un mot de passe fait de plusieurs mots au hasard : long, donc solide, et facile à retenir.",
 "ex": "« girafe-tram-violon-soupe »",
 "tip": "La longueur compte plus que les symboles compliqués. Un mot de passe différent par site reste indispensable.",
-"id": "admin-c2ea1ea5"
+"id": "admin-c2ea1ea5",
+"do": "Remplace aujourd'hui le mot de passe d'un compte important par une phrase de passe longue et unique."
 },
 {
 "type": "concept",
@@ -1861,7 +1872,8 @@
 "def": "Quelques minutes pour noter où on en est et ce qu'on fera demain, puis décrocher.",
 "ex": "Écrire la première action de demain, fermer l'ordinateur, ranger le bureau.",
 "tip": "L'esprit lâche plus facilement ce qui est noté quelque part.",
-"id": "orga-2a02fc43"
+"id": "orga-2a02fc43",
+"do": "Ce soir, note en une minute ce qui reste à faire demain, puis ferme ta liste."
 },
 {
 "type": "concept",
@@ -1888,7 +1900,8 @@
 "def": "Dire exactement ce que la personne a fait et ce que ça t'a apporté.",
 "ex": "« Merci d'avoir relu mon dossier hier soir : grâce à toi, j'ai corrigé deux erreurs avant de l'envoyer. »",
 "tip": "Un merci précis touche bien plus qu'un « merci pour tout ».",
-"id": "parole-8defda9f"
+"id": "parole-8defda9f",
+"do": "Remercie aujourd'hui quelqu'un en nommant précisément ce qu'il a fait pour toi."
 },
 {
 "type": "concept",
@@ -1924,7 +1937,8 @@
 "def": "Chaque objet a un endroit fixe, où il revient après usage.",
 "ex": "Les clés toujours dans le même bol près de la porte.",
 "tip": "On perd moins de temps à chercher, et ranger devient automatique.",
-"id": "maison-a445c38a"
+"id": "maison-a445c38a",
+"do": "Choisis une place fixe pour tes clés (ou ton portefeuille) et range-les là ce soir."
 },
 {
 "type": "concept",

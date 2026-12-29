@@ -32,7 +32,8 @@
 "ex": "Noter ses revenus, puis ses dépenses fixes (loyer, assurances), puis ce qui reste pour le reste.",
 "tip": "Le plus simple : suivre ses dépenses un mois entier avant de faire des plans.",
 "deck": "bases",
-"id": "bases-7aeba4cd"
+"id": "bases-7aeba4cd",
+"do": "Note aujourd'hui chacune de tes dépenses, même les plus petites, jusqu'au soir."
 },
 {
 "type": "concept",
@@ -41,7 +42,8 @@
 "ex": "Un virement automatique vers l'épargne le jour de la paie.",
 "tip": "Un ordre automatique évite d'avoir à se décider chaque mois.",
 "deck": "bases",
-"id": "bases-61bfbcdf"
+"id": "bases-61bfbcdf",
+"do": "Regarde dans ton appli bancaire comment programmer un virement automatique vers ton épargne le jour de ta paie."
 },
 {
 "type": "concept",
@@ -86,7 +88,8 @@
 "ex": "Loyer et abonnements sont fixes ; restaurants et loisirs sont variables.",
 "tip": "Un abonnement inutile coûte chaque mois : les fixes sont souvent là où on gagne le plus en faisant le tri.",
 "deck": "bases",
-"id": "bases-8797fe67"
+"id": "bases-8797fe67",
+"do": "Fais aujourd'hui la liste de tes dépenses fixes du mois (loyer, assurances, abonnements)."
 },
 {
 "type": "concept",
@@ -170,7 +173,8 @@
 "ex": "20 000 € à 5 % : environ 377 € par mois sur 5 ans (environ 2 600 € d'intérêts), environ 212 € sur 10 ans (environ 5 500 € d'intérêts).",
 "tip": "Regarder le coût total, pas seulement la mensualité.",
 "deck": "credit",
-"id": "credit-b2d19691"
+"id": "credit-b2d19691",
+"do": "Pour un crédit ou un leasing que tu as ou envisages, calcule le coût total (toutes les mensualités additionnées)."
 },
 {
 "type": "concept",
@@ -299,7 +303,8 @@
 "ex": "Sur 30 ans, 2 % de frais par an au lieu de 0,2 % peuvent coûter plus d’un tiers du capital final.",
 "tip": "Toujours demander le total des frais annuels.",
 "deck": "placements",
-"id": "placements-d83e7c36"
+"id": "placements-d83e7c36",
+"do": "Retrouve aujourd'hui les frais annuels d'un compte ou d'un placement que tu as."
 },
 {
 "type": "concept",
@@ -396,7 +401,8 @@
 "ex": "« Votre compte va être bloqué, cliquez ici pour confirmer vos informations. »",
 "tip": "Une banque ne demande jamais vos codes : raccrocher et rappeler le numéro officiel.",
 "deck": "pieges",
-"id": "pieges-3d165d87"
+"id": "pieges-3d165d87",
+"do": "Enregistre dans tes contacts le numéro officiel de ta banque, copié depuis ta carte ou son site."
 },
 {
 "type": "concept",
@@ -405,7 +411,8 @@
 "ex": "« Offre valable seulement aujourd'hui », « il ne reste que 2 places ».",
 "tip": "Une bonne affaire peut presque toujours attendre une nuit de réflexion.",
 "deck": "pieges",
-"id": "pieges-df903f73"
+"id": "pieges-df903f73",
+"do": "Pour le prochain achat non prévu qui te tente, attends demain avant de décider."
 },
 {
 "type": "concept",
@@ -423,7 +430,8 @@
 "ex": "Un abonnement « gratuit » qui devient payant après un mois, ou des frais de change sur une carte à l'étranger.",
 "tip": "Lire le coût total et la date de fin de l'offre d'essai.",
 "deck": "pieges",
-"id": "pieges-0c91de16"
+"id": "pieges-0c91de16",
+"do": "Vérifie aujourd'hui si tu as un essai gratuit en cours et note sa date de fin dans ton agenda."
 },
 {
 "type": "concept",
@@ -1129,7 +1137,8 @@
 "def": "Des abonnements qu'on paie chaque mois sans plus vraiment les utiliser.",
 "ex": "Une salle de sport, une appli ou un service de vidéo oubliés.",
 "tip": "Une fois par an, liste tous les prélèvements de ton relevé et résilie ce qui ne sert plus.",
-"id": "bases-2c47b108"
+"id": "bases-2c47b108",
+"do": "Parcours ton dernier relevé de compte et surligne chaque prélèvement : en reconnais-tu un qui ne sert plus ?"
 },
 {
 "type": "concept",
@@ -1147,7 +1156,8 @@
 "def": "Le prix que tu paies régulièrement pour être assuré, qu'il t'arrive quelque chose ou non.",
 "ex": "La prime mensuelle de l'assurance ménage ou de l'assurance maladie.",
 "tip": "Compare les primes à garanties égales : la moins chère n'est pas toujours la mieux adaptée.",
-"id": "bases-812b93af"
+"id": "bases-812b93af",
+"do": "Retrouve une de tes polices d'assurance et note ce qu'elle couvre et sa franchise."
 },
 {
 "type": "concept",
@@ -1237,7 +1247,8 @@
 "def": "La tendance à garder la situation actuelle, même quand changer serait avantageux.",
 "ex": "Rester des années chez la même assurance sans jamais comparer.",
 "tip": "Mets un rappel annuel pour comparer tes contrats : changer est souvent plus simple qu'on ne le croit.",
-"id": "pieges-fbd251b0"
+"id": "pieges-fbd251b0",
+"do": "Mets un rappel annuel dans ton agenda pour comparer tes contrats (assurance, téléphone, énergie)."
 },
 {
 "type": "concept",
@@ -1246,7 +1257,8 @@
 "def": "Un site ou une appli conçus pour pousser à acheter, ou pour rendre la résiliation difficile.",
 "ex": "Une case cochée d'avance pour une option payante ; un bouton « résilier » introuvable.",
 "tip": "On dit aussi « dark pattern ». Avant de valider, relis le panier et les cases cochées.",
-"id": "pieges-003c1931"
+"id": "pieges-003c1931",
+"do": "Avant ton prochain achat en ligne, relis le panier et décoche toute case ajoutée par défaut."
 },
 {
 "type": "concept",
@@ -1619,7 +1631,8 @@
 "def": "Le prix ramené au kilo, au litre ou à la pièce, pour comparer des emballages différents.",
 "ex": "Un grand paquet n'est pas toujours moins cher au kilo qu'un petit.",
 "tip": "Il est souvent écrit en petit sur l'étiquette du rayon.",
-"id": "bases-e02d1a95"
+"id": "bases-e02d1a95",
+"do": "À tes prochaines courses, compare le prix au kilo de deux formats du même produit."
 },
 {
 "type": "concept",
@@ -1637,7 +1650,8 @@
 "def": "Tout ce qu'un achat coûtera sur sa durée de vie : le prix, mais aussi l'entretien, l'énergie et les consommables.",
 "ex": "Une imprimante bon marché dont les cartouches coûtent cher.",
 "tip": "Compare les coûts totaux, pas seulement les prix d'achat.",
-"id": "bases-0b8dc9f2"
+"id": "bases-0b8dc9f2",
+"do": "Pour un objet que tu veux acheter, estime son coût total sur toute sa durée de vie (entretien, consommables)."
 },
 {
 "type": "concept",
