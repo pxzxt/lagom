@@ -1470,6 +1470,264 @@
 "answer": "Principe de charité",
 "note": "On répond mieux à un argument quand on l'a compris dans sa meilleure version.",
 "id": "cas-acaa3e47"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Dissonance cognitive",
+"def": "Le malaise qu'on ressent quand nos actes et nos idées se contredisent, et qu'on réduit souvent en changeant d'idée plutôt que d'acte.",
+"ex": "Après avoir acheté une voiture chère, on lit surtout les avis qui disent qu'elle est excellente.",
+"tip": "Décrite par Leon Festinger (1957). Repère le moment où tu te justifies : c'est souvent elle.",
+"id": "biais-b503bb6d"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Malédiction du savoir",
+"def": "Quand on sait quelque chose, on a du mal à imaginer ce que c'est de ne pas le savoir.",
+"ex": "Un expert explique avec des mots qu'il croit simples, mais que personne ne comprend.",
+"tip": "Teste ton explication sur quelqu'un qui ne connaît pas le sujet.",
+"id": "biais-329ff47c"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Effet de vérité illusoire",
+"def": "Une affirmation répétée souvent finit par paraître vraie, même quand elle est fausse.",
+"ex": "Une rumeur entendue dix fois semble plus crédible qu'une information entendue une fois.",
+"tip": "Étudié dès 1977 par Lynn Hasher et ses collègues. Familier ne veut pas dire vrai.",
+"id": "biais-710cbde5"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Illusion de fréquence",
+"def": "Après avoir remarqué une chose, on a l'impression de la voir partout.",
+"ex": "Tu achètes une voiture rouge, et soudain tu en vois partout dans la rue.",
+"tip": "Elles étaient déjà là : c'est ton attention qui a changé, pas le monde.",
+"id": "biais-f01ff80b"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Faux consensus",
+"def": "Croire que les autres pensent et agissent plus comme nous qu'ils ne le font vraiment.",
+"ex": "« Tout le monde trouve ce film nul » alors qu'il a eu un grand succès.",
+"tip": "Décrit par Lee Ross et ses collègues (1977). Demande avant de supposer.",
+"id": "biais-73d4aebe"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Réactance",
+"def": "Quand on sent sa liberté menacée, on a envie de faire exactement l'inverse.",
+"ex": "Une affiche « Interdit de toucher » donne envie de toucher.",
+"tip": "Décrite par Jack Brehm (1966). Laisser le choix convainc souvent mieux qu'ordonner.",
+"id": "biais-a7771a05"
+},
+{
+"type": "concept",
+"deck": "biais",
+"name": "Aversion à l'ambiguïté",
+"def": "Préférer un risque connu à un risque dont on ne connaît pas les chances.",
+"ex": "Choisir l'urne où l'on sait qu'il y a moitié de boules rouges, plutôt qu'une urne à la proportion inconnue.",
+"tip": "Montrée par Daniel Ellsberg (1961). L'inconnu n'est pas forcément pire que le connu.",
+"id": "biais-8eacffad"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Cueillette de cerises",
+"def": "Ne montrer que les exemples ou les chiffres qui arrangent, en cachant les autres.",
+"ex": "Citer les trois années où un fonds a bien marché, et taire les sept autres.",
+"tip": "Demande toujours : « Et les cas qu'on ne me montre pas ? »",
+"id": "sophismes-baa5e57a"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Fausse analogie",
+"def": "Comparer deux choses qui se ressemblent sur un point, et en conclure qu'elles se ressemblent sur tout.",
+"ex": "« Un pays, c'est comme une famille : il ne doit jamais s'endetter. »",
+"tip": "Cherche en quoi les deux choses sont différentes sur le point qui compte.",
+"id": "sophismes-ea412ff7"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Sophisme de composition",
+"def": "Croire que ce qui est vrai pour chaque partie est vrai pour l'ensemble, ou l'inverse.",
+"ex": "« Chaque joueur est excellent, donc l'équipe sera excellente. »",
+"tip": "Un ensemble a ses propres propriétés : une équipe, c'est aussi la façon de jouer ensemble.",
+"id": "sophismes-acbc2f5c"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Galop de Gish",
+"def": "Enchaîner très vite beaucoup d'arguments faibles, pour que l'autre n'ait pas le temps de tous les réfuter.",
+"ex": "Dans un débat, citer dix « preuves » en deux minutes.",
+"tip": "Choisis l'argument le plus fort de l'autre et réponds-y sérieusement, plutôt que de courir après tous.",
+"id": "sophismes-91ed9e79"
+},
+{
+"type": "concept",
+"deck": "sophismes",
+"name": "Loi de Brandolini",
+"def": "Il faut beaucoup plus d'énergie pour réfuter une ânerie que pour la produire.",
+"ex": "Une fausse statistique se lance en une phrase ; la démonter demande des sources et du temps.",
+"tip": "Énoncée par Alberto Brandolini en 2013. Avant de partager, vérifie : c'est moins cher que corriger.",
+"id": "sophismes-aa99816e"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Loi des grands nombres",
+"def": "Plus on répète une expérience au hasard, plus la moyenne des résultats se rapproche de la valeur attendue.",
+"ex": "Sur 10 lancers, une pièce peut faire 7 piles ; sur 10 000, on sera très près de la moitié.",
+"tip": "C'est pourquoi un petit échantillon peut donner n'importe quoi, et un grand beaucoup moins.",
+"id": "chiffres-bc7ffd53"
+},
+{
+"type": "concept",
+"deck": "chiffres",
+"name": "Échelle logarithmique",
+"def": "Une échelle où chaque graduation multiplie la valeur (par 10, par exemple) au lieu de l'additionner.",
+"ex": "Un graphique où 1, 10, 100 et 1 000 sont à égale distance.",
+"tip": "Lis toujours l'axe : sur une telle échelle, une droite peut cacher une croissance énorme.",
+"id": "chiffres-d17a6223"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Rasoir d'Ockham",
+"def": "Entre plusieurs explications qui rendent compte des faits, préférer la plus simple, celle qui suppose le moins de choses.",
+"ex": "Un bruit dans le grenier : une souris plutôt qu'un fantôme.",
+"tip": "Ce n'est pas une preuve, mais une bonne façon de choisir par quelle hypothèse commencer.",
+"id": "methode-ecc0d6f3"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Source primaire",
+"def": "Le document d'origine : l'étude elle-même, la loi, les données, le discours complet.",
+"ex": "Lire le communiqué officiel plutôt que le résumé d'un article qui en parle.",
+"tip": "Plus on s'éloigne de la source, plus l'information risque d'être déformée.",
+"id": "methode-805b55cd"
+},
+{
+"type": "concept",
+"deck": "methode",
+"name": "Conflit d'intérêts",
+"def": "Quand celui qui donne un avis a quelque chose à gagner selon ce qu'il dit.",
+"ex": "Une étude sur une boisson financée par le fabricant de cette boisson.",
+"tip": "Ça ne rend pas l'avis faux, mais ça demande de vérifier ailleurs.",
+"id": "methode-0f9bf42d"
+},
+{
+"type": "concept",
+"deck": "outils",
+"name": "Avocat du diable",
+"def": "Défendre exprès la position contraire pour tester la solidité d'une idée.",
+"ex": "En réunion, quelqu'un est chargé de trouver toutes les failles du projet.",
+"tip": "Le rôle vient de l'Église catholique, qui chargeait quelqu'un de contester les canonisations.",
+"id": "outils-2cb566b0"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Après avoir payé très cher un cours de méditation qui ne l'aide pas, Lina dit à tout le monde que c'est le meilleur investissement de sa vie.",
+"answer": "Dissonance cognitive",
+"note": "Plutôt que d'admettre avoir mal dépensé, elle change d'avis sur le cours pour retrouver une cohérence.",
+"id": "cas-8cc22b18"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le professeur de Marc explique un calcul en disant « c'est évident » à chaque étape. Personne dans la classe ne suit.",
+"answer": "Malédiction du savoir",
+"note": "Il ne se souvient plus de ce que c'est de ne pas savoir : ce qui est évident pour lui ne l'est pas pour les élèves.",
+"id": "cas-5f5d3bd9"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Un faux conseil santé circule partout. Nina l'a vu passer tellement de fois qu'elle finit par y croire, sans avoir vu une seule source.",
+"answer": "Effet de vérité illusoire",
+"note": "La répétition a rendu l'affirmation familière, et familier a fini par sembler vrai.",
+"id": "cas-11d51de6"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Depuis que Léo veut un chien de race carlin, il a l'impression d'en croiser à chaque coin de rue.",
+"answer": "Illusion de fréquence",
+"note": "Il y en avait autant avant : c'est son attention qui les remarque maintenant.",
+"id": "cas-3457f584"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Paul est sûr que tout le monde au bureau trouve la nouvelle organisation absurde. Le sondage interne montre que la majorité l'apprécie.",
+"answer": "Faux consensus",
+"note": "Il a supposé que les autres pensaient comme lui, sans vérifier.",
+"id": "cas-8f145608"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Quand ses parents lui interdisent de revoir un ami, Tom a encore plus envie de le voir.",
+"answer": "Réactance",
+"note": "Sentir sa liberté menacée pousse à faire l'inverse de ce qu'on nous impose.",
+"id": "cas-32d149b2"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Une publicité pour un placement montre seulement ses trois meilleures années, sans parler des autres.",
+"answer": "Cueillette de cerises",
+"note": "Les chiffres montrés sont vrais, mais choisis : le tableau complet pourrait être tout autre.",
+"id": "cas-b4c7999d"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "« L'école, c'est comme une entreprise : il faut virer les élèves qui ne sont pas rentables. »",
+"answer": "Fausse analogie",
+"note": "L'école et l'entreprise partagent quelques traits, mais pas leur but : la comparaison ne tient pas sur le point qui compte.",
+"id": "cas-0ee2a533"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Le club a recruté les cinq meilleurs buteurs du championnat. Il finit pourtant au milieu du classement.",
+"answer": "Sophisme de composition",
+"note": "Des parties excellentes ne garantissent pas un ensemble excellent : il faut aussi qu'elles fonctionnent ensemble.",
+"id": "cas-b79dd5c6"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Une fausse citation se partage en un clic. Pour la démentir, une journaliste passe deux jours à retrouver les archives.",
+"answer": "Loi de Brandolini",
+"note": "Produire une erreur coûte peu ; la corriger coûte beaucoup plus.",
+"id": "cas-a2dd10ce"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Un article titre « Le café rend centenaire ». Mia va lire l'étude elle-même : elle porte sur quelques souris et ne parle pas de centenaires.",
+"answer": "Source primaire",
+"note": "Le document d'origine dit souvent bien moins que les résumés qui en parlent.",
+"id": "cas-57f0bb96"
+},
+{
+"type": "case",
+"deck": "cas",
+"text": "Une étude conclut qu'une boisson sucrée n'a aucun effet sur le poids. Elle a été entièrement financée par le fabricant de la boisson.",
+"answer": "Conflit d'intérêts",
+"note": "Ça ne prouve pas que l'étude est fausse, mais ça invite à chercher d'autres études indépendantes.",
+"id": "cas-d7dacdfc"
 }
 ]
 }
