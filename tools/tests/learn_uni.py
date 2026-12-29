@@ -23,7 +23,10 @@ with sync_playwright() as p:
         allmods=[]
         for u in unis:
             pg.locator(f'.sh-tile-uni[data-u={u}]').click(); pg.wait_for_timeout(300)
-            mods=[pg.locator('.sh-grid .sh-tile-t').nth(i).inner_text() for i in range(pg.locator('.sh-grid .sh-tile-t').count())]
+            if pg.locator('.km-learn').count():  # univers d'une seule partie : le module s'ouvre directement
+                mods=[pg.locator('h1').first.inner_text()]
+            else:
+                mods=[pg.locator('.sh-grid .sh-tile-t').nth(i).inner_text() for i in range(pg.locator('.sh-grid .sh-tile-t').count())]
             print(tag,u,mods); allmods+=mods
             if not mods or len(mods)>6: errors.append(f'{tag}: {u} a {len(mods)} parties')
             if u=='culture': pg.screenshot(path=f'/tmp/shots/uni-{tag}-culture.png', full_page=True)

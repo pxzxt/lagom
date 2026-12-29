@@ -462,6 +462,7 @@ const CULTURE_PARTS = [
 ];
 const nParts = (u) => u.list.length + (u.id === 'culture' && u.list.some((m) => m.id === 'culture') ? CULTURE_PARTS.length - 1 : 0);
 const seenIn = (modId, decks) => { try { const l = JSON.parse(localStorage.getItem(`lagom-know-${modId}-mirror`))?.introduced || []; return l.filter((id) => decks.some((d) => id.startsWith(d + '-'))).length; } catch (e) { return 0; } };
+// un univers d'une seule partie ouvre directement son module (un niveau de moins)
 // A1 : « Lagom te propose » : 2 ou 3 choix du moteur (suggest), seulement langues et savoirs, un par langue ou module
 function learnPicks(profile) {
   if (!profile) return [];
@@ -553,7 +554,7 @@ function Learn({ know, setKnow, go, profile }) {
           <span class="sh-tile-m num">{started.length ? `${started.length} commencée${started.length > 1 ? 's' : ''}${dueL ? ` · ${dueL} mot${dueL > 1 ? 's' : ''} à revoir` : ''}` : '7 langues'}</span>
         </button>
         {unis.map((u) => { const seen = u.list.reduce((a, m) => a + (m.seen || 0), 0), due = u.list.reduce((a, m) => a + (m.due || 0), 0); return (
-          <button class="paper sh-tile sh-tile-uni" data-u={u.id} onClick={() => setSub(u.id)}>
+          <button class="paper sh-tile sh-tile-uni" data-u={u.id} onClick={() => { if (nParts(u) === 1) { track('open', { id: 'know:' + u.list[0].id, dom: 'savoir' }); setKnow(u.list[0].id); } else setSub(u.id); }}>
             <span class="sh-tile-e" aria-hidden="true">{u.e || '💡'}</span>
             <span class="sh-tile-t">{u.t}</span>
             <span class="sh-tile-s">{u.s}</span>

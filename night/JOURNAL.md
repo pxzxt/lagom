@@ -95,3 +95,8 @@ Chaque session ajoute une entrée : heure, tâche, ce qui a été réellement ex
 - Fait : `src/know-vin.json` (135 cartes, 10 thèmes), entrée dans `know-index.json`, `KNOW_GOAL` complété pour vin et art. Faits choisis seulement parmi ceux que je connais avec certitude (dates d'UNESCO, règles d'appellation, âges légaux de cognac, scotch et bourbon, ADN des cépages) ; aucun prix, aucune note de critique.
 - Exécuté : build OK ; `tools/tests/vin.py` (nouveau) errors [] ; `know.py vin` errors [] ; learn_uni.py (Culture = 6 parties : Histoire, Géographie, Sciences, Lettres et idées, Art, Vin), learn_picks.py, shell.py, play.py errors []. Captures : présentation du module (iPad), carte et question au téléphone ; corrigé : deux-points rejeté en début de ligne (espaces insécables).
 - Reste : l'univers Culture est à 6 parties, la limite d'A1 : un futur module de culture devra se ranger dans une partie existante.
+
+## 29/12/2026 02:29 → 02:40 — tâche A3 (module Insolite)
+- Fait : `src/know-insolite.json` (154 faits, 10 thèmes, dont les mythes formulés en question avec la vraie réponse) et son entrée dans `know-index.json`. Retirés avant publication les détails dont je n'étais pas sûr (population de la Papouasie, « record toujours valable en 2026 » pour Bolt). Un univers d'une seule partie ouvre maintenant directement son module (`src/shell.jsx`).
+- Exécuté : build OK ; `tools/tests/insolite.py` (nouveau) errors [] ; `know.py insolite` errors [] ; learn_uni.py (mis à jour pour l'ouverture directe), learn_picks.py, vin.py, shell.py errors [].
+- Vu en passant, pas corrigé : Maintenant affiche « 5 minutes de anglais » (élision manquante, `src/life.js`).
